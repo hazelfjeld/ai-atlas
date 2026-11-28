@@ -403,3 +403,28 @@ test('Exact match and structured output guides distinguish structural validity f
     for (const pattern of patterns) assert.match(body, pattern, 'Missing example or evidence caveat in ' + id);
   }
 });
+
+test('Reference article and directory introductions use the shared responsive editorial type', () => {
+  const read = name => fs.readFileSync(path.join(root, name), 'utf8');
+  const css = read('site-chrome.css');
+  const brand = read('brand.css');
+  const block = css.split('/* atlas-shared-introduction-copy:begin */')[1]
+    ?.split('/* atlas-shared-introduction-copy:end */')[0];
+  assert.ok(block);
+  const [desktop, mobile] = block.split('@media(max-width:650px)');
+  const selector = '.term-shell > .hero > p:not(.eyebrow)';
+  assert.ok(desktop.includes(selector) && mobile.includes(selector));
+  assert.match(desktop, /max-width:70ch;\s*font-size:17px;\s*line-height:1\.65/);
+  assert.match(mobile, /font-size:16px/);
+  assert.doesNotMatch(brand, /\.term-shell\s+\.lead\{[^}]*font-size:[^}]*!important/);
+  for (const route of ['about.html', 'terms/index.html', 'technology/index.html',
+    termManifest['MLD-0002'].path,
+    'technology/TECH-0303-tohoku-aisin-16-nm-stt-mram-edge-ai-soc.html']) {
+    const html = read(route);
+    assert.match(html, /<main class="term-shell">/);
+    assert.match(html, /<header class="hero" id="main" tabindex="-1">/);
+    assert.ok(html.includes('site-chrome.css'));
+  }
+  const offline = read('downloads/Atlas_Demo_Offline.html');
+  assert.ok(offline.includes(css) && offline.includes(brand));
+});

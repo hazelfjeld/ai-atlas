@@ -1080,10 +1080,11 @@ body:has(.site-chrome) > a.skip:focus{
 /* atlas-skip-focus-layer:end */
 
 /* atlas-shared-introduction-copy:begin */
-/* The existing Research, Playbooks, Technology, Games and daily-edition landings used
+/* The existing reference desks, Research, Playbooks, Technology, Games and daily-edition landings used
    unrelated introduction sizes and line lengths. Share Discover's restrained
    editorial reading rhythm without changing their cards, controls or routes. */
-:is(.playbook-shell > main > .playbook-hero > p,
+:is(.term-shell > .hero > p:not(.eyebrow),
+    .playbook-shell > main > .playbook-hero > p,
     .tech-shell > main > .tech-hero > p,
     .shell:has(> .site-chrome.research-site-chrome) > main > .hero > p,
     .shell:has(> .site-chrome.top) > main > header .lead,
@@ -1097,7 +1098,8 @@ body:has(.site-chrome) > a.skip:focus{
   color:var(--muted,#5d6861);
 }
 @media(max-width:650px){
-:is(.playbook-shell > main > .playbook-hero > p,
+:is(.term-shell > .hero > p:not(.eyebrow),
+    .playbook-shell > main > .playbook-hero > p,
     .tech-shell > main > .tech-hero > p,
     .shell:has(> .site-chrome.research-site-chrome) > main > .hero > p,
     .shell:has(> .site-chrome.top) > main > header .lead,

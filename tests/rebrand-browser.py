@@ -1079,7 +1079,7 @@ with sync_playwright() as p:
     # Intro copy on the demo and catalog review shares the Research rhythm.
     # Compare computed styles and actual spacing, not just CSS class names.
     intro_metrics = """el => {
-        const heading = el.parentElement.querySelector('.discover-heading h1');
+        const heading = el.parentElement.querySelector('.discover-heading h1, :scope > h1');
         const style = getComputedStyle(el);
         return {font:style.fontSize,line:style.lineHeight,measure:style.maxWidth,
                 gap:Math.round(el.getBoundingClientRect().top-heading.getBoundingClientRect().bottom)};
@@ -1124,6 +1124,26 @@ with sync_playwright() as p:
                       and actual['measure']!='none'
                       and page.evaluate('document.documentElement.dataset.theme')==theme
                       and page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
+
+            # Reference articles and directory introductions share the same lead
+            # type, including concept index copy which has no .lead class.
+            for route in (
+                'about.html', 'terms/index.html', 'technology/index.html',
+                'terms/MLD-0002-ablation-study.html',
+                'technology/TECH-0303-tohoku-aisin-16-nm-stt-mram-edge-ai-soc.html',
+            ):
+                page.goto(base+route)
+                lead = page.locator('main.term-shell > header.hero > p:not(.eyebrow)').first
+                lead.wait_for(state='visible')
+                actual = lead.evaluate(intro_metrics)
+                check(f'{route} {width}px {theme} shares reference intro typography',
+                      actual['font']==reference['font']
+                      and actual['line']==reference['line']
+                      and actual['measure']==reference['measure']
+                      and page.evaluate('document.documentElement.dataset.theme')==theme
+                      and page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
+                if width==390 and theme=='dark':
+                    lead.screenshot(path=str(out/f'reference-intro-{route.replace("/", "-")}.png'))
 
     # Demo presentation notes reuse the existing editorial info surface.
     callout_metrics = """el => {
