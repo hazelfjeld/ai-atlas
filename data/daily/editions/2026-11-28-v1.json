@@ -1,0 +1,443 @@
+{
+  "schema": 1,
+  "edition_date": "2026-11-28",
+  "timezone": "America/Chicago",
+  "published_at": "2026-11-28T15:23:34Z",
+  "coverage": {
+    "start": "2026-11-27T12:52:46Z",
+    "end": "2026-11-28T14:55:17.426Z",
+    "status": "partial",
+    "note": "Ten dated source-reviewed reports, including seven preprints submitted November 25 and publicly listed November 26. Three otherwise plausible reports deferred because the primary pages did not establish the claimed announcement date. Four technology and one terminology proposals deferred pending canonical alias, evidence and integration review. Collection is bounded and incomplete; no historical cutoff advanced.",
+    "sources_checked": [
+      {
+        "url": "https://giga.chat/blog/en/posts/gigachat-4",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://giga.chat/blog/en/posts/giga-edge-enhance-sdk",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://github.com/salute-developers/giga-edge-enhance",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://huggingface.co/blog/sensenova/roborsi",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://huggingface.co/sensenova/SenseNova-RoboRSI-27B",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://www.kimi.ai/news/kimi-for-science-program",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://ashutoshai.com/ai-compass/2026/11/27/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://github.com/google-gemini/demolab/blob/main/skills/deep-research/SKILL.md",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://github.com/agentnativeinc/v2",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.34930",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.34915",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.34848",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.34914",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.34241",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.34912",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.34426",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.RO/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.SD/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CV/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      },
+      {
+        "url": "https://giga.chat/blog/en",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-28T14:55:17.426Z",
+        "method": "opened source page; scoped review, abstracts only for preprints"
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://export.arxiv.org/api/query?max_results=5&search_query=cat%3Acs.LG",
+        "error": "metadata endpoint inaccessible",
+        "status": "failed",
+        "checked_at": "2026-11-28T14:55:17.426Z"
+      },
+      {
+        "url": "https://github.com/google-gemini/demolab/pull/2",
+        "error": "PR page inaccessible; skill source available",
+        "status": "failed",
+        "checked_at": "2026-11-28T14:55:17.426Z"
+      },
+      {
+        "url": "https://github.com/agentnativeinc/v2/commits/main/",
+        "error": "commit history inaccessible",
+        "status": "failed",
+        "checked_at": "2026-11-28T14:55:17.426Z"
+      },
+      {
+        "url": "https://github.com/agentnativeinc/v2/releases",
+        "error": "release history inaccessible",
+        "status": "failed",
+        "checked_at": "2026-11-28T14:55:17.426Z"
+      }
+    ]
+  },
+  "tldr": [
+    "Hybrid language models, streaming speech cleanup and robot agents explore different approaches to deployment and control. Reported performance and availability are not independent runtime results.",
+    "Seven preprints investigate robot memory and planning, pathology representations, timestamp grounding, speech synthesis and detection, and streaming video. All are catch-up discoveries, not same-day launches."
+  ],
+  "news": [
+    {
+      "id": "ai-news-gigachat4-family-2026-11-26",
+      "title": "GigaChat 4 combines long-context reasoning and fast responses in two sparse models",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "inference"
+      ],
+      "summary": "Sber announced 708B and 37B models with about 41B and 4B active parameters respectively. Both combine recurrent and sparse attention layers, offer two response modes in one checkpoint, and advertise a million-token context.",
+      "why_it_matters": "A shared checkpoint can support different latency budgets without swapping model weights.",
+      "caveat": "The flagship card labels its weights MIT; the smaller model uses a noncommercial individual license. Active parameters are not memory footprint; vendor benchmarks, legal eligibility and actual long-context performance require independent checks.",
+      "review_status": "publisher_reviewed_first_party_report",
+      "release_status": "announced_artifacts",
+      "source_url": "https://giga.chat/blog/en/posts/gigachat-4",
+      "publication_date": "2026-11-26",
+      "event_date": "2026-11-26",
+      "discovered_at": "2026-11-28T14:55:17.426Z",
+      "added_to_atlas_at": "2026-11-28T15:23:34Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:gigachat4-family:2026-11-26"
+    },
+    {
+      "id": "ai-news-gigaedge-enhance-sdk-2026-11-27",
+      "title": "GigaEdge packages neural speech cleanup for CPU and browser streaming",
+      "category": "audio",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "audio",
+        "edge"
+      ],
+      "summary": "A cross-platform SDK combines noise suppression with audio conditioning and optional echo cancellation. The team documents three neural denoisers, a common C++ core and ONNX Runtime or TensorFlow Lite integration.",
+      "why_it_matters": "Local voice interfaces can share a deployment architecture across servers, mobile and web instead of maintaining unrelated audio pipelines.",
+      "caveat": "Reported throughput is from vendor tests; processing faster than real time does not remove chunk buffering delay. Echo cancellation is platform-dependent; no runtime test performed.",
+      "review_status": "publisher_reviewed_first_party_report",
+      "release_status": "announced_artifacts",
+      "source_url": "https://giga.chat/blog/en/posts/giga-edge-enhance-sdk",
+      "publication_date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "discovered_at": "2026-11-28T14:55:17.426Z",
+      "added_to_atlas_at": "2026-11-28T15:23:34Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:gigaedge-enhance-sdk:2026-11-27"
+    },
+    {
+      "id": "ai-news-sensenova-roborsi-27b-2026-11-25",
+      "title": "SenseNova robot agent alternates learned motion with generated control code",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "vision",
+        "robotics"
+      ],
+      "summary": "The November 25 technical article describes a 27B visual agent that can inspect and invoke a separate motion policy or compute gripper targets with code. The model card reports 6/10 pick-and-place and 9/10 stacking successes on two robot platforms.",
+      "why_it_matters": "Separating high-level correction from learned movement may help manipulation recover from errors.",
+      "caveat": "Small vendor trials and one simulation configuration do not establish broad robot reliability; generated control must stay within enforced physical constraints.",
+      "review_status": "publisher_reviewed_first_party_report",
+      "release_status": "announced_artifacts",
+      "source_url": "https://huggingface.co/blog/sensenova/roborsi",
+      "publication_date": "2026-11-25",
+      "event_date": "2026-11-25",
+      "discovered_at": "2026-11-28T14:55:17.426Z",
+      "added_to_atlas_at": "2026-11-28T15:23:34Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:sensenova-roborsi-27b:2026-11-25"
+    },
+    {
+      "id": "ai-news-bioscore-pathology-2611-34930",
+      "title": "BioScore probes whether pathology encoders represent cell identities",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "vision",
+        "health"
+      ],
+      "summary": "Researchers compare sparse features from image encoders against gene expression patterns in matching tissue sections. Their test covers 52 cell identities, eight pathology encoders and three general image models.",
+      "why_it_matters": "Offers a biological representation diagnostic beyond classification accuracy.",
+      "caveat": "Preprint abstract reviewed; ranking does not establish diagnostic utility or clinical validity.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2611.34930",
+      "publication_date": "2026-11-26",
+      "event_date": null,
+      "discovered_at": "2026-11-28T14:55:17.426Z",
+      "added_to_atlas_at": "2026-11-28T15:23:34Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:bioscore-pathology:2611.34930",
+      "submission_date": "2026-11-25"
+    },
+    {
+      "id": "ai-news-robot-memory-actionability-2611-34915",
+      "title": "Robot navigation study separates stale memory from evidence of absence",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "DL",
+        "robotics",
+        "vision",
+        "safety"
+      ],
+      "summary": "Repeated missed detections from nearby viewpoints can be correlated. A reversible memory policy stops relying on unsupported locations for navigation without asserting that the target disappeared.",
+      "why_it_matters": "Separating actionability from factual belief may prevent repeated trips to stale goals.",
+      "caveat": "Three matched decision contexts and a complementary trial are narrow evidence, not a safety guarantee.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2611.34915",
+      "publication_date": "2026-11-26",
+      "event_date": null,
+      "discovered_at": "2026-11-28T14:55:17.426Z",
+      "added_to_atlas_at": "2026-11-28T15:23:34Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:robot-memory-actionability:2611.34915",
+      "submission_date": "2026-11-25"
+    },
+    {
+      "id": "ai-news-timestamp-grounded-reasoning-2611-34848",
+      "title": "Timestamp interventions reveal shortcuts in time-series reasoning tests",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "evaluation"
+      ],
+      "summary": "The authors perturb timestamps and event alignment in 310 questions across two tasks; accuracy can remain high without dates when inputs are already aligned.",
+      "why_it_matters": "Evaluation design can test whether models genuinely connect real events to measurements.",
+      "caveat": "Two tasks do not establish behavior in all time-series applications; source abstract only.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2611.34848",
+      "publication_date": "2026-11-26",
+      "event_date": null,
+      "discovered_at": "2026-11-28T14:55:17.426Z",
+      "added_to_atlas_at": "2026-11-28T15:23:34Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:timestamp-grounded-reasoning:2611.34848",
+      "submission_date": "2026-11-25"
+    },
+    {
+      "id": "ai-news-cairn-frozen-vla-2611-34914",
+      "title": "Cairn steers frozen robot policies with object trajectory priors",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "DL",
+        "robotics",
+        "vision"
+      ],
+      "summary": "A separate 3D planner proposes paths for an object already in a robot gripper and guides a frozen action model. On 1,941 modified LIBERO scenes the authors report success rising from 24.5% to 95.1%.",
+      "why_it_matters": "May adapt manipulation to changed layouts without updating the main policy.",
+      "caveat": "Benchmark-specific improvement and limited real robot demonstration; code and data availability were promised, not verified.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2611.34914",
+      "publication_date": "2026-11-26",
+      "event_date": null,
+      "discovered_at": "2026-11-28T14:55:17.426Z",
+      "added_to_atlas_at": "2026-11-28T15:23:34Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:cairn-frozen-vla:2611.34914",
+      "submission_date": "2026-11-25"
+    },
+    {
+      "id": "ai-news-tigertts-parallel-speech-2611-34241",
+      "title": "TigerTTS uses a small draft-and-refine speech model",
+      "category": "audio",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "audio",
+        "inference"
+      ],
+      "summary": "A nonautoregressive draft produces aligned speech tokens that a 0.15B autoregressive backbone refines across multiple frames per step. The author reports a real-time factor of 0.05 on one GPU.",
+      "why_it_matters": "A compact speech model that generates several tokens per step could reduce sequential decoding overhead.",
+      "caveat": "Backbone size excludes other pipeline components; exact device, total latency, weights, and reproducibility were not established in the abstract review.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2611.34241",
+      "publication_date": "2026-11-26",
+      "event_date": null,
+      "discovered_at": "2026-11-28T14:55:17.426Z",
+      "added_to_atlas_at": "2026-11-28T15:23:34Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:tigertts-parallel-speech:2611.34241",
+      "submission_date": "2026-11-25"
+    },
+    {
+      "id": "ai-news-livevae-streaming-video-2611-34912",
+      "title": "LiveVAE targets both encoding and decoding delays in streaming video",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "DL",
+        "video",
+        "inference"
+      ],
+      "summary": "A causal local-attention autoencoder is distilled to preserve a pretrained latent representation while bounding temporal cache growth. On MiniMax-H3 the authors report 5.2-6.2x encoding and 3.0-3.3x decoding speedups over its official VAE.",
+      "why_it_matters": "May remove a bottleneck that remains even after video diffusion sampling accelerates.",
+      "caveat": "These are component-level, author-reported measurements; no code or model download was verified.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2611.34912",
+      "publication_date": "2026-11-26",
+      "event_date": null,
+      "discovered_at": "2026-11-28T14:55:17.426Z",
+      "added_to_atlas_at": "2026-11-28T15:23:34Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:livevae-streaming-video:2611.34912",
+      "submission_date": "2026-11-25"
+    },
+    {
+      "id": "ai-news-synthetic-speech-head-ablation-2611-34426",
+      "title": "Speech spoofing research isolates useful and harmful attention heads",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "DL",
+        "audio",
+        "interpretability",
+        "safety"
+      ],
+      "summary": "Ablations on frozen WavLM and Wav2Vec2 backbones identify heads whose removal improves equal-error rate on ASVspoof 5, with reported relative reductions of 13% and 22%.",
+      "why_it_matters": "Head-level analysis can help distinguish information present in a representation from information actually driving a classifier.",
+      "caveat": "Controlled benchmark results are not proof of robust detection on unseen real-world generated audio.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2611.34426",
+      "publication_date": "2026-11-26",
+      "event_date": null,
+      "discovered_at": "2026-11-28T14:55:17.426Z",
+      "added_to_atlas_at": "2026-11-28T15:23:34Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:synthetic-speech-head-ablation:2611.34426",
+      "submission_date": "2026-11-25"
+    }
+  ],
+  "technologies": [],
+  "terms": [],
+  "site_changes": [],
+  "corrections": []
+}

@@ -2319,6 +2319,74 @@
       "production_workflow_run_id": 46034105428,
       "githack_workflow_run_id": 46034105229,
       "verification_scope": "Exact main 21ac54a3fe1102ece8891ea8992d19a98f7727a8 passed Cloudflare workflow 46034105428 on November 27, 2026: 516 exact HTTP assets per hostname across three production hosts; hosted archive reader, permalink, script-free recovery, responsive light/dark navigation and Games checks passed. Catalog/GitHack workflow 46034105229 passed, including the immutable November 27 edition. Production job completed at 2026-11-27T16:48:49Z. Independent direct retrieval of the dated permalink unavailable. Immutable edition SHA-256 8623c84b489bc4a290921bd33f56be36b383db0b7524bcf9b3b101c16363488f, 29713 UTF-8 bytes."
+    },
+    {
+      "batch_id": "atlas-daily-20261128-20261128t145517426z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "1df69b675a46ff2beb799221642cf38f33933361",
+      "source_batch_path": "daily-queue/batches/2026-11-28-atlas-daily-20261128-20261128t145517426z-source-review-a.json",
+      "source_batch_sha256": "09c24295c4b6ee2cab58d29d20b29e7dacff02acfcff0ab350e1d8f64ef9433e",
+      "source_batch_bytes": 43899,
+      "edition_date": "2026-11-28",
+      "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_recent_archive_dedup_primary_source_public_listing_review",
+      "status": "partially_published_10_news_3_news_5_catalog_deferred",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-11-28-v1",
+      "accepted_news_ids": [
+        "ai-news-gigachat4-family-2026-11-26",
+        "ai-news-gigaedge-enhance-sdk-2026-11-27",
+        "ai-news-sensenova-roborsi-27b-2026-11-25",
+        "ai-news-bioscore-pathology-2611-34930",
+        "ai-news-robot-memory-actionability-2611-34915",
+        "ai-news-timestamp-grounded-reasoning-2611-34848",
+        "ai-news-cairn-frozen-vla-2611-34914",
+        "ai-news-tigertts-parallel-speech-2611-34241",
+        "ai-news-livevae-streaming-video-2611-34912",
+        "ai-news-synthetic-speech-head-ablation-2611-34426"
+      ],
+      "source_news_ids": [
+        "ai-news:gigachat4-family:2026-11-26",
+        "ai-news:gigaedge-enhance-sdk:2026-11-27",
+        "ai-news:sensenova-roborsi-27b:2026-11-25",
+        "ai-news:bioscore-pathology:2611.34930",
+        "ai-news:robot-memory-actionability:2611.34915",
+        "ai-news:timestamp-grounded-reasoning:2611.34848",
+        "ai-news:cairn-frozen-vla:2611.34914",
+        "ai-news:tigertts-parallel-speech:2611.34241",
+        "ai-news:livevae-streaming-video:2611.34912",
+        "ai-news:synthetic-speech-head-ablation:2611.34426"
+      ],
+      "deferred_news_ids": [
+        "ai-news:kimi-for-science-program:2026-11-27",
+        "ai-news:google-demolab-deep-research-skill:2026-11-27",
+        "ai-news:agentnative-v2-video:2026-11-27"
+      ],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:gigachat4:2026-11-28",
+        "tech-proposal:gigaedge-enhance:2026-11-28",
+        "tech-proposal:sensenova-roborsi-27b:2026-11-28",
+        "tech-proposal:v2-video-versioning:2026-11-28",
+        "term-proposal:multi-teacher-on-policy-distillation:2026-11-28"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 10,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 3,
+        "catalog_deferred": 5,
+        "technology_updated": 0
+      },
+      "review_notes": "Primary announcement and cards, technical article, seven abstract pages and dated category listings reviewed. The GigaEdge primary search result supplied the dated announcement although direct open failed. All preprint publication dates corrected to November 26 listing date; November 25 retained as submission date. Three reports deferred for uncertain announcement dates. Previous eight editions and all receipt IDs checked; no exact duplicates. Catalog candidates remain deferred pending canonical integration; no new IDs. No historical cutoff advance. Script-free certified preview unchanged.",
+      "publication_history": [
+        {
+          "edition": "2026-11-28-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-11-28T15:23:34Z",
+          "note": "10 reviewed reports; three news and five catalog proposals deferred. Edition SHA-256 00ef5f6d80fe9035aa0ec0af059ccdd452927b32da188f92c57e0455059bf863, 21393 UTF-8 bytes. Public verification pending."
+        }
+      ]
     }
   ]
 }

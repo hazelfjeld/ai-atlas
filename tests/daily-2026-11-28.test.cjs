@@ -1,0 +1,25 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const crypto=require('node:crypto');
+const D=require('../daily-core.js');
+test('November 28 edition preserves reviewed dates, immutable bytes and pending receipt',()=>{
+ const index=D.validateIndex(JSON.parse(fs.readFileSync('data/daily/index.json','utf8')));
+ const ledger=JSON.parse(fs.readFileSync('data/daily/published-batches.json','utf8'));
+ const ref=index.editions.find(x=>x.path==='data/daily/editions/2026-11-28-v1.json');
+ const receipts=ledger.receipts.filter(x=>x.batch_id==='atlas-daily-20261128-20261128t145517426z-source-review-a');
+ assert.equal(receipts.length,1);const r=receipts[0];assert.ok(ref);
+ const buf=fs.readFileSync(ref.path);assert.equal(buf.length,ref.bytes);
+ assert.equal(crypto.createHash('sha256').update(buf).digest('hex'),ref.sha256);
+ assert.equal(ref.sha256,'00ef5f6d80fe9035aa0ec0af059ccdd452927b32da188f92c57e0455059bf863');
+ assert.equal(r.source_batch_sha256,'09c24295c4b6ee2cab58d29d20b29e7dacff02acfcff0ab350e1d8f64ef9433e');assert.equal(r.source_batch_bytes,43899);
+ const e=D.validateEdition(JSON.parse(buf),ref);
+ assert.equal(e.news.length,10);assert.deepEqual(e.news.map(x=>x.id),r.accepted_news_ids);
+ assert.equal(new Set(e.news.map(x=>x.source_url)).size,10);
+ assert.equal(e.news.filter(x=>x.release_status==='preprint'&&x.submission_date==='2026-11-25'&&x.publication_date==='2026-11-26').length,7);
+ assert.ok(e.news.every(x=>x.publication_date<e.edition_date));assert.equal(e.coverage.status,'partial');
+ assert.deepEqual([e.technologies.length,e.terms.length,e.corrections.length,r.deferred_news_ids.length,r.deferred_catalog_proposal_ids.length],[0,0,0,3,5]);
+ assert.equal(index.last_successful_publish_at,[...ledger.receipts].reverse().find(x=>x.production_verified_at).production_verified_at);
+ const preview=fs.readFileSync('whats-new.html','utf8').split('id="scriptfree-daily-archive"')[1].split('</section>')[0];
+ if(!r.production_verified_at)assert.ok(!preview.includes('href="'+ref.path+'"'));
+});
