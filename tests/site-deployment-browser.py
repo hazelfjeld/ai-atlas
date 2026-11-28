@@ -3023,6 +3023,55 @@ with sync_playwright() as p:
               && getComputedStyle(document.documentElement).colorScheme === 'light'
               && getComputedStyle(document.body).backgroundColor !== 'rgb(34, 45, 39)'"""))
     page.emulate_media(color_scheme='light')
+    # The editorial page canvas must match Discover in both themes, including
+    # the OS-only first paint and an explicit preference opposing the OS.
+    # Returning through the real navigation must preserve the selected theme.
+    for scripts in (False, True):
+        for chosen in ('light', 'dark'):
+            os_scheme = ('dark' if chosen == 'light' else 'light') if scripts else chosen
+            canvas_ctx = browser.new_context(java_script_enabled=scripts, color_scheme=os_scheme)
+            canvas_page = canvas_ctx.new_page()
+            canvas_page.goto(base + 'index.html#/overview')
+            if scripts:
+                canvas_page.evaluate("(theme) => localStorage.setItem('atlas.theme', theme)", chosen)
+                canvas_page.reload()
+            for width in (320, 390, 768, 1280):
+                canvas_page.set_viewport_size({'width':width, 'height':844})
+                canvas_page.goto(base + 'index.html#/overview')
+                expected_canvas = canvas_page.evaluate("getComputedStyle(document.body).backgroundColor")
+                for route in ('catalog-review.html', 'demo.html', 'whats-new.html'):
+                    canvas_page.goto(base + route)
+                    metrics = canvas_page.evaluate("""() => {
+                        const body = getComputedStyle(document.body);
+                        const heading = getComputedStyle(document.querySelector('h1'));
+                        function luminance(color) {
+                            const channels = color.match(/\\d+(?:\\.\\d+)?/g).slice(0,3).map(v => {
+                                const s = Number(v)/255;
+                                return s <= .04045 ? s/12.92 : ((s+.055)/1.055)**2.4;
+                            });
+                            return channels[0]*.2126+channels[1]*.7152+channels[2]*.0722;
+                        }
+                        const bg = luminance(body.backgroundColor);
+                        const fg = luminance(heading.color);
+                        return {canvas:body.backgroundColor,theme:document.documentElement.dataset.theme,
+                            contrast:(Math.max(bg,fg)+.05)/(Math.min(bg,fg)+.05)};
+                    }""")
+                    check('Shared editorial canvas ' + route + ' ' + chosen + ' ' + str(width) + ' scripts=' + str(scripts),
+                          metrics['canvas'] == expected_canvas and metrics['contrast'] >= 4.5
+                          and (not scripts or metrics['theme'] == chosen))
+                    if width == 390 and chosen == 'dark':
+                        canvas_page.screenshot(path=str(out / ('canvas-' + route + '-' + str(scripts) + '.png')))
+                    if width <= 650:
+                        canvas_page.locator('.site-mobile-chrome__toggle').click()
+                        nav = canvas_page.locator('.site-mobile-chrome__menu')
+                    else:
+                        nav = canvas_page.locator('.site-chrome__links')
+                    nav.get_by_role('link', name='Discover', exact=True).click()
+                    canvas_page.wait_for_url('**/index.html#/overview')
+                    check('Editorial canvas return to Discover ' + route + ' ' + chosen + ' ' + str(width) + ' scripts=' + str(scripts),
+                          canvas_page.evaluate("getComputedStyle(document.body).backgroundColor") == expected_canvas
+                          and (not scripts or canvas_page.evaluate("document.documentElement.dataset.theme") == chosen))
+            canvas_ctx.close()
     # Discover and standalone pages now share a fixed left rail on tablets as
     # well as desktop, while retaining the native mobile menu below 651px.
     for theme in ('light', 'dark'):
