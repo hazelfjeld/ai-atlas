@@ -1794,8 +1794,20 @@ test('Guided demo inherits the actual shared navigation instead of an independen
   assert.equal((html.match(/href="demo.html" aria-current="location">Guided professor demo<\/a>/g)||[]).length,2,
     'Demo is the current secondary destination in both mobile and desktop navigation');
   assert.ok(html.includes('href="index.html#/sources">Inspect published inventory'));
-  assert.ok(html.includes(':root[data-theme="dark"]'));
-  assert.ok(html.includes('article{background:var(--demo-card)'));
+  // The guided demo must inherit the same canvas and card palette as Discover,
+  // including the shared script-free OS-dark fallback, not its retired private tokens.
+  const brand = read('brand.css'), chrome = read('site-chrome.css');
+  assert.match(brand, /:root\[data-theme=dark\]\{[^}]*--bg:#18211E;--surface:#222D27;--ink:#F6F6F2;/);
+  assert.ok(chrome.includes(':root[data-theme="dark"]{color-scheme:dark}'));
+  const fallback = chrome.split('/* atlas-scriptfree-dark-chrome:begin */')[1].split('/* atlas-scriptfree-dark-chrome:end */')[0];
+  assert.match(fallback, /@media\s*\(prefers-color-scheme:dark\)/);
+  assert.ok(fallback.includes(':root:not([data-theme]):has(.site-chrome)'));
+  assert.ok(fallback.includes(':root:not([data-theme]):has(.app-shell)'));
+  assert.ok(fallback.includes('--bg:#18211E;--surface:#222D27;--ink:#F6F6F2;'));
+  assert.match(html, /body\{margin:0;background:var\(--bg\);color:var\(--ink\)/);
+  assert.match(html, /article\{background:var\(--surface\);border:1px solid var\(--line\)/);
+  assert.doesNotMatch(html, /--demo-(?:page|card|note)|:root\[data-theme\s*=/);
+  assert.ok(html.indexOf('href="brand.css"') < html.indexOf('href="site-chrome.css"'));
   assert.equal((html.match(/<article class="story-body">/g)||[]).length,10,
     'All ten guided cards inherit the shared story body');
   assert.ok(read('site-chrome.css').includes('padding-inline:var(--atlas-editorial-card-inset)'));
