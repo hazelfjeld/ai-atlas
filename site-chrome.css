@@ -1880,3 +1880,17 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
   }
 }
 /* atlas-scriptfree-mobile-menu-anchor:end */
+
+/* atlas-shared-reference-eyebrow:begin */
+/* Reference metadata is a workspace label, not article body copy. Reuse
+   Discover's label treatment and retain the original category and ID text. */
+.discover-heading .eyebrow,
+.term-shell > .hero > .eyebrow{
+  font-size:10px;line-height:1.5;font-weight:700;letter-spacing:.15em;
+  color:var(--accent);margin-bottom:11px;overflow-wrap:anywhere;
+}
+@media(max-width:650px){
+  .discover-heading .eyebrow,
+  .term-shell > .hero > .eyebrow{font-size:10px;letter-spacing:.12em}
+}
+/* atlas-shared-reference-eyebrow:end */

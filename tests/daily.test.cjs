@@ -1928,3 +1928,11 @@ test('script-free news preview always uses the most recent production-verified e
  }
  assert.equal(index.last_successful_publish_at,latest.production_verified_at,'Certified clock matches last deployment');
 });
+
+test('reference metadata labels reuse the Discover workspace label rule',()=>{
+ const css=fs.readFileSync('site-chrome.css','utf8');
+ const match=css.match(/\/\* atlas-shared-reference-eyebrow:begin \*\/([\s\S]*?)\/\* atlas-shared-reference-eyebrow:end \*\//);
+ assert.ok(match,'Shared reference label rule must be present');
+ assert.match(match[1],/\.discover-heading \.eyebrow,\s*\.term-shell > \.hero > \.eyebrow\s*\{[^}]*font-size:10px;line-height:1\.5;font-weight:700/);
+ assert.match(match[1],/@media\(max-width:650px\)\{\s*\.discover-heading \.eyebrow,\s*\.term-shell > \.hero > \.eyebrow\{font-size:10px;letter-spacing:\.12em\}/);
+});

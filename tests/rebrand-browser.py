@@ -1089,6 +1089,15 @@ with sync_playwright() as p:
         for theme in ('light','dark'):
             page.goto(base+'index.html#/overview')
             page.evaluate("(t) => {localStorage.setItem('atlas.theme',t);document.documentElement.dataset.theme=t}",theme)
+            label_metrics = """el => {
+                const s=getComputedStyle(el);
+                return [s.fontSize,s.lineHeight,s.fontWeight,s.letterSpacing,s.color,s.marginBottom];
+            }"""
+            discover_label = page.locator('.discover-heading .eyebrow').first
+            discover_label.wait_for(state='visible')
+            reference_label = discover_label.evaluate(label_metrics)
+            check(f'Discover {width}px {theme} uses readable workspace label',
+                  reference_label[:3] == ['10px','15px','700'])
             page.goto(base+'research.html')
             reference = page.locator('section.hero > p:not(.eyebrow)').first.evaluate(intro_metrics)
             check(f'Research {width}px {theme} editorial reading scale',
@@ -1141,6 +1150,12 @@ with sync_playwright() as p:
                       and actual['line']==reference['line']
                       and actual['measure']==reference['measure']
                       and page.evaluate('document.documentElement.dataset.theme')==theme
+                      and page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
+                label = page.locator('main.term-shell > header.hero .eyebrow').first
+                label.wait_for(state='visible')
+                check(f'{route} {width}px {theme} shares Discover reference metadata label',
+                      label.evaluate(label_metrics) == reference_label
+                      and bool(label.inner_text().strip())
                       and page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
                 if width==390 and theme=='dark':
                     lead.screenshot(path=str(out/f'reference-intro-{route.replace("/", "-")}.png'))
