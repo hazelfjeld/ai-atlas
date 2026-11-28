@@ -74,6 +74,8 @@ def shell(title, body, path, description, structured=None, *, native_concept_art
         # All 1,345 existing concept pages share the same script-free global
         # footer landmark as Discover, the directories and technology details.
         assert article.count('<footer class="site-chrome__footer">') == 1, path
+        assert article.count('<span class="site-chrome__footer-note">') == 1, path
+        assert article.count('<span class="site-chrome__footer-links">') == 1, path
         assert article.index('</main>') < article.index('<footer class="site-chrome__footer">'), path
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

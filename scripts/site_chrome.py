@@ -135,7 +135,7 @@ def render_mobile_secondary_nav(prefix, current=None, *, canonical_research=Fals
     )
 
 # Reference directory landings and About use the same outer site chrome.
-# Preserve the existing detail-page markup pending a separately verified migration.
+# Reference detail pages reuse the same footer groups and canonical resource labels.
 REFERENCE_LANDING_PATHS = frozenset(("about.html", "terms/index.html", "technology/index.html"))
 REFERENCE_LANDING_HERO_CSS = '@media(min-width:651px){.term-shell>.hero{margin-top:8px}}@media(max-width:650px){.term-shell>.hero{margin-top:18px}body>.directory-mobile-topbar{margin:0;padding-inline:20px}}'
 
@@ -161,8 +161,7 @@ def wrap_reference_shell(nav, content, path, main_id, *, expanded_concept=False)
             assert content.count('<footer>') == 1 and content.endswith('</footer>'), path
             article, footer_tail = content.rsplit('<footer>', 1)
             footer = '<footer class="site-chrome__footer">' + footer_tail
-            if path in REFERENCE_LANDING_PATHS:
-                footer = group_editorial_footer(footer)
+            footer = group_editorial_footer(footer)
             return nav + '<main class="term-shell">' + article + '</main>' + footer
         return nav + '<main class="term-shell">' + content + '</main>'
     return '<main class="term-shell"' + main_id + '>' + nav + content + '</main>'

@@ -2482,7 +2482,9 @@ with sync_playwright() as p:
             page.emulate_media(color_scheme=theme)
             for route in ('index.html', 'whats-new.html', 'catalog-review.html', 'about.html', 'research.html',
                           'demo.html', 'playbooks.html', 'technologies.html', 'terms/index.html',
-                          'technology/index.html', 'games.html', 'hardware-review.html'):
+                          'technology/index.html', 'games.html', 'hardware-review.html',
+                          'terms/MLD-0001-a-b-test.html', 'terms/MLD-0470-goodhart-s-law.html',
+                          'technology/TECH-0303-tohoku-aisin-16-nm-stt-mram-edge-ai-soc.html'):
                 page.goto(base + route)
                 page.evaluate('(value) => document.documentElement.dataset.theme = value', theme)
                 footer=page.locator('footer').last
@@ -2503,7 +2505,9 @@ with sync_playwright() as p:
                       frame['display']==expected and frame['border']=='solid'
                       and not frame['overflow'])
                 if route in ('index.html','demo.html','research.html','catalog-review.html','whats-new.html','playbooks.html','technologies.html',
-                             'about.html','terms/index.html','technology/index.html','hardware-review.html','games.html'):
+                             'about.html','terms/index.html','technology/index.html','hardware-review.html','games.html',
+                             'terms/MLD-0001-a-b-test.html', 'terms/MLD-0470-goodhart-s-law.html',
+                          'technology/TECH-0303-tohoku-aisin-16-nm-stt-mram-edge-ai-soc.html'):
                     check(f'{route} {width}px {theme} editorial footer groups note and links without loose text',
                           frame['noteGroups']==(0 if route=='hardware-review.html' else 1)
                           and frame['linkGroups']==1 and not frame['bareText'])
@@ -2511,7 +2515,9 @@ with sync_playwright() as p:
                         check(f'{route} {width}px {theme} footer resources separate from editorial note',
                               frame['linkDisplay']=='block' and
                               frame['linkGap']==('0px' if route=='hardware-review.html' else '8px'))
-                if route in ('whats-new.html','catalog-review.html'):
+                if route in ('whats-new.html','catalog-review.html',
+                             'terms/MLD-0001-a-b-test.html', 'terms/MLD-0470-goodhart-s-law.html',
+                          'technology/TECH-0303-tohoku-aisin-16-nm-stt-mram-edge-ai-soc.html'):
                     check(f'{route} {width}px {theme} global contentinfo outside main',
                           frame['globalLandmark'])
                 if ((width==1280 and theme=='light' and route in
