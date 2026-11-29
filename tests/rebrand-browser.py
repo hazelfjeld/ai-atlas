@@ -255,8 +255,9 @@ with sync_playwright() as p:
     check('technology directory exposes every checksummed crawlable profile',
           expected_profiles>=300
           and page.locator('.reference-grid a').count()==expected_profiles)
-    # Compare real native and Discover secondary row geometry without scripts.
-    for width in (768, 1280):
+    # Compare all real native and Discover secondary rows, including the
+    # count-bearing Safety and Research links, without scripts.
+    for width in (651, 768, 1280):
         page.set_viewport_size({'width':width,'height':900})
         for theme in ('light','dark'):
             page.emulate_media(color_scheme=theme)
@@ -271,11 +272,24 @@ with sync_playwright() as p:
                 if more.get_attribute('open') is None:
                     more.locator(':scope > summary').click()
                 row=more.locator(link)
-                samples.append(row.evaluate("""a=>{const s=getComputedStyle(a);
-                    return {height:a.getBoundingClientRect().height,padding:s.padding,
-                        font:s.fontSize,weight:s.fontWeight,line:s.lineHeight,radius:s.borderRadius};}"""))
+                check(f'{width}px {theme} {route} has exactly one Compare tools link', row.count()==1)
+                if route == 'index.html':
+                    counts=more.locator('.nav-count')
+                    check(f'{width}px {theme} secondary Discover counts remain visible',
+                          counts.count()==3 and all(counts.nth(i).is_visible() for i in range(3)))
+                samples.append(more.locator('a').evaluate_all("""rows=>rows.map(a=>{
+                    const s=getComputedStyle(a),label=a.querySelector('span:not(.nav-count)')||a;
+                    const range=document.createRange(); range.selectNodeContents(label);
+                    return {label:label.textContent.trim(),height:a.getBoundingClientRect().height,
+                        padding:s.padding,font:s.fontSize,weight:s.fontWeight,line:s.lineHeight,
+                        radius:s.borderRadius,justify:s.justifyContent,
+                        inset:Math.round(range.getClientRects()[0].left-a.getBoundingClientRect().left),
+                        overflow:a.scrollWidth>a.clientWidth};
+                })"""))
             check(f'{width}px {theme} secondary desktop row geometry matches across four page families',
-                  all(m==samples[0] for m in samples) and samples[0]['height']>=44)
+                  all(m==samples[0] for m in samples) and len(samples[0])==8
+                  and all(r['height']>=44 and not r['overflow'] and r['justify']=='flex-start'
+                          for r in samples[0]))
     page.emulate_media(color_scheme='light')
 
     # Research is a secondary Discover route: the parent remains a live link,

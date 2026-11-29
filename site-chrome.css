@@ -1081,8 +1081,9 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
 @media (min-width:651px){
   #navigation > details.nav-more .nav-more-links a.nav-link,
   nav.site-chrome > details.site-chrome__more .site-chrome__more-links a{
-    box-sizing:border-box;display:flex;align-items:center;min-height:44px;min-width:0;
-    gap:12px;padding:11px 12px;border-radius:8px;color:#c5cfc6;
+    box-sizing:border-box;display:flex;align-items:center;justify-content:flex-start;
+    min-height:44px;min-width:0;gap:12px;padding:11px 12px;
+    border-radius:8px;color:#c5cfc6;text-align:start;
     text-decoration:none;font-size:12px;font-weight:540;line-height:1.55;
     overflow-wrap:anywhere;
   }
@@ -1351,7 +1352,8 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
     line-height:1.55!important;
     gap:4px;
   }
-  #navigation > .site-chrome__links > a.nav-link > .nav-count{
+  #navigation > .site-chrome__links > a.nav-link > .nav-count,
+  #navigation > details.nav-more .nav-more-links a.nav-link > .nav-count{
     flex:none;padding:2px 3px;
   }
   .site-chrome .site-chrome__links a::before{flex-basis:17px;width:17px;height:17px}
@@ -1367,8 +1369,14 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
   .site-chrome .site-chrome__name{font-size:22px}
   #navigation > .site-chrome__links > a.nav-link,
   .site-chrome .site-chrome__links a{font-size:12px!important}
+  /* Count-bearing secondary destinations share the compact primary rail
+     spacing, including on native pages without counters. */
   #navigation > .site-chrome__links > a.nav-link,
-  .site-chrome .site-chrome__links a{padding-inline:8px!important}
+  .site-chrome .site-chrome__links a,
+  #navigation > details.nav-more .nav-more-links a.nav-link,
+  nav.site-chrome > details.site-chrome__more .site-chrome__more-links a{
+    padding-inline:8px!important;gap:4px;
+  }
 }
 /* atlas-unified-desktop-rail-frame:end */
 
