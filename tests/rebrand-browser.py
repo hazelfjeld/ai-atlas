@@ -255,6 +255,29 @@ with sync_playwright() as p:
     check('technology directory exposes every checksummed crawlable profile',
           expected_profiles>=300
           and page.locator('.reference-grid a').count()==expected_profiles)
+    # Compare real native and Discover secondary row geometry without scripts.
+    for width in (768, 1280):
+        page.set_viewport_size({'width':width,'height':900})
+        for theme in ('light','dark'):
+            page.emulate_media(color_scheme=theme)
+            samples=[]
+            for route, disclosure, link in (
+                ('index.html','#navigation > details.nav-more','a[data-view="compare"]'),
+                ('research.html','nav.site-chrome > details.site-chrome__more','a[href$="#/compare"]'),
+                ('whats-new.html','nav.site-chrome > details.site-chrome__more','a[href$="#/compare"]'),
+                ('terms/index.html','nav.site-chrome > details.site-chrome__more','a[href$="#/compare"]')):
+                page.goto(base+route)
+                more=page.locator(disclosure)
+                if more.get_attribute('open') is None:
+                    more.locator(':scope > summary').click()
+                row=more.locator(link)
+                samples.append(row.evaluate("""a=>{const s=getComputedStyle(a);
+                    return {height:a.getBoundingClientRect().height,padding:s.padding,
+                        font:s.fontSize,weight:s.fontWeight,line:s.lineHeight,radius:s.borderRadius};}"""))
+            check(f'{width}px {theme} secondary desktop row geometry matches across four page families',
+                  all(m==samples[0] for m in samples) and samples[0]['height']>=44)
+    page.emulate_media(color_scheme='light')
+
     # Research is a secondary Discover route: the parent remains a live link,
     # but only the Research destination should be announced as current.
     page.set_viewport_size({'width':768,'height':900})

@@ -1064,6 +1064,24 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
 @media print{.site-chrome__more{display:none!important}}
 /* atlas-secondary-navigation:end */
 
+/* atlas-shared-secondary-rows:begin */
+/* The secondary destinations are the same navigation component in both rails.
+   Keep row geometry and the selected surface consistent, without replacing
+   native links or removing Discover's icons and live counts. */
+@media (min-width:651px){
+  #navigation > details.nav-more .nav-more-links a.nav-link,
+  nav.site-chrome > details.site-chrome__more .site-chrome__more-links a{
+    box-sizing:border-box;display:flex;align-items:center;min-height:44px;min-width:0;
+    gap:12px;padding:11px 12px;border-radius:8px;color:#c5cfc6;
+    text-decoration:none;font-size:12px;font-weight:540;line-height:1.55;
+    overflow-wrap:anywhere;
+  }
+  #navigation > details.nav-more .nav-more-links a.nav-link:is(.active,[aria-current]),
+  nav.site-chrome > details.site-chrome__more .site-chrome__more-links a[aria-current]{background:#374b3c;color:#f5f7ef}
+  :is(#navigation > details.nav-more,nav.site-chrome > details.site-chrome__more) > :is(.nav-more-links,.site-chrome__more-links){display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:4px 0 0}
+}
+/* atlas-shared-secondary-rows:end */
+
 /* atlas-skip-focus-layer:begin */
 /* Standalone pages used checkpoint.css's z-index:9 for their native skip link,
    putting the focused link underneath Discover's shared fixed rail/topbar

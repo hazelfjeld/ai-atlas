@@ -2060,3 +2060,15 @@ test('secondary desktop destinations use the same hover versus current state as 
  assert.match(shared[2],/text-decoration:underline!important/);
  assert.ok(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8').includes(css),'offline embeds shared CSS');
 });
+
+
+test('desktop secondary links share row geometry and selected state across both rails', () => {
+ const css=fs.readFileSync('site-chrome.css','utf8');
+ const block=css.split('/* atlas-shared-secondary-rows:begin */')[1].split('/* atlas-shared-secondary-rows:end */')[0];
+ assert.match(block, /@media \(min-width:651px\)/);
+ const row=block.match(/#navigation > details\.nav-more \.nav-more-links a\.nav-link,\s*nav\.site-chrome > details\.site-chrome__more \.site-chrome__more-links a\{([^}]+)\}/);
+ assert.ok(row,'same row rule for both desktop families');
+ for(const declaration of ['min-height:44px','padding:11px 12px','font-size:12px','font-weight:540','line-height:1.55','border-radius:8px']) assert.ok(row[1].includes(declaration),declaration);
+ assert.match(block,/a\[aria-current\]\{background:#374b3c;color:#f5f7ef\}/);
+ assert.ok(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8').includes(css),'offline embeds shared CSS');
+});
