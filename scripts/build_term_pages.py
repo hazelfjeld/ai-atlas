@@ -97,6 +97,8 @@ def main():
         return '<ul>' + ''.join(f'<li><a href="{e(Path(term_path(by_id[i])).name)}">{e(by_id[i]["term"])}</a></li>' for i in ids) + '</ul>'
     for r in terms:
         guide = guides.get(r['id'])
+        # Match technology profiles' existing first-content inset and native parent link;
+        # directory landings retain their heading-first structure.
         body = render_reference_breadcrumb('Concept encyclopedia', r['term']) + f'<header class="hero"><p class="eyebrow">{e(r["topic"])} · {e(r["id"])}</p><h1>{e(r["term"])}</h1><p class="lead">{e(r["definition"])}</p></header>'
         label = f'Expanded guide · editorial review {guide["reviewed_on"]}' if guide else 'Original reference page · detailed expansion pending'
         body += f'<p class="notice">{e(label)}. Original definitions, examples, notes and citations are preserved below. New examples are illustrative, not benchmark results.</p>'

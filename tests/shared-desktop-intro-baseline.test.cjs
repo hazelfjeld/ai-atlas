@@ -37,9 +37,9 @@ test('generated concept and technology articles use the same Discover desktop fi
   assert.ok(block.includes('body:has(> nav.site-chrome.term-nav) > main.term-shell{padding-top:calc(var(--atlas-workspace-intro-inset) - 8px)}'),
     'hero-first reference articles share shared inset minus the 8px hero margin');
   assert.ok(block.includes('body:has(> nav.site-chrome.term-nav) > main.term-shell:has(> .breadcrumb-links){padding-top:var(--atlas-workspace-intro-inset)}'),
-    'breadcrumb-first technology profiles share a shared first-content inset');
+    'both breadcrumb-first reference detail families share the existing inset');
   for (const [file, breadcrumbs] of [
-    ['terms/MLD-1345-zero-shot-prompting.html', false],
+    ['terms/MLD-1345-zero-shot-prompting.html', true],
     ['technology/TECH-0303-tohoku-aisin-16-nm-stt-mram-edge-ai-soc.html', true],
     ['terms/index.html', false],
     ['technology/index.html', false],
@@ -51,7 +51,9 @@ test('generated concept and technology articles use the same Discover desktop fi
     assert.ok(html.indexOf('<nav class="site-chrome term-nav"') < html.indexOf('<main class="term-shell">'),
       file + ': rail precedes the article landmark');
     assert.equal(html.includes('class="breadcrumb-links"'), breadcrumbs,
-      file + ': its existing first-content structure is unchanged');
+      file + ': details use the shared breadcrumb; directory landings retain their heading-first structure');
+    assert.ok(html.includes('<main class="term-shell">' + (breadcrumbs ? '<p class="breadcrumb-links">' : '<header class="hero"')),
+      file + ': correct first-content element follows the native rail');
   }
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css),
     'the single-file fallback embeds exactly the updated shared stylesheet');
