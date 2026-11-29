@@ -277,19 +277,24 @@ with sync_playwright() as p:
                     counts=more.locator('.nav-count')
                     check(f'{width}px {theme} secondary Discover counts remain visible',
                           counts.count()==3 and all(counts.nth(i).is_visible() for i in range(3)))
-                samples.append(more.locator('a').evaluate_all("""rows=>rows.map(a=>{
+                samples.append(more.locator('a').evaluate_all("""rows=>rows.map((a,i)=>{
                     const s=getComputedStyle(a),label=a.querySelector('span:not(.nav-count)')||a;
                     const range=document.createRange(); range.selectNodeContents(label);
                     return {label:label.textContent.trim(),height:a.getBoundingClientRect().height,
                         padding:s.padding,font:s.fontSize,weight:s.fontWeight,line:s.lineHeight,
                         radius:s.borderRadius,justify:s.justifyContent,
                         inset:Math.round(range.getClientRects()[0].left-a.getBoundingClientRect().left),
-                        overflow:a.scrollWidth>a.clientWidth};
+                        overflow:a.scrollWidth>a.clientWidth,
+                        precedingGap:i?Math.round(a.getBoundingClientRect().top-rows[i-1].getBoundingClientRect().bottom):null,
+                        groupLine:i===5?getComputedStyle(a,'::after').borderTopWidth:null};
                 })"""))
             check(f'{width}px {theme} secondary desktop row geometry matches across four page families',
                   all(m==samples[0] for m in samples) and len(samples[0])==8
                   and all(r['height']>=44 and not r['overflow'] and r['justify']=='flex-start'
                           for r in samples[0]))
+            check(f'{width}px {theme} secondary workspace and resource grouping has one shared visible boundary',
+                  [r['precedingGap'] for r in samples[0]]==[None,4,4,4,4,24,4,4]
+                  and samples[0][5]['groupLine']=='1px')
     page.emulate_media(color_scheme='light')
 
     # Research is a secondary Discover route: the parent remains a live link,

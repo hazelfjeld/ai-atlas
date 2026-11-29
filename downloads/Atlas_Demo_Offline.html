@@ -1370,6 +1370,19 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
   #navigation > details.nav-more .nav-more-links a.nav-link:is(.active,[aria-current]),
   nav.site-chrome > details.site-chrome__more .site-chrome__more-links a[aria-current]{background:#374b3c;color:#f5f7ef}
   :is(#navigation > details.nav-more,nav.site-chrome > details.site-chrome__more) > :is(.nav-more-links,.site-chrome__more-links){display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:4px 0 0}
+  /* One visual group boundary for the five workspaces and three resources.
+     Keep Discover's legacy separators in the source; on the shared desktop
+     rail they are superseded by this route-keyed, decorative boundary. */
+  #navigation > details.nav-more .nav-more-links > .nav-separator{display:none}
+  :is(#navigation > details.nav-more .nav-more-links > a[data-static="demo"],
+      nav.site-chrome > details.site-chrome__more .site-chrome__more-links > a[href$="demo.html"]){
+    position:relative;margin-block-start:20px;
+  }
+  :is(#navigation > details.nav-more .nav-more-links > a[data-static="demo"],
+      nav.site-chrome > details.site-chrome__more .site-chrome__more-links > a[href$="demo.html"])::after{
+    content:"";position:absolute;inset-inline:8px;top:-12px;
+    border-top:1px solid #405043;pointer-events:none;
+  }
 }
 /* atlas-shared-secondary-rows:end */
 
