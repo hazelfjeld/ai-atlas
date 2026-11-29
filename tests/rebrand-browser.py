@@ -2577,7 +2577,7 @@ with sync_playwright() as p:
                 status=200,content_type='application/javascript',body='window.ATLAS_READY = new Promise(() => {});'))
             pending.goto(base+'about.html')
             pending.locator('details.site-mobile-chrome__nav > summary').click()
-            pending.locator('.site-mobile-chrome__menu a[href="index.html#/overview"]').click()
+            pending.locator('.site-mobile-chrome__menu a:not(.site-mobile-chrome__brand)[href="index.html#/overview"]').click()
             pending.locator('#catalog-loading').wait_for(state='visible')
             drawer=pending.locator('#discover-mobile-nav')
             drawer.locator(':scope > summary').click()
