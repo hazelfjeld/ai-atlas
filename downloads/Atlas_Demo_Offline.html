@@ -3829,6 +3829,8 @@ function closeRecord(){
 let disposeGames = null;
 let routeInitialized = false;
 function route(){
+  // Cancel pending input from the workspace being replaced.
+  clearTimeout(timer);
   // Replacing #page detaches its focused control. Also announce a changed
   // workspace section by moving focus to the existing main landmark.
   const focusWasInPage = page.contains(document.activeElement);
@@ -3862,7 +3864,7 @@ function route(){
   routeInitialized = true;
   if(focusMain){$('main').focus({preventScroll:true});$('main').scrollIntoView({block:'start'});}
 }
-function bindControls(){const local=$('local-query');if(local)local.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(()=>{state.q=local.value;state.page='';updateURL();renderCollection();},150);});document.querySelectorAll('[data-filter]').forEach(el=>el.addEventListener('change',()=>{state[el.dataset.filter]=el.value;state.page='';updateURL();renderCollection();}));const global=$('all-query');if(global)global.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();goto('search',{q:global.value.trim()});}});}
+function bindControls(){const local=$('local-query');if(local)local.addEventListener('input',()=>{clearTimeout(timer);const originRoute=location.hash.split('?')[0];timer=setTimeout(()=>{if(!local.isConnected||location.hash.split('?')[0]!==originRoute)return;state.q=local.value;state.page='';updateURL();renderCollection();},150);});document.querySelectorAll('[data-filter]').forEach(el=>el.addEventListener('change',()=>{state[el.dataset.filter]=el.value;state.page='';updateURL();renderCollection();}));const global=$('all-query');if(global)global.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();goto('search',{q:global.value.trim()});}});}
 function download(filename,text,type='application/json'){const blob=new Blob([text],{type}),u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000);}
 function exportJSON(name,value){download(name+'.json',JSON.stringify(value,null,2));}
 function refreshButtons(id){document.querySelectorAll(`[data-save="${id}"]`).forEach(b=>{const yes=notebook.saved.includes(id),r=byID.get(id);if(b.classList.contains('icon-button')){b.classList.toggle('saved',yes);b.setAttribute('aria-pressed',yes);b.setAttribute('aria-label',(yes?'Unsave ':'Save ')+r._title);b.title=yes?'Remove from notebook':'Save to notebook';}else b.textContent=yes?'Saved ✓':'Save to notebook';});document.querySelectorAll(`[data-compare="${id}"]`).forEach(b=>{if(b.closest('#compare-dock'))return;const yes=notebook.compare.includes(id);if(b.closest('#record-dialog'))b.textContent=yes?'Remove from comparison':'Compare +';else if(b.classList.contains('small')){b.textContent=yes?'Selected':'Compare +';b.classList.toggle('primary',yes);b.setAttribute('aria-pressed',yes);}});renderNav();}

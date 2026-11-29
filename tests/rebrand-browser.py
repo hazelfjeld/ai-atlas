@@ -722,6 +722,28 @@ with sync_playwright() as p:
     check('technology link opens the native searchable tab',page.url.endswith('#/technologies'))
     check('changing main sections keeps focus in the active landmark',
           page.evaluate("document.activeElement.id === 'main'"))
+    # A delayed dictionary input must never become a technology filter.
+    # Dispatch input and change the hash in the same task so the 150ms
+    # debounce is pending as the actual workspace navigation begins.
+    page.goto(base+'#/dictionary')
+    page.wait_for_function("""() =>
+        document.querySelector('#navigation a[data-view="dictionary"]').getAttribute('aria-current') === 'page'
+        && document.querySelector('#local-query')""")
+    page.evaluate("""() => {
+        const input = document.querySelector('#local-query');
+        input.value = 'atlas-obsolete-query-no-results-1129';
+        input.dispatchEvent(new Event('input', {bubbles:true}));
+        location.hash = '#/technologies';
+    }""")
+    page.wait_for_function("""() =>
+        document.querySelector('#navigation a[data-view="technologies"]').getAttribute('aria-current') === 'page'
+        && document.querySelector('#local-query')""")
+    # Allow the superseded debounce deadline to pass before asserting state.
+    page.wait_for_timeout(250)
+    check('pending dictionary search cannot filter a different workspace',
+          page.url.endswith('#/technologies')
+          and page.locator('#local-query').input_value() == ''
+          and page.locator('.tech-grid .card button[data-compare]').count() >= 2)
     # Opening a hash-linked record replaces the card that originally held
     # keyboard focus. Closing that modal must not strand users on BODY.
     page.goto(base+'#/papers')
