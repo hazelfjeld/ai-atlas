@@ -435,7 +435,7 @@
       "published_at": "2026-11-29T15:30:14Z"
     }
   ],
-  "last_successful_publish_at": "2026-11-28T15:45:05Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-11-29 v1 pending production verification; partial coverage. One news record and six catalog proposals remain deferred."
+  "last_successful_publish_at": "2026-11-29T15:54:14Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-11-29 v1 production verified; partial, non-exhaustive coverage. One news record and six catalog proposals remain deferred."
 }
