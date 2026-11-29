@@ -2521,11 +2521,26 @@ with sync_playwright() as p:
     # One real, shared enhanced More disclosure across Discover, native news,
     # Research, Games and references. Its background is the dark sidebar in
     # BOTH themes: matching light-theme body ink here was nearly invisible.
+    # Capture the first failing state, including the script's network outcome;
+    # never wait or retry merely to make a broken drawer appear healthy.
+    more_events = []
+    def more_request_failed(request):
+        if request.url.split('?')[0].endswith('/site-theme.js'):
+            more_events.append({'event':'requestfailed','url':request.url,'failure':request.failure})
+    def more_response(response):
+        if response.url.split('?')[0].endswith('/site-theme.js'):
+            more_events.append({'event':'response','url':response.url,'status':response.status})
+    def more_page_error(error):
+        more_events.append({'event':'pageerror','message':str(error)})
+    page.on('requestfailed', more_request_failed)
+    page.on('response', more_response)
+    page.on('pageerror', more_page_error)
     for width in (320, 390):
         page.set_viewport_size({'width':width,'height':844})
         for theme in ('light', 'dark'):
             for route in ('index.html', 'whats-new.html', 'research.html',
                           'terms/index.html', 'games.html'):
+                more_events.clear()
                 page.goto(base + route)
                 page.evaluate('(value) => localStorage.setItem("atlas.theme", value)', theme)
                 page.reload()
@@ -2538,8 +2553,41 @@ with sync_playwright() as p:
                 check(label + ' one native drawer toggle', toggle.count() == 1)
                 toggle.click()
                 more = page.locator('details.site-mobile-chrome__more')
-                check(label + ' one shared enhanced More disclosure',
-                      more.count() == 1 and page.locator('html.atlas-enhanced').count() == 1)
+                # Take both counts atomically so the failure reports which
+                # invariant actually broke, without a second settled sample.
+                more_state = page.evaluate("""() => {
+                    const root = document.documentElement;
+                    const themeScripts = Array.from(document.scripts).filter(s =>
+                        /(?:^|\\/)site-theme\\.js(?:[?#]|$)/.test(s.src));
+                    return {
+                        disclosureCount: document.querySelectorAll('details.site-mobile-chrome__more').length,
+                        enhancedCount: document.querySelectorAll('html.atlas-enhanced').length,
+                        drawerCount: document.querySelectorAll('details.site-mobile-chrome__nav').length,
+                        openDrawerCount: document.querySelectorAll('details.site-mobile-chrome__nav[open]').length,
+                        readyState: document.readyState, rootClasses: root.className,
+                        theme: root.dataset.theme || null,
+                        scripts: themeScripts.map(s => ({src:s.src, defer:s.defer, async:s.async})),
+                        resources: performance.getEntriesByType('resource').filter(e =>
+                            themeScripts.some(s => s.src === e.name)).map(e => ({
+                                name:e.name, duration:e.duration, transferSize:e.transferSize,
+                                responseStatus:e.responseStatus ?? null, decodedBodySize:e.decodedBodySize
+                            }))
+                    };
+                }""")
+                if more_state['disclosureCount'] != 1 or more_state['enhancedCount'] != 1:
+                    failure = {'route':route,'url':page.url,'width':width,'theme':theme,
+                               'state':more_state,'events':list(more_events)}
+                    stem = f'mobile-more-failure-{route.replace("/", "-")}-{width}-{theme}'
+                    print('MOBILE MORE FAILURE',json.dumps(failure),flush=True)
+                    (out / (stem + '.json')).write_text(json.dumps(failure,indent=2))
+                    try:
+                        page.screenshot(path=str(out / (stem + '.png')))
+                    except Exception as diagnostic_error:
+                        print('MOBILE MORE SCREENSHOT ERROR',repr(diagnostic_error),flush=True)
+                check(label + ' exactly one shared More disclosure',
+                      more_state['disclosureCount'] == 1)
+                check(label + ' shared navigation enhancement initialized',
+                      more_state['enhancedCount'] == 1)
                 # Synchronize on actual visibility after opening the drawer, not
                 # a fixed delay or a retry that could hide a duplicate element.
                 more.wait_for(state='visible', timeout=5000)
@@ -2574,6 +2622,10 @@ with sync_playwright() as p:
                       result['contrast'] >= 4.5)
                 if width == 390 and route == 'research.html':
                     page.screenshot(path=str(out / f'enhanced-more-research-{theme}.png'))
+
+    page.remove_listener('requestfailed', more_request_failed)
+    page.remove_listener('response', more_response)
+    page.remove_listener('pageerror', more_page_error)
 
     # One footer frame across Discover, dated news, reference directories and
     # Games. Verify the actual computed layout with scripts unavailable: static
