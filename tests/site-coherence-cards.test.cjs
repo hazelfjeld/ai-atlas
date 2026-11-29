@@ -719,8 +719,14 @@ test('native desktop rails expose Discover secondary destinations from one share
     'Discover uses the native Research page on first paint; other ordered shared destinations stay identical');
   assert.equal(existing.filter(([href,label]) => label === 'Research library' && href === 'research.html').length,1,
     'Discover keeps one canonical Research entry rather than a second copy');
-  assert.match(generator,/href = secondary_destination_href\("", key, route, True\)\.removeprefix\("index\.html"\)/,
-    'The Discover and native pages share the canonical destination resolver; legacy deep links remain valid');
+  const sharedRenderer = generator.split('def render_secondary_disclosure(')[1]?.split('\ndef render_native_secondary_disclosure(')[0];
+  assert.ok(sharedRenderer, 'The complete secondary disclosure has one renderer');
+  assert.match(sharedRenderer,/href = secondary_destination_href\(prefix, key, route, canonical_research\)/);
+  assert.match(sharedRenderer,/href = href\.removeprefix\('index\.html'\)/);
+  assert.match(generator,/render_secondary_disclosure\('', canonical_research=True, discover_counts=counts\)/,
+    'Discover enters the same canonical renderer and retains legacy deep links');
+  assert.match(generator,/return render_secondary_disclosure\(prefix, current, canonical_research=canonical_research, mobile=mobile\)/,
+    'Native desktop and mobile also enter that renderer');
   assert.ok(script.includes("desktopRail?.querySelector?.('.site-chrome__links')"));
   assert.ok(script.includes("!desktopRail.querySelector('.site-chrome__more')"),
     'Do not duplicate disclosure on repeated enhancement');
@@ -891,7 +897,10 @@ test('standalone mobile drawers expose eight shared secondary routes without Jav
   const builder = fs.readFileSync(path.join(__dirname, '..', 'scripts/site_chrome.py'), 'utf8');
   assert.match(builder, /def render_mobile_secondary_nav\(prefix, current=None, \*, canonical_research=False\):/);
   assert.match(builder, /mobile_brand=True, native_secondary=True, mobile_secondary=True/);
-  assert.match(builder, /for key, _, route, label in SECONDARY_DESTINATIONS/);
+  const sharedRenderer = builder.split('def render_secondary_disclosure(')[1]?.split('\ndef render_native_secondary_disclosure(')[0];
+  assert.ok(sharedRenderer, 'Shared disclosure renderer must exist');
+  assert.match(sharedRenderer, /for key, kind, route, label in SECONDARY_DESTINATIONS/);
+  assert.match(builder, /return render_native_secondary_disclosure\(prefix, current, canonical_research=canonical_research, mobile=True\)/);
   const source = fs.readFileSync(path.join(__dirname, '..', 'site-theme.js'), 'utf8');
   const data = source.split('const sharedSecondarySections = [')[1]?.split('];')[0];
   const expected = [...data.matchAll(/\["([^"]+)", "([^"]+)"\]/g)]
