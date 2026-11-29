@@ -1936,3 +1936,23 @@ test('reference metadata labels reuse the Discover workspace label rule',()=>{
  assert.match(match[1],/\.discover-heading \.eyebrow,\s*\.term-shell > \.hero > \.eyebrow\s*\{[^}]*font-size:10px;line-height:1\.5;font-weight:700/);
  assert.match(match[1],/@media\(max-width:650px\)\{\s*\.discover-heading \.eyebrow,\s*\.term-shell > \.hero > \.eyebrow\{font-size:10px;letter-spacing:\.12em\}/);
 });
+
+
+test('daily archive evidence pages use the shared introduction treatment before scripts',()=>{
+ const css=fs.readFileSync('site-chrome.css','utf8');
+ const block=css.split('/* atlas-shared-introduction-copy:begin */')[1]?.split('/* atlas-shared-introduction-copy:end */')[0];
+ assert.ok(block);
+ const [desktop,mobile]=block.split('@media(max-width:650px)');
+ for(const selector of ['.review-shell > header > p.lead','.shell:has(> .site-chrome.nav) > main > header > .lead']){
+   assert.ok(desktop.includes(selector),selector+' desktop');
+   assert.ok(mobile.includes(selector),selector+' mobile');
+ }
+ assert.match(desktop,/max-width:70ch;\s*font-size:17px;\s*line-height:1\.65;\s*color:var\(--muted/);
+ assert.match(mobile,/\{font-size:16px\}/);
+ for(const route of ['hardware-review.html','catalog-review.html']){
+   const html=fs.readFileSync(route,'utf8');
+   assert.match(html,/<p class="lead">/);
+   assert.match(html,/<link rel="stylesheet" href="site-chrome.css">/);
+   assert.doesNotMatch(html,/\.lead\s*\{[^}]*font-size:[^}]*!important/);
+ }
+});

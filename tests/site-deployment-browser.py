@@ -4039,6 +4039,8 @@ with sync_playwright() as p:
         ('playbooks.html', '.playbook-shell > main > section.playbook-hero > p'),
         ('technologies.html', '.tech-shell > main > section.tech-hero > p'),
         ('whats-new.html', '.shell > main > header .lead'),
+        ('catalog-review.html', '.shell > main > header > p.lead'),
+        ('hardware-review.html', '.review-shell > header > p.lead'),
     )
     for scheme in ('light','dark'):
         lead_context = browser.new_context(java_script_enabled=False, color_scheme=scheme)

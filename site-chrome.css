@@ -1089,6 +1089,7 @@ body:has(.site-chrome) > a.skip:focus{
     .shell:has(> .site-chrome.research-site-chrome) > main > .hero > p,
     .shell:has(> .site-chrome.top) > main > header .lead,
     .shell:has(> .site-chrome.nav) > main > header > .lead,
+    .review-shell > header > p.lead,
     body:has(> .site-chrome.demo-site-chrome) > main > header > .lead,
     body:has(> .games-header):not(.is-playing) > main > .hero > div > .lead,
     .atlas-games > .hero > div > .lead){
@@ -1104,6 +1105,7 @@ body:has(.site-chrome) > a.skip:focus{
     .shell:has(> .site-chrome.research-site-chrome) > main > .hero > p,
     .shell:has(> .site-chrome.top) > main > header .lead,
     .shell:has(> .site-chrome.nav) > main > header > .lead,
+    .review-shell > header > p.lead,
     body:has(> .site-chrome.demo-site-chrome) > main > header > .lead,
     body:has(> .games-header):not(.is-playing) > main > .hero > div > .lead,
     .atlas-games > .hero > div > .lead){font-size:16px}
