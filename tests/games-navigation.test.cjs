@@ -314,7 +314,8 @@ test('shared native mobile drawer traps keyboard focus without replacing no-JS n
   const summary = makeStop(), firstLink = makeStop(), lastLink = makeStop();
   const menu = {
     querySelector: () => summary,
-    querySelectorAll: () => [firstLink, lastLink],
+    // Native querySelectorAll includes the outer summary in document order.
+    querySelectorAll: () => [summary, firstLink, lastLink],
     contains: el => [summary, firstLink, lastLink].includes(el)
   };
   let open = true;

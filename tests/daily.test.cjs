@@ -2028,10 +2028,11 @@ test('shared archive and Discover mobile drawer never wraps focus to closed More
  const document={addEventListener(name,fn){assert.equal(name,'keydown');handler=fn;}};
  vm.runInNewContext(script.slice(start,end)+'});',{document,window:{innerWidth:390}});
  let focused;
- const drawer={contains(){return true;},querySelectorAll(){return [toggle,primary,summary,hidden];}};
+ const drawer={contains(){return true;},querySelectorAll(){return [toggle,primary,summary,hidden,cssHidden];}};
  const more={open:false,parentElement:drawer,matches(selector){return selector==='details:not([open])'&&!this.open;},querySelector(){return summary;}};
  const node=(name,parentElement)=>({parentElement,getClientRects:()=>[{}],focus(){focused=name;}});
  const toggle=node('toggle',drawer),primary=node('primary',drawer),summary=node('summary',more),hidden=node('hidden-link',more);
+ const cssHidden=node('css-hidden',drawer);cssHidden.getClientRects=()=>[];
  document.querySelector=()=>drawer;
  // Before enhancement the theme action is not yet appended. Chromium reports
  // client rects even for the link inside the closed native disclosure.
