@@ -63,6 +63,38 @@ class SecondaryNavigationTests(unittest.TestCase):
                 self.assertIn('href="' + prefix + 'index.html#/search"', html)
                 self.assertEqual(html.count('aria-label="AI Updates primary navigation"'), 1)
 
+    def test_native_disclosure_surfaces_share_routes_and_current_state(self):
+        """Responsive surfaces must differ only in their existing CSS namespace."""
+        from html.parser import HTMLParser
+        from site_chrome import render_secondary_nav
+
+        class Links(HTMLParser):
+            def __init__(self):
+                super().__init__()
+                self.links = []
+
+            def handle_starttag(self, tag, attrs):
+                if tag == "a":
+                    self.links.append(dict(attrs))
+
+        for prefix in ("", "../"):
+            for current in [None] + [key for key, _, _, _ in SECONDARY_DESTINATIONS]:
+                for canonical in (False, True):
+                    with self.subTest(prefix=prefix, current=current, canonical=canonical):
+                        desktop = render_secondary_nav(prefix, current, canonical_research=canonical)
+                        mobile = render_mobile_secondary_nav(prefix, current, canonical_research=canonical)
+                        self.assertEqual(desktop.replace("site-chrome__more", "site-mobile-chrome__more"), mobile)
+                        self.assertTrue(desktop.startswith('<details class="site-chrome__more"' +
+                                                           (' open' if current else '') + '>'))
+                        parsed = Links()
+                        parsed.feed(desktop)
+                        self.assertEqual(len(parsed.links), 8)
+                        for attrs, (key, _, route, _) in zip(parsed.links, SECONDARY_DESTINATIONS, strict=True):
+                            self.assertEqual(attrs["href"], prefix + (
+                                "research.html" if canonical and key == "papers" else route))
+                            self.assertEqual("download" in attrs, key == "offline")
+                            self.assertEqual(attrs.get("aria-current"), "location" if key == current else None)
+
     def test_unexpected_key_and_bad_markers_fail_closed(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         nav = html[html.index('<details class="nav-more"'):].split("</details>", 1)[0]

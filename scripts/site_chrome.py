@@ -110,18 +110,15 @@ def sync_discover_secondary(secondary):
                 alias + attrs + '>' + inner + '</a>')
     return pattern.sub(replace, secondary)
 
-def render_secondary_nav(prefix, current=None, *, canonical_research=False):
-    """Script-free desktop disclosure using Discover's canonical secondary routes.
-
-    On a page that is itself a secondary destination, expose its current
-    location on first paint without JavaScript or a duplicate navigation list.
-    """
+def render_native_secondary_disclosure(prefix, current=None, *, canonical_research=False, mobile=False):
+    """Render the same native disclosure for both responsive navigation surfaces."""
     assert prefix in ("", "../")
     assert current is None or current in {key for key, _, _, _ in SECONDARY_DESTINATIONS}
+    namespace = "site-mobile-chrome" if mobile else "site-chrome"
     return (
-        '<details class="site-chrome__more"' + (' open' if current else '') +
+        '<details class="' + namespace + '__more"' + (' open' if current else '') +
         '><summary>More sections</summary>'
-        '<div class="site-chrome__more-links">'
+        '<div class="' + namespace + '__more-links">'
         + "".join(
             '<a href="' + secondary_destination_href(prefix, key, route, canonical_research) + '"' +
             (' aria-current="location"' if key == current else '') +
@@ -131,24 +128,14 @@ def render_secondary_nav(prefix, current=None, *, canonical_research=False):
         ) +
         '</div></details>'
     )
+
+def render_secondary_nav(prefix, current=None, *, canonical_research=False):
+    """Script-free desktop disclosure using the shared native renderer."""
+    return render_native_secondary_disclosure(prefix, current, canonical_research=canonical_research)
 
 def render_mobile_secondary_nav(prefix, current=None, *, canonical_research=False):
-    """The same eight script-free links in the native mobile drawer."""
-    assert prefix in ("", "../")
-    assert current is None or current in {key for key, _, _, _ in SECONDARY_DESTINATIONS}
-    return (
-        '<details class="site-mobile-chrome__more"' + (' open' if current else '') +
-        '><summary>More sections</summary>'
-        '<div class="site-mobile-chrome__more-links">'
-        + "".join(
-            '<a href="' + secondary_destination_href(prefix, key, route, canonical_research) + '"' +
-            (' aria-current="location"' if key == current else '') +
-            (' download' if route == "downloads/Atlas_Demo_Offline.html" else '') +
-            '>' + escape(label) + '</a>'
-            for key, _, route, label in SECONDARY_DESTINATIONS
-        ) +
-        '</div></details>'
-    )
+    """The same native disclosure in the mobile drawer, including Discover."""
+    return render_native_secondary_disclosure(prefix, current, canonical_research=canonical_research, mobile=True)
 
 # Reference directory landings and About use the same outer site chrome.
 # Reference detail pages reuse the same footer groups and canonical resource labels.
