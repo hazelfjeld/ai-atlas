@@ -31,6 +31,19 @@ SECONDARY_DESTINATIONS = (
     ("offline", "static", "downloads/Atlas_Demo_Offline.html", "Offline demo download ↓"),
 )
 
+# Canonical secondary SVGs are shared by Discover markup and native CSS masks.
+# Keep the offline download text-only, exactly as in Discover.
+SECONDARY_ICONS = {
+    "safety": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3 3 7v5c0 5 9 9 9 9s9-4 9-9V7l-9-4z M8 12l3 3 5-6\"/></svg>",
+    "papers": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3h9l4 4v14H6z M14 3v5h5 M9 12h7 M9 16h7\"/></svg>",
+    "compare": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 5h6v14H4z M14 5h6v14h-6z M10 12h4\"/></svg>",
+    "saved": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3h12v18l-6-4-6 4V3z\"/></svg>",
+    "sources": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M3 12h18 M12 3c5 5 5 13 0 18-5-5-5-13 0-18z\"/></svg>",
+    "demo": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h16v16H4z M8 8h8 M8 12h5 M8 16h7\"/></svg>",
+    "encyclopedia": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 4h7l2 2 2-2h7v16h-7l-2 2-2-2H3z M12 6v16\"/></svg>",
+    "offline": "",
+}
+
 def secondary_destination_href(prefix, key, route, canonical_research=False):
     """Share a native Research route across script-free page-family navigation.
 
@@ -66,7 +79,7 @@ def sync_secondary_navigation_script(script):
     return replaced
 
 def sync_discover_secondary(secondary):
-    """Use the same canonical links and labels but preserve icon SVGs and counts."""
+    """Use the same canonical links, labels and SVGs; preserve live counts."""
     import re
     pattern = re.compile(r'<a class="nav-link" data-(view|static)="([^"]+)" href="([^"]+)"([^>]*)>(.*?)</a>', re.S)
     matches = list(pattern.finditer(secondary))
@@ -82,6 +95,9 @@ def sync_discover_secondary(secondary):
                                  lambda _: "<span>" + label + "</span>",
                                  match.group(5), count=1)
         assert changed == 1, "Missing Discover secondary label"
+        # Reuse the exact source geometry on both rails, keeping counts untouched.
+        inner = re.sub(r"<svg\b[^>]*>.*?</svg>", "", inner, count=1, flags=re.S)
+        inner = SECONDARY_ICONS[key] + inner
         attrs = re.sub(r' data-view-aliases="[^"]+"', '', match.group(4))
         alias = (' data-view-aliases="' + ROUTE_ALIASES[key] + '"'
                  if key in ROUTE_ALIASES else '')
@@ -408,6 +424,22 @@ def render_desktop_rail_icons_css():
     for (route, _), (_, _, icon) in zip(DESTINATIONS, DISCOVER_LINKS, strict=True):
         uri = 'data:image/svg+xml,' + quote(icon.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ', 1).replace('currentColor', 'black'), safe='')
         parts.append('.site-chrome .site-chrome__links a[href$="' + route + '"]{--atlas-rail-icon:url("' + uri + '")}')
+    parts.extend((
+        "/* Secondary masks share the canonical Discover SVG geometry. */",
+        ".site-chrome .site-chrome__more-links a:not([download])::before{content:\"\";display:block;flex:0 0 17px;width:17px;height:17px;background:currentColor;opacity:.8;-webkit-mask:var(--atlas-rail-icon) center/contain no-repeat;mask:var(--atlas-rail-icon) center/contain no-repeat}",
+        ".site-chrome .site-chrome__more-links a[aria-current]:not([download])::before{background:#d9a16f;opacity:1}",
+    ))
+    selector = '.site-chrome .site-chrome__more-links a'
+    for key, _, route, _ in SECONDARY_DESTINATIONS:
+        icon = SECONDARY_ICONS[key]
+        if not icon:
+            continue
+        uri = 'data:image/svg+xml,' + quote(icon.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ', 1).replace('currentColor', 'black'), safe='')
+        href = secondary_destination_href("", key, route, True)
+        sel = selector + '[href$="' + href + '"]'
+        if key == "papers":
+            sel += ',' + selector + '[href$="' + route + '"]'
+        parts.append(sel + '{--atlas-rail-icon:url("' + uri + '")}')
     parts.extend(('}', RAIL_ICON_END))
     return '\n'.join(parts)
 
