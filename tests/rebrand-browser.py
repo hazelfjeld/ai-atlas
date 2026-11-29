@@ -2506,12 +2506,28 @@ with sync_playwright() as p:
                 page.goto(base + route)
                 page.evaluate('(value) => localStorage.setItem("atlas.theme", value)', theme)
                 page.reload()
-                page.locator('.site-mobile-chrome__nav > summary').first.click()
-                more = page.locator('details.site-mobile-chrome__more').first
-                check(f'{route} {width}px {theme} has one shared enhanced More disclosure',
-                      more.count() == 1 and more.is_visible() and
-                      page.locator('html.atlas-enhanced').count() == 1)
-                result = more.locator('summary').evaluate("""el => {
+                # Count the unsliced locators: .first.count() cannot detect duplicates.
+                # A duplicate drawer or an orphaned More is a real navigation failure.
+                label = f'{route} {width}px {theme}'
+                drawer = page.locator('details.site-mobile-chrome__nav')
+                check(label + ' one shared mobile navigation drawer', drawer.count() == 1)
+                toggle = drawer.locator(':scope > summary')
+                check(label + ' one native drawer toggle', toggle.count() == 1)
+                toggle.click()
+                more = page.locator('details.site-mobile-chrome__more')
+                check(label + ' one shared enhanced More disclosure',
+                      more.count() == 1 and page.locator('html.atlas-enhanced').count() == 1)
+                # Synchronize on actual visibility after opening the drawer, not
+                # a fixed delay or a retry that could hide a duplicate element.
+                more.wait_for(state='visible', timeout=5000)
+                check(label + ' More is inside the opened drawer',
+                      drawer.evaluate('el => el.open') and
+                      drawer.locator('details.site-mobile-chrome__more').count() == 1 and
+                      more.is_visible())
+                summary = more.locator(':scope > summary')
+                check(label + ' one visible native More toggle',
+                      summary.count() == 1 and summary.is_visible())
+                result = summary.evaluate("""el => {
                     const menu = el.closest('.site-mobile-chrome__menu');
                     const color = getComputedStyle(el).color;
                     const background = getComputedStyle(el).backgroundColor;
