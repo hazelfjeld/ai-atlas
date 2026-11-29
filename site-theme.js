@@ -390,8 +390,17 @@ document.addEventListener('keydown', (event) => {
   if (event.key === 'Tab' && !event.defaultPrevented && window.innerWidth <= 650) {
     const menu = document.querySelector('details.site-mobile-chrome__nav[open]');
     if (menu) {
-      const stops = [menu.querySelector('summary'), ...menu.querySelectorAll('a[href],button:not([disabled]),summary')]
-        .filter(el => el && el.getClientRects().length);
+      // Closed native details can still report client rectangles in Chromium.
+      // Exclude their hidden descendants, but keep their own summary reachable.
+      // This also avoids counting the outer summary twice before hydration.
+      const stops = [...menu.querySelectorAll('a[href],button:not([disabled]),summary')]
+        .filter(el => {
+          if (!el.getClientRects().length) return false;
+          for (let ancestor = el.parentElement; ancestor && ancestor !== menu; ancestor = ancestor.parentElement) {
+            if (ancestor.matches('details:not([open])') && el !== ancestor.querySelector(':scope > summary')) return false;
+          }
+          return true;
+        });
       if (stops.length) {
         const first = stops[0], last = stops[stops.length - 1];
         const current = document.activeElement;

@@ -2018,3 +2018,32 @@ test('archive and Discover use one real search-field appearance and focus contra
  assert.match(archive,/<a[^>]*site-mobile-chrome__search[^>]*href="index\.html#\/search"/);
  assert.ok(offline.includes(css),'offline search uses the exact same shared rules');
 });
+
+test('shared archive and Discover mobile drawer never wraps focus to closed More links',()=>{
+ const script=fs.readFileSync('site-theme.js','utf8');
+ const start=script.indexOf("document.addEventListener('keydown', (event) => {");
+ const end=script.indexOf("  if (event.key === 'Escape')",start);
+ assert.ok(start>=0&&end>start);
+ let handler;
+ const document={addEventListener(name,fn){assert.equal(name,'keydown');handler=fn;}};
+ vm.runInNewContext(script.slice(start,end)+'});',{document,window:{innerWidth:390}});
+ let focused;
+ const drawer={contains(){return true;},querySelectorAll(){return [toggle,primary,summary,hidden];}};
+ const more={open:false,parentElement:drawer,matches(selector){return selector==='details:not([open])'&&!this.open;},querySelector(){return summary;}};
+ const node=(name,parentElement)=>({parentElement,getClientRects:()=>[{}],focus(){focused=name;}});
+ const toggle=node('toggle',drawer),primary=node('primary',drawer),summary=node('summary',more),hidden=node('hidden-link',more);
+ document.querySelector=()=>drawer;
+ // Before enhancement the theme action is not yet appended. Chromium reports
+ // client rects even for the link inside the closed native disclosure.
+ for(const opened of [false,true]){
+   more.open=opened;
+   const last=opened?hidden:summary;
+   document.activeElement=toggle;focused=null;
+   let prevented=false;
+   handler({key:'Tab',shiftKey:true,preventDefault(){prevented=true;}});
+   assert.equal(prevented,true);assert.equal(focused,opened?'hidden-link':'summary');
+   document.activeElement=last;focused=null;prevented=false;
+   handler({key:'Tab',shiftKey:false,preventDefault(){prevented=true;}});
+   assert.equal(prevented,true);assert.equal(focused,'toggle');
+ }
+});
