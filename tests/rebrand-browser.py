@@ -925,13 +925,38 @@ with sync_playwright() as p:
     # Slash now focuses the shared real field on the current page, so visitors
     # can type immediately without an extra cross-page navigation. A real
     # submission must still reach the existing Discover catalog results.
+    # Compare actual focused inputs (including placeholder contrast), not just
+    # their outer search-box dimensions. The archive retains its own search
+    # filters; this is only the real site-wide search in the shared chrome.
+    search_field_metrics = """el => {
+        const s=getComputedStyle(el), p=getComputedStyle(el,'::placeholder');
+        const f=getComputedStyle(el.closest('form'));
+        const luminance=color=>color.match(/[0-9.]+/g).slice(0,3)
+            .map(Number).map(x=>x/255).map(x=>x<=0.04045?x/12.92:((x+0.055)/1.055)**2.4)
+            .reduce((sum,x,i)=>sum+x*[0.2126,0.7152,0.0722][i],0);
+        const a=luminance(p.color), b=luminance(f.backgroundColor);
+        return {appearance:[s.fontSize,s.fontWeight,s.lineHeight,s.padding,
+                            f.outlineColor,f.outlineWidth,f.outlineOffset],
+                contrast:(Math.max(a,b)+0.05)/(Math.min(a,b)+0.05),
+                opacity:p.opacity};
+    }"""
     for width, height in ((320,700),(390,844),(768,900),(1280,900)):
         page.set_viewport_size({'width':width,'height':height})
         for theme in ('light','dark'):
-            for route in ('about.html','technology/TECH-0216-pytorch.html'):
+            page.goto(base+'index.html#/overview')
+            page.evaluate("t => {localStorage.setItem('atlas.theme',t);document.documentElement.dataset.theme=t}",theme)
+            page.locator('#global-query').focus()
+            reference=page.locator('#global-query').evaluate(search_field_metrics)
+            check(f'Discover {width}px {theme} search placeholder meets normal-text contrast',
+                  reference['contrast']>=4.5 and reference['opacity']=='1')
+            for route in ('about.html','technology/TECH-0216-pytorch.html','whats-new.html'):
                 page.goto(base+route)
                 page.evaluate("t => {localStorage.setItem('atlas.theme',t);document.documentElement.dataset.theme=t}",theme)
                 page.keyboard.press('/')
+                observed=page.locator('.site-mobile-chrome__search-input').evaluate(search_field_metrics)
+                check(f'{route} {width}px {theme} shares live search appearance and contrast',
+                      observed['appearance']==reference['appearance']
+                      and observed['contrast']>=4.5 and observed['opacity']=='1')
                 check(f'{route} {width}px {theme} slash focuses live search without leaving',
                       page.locator('.site-mobile-chrome__search-input').is_visible()
                       and page.evaluate("document.activeElement?.classList.contains('site-mobile-chrome__search-input') === true")

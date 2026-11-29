@@ -2003,3 +2003,18 @@ test('shared drawer releases pending Discover routes after leaving native pages'
  assert.ok(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8').includes(helper),
    'Offline fallback includes shared pending-route behavior');
 });
+
+
+test('archive and Discover use one real search-field appearance and focus contract', () => {
+ const css=fs.readFileSync('site-chrome.css','utf8');
+ const discover=fs.readFileSync('index.html','utf8');
+ const archive=fs.readFileSync('whats-new.html','utf8');
+ const offline=fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8');
+ assert.match(css,/\.topbar \.global-search > input,\s*\.site-mobile-chrome__search-form \.site-mobile-chrome__search-input\{[^}]*padding:0;[^}]*font-size:16px;font-weight:400;line-height:1\.4;/s);
+ assert.match(css,/\.topbar \.global-search > input,\s*\.site-mobile-chrome__search-form \.site-mobile-chrome__search-input\{font-size:12px\}/);
+ assert.match(css,/\.topbar \.global-search > input::placeholder,\s*\.site-mobile-chrome__search-input::placeholder\{\s*color:var\(--muted,#627067\);opacity:1/);
+ assert.match(css,/\.topbar \.global-search:focus-within,\s*\.site-mobile-chrome__search-form:focus-within\{\s*outline:3px solid var\(--orange,#b77833\);outline-offset:3px;/);
+ assert.match(discover,/<form class="global-search" id="global-search" role="search">/);
+ assert.match(archive,/<a[^>]*site-mobile-chrome__search[^>]*href="index\.html#\/search"/);
+ assert.ok(offline.includes(css),'offline search uses the exact same shared rules');
+});

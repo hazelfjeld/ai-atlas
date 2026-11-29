@@ -719,10 +719,13 @@ body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.search-cont
     padding-block:3px;
   }
 }
+/* One live field contract: Discover owns the hash input, native pages enhance
+   their working links, and both now use the same inset, type and theme. */
+.topbar .global-search > input,
 .site-mobile-chrome__search-form .site-mobile-chrome__search-input{
   flex:1 1 auto;min-width:0;width:0;min-height:0;margin:0;padding:0;border:0;outline:0;
   border-radius:0;background:transparent;color:var(--ink,#202b28);
-  font:inherit;font-size:16px;line-height:1.4;box-shadow:none
+  font:inherit;font-size:16px;font-weight:400;line-height:1.4;box-shadow:none
 }
 /* atlas-unified-desktop-search-type:begin */
 /* Discover's desktop search reads at 12px; native article headers used
@@ -730,18 +733,23 @@ body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.search-cont
    search scale on every standalone and reference page, while retaining
    16px on phones so iOS doesn't zoom when a person searches. */
 @media (min-width:651px){
+  .topbar .global-search > input,
   .site-mobile-chrome__search-form .site-mobile-chrome__search-input{font-size:12px}
 }
 /* atlas-unified-desktop-search-type:end */
-.site-mobile-chrome__search-input::placeholder{color:var(--muted,#627067);opacity:1}
+.topbar .global-search > input::placeholder,
+.site-mobile-chrome__search-input::placeholder{
+  color:var(--muted,#627067);opacity:1
+}
 .site-mobile-chrome__search-submit{
   flex:none;display:grid;place-items:center;min-width:34px;min-height:36px;
   padding:0 4px;margin:0;border:0;border-radius:6px;background:transparent;
   color:var(--muted,#627067);font:inherit;font-size:22px;cursor:pointer
 }
 .site-mobile-chrome__search-submit:hover{color:var(--ink,#202b28);background:var(--soft,#eaf1ea)}
+.topbar .global-search:focus-within,
 .site-mobile-chrome__search-form:focus-within{
-  outline:3px solid var(--orange,#b77833);outline-offset:2px;
+  outline:3px solid var(--orange,#b77833);outline-offset:3px;
   border-color:var(--accent,#27664e)
 }
 .site-mobile-chrome__search-submit:focus-visible{
@@ -780,6 +788,7 @@ body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.search-cont
     border-radius:9px;
     background:var(--surface,#fff);
   }
+  .site-mobile-chrome__search-form .site-mobile-chrome__search-input,
   .topbar:has(.discover-mobile-chrome) .global-search input{
     min-width:0;
     font-size:16px;
