@@ -1972,3 +1972,34 @@ test('editorial heading-to-introduction gap has one shared owner',()=>{
  assert.ok(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8').includes(css),'Offline retains exact shared CSS');
  assert.ok(fs.readFileSync('tests/rebrand-browser.py','utf8').includes('shares compact heading-to-prose gap'));
 });
+
+
+test('shared drawer releases pending Discover routes after leaving native pages',()=>{
+ const source=fs.readFileSync('site-theme.js','utf8');
+ const helper=source.match(/function dismissPendingDiscoverRoute\(event\) \{[\s\S]*?\n\}/)?.[0];
+ assert.ok(helper);
+ assert.match(source,/if \(event.defaultPrevented \|\| event.button !== 0 \|\| event.ctrlKey \|\|\s*event.metaKey \|\| event.altKey \|\| event.shiftKey\) return;\s*dismissPendingDiscoverRoute\(event\);/);
+ const calls=[];
+ let loading=true,href='#/dictionary',target='',download=false,matching=true;
+ const link={get target(){return target},getAttribute:()=>href,hasAttribute:()=>download};
+ const event={target:{closest:selector=>{
+   assert.equal(selector,'#discover-mobile-nav[open] a[href^="#/"]');
+   return matching?link:null;
+ }}};
+ const ctx={event,window:{location:{hash:'#/overview'}},document:{getElementById:id=>
+   id==='catalog-loading'?(loading?{}:null):{focus:opts=>calls.push(['main',opts.preventScroll])}},
+   closeSharedDrawers:opts=>calls.push(['close',opts.restoreFocus])};
+ vm.runInNewContext(helper+'; dismissPendingDiscoverRoute(event);',ctx);
+ assert.deepEqual(calls,[['close',true],['main',true]]);
+ calls.length=0;href='#/overview';
+ vm.runInNewContext(helper+'; dismissPendingDiscoverRoute(event);',ctx);
+ assert.deepEqual(calls,[['close',true]]);
+ for(const variant of ['hydrated','new-tab','download','outside']){
+   calls.length=0;loading=variant!=='hydrated';target=variant==='new-tab'?'_blank':'';
+   download=variant==='download';matching=variant!=='outside';
+   vm.runInNewContext(helper+'; dismissPendingDiscoverRoute(event);',ctx);
+   assert.deepEqual(calls,[],variant+' must not be intercepted');
+ }
+ assert.ok(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8').includes(helper),
+   'Offline fallback includes shared pending-route behavior');
+});

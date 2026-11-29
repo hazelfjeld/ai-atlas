@@ -472,9 +472,23 @@ document.addEventListener('click', event => {
   normalizeResearchEarlyLink(event);
   if (event.defaultPrevented || event.button !== 0 || event.ctrlKey ||
       event.metaKey || event.altKey || event.shiftKey) return;
+  dismissPendingDiscoverRoute(event);
   if (!event.target?.closest?.('a.site-mobile-chrome__search[href]')) return;
   rememberSearchFocus();
 });
+
+// The shared drawer must release the workspace on deliberate same-document
+// navigation even while the catalog is pending. Hydrated app.js already
+// owns that route transition; do not disturb external links or modified clicks.
+function dismissPendingDiscoverRoute(event) {
+  if (!document.getElementById?.('catalog-loading')) return;
+  const link = event.target?.closest?.('#discover-mobile-nav[open] a[href^="#/"]');
+  if (!link || link.hasAttribute('download') || (link.target && link.target !== '_self')) return;
+  const sameRoute = link.getAttribute('href') === window.location.hash;
+  closeSharedDrawers({restoreFocus:true});
+  if (!sameRoute) document.getElementById('main')?.focus({preventScroll:true});
+}
+
 // The same desktop More dismissal policy applies to pointer and keyboard
 // navigation across Discover and every native page. Preserve an active
 // secondary destination so its section indication remains visible.

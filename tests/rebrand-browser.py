@@ -2564,6 +2564,37 @@ with sync_playwright() as p:
                          ('whats-new.html','catalog-review.html'))):
                     footer.screenshot(path=str(out / f'footer-{route.replace("/", "-")}-{width}-{theme}.png'))
 
+
+    # Keep the real workspace pending deterministically; the replacement is
+    # only the catalog promise in this test, not any navigation or theme code.
+    # Enter Discover through the existing native About drawer, then exercise
+    # another primary route before app.js can finish hydration.
+    for width in (320, 390):
+        for theme in ('light', 'dark'):
+            pending_context=browser.new_context(viewport={'width':width,'height':844},color_scheme=theme,reduced_motion='reduce')
+            pending=pending_context.new_page()
+            pending.route('**/catalog-loader.js',lambda route: route.fulfill(
+                status=200,content_type='application/javascript',body='window.ATLAS_READY = new Promise(() => {});'))
+            pending.goto(base+'about.html')
+            pending.locator('details.site-mobile-chrome__nav > summary').click()
+            pending.locator('.site-mobile-chrome__menu a[href="index.html#/overview"]').click()
+            pending.locator('#catalog-loading').wait_for(state='visible')
+            drawer=pending.locator('#discover-mobile-nav')
+            drawer.locator(':scope > summary').click()
+            if width==390 and theme=='dark':
+                pending.screenshot(path=str(out/'pending-drawer-before.png'))
+            drawer.locator('a[href="#/dictionary"]').click()
+            pending.wait_for_function("location.hash === '#/dictionary' && document.querySelector('#navigation a[data-view=dictionary]').getAttribute('aria-current') === 'page'")
+            check(f'{width}px {theme} native-to-pending Discover route dismisses drawer and restores workspace',
+                  not drawer.evaluate('el=>el.open') and pending.evaluate("document.activeElement.id==='main' && !document.getElementById('main').inert"))
+            if width==390 and theme=='dark':
+                pending.screenshot(path=str(out/'pending-drawer-after.png'))
+            drawer.locator(':scope > summary').click()
+            drawer.locator('a[href="#/dictionary"]').click()
+            check(f'{width}px {theme} pending same-route activation returns focus to drawer toggle',
+                  not drawer.evaluate('el=>el.open') and pending.evaluate("document.activeElement === document.querySelector('#discover-mobile-nav > summary')"))
+            pending_context.close()
+
     check('no application runtime exceptions',not errors)
     browser.close()
 (out/'results.json').write_text(json.dumps({'checks_passed':len(checks),'checks':checks,'base':base},indent=2))
