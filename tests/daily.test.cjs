@@ -2048,3 +2048,15 @@ test('shared archive and Discover mobile drawer never wraps focus to closed More
    assert.equal(prevented,true);assert.equal(focused,'toggle');
  }
 });
+
+
+test('secondary desktop destinations use the same hover versus current state as primary destinations', () => {
+ const css=fs.readFileSync('site-chrome.css','utf8');
+ const block=css.split('/* atlas-rail-hover-not-current:begin */')[1].split('/* atlas-rail-hover-not-current:end */')[0];
+ const shared=block.match(/:is\(([^}]+?)\):hover:not\(\[aria-current\]\):not\(\.active\)\s*\{([^}]+)\}/);
+ assert.ok(shared,'one shared hover rule excludes actual selected links');
+ for(const selector of ['#navigation > .site-chrome__links a.nav-link','.site-chrome .site-chrome__links a','#navigation > details.nav-more .nav-more-links a.nav-link','nav.site-chrome > details.site-chrome__more .site-chrome__more-links a']) assert.ok(shared[1].includes(selector),selector);
+ assert.match(shared[2],/background:transparent!important/);
+ assert.match(shared[2],/text-decoration:underline!important/);
+ assert.ok(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8').includes(css),'offline embeds shared CSS');
+});

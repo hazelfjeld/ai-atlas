@@ -1493,7 +1493,9 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
    the filled surface and accent icon for aria-current / .active. */
 @media (min-width:651px){
   :is(#navigation > .site-chrome__links a.nav-link,
-      .site-chrome .site-chrome__links a):hover:not([aria-current]):not(.active){
+      .site-chrome .site-chrome__links a,
+      #navigation > details.nav-more .nav-more-links a.nav-link,
+      nav.site-chrome > details.site-chrome__more .site-chrome__more-links a):hover:not([aria-current]):not(.active){
     background:transparent!important;
     color:#fff!important;
     text-decoration:underline!important;

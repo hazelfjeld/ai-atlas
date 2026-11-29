@@ -3379,6 +3379,39 @@ with sync_playwright() as p:
                         route.split('.')[0].replace('/', '-') + '-' + theme + '.png')),
                         full_page=False)
 
+    # The secondary disclosure must distinguish a hovered destination from the
+    # selected section just as the primary rail does. Test actual native and
+    # hash-routed destinations, not an artificial second current marker.
+    for theme in ('light', 'dark'):
+        for width in (768, 1280):
+            page.set_viewport_size({'width': width, 'height': 900})
+            for route, rail in [('index.html#/safety', 'details#additional-navigation'),
+                                ('research.html', 'details.site-chrome__more')]:
+                page.goto(base + route)
+                page.evaluate("(value) => localStorage.setItem('atlas.theme', value)", theme)
+                page.reload()
+                more = page.locator(rail)
+                if not more.evaluate('el => el.open'):
+                    more.locator(':scope > summary').click()
+                current = more.locator('a[aria-current]')
+                current.wait_for(state='visible')
+                hovered = more.locator('a[href$="#/compare"]')
+                hovered.hover()
+                check(f'{route} {width}px {theme} secondary hover is distinct from current',
+                      more.evaluate("""el => {
+                          const active = el.querySelector('a[aria-current]');
+                          const hovered = el.querySelector('a[href$="#/compare"]');
+                          if (!active || !hovered || active === hovered || !hovered.matches(':hover')) return false;
+                          const hover = getComputedStyle(hovered), selected = getComputedStyle(active);
+                          return el.querySelectorAll('a[aria-current]').length === 1
+                              && hover.backgroundColor === 'rgba(0, 0, 0, 0)'
+                              && hover.textDecorationLine.includes('underline')
+                              && selected.backgroundColor !== hover.backgroundColor;
+                      }"""))
+                if width == 1280:
+                    page.screenshot(path=str(out / ('secondary-hover-' + route.split('.')[0] + '-' + theme + '.png')),
+                                    full_page=False)
+
     # Exercise a real Discover -> archive -> About transition at tablet size.
     # Match rail geometry and theme across page families, not only on reload.
     for theme in ('light', 'dark'):
