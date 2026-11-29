@@ -23,6 +23,52 @@ class SecondaryNavigationTests(unittest.TestCase):
         changed = nav.replace(">Research library</span>", ">Outdated label</span>", 1)
         self.assertEqual(sync_discover_secondary(changed), nav)
 
+    def test_discover_uses_the_same_complete_disclosure_renderer(self):
+        import re
+        from html.parser import HTMLParser
+        from site_chrome import render_secondary_disclosure, render_secondary_nav
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        start = html.index('<details class="nav-more"')
+        end = html.index("</details>", start) + len("</details>")
+        nav = html[start:end]
+        counts = dict(zip(("safety", "papers", "saved"),
+                          re.findall(r'<span class="nav-count">([0-9,]+)</span>', nav),
+                          strict=True))
+        self.assertEqual(render_secondary_disclosure("", canonical_research=True, discover_counts=counts), nav)
+        counts["saved"] = "1,234"
+        self.assertEqual(sync_discover_secondary(render_secondary_disclosure(
+            "", canonical_research=True, discover_counts=counts)),
+            render_secondary_disclosure("", canonical_research=True, discover_counts=counts))
+        self.assertIn('<span class="nav-count">1,234</span>', render_secondary_disclosure(
+            "", canonical_research=True, discover_counts=counts))
+
+        class Links(HTMLParser):
+            def __init__(self):
+                super().__init__()
+                self.links = []
+
+            def handle_starttag(self, tag, attrs):
+                if tag == "a":
+                    self.links.append(dict(attrs))
+
+        desktop, discover = Links(), Links()
+        desktop.feed(render_secondary_nav("", canonical_research=True))
+        discover.feed(nav)
+        self.assertEqual(len(discover.links), 8)
+        for native, spa, (key, kind, _, _) in zip(desktop.links, discover.links,
+                                                  SECONDARY_DESTINATIONS, strict=True):
+            self.assertEqual(native["href"], "index.html" + spa["href"]
+                             if spa["href"].startswith("#") else spa["href"])
+            self.assertEqual(spa["data-" + kind], key)
+            self.assertEqual("download" in native, "download" in spa)
+        for drifted in (
+            nav.replace(' download', ' target="_blank"', 1),
+            nav.replace('role="separator"', 'role="presentation"', 1),
+            nav.replace('<span class="nav-count">' + counts["safety"] + '</span>', '', 1),
+        ):
+            with self.assertRaises(AssertionError):
+                sync_discover_secondary(drifted)
+
     def test_every_technology_profile_has_native_secondary_navigation(self):
         """All published technology detail links work even with JavaScript off."""
         from site_chrome import render_secondary_nav

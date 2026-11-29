@@ -79,55 +79,88 @@ def sync_secondary_navigation_script(script):
     return replaced
 
 def sync_discover_secondary(secondary):
-    """Use the same canonical links, labels and SVGs; preserve live counts."""
+    """Regenerate Discover's disclosure, retaining its three first-paint counts."""
     import re
     pattern = re.compile(r'<a class="nav-link" data-(view|static)="([^"]+)" href="([^"]+)"([^>]*)>(.*?)</a>', re.S)
     matches = list(pattern.finditer(secondary))
-    assert len(matches) == len(SECONDARY_DESTINATIONS), "Unexpected Discover secondary link count"
-    assert all("<" not in label and ">" not in label for _, _, _, label in SECONDARY_DESTINATIONS)
-    n = 0
-    def replace(match):
-        nonlocal n
-        key, kind, route, label = SECONDARY_DESTINATIONS[n]
-        n += 1
-        assert (match.group(1), match.group(2)) == (kind, key), "Unexpected Discover secondary key/order"
-        inner, changed = re.subn(r"<span>[^<]*</span>",
-                                 lambda _: "<span>" + label + "</span>",
-                                 match.group(5), count=1)
-        assert changed == 1, "Missing Discover secondary label"
-        # Reuse the exact source geometry on both rails, keeping counts untouched.
-        inner = re.sub(r"<svg\b[^>]*>.*?</svg>", "", inner, count=1, flags=re.S)
-        inner = SECONDARY_ICONS[key] + inner
+    assert [(m.group(2), m.group(1)) for m in matches] == [
+        (key, kind) for key, kind, _, _ in SECONDARY_DESTINATIONS
+    ], "Unexpected Discover secondary key/order"
+    counts = {}
+    for match in matches:
+        key = match.group(2)
+        count = re.findall(r'<span class="nav-count">([0-9,]+)</span>', match.group(5))
+        assert len(count) == (1 if key in SECONDARY_COUNT_KEYS else 0), "Unexpected Discover secondary count"
+        if count:
+            counts[key] = count[0]
+        # The only supported link attributes beyond the route hooks are aliases
+        # and the native download flag. Reject unknown markup rather than lose it.
         attrs = re.sub(r' data-view-aliases="[^"]+"', '', match.group(4))
-        alias = (' data-view-aliases="' + ROUTE_ALIASES[key] + '"'
-                 if key in ROUTE_ALIASES else '')
-        # Discover enters the canonical native Research workspace even on first
-        # paint and without JavaScript. Preserve the legacy hash as an addressable
-        # route, and keep the separate offline builder on its bundled hash view.
-        href = secondary_destination_href("", key, route, True).removeprefix("index.html")
-        return ('<a class="nav-link" data-' + kind + '="' + key +
-                '" href="' + href + '"' +
-                alias + attrs + '>' + inner + '</a>')
-    return pattern.sub(replace, secondary)
+        assert attrs == (' download' if key == 'offline' else ''), "Unexpected Discover secondary attributes"
+    # Validate the surrounding structure before replacing the entire disclosure.
+    # Some callers inspect a fragment ending immediately before </details>.
+    closed = secondary.endswith('</details>')
+    expected = render_secondary_disclosure('', canonical_research=True, discover_counts=counts)
+    if not closed:
+        expected = expected.removesuffix('</details>')
+    assert pattern.sub('', secondary) == pattern.sub('', expected), "Unexpected Discover secondary structure"
+    return expected
+
+
+SECONDARY_COUNT_KEYS = frozenset(('safety', 'papers', 'saved'))
+SECONDARY_GROUP_STARTS = frozenset(('safety', 'demo'))
+
+
+def render_secondary_disclosure(prefix, current=None, *, canonical_research=False,
+                                mobile=False, discover_counts=None):
+    """Render all three secondary navigation surfaces from one ordered component.
+
+    The existing SPA hooks/counts and native links are deliberate presentation
+    variants, not separate destination lists or independently edited markup.
+    """
+    assert prefix in ('', '../')
+    assert current is None or current in {key for key, _, _, _ in SECONDARY_DESTINATIONS}
+    discover = discover_counts is not None
+    if discover:
+        assert prefix == '' and current is None and not mobile and canonical_research
+        assert set(discover_counts) == SECONDARY_COUNT_KEYS
+        assert all(value and all(c in '0123456789,' for c in value) for value in discover_counts.values())
+        opening = ('<details class="nav-more" id="additional-navigation">'
+                   '<summary class="nav-more-toggle"><span>More sections</span>'
+                   '<span class="nav-more-chevron" aria-hidden="true">⌄</span></summary>'
+                   '<div class="nav-more-links">')
+    else:
+        namespace = 'site-mobile-chrome' if mobile else 'site-chrome'
+        opening = ('<details class="' + namespace + '__more"' + (' open' if current else '') +
+                   '><summary>More sections</summary><div class="' + namespace + '__more-links">')
+    parts = [opening]
+    for key, kind, route, label in SECONDARY_DESTINATIONS:
+        href = secondary_destination_href(prefix, key, route, canonical_research)
+        download = ' download' if route == 'downloads/Atlas_Demo_Offline.html' else ''
+        if discover:
+            if key in SECONDARY_GROUP_STARTS:
+                parts.append('<div class="nav-separator" role="separator"></div>')
+            alias = (' data-view-aliases="' + ROUTE_ALIASES[key] + '"' if key in ROUTE_ALIASES else '')
+            attrs = ' class="nav-link" data-' + kind + '="' + key + '"'
+            # Keep the existing byte-for-byte first-paint markup. These labels
+            # are trusted build constants, not content or user input.
+            assert '<' not in label and '>' not in label
+            content = SECONDARY_ICONS[key] + '<span>' + label + '</span>'
+            if key in discover_counts:
+                content += '<span class="nav-count">' + discover_counts[key] + '</span>'
+            href = href.removeprefix('index.html')
+            suffix = alias + download
+        else:
+            attrs = ''
+            suffix = (' aria-current="location"' if key == current else '') + download
+            content = escape(label)
+        parts.append('<a' + attrs + ' href="' + href + '"' + suffix + '>' + content + '</a>')
+    return ''.join(parts) + '</div></details>'
+
 
 def render_native_secondary_disclosure(prefix, current=None, *, canonical_research=False, mobile=False):
-    """Render the same native disclosure for both responsive navigation surfaces."""
-    assert prefix in ("", "../")
-    assert current is None or current in {key for key, _, _, _ in SECONDARY_DESTINATIONS}
-    namespace = "site-mobile-chrome" if mobile else "site-chrome"
-    return (
-        '<details class="' + namespace + '__more"' + (' open' if current else '') +
-        '><summary>More sections</summary>'
-        '<div class="' + namespace + '__more-links">'
-        + "".join(
-            '<a href="' + secondary_destination_href(prefix, key, route, canonical_research) + '"' +
-            (' aria-current="location"' if key == current else '') +
-            (' download' if route == "downloads/Atlas_Demo_Offline.html" else '') +
-            '>' + escape(label) + '</a>'
-            for key, _, route, label in SECONDARY_DESTINATIONS
-        ) +
-        '</div></details>'
-    )
+    """Retain the native entry point for generated catalogs and standalone pages."""
+    return render_secondary_disclosure(prefix, current, canonical_research=canonical_research, mobile=mobile)
 
 def render_secondary_nav(prefix, current=None, *, canonical_research=False):
     """Script-free desktop disclosure using the shared native renderer."""
