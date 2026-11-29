@@ -13,7 +13,7 @@ import subprocess
 from xml.etree.ElementTree import Element, SubElement, tostring
 from site_seo import absolute, metadata, breadcrumbs, replace_head, technology_path, ORIGIN
 from build_term_pages import rows, term_path, external
-from site_chrome import render_directory_nav, DIRECTORY_MOBILE_CSS, STANDALONE_NAVS, normalize_standalone_chrome, ensure_footer_resources, normalize_discover_sidebar, sync_desktop_rail_icons_css, sync_app_primary_labels_js, ensure_skip_destination_focusable, native_directory_article_skip, render_directory_hero, sync_secondary_navigation_script, REFERENCE_LANDING_PATHS, REFERENCE_LANDING_HERO_CSS, wrap_reference_shell
+from site_chrome import render_directory_nav, DIRECTORY_MOBILE_CSS, STANDALONE_NAVS, normalize_standalone_chrome, ensure_footer_resources, normalize_discover_sidebar, sync_desktop_rail_icons_css, sync_app_primary_labels_js, ensure_skip_destination_focusable, native_directory_article_skip, render_directory_hero, sync_secondary_navigation_script, REFERENCE_LANDING_PATHS, REFERENCE_LANDING_HERO_CSS, wrap_reference_shell, render_reference_breadcrumb
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = {
@@ -191,7 +191,7 @@ def main():
         path = technology_path(r)
         profile_paths.append(path)
         origin = ('Added after the original November 1 snapshot; not a new product launch or independent benchmark replication.' if int(r['id'][5:]) > 300 else 'This profile preserves the prepared catalog’s original descriptions. Advantages depend on the workload; comparisons are editorial, not benchmark results.')
-        body = f'<p class="breadcrumb-links"><a href="../index.html">Home</a> / <a href="index.html">Technologies</a> / {e(r["name"])}</p><header class="hero"><p class="eyebrow">TECHNOLOGY PROFILE · {e(r["id"])}</p><h1>{e(r["name"])}</h1><p class="lead">{e(r["what"])}</p></header><p class="notice">{e(r["evidence_status"])}. {e(origin)}</p>'
+        body = render_reference_breadcrumb('Technologies', r['name']) + f'<header class="hero"><p class="eyebrow">TECHNOLOGY PROFILE · {e(r["id"])}</p><h1>{e(r["name"])}</h1><p class="lead">{e(r["what"])}</p></header><p class="notice">{e(r["evidence_status"])}. {e(origin)}</p>'
         fields = [('Where it has an edge', 'edge'), ('Best-fit problems', 'best_for'), ('Tradeoffs & cautions', 'watch_out'), ('What to test before choosing', 'test_before_choice'), ('Runtime & hardware', 'runtime'), ('Access & licensing', 'access'), ('Execution', 'execution'), ('Lifecycle', 'lifecycle'), ('Comparison basis', 'comparison_basis'), ('Original notes', 'notes')]
         for title, key in fields:
             if r.get(key):

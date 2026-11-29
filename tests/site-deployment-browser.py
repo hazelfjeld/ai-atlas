@@ -809,6 +809,28 @@ with sync_playwright() as p:
                     document.documentElement.scrollWidth <= innerWidth + 1;
             }""")
             check('technology profile nav landmarks ' + scheme + ' ' + str(width), valid)
+            # Both detail families expose the same native parent route and
+            # keep skip focus on the article instead of the navigation.
+            for detail, parent, label in (
+                ('technology/TECH-0216-pytorch.html','technology/index.html','Technologies'),
+                ('terms/MLD-0002-ablation-study.html','terms/index.html','Concept encyclopedia'),
+            ):
+                profile.goto(base + detail)
+                trail = profile.locator('main.term-shell > .breadcrumb-links')
+                check('shared detail breadcrumb ' + detail + ' ' + scheme + ' ' + str(width),
+                      trail.count() == 1
+                      and trail.locator('a[href="../index.html"]').count() == 1
+                      and trail.locator('a[href="index.html"]').inner_text() == label
+                      and trail.locator('[aria-current="page"]').inner_text() == profile.locator('main h1').inner_text()
+                      and profile.locator('main > header.hero#main[tabindex="-1"]').count() == 1
+                      and profile.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
+                trail.locator('a[href="index.html"]').focus()
+                check('shared breadcrumb parent focus ' + detail + ' ' + scheme + ' ' + str(width),
+                      trail.locator('a[href="index.html"]').evaluate('el => document.activeElement === el'))
+                trail.locator('a[href="index.html"]').click()
+                profile.wait_for_url('**/' + parent)
+                check('shared breadcrumb parent navigation ' + detail + ' ' + scheme + ' ' + str(width),
+                      profile.url.endswith('/' + parent))
         ctx.close()
     # Native reference/editorial skip links were stacked below the shared 68px
     # mobile or 78px desktop chrome. Verify the first keyboard target really

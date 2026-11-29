@@ -139,6 +139,14 @@ def render_mobile_secondary_nav(prefix, current=None, *, canonical_research=Fals
 REFERENCE_LANDING_PATHS = frozenset(("about.html", "terms/index.html", "technology/index.html"))
 REFERENCE_LANDING_HERO_CSS = '@media(min-width:651px){.term-shell>.hero{margin-top:8px}}@media(max-width:650px){.term-shell>.hero{margin-top:18px}body>.directory-mobile-topbar{margin:0;padding-inline:20px}}'
 
+def render_reference_breadcrumb(section, title):
+    """One native parent-directory route for both reference detail families."""
+    assert section in ("Concept encyclopedia", "Technologies")
+    return ('<p class="breadcrumb-links"><a href="../index.html">Home</a> / '
+            '<a href="index.html">' + escape(section) + '</a> / '
+            '<span aria-current="page">' + escape(title) + '</span></p>')
+
+
 def wrap_reference_shell(nav, content, path, main_id, *, expanded_concept=False):
     """Keep the canonical shared navigation outside the main landmark on migrated pages."""
     is_tech_detail = path.startswith('technology/TECH-') and path.endswith('.html')
@@ -149,7 +157,7 @@ def wrap_reference_shell(nav, content, path, main_id, *, expanded_concept=False)
             marker = '<header class="hero">'
             assert content.count(marker) == 1, path
             content = content.replace(marker, '<header class="hero" id="main" tabindex="-1">', 1)
-        if is_tech_detail:
+        if is_tech_detail or is_concept_detail:
             assert content.startswith('<p class="breadcrumb-links">'), path
             assert content.count('<header class="hero" id="main" tabindex="-1">') == 1, path
         else:

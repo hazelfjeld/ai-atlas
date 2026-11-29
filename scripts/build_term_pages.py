@@ -8,7 +8,7 @@ import re
 import unicodedata
 from urllib.parse import quote, urlsplit
 from site_seo import metadata, breadcrumbs, absolute, technology_path
-from site_chrome import render_directory_nav, render_directory_hero, DIRECTORY_MOBILE_CSS, native_directory_article_skip, REFERENCE_LANDING_PATHS, REFERENCE_LANDING_HERO_CSS, wrap_reference_shell
+from site_chrome import render_directory_nav, render_directory_hero, DIRECTORY_MOBILE_CSS, native_directory_article_skip, REFERENCE_LANDING_PATHS, REFERENCE_LANDING_HERO_CSS, wrap_reference_shell, render_reference_breadcrumb
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -67,7 +67,8 @@ def shell(title, body, path, description, structured=None, *, native_concept_art
     if native_concept_article:
         assert article.startswith('<div class="directory-mobile-topbar site-mobile-chrome"'), path
         assert article.count('<main class="term-shell">') == 1, path
-        assert '<main class="term-shell"><header class="hero" id="main" tabindex="-1">' in article, path
+        assert '<main class="term-shell"><p class="breadcrumb-links">' in article, path
+        assert article.count('<header class="hero" id="main" tabindex="-1">') == 1, path
         assert article.index('<nav class="site-chrome term-nav"') < article.index('<main class="term-shell">'), path
         assert article.count('class="site-chrome__links"') == 1, path
         assert article.count('class="site-mobile-chrome__search"') == 1, path
@@ -96,7 +97,7 @@ def main():
         return '<ul>' + ''.join(f'<li><a href="{e(Path(term_path(by_id[i])).name)}">{e(by_id[i]["term"])}</a></li>' for i in ids) + '</ul>'
     for r in terms:
         guide = guides.get(r['id'])
-        body = f'<header class="hero"><p class="eyebrow">{e(r["topic"])} · {e(r["id"])}</p><h1>{e(r["term"])}</h1><p class="lead">{e(r["definition"])}</p></header>'
+        body = render_reference_breadcrumb('Concept encyclopedia', r['term']) + f'<header class="hero"><p class="eyebrow">{e(r["topic"])} · {e(r["id"])}</p><h1>{e(r["term"])}</h1><p class="lead">{e(r["definition"])}</p></header>'
         label = f'Expanded guide · editorial review {guide["reviewed_on"]}' if guide else 'Original reference page · detailed expansion pending'
         body += f'<p class="notice">{e(label)}. Original definitions, examples, notes and citations are preserved below. New examples are illustrative, not benchmark results.</p>'
         if guide:
