@@ -1956,3 +1956,19 @@ test('daily archive evidence pages use the shared introduction treatment before 
    assert.doesNotMatch(html,/\.lead\s*\{[^}]*font-size:[^}]*!important/);
  }
 });
+
+
+test('editorial heading-to-introduction gap has one shared owner',()=>{
+ const css=fs.readFileSync('site-chrome.css','utf8');
+ const block=css.split('/* atlas-shared-introduction-copy:begin */')[1]?.split('/* atlas-shared-introduction-copy:end */')[0];
+ assert.ok(block);
+ assert.match(block,/main \.discover-heading:has\(\+ p\)\{margin-bottom:16px\}/);
+ assert.match(block,/main \.discover-heading:has\(\+ p\) h1\{margin-bottom:0\}/);
+ assert.match(block,/main \.discover-heading \+ p,\s*\.term-shell \.hero > \.discover-heading \+ p\{margin-top:0\}/);
+ for(const route of ['whats-new.html','research.html','playbooks.html','technologies.html','games.html','about.html','demo.html','hardware-review.html','catalog-review.html','terms/index.html','technology/index.html']){
+   const html=fs.readFileSync(route,'utf8');
+   assert.match(html,/<div class="discover-heading">[\s\S]*?<\/div><\/div>\s*<p(?:\s|>)/,route+' retains prose following the shared heading');
+ }
+ assert.ok(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8').includes(css),'Offline retains exact shared CSS');
+ assert.ok(fs.readFileSync('tests/rebrand-browser.py','utf8').includes('shares compact heading-to-prose gap'));
+});

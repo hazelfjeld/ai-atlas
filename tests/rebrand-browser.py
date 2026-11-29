@@ -1072,6 +1072,9 @@ with sync_playwright() as p:
                 heading = page.locator('.discover-heading').first
                 heading.wait_for()
                 top = heading.evaluate('el => el.getBoundingClientRect().top')
+                gap = heading.evaluate("""el => el.nextElementSibling.getBoundingClientRect().top
+                    - el.querySelector('h1').getBoundingClientRect().bottom""")
+                check(f'{route} {width}px {theme} shares compact heading-to-prose gap', 14 <= gap <= 19)
                 check(f'{route} {width}px {theme} shares Discover responsive intro baseline',
                       abs(top-baseline)<=2 and page.evaluate('document.documentElement.scrollWidth <= innerWidth')
                       and page.evaluate('document.documentElement.dataset.theme')==theme)
