@@ -425,9 +425,17 @@
       "sha256": "00ef5f6d80fe9035aa0ec0af059ccdd452927b32da188f92c57e0455059bf863",
       "bytes": 21393,
       "published_at": "2026-11-28T15:23:34Z"
+    },
+    {
+      "date": "2026-11-29",
+      "revision": 1,
+      "path": "data/daily/editions/2026-11-29-v1.json",
+      "sha256": "a89462786989fc24106f2d652c6463a85c41e9ad132ab2babb25c16126f4fa54",
+      "bytes": 25701,
+      "published_at": "2026-11-29T15:30:14Z"
     }
   ],
   "last_successful_publish_at": "2026-11-28T15:45:05Z",
-  "status": "edition_revision_1_production_verified",
-  "coverage_note": "2026-11-28 v1 production verified; partial, non-exhaustive coverage. Three news records and five catalog proposals remain deferred."
+  "status": "edition_revision_1_pending_production_verification",
+  "coverage_note": "2026-11-29 v1 pending production verification; partial coverage. One news record and six catalog proposals remain deferred."
 }

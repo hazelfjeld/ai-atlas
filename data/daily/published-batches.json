@@ -2401,6 +2401,69 @@
       "production_workflow_run_id": 46159795184,
       "githack_workflow_run_id": 46159795188,
       "verification_scope": "Exact main 817666f860370f6a62ecaad755a9c311bc3bea23 passed Cloudflare workflow 46159795184 on November 28, 2026: 517 exact HTTP assets per hostname across three production hosts; hosted archive reader, permalink, script-free recovery, responsive light/dark navigation and Games checks passed. Catalog/GitHack workflow 46159795188 passed, including the immutable November 28 edition. Production workflow reported completed at 2026-11-28T15:45:05Z. Independent direct retrieval of the dated permalink unavailable. Immutable edition SHA-256 00ef5f6d80fe9035aa0ec0af059ccdd452927b32da188f92c57e0455059bf863, 21393 UTF-8 bytes."
+    },
+    {
+      "batch_id": "atlas-daily-20261129-144751z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "35db639024b09a72216acb9912b4cc76d45cda2a",
+      "source_batch_path": "daily-queue/batches/2026-11-29-atlas-daily-20261129-144751z-source-review-a.json",
+      "source_batch_sha256": "02a6b1b910c40a785cf103716279450448c8178d3cb2f7f94c8569cb0d3992b9",
+      "source_batch_bytes": 40737,
+      "edition_date": "2026-11-29",
+      "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_recent_archive_dedup_source_review",
+      "status": "partially_published_8_news_1_news_6_catalog_deferred",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-11-29-v1",
+      "accepted_news_ids": [
+        "ai-news-llamacpp-webgpu-scaled-matmul-b12845",
+        "ai-news-robbyant-lingbot-map2-navi-2026-11-27",
+        "ai-news-ming-image-02-design-2026-11-25",
+        "ai-news-merloc-pose-retrieval-2611-34932",
+        "ai-news-oneocean-marine-robotics-2611-34925",
+        "ai-news-liquid-d12-omnimodal-2026-11-16",
+        "ai-news-singapore-punggol-robot-trials-2026-11-29",
+        "ai-news-korea-chip-export-poll-2026-11-27"
+      ],
+      "source_news_ids": [
+        "ai-news:llamacpp-webgpu-scaled-matmul:b12845",
+        "ai-news:robbyant-lingbot-map2-navi:2026-11-27",
+        "ai-news:ming-image-02-design:2026-11-25",
+        "ai-news:merloc-pose-retrieval:2611.34932",
+        "ai-news:oneocean-marine-robotics:2611.34925",
+        "ai-news:liquid-d12-omnimodal:2026-11-16",
+        "ai-news:singapore-punggol-robot-trials:2026-11-29",
+        "ai-news:korea-chip-export-poll:2026-11-27"
+      ],
+      "deferred_news_ids": [
+        "ai-news:sap-restructuring-report:2026-11-27"
+      ],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:llamacpp-webgpu-b12845:2026-11-29",
+        "tech-proposal:lingbot-map-v2:2026-11-29",
+        "tech-proposal:lingbot-navi:2026-11-29",
+        "tech-proposal:ming-image-02-design:2026-11-29",
+        "tech-proposal:liquid-d12:2026-11-29",
+        "term-proposal:success-weighted-path-length:2026-11-29"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 8,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 1,
+        "catalog_deferred": 6,
+        "technology_updated": 0
+      },
+      "review_notes": "Release tag, dated Business Wire syndication, model card/history, two abstracts and November 26 listing, Liquid AI primary announcement, AFP report and dated Reuters search result reviewed. SAP report deferred as unconfirmed. llama.cpp already has a canonical profile; all six catalog proposals pending complete alias/relationship review and generated integration. No historical cutoff advance. Last verified timestamp and script-free preview unchanged.",
+      "publication_history": [
+        {
+          "edition": "2026-11-29-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-11-29T15:30:14Z",
+          "note": "Eight reviewed reports; one news and six catalog proposals deferred. Edition SHA-256 a89462786989fc24106f2d652c6463a85c41e9ad132ab2babb25c16126f4fa54, 25701 UTF-8 bytes. Public verification pending."
+        }
+      ]
     }
   ]
 }

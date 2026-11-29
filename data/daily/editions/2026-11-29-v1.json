@@ -1,0 +1,511 @@
+{
+  "schema": 1,
+  "edition_date": "2026-11-29",
+  "timezone": "America/Chicago",
+  "published_at": "2026-11-29T15:30:14Z",
+  "coverage": {
+    "start": "2026-11-28T12:55:17.426Z",
+    "end": "2026-11-29T14:47:51.556Z",
+    "status": "partial",
+    "note": "Eight source-reviewed reports: two same-day and six catch-up. One unconfirmed workforce report remains deferred. Five technology and one terminology proposals remain pending canonical integration; llama.cpp is already cataloged. Collection is non-exhaustive; no historical cutoff advanced.",
+    "sources_checked": [
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12845",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://github.com/Robbyant/lingbot-map-v2",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://github.com/Robbyant/lingbot-navi",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://technology.robbyant.com/lingbot-map-v2",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://huggingface.co/robbyant/lingbot-navi",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://www.businesswire.com/news/home/20261126690702/en/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design/commits/main",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.34932",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.34925",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://www.liquid.ai/blog/d1-2",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/29/2003868560",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/press-releases/singapore-government-and-8-industry-leaders-to-research-test-and-deploy-physical-ai-in-pdd",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-seen-posting-fastest-growth-over-50-years-ai-chip-2026-11-27/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://www.reuters.com/business/world-at-work/sap-seeks-cut-sizeable-number-jobs-sources-say-2026-11-27/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://arxiv.org/abs/1807.06757",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://github.com/vllm-project/vllm/releases",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://github.com/huggingface/transformers/releases",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://github.com/sgl-project/sglang/releases",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://github.com/huggingface/diffusers/releases",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://github.com/pytorch/pytorch/releases",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://huggingface.co/blog",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.RO/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.AI/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CV/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://github.com/Robbyant/lingbot-map",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://www.reuters.com/business/environment/million-satellites-what-spacexs-starmind-could-mean-earth-space-2026-11-27/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://via.ritzau.dk/pressemeddelelse/15315836/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?lang=en&publisherId=90456",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-29T14:47:51.556Z",
+        "method": "Opened source; scoped review, abstracts only for recent research papers"
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12845",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-29T15:30:14Z",
+        "method": "reviewed source or repository documentation"
+      },
+      {
+        "url": "https://www.morningstar.com/news/business-wire/20261126690702/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-29T15:30:14Z",
+        "method": "reviewed source or repository documentation"
+      },
+      {
+        "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-29T15:30:14Z",
+        "method": "reviewed source or repository documentation"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.34932",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-29T15:30:14Z",
+        "method": "abstract and dated listing"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.34925",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-29T15:30:14Z",
+        "method": "abstract and dated listing"
+      },
+      {
+        "url": "https://www.liquid.ai/blog/d1-2",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-29T15:30:14Z",
+        "method": "reviewed source or repository documentation"
+      },
+      {
+        "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/29/2003868560",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-29T15:30:14Z",
+        "method": "reviewed source or repository documentation"
+      },
+      {
+        "url": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-seen-posting-fastest-growth-over-50-years-ai-chip-2026-11-27/",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-29T15:30:14Z",
+        "method": "dated Reuters search result; direct retrieval unavailable"
+      },
+      {
+        "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design/commits/main",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-29T15:30:14Z",
+        "method": "reviewed source or repository documentation"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.RO/recent",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-29T15:30:14Z",
+        "method": "reviewed source or repository documentation"
+      },
+      {
+        "url": "https://github.com/Robbyant/lingbot-map-v2",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-29T15:30:14Z",
+        "method": "reviewed source or repository documentation"
+      },
+      {
+        "url": "https://huggingface.co/robbyant/lingbot-navi",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-29T15:30:14Z",
+        "method": "reviewed source or repository documentation"
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://export.arxiv.org/api/query?max_results=5&search_query=cat%3Acs.LG",
+        "error": "Metadata endpoint inaccessible",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-11-29T14:47:51.556Z"
+      },
+      {
+        "url": "https://pandaily.com/robbyant-lingbot-map-2-lingbot-navi",
+        "error": "Opened but no readable article lines",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-11-29T14:47:51.556Z"
+      },
+      {
+        "url": "https://tokenstrom.com/posts/lingbot-map-2-0-is-fully-open-source-minus-the-feature-that-matters-mo/",
+        "error": "Direct opening failed",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-11-29T14:47:51.556Z"
+      },
+      {
+        "url": "https://www.fcc.gov/",
+        "error": "Targeted search did not locate primary Starmind authorization; not a direct page outage",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-11-29T14:47:51.556Z"
+      },
+      {
+        "url": "https://www.businesswire.com/news/home/20261126690702/en/",
+        "status": "publisher_direct_open_failed",
+        "error": "Company announcement verified through dated Business Wire syndication",
+        "checked_at": "2026-11-29T15:30:14Z"
+      },
+      {
+        "url": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-seen-posting-fastest-growth-over-50-years-ai-chip-2026-11-27/",
+        "status": "publisher_direct_open_failed",
+        "error": "Reuters dated search result reviewed; direct article unavailable",
+        "checked_at": "2026-11-29T15:30:14Z"
+      }
+    ]
+  },
+  "tldr": [
+    "A llama.cpp WebGPU prerelease addresses quantized expert operations, while Robbyant and inclusionAI describe new mapping, navigation and design-model artifacts with distinct access and runtime constraints.",
+    "Two robotics preprints explore localization and marine simulation; a catch-up Liquid AI release expands structured decision tasks. Singapore robot demonstrations and a Korean export forecast are not evidence of general deployment or final trade results."
+  ],
+  "news": [
+    {
+      "id": "ai-news-llamacpp-webgpu-scaled-matmul-b12845",
+      "title": "llama.cpp prerelease corrects WebGPU scaled expert multiplication",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "WebGPU"
+      ],
+      "summary": "Build b12845 applies weight scales on the WebGPU backend and accumulates tiled expert products in FP32 to address overflow and CPU fallback for certain quantized weights.",
+      "why_it_matters": "More quantized sparse-model operations can stay on the GPU where supported, potentially improving local or browser inference.",
+      "caveat": "Prerelease only; no throughput, device compatibility, numerical equivalence or stability tests performed. Not a new model.",
+      "review_status": "publisher_reviewed_first_party_report",
+      "release_status": "prerelease",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12845",
+      "publication_date": "2026-11-29",
+      "event_date": "2026-11-29",
+      "discovered_at": "2026-11-29T14:47:51.556Z",
+      "added_to_atlas_at": "2026-11-29T15:30:14Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:llamacpp-webgpu-scaled-matmul:b12845"
+    },
+    {
+      "id": "ai-news-robbyant-lingbot-map2-navi-2026-11-27",
+      "title": "Robbyant announces mapping and navigation models with important access restrictions",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "vision",
+        "robotics"
+      ],
+      "summary": "LingBot-Navi uses reusable spatial features for grounding, localization and route prediction. Map 2.0 adds streaming geometry reconstruction; the announcement describes an internal memory-correction method, but the public repository explicitly documents the base variant without that method.",
+      "why_it_matters": "Reusable spatial memory could reduce repeated exploration and help researchers study long-horizon robot navigation.",
+      "caveat": "The full-model trajectory result is vendor-reported and not established for the documented base checkpoint. Map access and noncommercial restrictions differ from Navi's Apache-2.0 weights. No physical safety validation.",
+      "review_status": "publisher_reviewed_first_party_report",
+      "release_status": "partial_artifact_availability",
+      "source_url": "https://www.morningstar.com/news/business-wire/20261126690702/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots",
+      "publication_date": "2026-11-27",
+      "event_date": null,
+      "discovered_at": "2026-11-29T14:47:51.556Z",
+      "added_to_atlas_at": "2026-11-29T15:30:14Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:robbyant-lingbot-map2-navi:2026-11-27"
+    },
+    {
+      "id": "ai-news-ming-image-02-design-2026-11-25",
+      "title": "Ming-Image 0.2 Design targets layout and text-heavy image generation",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "vision",
+        "diffusion"
+      ],
+      "summary": "inclusionAI published a design-oriented image generator with a 6B diffusion-transformer component, structured prompt support and high-resolution generation recipes. Repository history shows weights uploaded November 25 and card revisions November 26.",
+      "why_it_matters": "A design-specific model may reduce layout iteration for interface mockups, advertising graphics and presentation visuals.",
+      "caveat": "6B describes the diffusion transformer, not the entire system. The card lists MIT licensing and a high-memory CUDA recipe. No independent rendering quality, hardware or legal validation.",
+      "review_status": "publisher_reviewed_first_party_report",
+      "release_status": "weights_listed",
+      "source_url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+      "publication_date": "2026-11-25",
+      "event_date": "2026-11-25",
+      "discovered_at": "2026-11-29T14:47:51.556Z",
+      "added_to_atlas_at": "2026-11-29T15:30:14Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:ming-image-02-design:2026-11-25"
+    },
+    {
+      "id": "ai-news-merloc-pose-retrieval-2611-34932",
+      "title": "MERLoc uses rendered map views and pose priors for robot localization",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "robotics",
+        "retrieval"
+      ],
+      "summary": "The authors generate reference views from a metric 3D Gaussian Splatting map, encode them in advance and select references using estimated position and view direction. They report lower position error in nine of ten real-data backend/split combinations.",
+      "why_it_matters": "A useful pose prior can avoid visually similar but geographically incorrect matches and reduce online encoding work.",
+      "caveat": "Requires an existing mapped environment and a usable pose prior; authors report a 5 Hz Jetson Orin NX demonstration, not general reliability. Abstract review only.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2611.34932",
+      "publication_date": "2026-11-26",
+      "event_date": "2026-11-25",
+      "discovered_at": "2026-11-29T14:47:51.556Z",
+      "added_to_atlas_at": "2026-11-29T15:30:14Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:merloc-pose-retrieval:2611.34932",
+      "submission_date": "2026-11-25"
+    },
+    {
+      "id": "ai-news-oneocean-marine-robotics-2611-34925",
+      "title": "OneOcean benchmarks marine robot control under data-grounded disturbances",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "robotics",
+        "evaluation"
+      ],
+      "summary": "A proposed simulator combines ocean-floor data, currents and tides with tasks ranging from station-keeping to cooperative inspection and cleanup. The authors compare heuristic, imitation-learning and language-model planning approaches.",
+      "why_it_matters": "Consistent environment data and run manifests could improve comparisons across multi-robot control methods.",
+      "caveat": "Simulation is not a sea trial. Code access, ecological assumptions and reproducibility beyond the abstract were not verified.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2611.34925",
+      "publication_date": "2026-11-26",
+      "event_date": "2026-11-25",
+      "discovered_at": "2026-11-29T14:47:51.556Z",
+      "added_to_atlas_at": "2026-11-29T15:30:14Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:oneocean-marine-robotics:2611.34925",
+      "submission_date": "2026-11-25"
+    },
+    {
+      "id": "ai-news-liquid-d12-omnimodal-2026-11-16",
+      "title": "Liquid AI extends decision models to audio and typed extraction",
+      "category": "models",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "multimodal",
+        "evaluation"
+      ],
+      "summary": "The d1.2 and d1.2-ultra API supports audio input alongside structured tasks such as locating objects, selecting multiple labels and extracting values with evidence spans. The vendor reports calibration measurements across 13 benchmarks.",
+      "why_it_matters": "A typed decision interface can be useful when a workflow requires confidence-based routing or structured extraction rather than free-form prose.",
+      "caveat": "Catch-up from the explicitly outstanding source backlog. Vendor calibration does not transfer automatically across domains; internal task benchmarks are not independent; weights, model size and runtime not verified.",
+      "review_status": "publisher_reviewed_first_party_report",
+      "release_status": "hosted_api_announced",
+      "source_url": "https://www.liquid.ai/blog/d1-2",
+      "publication_date": "2026-11-16",
+      "event_date": "2026-11-16",
+      "discovered_at": "2026-11-29T14:47:51.556Z",
+      "added_to_atlas_at": "2026-11-29T15:30:14Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:liquid-d12-omnimodal:2026-11-16"
+    },
+    {
+      "id": "ai-news-singapore-punggol-robot-trials-2026-11-29",
+      "title": "Singapore district trials robots linked to shared building infrastructure",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "robotics",
+        "applications",
+        "infrastructure"
+      ],
+      "summary": "AFP describes staged cleaning and mapping demonstrations and a food-delivery trial in Punggol Digital District. A May government announcement established the planned multi-operator testbed.",
+      "why_it_matters": "Shared elevator and building services may make urban robot trials more representative of actual deployment constraints.",
+      "caveat": "The demonstration does not establish unattended city-wide service, safety or financial viability. Exact demonstration date not supplied in the November 29 report.",
+      "review_status": "publisher_reviewed_attributed_reporting",
+      "release_status": "controlled_demonstration",
+      "source_url": "https://www.taipeitimes.com/News/biz/archives/2026/11/29/2003868560",
+      "publication_date": "2026-11-29",
+      "event_date": null,
+      "discovered_at": "2026-11-29T14:47:51.556Z",
+      "added_to_atlas_at": "2026-11-29T15:30:14Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:singapore-punggol-robot-trials:2026-11-29"
+    },
+    {
+      "id": "ai-news-korea-chip-export-poll-2026-11-27",
+      "title": "Economists expect AI memory demand to drive Korean export growth",
+      "category": "industry",
+      "tags": [
+        "AI",
+        "hardware",
+        "infrastructure"
+      ],
+      "summary": "A Reuters poll projects November exports to grow 96.8% year over year, with strong demand for memory chips used in AI contributing to the increase.",
+      "why_it_matters": "Memory supply and demand affect accelerator system costs and infrastructure availability.",
+      "caveat": "A forecast, not official monthly results; the report says official figures are due December 1. Broader trade growth cannot be attributed solely to AI.",
+      "review_status": "publisher_reviewed_attributed_reporting",
+      "release_status": "forecast",
+      "source_url": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-seen-posting-fastest-growth-over-50-years-ai-chip-2026-11-27/",
+      "publication_date": "2026-11-27",
+      "event_date": null,
+      "discovered_at": "2026-11-29T14:47:51.556Z",
+      "added_to_atlas_at": "2026-11-29T15:30:14Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:korea-chip-export-poll:2026-11-27"
+    }
+  ],
+  "technologies": [],
+  "terms": [],
+  "site_changes": [],
+  "corrections": []
+}
