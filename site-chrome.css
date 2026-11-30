@@ -570,9 +570,8 @@ body:has(.site-chrome) footer a:focus-visible{
 /* atlas-rail-icons:end */
 
 /* atlas-filter-controls:begin */
-/* Discover's compact toolbar is the source for real native search and filter
-   fields in existing standalone workspaces. Preserve each section's grid and
-   behavior; share field shape, font, focus and explicit theme contrast. */
+/* Shared native fields for interactive and standalone workspaces. Preserve
+   each section's grid and behavior; share field shape, font, focus and theme. */
 :root{
   --atlas-control-surface:#fff;
   --atlas-control-line:#dfe3dc;
@@ -593,6 +592,7 @@ body:has(.site-chrome) footer a:focus-visible{
     --atlas-control-muted:#afbeb2;
   }
 }
+.app-shell .toolbar .filter-row label,
 body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.search-controls) label{
   color:var(--atlas-control-muted);
   font-size:11px;
@@ -601,6 +601,7 @@ body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.se
   line-height:1.35;
   text-transform:uppercase;
 }
+.app-shell .toolbar :is(.query-row input[type="search"],.filter-row select),
 body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.search-controls) :is(input[type="search"],select){
   display:block;
   box-sizing:border-box;
@@ -615,10 +616,18 @@ body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.se
   color:var(--atlas-control-ink);
   font:500 13px/1.4 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
 }
+.app-shell .toolbar .query-row input[type="search"]{margin:0;flex:1}
+.app-shell .toolbar .query-row input[type="search"],
+body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.search-controls) input[type="search"]{
+  min-height:48px;
+  font-size:15px;
+}
+.app-shell .toolbar .query-row input[type="search"]::placeholder,
 body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.search-controls) input[type="search"]::placeholder{
   color:var(--atlas-control-muted);
   opacity:1;
 }
+.app-shell .toolbar :is(.query-row input[type="search"],.filter-row select):focus-visible,
 body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.search-controls) :is(input[type="search"],select):focus-visible{
   outline:3px solid #b76d32;
   outline-offset:2px;
@@ -641,6 +650,7 @@ body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.search-cont
   outline-offset:2px;
 }
 @media (max-width:650px){
+  .app-shell .toolbar :is(.query-row input[type="search"],.filter-row select),
   body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.search-controls) :is(input[type="search"],select){
     min-height:44px;
     font-size:16px; /* avoid iOS auto-zoom while retaining native controls */
