@@ -1963,3 +1963,16 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
   .term-shell > .hero > .eyebrow{font-size:10px;letter-spacing:.12em}
 }
 /* atlas-shared-reference-eyebrow:end */
+
+
+/* atlas-heading-component-spacing:begin */
+/* The shared heading owns its label-to-title spacing. Native templates
+   inherited generic paragraph and h1 top margins, moving their first content
+   down relative to Discover even after the frame insets were unified. */
+main .discover-heading .eyebrow{margin-block-start:0}
+main .discover-heading h1{margin-block-start:0}
+:is(.shell:has(> .site-chrome.nav) > main > header,
+    body:has(> .site-chrome.demo-site-chrome) > main > header) > .discover-heading h1{
+  margin-block-start:0;
+}
+/* atlas-heading-component-spacing:end */

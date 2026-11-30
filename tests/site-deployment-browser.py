@@ -4080,7 +4080,13 @@ with sync_playwright() as p:
         lead_page = lead_context.new_page()
         for width in (320,390,768,1280):
             lead_page.set_viewport_size({'width':width,'height':844})
-            lead_page.goto(base+'index.html')
+            lead_page.goto(base+'index.html', wait_until='load')
+            heading_geometry = """el => {
+                const label=el.querySelector('.eyebrow').getBoundingClientRect();
+                const title=el.querySelector('h1').getBoundingClientRect();
+                return {top:label.top, gap:title.top-label.bottom};
+            }"""
+            heading_reference = lead_page.locator('main .discover-heading').first.evaluate(heading_geometry)
             if width <= 650:
                 lead_page.locator('#discover-mobile-nav > summary').click()
                 lead_page.locator('#discover-mobile-nav a[href="playbooks.html"]').click()
@@ -4102,6 +4108,10 @@ with sync_playwright() as p:
                           && s.maxWidth!=='none'
                           && el.getBoundingClientRect().width<=w
                       }"""))
+                frame = lead_page.locator('main .discover-heading').first.evaluate(heading_geometry)
+                check('Shared heading label baseline '+route+' '+scheme+' '+str(width)+' '+str(frame),
+                      abs(frame['top']-heading_reference['top'])<=1
+                      and abs(frame['gap']-heading_reference['gap'])<=1)
                 if width in (390,1280):
                     lead_page.screenshot(path=str(out/('intro-'+route.split('.')[0]+'-'+scheme+'-'+str(width)+'.png')))
         # On phones, the archive and Catalog Review must share the same

@@ -130,3 +130,15 @@ test('Discover and standalone Games consume the shared desktop inset without cha
   ]) assert.ok(block.includes(rule), rule);
   assert.ok(read('games.css').includes('.is-playing main{padding-top:28px}'));
 });
+
+test('Shared heading component owns label and title top margins before hydration', () => {
+  const css = read('site-chrome.css');
+  const block = css.split('/* atlas-heading-component-spacing:begin */')[1]
+    ?.split('/* atlas-heading-component-spacing:end */')[0];
+  assert.ok(block, 'Shared heading rhythm must not depend on legacy native paragraph margins');
+  assert.ok(block.includes('main .discover-heading .eyebrow{margin-block-start:0}'));
+  assert.ok(block.includes('main .discover-heading h1{margin-block-start:0}'));
+  assert.ok(!block.includes('display:none'));
+  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css));
+  assert.ok(read('tests/site-deployment-browser.py').includes('Shared heading label baseline'));
+});
