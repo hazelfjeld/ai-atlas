@@ -374,21 +374,29 @@ STANDALONE_NAVS = {
 
 
 
-def render_static_rail_bottom(prefix=""):
-    """First-paint native rail bottom matching Discover, including without JS.
-
-    site-theme.js hydrates its existing actions instead of inserting a second
-    bottom. The same fallback builder remains for immutable reference details.
-    """
+def render_rail_bottom(prefix="", *, discover=False):
+    """One first-paint rail bottom; preserve the SPA's live hooks and native links."""
     assert prefix in ("", "../")
+    assert not discover or prefix == ""
+    classes = "sidebar-bottom" if discover else "sidebar-bottom site-chrome__bottom"
+    dot = '<i></i>' if discover else '<i aria-hidden="true"></i>'
+    date_attrs = ' id="snapshot-date"' if discover else ''
+    coverage_href = '#/sources' if discover else prefix + 'index.html#/sources'
+    theme = ('<button id="theme-toggle" class="icon-button" aria-label="Toggle color theme">◐</button>'
+             if discover else '')
     return (
-        '<div class="sidebar-bottom site-chrome__bottom">'
-        '<div class="snapshot"><i aria-hidden="true"></i><span>Research snapshot'
-        '<small>November 1, 2026</small></span></div>'
+        '<div class="' + classes + '">'
+        '<div class="snapshot">' + dot + '<span>Research snapshot'
+        '<small' + date_attrs + '>November 1, 2026</small></span></div>'
         '<p>Sources, not speculation.<br>Tradeoffs, not rankings.</p>'
-        '<a href="' + prefix + 'index.html#/sources">Coverage & collection status ↗</a>'
-        '<div class="sidebar-actions"><span>Curated & sourced</span></div></div>'
+        '<a href="' + coverage_href + '">Coverage & collection status ↗</a>'
+        '<div class="sidebar-actions">' + theme + '<span>Curated & sourced</span></div></div>'
     )
+
+
+def render_static_rail_bottom(prefix=""):
+    """Native rail; site-theme.js hydrates the existing action slot."""
+    return render_rail_bottom(prefix)
 
 
 def render_standalone_nav(path):
@@ -599,9 +607,15 @@ def normalize_discover_sidebar(html, term_count, tech_count):
     )
     secondary = sync_discover_secondary(secondary)
     assert 'data-view="playbooks"' not in secondary, 'Playbooks must appear only once'
+    rail_bottom_end = '</nav><div class="workspace">'
+    old_bottom, workspace = after.split(rail_bottom_end, 1)
+    assert old_bottom.endswith('</div></div>') and old_bottom.count('class="sidebar-actions"') == 1, (
+        'Unexpected Discover rail bottom'
+    )
     normalized = (before + marker + primary_wrapper +
                   render_discover_primary(term_count, tech_count) +
-                  '</div>' + secondary + '</div><div class="sidebar-bottom">' + after)
+                  '</div>' + secondary + '</div>' + render_rail_bottom(discover=True) +
+                  rail_bottom_end + workspace)
     mobile = render_discover_mobile()
     old_button = '<button id="menu-toggle" class="icon-button mobile-only" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false">☰</button>'
     native_pattern = r'<div class="site-mobile-chrome discover-mobile-chrome"[^>]*>.*?</nav></details></div>'

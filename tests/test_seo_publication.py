@@ -197,6 +197,39 @@ class SEOPublication(unittest.TestCase):
                 self.assertIn('data-static="daily" href="whats-new.html"', links)
                 self.assertNotIn('aria-current=', links)
 
+    def test_rail_bottom_is_one_generated_component_with_preserved_route_hooks(self):
+        import re
+        from site_chrome import render_rail_bottom, render_static_rail_bottom
+
+        pattern = re.compile(r'<div class="sidebar-bottom(?: site-chrome__bottom)?">.*?</div></div>', re.S)
+        source = (ROOT / 'index.html').read_text(encoding='utf-8')
+        discover = render_rail_bottom(discover=True)
+        self.assertEqual(pattern.findall(source), [discover])
+        self.assertIn('id="snapshot-date"', discover)
+        self.assertIn('id="theme-toggle"', discover)
+        self.assertIn('href="#/sources"', discover)
+        for prefix in ("", "../"):
+            native = render_rail_bottom(prefix)
+            self.assertEqual(native, render_static_rail_bottom(prefix))
+            self.assertIn('href="' + prefix + 'index.html#/sources"', native)
+            self.assertNotIn('id="theme-toggle"', native)
+            self.assertNotIn('id="snapshot-date"', native)
+        pages = [ROOT / name for name in (
+            'whats-new.html', 'research.html', 'about.html', 'games.html',
+            'technologies.html', 'playbooks.html', 'demo.html', 'hardware-review.html',
+            'catalog-review.html',
+        )] + list((ROOT / 'terms').glob('*.html')) + list((ROOT / 'technology').glob('*.html'))
+        for page in pages:
+            with self.subTest(page=page.relative_to(ROOT)):
+                prefix = "" if page.parent == ROOT else "../"
+                self.assertEqual(pattern.findall(page.read_text(encoding='utf-8')), [render_rail_bottom(prefix)])
+        offline = (ROOT / 'downloads' / 'Atlas_Demo_Offline.html').read_text(encoding='utf-8')
+        self.assertEqual(pattern.findall(offline), [discover])
+        pub = json.loads((ROOT / 'publication.json').read_text(encoding='utf-8'))['published_counts']
+        drifted = source.replace('Coverage & collection status ↗', 'Stale rail label', 1)
+        self.assertNotEqual(drifted, source)
+        self.assertEqual(normalize_discover_sidebar(drifted, pub['terms'], pub['technologies']), source)
+
     def test_discovery_is_in_the_initial_html_and_has_crawlable_content_links(self):
         source = (ROOT/'index.html').read_text(encoding='utf-8')
         page = Page(source)
