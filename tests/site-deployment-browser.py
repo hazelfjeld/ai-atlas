@@ -645,6 +645,32 @@ with sync_playwright() as p:
             intro_page.goto(base + 'index.html', wait_until='load')
             discover_top = intro_page.locator('.discover-heading').first.evaluate(
                 'el => el.getBoundingClientRect().top')
+            # Long labels on native pages may wrap naturally. Discover's short
+            # label must not be squeezed by the adjacent optional daily link.
+            heading_geometry = intro_page.locator('.discover-heading').first.evaluate("""el => {
+                const label = el.querySelector('.eyebrow');
+                const title = el.querySelector('h1').getBoundingClientRect();
+                const action = el.querySelector('.edition-link');
+                const button = action.getBoundingClientRect();
+                return {labelHeight: label.getBoundingClientRect().height,
+                        lineHeight: parseFloat(getComputedStyle(label).lineHeight),
+                        titleTop: title.top, titleBottom: title.bottom,
+                        actionTop: button.top, actionHeight: button.height,
+                        actionRight: button.right,
+                        labelBottom: label.getBoundingClientRect().bottom};
+            }""")
+            check('Shared compact heading action geometry ' + scheme + ' ' + str(width),
+                  heading_geometry['labelHeight'] <= heading_geometry['lineHeight'] + 1
+                  and abs(heading_geometry['titleTop'] - heading_geometry['labelBottom'] - 11) <= 2
+                  and heading_geometry['actionHeight'] >= 44
+                  and heading_geometry['actionRight'] <= width
+                  and (heading_geometry['actionTop'] >= heading_geometry['titleBottom']
+                       if width == 320 else heading_geometry['actionTop'] < heading_geometry['titleBottom']))
+            intro_page.locator('.discover-heading > .edition-link').click()
+            check('Shared compact heading archive link works without scripts ' + scheme + ' ' + str(width),
+                  intro_page.url.endswith('whats-new.html')
+                  and intro_page.locator('main h1').is_visible())
+            intro_page.go_back(wait_until='load')
             for route in (
                 'about.html',
                 'terms/index.html',

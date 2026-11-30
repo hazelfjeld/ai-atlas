@@ -2153,3 +2153,13 @@ body:has(.site-chrome) :is(#loading-status,#tech-status,#status.playbook-status)
   overflow-wrap:anywhere;
 }
 /* atlas-shared-catalog-recovery:end */
+
+/* atlas-responsive-heading-actions:begin */
+/* Keep the shared heading label and title together at narrow widths. The
+   optional editorial action wraps as a unit instead of squeezing the title. */
+@media (max-width:650px){
+  .discover-heading{flex-wrap:wrap;row-gap:4px}
+  .discover-heading > :first-child{min-width:0;max-width:100%}
+  .discover-heading > .edition-link{display:inline-flex;align-items:center;min-height:44px;max-width:100%;white-space:normal;padding-block:0}
+}
+/* atlas-responsive-heading-actions:end */

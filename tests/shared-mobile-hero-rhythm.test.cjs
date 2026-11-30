@@ -32,3 +32,17 @@ test('Research and Playbooks share Discover compact first-content rhythm at mobi
   const offline=read('downloads/Atlas_Demo_Offline.html');
   assert.ok(offline.includes(css),'offline standalone reproduces the shared style exactly');
 });
+
+
+test('shared mobile editorial heading lets an optional action wrap without squeezing the title', () => {
+  const css = read('site-chrome.css');
+  const block = css.split('/* atlas-responsive-heading-actions:begin */')[1]
+    ?.split('/* atlas-responsive-heading-actions:end */')[0];
+  assert.ok(block);
+  assert.match(block, /@media \(max-width:650px\)/);
+  assert.ok(block.includes('.discover-heading{flex-wrap:wrap;row-gap:4px}'));
+  assert.ok(block.includes('.discover-heading > :first-child{min-width:0;max-width:100%}'));
+  assert.match(block, /\.discover-heading > \.edition-link\{[^}]*min-height:44px[^}]*white-space:normal/);
+  assert.match(read('index.html'), /<a class="edition-link" href="whats-new.html">/);
+  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css));
+});
