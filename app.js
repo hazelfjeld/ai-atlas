@@ -244,12 +244,6 @@ function setMobileNavOpen(open,restoreFocus=false){
 function closeMobileNavigation(restoreFocus=false){setMobileNavOpen(false,restoreFocus);}
 // The shared native drawer uses site-theme.js for Escape, focus containment,
 // background inertness, outside dismissal and orientation changes.
-$('discover-mobile-nav').addEventListener('click',e=>{
- const link=e.target.closest('a[href^="#/"]');
- if(link&&link.getAttribute('href')===location.hash&&$('discover-mobile-nav').open){
-   closeMobileNavigation(true);
- }
-});
 dialog.addEventListener('cancel',e=>{e.preventDefault();closeRecord();});dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeRecord();}});
 window.addEventListener('hashchange',route);route();
 // Finish a slash-to-search journey only after catalog hydration. Consume the

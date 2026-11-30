@@ -2926,17 +2926,16 @@ document.addEventListener('click', event => {
   normalizeResearchEarlyLink(event);
   if (event.defaultPrevented || event.button !== 0 || event.ctrlKey ||
       event.metaKey || event.altKey || event.shiftKey) return;
-  dismissPendingDiscoverRoute(event);
+  dismissSharedHashDrawer(event);
   if (!event.target?.closest?.('a.site-mobile-chrome__search[href]')) return;
   rememberSearchFocus();
 });
 
-// The shared drawer must release the workspace on deliberate same-document
-// navigation even while the catalog is pending. Hydrated app.js already
-// owns that route transition; do not disturb external links or modified clicks.
-function dismissPendingDiscoverRoute(event) {
-  if (!document.getElementById?.('catalog-loading')) return;
-  const link = event.target?.closest?.('#discover-mobile-nav[open] a[href^="#/"]');
+// The shared drawer owns deliberate local hash navigation before and after
+// hydration, including resetting filters within the same workspace. Leave
+// cross-document links, downloads and modified activations to the browser.
+function dismissSharedHashDrawer(event) {
+  const link = event.target?.closest?.('details.site-mobile-chrome__nav[open] a[href^="#/"]');
   if (!link || link.hasAttribute('download') || (link.target && link.target !== '_self')) return;
   const sameRoute = link.getAttribute('href') === window.location.hash;
   closeSharedDrawers({restoreFocus:true});
@@ -4095,12 +4094,6 @@ function setMobileNavOpen(open,restoreFocus=false){
 function closeMobileNavigation(restoreFocus=false){setMobileNavOpen(false,restoreFocus);}
 // The shared native drawer uses site-theme.js for Escape, focus containment,
 // background inertness, outside dismissal and orientation changes.
-$('discover-mobile-nav').addEventListener('click',e=>{
- const link=e.target.closest('a[href^="#/"]');
- if(link&&link.getAttribute('href')===location.hash&&$('discover-mobile-nav').open){
-   closeMobileNavigation(true);
- }
-});
 dialog.addEventListener('cancel',e=>{e.preventDefault();closeRecord();});dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeRecord();}});
 window.addEventListener('hashchange',route);route();
 // Finish a slash-to-search journey only after catalog hydration. Consume the

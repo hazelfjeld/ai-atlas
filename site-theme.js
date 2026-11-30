@@ -481,17 +481,16 @@ document.addEventListener('click', event => {
   normalizeResearchEarlyLink(event);
   if (event.defaultPrevented || event.button !== 0 || event.ctrlKey ||
       event.metaKey || event.altKey || event.shiftKey) return;
-  dismissPendingDiscoverRoute(event);
+  dismissSharedHashDrawer(event);
   if (!event.target?.closest?.('a.site-mobile-chrome__search[href]')) return;
   rememberSearchFocus();
 });
 
-// The shared drawer must release the workspace on deliberate same-document
-// navigation even while the catalog is pending. Hydrated app.js already
-// owns that route transition; do not disturb external links or modified clicks.
-function dismissPendingDiscoverRoute(event) {
-  if (!document.getElementById?.('catalog-loading')) return;
-  const link = event.target?.closest?.('#discover-mobile-nav[open] a[href^="#/"]');
+// The shared drawer owns deliberate local hash navigation before and after
+// hydration, including resetting filters within the same workspace. Leave
+// cross-document links, downloads and modified activations to the browser.
+function dismissSharedHashDrawer(event) {
+  const link = event.target?.closest?.('details.site-mobile-chrome__nav[open] a[href^="#/"]');
   if (!link || link.hasAttribute('download') || (link.target && link.target !== '_self')) return;
   const sameRoute = link.getAttribute('href') === window.location.hash;
   closeSharedDrawers({restoreFocus:true});
