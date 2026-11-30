@@ -1,7 +1,7 @@
 (async () => {
 'use strict';
 let D;
-try { D = await window.ATLAS_READY; } catch(error) { const page = document.getElementById('page'); page.textContent = 'Catalog could not load: ' + error.message + ' No incomplete catalog is shown. '; const retry = document.createElement('button'); retry.textContent = 'Retry loading'; retry.onclick = () => location.reload(); page.append(retry); return; }
+try { D = await window.ATLAS_READY; } catch(error) { const page = document.getElementById('page'); page.classList.add('catalog-recovery'); page.setAttribute('role','status'); page.textContent = 'Catalog could not load: ' + error.message + ' No incomplete catalog is shown. '; const retry = document.createElement('button'); retry.textContent = 'Retry loading'; retry.onclick = () => location.reload(); page.append(retry); return; }
 const C=window.AtlasCore;
 document.getElementById('page').removeAttribute('role');
 if(document.getElementById('catalog-loading'))document.getElementById('catalog-loading').remove();

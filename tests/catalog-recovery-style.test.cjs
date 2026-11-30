@@ -1,0 +1,34 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const read = name => fs.readFileSync(path.join(__dirname, '..', name), 'utf8');
+
+test('failed workspace catalog announces recovery and preserves Retry', async () => {
+  const classes = new Set(), attrs = {}, children = [];
+  let reloads = 0;
+  const page = {classList:{add: value => classes.add(value)}, setAttribute:(key,value)=>attrs[key]=value, append: child=>children.push(child)};
+  const document = {getElementById: id => {assert.equal(id,'page'); return page;}, createElement: tag => {assert.equal(tag,'button'); return {};}};
+  const window = {ATLAS_READY: Promise.reject(new Error('HTTP 503'))};
+  await vm.runInNewContext(read('app.js'), {window,document,location:{reload:()=>reloads++}});
+  assert.ok(classes.has('catalog-recovery'));
+  assert.equal(attrs.role,'status');
+  assert.match(page.textContent,/HTTP 503/);
+  assert.equal(children.length,1);
+  assert.equal(children[0].textContent,'Retry loading');
+  children[0].onclick();
+  assert.equal(reloads,1);
+});
+
+test('shared recovery styling includes all four workspaces and stays synchronized offline', () => {
+  const css = read('site-chrome.css');
+  const block = css.split('/* atlas-shared-catalog-recovery:begin */')[1].split('/* atlas-shared-catalog-recovery:end */')[0];
+  assert.ok(block.includes('#page.catalog-recovery:has(> button)'));
+  assert.ok(block.includes(':is(#loading-status,#tech-status,#status.playbook-status):has(> button)'));
+  assert.ok(block.includes('min-height:44px'));
+  assert.ok(block.includes('var(--atlas-control-surface)'));
+  assert.ok(block.includes(':focus-visible'));
+  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css));
+  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(read('app.js').replace(/<\/script/g,'<\\/script')));
+});

@@ -2368,6 +2368,52 @@ body:has(.site-chrome) :is(#tech-results,#results,#playbook-results) > p.empty{
 }
 .app-shell .empty p:last-child{margin-bottom:0}
 /* atlas-shared-empty-state:end */
+
+/* atlas-shared-catalog-recovery:begin */
+/* A direct Retry button exists only on the failed catalog status. Keep normal
+   loading, verified counts, and script-free previews in their original flow. */
+.app-shell #page.catalog-recovery:has(> button),
+body:has(.site-chrome) :is(#loading-status,#tech-status,#status.playbook-status):has(> button){
+  box-sizing:border-box;
+  display:block;
+  flex:1 1 100%;
+  min-width:0;
+  width:100%;
+  margin:18px 0 14px;
+  padding:clamp(16px,3vw,24px);
+  border:1px solid var(--atlas-control-line);
+  border-radius:12px;
+  background:var(--atlas-control-surface);
+  color:var(--atlas-control-ink);
+  font:500 13px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  overflow-wrap:anywhere;
+}
+.app-shell #page.catalog-recovery > button,
+body:has(.site-chrome) :is(#loading-status,#tech-status,#status.playbook-status) > button{
+  box-sizing:border-box;
+  display:inline-block;
+  min-height:44px;
+  max-width:100%;
+  margin:8px 6px 4px 0;
+  padding:9px 13px;
+  border:1px solid var(--atlas-control-line);
+  border-radius:7px;
+  background:var(--atlas-control-surface);
+  color:var(--atlas-control-ink);
+  font:600 13px/1.35 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  white-space:normal;
+  cursor:pointer;
+}
+.app-shell #page.catalog-recovery > button:focus-visible,
+body:has(.site-chrome) :is(#loading-status,#tech-status,#status.playbook-status) > button:focus-visible{
+  outline:3px solid #b76d32;
+  outline-offset:2px;
+}
+body:has(.site-chrome) :is(#loading-status,#tech-status,#status.playbook-status) > a{
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+/* atlas-shared-catalog-recovery:end */
 </style><script>/* Enhance the native dropdown only when scripts can make its drawer modal.
    Without JavaScript, keep the accessible, nonmodal <details> fallback. */
 document.documentElement.classList?.add('atlas-enhanced');
@@ -3775,7 +3821,7 @@ function syncCanonicalResearchEntry() {
 (async () => {
 'use strict';
 let D;
-try { D = await window.ATLAS_READY; } catch(error) { const page = document.getElementById('page'); page.textContent = 'Catalog could not load: ' + error.message + ' No incomplete catalog is shown. '; const retry = document.createElement('button'); retry.textContent = 'Retry loading'; retry.onclick = () => location.reload(); page.append(retry); return; }
+try { D = await window.ATLAS_READY; } catch(error) { const page = document.getElementById('page'); page.classList.add('catalog-recovery'); page.setAttribute('role','status'); page.textContent = 'Catalog could not load: ' + error.message + ' No incomplete catalog is shown. '; const retry = document.createElement('button'); retry.textContent = 'Retry loading'; retry.onclick = () => location.reload(); page.append(retry); return; }
 const C=window.AtlasCore;
 document.getElementById('page').removeAttribute('role');
 if(document.getElementById('catalog-loading'))document.getElementById('catalog-loading').remove();
