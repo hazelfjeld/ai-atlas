@@ -632,6 +632,7 @@ body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.se
   outline:3px solid #b76d32;
   outline-offset:2px;
 }
+.app-shell .toolbar .query-row > button[data-action="reset"],
 body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.search-controls) > button{
   box-sizing:border-box;
   min-height:42px;
@@ -642,9 +643,11 @@ body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.search-cont
   color:var(--atlas-control-ink);
   font:600 12px/1.35 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
 }
+.app-shell .toolbar .query-row > button[data-action="reset"]:hover:not(:disabled),
 body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.search-controls) > button:hover:not(:disabled){
   border-color:var(--atlas-footer-accent,#27664e);
 }
+.app-shell .toolbar .query-row > button[data-action="reset"]:focus-visible,
 body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.search-controls) > button:focus-visible{
   outline:3px solid #b76d32;
   outline-offset:2px;
@@ -655,12 +658,29 @@ body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.search-cont
     min-height:44px;
     font-size:16px; /* avoid iOS auto-zoom while retaining native controls */
   }
+  .app-shell .toolbar .query-row > button[data-action="reset"],
   body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.search-controls) > button{
     min-height:44px;
     font-size:16px; /* keep Reset/Export legible and avoid iOS focus zoom */
   }
 }
 /* atlas-filter-controls:end */
+
+/* atlas-filter-frame:begin */
+/* Keep the archive's existing disclosure panel; match the collection
+   toolbars to the Discover workspace without changing their grid or actions. */
+.app-shell .toolbar,
+body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls){
+  padding:17px;
+  border:1px solid var(--atlas-control-line);
+  border-radius:11px;
+  background:var(--atlas-control-surface);
+}
+@media (max-width:650px){
+  .app-shell .toolbar,
+  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls){padding:13px}
+}
+/* atlas-filter-frame:end */
 
 /* atlas-info-callouts:begin */
 /* Align research, candidate-review, evidence and generated reference notes
