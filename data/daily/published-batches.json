@@ -2489,7 +2489,7 @@
       "edition_date": "2026-11-30",
       "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_recent_archive_dedup_primary_source_public_listing_review",
       "status": "partially_published_7_news_4_news_5_catalog_deferred",
-      "publication_outcome": "immutable_revision_1_pending_production_verification",
+      "publication_outcome": "immutable_revision_1_cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-11-30-v1",
       "accepted_news_ids": [
         "ai-news-pocketrl-memory-efficient-rlvr-2611-37942",
@@ -2539,8 +2539,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-11-30T14:25:00Z",
           "note": "Seven source-reviewed reports; four news and five catalog proposals deferred. Edition SHA-256 341c8909879c9cc1579bb740219b2e9b53a1f07e4c3e50ee7a75658d4243fca2, 22464 UTF-8 bytes. Public verification pending."
+        },
+        {
+          "edition": "2026-11-30-v1",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 83b0e5178bd40efe8225f65c1dfeb949126e822f passed Cloudflare workflow 46438887922 on November 30, 2026: 519 exact HTTP assets per hostname across three production hosts; hosted archive reader, permalink, script-free recovery, responsive light/dark navigation and Games checks passed. Catalog/GitHack workflow 46438887918 passed, including the immutable November 30 edition. Production workflow reported completed at 2026-11-30T14:50:17Z. Independent direct retrieval of the dated permalink unavailable. Immutable edition SHA-256 341c8909879c9cc1579bb740219b2e9b53a1f07e4c3e50ee7a75658d4243fca2, 22464 UTF-8 bytes.",
+          "verified_at": "2026-11-30T14:50:17Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-11-30T14:50:17Z",
+      "production_verified_revision": 1,
+      "last_verified_at": "2026-11-30T14:50:17Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-11-30&revision=1",
+      "production_commit": "83b0e5178bd40efe8225f65c1dfeb949126e822f",
+      "production_workflow_run_id": 46438887922,
+      "githack_workflow_run_id": 46438887918,
+      "verification_scope": "Exact main 83b0e5178bd40efe8225f65c1dfeb949126e822f passed Cloudflare workflow 46438887922 on November 30, 2026: 519 exact HTTP assets per hostname across three production hosts; hosted archive reader, permalink, script-free recovery, responsive light/dark navigation and Games checks passed. Catalog/GitHack workflow 46438887918 passed, including the immutable November 30 edition. Production workflow reported completed at 2026-11-30T14:50:17Z. Independent direct retrieval of the dated permalink unavailable. Immutable edition SHA-256 341c8909879c9cc1579bb740219b2e9b53a1f07e4c3e50ee7a75658d4243fca2, 22464 UTF-8 bytes."
     }
   ]
 }
