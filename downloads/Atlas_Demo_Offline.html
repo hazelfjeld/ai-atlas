@@ -2498,6 +2498,19 @@ document.addEventListener('DOMContentLoaded', () => {
   main.after(footer);
 });
 
+// Reference articles have a real current-page breadcrumb. Their shared rails
+// identify a parent workspace, not the article URL. Normalize both together
+// after the shared title is established, without changing generated HTML.
+function syncReferenceParentSelection(chrome) {
+  if (!document.querySelector('main.term-shell .breadcrumb-links > span[aria-current="page"]')) return;
+  const desktop = document.querySelectorAll('.site-chrome .site-chrome__links a[aria-current="page"]');
+  const mobile = chrome.querySelectorAll('.site-mobile-chrome__menu a[aria-current="page"]');
+  if (desktop.length !== 1 || mobile.length !== 1) return;
+  const href = desktop[0].getAttribute('href');
+  if (!href || mobile[0].getAttribute('href') !== href) return;
+  for (const link of [desktop[0], mobile[0]]) link.setAttribute('aria-current', 'location');
+}
+
 // Use one DOM-backed workspace title for every native page family, including
 // generated concept and technology references. The earlier CSS-only pseudo
 // heading was visible but unavailable as text to assistive technology. Keep
@@ -3170,6 +3183,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // accessible workspace identity from its existing canonical title source.
   chrome.setAttribute('aria-label', 'AI Updates mobile header · ' + label);
   ensureSharedWorkspaceTitle(chrome, label);
+  syncReferenceParentSelection(chrome);
   // Every shared mobile menu should announce the same current workspace as
   // its visible header. Native reference pages still carry a generic
   // script-free summary label; normalize it centrally after hydration instead
