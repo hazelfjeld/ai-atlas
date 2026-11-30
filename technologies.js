@@ -3,6 +3,7 @@
 const $ = id => document.getElementById(id);
 const records = [], selected = new Set();
 let releaseUpdates = Object.create(null);
+let catalogReady = false;
 let matches = [], visible = 40, prepared = 300, snapshot = '';
 const norm = value => String(value ?? '').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase();
 function el(tag, value, className) { const node = document.createElement(tag); if (value !== undefined) node.textContent = value; if (className) node.className = className; return node; }
@@ -85,6 +86,7 @@ function anchor() {
  if (target) { const details = target.querySelector('details'); if(details) details.open = true; target.scrollIntoView({block:'start'}); }
 }
 function draw() {
+ if (!catalogReady) return;
  $('tech-results').replaceChildren(...matches.slice(0,visible).map(card));
  if (!matches.length) $('tech-results').append(el('p','No matching technologies. Try broader terms or reset the filters.','empty'));
  $('show-more').hidden = matches.length <= visible;
@@ -94,6 +96,7 @@ function draw() {
  $('tech-export').disabled = records.length === 0;
 }
 function render(reset=true) {
+ if (!catalogReady) return;
  if(reset) visible=40;
  const words = norm($('tech-search').value).trim().split(/\s+/).filter(Boolean);
  const section=$('tech-section').value,tag=$('tech-tag').value,stage=$('tech-stage').value;
@@ -116,6 +119,7 @@ function compare() {
  $('compare-dialog').showModal();
 }
 function download() {
+ if (!catalogReady) return;
  const url=URL.createObjectURL(new Blob([JSON.stringify(matches,null,2)],{type:'application/json'}));
  const a=el('a');a.href=url;a.download='atlas-technologies.json';document.body.append(a);a.click();a.remove();
  setTimeout(()=>URL.revokeObjectURL(url),2000);
@@ -148,8 +152,14 @@ async function start() {
     for(const r of records) for(const v of (Array.isArray(r[field])?r[field]:[r[field]])) if(v) values.add(v);
     for(const v of [...values].sort()) $(''+id).add(new Option(v,v));
   }
+  catalogReady = true;
   render(); anchor();
  } catch(error) {
+  catalogReady = false;
+  $('tech-export').disabled = true;
+  $('compare-button').disabled = true;
+  $('show-more').hidden = true;
+  $('tech-results').textContent = '';
   $('tech-status').textContent = 'Technology catalog unavailable: ' + error.message + ' No unverified partial data is displayed.';
   const retry = el('button', 'Retry loading'); retry.type = 'button'; retry.onclick = () => location.reload();
   const archive = el('a', 'Browse static technology profiles'); archive.href = 'technology/index.html';

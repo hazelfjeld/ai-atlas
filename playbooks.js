@@ -2,6 +2,7 @@
 'use strict';
 const $ = id => document.getElementById(id);
 let records = [], matching = [];
+let catalogReady = false;
 const norm = value => String(value ?? '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
 function el(tag, value, className) { const n = document.createElement(tag); if (value !== undefined) n.textContent = value; if (className) n.className = className; return n; }
 async function getBytes(path) {
@@ -28,6 +29,7 @@ function drawRecord(record) {
 }
 function restoreAnchor() { const id = decodeURIComponent(location.hash.slice(1)); if (!/^PB-\d{2}$/.test(id)) return; const record = document.getElementById(id); if (record) { const details = record.querySelector('details'); if (details) details.open = true; record.scrollIntoView({block:'start'}); } }
 function render() {
+ if (!catalogReady) return;
  const words = norm($('search').value).trim().split(/\s+/).filter(Boolean);
  const tag = $('tag').value;
  matching = records.filter(r => (!tag || r.tags.includes(tag)) && words.every(w => norm([r.title,r.problem,r.rationale,r.first_step,r.validation,r.caveat,...r.technologies,...r.tags].join(' ')).includes(w)));
@@ -57,9 +59,13 @@ async function load() {
   records = all.sort((a,b) => a.id.localeCompare(b.id));
   const tags = [...new Set(records.flatMap(r => r.tags))].sort();
   for (const tag of tags) $('tag').add(new Option(tag,tag));
-  $('export').disabled = false;
+  catalogReady = true;
   render();
+  $('export').disabled = false;
  } catch(error) {
+  catalogReady = false;
+  $('export').disabled = true;
+  $('playbook-results').textContent = '';
   $('status').textContent = 'The published playbook catalog could not be verified: ' + error.message + ' No partial data is shown.';
   const retry = el('button', 'Retry loading'); retry.type = 'button'; retry.onclick = () => location.reload();
   const raw = el('a', 'Open preserved playbook records (raw JSON; not verified in this session)'); raw.href = 'data/playbooks-01.json';
@@ -70,6 +76,7 @@ $('search').addEventListener('input', render);
 $('tag').addEventListener('change', render);
 $('reset').onclick = () => { $('search').value = ''; $('tag').value = ''; render(); };
 $('export').onclick = () => {
+ if (!catalogReady) return;
  const url = URL.createObjectURL(new Blob([JSON.stringify(matching,null,2)],{type:'application/json'})); const a = el('a'); a.download = 'atlas-playbooks.json'; a.href = url; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url),3000);
 };
 window.addEventListener('hashchange', restoreAnchor);

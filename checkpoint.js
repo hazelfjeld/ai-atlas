@@ -105,7 +105,11 @@ async function start() {
   // Keep the same verified-content handoff as the daily archive: only hide
   // source-backed preview cards once every catalog checksum and render succeeds.
   document.documentElement.classList.add('atlas-research-ready');
+  $('export').disabled = false;
  } catch (error) {
+  manifest = undefined;
+  $('export').disabled = true;
+  $('results').textContent = '';
   $('loading-status').textContent = 'Catalog could not load: ' + error.message + ' No incomplete catalog is being presented as complete.';
   const retry = element('button', 'Retry loading'); retry.type = 'button'; retry.onclick = () => location.reload(); $('loading-status').append(document.createTextNode(' '), retry);
   const raw = element('a', 'Open preserved research records (raw JSON; not verified in this session)');
@@ -115,7 +119,8 @@ async function start() {
 }
 $('query').addEventListener('input', render); $('topic').addEventListener('change', render); $('kind').addEventListener('change', render);
 $('reset').onclick = () => { $('query').value = ''; $('topic').value = ''; $('kind').value = ''; render(); };
-$('export').onclick = () => download('atlas-' + view + '.json', current);
+$('export').disabled = true;
+$('export').onclick = () => { if (manifest) download('atlas-' + view + '.json', current); };
 $('close-detail').onclick = () => $('detail').close();
 window.addEventListener('hashchange', route);
 // The shared site-theme.js owns '/' on every page: it opens the real Discover
