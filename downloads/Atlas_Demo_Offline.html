@@ -2370,14 +2370,19 @@ body:has(.site-chrome) :is(#tech-results,#results,#playbook-results) > p.empty{
 /* atlas-shared-empty-state:end */
 
 /* atlas-shared-catalog-recovery:begin */
-/* A direct Retry button exists only on the failed catalog status. Keep normal
-   loading, verified counts, and script-free previews in their original flow. */
+/* Pending and failed verification reuse the same status panel. Native export
+   controls remain disabled until verified data loads; Retry distinguishes failure.
+   Discover's existing first-paint visibility and script-free previews stay intact. */
 .app-shell #page.catalog-recovery:has(> button),
-body:has(.site-chrome) :is(#loading-status,#tech-status,#status.playbook-status):has(> button){
+body:has(.site-chrome) :is(#loading-status,#tech-status,#status.playbook-status):has(> button),
+html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading,
+html.atlas-enhanced body:has(.site-chrome):has(#export:disabled) :is(#loading-status,#status.playbook-status):not(:has(> button)),
+html.atlas-enhanced body:has(.site-chrome):has(#tech-export:disabled) #tech-status:not(:has(> button)){
   box-sizing:border-box;
   display:block;
   flex:1 1 100%;
   min-width:0;
+  min-height:0;
   width:100%;
   margin:18px 0 14px;
   padding:clamp(16px,3vw,24px);
