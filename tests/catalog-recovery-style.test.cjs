@@ -30,5 +30,5 @@ test('shared recovery styling includes all four workspaces and stays synchronize
   assert.ok(block.includes('var(--atlas-control-surface)'));
   assert.ok(block.includes(':focus-visible'));
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css));
-  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(read('app.js').replace(/<\/script/g,'<\\/script')));
+  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(read('app.js').replace('href="technology/index.html"', 'href="#/technologies"').replace(/<\/script/g,'<\\/script')));
 });
