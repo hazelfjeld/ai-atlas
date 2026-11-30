@@ -912,6 +912,8 @@ body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.se
   outline:3px solid #b76d32;
   outline-offset:2px;
 }
+.app-shell .result-actions > button,
+body:has(.site-chrome) :is(.tech-actions > div > button,.results-bar > button),
 .app-shell .toolbar .query-row > button[data-action="reset"],
 body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.search-controls) > button{
   box-sizing:border-box;
@@ -923,10 +925,14 @@ body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.search-cont
   color:var(--atlas-control-ink);
   font:600 12px/1.35 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
 }
+.app-shell .result-actions > button:hover:not(:disabled),
+body:has(.site-chrome) :is(.tech-actions > div > button,.results-bar > button):hover:not(:disabled),
 .app-shell .toolbar .query-row > button[data-action="reset"]:hover:not(:disabled),
 body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.search-controls) > button:hover:not(:disabled){
   border-color:var(--atlas-footer-accent,#27664e);
 }
+.app-shell .result-actions > button:focus-visible,
+body:has(.site-chrome) :is(.tech-actions > div > button,.results-bar > button):focus-visible,
 .app-shell .toolbar .query-row > button[data-action="reset"]:focus-visible,
 body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.search-controls) > button:focus-visible{
   outline:3px solid #b76d32;
@@ -938,6 +944,8 @@ body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.search-cont
     min-height:44px;
     font-size:16px; /* avoid iOS auto-zoom while retaining native controls */
   }
+  .app-shell .result-actions > button,
+  body:has(.site-chrome) :is(.tech-actions > div > button,.results-bar > button),
   .app-shell .toolbar .query-row > button[data-action="reset"],
   body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.search-controls) > button{
     min-height:44px;
@@ -961,6 +969,44 @@ body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .control
   body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls){padding:13px}
 }
 /* atlas-filter-frame:end */
+
+/* atlas-shared-result-row:begin */
+/* Match Discover's result metadata and reuse the filter action buttons.
+   Keep the native Playbooks export in its toolbar, and preserve live status,
+   disabled states, retry links and script-free visibility. */
+.app-shell .result-bar,
+body:has(.site-chrome) :is(.tech-actions,.results-bar,.playbook-status){
+  margin:18px 0 14px;
+  color:var(--atlas-control-muted);
+  font:500 13px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  overflow-wrap:anywhere;
+}
+.app-shell .result-bar,
+body:has(.site-chrome) :is(.tech-actions,.results-bar){
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+.app-shell .result-bar > #result-count,
+body:has(.site-chrome) :is(.tech-status,.results-bar > #result-count){
+  flex:1 1 12rem;
+  min-width:0;
+  font:inherit;
+  color:inherit;
+}
+.app-shell .result-actions,
+body:has(.site-chrome) .tech-actions > div{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  min-width:0;
+  max-width:100%;
+}
+@media(max-width:650px){
+  .app-shell .result-bar,
+  body:has(.site-chrome) :is(.tech-actions,.results-bar){align-items:flex-start}
+}
+/* atlas-shared-result-row:end */
 
 /* atlas-info-callouts:begin */
 /* Align research, candidate-review, evidence and generated reference notes
