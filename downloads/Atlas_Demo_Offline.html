@@ -3754,6 +3754,8 @@ function syncCanonicalResearchEntry() {
     else if (action === 'match-again') startMatch();
   });
   document.addEventListener('keydown', event => {
+    // The shared mobile navigation is modal; its keyboard input must not play the game behind it.
+    if (event.defaultPrevented || document.querySelector('details.site-mobile-chrome__nav[open]')) return;
     if (mode === 'flashcards' && !document.querySelector('dialog[open]') && !event.altKey && !event.ctrlKey && !event.metaKey && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName) && ['ArrowLeft', 'ArrowRight'].includes(event.key)) {
       event.preventDefault(); navigateFlashcards(event.key === 'ArrowLeft' ? -1 : 1); return;
     }
