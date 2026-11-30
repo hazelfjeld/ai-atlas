@@ -1,0 +1,865 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261130-141900z-source-review-a",
+  "edition_date": "2026-11-30",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-11-30T14:19:00Z",
+  "coverage_start": "2026-11-29T12:47:51.556Z",
+  "coverage_end": "2026-11-30T14:19:00Z",
+  "coverage_status": "partial",
+  "coverage_note": "Bounded current interval with two-hour lookback from previous attempted cutoff, not a successful cutoff. Public arXiv listing date November 30 differs from November 26-27 submission dates. Historical recovery since November 1 remains incomplete; catch-up report explicitly marked. Unconfirmed company reports remain pending.",
+  "overlap_lookback_start": "2026-11-29T12:47:51.556Z",
+  "sources_checked": [
+    {
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CL/recent",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/recent",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CV/recent",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://arxiv.org/list/eess.AS/recent",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37942",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://dualverse-ai.github.io/pocketrl/",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37957",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://multiverse-benchmark.com/",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37955",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37948",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://microsoft.github.io/CogACT2/",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.36094",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37956",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-of-Directors-Establishes-National-Security-and-Export-Control-Oversight-Committee/default.aspx",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://www.reuters.com/legal/transactional/chip-startup-nuvacore-raises-more-than-200-million-22-billion-valuation-build-2026-11-30/",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37917",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm/releases",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12864",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://huggingface.co/blog",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://www.anthropic.com/news",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    },
+    {
+      "url": "https://www.anthropic.com/responsible-scaling-policy/roadmap",
+      "status": "success",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?max_results=5&search_query=cat%3Acs.LG",
+      "status": "failed_or_incomplete",
+      "error": "Metadata API inaccessible; category listings and individual abstracts used instead.",
+      "checked_at": "2026-11-30T14:19:00Z"
+    },
+    {
+      "url": "https://www.anthropic.com/news",
+      "status": "failed_or_incomplete",
+      "error": "Newsroom accessible but matching November 30 primary policy text not located.",
+      "checked_at": "2026-11-30T14:19:00Z"
+    }
+  ],
+  "source_health_note": "Six dated arXiv categories and individual abstracts reviewed; first pages only. Main catalog manifest and source indexes, receipt ledger and seven recent staged batches checked; full historical URL and alias audit incomplete. Honeypot training paper deferred as ICML 2026 publication predates today's arXiv posting. No paid APIs.",
+  "coverage_backlog": [
+    "Recover historical intervals since November 1 in bounded batches, including missing November 4-6; successful cutoff remains null.",
+    "Verify primary Anthropic policy, Nvidia tracking release, Nuvacore funding date and Samsung prototype announcement; retain unresolved allegations as pending.",
+    "Broaden open model, APIs, agent security, industry, retrieval and specialist release coverage; check remaining arXiv listing pages and canonical aliases. Review backlog of prior deferred proposals before integration."
+  ],
+  "tldr": [
+    "Research on memory-efficient reinforcement learning, compact robot policies and agent-harness evaluation highlights practical routes to lower-cost AI development. New speech and volumetric video methods address fidelity and rendering efficiency, while reports on frontier-development pacing and chip compliance await primary-source confirmation.",
+    "All research results are author-reported; no new model or policy is claimed independently verified."
+  ],
+  "news": [
+    {
+      "id": "ai-news:pocketrl-memory-efficient-rlvr:2611.37942",
+      "title": "PocketRL brings 7B-model reinforcement learning to one consumer GPU",
+      "category": "training",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM",
+        "RLVR"
+      ],
+      "summary": "The authors compress gradient and optimizer state into an activation-derived basis and retain weight-rounding residuals. They report an 84% reduction in training memory and a 7B math post-training run on one RTX 5090 in under eight hours.",
+      "why_it_matters": "Lower memory requirements could make controlled reinforcement-learning experiments accessible to small research teams.",
+      "caveat": "Post-training a pretrained model, not pretraining from scratch. Reported $4.71 cost is experiment-specific; no independent replication or local hardware test.",
+      "canonical_url": "https://arxiv.org/abs/2611.37942",
+      "source_url": "https://arxiv.org/abs/2611.37942",
+      "publisher": "Chung and Du",
+      "type": "research preprint",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day; dated arXiv public category listing, submission earlier",
+      "publication_time_utc": null,
+      "event_date": null,
+      "submitted_date": "2026-11-27",
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "same-day",
+      "version": "v1",
+      "arxiv_id": "2611.37942",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37942",
+          "publisher": "Chung and Du",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://dualverse-ai.github.io/pocketrl/",
+          "publisher": "DualverseAI",
+          "type": "project documentation"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:multiverse-harness-tool-use:2611.37957",
+      "title": "MultiVerse tests agent delegation across realistic service simulations",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "LLM",
+        "agents",
+        "benchmarks"
+      ],
+      "summary": "The benchmark covers 35 simulated services and 809 tools, comparing twelve models using five harness configurations. The authors report that 29.5% of multi-turn attempts ended without requesting necessary user-held information.",
+      "why_it_matters": "Separates the quality of an agent's workflow from raw model ability and tests when asking a user is necessary.",
+      "caveat": "Sandbox results do not establish real-service reliability or a universally superior harness. No independent evaluation run.",
+      "canonical_url": "https://arxiv.org/abs/2611.37957",
+      "source_url": "https://arxiv.org/abs/2611.37957",
+      "publisher": "Yang et al.",
+      "type": "research preprint",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day; dated arXiv public category listing, submission earlier",
+      "publication_time_utc": null,
+      "event_date": null,
+      "submitted_date": "2026-11-27",
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "same-day",
+      "version": "v1",
+      "arxiv_id": "2611.37957",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "publisher": "Yang et al.",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://multiverse-benchmark.com/",
+          "publisher": "MultiVerse authors",
+          "type": "project documentation"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:beliefact-embodied-planning:2611.37955",
+      "title": "BeliefAct represents unknowns explicitly during embodied planning",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "LLM",
+        "robotics",
+        "planning"
+      ],
+      "summary": "An LLM planner maintains task-relevant questions with probability-weighted answers and revises them from observations. The authors report 86.7% success on DUET-Bench.",
+      "why_it_matters": "A robot can plan around incomplete knowledge rather than treating every unobserved object or preference as certain.",
+      "caveat": "Benchmark-specific author results; real-world safety, calibration and transfer remain unverified.",
+      "canonical_url": "https://arxiv.org/abs/2611.37955",
+      "source_url": "https://arxiv.org/abs/2611.37955",
+      "publisher": "Li et al.",
+      "type": "research preprint",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day; dated arXiv public category listing, submission earlier",
+      "publication_time_utc": null,
+      "event_date": null,
+      "submitted_date": "2026-11-27",
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "same-day",
+      "version": "v1",
+      "arxiv_id": "2611.37955",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37955",
+          "publisher": "Li et al.",
+          "type": "research preprint"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:cogact2-vla-imageact:2611.37948",
+      "title": "CogACT2 studies compact manipulation policies with image-derived supervision",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "robotics",
+        "vision"
+      ],
+      "summary": "A 2.4B-parameter VLA combines a vision-language model and action transformer, using camera-space calibration and ImageAct to derive motion targets from still images. The authors report experiments on three real robot platforms.",
+      "why_it_matters": "Extra supervision from images may extend manipulation training beyond scarce robot demonstrations.",
+      "caveat": "Author-reported results; model size does not establish latency, safety or general deployment suitability. Weight access and license not confirmed.",
+      "canonical_url": "https://arxiv.org/abs/2611.37948",
+      "source_url": "https://arxiv.org/abs/2611.37948",
+      "publisher": "Liang et al.",
+      "type": "research preprint",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day; dated arXiv public category listing, submission earlier",
+      "publication_time_utc": null,
+      "event_date": null,
+      "submitted_date": "2026-11-27",
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "same-day",
+      "version": "v1",
+      "arxiv_id": "2611.37948",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37948",
+          "publisher": "Liang et al.",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://microsoft.github.io/CogACT2/",
+          "publisher": "Microsoft Research authors",
+          "type": "project documentation"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:codec-implicit-bandwidth-extension:2611.36094",
+      "title": "Speech codec training learns bandwidth extension during reconstruction",
+      "category": "audio",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "speech",
+        "TTS"
+      ],
+      "summary": "The authors train a neural codec to reconstruct high-fidelity speech from lower-fidelity audio, building bandwidth extension into the codec instead of adding a separate enhancement stage.",
+      "why_it_matters": "Could improve the fidelity of token-based speech synthesis without an extra model component.",
+      "caveat": "No independent listening test, latency or codec implementation verification; restored frequencies are inferred, not recovered ground truth.",
+      "canonical_url": "https://arxiv.org/abs/2611.36094",
+      "source_url": "https://arxiv.org/abs/2611.36094",
+      "publisher": "Merritt et al.",
+      "type": "research preprint",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day; dated arXiv public category listing, submission earlier",
+      "publication_time_utc": null,
+      "event_date": null,
+      "submitted_date": "2026-11-26",
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "same-day",
+      "version": "v1",
+      "arxiv_id": "2611.36094",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.36094",
+          "publisher": "Merritt et al.",
+          "type": "research preprint"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:4ever-volumetric-video:2611.37956",
+      "title": "4EVER combines exact local integration with approximate volumetric video rendering",
+      "category": "vision",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "video",
+        "3D"
+      ],
+      "summary": "A dynamic scene representation uses time-varying ellipsoids and a rasterizer that integrates nearby overlapping primitives while approximating more distant ones. Authors report over 10% average MSE reduction on their benchmark comparisons.",
+      "why_it_matters": "Offers a route to better temporal visual consistency without exact ray tracing everywhere.",
+      "caveat": "MSE is not a perceptual quality guarantee; real-time performance depends on device and scene. No independent replication.",
+      "canonical_url": "https://arxiv.org/abs/2611.37956",
+      "source_url": "https://arxiv.org/abs/2611.37956",
+      "publisher": "Hahlbohm et al.",
+      "type": "research preprint",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day; dated arXiv public category listing, submission earlier",
+      "publication_time_utc": null,
+      "event_date": null,
+      "submitted_date": "2026-11-27",
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "same-day",
+      "version": "v1",
+      "arxiv_id": "2611.37956",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37956",
+          "publisher": "Hahlbohm et al.",
+          "type": "research preprint"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:anthropic-frontier-rsi-wait:2026-11-30",
+      "title": "Anthropic reportedly sets a 14-day pause on using new frontier models for capability research",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "safety",
+        "governance"
+      ],
+      "summary": "Reuters reports that Anthropic intends to wait two weeks after training each frontier-advancing model before using it to accelerate research on subsequent models, and to delay its next pretraining run until at least January.",
+      "why_it_matters": "The policy would create time for evaluation before new capabilities feed back into development.",
+      "caveat": "Reported voluntary commitment, not regulation or proof of safe recursive improvement. Reuters quotes a proactive decision rather than a confirmed incident; primary blog not located in this review.",
+      "canonical_url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+      "source_url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+      "publisher": "Reuters",
+      "type": "independent journalism",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day",
+      "publication_time_utc": "2026-11-30T13:57:00Z",
+      "event_date": null,
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "review_status": "pending_primary_source_review",
+      "evidence_type": "reported_policy_commitment",
+      "release_status": "reported",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+          "publisher": "Reuters",
+          "type": "independent journalism"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:nvidia-chip-tracking-compliance:2026-11-30",
+      "title": "Nvidia expands export-compliance program, Reuters reports",
+      "category": "hardware",
+      "tags": [
+        "AI",
+        "hardware",
+        "governance",
+        "security"
+      ],
+      "summary": "Reuters reports a new compliance leadership appointment and tracking measures intended to limit diversion of advanced AI chips.",
+      "why_it_matters": "Export compliance may affect access to accelerator infrastructure and the design of supply-chain controls.",
+      "caveat": "No technical details or effectiveness assessment; new primary announcement not located. The November 17 board committee announcement is separate context, not evidence of today's tracking rollout.",
+      "canonical_url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
+      "source_url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
+      "publisher": "Reuters",
+      "type": "independent journalism",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "review_status": "pending_primary_source_review",
+      "evidence_type": "reported_company_statement",
+      "release_status": "reported",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
+          "publisher": "Reuters",
+          "type": "independent journalism"
+        },
+        {
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-of-Directors-Establishes-National-Security-and-Export-Control-Oversight-Committee/default.aspx",
+          "publisher": "Nvidia",
+          "type": "earlier first-party context"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:nuvacore-cpu-funding:2026-11-30",
+      "title": "Nuvacore reports funding for an AI-data-center CPU",
+      "category": "hardware",
+      "tags": [
+        "AI",
+        "hardware",
+        "infrastructure"
+      ],
+      "summary": "Reuters reports more than $200 million raised at a $2.2 billion valuation, with plans for an Arm-based CPU emphasizing single-thread performance.",
+      "why_it_matters": "CPU workloads remain important for agent execution and accelerator orchestration.",
+      "caveat": "No shipped product or measured performance; the article's Monday dateline conflicts with its Tuesday wording. Financing date requires confirmation.",
+      "canonical_url": "https://www.reuters.com/legal/transactional/chip-startup-nuvacore-raises-more-than-200-million-22-billion-valuation-build-2026-11-30/",
+      "source_url": "https://www.reuters.com/legal/transactional/chip-startup-nuvacore-raises-more-than-200-million-22-billion-valuation-build-2026-11-30/",
+      "publisher": "Reuters",
+      "type": "independent journalism",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day",
+      "publication_time_utc": "2026-11-30T13:02:00Z",
+      "event_date": null,
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "review_status": "pending_date_and_primary_source_review",
+      "evidence_type": "reported_company_statement",
+      "release_status": "reported",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/transactional/chip-startup-nuvacore-raises-more-than-200-million-22-billion-valuation-build-2026-11-30/",
+          "publisher": "Reuters",
+          "type": "independent journalism"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:samsung-humanoid-prototype-report:2026-11-29",
+      "title": "Samsung humanoid prototype reportedly headed for January debut",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "robotics",
+        "industry"
+      ],
+      "summary": "Reuters cites an unnamed source describing a private prototype demonstration and plans for a public presentation in January.",
+      "why_it_matters": "Hand manipulation and reliable factory operation are important hurdles for humanoid deployment.",
+      "caveat": "Samsung declined comment; planned unveiling is not a product release or a verified prototype performance claim.",
+      "canonical_url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+      "source_url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+      "publisher": "Reuters",
+      "type": "independent journalism",
+      "publication_date": "2026-11-29",
+      "publication_date_precision": "day",
+      "publication_time_utc": "2026-11-29T03:31:00Z",
+      "event_date": "2026-11-26",
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "review_status": "pending_primary_source_review",
+      "evidence_type": "anonymous_source_report",
+      "release_status": "reported",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+          "publisher": "Reuters",
+          "type": "independent journalism"
+        }
+      ],
+      "event_date_precision": "reported Thursday; unconfirmed"
+    },
+    {
+      "id": "ai-news:llamacpp-vulkan-verification-tile:b12857",
+      "title": "llama.cpp prerelease folds verification tokens and attention heads in Vulkan",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Vulkan"
+      ],
+      "summary": "Build b12857 changes the Vulkan flash-attention tiling path to combine verification tokens with grouped-query attention heads, with shape-dependent query folding.",
+      "why_it_matters": "Targets more efficient use of GPU work for supported verification and attention shapes.",
+      "caveat": "Prerelease; speed, numerical behavior and hardware compatibility were not measured.",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+      "publisher": "ggml-org",
+      "type": "tagged prerelease",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day; GitHub release listing",
+      "publication_time_utc": null,
+      "event_date": "2026-11-30",
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_release",
+      "release_status": "prerelease",
+      "collection_classification": "same-day",
+      "version": "b12857",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+          "publisher": "ggml-org",
+          "type": "tagged prerelease"
+        }
+      ]
+    }
+  ],
+  "technologies": [
+    {
+      "id": "tech-proposal:pocketrl:2026-11-30",
+      "name": "PocketRL",
+      "aliases": [],
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "SLM"
+      ],
+      "explanation": "Memory-efficient reinforcement learning with verifiable rewards using activation-guided projected optimizer state and stored rounding residuals.",
+      "conditional_advantage": "Can reduce VRAM needed for RL post-training when gradient projections retain sufficient update information.",
+      "best_fit_uses": [
+        "Local math-model RL experiments",
+        "Memory-budget comparisons"
+      ],
+      "tradeoffs": [
+        "Projection can discard useful directions",
+        "Results depend on workload and hardware",
+        "Requires verifier and rollout engine"
+      ],
+      "alternatives": [
+        "Dense optimizer state",
+        "LoRA-based RL",
+        "Other low-rank gradient methods"
+      ],
+      "hardware_runtime_constraints": "Authors demonstrate one RTX 5090 for 7B and four for 27B; requirements for other GPUs unverified.",
+      "official_documentation_url": "https://dualverse-ai.github.io/pocketrl/",
+      "license_uncertainty": "Project page states Apache-2.0 for code; dependency and checkpoint licenses not reviewed.",
+      "availability_uncertainty": "Project links code and checkpoints; no installation performed.",
+      "pricing_uncertainty": "Reported experiment cost is not a general price or total project cost.",
+      "existing_profile_id": null,
+      "profile_relationship": "new_profile_candidate_pending_dedup",
+      "source_links": [
+        {
+          "url": "https://dualverse-ai.github.io/pocketrl/",
+          "publisher": "DualverseAI",
+          "type": "official project documentation"
+        }
+      ],
+      "date_checked": "2026-11-30",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    },
+    {
+      "id": "tech-proposal:multiverse-benchmark:2026-11-30",
+      "name": "MultiVerse",
+      "aliases": [
+        "MultiVerse tool-use benchmark"
+      ],
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM"
+      ],
+      "explanation": "Sandbox evaluation suite for multi-service delegation, instruction constraints and clarification across harnesses.",
+      "conditional_advantage": "Useful for comparing model-harness pairs under shared service state and tasks.",
+      "best_fit_uses": [
+        "Agent regression tests",
+        "Clarification and instruction-following evaluation"
+      ],
+      "tradeoffs": [
+        "Simulator limitations",
+        "Verifier errors",
+        "Harness integration and model API costs"
+      ],
+      "alternatives": [
+        "Tool-use task suites",
+        "Custom sandbox end-to-end tests"
+      ],
+      "hardware_runtime_constraints": "Service simulator, harness integrations and compatible model access; exact compute and execution requirements not verified.",
+      "official_documentation_url": "https://multiverse-benchmark.com/",
+      "license_uncertainty": "Code and dataset license not verified.",
+      "availability_uncertainty": "Project explorer accessible; executable benchmark not run.",
+      "pricing_uncertainty": "No cost assessment; proprietary model access may incur charges.",
+      "existing_profile_id": null,
+      "profile_relationship": "new_profile_candidate_pending_dedup",
+      "source_links": [
+        {
+          "url": "https://multiverse-benchmark.com/",
+          "publisher": "MultiVerse authors",
+          "type": "official project documentation"
+        }
+      ],
+      "date_checked": "2026-11-30",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    },
+    {
+      "id": "tech-proposal:cogact2:2026-11-30",
+      "name": "CogACT2",
+      "aliases": [
+        "CogACT 2"
+      ],
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM"
+      ],
+      "explanation": "Compact VLA research model with camera-space supervision and an action transformer.",
+      "conditional_advantage": "Potentially useful for robot teams able to map heterogeneous demonstrations into a common geometric action space.",
+      "best_fit_uses": [
+        "Generalist manipulation research",
+        "Cross-robot transfer experiments"
+      ],
+      "tradeoffs": [
+        "Calibration burden",
+        "Domain shift",
+        "Physical safety validation required"
+      ],
+      "alternatives": [
+        "Other VLA models",
+        "Robot-specific behavior cloning"
+      ],
+      "hardware_runtime_constraints": "2.4B parameter model; robot-specific sensors and control integration; GPU and latency requirements not verified.",
+      "official_documentation_url": "https://microsoft.github.io/CogACT2/",
+      "license_uncertainty": "Weights and code license not verified.",
+      "availability_uncertainty": "Project page and preprint accessible; public checkpoint availability not verified.",
+      "pricing_uncertainty": "No pricing or deployment cost published in reviewed material.",
+      "existing_profile_id": null,
+      "profile_relationship": "new_profile_candidate_pending_dedup",
+      "source_links": [
+        {
+          "url": "https://microsoft.github.io/CogACT2/",
+          "publisher": "Microsoft Research authors",
+          "type": "official project documentation"
+        }
+      ],
+      "date_checked": "2026-11-30",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    },
+    {
+      "id": "tech-proposal:llamacpp-vulkan-b12857:2026-11-30",
+      "name": "llama.cpp",
+      "aliases": [
+        "llama.cpp b12857"
+      ],
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM"
+      ],
+      "explanation": "Existing local inference runtime with a prerelease Vulkan attention tiling update.",
+      "conditional_advantage": "May improve work distribution when verification tokens and grouped query heads match supported tile shapes.",
+      "best_fit_uses": [
+        "Vulkan local inference",
+        "Speculative decoding regression testing"
+      ],
+      "tradeoffs": [
+        "Prerelease instability",
+        "Shape-dependent effects",
+        "No measured speedup"
+      ],
+      "alternatives": [
+        "CUDA backend",
+        "Metal backend",
+        "Earlier Vulkan builds"
+      ],
+      "hardware_runtime_constraints": "Vulkan-compatible device and build; compatibility and numerical equivalence untested.",
+      "official_documentation_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+      "license_uncertainty": "Existing runtime license not independently rechecked for this tag.",
+      "availability_uncertainty": "Tagged prerelease, not executed.",
+      "pricing_uncertainty": "No performance or cost benchmark.",
+      "existing_profile_id": "TECH-0148",
+      "profile_relationship": "update_existing_profile_pending_review",
+      "source_links": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+          "publisher": "ggml-org",
+          "type": "official project documentation"
+        }
+      ],
+      "date_checked": "2026-11-30",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    }
+  ],
+  "terms": [
+    {
+      "id": "term-proposal:actgra:2026-11-30",
+      "name": "ActGRA",
+      "aliases": [
+        "Activation-guided gradient projection"
+      ],
+      "definition": "A research method that compresses training gradients and optimizer state into a lower-dimensional basis derived from a layer's input activations.",
+      "mechanism": "QR factorization of activation information constructs a basis; gradient and optimizer updates are represented in that smaller subspace.",
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "SLM",
+        "training"
+      ],
+      "example": "A memory-limited language-model RL run stores projected optimizer tensors rather than full dense tensors.",
+      "caveat": "This is a paper-specific approach, not a general guarantee that projected updates match full training. Expanded alias is descriptive rather than a verified acronym expansion.",
+      "related_existing_ids": [
+        "MLD-0474",
+        "MLD-0850",
+        "MLD-1012"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2611.37942",
+          "publisher": "Chung and Du",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://dualverse-ai.github.io/pocketrl/",
+          "publisher": "DualverseAI",
+          "type": "project documentation"
+        }
+      ],
+      "term_origin": "newly_introduced_research_method_candidate",
+      "existing_term_id": null,
+      "date_checked": "2026-11-30",
+      "checked_at": "2026-11-30T14:19:00Z",
+      "review_status": "source_checked_pending_publisher_canonical_dedup"
+    }
+  ],
+  "corrections": []
+}
