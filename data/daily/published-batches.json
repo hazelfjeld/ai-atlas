@@ -2478,6 +2478,69 @@
       "production_workflow_run_id": 46279115400,
       "githack_workflow_run_id": 46279115401,
       "verification_scope": "Exact main 38895b1c636e14be8159a6c695a2fb530dd12387 passed Cloudflare workflow 46279115400 on November 29, 2026: 518 exact HTTP assets per hostname across three production hosts, including the November 29 edition; hosted archive reader, permalink, script-free recovery, responsive light/dark navigation and Games checks passed. Catalog/GitHack workflow 46279115401 passed, including the immutable November 29 edition. Production workflow reported completed at 2026-11-29T15:54:14Z. Independent direct retrieval of the dated permalink unavailable. Immutable edition SHA-256 a89462786989fc24106f2d652c6463a85c41e9ad132ab2babb25c16126f4fa54, 25701 UTF-8 bytes."
+    },
+    {
+      "batch_id": "atlas-daily-20261130-141900z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "aef95e880e0944d4ae75339ab70f48e74e7852a2",
+      "source_batch_path": "daily-queue/batches/2026-11-30-atlas-daily-20261130-141900z-source-review-a.json",
+      "source_batch_sha256": "35352cf142c75bdd6a5de88f6f055d2ab64ebbda4d5d315a85e4e512b9f6ebc1",
+      "source_batch_bytes": 39643,
+      "edition_date": "2026-11-30",
+      "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_recent_archive_dedup_primary_source_public_listing_review",
+      "status": "partially_published_7_news_4_news_5_catalog_deferred",
+      "publication_outcome": "immutable_revision_1_pending_production_verification",
+      "publication_edition": "2026-11-30-v1",
+      "accepted_news_ids": [
+        "ai-news-pocketrl-memory-efficient-rlvr-2611-37942",
+        "ai-news-multiverse-harness-tool-use-2611-37957",
+        "ai-news-beliefact-embodied-planning-2611-37955",
+        "ai-news-cogact2-vla-imageact-2611-37948",
+        "ai-news-codec-implicit-bandwidth-extension-2611-36094",
+        "ai-news-4ever-volumetric-video-2611-37956",
+        "ai-news-llamacpp-vulkan-verification-tile-b12857"
+      ],
+      "source_news_ids": [
+        "ai-news:pocketrl-memory-efficient-rlvr:2611.37942",
+        "ai-news:multiverse-harness-tool-use:2611.37957",
+        "ai-news:beliefact-embodied-planning:2611.37955",
+        "ai-news:cogact2-vla-imageact:2611.37948",
+        "ai-news:codec-implicit-bandwidth-extension:2611.36094",
+        "ai-news:4ever-volumetric-video:2611.37956",
+        "ai-news:llamacpp-vulkan-verification-tile:b12857"
+      ],
+      "deferred_news_ids": [
+        "ai-news:anthropic-frontier-rsi-wait:2026-11-30",
+        "ai-news:nvidia-chip-tracking-compliance:2026-11-30",
+        "ai-news:nuvacore-cpu-funding:2026-11-30",
+        "ai-news:samsung-humanoid-prototype-report:2026-11-29"
+      ],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:pocketrl:2026-11-30",
+        "tech-proposal:multiverse-benchmark:2026-11-30",
+        "tech-proposal:cogact2:2026-11-30",
+        "tech-proposal:llamacpp-vulkan-b12857:2026-11-30",
+        "term-proposal:actgra:2026-11-30"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 7,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 4,
+        "catalog_deferred": 5,
+        "technology_updated": 0
+      },
+      "review_notes": "Six primary abstracts and corresponding dated category listings plus the llama.cpp b12857 release reviewed independently. Eight recent immutable archive editions checked by exact SHA-256/size and story IDs/URLs; all prior receipt IDs checked. Four reports remain deferred due to missing primary confirmation or conflicting date. Four technology and one terminology proposals remain pending canonical integration; llama.cpp is already cataloged. No historical cutoff advance. Prior certified clock and script-free preview unchanged.",
+      "publication_history": [
+        {
+          "edition": "2026-11-30-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-11-30T14:25:00Z",
+          "note": "Seven source-reviewed reports; four news and five catalog proposals deferred. Edition SHA-256 341c8909879c9cc1579bb740219b2e9b53a1f07e4c3e50ee7a75658d4243fca2, 22464 UTF-8 bytes. Public verification pending."
+        }
+      ]
     }
   ]
 }

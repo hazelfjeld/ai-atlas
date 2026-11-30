@@ -1,0 +1,464 @@
+{
+  "schema": 1,
+  "edition_date": "2026-11-30",
+  "timezone": "America/Chicago",
+  "published_at": "2026-11-30T14:25:00Z",
+  "coverage": {
+    "start": "2026-11-29T12:47:51.556Z",
+    "end": "2026-11-30T14:19:00Z",
+    "status": "partial",
+    "note": "Seven source-reviewed reports from the November 30 public arXiv listings and a tagged llama.cpp prerelease. Six papers were submitted November 26–27; listing and submission dates are distinct. Four company reports remain deferred pending primary/date confirmation, and five catalog proposals remain pending canonical alias and integration checks. Non-exhaustive; no historical cutoff advanced.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/list/cs.AI/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.RO/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CV/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://arxiv.org/list/eess.AS/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.37942",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://dualverse-ai.github.io/pocketrl/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.37957",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://multiverse-benchmark.com/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.37955",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.37948",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://microsoft.github.io/CogACT2/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.36094",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.37956",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-of-Directors-Establishes-National-Security-and-Export-Control-Oversight-Committee/default.aspx",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://www.reuters.com/legal/transactional/chip-startup-nuvacore-raises-more-than-200-million-22-billion-valuation-build-2026-11-30/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.37917",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://github.com/vllm-project/vllm/releases",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12864",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://huggingface.co/blog",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://www.anthropic.com/news",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://www.anthropic.com/responsible-scaling-policy/roadmap",
+        "status": "collector_reported_success",
+        "checked_at": "2026-11-30T14:19:00Z",
+        "method": "Opened source; listing or abstract-level review where applicable; not execution or replication"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.AI/recent",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-30T14:25:00Z",
+        "method": "November 30 dated public listing"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-30T14:25:00Z",
+        "method": "November 30 dated public listing"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.RO/recent",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-30T14:25:00Z",
+        "method": "November 30 dated public listing"
+      },
+      {
+        "url": "https://arxiv.org/list/eess.AS/recent",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-30T14:25:00Z",
+        "method": "November 30 dated public listing"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CV/recent",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-30T14:25:00Z",
+        "method": "November 30 dated public listing"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.37942",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-30T14:25:00Z",
+        "method": "abstract-level review, no replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.37957",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-30T14:25:00Z",
+        "method": "abstract-level review, no replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.37955",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-30T14:25:00Z",
+        "method": "abstract-level review, no replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.37948",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-30T14:25:00Z",
+        "method": "abstract-level review, no replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.36094",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-30T14:25:00Z",
+        "method": "abstract-level review, no replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.37956",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-30T14:25:00Z",
+        "method": "abstract-level review, no replication"
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-11-30T14:25:00Z",
+        "method": "tagged prerelease and change description; not executed"
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://export.arxiv.org/api/query?max_results=5&search_query=cat%3Acs.LG",
+        "status": "failed_or_incomplete",
+        "error": "Metadata API inaccessible; category listings and individual abstracts used instead.",
+        "checked_at": "2026-11-30T14:19:00Z"
+      },
+      {
+        "url": "https://www.anthropic.com/news",
+        "status": "failed_or_incomplete",
+        "error": "Newsroom accessible but matching November 30 primary policy text not located.",
+        "checked_at": "2026-11-30T14:19:00Z"
+      }
+    ]
+  },
+  "tldr": [
+    "PocketRL reports memory-efficient reinforcement learning on consumer GPUs, while MultiVerse tests model-harness combinations on multi-service delegation. These are author-reported preprints, not independently reproduced results.",
+    "Robotics, speech and volumetric-video papers explore practical supervision and rendering methods; a llama.cpp Vulkan prerelease changes verification-token attention tiling without an independently measured speedup."
+  ],
+  "news": [
+    {
+      "id": "ai-news-pocketrl-memory-efficient-rlvr-2611-37942",
+      "title": "PocketRL authors report 7B-model reinforcement learning on one RTX 5090",
+      "category": "training",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM",
+        "RLVR",
+        "research"
+      ],
+      "summary": "The authors compress gradient and optimizer state into an activation-derived basis and retain weight-rounding residuals. They report an 84% reduction in training memory and a 7B math post-training run on one RTX 5090 in under eight hours.",
+      "why_it_matters": "Lower memory requirements could make controlled reinforcement-learning experiments accessible to small research teams.",
+      "caveat": "Post-training a pretrained model, not pretraining from scratch. Reported $4.71 cost is experiment-specific; no independent replication or local hardware test.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2611.37942",
+      "publication_date": "2026-11-30",
+      "event_date": null,
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "added_to_atlas_at": "2026-11-30T14:25:00Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:pocketrl-memory-efficient-rlvr:2611.37942",
+      "submission_date": "2026-11-27",
+      "publication_date_precision": "arXiv public listing date; earlier submission preserved"
+    },
+    {
+      "id": "ai-news-multiverse-harness-tool-use-2611-37957",
+      "title": "MultiVerse tests agent delegation across realistic service simulations",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "LLM",
+        "agents",
+        "benchmarks",
+        "research"
+      ],
+      "summary": "The benchmark covers 35 simulated services and 809 tools, comparing twelve models using five harness configurations. The authors report that 29.5% of multi-turn attempts ended without requesting necessary user-held information.",
+      "why_it_matters": "Separates the quality of an agent's workflow from raw model ability and tests when asking a user is necessary.",
+      "caveat": "Sandbox results do not establish real-service reliability or a universally superior harness. No independent evaluation run.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2611.37957",
+      "publication_date": "2026-11-30",
+      "event_date": null,
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "added_to_atlas_at": "2026-11-30T14:25:00Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:multiverse-harness-tool-use:2611.37957",
+      "submission_date": "2026-11-27",
+      "publication_date_precision": "arXiv public listing date; earlier submission preserved"
+    },
+    {
+      "id": "ai-news-beliefact-embodied-planning-2611-37955",
+      "title": "BeliefAct represents unknowns explicitly during embodied planning",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "LLM",
+        "robotics",
+        "planning",
+        "research"
+      ],
+      "summary": "An LLM planner maintains task-relevant questions with probability-weighted answers and revises them from observations. The authors report 86.7% success on DUET-Bench.",
+      "why_it_matters": "A robot can plan around incomplete knowledge rather than treating every unobserved object or preference as certain.",
+      "caveat": "Benchmark-specific author results; real-world safety, calibration and transfer remain unverified.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2611.37955",
+      "publication_date": "2026-11-30",
+      "event_date": null,
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "added_to_atlas_at": "2026-11-30T14:25:00Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:beliefact-embodied-planning:2611.37955",
+      "submission_date": "2026-11-27",
+      "publication_date_precision": "arXiv public listing date; earlier submission preserved"
+    },
+    {
+      "id": "ai-news-cogact2-vla-imageact-2611-37948",
+      "title": "CogACT2 studies compact manipulation policies with image-derived supervision",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "robotics",
+        "vision",
+        "research"
+      ],
+      "summary": "A 2.4B-parameter VLA combines a vision-language model and action transformer, using camera-space calibration and ImageAct to derive motion targets from still images. The authors report experiments on three real robot platforms.",
+      "why_it_matters": "Extra supervision from images may extend manipulation training beyond scarce robot demonstrations.",
+      "caveat": "Author-reported results; model size does not establish latency, safety or general deployment suitability. Weight access and license not confirmed.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2611.37948",
+      "publication_date": "2026-11-30",
+      "event_date": null,
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "added_to_atlas_at": "2026-11-30T14:25:00Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:cogact2-vla-imageact:2611.37948",
+      "submission_date": "2026-11-27",
+      "publication_date_precision": "arXiv public listing date; earlier submission preserved"
+    },
+    {
+      "id": "ai-news-codec-implicit-bandwidth-extension-2611-36094",
+      "title": "Speech codec training learns bandwidth extension during reconstruction",
+      "category": "audio",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "speech",
+        "TTS",
+        "research"
+      ],
+      "summary": "The authors train a neural codec to reconstruct high-fidelity speech from lower-fidelity audio, building bandwidth extension into the codec instead of adding a separate enhancement stage.",
+      "why_it_matters": "Could improve the fidelity of token-based speech synthesis without an extra model component.",
+      "caveat": "No independent listening test, latency or codec implementation verification; restored frequencies are inferred, not recovered ground truth.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2611.36094",
+      "publication_date": "2026-11-30",
+      "event_date": null,
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "added_to_atlas_at": "2026-11-30T14:25:00Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:codec-implicit-bandwidth-extension:2611.36094",
+      "submission_date": "2026-11-26",
+      "publication_date_precision": "arXiv public listing date; earlier submission preserved"
+    },
+    {
+      "id": "ai-news-4ever-volumetric-video-2611-37956",
+      "title": "4EVER combines exact local integration with approximate volumetric video rendering",
+      "category": "vision",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "video",
+        "3D",
+        "research"
+      ],
+      "summary": "A dynamic scene representation uses time-varying ellipsoids and a rasterizer that integrates nearby overlapping primitives while approximating more distant ones. Authors report over 10% average MSE reduction on their benchmark comparisons.",
+      "why_it_matters": "Offers a route to better temporal visual consistency without exact ray tracing everywhere.",
+      "caveat": "MSE is not a perceptual quality guarantee; real-time performance depends on device and scene. No independent replication.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2611.37956",
+      "publication_date": "2026-11-30",
+      "event_date": null,
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "added_to_atlas_at": "2026-11-30T14:25:00Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:4ever-volumetric-video:2611.37956",
+      "submission_date": "2026-11-27",
+      "publication_date_precision": "arXiv public listing date; earlier submission preserved"
+    },
+    {
+      "id": "ai-news-llamacpp-vulkan-verification-tile-b12857",
+      "title": "llama.cpp prerelease folds verification tokens and attention heads in Vulkan",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Vulkan",
+        "tools"
+      ],
+      "summary": "Build b12857 changes the Vulkan flash-attention tiling path to combine verification tokens with grouped-query attention heads, with shape-dependent query folding.",
+      "why_it_matters": "Targets more efficient use of GPU work for supported verification and attention shapes.",
+      "caveat": "Prerelease; speed, numerical behavior and hardware compatibility were not measured.",
+      "review_status": "publisher_reviewed_first_party_report",
+      "release_status": "prerelease",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+      "publication_date": "2026-11-30",
+      "event_date": "2026-11-30",
+      "discovered_at": "2026-11-30T14:19:00Z",
+      "added_to_atlas_at": "2026-11-30T14:25:00Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:llamacpp-vulkan-verification-tile:b12857"
+    }
+  ],
+  "technologies": [],
+  "terms": [],
+  "site_changes": [],
+  "corrections": []
+}

@@ -1,0 +1,20 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const crypto=require('node:crypto');
+const D=require('../daily-core.js');
+test('November 30 edition preserves independent source review and pending publication boundary',()=>{
+ const index=D.validateIndex(JSON.parse(fs.readFileSync('data/daily/index.json','utf8')));
+ const ledger=JSON.parse(fs.readFileSync('data/daily/published-batches.json','utf8'));
+ const ref=index.editions.find(x=>x.path==='data/daily/editions/2026-11-30-v1.json');assert.ok(ref);
+ const rs=ledger.receipts.filter(x=>x.batch_id==='atlas-daily-20261130-141900z-source-review-a');assert.equal(rs.length,1);const r=rs[0];
+ const buf=fs.readFileSync(ref.path);assert.equal(buf.length,ref.bytes);assert.equal(crypto.createHash('sha256').update(buf).digest('hex'),ref.sha256);assert.equal(ref.sha256,'341c8909879c9cc1579bb740219b2e9b53a1f07e4c3e50ee7a75658d4243fca2');
+ assert.equal(r.source_batch_sha256,'35352cf142c75bdd6a5de88f6f055d2ab64ebbda4d5d315a85e4e512b9f6ebc1');assert.equal(r.source_batch_bytes,39643);
+ const e=D.validateEdition(JSON.parse(buf),ref);assert.equal(e.news.length,7);assert.deepEqual(e.news.map(x=>x.id),r.accepted_news_ids);assert.equal(new Set(e.news.map(x=>x.source_url)).size,7);
+ assert.equal(e.news.filter(x=>x.publication_date===e.edition_date).length,7);
+ assert.equal(e.news.filter(x=>x.release_status==='preprint'&&['2026-11-26','2026-11-27'].includes(x.submission_date)&&x.publication_date==='2026-11-30').length,6);
+ assert.ok(e.news.every(x=>x.caveat&&x.review_status.startsWith('publisher_reviewed_')));
+ assert.equal(e.coverage.status,'partial');assert.deepEqual([e.technologies.length,e.terms.length,e.corrections.length,r.deferred_news_ids.length,r.deferred_catalog_proposal_ids.length],[0,0,0,4,5]);
+ assert.equal(index.last_successful_publish_at,[...ledger.receipts].reverse().find(x=>x.production_verified_at).production_verified_at);
+ const preview=fs.readFileSync('whats-new.html','utf8').split('id="scriptfree-daily-archive"')[1].split('</section>')[0];if(!r.production_verified_at)assert.ok(!preview.includes('href="'+ref.path+'"'));
+});
