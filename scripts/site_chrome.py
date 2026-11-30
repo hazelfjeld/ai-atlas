@@ -212,14 +212,32 @@ def wrap_reference_shell(nav, content, path, main_id, *, expanded_concept=False)
 
 DIRECTORY_MOBILE_CSS = '@media(max-width:650px){.term-shell{padding:0 20px 65px}.term-shell .term-nav{display:none}.directory-mobile-topbar{margin:0 -20px;padding:14px 20px;border-bottom:1px solid var(--line)}}'
 
-def render_primary_links(prefix, selected, current_kind="page"):
-    """One canonical seven-destination navigation list."""
-    return "".join(
-        '<a href="' + prefix + route + '"' +
-        (' aria-current="' + current_kind + '"' if name == selected else '') +
-        '>' + escape(name) + '</a>'
-        for route, name in DESTINATIONS
-    )
+def render_primary_links(prefix, selected, current_kind="page", *, discover_counts=None):
+    """Render native and Discover primary links from one ordered component."""
+    discover = discover_counts is not None
+    if discover:
+        assert prefix == "" and selected is None
+        term_count, tech_count = discover_counts
+        assert term_count >= 0 and tech_count >= 0
+    parts = []
+    for (route, label), (key, kind, icon) in zip(DESTINATIONS, DISCOVER_LINKS, strict=True):
+        href = prefix + route
+        attrs = ""
+        suffix = (' aria-current="' + current_kind + '"' if label == selected else '')
+        content = escape(label)
+        if discover:
+            href = route.removeprefix("index.html")
+            cls = "nav-link active" if key == "overview" else "nav-link"
+            attrs = ' class="' + cls + '" data-' + kind + '="' + key + '"'
+            suffix = (' data-view-aliases="' + ROUTE_ALIASES[key] + '"' if key in ROUTE_ALIASES else '')
+            count = ('<span class="nav-count">' + format(term_count, ",") + '</span>'
+                     if key == "dictionary" else
+                     '<span class="nav-count">' + format(tech_count, ",") + '</span>'
+                     if key == "technologies" else "")
+            content = icon + '<span>' + content + '</span>' + count
+        parts.append('<a' + attrs + ' href="' + href + '"' + suffix + '>' + content + '</a>')
+    return "".join(parts)
+
 
 def native_directory_article_skip(body, path, *, native_concept_article=False):
     """Put native skip focus on directory content, not the shared navigation.
@@ -494,26 +512,8 @@ def sync_app_primary_labels_js(script):
 
 
 def render_discover_primary(term_count, tech_count):
-    """Render Discover's first-paint primary links from the same seven routes.
-
-    Hash navigation and data-view attributes are kept for app.js hydration.
-    Counts come from the verified catalog, not from stale page markup.
-    """
-    assert term_count >= 0 and tech_count >= 0
-    parts = []
-    for (route, label), (key, kind, icon) in zip(DESTINATIONS, DISCOVER_LINKS, strict=True):
-        href = route.removeprefix("index.html")
-        cls = "nav-link active" if key == "overview" else "nav-link"
-        count = ('<span class="nav-count">' + format(term_count, ",") + '</span>'
-                 if key == "dictionary" else
-                 '<span class="nav-count">' + format(tech_count, ",") + '</span>'
-                 if key == "technologies" else "")
-        alias = (' data-view-aliases="' + ROUTE_ALIASES[key] + '"'
-                 if key in ROUTE_ALIASES else '')
-        parts.append('<a class="' + cls + '" data-' + kind + '="' + key +
-                     '" href="' + href + '"' + alias + '>' + icon +
-                     '<span>' + escape(label) + '</span>' + count + '</a>')
-    return "".join(parts)
+    """Keep Discover's existing SPA hooks and catalog counts."""
+    return render_primary_links("", None, discover_counts=(term_count, tech_count))
 
 
 def render_discover_mobile():

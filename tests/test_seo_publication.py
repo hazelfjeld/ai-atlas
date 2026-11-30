@@ -168,6 +168,35 @@ class SEOPublication(unittest.TestCase):
         self.assertEqual(normalize_discover_sidebar(drifted, pub['terms'], pub['technologies']), source)
         self.assertIn('<details class="nav-more" id="additional-navigation">', source)
 
+    def test_primary_renderer_preserves_native_and_discover_variants(self):
+        from html import escape
+        from site_chrome import render_primary_links
+
+        for prefix in ("", "../"):
+            for selected in [None] + [label for _, label in DESTINATIONS]:
+                for current_kind in ("page", "location"):
+                    with self.subTest(prefix=prefix, selected=selected, current=current_kind):
+                        expected = "".join(
+                            '<a href="' + prefix + route + '"' +
+                            (' aria-current="' + current_kind + '"' if label == selected else '') +
+                            '>' + escape(label) + '</a>'
+                            for route, label in DESTINATIONS
+                        )
+                        self.assertEqual(render_primary_links(prefix, selected, current_kind), expected)
+
+        for terms, technologies in [(0, 0), (999, 1000), (100000, 42)]:
+            with self.subTest(terms=terms, technologies=technologies):
+                links = render_primary_links("", None, discover_counts=(terms, technologies))
+                self.assertEqual(links, render_discover_primary(terms, technologies))
+                self.assertEqual(links.count('<a '), 7)
+                self.assertEqual(links.count('class="nav-count"'), 2)
+                self.assertIn('<span class="nav-count">' + format(terms, ",") + '</span>', links)
+                self.assertIn('<span class="nav-count">' + format(technologies, ",") + '</span>', links)
+                self.assertIn('data-view="dictionary" href="#/dictionary" data-view-aliases="terms"', links)
+                self.assertIn('data-view="overview" href="#/overview"', links)
+                self.assertIn('data-static="daily" href="whats-new.html"', links)
+                self.assertNotIn('aria-current=', links)
+
     def test_discovery_is_in_the_initial_html_and_has_crawlable_content_links(self):
         source = (ROOT/'index.html').read_text(encoding='utf-8')
         page = Page(source)
