@@ -67,8 +67,15 @@ with sync_playwright() as p:
                 scriptless_page.screenshot(path=str(out / (
                     'discover-nojs-search-' + scriptless_scheme + '-' +
                     str(scriptless_width) + '.png')))
+            discover_search_frame = fallback.bounding_box()
             fallback.click()
             scriptless_page.wait_for_url(base + 'terms/index.html', wait_until='load', timeout=15000)
+            if scriptless_width >= 651:
+                native_search_frame = scriptless_page.locator('.site-mobile-chrome__search').bounding_box()
+                check('Script-free cross-page desktop search frame ' + scriptless_scheme + ' ' + str(scriptless_width),
+                      discover_search_frame is not None and native_search_frame is not None
+                      and abs(discover_search_frame['x'] - native_search_frame['x']) <= 2
+                      and abs(discover_search_frame['width'] - native_search_frame['width']) <= 2)
             expect(scriptless_page.locator('main')).to_have_count(1, timeout=15000)
             expect(scriptless_page.locator('main h1')).to_be_visible(timeout=15000)
             check('Discover no-JS browse navigation ' + scriptless_scheme + ' ' + str(scriptless_width),
@@ -517,6 +524,7 @@ with sync_playwright() as p:
             search_page.goto(base + 'index.html')
             discover_font = search_page.locator('#global-query').evaluate(
                 'el => getComputedStyle(el).fontSize')
+            discover_search_frame = search_page.locator('#global-search').bounding_box()
             for search_route in ('whats-new.html', 'research.html',
                                  'playbooks.html', 'games.html',
                                  'technology/index.html', 'terms/index.html',
@@ -537,6 +545,13 @@ with sync_playwright() as p:
                       ' ' + search_scheme + ' ' + str(search_width),
                       native_font == discover_font and
                       native_font == ('16px' if search_width <= 650 else '12px'))
+                if search_width >= 651:
+                    native_search_frame = search_page.locator('form.site-mobile-chrome__search-form').bounding_box()
+                    check('Shared desktop search right edge and width ' + search_route +
+                          ' ' + search_scheme + ' ' + str(search_width),
+                          discover_search_frame is not None and native_search_frame is not None
+                          and abs(discover_search_frame['x'] - native_search_frame['x']) <= 2
+                          and abs(discover_search_frame['width'] - native_search_frame['width']) <= 2)
                 if search_width in (390, 1280) and search_route == 'research.html':
                     search_page.screenshot(path=str(out /
                         ('research-shared-search-' + search_scheme +

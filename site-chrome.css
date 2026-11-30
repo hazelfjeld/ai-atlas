@@ -1672,6 +1672,7 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
   :root{
     --atlas-workspace-bar-height:78px;
     --atlas-workspace-bar-gutter:38px;
+    --atlas-workspace-search-width:340px;
     --atlas-workspace-bar-surface:#fff;
     --atlas-workspace-bar-ink:#202b28;
     --atlas-workspace-bar-line:#dfe3dc;
@@ -1705,8 +1706,21 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
     border-color:var(--atlas-workspace-bar-line);
     background:var(--atlas-workspace-bar-surface);
   }
-  body:has(.site-chrome) .site-mobile-chrome__search{
-    flex-basis:340px;
+  /* A single width and right edge for live search and the truthful
+     no-script browse fallback. The curated-collection link stays in the
+     header before search in DOM order, so Tab order follows the visual row. */
+  :is(.app-shell .topbar > .global-search,
+      body:has(.site-chrome) .site-mobile-chrome__search){
+    flex:0 1 var(--atlas-workspace-search-width);
+    max-width:var(--atlas-workspace-search-width);
+  }
+  .app-shell .topbar > noscript{
+    flex:0 1 var(--atlas-workspace-search-width);
+    margin-left:auto;
+  }
+  .app-shell .topbar > noscript > a.nojs-catalog-link{
+    flex:1 1 auto;
+    max-width:none;
   }
   /* Keep the existing functional submit available in both desktop headers.
      The 36px control fits the same 40px search row on every page family. */
@@ -1722,10 +1736,10 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
   }
 }
 @media (min-width:651px) and (max-width:1200px){
-  :root{--atlas-workspace-bar-gutter:26px}
   /* Retain enough title space on tablets as the shared sidebar narrows. */
-  body:has(.site-chrome) .site-mobile-chrome__search{
-    flex-basis:clamp(184px,calc(100vw - 528px),340px);
+  :root{
+    --atlas-workspace-bar-gutter:26px;
+    --atlas-workspace-search-width:clamp(184px,calc(100vw - 528px),340px);
   }
 }
 @media (min-width:651px) and (prefers-color-scheme:dark){
