@@ -57,7 +57,7 @@ test('desktop search shares width with the working script-free fallback and keep
   assert.ok(block.includes('.app-shell .topbar > noscript{'));
   for (const file of ['index.html', 'downloads/Atlas_Demo_Offline.html']) {
     const html = fs.readFileSync(path.join(root, file), 'utf8');
-    const header = html.match(/<header class="topbar">[\\s\\S]*?<\\/header>/)?.[0];
+    const header = html.split('<header class="topbar">')[1]?.split('</header>')[0];
     assert.ok(header, file);
     assert.ok(header.includes('<a class="topbar-status" href="#/sources"><span></span>Curated collection</a><form class="global-search"'), 'collection link remains reachable before search in DOM order');
     assert.equal((header.match(/class="topbar-status"/g) || []).length, 1);
