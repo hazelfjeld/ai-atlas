@@ -6,11 +6,11 @@ const path = require('node:path');
 const {execFileSync} = require('node:child_process');
 const root = path.join(__dirname, '..');
 const expected = {
-  'games.html': ['index.html#/dictionary', 'index.html#/sources', 'about.html'],
+  'games.html': ['index.html#/dictionary', 'about.html', 'index.html#/sources'],
   'demo.html': ['https://github.com/hazelfjeld/ai-atlas', 'about.html', 'index.html#/sources'],
   'research.html': ['about.html', 'index.html#/sources'],
-  'catalog-review.html': ['about.html', 'https://github.com/hazelfjeld/ai-atlas', 'index.html#/sources'],
-  'whats-new.html': ['index.html#/sources', 'about.html'],
+  'catalog-review.html': ['https://github.com/hazelfjeld/ai-atlas', 'about.html', 'index.html#/sources'],
+  'whats-new.html': ['about.html', 'index.html#/sources'],
   'playbooks.html': ['https://github.com/hazelfjeld/ai-atlas', 'about.html', 'index.html#/sources'],
   'technologies.html': ['https://github.com/hazelfjeld/ai-atlas', 'about.html', 'index.html#/sources'],
 };
@@ -24,7 +24,7 @@ test('native editorial footers group notes and resource links without loose flex
     assert.ok(groups, route + ': two explicit groups');
     assert.match(groups[1], /[.!?]$/);
     const anchors = [...groups[2].matchAll(/<a href="([^"]+)"[^>]*>[^<]*<\/a>/g)];
-    assert.deepEqual(anchors.map(x => x[1]), destinations, route + ': original link order and destinations');
+    assert.deepEqual(anchors.map(x => x[1]), destinations, route + ': contextual destinations followed by the canonical policy/evidence pair');
     assert.equal(groups[2], anchors.map(x => x[0]).join(' · '), route + ': separators stay within link group');
     assert.ok(html.indexOf(footer) > html.indexOf('</main>'), route + ': native contentinfo outside main');
   }
@@ -39,6 +39,11 @@ test('native editorial footers group notes and resource links without loose flex
     '    assert ensure_footer_resources(h, route) == h, route',
     '    footer = re.search(r"<footer\\b[^>]*>[\\s\\S]*?</footer>", h).group()',
     '    assert group_editorial_footer(footer) == footer, route',
+    '    pair = \'<a href="about.html">Editorial policy & coverage</a> · <a href="index.html#/sources">Sources & downloads</a>\'',
+    '    assert footer.count(pair) == 1, route',
+    '    reversed_footer = footer.replace(pair, " · ".join(reversed(pair.split(" · "))))',
+    '    assert reversed_footer != footer, route',
+    '    assert group_editorial_footer(reversed_footer) == footer, route',
     '    raw = re.sub(r"</?span(?: class=\\"site-chrome__footer-(?:note|links)\\")?>", "", footer)',
     '    assert group_editorial_footer(raw) == footer, route',
   ].join('\n');

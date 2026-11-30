@@ -713,12 +713,26 @@ def group_editorial_footer(footer):
     note_start = '<span class="site-chrome__footer-note">'
     links_start = '<span class="site-chrome__footer-links">'
     anchor = r'<a\b[^>]*>[^<]*</a>'
+    # Contextual links retain their relative order. Standalone footers end
+    # with the same policy/evidence pair, in actual DOM and keyboard order.
+    # Discover retains its existing guided-demo link between the two.
+    def ordered_links(links):
+        if prefix == discover_prefix:
+            return links
+        ranks = {url: i + 1 for i, (url, _) in enumerate(FOOTER_RESOURCE_LABELS)}
+        def rank(link):
+            match = re.match(r'<a href="(?:\.\./)?([^"]+)"', link)
+            return ranks.get(match.group(1), 0) if match else 0
+        return sorted(links, key=rank)
+
     if footer.startswith(prefix + note_start) or footer.startswith(prefix + links_start):
         pattern = (re.escape(prefix) + '(?:' + re.escape(note_start) +
-                   r'[^<]+</span> )?' + re.escape(links_start) + anchor +
-                   r'(?: · ' + anchor + r')+</span></footer>')
-        assert re.fullmatch(pattern, footer), "Unexpected grouped editorial footer"
-        return footer
+                   r'[^<]+</span> )?' + re.escape(links_start) + '(' + anchor +
+                   r'(?: · ' + anchor + r')+)</span></footer>')
+        grouped = re.fullmatch(pattern, footer)
+        assert grouped, "Unexpected grouped editorial footer"
+        start, end = grouped.span(1)
+        return footer[:start] + ' · '.join(ordered_links(re.findall(anchor, grouped.group(1)))) + footer[end:]
     assert footer.startswith(prefix) and footer.endswith('</footer>')
     first = footer.index('<a ')
     note = footer[len(prefix):first].strip().rstrip('·').rstrip()
@@ -734,7 +748,7 @@ def group_editorial_footer(footer):
     links = re.findall(anchor, suffix)
     assert len(links) >= 2 and not re.sub(anchor, '', suffix).strip(' .·\t\r\n')
     return (prefix + (note_start + note + '</span> ' if note else '') +
-            links_start + ' · '.join(links) + '</span></footer>')
+            links_start + ' · '.join(ordered_links(links)) + '</span></footer>')
 
 
 def ensure_footer_resources(html, path):
