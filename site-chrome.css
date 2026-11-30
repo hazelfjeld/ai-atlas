@@ -1134,7 +1134,8 @@ body:has(.site-chrome) > a.skip:focus{
 /* The existing reference desks, Research, Playbooks, Technology, Games and daily-edition landings used
    unrelated introduction sizes and line lengths. Share Discover's restrained
    editorial reading rhythm without changing their cards, controls or routes. */
-:is(.term-shell > .hero > p:not(.eyebrow),
+:is(.page-head > div:first-child > p,
+    .term-shell > .hero > p:not(.eyebrow),
     .playbook-shell > main > .playbook-hero > p,
     .tech-shell > main > .tech-hero > p,
     .shell:has(> .site-chrome.research-site-chrome) > main > .hero > p,
@@ -1150,7 +1151,8 @@ body:has(.site-chrome) > a.skip:focus{
   color:var(--muted,#5d6861);
 }
 @media(max-width:650px){
-:is(.term-shell > .hero > p:not(.eyebrow),
+:is(.page-head > div:first-child > p,
+    .term-shell > .hero > p:not(.eyebrow),
     .playbook-shell > main > .playbook-hero > p,
     .tech-shell > main > .tech-hero > p,
     .shell:has(> .site-chrome.research-site-chrome) > main > .hero > p,
@@ -1174,6 +1176,11 @@ main .discover-heading:has(+ p){margin-bottom:16px}
 main .discover-heading:has(+ p) h1{margin-bottom:0}
 main .discover-heading + p,
 .term-shell .hero > .discover-heading + p{margin-top:0}
+/* Workspace headings use the same label/title/lead scale and gap; keep
+   contextual action links in their existing flex/block arrangement. */
+.page-head > div:first-child{min-width:0}
+.page-head > div:first-child > p{margin-top:16px}
+.page-head h1{overflow-wrap:break-word}
 /* atlas-shared-introduction-copy:end */
 
 
@@ -1953,13 +1960,15 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
 /* atlas-shared-reference-eyebrow:begin */
 /* Reference metadata is a workspace label, not article body copy. Reuse
    Discover's label treatment and retain the original category and ID text. */
+.page-head .eyebrow,
 .discover-heading .eyebrow,
 .term-shell > .hero > .eyebrow{
   font-size:10px;line-height:1.5;font-weight:700;letter-spacing:.15em;
   color:var(--accent);margin-bottom:11px;overflow-wrap:anywhere;
 }
 @media(max-width:650px){
-  .discover-heading .eyebrow,
+  .page-head .eyebrow,
+.discover-heading .eyebrow,
   .term-shell > .hero > .eyebrow{font-size:10px;letter-spacing:.12em}
 }
 /* atlas-shared-reference-eyebrow:end */
