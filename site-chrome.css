@@ -2061,3 +2061,30 @@ main .discover-heading h1{margin-block-start:0}
   margin-block-start:0;
 }
 /* atlas-heading-component-spacing:end */
+
+/* atlas-shared-empty-state:begin */
+/* Keep actual empty-result messages in the same full-width reading panel as
+   the main workspace. Native filters retain their existing reset actions. */
+.app-shell .empty,
+body:has(.site-chrome) :is(#tech-results,#results,#playbook-results) > .empty{
+  grid-column:1/-1;
+  box-sizing:border-box;
+  min-width:0;
+  width:100%;
+  margin:0;
+  padding:clamp(24px,4vw,45px) clamp(16px,3vw,25px);
+  background:var(--atlas-control-surface);
+  border:1px dashed var(--atlas-control-line);
+  border-radius:12px;
+  color:var(--atlas-control-ink);
+  text-align:center;
+  overflow-wrap:anywhere;
+}
+.app-shell .empty p,
+body:has(.site-chrome) :is(#tech-results,#results,#playbook-results) > p.empty{
+  color:var(--atlas-control-muted);
+  font-size:13px;
+  line-height:1.6;
+}
+.app-shell .empty p:last-child{margin-bottom:0}
+/* atlas-shared-empty-state:end */

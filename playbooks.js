@@ -32,7 +32,7 @@ function render() {
  const tag = $('tag').value;
  matching = records.filter(r => (!tag || r.tags.includes(tag)) && words.every(w => norm([r.title,r.problem,r.rationale,r.first_step,r.validation,r.caveat,...r.technologies,...r.tags].join(' ')).includes(w)));
  $('playbook-results').replaceChildren(...matching.map(drawRecord));
- if (!matching.length) $('playbook-results').append(el('p', 'No matches. Clear filters or try another phrase.'));
+ if (!matching.length) $('playbook-results').append(el('p', 'No matches. Clear filters or try another phrase.', 'empty'));
  $('status').textContent = matching.length + " of " + records.length + " playbooks · source snapshot November 1, 2026 · integrity checked";
  restoreAnchor();
 }

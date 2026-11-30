@@ -86,7 +86,7 @@ function anchor() {
 }
 function draw() {
  $('tech-results').replaceChildren(...matches.slice(0,visible).map(card));
- if (!matches.length) $('tech-results').append(el('p','No matching technologies. Try broader terms or reset the filters.'));
+ if (!matches.length) $('tech-results').append(el('p','No matching technologies. Try broader terms or reset the filters.','empty'));
  $('show-more').hidden = matches.length <= visible;
  $('tech-status').textContent = matches.length + ' matching of ' + records.length + ' published profiles · ' + prepared + ' prepared · snapshot ' + snapshot;
  $('compare-button').textContent = 'Compare selected (' + selected.size + ')';
