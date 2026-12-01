@@ -2464,9 +2464,15 @@ html:not(.atlas-enhanced) :is(.sidebar-actions,.games-header__inner) > #theme-to
   .shell:has(> .site-chrome.nav) .grid,
   .tech-shell #tech-results,
   .playbook-shell #playbook-results,
+  .shell:has(> .site-chrome.top) #edition-content .cards,
+  .shell:has(> .site-chrome.top) > main > header#main,
   .shell:has(> .site-chrome.research-site-chrome) #results{
     grid-template-columns:minmax(0,1fr);
   }
+  /* The dated archive uses the same available reading width; retain two
+     filter columns and move the edition metadata below its heading. */
+  .shell:has(> .site-chrome.top) > main > header#main{gap:16px}
+  .shell:has(> .site-chrome.top) #edition-refine > .controls{grid-template-columns:repeat(2,minmax(0,1fr))}
   /* Compact title-only index links can still use two columns when they fit. */
   .term-shell .reference-grid{
     grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));

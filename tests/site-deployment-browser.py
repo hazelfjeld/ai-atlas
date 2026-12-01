@@ -2988,6 +2988,25 @@ with sync_playwright() as p:
           page.evaluate(filter_columns) == 2
           and page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
     page.screenshot(path=str(out / 'daily-tablet-768.png'), full_page=True)
+    if index['editions']:
+        page.locator('#edition-content article.item').first.wait_for(timeout=45000)
+        for width in (781, 820, 850, 851, 1280):
+            page.set_viewport_size({'width':width,'height':1024})
+            check(f'{width}px archive shares the editorial reading breakpoint and preserves source links',
+                  page.evaluate('''(width) => {
+                    const columns = el => getComputedStyle(el).gridTemplateColumns.trim().split(' ').length;
+                    const grid = document.querySelector('#edition-content .cards');
+                    const header = document.querySelector('main > header#main');
+                    const filters = document.querySelector('#edition-refine > .controls');
+                    const narrow = width <= 850;
+                    return columns(grid) === (narrow ? 1 : 2)
+                        && columns(header) === (narrow ? 1 : 2)
+                        && columns(filters) === (narrow ? 2 : 3)
+                        && grid.querySelector('a[href^="https:"]') !== null
+                        && document.documentElement.scrollWidth <= innerWidth + 1;
+                  }''', width))
+            if width == 820:
+                page.screenshot(path=str(out / 'daily-tablet-820.png'), full_page=False)
     page.set_viewport_size({'width':560,'height':840})
     check('560px archive filters return to one column without horizontal scrolling',
           page.evaluate(filter_columns) == 1
