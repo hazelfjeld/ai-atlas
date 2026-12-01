@@ -1,0 +1,921 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261201-144309z-source-review-a",
+  "edition_date": "2026-12-01",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-12-01T14:43:09Z",
+  "coverage_start": "2026-11-30T12:19:00Z",
+  "coverage_end": "2026-12-01T14:43:09Z",
+  "coverage_status": "partial",
+  "coverage_note": "Bounded present interval with two-hour overlap from previous attempted cutoff; no successful cutoff exists. November 30 submissions appeared in the December 1 arXiv listing; late November 30 official reports classified as catch-up. Historical recovery is incomplete.",
+  "overlap_lookback_start": "2026-11-30T12:19:00Z",
+  "sources_checked": [
+    {
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://doclang.ai/",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://reflection.ai/blog/iris-safety-release",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12898",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.41910",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.41901",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.41874",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.41906",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.41846",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.41909",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CL/recent",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/recent",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CV/recent",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    },
+    {
+      "url": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-double-record-chip-boom-2026-12-01/",
+      "status": "success",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "method": "Opened source; abstract, listing, model card or release review; no execution or independent replication"
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?max_results=1&search_query=cat%3Acs.AI",
+      "status": "failed_or_incomplete",
+      "error": "Metadata API inaccessible; category listings and abstracts used.",
+      "checked_at": "2026-12-01T14:43:09Z"
+    },
+    {
+      "url": "https://github.com/hazelfjeld/ai-atlas/blob/main/publication.json",
+      "status": "failed_or_incomplete",
+      "error": "Manifest and source indexes read; exhaustive shard alias sweep exceeded connector call budget.",
+      "checked_at": "2026-12-01T14:43:09Z"
+    }
+  ],
+  "source_health_note": "Five first-page arXiv categories, primary vendor releases, cards, repository release notes and Reuters opened. Main source indexes, manifest, November 30 edition, all receipt IDs and latest staged batch inspected. Full historical URL and alias audit not completed. Reuters semiconductor trade story deferred until ministry release is located; third-party Agent Builder report and prior Anthropic policy report not confirmed. No paid APIs.",
+  "coverage_backlog": [
+    "Recover historical intervals from November 1 in bounded batches; retain null successful cutoff.",
+    "Check primary Korean trade release, OpenAI Agent Builder lifecycle notice and prior deferred Anthropic, chip-compliance and prototype claims; do not promote without evidence.",
+    "Broaden specialist and API/audio/framework coverage; complete arXiv listing pagination and catalog alias shards; check prior corrections and deferred proposals."
+  ],
+  "tldr": [
+    "Compact document and multimodal retrieval models expand specialized local deployment options, while research explores phone-scale streaming of very large models and environment-driven agent training.",
+    "New open-model safety monitors and NVIDIA's roadmap show parallel progress in tooling and governance, but vendor and preprint results remain unreplicated and announced products are not necessarily available."
+  ],
+  "news": [
+    {
+      "id": "ai-news:selfguard-multimodal-detection:2611.41910",
+      "title": "SelfGuard learns multimodal jailbreak detection from benign data",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Safety",
+        "Vision"
+      ],
+      "summary": "The researchers train detectors using synthetic deviations from benign image-text examples and combine several anomaly scores at inference.",
+      "why_it_matters": "This could reduce dependence on labeled harmful examples when developing a detector.",
+      "caveat": "Benchmark results are author-reported; synthetic deviations may not represent novel attacks. This is a controlled study, not an incident.",
+      "canonical_url": "https://arxiv.org/abs/2611.41910",
+      "source_url": "https://arxiv.org/abs/2611.41910",
+      "publisher": "Jing et al.",
+      "type": "research preprint",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day; December 1 public arXiv category listing; submitted November 30",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-01T14:43:09Z",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.41910",
+          "publisher": "Jing et al.",
+          "type": "research preprint"
+        }
+      ],
+      "submitted_date": "2026-11-30",
+      "version": "v1",
+      "arxiv_id": "2611.41910"
+    },
+    {
+      "id": "ai-news:envopt-agent-posttraining:2611.41901",
+      "title": "EnvOpt uses agent failures to guide executable training environments",
+      "category": "training",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Agents",
+        "RL"
+      ],
+      "summary": "The framework maps recurring behavior to training targets, builds executable environments and refines later rounds using feedback. Authors report improvements on three tool-use benchmarks.",
+      "why_it_matters": "Training environments may become more targeted as an agent changes rather than relying on unrelated generated tasks.",
+      "caveat": "Preprint; benchmark gains do not establish unconstrained recursive self-improvement or reliable real-world deployment.",
+      "canonical_url": "https://arxiv.org/abs/2611.41901",
+      "source_url": "https://arxiv.org/abs/2611.41901",
+      "publisher": "Huang et al.",
+      "type": "research preprint",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day; December 1 public arXiv category listing; submitted November 30",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-01T14:43:09Z",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.41901",
+          "publisher": "Huang et al.",
+          "type": "research preprint"
+        }
+      ],
+      "submitted_date": "2026-11-30",
+      "version": "v1",
+      "arxiv_id": "2611.41901"
+    },
+    {
+      "id": "ai-news:millie2-phone-inference:2611.41874",
+      "title": "Millie 2 streams a 177B model on a 12 GB phone",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Inference",
+        "Edge"
+      ],
+      "summary": "The author reports 14.1 tokens/s at short context and 9.9 tokens/s on a million-token document on an iPhone 18 Pro. Compressed weights and attention data occupy 69.5 GB; expert and attention block selection favors data already in RAM.",
+      "why_it_matters": "Storage streaming and residency-aware selection may let devices use models larger than physical memory.",
+      "caveat": "Author-reported, device-specific; storage and bandwidth still matter. Constrained expert selection and approximate attention may change quality; no independent reproduction.",
+      "canonical_url": "https://arxiv.org/abs/2611.41874",
+      "source_url": "https://arxiv.org/abs/2611.41874",
+      "publisher": "Ben Krause",
+      "type": "research preprint",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day; December 1 public arXiv category listing; submitted November 30",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-01T14:43:09Z",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.41874",
+          "publisher": "Ben Krause",
+          "type": "research preprint"
+        }
+      ],
+      "submitted_date": "2026-11-30",
+      "version": "v1",
+      "arxiv_id": "2611.41874"
+    },
+    {
+      "id": "ai-news:muon-matrix-optimization:2611.41906",
+      "title": "Muon theory connects optimizer benefits to matrix geometry",
+      "category": "training",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Optimization"
+      ],
+      "summary": "The paper derives complexity bounds under matrix-specific smoothness and noise assumptions, and reports experiments on CNNs and LLMs up to 7B parameters.",
+      "why_it_matters": "The results offer a possible explanation for why optimizer improvements vary by architecture.",
+      "caveat": "The theoretical speedup is conditional on the stated mathematical formulation and is not a universal wall-clock speedup.",
+      "canonical_url": "https://arxiv.org/abs/2611.41906",
+      "source_url": "https://arxiv.org/abs/2611.41906",
+      "publisher": "Tao et al.",
+      "type": "research preprint",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day; December 1 public arXiv category listing; submitted November 30",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-01T14:43:09Z",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.41906",
+          "publisher": "Tao et al.",
+          "type": "research preprint"
+        }
+      ],
+      "submitted_date": "2026-11-30",
+      "version": "v1",
+      "arxiv_id": "2611.41906"
+    },
+    {
+      "id": "ai-news:harness-squared-robotics:2611.41846",
+      "title": "Harness-squared trains task-specific robot skills with a coding agent",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Robotics",
+        "Agents"
+      ],
+      "summary": "A coding agent builds simulation-trained visual localizers and control skills for stages that a vision-language model cannot handle directly. Authors report 69% average success across eight fine manipulation tasks versus 38.5% for the previous per-task comparison.",
+      "why_it_matters": "Separating reasoning from learned precision control could improve robotic harness design.",
+      "caveat": "Small evaluation set and two reported physical insertion tasks; no general reliability or safety guarantee.",
+      "canonical_url": "https://arxiv.org/abs/2611.41846",
+      "source_url": "https://arxiv.org/abs/2611.41846",
+      "publisher": "Li et al.",
+      "type": "research preprint",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day; December 1 public arXiv category listing; submitted November 30",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-01T14:43:09Z",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.41846",
+          "publisher": "Li et al.",
+          "type": "research preprint"
+        }
+      ],
+      "submitted_date": "2026-11-30",
+      "version": "v1",
+      "arxiv_id": "2611.41846"
+    },
+    {
+      "id": "ai-news:semantic-forcing-streaming-video:2611.41909",
+      "title": "Semantic Forcing separates streaming video planning and rendering",
+      "category": "multimodal",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Video",
+        "Diffusion"
+      ],
+      "summary": "A language-model planner predicts visual semantics while a causal diffusion renderer generates video chunks and retrieves relevant prior context. The authors introduce an event-oriented training dataset.",
+      "why_it_matters": "Explicit planning could help interactive video maintain narrative continuity across instructions.",
+      "caveat": "Author-reported comparisons; dataset rights, runtime and independent reproduction not assessed.",
+      "canonical_url": "https://arxiv.org/abs/2611.41909",
+      "source_url": "https://arxiv.org/abs/2611.41909",
+      "publisher": "He et al.",
+      "type": "research preprint",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day; December 1 public arXiv category listing; submitted November 30",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-01T14:43:09Z",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.41909",
+          "publisher": "He et al.",
+          "type": "research preprint"
+        }
+      ],
+      "submitted_date": "2026-11-30",
+      "version": "v1",
+      "arxiv_id": "2611.41909"
+    },
+    {
+      "id": "ai-news:mistral:clipstral:2026-11-30",
+      "title": "Mistral releases Clipstral for image, video and multilingual text retrieval",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "Vision",
+        "Retrieval"
+      ],
+      "summary": "The 1.24B-parameter encoder maps text and visual media to a common 1,024-dimensional representation. Mistral provides weights and inference code under Apache 2.0.",
+      "why_it_matters": "A single similarity index can support text-to-video, visual search and media deduplication.",
+      "caveat": "Vendor retrieval comparisons select favorable preprocessing configurations; performance and memory on other hardware are untested.",
+      "canonical_url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "source_url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "publisher": "Mistral",
+      "type": "official release",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day; source publication date",
+      "publication_time_utc": null,
+      "event_date": "2026-11-30",
+      "discovered_at": "2026-12-01T14:43:09Z",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "released_open_weights",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "publisher": "Mistral",
+          "type": "official release"
+        },
+        {
+          "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+          "publisher": "Mistral",
+          "type": "model card"
+        }
+      ],
+      "version": "1B"
+    },
+    {
+      "id": "ai-news:ibm:granite-document-models:2026-11-30",
+      "title": "IBM releases compact models for document conversion, extraction and retrieval",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "Vision",
+        "Retrieval"
+      ],
+      "summary": "IBM announces Granite Docling V2 in 500M and 2B sizes, Granite Vision 5.0 4B and Granite Embedding 748M Vision R2. These address page parsing, structured visual extraction and page retrieval respectively.",
+      "why_it_matters": "Smaller task-specific models offer an alternative to a multi-stage OCR pipeline or a general-purpose vision model.",
+      "caveat": "Apache 2.0 reported by IBM; benchmark setups differ between announcement and model card, so throughput figures are not combined. Extraction still requires accuracy checks.",
+      "canonical_url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+      "source_url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+      "publisher": "IBM Research",
+      "type": "official release",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day; source publication date",
+      "publication_time_utc": null,
+      "event_date": "2026-11-30",
+      "discovered_at": "2026-12-01T14:43:09Z",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "released_open_weights",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+          "publisher": "IBM Research",
+          "type": "official release"
+        },
+        {
+          "url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+          "publisher": "IBM Granite",
+          "type": "model card"
+        },
+        {
+          "url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b",
+          "publisher": "IBM Granite",
+          "type": "model card"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:reflection:iris-safety-release:2026-11-30",
+      "title": "Reflection publishes Iris evaluations and two safety monitors",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "Safety",
+        "Security",
+        "Evaluation",
+        "Governance"
+      ],
+      "summary": "Reflection releases public conversational safety evaluations, an activation-based cyber misuse probe and a conversation classifier. It also proposes voluntary NIST guidance for open-weight model safety.",
+      "why_it_matters": "Public evaluation rubrics and monitoring components make defensive comparisons more reproducible.",
+      "caveat": "Company-run detection scores are not guarantees; activation access and independent evaluation are necessary. The NIST proposal is not enacted policy and this is not an attack report.",
+      "canonical_url": "https://reflection.ai/blog/iris-safety-release",
+      "source_url": "https://reflection.ai/blog/iris-safety-release",
+      "publisher": "Reflection",
+      "type": "official release",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day; source publication date",
+      "publication_time_utc": null,
+      "event_date": "2026-11-30",
+      "discovered_at": "2026-12-01T14:43:09Z",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "released_tools_and_policy_proposal",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://reflection.ai/blog/iris-safety-release",
+          "publisher": "Reflection",
+          "type": "official release"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:nvidia:gtc-open-models:2026-12-01",
+      "title": "NVIDIA previews Nemotron 4 and GR00T 2 alongside specialized models",
+      "category": "industry",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Robotics",
+        "Infrastructure"
+      ],
+      "summary": "NVIDIA says Nemotron 4 Super is expected in early 2027 and Nemotron 3.5 Decision in mid-December; GR00T 2 early access is upcoming. The announcement also describes CodonFM 5B and Alpamayo 2 Edge as available.",
+      "why_it_matters": "Separating decision models, robot policies and general-purpose models may support specialized deployment.",
+      "caveat": "Roadmap dates and vendor performance claims are forward-looking; not all announced models are released. No independent runtime tests or availability checks beyond the press release.",
+      "canonical_url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "publisher": "NVIDIA",
+      "type": "official press release",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day; source publication date",
+      "publication_time_utc": null,
+      "event_date": "2026-12-01",
+      "discovered_at": "2026-12-01T14:43:09Z",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "mixed_announced_and_available",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+          "publisher": "NVIDIA",
+          "type": "official press release"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:huggingface:state-of-open-source-fall:2026-11-30",
+      "title": "Hugging Face reports growing open-model and agent ecosystem",
+      "category": "industry",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Agents",
+        "Open weights"
+      ],
+      "summary": "The platform's fall report examines model engagement, derivatives, datasets, licensing and harness use. It reports that agents, tools and MCP infrastructure account for about 20% of classifiable new Spaces in January\u2013September 2026.",
+      "why_it_matters": "Platform-level trends help identify where open-model development activity is concentrating.",
+      "caveat": "Hub metrics are not global market share or direct capability measurements. Cost and frontier-gap claims depend on benchmark and pricing methodology.",
+      "canonical_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "publisher": "Hugging Face",
+      "type": "first-party ecosystem analysis",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day; source publication date",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-01T14:43:09Z",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "publisher_reported_analysis",
+      "release_status": "report",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "publisher": "Hugging Face",
+          "type": "first-party ecosystem analysis"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:llamacpp:apertus-text:b12898",
+      "title": "llama.cpp prerelease adds Apertus v1.5 text support",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "LLM",
+        "Inference",
+        "Open source"
+      ],
+      "summary": "The tagged prerelease adds text architecture support, chat templating, tool-call parsing and conversion of two checkpoint layouts.",
+      "why_it_matters": "Local inference users can track new model compatibility without relying solely on hosted APIs.",
+      "caveat": "The release notes explicitly defer multimodal support to a separate change; no local build or model test performed.",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12898",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12898",
+      "publisher": "ggml-org",
+      "type": "tagged release notes",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day; source publication date",
+      "publication_time_utc": null,
+      "event_date": "2026-12-01",
+      "discovered_at": "2026-12-01T14:43:09Z",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "prerelease",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12898",
+          "publisher": "ggml-org",
+          "type": "tagged release notes"
+        }
+      ],
+      "version": "b12898"
+    }
+  ],
+  "technologies": [
+    {
+      "id": "tech-proposal:clipstral:2026-12-01",
+      "name": "Mistral Multimodal Embed",
+      "aliases": [
+        "Clipstral",
+        "Mistral-Multimodal-Embed-1B"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "Vision",
+        "Retrieval"
+      ],
+      "explanation": "Dual encoder for image, video and multilingual text embeddings.",
+      "conditional_advantage": "One common vector index is useful when searching media using either text or examples.",
+      "best_fit_uses": [
+        "Media search",
+        "Zero-shot classification",
+        "Dataset curation"
+      ],
+      "tradeoffs": [
+        "Video sampling and preprocessing affect accuracy",
+        "Embedding similarity is not factual verification"
+      ],
+      "alternatives": [
+        "SigLIP2",
+        "Qwen3-VL-Embedding"
+      ],
+      "hardware_runtime_constraints": "Model card describes single H100 indexing and 16-frame evaluation clips; lower-memory configurations unverified.",
+      "official_documentation_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "license_uncertainty": "Apache 2.0 per announcement; third-party inputs and dependencies not audited.",
+      "availability_uncertainty": "Weights and code listed; not executed.",
+      "pricing_uncertainty": "Self-hosting compute cost and hosted prices not verified.",
+      "existing_profile_id": null,
+      "profile_relationship": "new_profile_candidate_pending_dedup",
+      "source_links": [
+        {
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "publisher": "Mistral",
+          "type": "official release"
+        },
+        {
+          "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+          "publisher": "Mistral",
+          "type": "model card"
+        }
+      ],
+      "date_checked": "2026-12-01",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    },
+    {
+      "id": "tech-proposal:docling-v2:2026-12-01",
+      "name": "Granite Docling V2",
+      "aliases": [
+        "Granite Docling V2 500M",
+        "Granite Docling V2 2B"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "Vision",
+        "Document AI"
+      ],
+      "explanation": "Compact page-image conversion models output DocLang structural markup.",
+      "conditional_advantage": "Useful when layout and table structure must survive parsing rather than being flattened to text.",
+      "best_fit_uses": [
+        "Scanned forms",
+        "Document ingestion",
+        "Table extraction"
+      ],
+      "tradeoffs": [
+        "OCR and structure errors remain possible",
+        "Dense pages and batching alter throughput",
+        "Profile relates to Docling rather than necessarily replacing it"
+      ],
+      "alternatives": [
+        "Granite-Docling 258M",
+        "MinerU",
+        "OCR plus layout pipeline"
+      ],
+      "hardware_runtime_constraints": "Model card lists Transformers and vLLM; H100 benchmarks use large batch counts and optional speculative decoding.",
+      "official_documentation_url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+      "license_uncertainty": "Apache 2.0 per model card; dependencies unreviewed.",
+      "availability_uncertainty": "Weights listed; no runtime installation.",
+      "pricing_uncertainty": "Hosted Flash variants separate; pricing not checked.",
+      "existing_profile_id": "TECH-0059",
+      "profile_relationship": "update_candidate",
+      "source_links": [
+        {
+          "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+          "publisher": "IBM Research",
+          "type": "official release"
+        },
+        {
+          "url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+          "publisher": "IBM Granite",
+          "type": "model card"
+        }
+      ],
+      "date_checked": "2026-12-01",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    },
+    {
+      "id": "tech-proposal:millie2:2026-12-01",
+      "name": "Millie 2",
+      "aliases": [],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Inference",
+        "Edge"
+      ],
+      "explanation": "Research system streaming model experts and attention history from storage while favoring resident blocks.",
+      "conditional_advantage": "Potentially useful when storage capacity exceeds RAM and latency can be hidden by prefetching.",
+      "best_fit_uses": [
+        "Mobile LLM research",
+        "Long-context memory experiments"
+      ],
+      "tradeoffs": [
+        "Storage bandwidth and capacity matter",
+        "Expert selection and sparse attention can alter quality",
+        "Prototype not independently tested"
+      ],
+      "alternatives": [
+        "Smaller resident models",
+        "CPU/GPU offloading",
+        "Other expert-streaming systems"
+      ],
+      "hardware_runtime_constraints": "Reported 12 GB RAM iPhone 18 Pro, 69.5 GB compressed weights and attention at million-token context; other devices unverified.",
+      "official_documentation_url": "https://arxiv.org/abs/2611.41874",
+      "license_uncertainty": "No code or checkpoint license independently verified.",
+      "availability_uncertainty": "Research preprint; distribution and installability not verified.",
+      "pricing_uncertainty": "No price verified.",
+      "existing_profile_id": null,
+      "profile_relationship": "new_profile_candidate_pending_dedup",
+      "source_links": [
+        {
+          "url": "https://arxiv.org/abs/2611.41874",
+          "publisher": "Ben Krause",
+          "type": "research preprint"
+        }
+      ],
+      "date_checked": "2026-12-01",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    },
+    {
+      "id": "tech-proposal:llamacpp-apertus-b12898:2026-12-01",
+      "name": "llama.cpp",
+      "aliases": [
+        "llama.cpp b12898"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Inference"
+      ],
+      "explanation": "Existing local inference runtime with prerelease Apertus v1.5 text support.",
+      "conditional_advantage": "Useful when deploying supported converted checkpoints locally.",
+      "best_fit_uses": [
+        "Local text inference",
+        "compatible tool-call experiments"
+      ],
+      "tradeoffs": [
+        "Prerelease stability not established",
+        "Multimodal support deferred in this tag"
+      ],
+      "alternatives": [
+        "Transformers",
+        "vLLM"
+      ],
+      "hardware_runtime_constraints": "Requires supported build/backend and compatible converted checkpoint; RAM/VRAM depends on model and quantization.",
+      "official_documentation_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12898",
+      "license_uncertainty": "Repository and model licenses must be checked separately.",
+      "availability_uncertainty": "Tagged prerelease available; not executed.",
+      "pricing_uncertainty": "No deployment cost verified.",
+      "existing_profile_id": "TECH-0148",
+      "profile_relationship": "update_candidate",
+      "source_links": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12898",
+          "publisher": "ggml-org",
+          "type": "tagged release notes"
+        }
+      ],
+      "date_checked": "2026-12-01",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    }
+  ],
+  "terms": [
+    {
+      "id": "term-proposal:residency-biased-attention:2026-12-01",
+      "name": "Residency-Biased Attention",
+      "aliases": [
+        "RBA"
+      ],
+      "definition": "A research attention method that favors historical key/value blocks already in fast memory when selecting which context to attend to.",
+      "mechanism": "An earlier layer ranks a compact history index and gives resident blocks a score bonus; missing selected blocks are fetched while computation proceeds.",
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Inference"
+      ],
+      "example": "A phone with limited RAM prefers relevant cached attention blocks but can stream other selected blocks from storage.",
+      "caveat": "Not equivalent to full attention; residency bias can change which information is selected. The acronym is paper-specific.",
+      "related_existing_ids": [
+        "MLD-0067",
+        "MLD-0605",
+        "MLD-1138",
+        "MLD-0238"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2611.41874",
+          "publisher": "Ben Krause",
+          "type": "research preprint"
+        }
+      ],
+      "term_origin": "newly_introduced_research_method_candidate",
+      "existing_term_id": null,
+      "date_checked": "2026-12-01",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_canonical_dedup"
+    },
+    {
+      "id": "term-proposal:doclang:2026-12-01",
+      "name": "DocLang",
+      "aliases": [],
+      "definition": "A structured document markup vocabulary representing semantic roles, page coordinates and reading order alongside content.",
+      "mechanism": "Elements encode type and bounding box; table tokens represent cell structure. Converters can transform a valid representation into other document formats.",
+      "usage_tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "Document AI",
+        "Retrieval"
+      ],
+      "example": "A parsed invoice retains table cells and positions so a downstream system can associate quantities with the correct rows.",
+      "caveat": "A format is not a parser or a guarantee of accurate extraction; DocTags is a predecessor, not an alias.",
+      "related_existing_ids": [
+        "MLD-1033",
+        "MLD-0559"
+      ],
+      "related_profile_ids": [
+        "TECH-0059"
+      ],
+      "primary_references": [
+        {
+          "url": "https://doclang.ai/",
+          "publisher": "DocLang",
+          "type": "official specification site"
+        },
+        {
+          "url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+          "publisher": "IBM Granite",
+          "type": "model card"
+        }
+      ],
+      "term_origin": "new_to_atlas_candidate_not_claimed_newly_coined",
+      "existing_term_id": null,
+      "date_checked": "2026-12-01",
+      "checked_at": "2026-12-01T14:43:09Z",
+      "review_status": "source_checked_pending_publisher_canonical_dedup"
+    }
+  ],
+  "corrections": []
+}
