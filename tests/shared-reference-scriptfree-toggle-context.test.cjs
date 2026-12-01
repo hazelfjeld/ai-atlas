@@ -19,7 +19,7 @@ test('reference landing families expose their workspace in the no-script mobile 
       file + ': native disclosure remains available without scripts');
     assert.ok(html.includes('<span class="site-mobile-chrome__title">' + label + '</span>'),
       file + ': mobile toggle and visible workspace title agree');
-    assert.ok(html.includes('href="' + (file.includes('/') ? '../' : '') + 'index.html#/search"'),
+    assert.ok(html.includes('href="' + (file.includes('/') ? '../' : '') + 'terms/index.html" data-search-route="' + (file.includes('/') ? '../' : '') + 'index.html#/search"'),
       file + ': original working search route remains');
   }
 });

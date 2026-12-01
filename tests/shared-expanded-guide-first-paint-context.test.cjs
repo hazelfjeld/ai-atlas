@@ -18,7 +18,7 @@ test('every authored concept guide uses the shared contextual script-free mobile
       id + ': the same title is announced by the keyboard toggle');
     assert.equal(html.split('<details class="site-mobile-chrome__nav"').length - 1, 1,
       id + ': one script-free disclosure');
-    assert.ok(html.includes('href="../index.html#/search"'),
+    assert.ok(html.includes('href="../terms/index.html" data-search-route="../index.html#/search"'),
       id + ': original functional search route remains');
   }
 });

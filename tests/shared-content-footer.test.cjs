@@ -103,7 +103,7 @@ test('all 303 generated technology profiles use the shared global footer landmar
     assert.ok(html.includes('href="#main"'), route + ': no-script skip link');
     assert.ok(html.includes('href="../about.html"'), route + ': editorial policy');
     assert.ok(html.includes('href="../index.html#/sources"'), route + ': source coverage');
-    assert.ok(html.includes('href="../index.html#/search"'), route + ': live search destination');
+    assert.ok(html.includes('href="../terms/index.html" data-search-route="../index.html#/search"'), route + ': live search destination');
   }
 });
 

@@ -23,7 +23,7 @@ test('Research and Technology use one Discover-aligned first-content inset', () 
     assert.ok(html.includes('class="site-chrome ' + rail + '"'), file + ': shared rail');
     assert.ok(html.indexOf('class="site-chrome ' + rail + '"') < html.indexOf('<main'), file);
     assert.ok(html.includes('class="' + hero + '" id="main"'), file + ': real heading/skip target');
-    assert.ok(html.includes('href="index.html#/search"'), file + ': working search route');
+    assert.ok(html.includes('href="terms/index.html" data-search-route="index.html#/search"'), file + ': working search route');
   }
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css),
     'offline fallback embeds exact shared CSS and not the old hero rhythm');
@@ -113,7 +113,7 @@ test('remaining native editorial workspaces share the desktop first-content inse
     assert.ok(html.includes('class="site-chrome ' + rail + '"'), file);
     assert.ok(html.indexOf('class="site-chrome ' + rail + '"') < html.indexOf('<main'), file);
     assert.ok(html.includes('id="main" tabindex="-1"'), file);
-    assert.ok(html.includes('href="index.html#/search"'), file);
+    assert.ok(html.includes('href="terms/index.html" data-search-route="index.html#/search"'), file);
   }
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css));
   assert.match(read('tests/site-deployment-browser.py'), /Editorial first-content inset/);

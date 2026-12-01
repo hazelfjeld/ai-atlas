@@ -18,8 +18,8 @@ test('one progressive search component preserves every native no-JavaScript rout
     'about.html','terms/MLD-0002-ablation-study.html','technology/TECH-0216-pytorch.html']){
     const html=read(route),prefix=route.includes('/')?'../':'';
     assert.ok(html.includes('site-mobile-chrome__search'),route+': shared component');
-    assert.ok(html.includes('href="'+prefix+'index.html#/search"'),
-      route+': genuine script-free search link');
+    assert.ok(html.includes('href="'+prefix+'terms/index.html" data-search-route="'+prefix+'index.html#/search"'),
+      route+': genuine script-free browse link and separate enhanced search route');
   }
 });
 

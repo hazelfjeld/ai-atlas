@@ -23,7 +23,7 @@ test('all generated reference details reuse the native parent breadcrumb with th
     assert.equal(html.split(breadcrumb).length-1,1,item.path);
     assert.ok(html.includes('<main class="term-shell">'+breadcrumb+'<header class="hero" id="main" tabindex="-1">'),item.path);
     assert.ok(fs.existsSync(path.join(root,path.dirname(item.path),'index.html')),item.path);
-    assert.ok(html.includes('href="../index.html#/search"'),item.path);
+    assert.ok(html.includes('href="../terms/index.html" data-search-route="../index.html#/search"'),item.path);
   }
   for(const route of ['terms/index.html','technology/index.html']) assert.doesNotMatch(read(route), /<p class="breadcrumb-links">/);
   for(const builder of ['scripts/build_term_pages.py','scripts/build_seo.py']) assert.match(read(builder), /body = render_reference_breadcrumb\(/);

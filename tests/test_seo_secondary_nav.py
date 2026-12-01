@@ -86,7 +86,7 @@ class SecondaryNavigationTests(unittest.TestCase):
                 self.assertNotIn('href="../index.html#/papers"', source)
                 self.assertEqual(source.count('<div class="site-mobile-chrome__more-links">'), 1)
                 self.assertEqual(source.count('aria-label="AI Updates primary navigation"'), 1)
-                self.assertIn('href="../index.html#/search"', source)
+                self.assertIn('href="../terms/index.html" data-search-route="../index.html#/search"', source)
                 self.assertEqual(source.count('id="main"'), 1)
 
     def test_secondary_pages_expose_their_own_active_location_without_scripts(self):
@@ -106,7 +106,7 @@ class SecondaryNavigationTests(unittest.TestCase):
                 self.assertIn('<details class="site-mobile-chrome__more" open>', mobile)
                 self.assertEqual(desktop.count('aria-current="location"'), 1)
                 self.assertEqual(mobile.count('aria-current="location"'), 1)
-                self.assertIn('href="' + prefix + 'index.html#/search"', html)
+                self.assertIn('href="' + prefix + 'terms/index.html" data-search-route="' + prefix + 'index.html#/search"', html)
                 self.assertEqual(html.count('aria-label="AI Updates primary navigation"'), 1)
 
     def test_native_disclosure_surfaces_share_routes_and_current_state(self):

@@ -319,9 +319,9 @@ def render_directory_nav(prefix, selected, *, mobile_classes="directory-mobile-t
     mobile_wordmark = render_brand(prefix, "site-mobile-chrome__brand") if mobile_brand else ""
     title = ('<span class="site-mobile-chrome__title">' + escape(topbar_title) + '</span>') if topbar_title else ''
     mobile_search = (
-        '<a class="' + search_classes + '" href="' + prefix + 'index.html#/search" aria-label="Search AI Updates in the main collection">'
+        '<a class="' + search_classes + '" href="' + prefix + 'terms/index.html" data-search-route="' + prefix + 'index.html#/search" aria-label="Browse concept encyclopedia; interactive search requires JavaScript">'
         '<span class="' + icon_classes + '" aria-hidden="true">⌕</span>'
-        '<span class="' + search_label_classes + '">Search tools, research, concepts…</span></a>'
+        '<span class="' + search_label_classes + '">Browse concepts ↗</span></a>'
     ) if include_search else ''
     mobile = (
         '<div class="' + mobile_classes + '"' +

@@ -26,7 +26,7 @@ test('Research and Playbooks share Discover compact first-content rhythm at mobi
     assert.ok(html.includes('site-chrome ' + nav),page + ' keeps shared rail');
     assert.ok(html.includes('class="' + heading + '" id="main"'),page + ' keeps first content skip target');
     assert.ok(html.includes(name),page + ' retains editorial headline');
-    assert.ok(html.includes('href="index.html#/search"'),page + ' keeps working search route with no JS');
+    assert.ok(html.includes('href="terms/index.html" data-search-route="index.html#/search"'),page + ' keeps working search route with no JS');
     assert.equal((html.match(/class="[^"]*site-mobile-chrome__nav/g)||[]).length,1,page + ' has one mobile drawer');
   }
   const offline=read('downloads/Atlas_Demo_Offline.html');

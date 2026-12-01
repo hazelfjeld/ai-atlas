@@ -23,7 +23,7 @@ test('standalone Games and daily archive reuse the same primary desktop and mobi
     assert.deepEqual(links(m.replace(nested[0], '')).map(x=>x[1]),primary);
     assert.equal((m.match(/aria-current="page"/g)||[]).length,1);
     assert.match(m,new RegExp('aria-current="page">'+active+'<\\/a>'));
-    assert.match(html, /href="index\.html#\/search"/,route+' search must navigate to a real feature');
+    assert.match(html, /href="terms\/index\.html" data-search-route="index\.html#\/search"/,route+' browse and search must navigate to real features');
   }
   assert.ok(!games.includes('class="masthead"'),'Games must not retain disconnected alternate header');
   assert.match(games, /class="site-chrome games-site-chrome"/);

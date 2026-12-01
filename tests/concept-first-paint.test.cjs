@@ -20,7 +20,7 @@ test('first 420 concept pages keep native, contextual navigation with JavaScript
     assert.equal(toggle,'Toggle navigation · '+context,id+' is contextual before scripts');
     assert.equal((html.match(/class="site-chrome__links"/g)||[]).length,1,id+' has one shared desktop rail');
     assert.equal((html.match(/class="site-mobile-chrome__more-links"/g)||[]).length,1,id+' has one native secondary menu');
-    assert.match(html,/href="\.\.\/index\.html#\/search"/,id+' preserves script-free search route');
+    assert.match(html,/href="\.\.\/terms\/index\.html" data-search-route="\.\.\/index\.html#\/search"/,id+' preserves script-free search route');
     assert.match(html,/<footer class="site-chrome__footer">/,id+' retains global footer');
   }
 });
