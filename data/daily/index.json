@@ -451,7 +451,7 @@
       "published_at": "2026-12-01T15:30:33Z"
     }
   ],
-  "last_successful_publish_at": "2026-11-30T14:50:17Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-01 v1 prepared with twelve primary-source-reviewed news records; six catalog proposals deferred. Partial coverage. Last successful production verification remains the prior certified timestamp."
+  "last_successful_publish_at": "2026-12-01T15:53:06Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-01 v1 production verified; partial coverage, twelve reviewed news records and six deferred catalog proposals. No exhaustive coverage claimed."
 }
