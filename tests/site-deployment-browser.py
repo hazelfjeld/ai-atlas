@@ -66,6 +66,10 @@ with sync_playwright() as p:
                   and scriptless_page.locator('.nojs-primary-routes').is_hidden()
                   and scriptless_page.locator('#catalog-loading').is_hidden()
                   and scriptless_page.locator('#page').is_visible())
+            if scriptless_width == 768:
+                for grid in ('.featured-story', '.discovery-grid', '.discover-rail'):
+                    check('Tablet Discover reading column ' + scriptless_scheme + ' ' + grid,
+                          scriptless_page.locator(grid).evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length === 1"))
             if scriptless_width in (320, 1280):
                 scriptless_page.screenshot(path=str(out / (
                     'discover-nojs-search-' + scriptless_scheme + '-' +
@@ -1111,6 +1115,9 @@ with sync_playwright() as p:
             tech_title = compact_page.locator('#tech-results .tech-card > h2').first
             tech_title.wait_for(state='visible', timeout=45000)
             tech_type = tech_title.evaluate(compact_style)
+            if compact_width == 768:
+                check('Tablet Technology reading column ' + compact_scheme,
+                      compact_page.locator('#tech-results').evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length === 1"))
             compact_fact_style = """el => {
                 const s = getComputedStyle(el);
                 return [s.fontSize, s.lineHeight, s.whiteSpace, s.overflowWrap];
@@ -1133,6 +1140,9 @@ with sync_playwright() as p:
             play_title = compact_page.locator('.playbook-shell .playbook > h2').first
             play_title.wait_for(state='visible', timeout=45000)
             play_type = play_title.evaluate(compact_style)
+            if compact_width == 768:
+                check('Tablet Playbooks reading column ' + compact_scheme,
+                      compact_page.locator('#playbook-results').evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length === 1"))
             play_gap = play_title.evaluate(heading_gap)
             play_inset = play_title.evaluate("el => [getComputedStyle(el.parentElement).paddingLeft, getComputedStyle(el.parentElement).paddingRight]")
             play_summary = compact_page.locator('.playbook-shell .playbook > h2 + p').first.evaluate(summary_style)
@@ -1149,6 +1159,9 @@ with sync_playwright() as p:
             research_title = compact_page.locator('#results .card > h2').first
             research_title.wait_for(state='visible', timeout=45000)
             research_type = research_title.evaluate(compact_style)
+            if compact_width == 768:
+                check('Tablet Research reading column ' + compact_scheme,
+                      compact_page.locator('#results').evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length === 1"))
             research_fact = compact_page.locator('#results .card > .card-top > time').first.evaluate(compact_fact_style)
             check('Research dates and Technology identifiers share type '+compact_scheme+' '+str(compact_width),
                   research_fact == tech_fact)

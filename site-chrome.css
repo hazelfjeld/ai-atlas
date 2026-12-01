@@ -2173,3 +2173,23 @@ body:has(.site-chrome) :is(#loading-status,#tech-status,#status.playbook-status)
    without an inert focus stop when the page is viewed without JavaScript. */
 html:not(.atlas-enhanced) :is(.sidebar-actions,.games-header__inner) > #theme-toggle{display:none!important}
 /* atlas-scriptfree-theme-action:end */
+
+/* atlas-tablet-reading-grid:begin */
+/* At the existing desktop-rail breakpoint the usable reading column loses
+   204px. Follow the workspace's <=850px single-column card rhythm rather
+   than treating the full viewport as available to editorial cards. */
+@media (min-width:651px) and (max-width:850px){
+  .app-shell :is(.featured-story,.discovery-grid,.discover-rail),
+  .site-static-fallback__stories,
+  .shell:has(> .site-chrome.nav) .grid,
+  .tech-shell #tech-results,
+  .playbook-shell #playbook-results,
+  .shell:has(> .site-chrome.research-site-chrome) #results{
+    grid-template-columns:minmax(0,1fr);
+  }
+  /* Compact title-only index links can still use two columns when they fit. */
+  .term-shell .reference-grid{
+    grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));
+  }
+}
+/* atlas-tablet-reading-grid:end */
