@@ -37,7 +37,7 @@ test('concept references through MLD-1345 share Discover first-paint rail withou
     assert.equal((html.match(/<main\b/g) || []).length, 1, id);
     assert.equal((html.match(/<footer\b/g) || []).length, 1, id);
     assert.ok(html.includes('<a class="skip" href="#main">'), id);
-    assert.ok(html.includes('href="../index.html#/search"'), id);
+    assert.ok(html.includes('href="../terms/index.html" data-search-route="../index.html#/search"'), id);
   }
   assert.equal(Object.keys(manifest).length, 1345,
     'all original stable concept IDs remain present after completing the migration');

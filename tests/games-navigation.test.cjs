@@ -528,7 +528,7 @@ test('About reuses the exact generated catalog navigation, not a parallel templa
   assert.ok(directorySecondary, 'Reference directory must expose its own secondary navigation');
   const directoryMobileSecondary = template.match(/<details class="site-mobile-chrome__more"(?: open)?>[\s\S]*?<\/details>/)?.[0];
   assert.ok(directoryMobileSecondary, 'Directory has the canonical script-free mobile secondary links');
-  const expected = template.replace(directorySecondary, '').replace(directoryMobileSecondary, '').replaceAll('href="../','href="')
+  const expected = template.replace(directorySecondary, '').replace(directoryMobileSecondary, '').replaceAll('href="../','href="').replaceAll('data-search-route="../','data-search-route="')
     .replace('data-page-label="Concept encyclopedia"', 'data-page-label="About"')
     .replace('aria-label="Toggle navigation · Concept encyclopedia"', 'aria-label="Toggle navigation · About"')
     .replace('<span class="site-mobile-chrome__title">Concept encyclopedia</span>', '<span class="site-mobile-chrome__title">About</span>')

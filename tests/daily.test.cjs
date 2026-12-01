@@ -102,6 +102,8 @@ test('daily archive uses the compact Discover-style mobile navigation and a real
  assert.match(html,/<nav class="archive-menu-panel site-mobile-chrome__menu" aria-label="AI Updates sections">/);
  assert.match(html,/<a href="whats-new\.html" aria-current="page">What’s New Today<\/a>/);
  assert.match(html,/<a class="archive-search-link site-mobile-chrome__search" href="terms\/index\.html" data-search-route="index\.html#\/search"/);
+ assert.match(html,/<a class="archive-search-link site-mobile-chrome__search"[^>]*aria-label="Browse concept encyclopedia; interactive search requires JavaScript">[\s\S]*?Browse concepts ↗<\/span><\/a>/);
+ assert.ok(fs.existsSync('terms/index.html'), 'script-free archive browse destination exists');
  assert.match(html,/@media\(max-width:650px\)\{\s*\.top\{display:none\}/);
 });
 

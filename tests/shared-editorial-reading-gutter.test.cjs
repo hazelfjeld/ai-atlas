@@ -26,7 +26,7 @@ test('Discover, Playbooks, News, Research and Technology use a single desktop re
   for (const file of ['playbooks.html','whats-new.html','research.html','technologies.html']) {
     const html = read(file);
     assert.ok(html.includes('href="index.html#/overview"'));
-    assert.ok(html.includes('href="index.html#/search"'));
+    assert.ok(html.includes('href="terms/index.html" data-search-route="index.html#/search"'));
   }
   const browser = read('tests/site-deployment-browser.py');
   assert.ok(browser.includes('Shared editorial reading gutter'));
