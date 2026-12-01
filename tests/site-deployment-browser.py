@@ -70,6 +70,18 @@ with sync_playwright() as p:
                 scriptless_page.screenshot(path=str(out / (
                     'discover-nojs-search-' + scriptless_scheme + '-' +
                     str(scriptless_width) + '.png')))
+            if scriptless_width <= 650:
+                drawer = scriptless_page.locator('details.site-mobile-chrome__nav')
+                drawer.locator(':scope > summary').click()
+                home = drawer.locator('.site-mobile-chrome__menu > a[href="#/overview"]:not(.site-mobile-chrome__brand)')
+                brand = drawer.locator('a.site-mobile-chrome__brand')
+                scriptless_page.mouse.move(scriptless_width - 2, 2)
+                discover_active_fill = home.evaluate('el => getComputedStyle(el).backgroundColor')
+                check('Discover no-JS default active mobile workspace ' + scriptless_scheme + ' ' + str(scriptless_width),
+                      home.count() == 1 and home.is_visible()
+                      and discover_active_fill != 'rgba(0, 0, 0, 0)'
+                      and brand.evaluate('el => getComputedStyle(el).backgroundColor') == 'rgba(0, 0, 0, 0)')
+                drawer.locator(':scope > summary').click()
             discover_search_frame = fallback.bounding_box()
             fallback.click()
             scriptless_page.wait_for_url(base + 'terms/index.html', wait_until='load', timeout=15000)
@@ -79,6 +91,15 @@ with sync_playwright() as p:
                       discover_search_frame is not None and native_search_frame is not None
                       and abs(discover_search_frame['x'] - native_search_frame['x']) <= 2
                       and abs(discover_search_frame['width'] - native_search_frame['width']) <= 2)
+            if scriptless_width <= 650:
+                drawer = scriptless_page.locator('details.site-mobile-chrome__nav')
+                drawer.locator(':scope > summary').click()
+                current = drawer.locator('.site-mobile-chrome__menu a[aria-current]')
+                scriptless_page.mouse.move(scriptless_width - 2, 2)
+                check('Script-free cross-page mobile active surface ' + scriptless_scheme + ' ' + str(scriptless_width),
+                      current.count() == 1 and current.is_visible()
+                      and current.evaluate('el => getComputedStyle(el).backgroundColor') == discover_active_fill)
+                drawer.locator(':scope > summary').click()
             expect(scriptless_page.locator('main')).to_have_count(1, timeout=15000)
             expect(scriptless_page.locator('main h1')).to_be_visible(timeout=15000)
             check('Discover no-JS browse navigation ' + scriptless_scheme + ' ' + str(scriptless_width),
@@ -89,6 +110,14 @@ with sync_playwright() as p:
         check('Offline no-JS hides inert theme action ' + scriptless_scheme,
               scriptless_page.locator('#theme-toggle').count() == 1
               and scriptless_page.locator('#theme-toggle').is_hidden())
+        scriptless_page.set_viewport_size({'width': 390, 'height': 844})
+        offline_drawer = scriptless_page.locator('details.site-mobile-chrome__nav')
+        offline_drawer.locator(':scope > summary').click()
+        scriptless_page.mouse.move(388, 2)
+        check('Offline no-JS default active mobile workspace ' + scriptless_scheme,
+              offline_drawer.locator('.site-mobile-chrome__menu > a[href="#/overview"]:not(.site-mobile-chrome__brand)').evaluate(
+                  'el => getComputedStyle(el).backgroundColor !== "rgba(0, 0, 0, 0)"'))
+        offline_drawer.locator(':scope > summary').click()
         # The existing Safety review-queue link has no primary navigation tab.
         # Without JavaScript its hash needs a truthful, focused fallback.
         for queue_width in (320, 1280):
@@ -106,6 +135,10 @@ with sync_playwright() as p:
             check('Script-free Review queue clears stale Discover rail ' + scriptless_scheme + ' ' + str(queue_width),
                   scriptless_page.locator('#navigation a[data-view="overview"]').evaluate(
                       'el => getComputedStyle(el).backgroundColor === "rgba(0, 0, 0, 0)"'))
+            if queue_width == 320:
+                check('Script-free queue clears default mobile Discover surface ' + scriptless_scheme,
+                      scriptless_page.locator('.discover-mobile-chrome .site-mobile-chrome__menu > a[href="#/overview"]:not(.site-mobile-chrome__brand)').evaluate(
+                          'el => getComputedStyle(el).backgroundColor === "rgba(0, 0, 0, 0)"'))
             if queue_width == 320:
                 scriptless_page.screenshot(path=str(out / (
                     'discover-nojs-queue-' + scriptless_scheme + '-320.png')))
