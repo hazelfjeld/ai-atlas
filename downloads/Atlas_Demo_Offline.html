@@ -1591,6 +1591,16 @@ main .discover-heading + p,
     body:has(> .site-chrome.demo-site-chrome) > main > .quick-intro > p:not(.eyebrow)){
   max-width:70ch;
 }
+/* Standalone evidence notices and demo quotations are narrative too. Keep
+   their shared note surface aligned with the reading measure, including
+   its horizontal padding and border. Leave archive/filter notices, tables,
+   grids and in-card source links at their existing widths. */
+:is(.term-shell > .notice,
+    .review-shell > header > .review-callout,
+    .shell:has(> .site-chrome.nav) > main > .notice,
+    body:has(> .site-chrome.demo-site-chrome) > main > .site-info-callout){
+  max-width:calc(70ch + 45px);
+}
 /* atlas-longform-reading-measure:end */
 
 
