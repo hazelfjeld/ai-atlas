@@ -2205,3 +2205,13 @@ html:not(.atlas-enhanced) :is(.sidebar-actions,.games-header__inner) > #theme-to
 }
 a.site-mobile-chrome__search[data-search-route] > .site-mobile-chrome__search-icon{display:none}
 /* atlas-shared-scriptfree-browse:end */
+
+/* atlas-midwidth-discover-reading:begin */
+/* The fixed primary rail already consumes 204px at this breakpoint.
+   Keep the editorial side rail below the feed until the existing wide
+   desktop layout can accommodate it, as on the native reading workspaces. */
+@media (min-width:901px) and (max-width:1150px){
+  .app-shell .discover-layout{grid-template-columns:minmax(0,1fr)}
+  .app-shell .discover-rail{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+}
+/* atlas-midwidth-discover-reading:end */
