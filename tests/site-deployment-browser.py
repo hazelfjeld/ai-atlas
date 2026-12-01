@@ -56,6 +56,9 @@ with sync_playwright() as p:
             scriptless_page.set_viewport_size({'width': scriptless_width, 'height': 844})
             scriptless_page.goto(base + 'index.html')
             fallback = scriptless_page.locator('a.nojs-catalog-link')
+            check('Discover no-JS hides inert theme action ' + scriptless_scheme + ' ' + str(scriptless_width),
+                  scriptless_page.locator('#theme-toggle').count() == 1
+                  and scriptless_page.locator('#theme-toggle').is_hidden())
             check('Discover no-JS truthful search fallback ' + scriptless_scheme + ' ' + str(scriptless_width),
                   scriptless_page.locator('#global-search').is_hidden()
                   and fallback.count() == 1 and fallback.is_visible()
@@ -81,6 +84,11 @@ with sync_playwright() as p:
             check('Discover no-JS browse navigation ' + scriptless_scheme + ' ' + str(scriptless_width),
                   scriptless_page.url.endswith('/terms/index.html')
                   and scriptless_page.locator('main').count() == 1)
+        scriptless_page.set_viewport_size({'width': 1280, 'height': 844})
+        scriptless_page.goto(base + 'downloads/Atlas_Demo_Offline.html', wait_until='load')
+        check('Offline no-JS hides inert theme action ' + scriptless_scheme,
+              scriptless_page.locator('#theme-toggle').count() == 1
+              and scriptless_page.locator('#theme-toggle').is_hidden())
         # The existing Safety review-queue link has no primary navigation tab.
         # Without JavaScript its hash needs a truthful, focused fallback.
         for queue_width in (320, 1280):

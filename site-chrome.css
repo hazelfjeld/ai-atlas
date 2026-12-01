@@ -2163,3 +2163,9 @@ body:has(.site-chrome) :is(#loading-status,#tech-status,#status.playbook-status)
   .discover-heading > .edition-link{display:inline-flex;align-items:center;min-height:44px;max-width:100%;white-space:normal;padding-block:0}
 }
 /* atlas-responsive-heading-actions:end */
+
+/* atlas-scriptfree-theme-action:begin */
+/* Theme actions need script handlers. Keep the OS palette and shared rail
+   without an inert focus stop when the page is viewed without JavaScript. */
+html:not(.atlas-enhanced) :is(.sidebar-actions,.games-header__inner) > #theme-toggle{display:none!important}
+/* atlas-scriptfree-theme-action:end */
