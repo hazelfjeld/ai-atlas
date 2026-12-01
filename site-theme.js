@@ -343,7 +343,11 @@ document.addEventListener('DOMContentLoaded', () => {
     hint.textContent = '/';
     hint.setAttribute('aria-hidden', 'true');
     form.append(field, hint, submit);
+    const hadSearchFocus = document.activeElement === link;
     link.replaceWith(form);
+    // Hydration must not strand a keyboard user on the document body.
+    // Do not steal focus from another control or focus a hidden form.
+    if (hadSearchFocus && field.getClientRects().length) field.focus({preventScroll:true});
   });
 });
 
