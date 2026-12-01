@@ -498,7 +498,7 @@ test('About, technologies and playbooks reuse the Games and archive mobile chrom
     assert.match(html, new RegExp('class="'+prefix+'-mobile-topbar site-mobile-chrome"'), path);
     assert.match(html, new RegExp('class="'+prefix+'-mobile-nav site-mobile-chrome__nav"'), path);
     assert.match(html, new RegExp('class="'+prefix+'-menu-toggle site-mobile-chrome__toggle"'), path);
-    assert.match(html, new RegExp('class="'+prefix+'-search-link site-mobile-chrome__search" href="index.html#/search"'), path);
+    assert.match(html, new RegExp('class="'+prefix+'-search-link site-mobile-chrome__search" href="terms/index.html" data-search-route="index.html#/search"'), path);
     assert.match(html, /<link rel="stylesheet" href="site-chrome.css">/, path);
     const menu=navLinks(html,path);
     assert.equal((menu.match(/aria-current="page"/g)||[]).length,1,path);
@@ -542,7 +542,7 @@ test('About reuses the exact generated catalog navigation, not a parallel templa
     'Primary About nav must remain identical to generated directory nav');
   assert.match(about, /class="directory-mobile-topbar site-mobile-chrome"/);
   assert.match(about, /id="directory-mobile-nav"/);
-  assert.match(about, /href="index.html#\/search"/);
+  assert.match(about, /href="terms\/index\.html" data-search-route="index.html#\/search"/);
   assert.match(built, /render_directory_nav\(prefix, 'About', canonical_research=True, mobile_brand=True, page_label='About', topbar_title='About', native_secondary=True, mobile_secondary=True, rail_bottom=True, first_paint_context=True\)/);
   assert.doesNotMatch(built, /ABOUT_MOBILE_NAV|ABOUT_DESKTOP_NAV|ABOUT_MOBILE_CSS/);
   assert.equal((ours.match(/aria-current="page"/g) || []).length, 2);
@@ -566,7 +566,7 @@ test('editorial review pages reuse the canonical shared mobile chrome without ch
     assert.match(html, new RegExp('class="'+prefix+'-mobile-topbar site-mobile-chrome"'), filename);
     assert.match(html, new RegExp('id="'+prefix+'-mobile-nav"'), filename);
     assert.match(html, /class="site-mobile-chrome__toggle"/, filename);
-    assert.match(html, /class="site-mobile-chrome__search" href="index.html#\/search"/, filename);
+    assert.match(html, /class="site-mobile-chrome__search" href="terms\/index\.html" data-search-route="index.html#\/search"/, filename);
     assert.deepEqual(extract(html), expected, filename + ' must match the same seven primary links');
     assert.match(html, /href="whats-new.html" aria-current="location">What’s New Today<\/a>/, filename);
     assert.doesNotMatch(html, new RegExp('\\.'+prefix+'-menu-(?:toggle|panel)\\{'), filename + ' must not duplicate the shared CSS');
@@ -588,7 +588,7 @@ test('research snapshot uses the shared mobile menu and retains contextual resea
   assert.match(html, /class="research-mobile-topbar site-mobile-chrome"/);
   assert.match(html, /<details class="research-mobile-nav site-mobile-chrome__nav" id="research-mobile-nav">/);
   assert.match(html, /class="research-menu-toggle site-mobile-chrome__toggle"/);
-  assert.match(html, /class="research-search-link site-mobile-chrome__search" href="index.html#\/search"/);
+  assert.match(html, /class="research-search-link site-mobile-chrome__search" href="terms\/index\.html" data-search-route="index.html#\/search"/);
   assert.match(html, /<link rel="stylesheet" href="site-chrome.css">/);
   const nav=html.match(/<nav class="research-menu-panel site-mobile-chrome__menu" aria-label="AI Updates sections">([\s\S]*?)<\/nav>/)?.[1];
   assert.ok(nav, 'Research must use the shared mobile menu');
@@ -893,7 +893,7 @@ test('both generated catalog directories share Discover navigation and the nativ
     assert.match(html, /<script src="\.\.\/site-theme\.js"><\/script>/);
     assert.match(html, /class="directory-mobile-topbar site-mobile-chrome"/);
     assert.match(html, /<details class="site-mobile-chrome__nav" id="directory-mobile-nav">/);
-    assert.match(html, /href="\.\.\/index\.html#\/search"/);
+    assert.match(html, /href="\.\.\/terms\/index\.html" data-search-route="\.\.\/index\.html#\/search"/);
     const menus = [...html.matchAll(/<nav class="site-mobile-chrome__menu" aria-label="AI Updates sections">([\s\S]*?)<\/nav>/g)];
     assert.equal(menus.length, 1, route);
     const desktop = html.match(/<nav class="site-chrome term-nav" aria-label="AI Updates primary navigation">([\s\S]*?)<\/nav>/)?.[1];
@@ -948,7 +948,7 @@ test('standalone page families share a build-time navigation source, including c
       const links = [...nav.matchAll(/<a href="[^"]+"(?: aria-current="(?:page|location)")?>([^<]+)<\/a>/g)];
       assert.deepEqual(links.map(m=>m[1]), names, path);
     }
-    assert.match(html, /href="index\.html#\/search" aria-label="Search AI Updates in the main collection"/);
+    assert.match(html, /href="terms\/index\.html" data-search-route="index\.html#\/search" aria-label="Browse concept encyclopedia; interactive search requires JavaScript"/);
     const expectedCurrent = {
       'research.html': ['location', 'Research library'],
       'catalog-review.html': ['location', 'What’s New Today'],
@@ -1036,7 +1036,7 @@ test('all standalone page families share the Discover desktop sidebar frame', ()
   ]) {
     const html = read(path);
     assert.match(html, /class="site-chrome [^"]+" aria-label="AI Updates primary navigation"/, path);
-    assert.match(html, /href="(?:\.\.\/)?index\.html#\/search"/, path);
+    assert.match(html, /href="(?:\.\.\/)?terms\/index\.html" data-search-route="(?:\.\.\/)?index\.html#\/search"/, path);
   }
   // The old blanket breakpoint ban prevented the obsolete tablet navigation
   // layout. Permit exactly the reviewed content-grid rules instead, while
@@ -1163,7 +1163,7 @@ test('shared desktop workspace bar reuses one real search link across page famil
       'technologies.html','playbooks.html','catalog-review.html',
       'hardware-review.html','about.html','terms/index.html','technology/index.html']) {
     const html=read(path);
-    assert.match(html, /site-mobile-chrome__search" href="(?:\.\.\/)?index\.html#\/search"/,
+    assert.match(html, /site-mobile-chrome__search" href="(?:\.\.\/)?terms\/index\.html" data-search-route="(?:\.\.\/)?index\.html#\/search"/,
       path+' must link to the real existing search view');
     assert.equal((html.match(/site-mobile-chrome__search" href=/g) || []).length,1,
       path+' must not render duplicate search links');
@@ -2107,7 +2107,7 @@ test('Guided demo uses Discover editorial chrome and native article skipping whi
   assert.equal((html.match(/<h1\b/g) || []).length, 1);
   assert.match(html, /id="quick-tour" class="grid"/);
   assert.match(html, /Explore 1,345 concepts, 303 technology profiles/);
-  assert.match(html, /class="site-mobile-chrome__search" href="index.html#\/search"/);
+  assert.match(html, /class="site-mobile-chrome__search" href="terms\/index\.html" data-search-route="index.html#\/search"/);
   assert.match(html, /href="index.html#\/games"/);
 });
 

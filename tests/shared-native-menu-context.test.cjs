@@ -31,8 +31,8 @@ test('shared native mobile navigation announces its workspace without JavaScript
       route + ': announces the current workspace before hydration');
     assert.match(html, /<nav class="site-chrome [^"]+" aria-label="AI Updates primary navigation">/,
       route + ': desktop primary landmark remains');
-    assert.match(html, /href="index.html#\/search"/,
-      route + ': no-JavaScript search route remains usable');
+    assert.match(html, /href="terms\/index\.html" data-search-route="index\.html#\/search"/,
+      route + ': browse fallback and enhanced search routes remain usable');
     assert.equal((html.match(/<details class="[^"]*site-mobile-chrome__nav"/g) || []).length, 1,
       route + ': exactly one native mobile navigation drawer');
   }

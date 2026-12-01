@@ -26,7 +26,7 @@ test('real search component is reused across editorial, Games, research, and ref
                       'games.html', 'technology/index.html']) {
     const html = read(file);
     assert.ok(html.includes('site-mobile-chrome__search'), file);
-    assert.match(html, /href="(?:\.\.\/)?index\.html#\/search"/, file);
+    assert.match(html, /href="(?:\.\.\/)?terms\/index\.html" data-search-route="(?:\.\.\/)?index\.html#\/search"/, file);
   }
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(read('site-chrome.css')),
     'offline package embeds the exact normalized shared stylesheet');

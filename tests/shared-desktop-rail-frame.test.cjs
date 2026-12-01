@@ -34,7 +34,7 @@ test('one shared frame preserves native navigation and the offline standalone', 
   assert.doesNotMatch(discover, /<aside class="sidebar"|<nav id="navigation"/, 'one desktop navigation landmark');
   assert.match(native, /<nav class="site-chrome/);
   assert.match(native, /site-mobile-chrome__nav/);
-  assert.match(native, /href="index\.html#\/search"/);
+  assert.match(native, /href="terms\/index\.html" data-search-route="index\.html#\/search"/);
   const offline = read('downloads/Atlas_Demo_Offline.html');
   assert.ok(offline.includes(read('site-chrome.css')),
     'single-file demo embeds the entire current shared layout contract');

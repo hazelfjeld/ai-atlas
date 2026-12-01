@@ -311,7 +311,7 @@ document.addEventListener('submit', event => {
    and use its relative route on both root and nested reference pages. */
 document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('a.site-mobile-chrome__search[href]').forEach(link => {
-    const route = link.getAttribute('href') || '';
+    const route = link.dataset?.searchRoute || link.getAttribute('href') || '';
     if (!/^(?:\.\.\/)*index\.html#\/search$/.test(route)) return;
     const form = document.createElement('form');
     form.className = link.className + ' site-mobile-chrome__search-form';
@@ -326,8 +326,7 @@ document.addEventListener('DOMContentLoaded', () => {
     field.type = 'search';
     field.className = 'site-mobile-chrome__search-input';
     field.setAttribute('aria-label', 'Search AI Updates');
-    field.placeholder = link.querySelector('.site-mobile-chrome__search-placeholder')?.textContent?.trim() ||
-      'Search tools, research, concepts…';
+    field.placeholder = 'Search tools, research, concepts…';
     field.autocomplete = 'off';
     field.maxLength = 200;
     const submit = document.createElement('button');
@@ -499,8 +498,19 @@ document.addEventListener('click', event => {
   if (event.defaultPrevented || event.button !== 0 || event.ctrlKey ||
       event.metaKey || event.altKey || event.shiftKey) return;
   dismissSharedHashDrawer(event);
-  if (!event.target?.closest?.('a.site-mobile-chrome__search[href]')) return;
-  rememberSearchFocus();
+  const link = event.target?.closest?.('a.site-mobile-chrome__search[href]');
+  if (!link) return;
+  const route = link.dataset?.searchRoute;
+  // The native href remains a truthful browse link until hydration. An
+  // ordinary enhanced activation still opens actual search immediately.
+  if (route && /^(?:\.\.\/)*index\.html#\/search$/.test(route)) {
+    if (link.target && link.target !== '_self') return;
+    event.preventDefault();
+    rememberSearchFocus();
+    window.location.assign(route);
+  } else if (!route) {
+    rememberSearchFocus();
+  }
 });
 
 // The shared drawer owns deliberate local hash navigation before and after

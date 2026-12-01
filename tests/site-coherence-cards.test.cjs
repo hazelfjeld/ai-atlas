@@ -885,7 +885,7 @@ test('generated concept and technology directories expose shared secondary route
       route + ' retains the real offline download');
     assert.equal((rail.match(/class="site-chrome__links"/g) || []).length, 1,
       route + ' retains one primary link group');
-    assert.match(html, /href="\.\.\/index\.html#\/search"/,
+    assert.match(html, /href="\.\.\/terms\/index\.html" data-search-route="\.\.\/index\.html#\/search"/,
       route + ' keeps working shared search navigation');
     assert.match(html, /id="directory-mobile-nav"/,
       route + ' preserves native mobile navigation');
@@ -945,7 +945,7 @@ test('both generated A-Z directories share native script-free secondary mobile n
     assert.deepEqual(links(mobile),links(rail),page+' has identical mobile/desktop secondary links');
     assert.equal(links(mobile).length,8);
     assert.equal((menu.match(/<a href="/g)||[]).length,15,'Seven primary + eight secondary links, no duplicates');
-    assert.match(html,/href="\.\.\/index\.html#\/search"/,'Real search route stays usable');
+    assert.match(html,/href="\.\.\/terms\/index\.html" data-search-route="\.\.\/index\.html#\/search"/,'Real search route stays usable');
   }
 });
 
@@ -1169,7 +1169,7 @@ test('Research shares the one global slash-to-search keyboard route without a co
     'Shortcut must use the same real search destination as the visible control');
   assert.ok(research.includes("$('query').addEventListener('input', render)"),
     'Keep the Research-local filter functional when people use its field');
-  assert.ok(html.includes('href="index.html#/search"'),
+  assert.ok(html.includes('href="terms/index.html" data-search-route="index.html#/search"'),
     'Research search link must reach the canonical real search view');
 });
 

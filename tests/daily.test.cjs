@@ -101,7 +101,7 @@ test('daily archive uses the compact Discover-style mobile navigation and a real
  assert.match(html,/<details class="archive-mobile-nav site-mobile-chrome__nav" id="archive-mobile-nav">/);
  assert.match(html,/<nav class="archive-menu-panel site-mobile-chrome__menu" aria-label="AI Updates sections">/);
  assert.match(html,/<a href="whats-new\.html" aria-current="page">What’s New Today<\/a>/);
- assert.match(html,/<a class="archive-search-link site-mobile-chrome__search" href="index\.html#\/search"/);
+ assert.match(html,/<a class="archive-search-link site-mobile-chrome__search" href="terms\/index\.html" data-search-route="index\.html#\/search"/);
  assert.match(html,/@media\(max-width:650px\)\{\s*\.top\{display:none\}/);
 });
 
@@ -2018,7 +2018,7 @@ test('archive and Discover use one real search-field appearance and focus contra
  assert.match(css,/\.topbar \.global-search > input::placeholder,\s*\.site-mobile-chrome__search-input::placeholder\{\s*color:var\(--muted,#627067\);opacity:1/);
  assert.match(css,/\.topbar \.global-search:focus-within,\s*\.site-mobile-chrome__search-form:focus-within\{\s*outline:3px solid var\(--orange,#b77833\);outline-offset:3px;/);
  assert.match(discover,/<form class="global-search" id="global-search" role="search">/);
- assert.match(archive,/<a[^>]*site-mobile-chrome__search[^>]*href="index\.html#\/search"/);
+ assert.match(archive,/<a[^>]*site-mobile-chrome__search[^>]*href="terms\/index\.html" data-search-route="index\.html#\/search"/);
  assert.ok(offline.includes(css),'offline search uses the exact same shared rules');
 });
 

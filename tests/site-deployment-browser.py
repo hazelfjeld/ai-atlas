@@ -106,6 +106,18 @@ with sync_playwright() as p:
                 drawer.locator(':scope > summary').click()
             expect(scriptless_page.locator('main')).to_have_count(1, timeout=15000)
             expect(scriptless_page.locator('main h1')).to_be_visible(timeout=15000)
+            # Test actual script-free navigation from both root and nested native pages.
+            for native_route, prefix in (('whats-new.html', ''), ('technology/TECH-0038-comfyui.html', '../')):
+                scriptless_page.goto(base + native_route)
+                browse = scriptless_page.locator('a.site-mobile-chrome__search')
+                check('Native script-free browse contract ' + native_route + ' ' + scriptless_scheme + ' ' + str(scriptless_width),
+                      browse.count() == 1 and browse.is_visible()
+                      and browse.get_attribute('href') == prefix + 'terms/index.html'
+                      and browse.get_attribute('data-search-route') == prefix + 'index.html#/search'
+                      and browse.inner_text().strip().endswith('Browse concepts ↗'))
+                browse.click()
+                scriptless_page.wait_for_url(base + 'terms/index.html', wait_until='load', timeout=15000)
+                expect(scriptless_page.locator('main h1')).to_be_visible(timeout=15000)
             check('Discover no-JS browse navigation ' + scriptless_scheme + ' ' + str(scriptless_width),
                   scriptless_page.url.endswith('/terms/index.html')
                   and scriptless_page.locator('main').count() == 1)
@@ -1406,7 +1418,8 @@ with sync_playwright() as p:
         check('A-Z directory script-free mobile secondary navigation: ' + route,
               scriptless.locator('#directory-mobile-nav .site-mobile-chrome__more-links a').count() == 8
               and scriptless.locator('#directory-mobile-nav .site-mobile-chrome__more-links a[href="' + expected_research + '"]').is_visible()
-              and scriptless.locator('.site-mobile-chrome__search[href="../index.html#/search"]').count() == 1)
+              and scriptless.locator('.site-mobile-chrome__search[href="../terms/index.html"][data-search-route="../index.html#/search"]').count() == 1
+              and scriptless.locator('.site-mobile-chrome__search').inner_text().strip().endswith('Browse concepts ↗'))
     scriptless.locator('#directory-mobile-nav .site-mobile-chrome__more-links a[href="../terms/index.html"]').click()
     scriptless.wait_for_url('**/terms/index.html')
     check('Technology-to-Concept script-free secondary route resolves',
@@ -3701,7 +3714,9 @@ with sync_playwright() as p:
                 else:
                     check('reference directory mobile search remains a real route ' + route + ' ' + theme + ' ' + str(width),
                           not rail.is_visible() and
-                          reference_nav.locator('a.site-mobile-chrome__search').get_attribute('href') == '../index.html#/search')
+                          reference_nav.locator('a.site-mobile-chrome__search').get_attribute('href') == '../terms/index.html'
+                          and reference_nav.locator('a.site-mobile-chrome__search').get_attribute('data-search-route') == '../index.html#/search'
+                          and reference_nav.locator('a.site-mobile-chrome__search').inner_text().strip().endswith('Browse concepts ↗'))
                     mobile.locator('> summary').click()
                     secondary = mobile.locator('.site-mobile-chrome__more')
                     check('reference mobile disclosure exists before JS ' + route + ' ' + theme + ' ' + str(width),
