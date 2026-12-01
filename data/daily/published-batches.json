@@ -2555,6 +2555,75 @@
       "production_workflow_run_id": 46438887922,
       "githack_workflow_run_id": 46438887918,
       "verification_scope": "Exact main 83b0e5178bd40efe8225f65c1dfeb949126e822f passed Cloudflare workflow 46438887922 on November 30, 2026: 519 exact HTTP assets per hostname across three production hosts; hosted archive reader, permalink, script-free recovery, responsive light/dark navigation and Games checks passed. Catalog/GitHack workflow 46438887918 passed, including the immutable November 30 edition. Production workflow reported completed at 2026-11-30T14:50:17Z. Independent direct retrieval of the dated permalink unavailable. Immutable edition SHA-256 341c8909879c9cc1579bb740219b2e9b53a1f07e4c3e50ee7a75658d4243fca2, 22464 UTF-8 bytes."
+    },
+    {
+      "batch_id": "atlas-daily-20261201-144309z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "474a15fab2ab4b42cbeda5296b2f6a9aa6ad0ab3",
+      "source_batch_path": "daily-queue/batches/2026-12-01-atlas-daily-20261201-144309z-source-review-a.json",
+      "source_batch_sha256": "bc6ae80dc4b3ae313afaa59af27ae0a1f2d11484c200a21e0a1211697a062a17",
+      "source_batch_bytes": 41159,
+      "edition_date": "2026-12-01",
+      "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_recent_archive_dedup_primary_source_public_listing_review",
+      "status": "partially_prepared_12_news_6_catalog_deferred",
+      "publication_outcome": "immutable_revision_1_pending_production_verification",
+      "publication_edition": "2026-12-01-v1",
+      "accepted_news_ids": [
+        "ai-news-selfguard-multimodal-detection-2611-41910",
+        "ai-news-envopt-agent-posttraining-2611-41901",
+        "ai-news-millie2-phone-inference-2611-41874",
+        "ai-news-muon-matrix-optimization-2611-41906",
+        "ai-news-harness-squared-robotics-2611-41846",
+        "ai-news-semantic-forcing-streaming-video-2611-41909",
+        "ai-news-mistral-clipstral-2026-11-30",
+        "ai-news-ibm-granite-document-models-2026-11-30",
+        "ai-news-reflection-iris-safety-release-2026-11-30",
+        "ai-news-nvidia-gtc-open-models-2026-12-01",
+        "ai-news-huggingface-state-of-open-source-fall-2026-11-30",
+        "ai-news-llamacpp-apertus-text-b12898"
+      ],
+      "source_news_ids": [
+        "ai-news:selfguard-multimodal-detection:2611.41910",
+        "ai-news:envopt-agent-posttraining:2611.41901",
+        "ai-news:millie2-phone-inference:2611.41874",
+        "ai-news:muon-matrix-optimization:2611.41906",
+        "ai-news:harness-squared-robotics:2611.41846",
+        "ai-news:semantic-forcing-streaming-video:2611.41909",
+        "ai-news:mistral:clipstral:2026-11-30",
+        "ai-news:ibm:granite-document-models:2026-11-30",
+        "ai-news:reflection:iris-safety-release:2026-11-30",
+        "ai-news:nvidia:gtc-open-models:2026-12-01",
+        "ai-news:huggingface:state-of-open-source-fall:2026-11-30",
+        "ai-news:llamacpp:apertus-text:b12898"
+      ],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:clipstral:2026-12-01",
+        "tech-proposal:docling-v2:2026-12-01",
+        "tech-proposal:millie2:2026-12-01",
+        "tech-proposal:llamacpp-apertus-b12898:2026-12-01",
+        "term-proposal:residency-biased-attention:2026-12-01",
+        "term-proposal:doclang:2026-12-01"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 12,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 6,
+        "technology_updated": 0
+      },
+      "review_notes": "Twelve independent primary-source checks plus five dated arXiv listings; NVIDIA investor-relations alternate copy used. Source SHA-256 and byte count verified; 26 prior staging receipts reconciled and eight prior immutable editions verified by SHA-256 and byte count with story ID/URL deduplication. All six catalog proposals deferred for canonical validation and generation. Public site verification pending; prior certified clock and script-free preview unchanged.",
+      "publication_history": [
+        {
+          "edition": "2026-12-01-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-01T15:30:33Z",
+          "note": "Twelve reviewed stories; six catalog proposals deferred. Edition SHA-256 f0b622cf4791c21e6b4b1c20b52348f6fafde89e00382d8d486527360ae87532, 29784 UTF-8 bytes. Public verification pending."
+        }
+      ]
     }
   ]
 }

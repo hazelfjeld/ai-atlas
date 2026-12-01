@@ -3315,7 +3315,11 @@ with sync_playwright() as p:
     page.locator('#discover-mobile-nav > summary').click()
     page.locator('#discover-mobile-nav .site-mobile-chrome__menu > a:not(.site-mobile-chrome__brand)[href="#/overview"]').click()
     page.wait_for_function("location.hash === '#/overview' && !document.getElementById('discover-mobile-nav').open")
+    # The shared delegated drawer handler closes before the hashchange renderer.
+    # Wait for the destination DOM, not just the URL and disclosure state.
+    expect(page.locator('#daily-panel-title')).to_be_visible(timeout=5000)
     check('mobile drawer navigates and closes', page.locator('#daily-panel-title').is_visible())
+    check('mobile drawer remains closed after Discover renders', page.evaluate("location.hash === '#/overview' && !document.getElementById('discover-mobile-nav').open"))
 
     # The two large generated directories previously looked like separate
     # sites with inconsistent five/six-link navigation. Compare their shared
