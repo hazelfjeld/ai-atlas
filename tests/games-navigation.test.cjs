@@ -2001,7 +2001,7 @@ test('shared mobile navigation remains a native dropdown without JavaScript', ()
 
 test('shared sticky mobile header clears native hash targets without JavaScript', () => {
   const css = read('site-chrome.css');
-  assert.match(css, /@media \(max-width:650px\)\{\s*html:has\(\.site-chrome\)\{scroll-padding-top:80px\}\s*\}/);
+  assert.match(css, /@media \(max-width:650px\)\{\s*html:has\(\.site-chrome\),html:has\(\.app-shell\)\{scroll-padding-top:80px\}\s*\}/);
   assert.match(css, /@media \(min-width:651px\)\{[\s\S]*?html:has\(\.site-chrome\),html:has\(\.app-shell\)\{scroll-padding-top:96px\}/);
   for (const route of ['catalog-review.html', 'terms/index.html', 'technology/index.html']) {
     const html = read(route);

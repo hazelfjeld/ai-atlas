@@ -4492,6 +4492,26 @@ with sync_playwright() as p:
                       and clearance['top']>=clearance['headerBottom']-2)
         desktop_skip_context.close()
 
+    # Mobile Discover anchors must clear the same sticky bar as native pages.
+    for scheme in ('light', 'dark'):
+        anchor_context = browser.new_context(java_script_enabled=False, color_scheme=scheme,
+                                              reduced_motion='reduce')
+        anchor_page = anchor_context.new_page()
+        for width in (320, 390):
+            anchor_page.set_viewport_size({'width':width, 'height':844})
+            anchor_page.goto(base + 'index.html')
+            community = anchor_page.locator('#community')
+            community.evaluate('el => el.scrollIntoView({block: "start", behavior: "instant"})')
+            clearance = community.evaluate("""el => ({
+                top:el.getBoundingClientRect().top,
+                headerBottom:document.querySelector('.topbar').getBoundingClientRect().bottom,
+                rootPadding:getComputedStyle(document.documentElement).scrollPaddingTop
+            })""")
+            check('Mobile Discover anchor clears shared bar '+scheme+' '+str(width),
+                  clearance['rootPadding']=='80px' and
+                  clearance['top']>=clearance['headerBottom']-2)
+        anchor_context.close()
+
     # Source-reviewed concept guides now use the existing global footer
     # without hydration, matching technology profiles across all viewports.
     for scheme in ('light', 'dark'):
