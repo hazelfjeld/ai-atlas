@@ -2231,3 +2231,16 @@ a.site-mobile-chrome__search[data-search-route] > .site-mobile-chrome__search-ic
   .app-shell .discover-rail{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
 }
 /* atlas-midwidth-discover-reading:end */
+
+/* atlas-shared-reference-section-measure:begin */
+/* Reference cards and text-only editorial sections use the same reading desk
+   as the existing narrative callouts. Keep wide evidence tables, card grids,
+   directory indexes and interactive controls in their full-width frame. */
+:is(.term-shell > .profile-section,
+    .term-shell:has(> .breadcrumb-links) > .detail-block,
+    .review-shell > section,
+    .shell:has(> .site-chrome.nav) > main > section):not(:has(> :not(h2,p,ul,ol))){
+  box-sizing:border-box;
+  max-width:44rem;
+}
+/* atlas-shared-reference-section-measure:end */
