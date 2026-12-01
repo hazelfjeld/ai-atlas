@@ -2442,8 +2442,10 @@ with sync_playwright() as p:
               menu.evaluate('el => el.open')
               and menu.locator('nav > a:not(.site-mobile-chrome__brand)').count() == 7
               and menu.locator('nav > a.site-mobile-chrome__brand').count() == 1
-              and menu.locator('nav a[aria-current="page"]').count() == 1
-              and menu.locator('nav a[aria-current="page"]').inner_text() == 'Concept dictionary')
+              and menu.locator('nav a[aria-current]').count() == 1
+              and menu.locator('nav a[aria-current="location"]').inner_text() == 'Concept dictionary'
+              and mobile_reference.locator('main .breadcrumb-links > span[aria-current="page"]').inner_text()
+                  == mobile_reference.locator('main h1').inner_text())
         mobile_reference.wait_for_function("document.querySelector('.site-mobile-chrome__search').inert")
         check(reference + ' shares background isolation while drawer is open',
               mobile_reference.evaluate("""() => document.querySelector('.site-mobile-chrome__search').inert
@@ -2491,7 +2493,10 @@ with sync_playwright() as p:
         mobile_reference.set_viewport_size({'width':1440, 'height':900})
         check(reference + ' preserves desktop wordmark and current-section navigation',
               mobile_reference.locator('.site-chrome__brand').is_visible()
-              and mobile_reference.locator('.site-chrome__links a[aria-current="page"]').inner_text() == 'Concept dictionary')
+              and mobile_reference.locator('.site-chrome__links a[aria-current]').count() == 1
+              and mobile_reference.locator('.site-chrome__links a[aria-current="location"]').inner_text() == 'Concept dictionary'
+              and mobile_reference.locator('main .breadcrumb-links > span[aria-current="page"]').inner_text()
+                  == mobile_reference.locator('main h1').inner_text())
         mobile_reference.screenshot(path=str(out / ('concept-' + Path(reference).stem + '-desktop.png')), full_page=False)
         mobile_reference.close()
     nojs_reference = browser.new_page(viewport={'width':320, 'height':720},
@@ -3251,6 +3256,7 @@ with sync_playwright() as p:
     for route, selected in (('terms/index.html', 'Concept encyclopedia'),
                             ('about.html', 'About'),
                             ('technology/index.html', 'Technology profiles'),
+                            ('terms/MLD-0002-ablation-study.html', 'Concept dictionary'),
                             ('technology/TECH-0216-pytorch.html', 'Technology profiles')):
         for width in (320, 390, 768, 1280):
             page.set_viewport_size({'width': width, 'height': 844})
@@ -3283,6 +3289,11 @@ with sync_playwright() as p:
                 active = page.locator('.site-chrome a[aria-current]')
                 check(f'{route} keeps one active desktop destination at {width}px',
                       active.count() == 1 and active.inner_text() == selected)
+            if route in ('terms/MLD-0002-ablation-study.html', 'technology/TECH-0216-pytorch.html'):
+                check(f'{route} identifies parent location and actual breadcrumb page at {width}px',
+                      active.get_attribute('aria-current') == 'location'
+                      and page.locator('main .breadcrumb-links > span[aria-current="page"]').inner_text()
+                          == page.locator('main h1').inner_text())
     # Compare the anchored desktop frame with Discover while checking the
     # same page families at mobile/tablet widths in both saved themes.
     page.set_viewport_size({'width': 1280, 'height': 900})
