@@ -1,0 +1,24 @@
+'use strict';
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const read = p => fs.readFileSync(path.join(__dirname, '..', p), 'utf8');
+const script = read('site-theme.js');
+test('Discover and native forms share input constraints and accessible search names', () => {
+  const helper = script.match(/^function configureSharedSearchField\(form, field\) \{[\s\S]*?^\}/m)[0];
+  const configure = vm.runInNewContext(helper + '\nconfigureSharedSearchField;');
+  const element = () => ({attributes: {}, setAttribute(name, value) { this.attributes[name] = value; }});
+  const form = element(), field = element();
+  configure(form, field);
+  assert.deepEqual(form.attributes, {role: 'search', 'aria-label': 'Search AI Updates'});
+  assert.equal(field.attributes['aria-label'], 'Search AI Updates');
+  assert.equal(field.type, 'search');
+  assert.equal(field.maxLength, 200);
+  assert.equal(field.autocomplete, 'off');
+  assert.equal(field.placeholder, 'Search tools, research, concepts…');
+  assert.match(script, /if \(discoverField\) configureSharedSearchField\(discoverForm, discoverField\)/);
+  assert.match(script, /configureSharedSearchField\(form, field\);/);
+  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(script));
+});

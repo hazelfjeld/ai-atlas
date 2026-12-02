@@ -2834,9 +2834,25 @@ document.addEventListener('submit', event => {
 });
 /* atlas-shared-search-submit:end */
 
+/* One field contract for the Discover form and all enhanced native forms.
+   Keep the existing native 200-character input limit consistent without
+   changing the hash reader, saved links or the script-free browse route. */
+function configureSharedSearchField(form, field) {
+  form.setAttribute('role', 'search');
+  form.setAttribute('aria-label', 'Search AI Updates');
+  field.type = 'search';
+  field.setAttribute('aria-label', 'Search AI Updates');
+  field.placeholder = 'Search tools, research, concepts…';
+  field.autocomplete = 'off';
+  field.maxLength = 200;
+}
+
 /* Real search everywhere: keep the static link as the no-JavaScript fallback,
    and use its relative route on both root and nested reference pages. */
 document.addEventListener('DOMContentLoaded', () => {
+  const discoverForm = document.querySelector('#global-search');
+  const discoverField = discoverForm?.querySelector('input[type="search"]');
+  if (discoverField) configureSharedSearchField(discoverForm, discoverField);
   document.querySelectorAll('a.site-mobile-chrome__search[href]').forEach(link => {
     const route = link.dataset?.searchRoute || link.getAttribute('href') || '';
     if (!/^(?:\.\.\/)*index\.html#\/search$/.test(route)) return;
@@ -2845,17 +2861,11 @@ document.addEventListener('DOMContentLoaded', () => {
     // Retain the original, build-time navigation destination even when this
     // mobile-only form is hidden by the shared desktop breakpoint.
     form.dataset.searchRoute = route;
-    form.setAttribute('role', 'search');
-    form.setAttribute('aria-label', 'Search AI Updates');
     const icon = link.querySelector('.site-mobile-chrome__search-icon');
     if (icon) form.append(icon.cloneNode(true));
     const field = document.createElement('input');
-    field.type = 'search';
     field.className = 'site-mobile-chrome__search-input';
-    field.setAttribute('aria-label', 'Search AI Updates');
-    field.placeholder = 'Search tools, research, concepts…';
-    field.autocomplete = 'off';
-    field.maxLength = 200;
+    configureSharedSearchField(form, field);
     const submit = document.createElement('button');
     submit.type = 'submit';
     submit.className = 'site-mobile-chrome__search-submit';
