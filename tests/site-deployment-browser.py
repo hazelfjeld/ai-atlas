@@ -804,14 +804,23 @@ with sync_playwright() as p:
                     const p = getComputedStyle(parent), box = el.getBoundingClientRect();
                     const available = parent.clientWidth - parseFloat(p.paddingLeft)
                         - parseFloat(p.paddingRight);
+                    // A ch is the current font's zero-glyph advance, not a fixed px
+                    // value. Measure the intended limit using the notice's inherited font.
+                    const probe = document.createElement('span');
+                    probe.style.cssText = 'all:unset;position:absolute;display:block;visibility:hidden;'
+                        + 'width:70ch;box-sizing:content-box;';
+                    el.appendChild(probe);
+                    const expectedMax = probe.getBoundingClientRect().width + 45;
+                    probe.remove();
                     return {width: box.width, available, max: parseFloat(style.maxWidth),
-                        borderBox: style.boxSizing === 'border-box',
+                        expectedMax, borderBox: style.boxSizing === 'border-box',
                         fits: document.documentElement.scrollWidth <= innerWidth};
                 }""")
                 check('Shared editorial evidence reading measure ' + route + ' ' + scheme
                       + ' ' + str(width) + ' ' + json.dumps(geometry),
                       geometry['borderBox'] and geometry['fits']
-                      and 500 <= geometry['max'] <= 650
+                      and geometry['max'] is not None
+                      and abs(geometry['max'] - geometry['expectedMax']) <= 2
                       and abs(geometry['width'] - min(geometry['available'], geometry['max'])) <= 2
                       and (width != 1280 or geometry['available'] - geometry['width'] >= 200))
                 if width == 1280:
