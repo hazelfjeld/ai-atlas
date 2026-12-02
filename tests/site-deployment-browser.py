@@ -4140,6 +4140,54 @@ with sync_playwright() as p:
                     path=str(out/'collapsed-more-keyboard-research-768-dark.png'))
         collapsed_context.close()
 
+    # Expanded desktop navigation is an independent scroll region. Real wheel
+    # input must not scroll the article at either edge of that region.
+    for scheme in ('light', 'dark'):
+        scroll_context = browser.new_context(color_scheme=scheme,
+            viewport={'width':768, 'height':768}, reduced_motion='reduce')
+        scroll_page = scroll_context.new_page()
+        scroll_page.on('pageerror', lambda e: errors.append(str(e)))
+        for width, height in ((768, 768), (1280, 800), (1280, 600)):
+            scroll_page.set_viewport_size({'width':width, 'height':height})
+            for route, rail_selector, more_selector in (
+                ('index.html', '#sidebar', '#additional-navigation'),
+                ('whats-new.html', 'nav.site-chrome', 'details.site-chrome__more'),
+                ('research.html', 'nav.site-chrome', 'details.site-chrome__more'),
+            ):
+                scroll_page.goto(base + route)
+                if route == 'index.html':
+                    scroll_page.locator('#catalog-loading').wait_for(state='hidden')
+                rail = scroll_page.locator(rail_selector)
+                more = rail.locator(more_selector)
+                more.evaluate('(el) => {el.open = true}')
+                scroll_page.wait_for_function("""selector => {
+                    const rail = document.querySelector(selector);
+                    return rail && rail.scrollHeight > rail.clientHeight
+                        && document.documentElement.scrollHeight > innerHeight;
+                }""", arg=rail_selector, timeout=10000)
+                label = f'{route} {width}x{height} {scheme}'
+                rail.evaluate('(el) => {el.scrollTop = 0; window.scrollTo(0, 0)}')
+                box = rail.bounding_box()
+                scroll_page.mouse.move(box['x'] + box['width']/2, height/2)
+                scroll_page.mouse.wheel(0, 140)
+                rail.evaluate('(el) => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)))')
+                scroll_page.wait_for_function("selector => document.querySelector(selector).scrollTop > 0",
+                    arg=rail_selector, timeout=3000)
+                check('Expanded rail remains wheel-scrollable ' + label, more.evaluate('(el) => el.open'))
+                rail.evaluate('(el) => {el.scrollTop = el.scrollHeight; window.scrollTo(0, 0)}')
+                scroll_page.mouse.wheel(0, 900)
+                scroll_page.wait_for_timeout(350)
+                check('Expanded rail bottom does not scroll the reading pane ' + label,
+                      scroll_page.evaluate('window.scrollY') == 0)
+                rail.evaluate('(el) => {el.scrollTop = 0; window.scrollTo(0, 150)}')
+                body_before = scroll_page.evaluate('window.scrollY')
+                check('Reading pane can scroll independently ' + label, body_before > 0)
+                scroll_page.mouse.wheel(0, -900)
+                scroll_page.wait_for_timeout(350)
+                check('Expanded rail top does not scroll the reading pane ' + label,
+                      scroll_page.evaluate('window.scrollY') == body_before)
+        scroll_context.close()
+
     # Discover's brand and appearance control are siblings of #navigation,
     # unlike native rails. All of them must transfer focus when hidden by a
     # responsive resize, without automatically opening the mobile drawer.

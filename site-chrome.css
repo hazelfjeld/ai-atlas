@@ -1439,6 +1439,8 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
   :is(.app-shell > .sidebar, .site-chrome){
     width:var(--atlas-desktop-rail-width)!important;
     padding:var(--atlas-desktop-rail-top) var(--atlas-desktop-rail-x) var(--atlas-desktop-rail-bottom)!important;
+    /* Scrolling expanded navigation must not move the reading pane. */
+    overscroll-behavior-y:contain;
   }
   .site-chrome{gap:0!important}
   .site-mobile-chrome{left:var(--atlas-desktop-rail-width)}
