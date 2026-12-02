@@ -1196,7 +1196,7 @@ test('existing shared standalone chrome exposes the Discover appearance action w
     'Games and Discover both expose the shared mobile drawer action and retain one desktop button');
   assert.match(css, /\.games-header__inner > #theme-toggle\{display:none\}/,
     'The Games desktop theme action must not become a third mobile header button');
-  assert.match(js, /if \(existing\) existing\.addEventListener\('click', \(\) => queueMicrotask\(syncThemeButtons\)\)/,
+  assert.match(js, /if \(existing && existing !== discoverThemeButton\)\s+existing\.addEventListener\('click', \(\) => queueMicrotask\(syncThemeButtons\)\)/,
     'The original Games desktop action must synchronize the mobile drawer appearance');
   assert.match(js, /for \(const container of containers\)/,
     'Standalone desktop and mobile actions share one implementation');
