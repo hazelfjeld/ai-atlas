@@ -434,7 +434,7 @@ body > .site-mobile-chrome:not([data-page-label]):has(+ .site-chrome .site-chrom
 
 /* Shared editorial card surfaces across existing page families.
    Discover's .discovery-card defines the 11px surface/border vocabulary.
-   Keep the news feed, Games controls, and specialized evidence callouts intact.
+   Include the news cards without changing their feed grid, Games controls or specialized evidence callouts.
    Independent page-local legacy theme variables must not tint card surfaces. */
 :root{--atlas-card-surface:#FFFFFF;--atlas-card-line:#DFE3DC}
 :root[data-theme="dark"]{--atlas-card-surface:#222D27;--atlas-card-line:#3B4A40}
@@ -447,7 +447,8 @@ body > .site-mobile-chrome:not([data-page-label]):has(+ .site-chrome .site-chrom
     .tech-shell .tech-card,
     .shell:has(> .site-chrome.nav) article.card,
     .shell:has(> .site-chrome.research-site-chrome) .cards > .card,
-    .shell:has(> .site-chrome.top) .panel){
+    .shell:has(> .site-chrome.top) .panel,
+    :where(#edition-content) .item){
   box-sizing:border-box;
   min-width:0;
   background:var(--atlas-card-surface);
@@ -1935,7 +1936,8 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
     .playbook-shell .playbook,
     .tech-shell .tech-card,
     .shell:has(> .site-chrome.nav) article.card,
-    .shell:has(> .site-chrome.research-site-chrome) .cards > .card){
+    .shell:has(> .site-chrome.research-site-chrome) .cards > .card,
+    :where(#edition-content) .item){
   padding-inline:var(--atlas-editorial-card-inset);
 }
 /* atlas-shared-editorial-card-inset:end */
