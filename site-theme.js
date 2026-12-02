@@ -713,6 +713,28 @@ function syncSharedStoredTheme(theme) {
     syncSharedThemeAction(button, theme);
   });
 }
+function effectiveSharedTheme() {
+  return document.documentElement.dataset.theme ||
+    (window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+}
+function toggleSharedTheme() {
+  const chosen = effectiveSharedTheme() === 'dark' ? 'light' : 'dark';
+  syncSharedStoredTheme(chosen);
+  if (themePersistenceAllowed) {
+    try { localStorage.setItem('atlas.theme', chosen); }
+    catch (_) { /* Theme still changes when persistence is unavailable. */ }
+  }
+}
+// Discover's existing rail button is shell UI, not catalog UI. Bind it before
+// the catalog settles so loading, failed fetches and offline use share the
+// same appearance action as native pages. Do not bind Games' legacy button.
+function bindSharedDiscoverAppearance() {
+  const button = document.querySelector('#sidebar #theme-toggle');
+  if (!button) return null;
+  button.addEventListener('click', toggleSharedTheme);
+  syncPrimaryThemeButton(effectiveSharedTheme());
+  return button;
+}
 function restoreSharedThemeAfterHistory() {
   if (!themePersistenceAllowed) return;
   let savedTheme;
@@ -750,6 +772,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // script-free navigation before the early return, then again for generated
   // native menus that are appended during this same hydration callback.
   syncCanonicalResearchEntry();
+  const discoverThemeButton = bindSharedDiscoverAppearance();
   const chrome = document.querySelector('.site-mobile-chrome');
   if (!chrome) return;
   const active = document.querySelector('.site-chrome__links a[aria-current]');
@@ -873,10 +896,8 @@ document.addEventListener('DOMContentLoaded', () => {
       existing ? [menu] : [];
     if (containers.length && !menu.querySelector('.site-chrome__theme-toggle')) {
       const controls = [];
-      const effectiveTheme = () => document.documentElement.dataset.theme ||
-        (window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
       const syncThemeButtons = () => {
-        const theme = effectiveTheme();
+        const theme = effectiveSharedTheme();
         syncPrimaryThemeButton(theme);
         controls.forEach(button => {
           syncSharedThemeAction(button, theme);
@@ -888,23 +909,16 @@ document.addEventListener('DOMContentLoaded', () => {
         button.className = 'site-chrome__theme-toggle' +
           (container === desktopAction ? ' site-chrome__theme-toggle--rail icon-button' : '');
         button.setAttribute('aria-label', 'Toggle color theme');
-        button.addEventListener('click', () => {
-          const chosen = effectiveTheme() === 'dark' ? 'light' : 'dark';
-          document.documentElement.dataset.theme = chosen;
-          if (themePersistenceAllowed) {
-            try { localStorage.setItem('atlas.theme', chosen); }
-            catch (_) { /* Theme still changes when persistence is unavailable. */ }
-          }
-          syncThemeButtons();
-        });
+        button.addEventListener('click', toggleSharedTheme);
         if (container === desktopAction) container.prepend(button);
         else container.append(button);
         controls.push(button);
       }
-      // Discover's app-level click handler may be registered after this head
-      // script's DOMContentLoaded callback. Read its final palette after all
-      // synchronous click listeners finish, not before the app toggles it.
-      if (existing) existing.addEventListener('click', () => queueMicrotask(syncThemeButtons));
+      // Standalone Games retains its legacy click handler. Read its final
+      // palette after all synchronous listeners finish; Discover is already
+      // owned by the shared action and must not get a second listener.
+      if (existing && existing !== discoverThemeButton)
+        existing.addEventListener('click', () => queueMicrotask(syncThemeButtons));
       syncThemeButtons();
     }
   }  syncCanonicalResearchEntry();

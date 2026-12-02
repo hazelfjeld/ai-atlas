@@ -38,7 +38,8 @@ test('native appearance controls, BFCache and cross-tab synchronization share th
   assert.match(games,/\['raw\.githack\.com','rawcdn\.githack\.com'\]/);
   const app = read('app.js');
   assert.match(app,/SHARED_HOST=/);
-  assert.match(app,/if\(!SHARED_HOST\)localStorage\.setItem\('atlas\.theme',theme\)/);
+  assert.doesNotMatch(app,/localStorage\.(getItem|setItem)\('atlas\.theme'/,'Discover delegates appearance storage to the guarded shared action');
+  assert.match(script,/function bindSharedDiscoverAppearance\(\)[\s\S]*?button\.addEventListener\('click', toggleSharedTheme\)/);
 });
 
 test('offline demo embeds exactly the same site-wide appearance script', () => {
