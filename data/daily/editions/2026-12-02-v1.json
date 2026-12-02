@@ -1,0 +1,597 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-02",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-02T15:23:06Z",
+  "coverage": {
+    "start": "2026-12-01T12:43:09Z",
+    "end": "2026-12-02T14:58:05.705Z",
+    "status": "partial",
+    "note": "Fifteen reviewed news reports; eight dated December 2, seven earlier reports. Seven arXiv preprints submitted December 1 and listed December 2; source claims and benchmark results not independently replicated. Reuters regulatory reporting cross-checked via its syndicated December 1 article, not a primary hearing transcript. Four technology proposals and one terminology proposal remain deferred pending canonical alias/relationship, license and generated-catalog validation. Coverage is partial and no historical successful collection cutoff advances.",
+    "sources_checked": [
+      {
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://allenai.org/blog/dr-tulu2",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://github.com/allenai/dr-tulu2",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://allenai.org/blog/olmicro",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://www.cerebras.ai/press-release/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.02456",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.02448",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.02436",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.02433",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.02457",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.01480",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.01053",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12927",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://www.reuters.com/world/uk-watchdog-urges-banks-prepare-ai-driven-cryptography-risks-2026-12-01/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.AI/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.RO/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CV/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://arxiv.org/list/eess.AS/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://huggingface.co/blog",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      },
+      {
+        "url": "https://github.com/vllm-project/vllm/releases",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-02T14:58:05.705Z",
+        "method": "Opened primary announcement, dated listing, abstract, model card, documentation, release notes or independent reporting; no runtime or independent replication"
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://export.arxiv.org/api/query?max_results=1&search_query=cat%3Acs.AI",
+        "status": "failed_or_incomplete",
+        "error": "Metadata endpoint inaccessible; category listing and abstract fallback.",
+        "checked_at": "2026-12-02T14:58:05.705Z"
+      },
+      {
+        "url": "https://github.com/hazelfjeld/ai-atlas/blob/main/publication.json",
+        "status": "failed_or_incomplete",
+        "error": "Catalog manifest and source registries checked but full alias shard sweep not completed; all proposals require publisher canonical dedup.",
+        "checked_at": "2026-12-02T14:58:05.705Z"
+      }
+    ]
+  },
+  "tldr": [
+    "Today's edition emphasizes small-model research agents, open training checkpoints and specialized inference systems, alongside Amazon's large new coding model.",
+    "Research on evidence acquisition, off-policy training and forced reasoning suggests that targeted evaluations and infrastructure matter alongside parameter count; reported results and security announcements do not establish universal reliability."
+  ],
+  "news": [
+    {
+      "id": "ai-news-amazon-ergo-1-0-2026-12-01",
+      "title": "Amazon launches Ergo coding and agent model",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Agents",
+        "Inference"
+      ],
+      "summary": "Ergo is a text MoE with 1.1 trillion total and 55 billion active parameters. AWS lists a million-token context and reports standard serving above 400 output tokens per second.",
+      "why_it_matters": "An available weights option and specialized serving stack could broaden enterprise coding-agent deployment choices.",
+      "caveat": "Speed and comparison results are vendor claims. The 2,200-token/s turbo configuration is limited preview, not standard availability; license terms need review.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "released; turbo limited preview",
+      "source_url": "https://www.aboutamazon.com/amazon-ergo",
+      "publication_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "discovered_at": "2026-12-02T14:58:05.705Z",
+      "added_to_atlas_at": "2026-12-02T15:23:06Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:amazon:ergo-1.0:2026-12-01",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-ai2-dr-tulu2-2026-12-01",
+      "title": "Ai2 trains a 4B research agent in local search simulations",
+      "category": "models",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM",
+        "Agents",
+        "Retrieval"
+      ],
+      "summary": "DR Tulu 2 uses reinforcement learning on locally served general-web, science and finance tasks. Ai2 reports a 9.7-point average lead over its strongest open comparison across ten benchmarks and releases training artifacts.",
+      "why_it_matters": "Offline search during rollouts can reduce dependence on expensive external search APIs and enable controlled environment experiments.",
+      "caveat": "Results and search-cost comparisons are author-reported; live web distribution shifts, inference tool costs and total training compute remain relevant.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "weights and training artifacts listed",
+      "source_url": "https://allenai.org/blog/dr-tulu2",
+      "publication_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "discovered_at": "2026-12-02T14:58:05.705Z",
+      "added_to_atlas_at": "2026-12-02T15:23:06Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:ai2:dr-tulu2:2026-12-01",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-ai2-olmicro-2026-11-30",
+      "title": "Olmicro releases five small hybrid base models and training checkpoints",
+      "category": "models",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM",
+        "Training"
+      ],
+      "summary": "Ai2 lists models from 275M to 2.7B with 64K context and 1,707 intermediate checkpoints. Four of every five layers are recurrent; the remaining layer uses full attention.",
+      "why_it_matters": "A shared recipe and intermediate weights make controlled scaling, post-training and interpretability experiments more accessible.",
+      "caveat": "Catch-up from November 30. These are base models; training from scratch still required substantial accelerator clusters. Memory estimates and benchmark results are author-reported.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "weights and training artifacts announced",
+      "source_url": "https://allenai.org/blog/olmicro",
+      "publication_date": "2026-11-30",
+      "event_date": "2026-11-30",
+      "discovered_at": "2026-12-02T14:58:05.705Z",
+      "added_to_atlas_at": "2026-12-02T15:23:06Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:ai2:olmicro:2026-11-30",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-ibm-cuga-vakra-harness-2026-12-01",
+      "title": "IBM reports agent gains from configurable harness changes",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Evaluation"
+      ],
+      "summary": "With GPT-OSS-120B held fixed, IBM reports that CUGA configuration changes improved multihop VAKRA success from 19% to 52.8%. The changes address tool selection and execution orchestration.",
+      "why_it_matters": "Controlled model reuse makes the harness itself a measurable engineering variable.",
+      "caveat": "One benchmark and model do not establish a universal advantage. Benchmark adapters and production workloads may differ.",
+      "review_status": "publisher_reviewed_author_reported_benchmark",
+      "release_status": "announced",
+      "source_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "publication_date": "2026-12-01",
+      "event_date": null,
+      "discovered_at": "2026-12-02T14:58:05.705Z",
+      "added_to_atlas_at": "2026-12-02T15:23:06Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:ibm:cuga-vakra-harness:2026-12-01",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-cerebras-nvidia-disaggregated-inference-2026-12-01",
+      "title": "Cerebras and NVIDIA pair different chips for inference stages",
+      "category": "hardware",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Inference",
+        "Hardware"
+      ],
+      "summary": "The announced reference design uses GB300 NVL72 for prompt processing and CS-3 for output generation, coordinated through Dynamo.",
+      "why_it_matters": "Separating compute-intensive prefill from latency-sensitive decoding permits different accelerator choices for each stage.",
+      "caveat": "Cloud rollout and future hardware are announced plans; transfer overhead, workload mix and measured cost are not independently established.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "announced deployment and roadmap",
+      "source_url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "publication_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "discovered_at": "2026-12-02T14:58:05.705Z",
+      "added_to_atlas_at": "2026-12-02T15:23:06Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:cerebras-nvidia:disaggregated-inference:2026-12-01",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-openai-aws-daybreak-2026-12-01",
+      "title": "OpenAI and AWS expand controlled cyber-model access",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "Security",
+        "Agents"
+      ],
+      "summary": "OpenAI says eligible AWS customers can use GPT-6 Cyber via Daybreak Red and GPT-6 Sol and Luna through Daybreak Blue. GPT-6.2 Cyber on Bedrock is described as forthcoming.",
+      "why_it_matters": "Enterprise teams gain a potential route to combine authorized security assessment with human-reviewed remediation.",
+      "caveat": "Announcement, not an attack or proof of safe autonomous operation. Access is restricted; use requires authorization and review. Do not treat future availability as current.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "eligible access; newer Cyber model forthcoming",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "publication_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "discovered_at": "2026-12-02T14:58:05.705Z",
+      "added_to_atlas_at": "2026-12-02T15:23:06Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:openai:aws-daybreak:2026-12-01",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-insite-bench-2612-02456",
+      "title": "InSite-Bench separates source discovery from evidence acquisition",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Vision",
+        "Retrieval"
+      ],
+      "summary": "The benchmark defines 802 tasks across 145 sites with known starting locations. Researchers observe agents arriving at useful resources but overlooking the specific evidence required.",
+      "why_it_matters": "Separating navigation from inspection helps diagnose search-agent failures.",
+      "caveat": "Dataset is listed, evaluation code described as forthcoming; results are author-reported and do not establish general web reliability.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2612.02456",
+      "publication_date": "2026-12-02",
+      "event_date": null,
+      "discovered_at": "2026-12-02T14:58:05.705Z",
+      "added_to_atlas_at": "2026-12-02T15:23:06Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:insite-bench:2612.02456",
+      "publication_date_precision": "day; December 2 arXiv public category listing, December 1 submission",
+      "submission_date": "2026-12-01"
+    },
+    {
+      "id": "ai-news-sequence-score-centering-2612-02448",
+      "title": "Sequence-level score centering targets unstable off-policy RL",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM",
+        "Training"
+      ],
+      "summary": "SeqSC adjusts policy-gradient contributions for sequence-weighted importance ratios. In reported Qwen3 experiments from 4B to 30B, it prevented observed collapses under several sampler mismatches.",
+      "why_it_matters": "Potentially useful when rollout engines differ from training engines or MoE routing replay is costly.",
+      "caveat": "Preprint results depend on algorithms, sampler settings and evaluations; not a universal stability guarantee.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2612.02448",
+      "publication_date": "2026-12-02",
+      "event_date": null,
+      "discovered_at": "2026-12-02T14:58:05.705Z",
+      "added_to_atlas_at": "2026-12-02T15:23:06Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:sequence-score-centering:2612.02448",
+      "publication_date_precision": "day; December 2 arXiv public category listing, December 1 submission",
+      "submission_date": "2026-12-01"
+    },
+    {
+      "id": "ai-news-budget-forcing-2612-02436",
+      "title": "Reasoning-budget study finds little benefit from forced continuation",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Inference",
+        "Evaluation"
+      ],
+      "summary": "A ten-model study distinguishes truncating reasoning from forcing it to continue. On one paired s1-32B experiment, four forced continuations added 0.67 accuracy points with uncertainty spanning zero while increasing thinking tokens 28%.",
+      "why_it_matters": "Evaluators should isolate token-budget effects from extra prompting and random variation.",
+      "caveat": "Results apply to tested models and problems, not every reasoning method; author-reported.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2612.02436",
+      "publication_date": "2026-12-02",
+      "event_date": null,
+      "discovered_at": "2026-12-02T14:58:05.705Z",
+      "added_to_atlas_at": "2026-12-02T15:23:06Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:budget-forcing:2612.02436",
+      "publication_date_precision": "day; December 2 arXiv public category listing, December 1 submission",
+      "submission_date": "2026-12-01"
+    },
+    {
+      "id": "ai-news-relate2act-2612-02433",
+      "title": "Relate2Act tracks object relationships during extended robot tasks",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Robotics"
+      ],
+      "summary": "The policy estimates whether requested spatial relations hold and updates which objects matter as a task progresses. The authors report 78.9% full-task success versus 46.0% for their simulation baseline.",
+      "why_it_matters": "Explicit task state can improve multi-stage manipulation rather than relying solely on implicit history.",
+      "caveat": "Benchmark and physical robot results are author-reported; not a collision or safety guarantee.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2612.02433",
+      "publication_date": "2026-12-02",
+      "event_date": null,
+      "discovered_at": "2026-12-02T14:58:05.705Z",
+      "added_to_atlas_at": "2026-12-02T15:23:06Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:relate2act:2612.02433",
+      "publication_date_precision": "day; December 2 arXiv public category listing, December 1 submission",
+      "submission_date": "2026-12-01"
+    },
+    {
+      "id": "ai-news-mars-segmentation-2612-02457",
+      "title": "MARS uses point features to refine prompted segmentation",
+      "category": "vision",
+      "tags": [
+        "AI",
+        "DL",
+        "Vision"
+      ],
+      "summary": "MARS treats a positive point as both a spatial location and a visual feature to match across the image. It is trained using rendered images with accurate segmentation labels.",
+      "why_it_matters": "Feature correspondence may reduce mask errors when a point alone is insufficient.",
+      "caveat": "Technical report comparisons depend on datasets and prompt protocol; code and demo are linked but not executed.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2612.02457",
+      "publication_date": "2026-12-02",
+      "event_date": null,
+      "discovered_at": "2026-12-02T14:58:05.705Z",
+      "added_to_atlas_at": "2026-12-02T15:23:06Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:mars-segmentation:2612.02457",
+      "publication_date_precision": "day; December 2 arXiv public category listing, December 1 submission",
+      "submission_date": "2026-12-01"
+    },
+    {
+      "id": "ai-news-dstyle-speech-2612-01480",
+      "title": "DStyle transfers acoustic conditions for speech training data",
+      "category": "audio",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Audio"
+      ],
+      "summary": "A reference-conditioned flow-matching model aims to retain a clean utterance's content and speaker while borrowing noise, room and channel characteristics from an unlabelled recording.",
+      "why_it_matters": "Could build labelled training examples closer to deployment environments for recognition and enhancement.",
+      "caveat": "Identity preservation and downstream gains are author-reported; ensure consent for voice recordings and check transfer errors.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2612.01480",
+      "publication_date": "2026-12-02",
+      "event_date": null,
+      "discovered_at": "2026-12-02T14:58:05.705Z",
+      "added_to_atlas_at": "2026-12-02T15:23:06Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:dstyle-speech:2612.01480",
+      "publication_date_precision": "day; December 2 arXiv public category listing, December 1 submission",
+      "submission_date": "2026-12-01"
+    },
+    {
+      "id": "ai-news-speech-filler-attribution-2612-01053",
+      "title": "Speech deepfake attribution weakens when trained only on fillers",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Audio",
+        "Security"
+      ],
+      "summary": "Experiments compare short filler sounds with duration-matched words. Generator attribution learned from fillers transferred less effectively to sentence recordings for the tested text-to-speech systems.",
+      "why_it_matters": "Detection models should be evaluated across recording conditions, speakers and utterance types.",
+      "caveat": "Controlled research rather than an incident; attribution scores are not proof that an individual clip is synthetic.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2612.01053",
+      "publication_date": "2026-12-02",
+      "event_date": null,
+      "discovered_at": "2026-12-02T14:58:05.705Z",
+      "added_to_atlas_at": "2026-12-02T15:23:06Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:speech-filler-attribution:2612.01053",
+      "publication_date_precision": "day; December 2 arXiv public category listing, December 1 submission",
+      "submission_date": "2026-12-01"
+    },
+    {
+      "id": "ai-news-llamacpp-cuda-get-rows-b12927",
+      "title": "llama.cpp prerelease corrects CUDA row-gather loop stride",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Inference",
+        "CUDA"
+      ],
+      "summary": "The b12927 release notes describe correcting the stride of a CUDA gather kernel that processes two values per iteration to avoid redundant or overlapping writes at larger dimensions.",
+      "why_it_matters": "A targeted correctness fix matters for users testing affected GPU kernels.",
+      "caveat": "Prerelease, not independently executed. Do not generalize to all backends or claim performance gains.",
+      "review_status": "publisher_reviewed_tagged_prerelease",
+      "release_status": "prerelease",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12927",
+      "publication_date": "2026-12-02",
+      "event_date": "2026-12-02",
+      "discovered_at": "2026-12-02T14:58:05.705Z",
+      "added_to_atlas_at": "2026-12-02T15:23:06Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:llamacpp:cuda-get-rows:b12927",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-uk-pra-cryptography-preparation-2026-12-01",
+      "title": "UK banking regulator urges cryptography contingency planning",
+      "category": "governance",
+      "tags": [
+        "AI",
+        "Security",
+        "Governance"
+      ],
+      "summary": "Reuters reported that the PRA chief asked banks and insurers to develop contingency plans for potential cryptographic weaknesses from advanced AI.",
+      "why_it_matters": "Cryptographic inventory and migration planning can reduce exposure to uncertain future capability changes.",
+      "caveat": "A reported warning, not a demonstrated RSA-2048 break. Reuters describes the recent RSA rumors as apparently unfounded; no primary December 1 hearing transcript checked.",
+      "review_status": "publisher_reviewed_independent_reporting",
+      "release_status": "reported statement",
+      "source_url": "https://www.reuters.com/world/uk-watchdog-urges-banks-prepare-ai-driven-cryptography-risks-2026-12-01/",
+      "publication_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "discovered_at": "2026-12-02T14:58:05.705Z",
+      "added_to_atlas_at": "2026-12-02T15:23:06Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:uk-pra:cryptography-preparation:2026-12-01",
+      "publication_date_precision": "minute as displayed"
+    }
+  ],
+  "technologies": [],
+  "terms": [],
+  "site_changes": [],
+  "corrections": []
+}
