@@ -22,13 +22,13 @@ test('every native page has one actual script-free browse route and a separate e
   assert.ok(fs.existsSync(path.resolve(root,path.dirname(page),prefix+'terms/index.html')),page);
  }
 });
-const hydration=script.slice(script.indexOf('/* Real search everywhere:'),script.indexOf('\nfunction rememberSearchFocus()'));
+const hydration=script.slice(script.indexOf('/* One field contract for the Discover form'),script.indexOf('\nfunction rememberSearchFocus()'));
 function hydrate(route,{focus=true,visible=true}={}){
  let callback,replacement,active,focusOptions;
  const link={dataset:{searchRoute:route},className:'site-mobile-chrome__search',getAttribute:()=> 'terms/index.html',querySelector:()=>null,replaceWith(form){replacement=form;active=null;}};
  const other={};active=focus?link:other;
  if(!focus)link.replaceWith=form=>{replacement=form;};
- const document={get activeElement(){return active;},addEventListener(_,cb){callback=cb;},querySelectorAll:()=>[link],createElement(tag){return{tag,dataset:{},children:[],setAttribute(){},append(...c){this.children.push(...c);},getClientRects(){return visible?[1]:[];},focus(opts){active=this;focusOptions=opts;}};}};
+ const document={get activeElement(){return active;},addEventListener(_,cb){callback=cb;},querySelector(selector){assert.equal(selector,'#global-search');return null;},querySelectorAll:()=>[link],createElement(tag){return{tag,dataset:{},children:[],setAttribute(){},append(...c){this.children.push(...c);},getClientRects(){return visible?[1]:[];},focus(opts){active=this;focusOptions=opts;}};}};
  vm.runInNewContext(hydration,{document});callback();
  return {replacement,active,other,focusOptions};
 }

@@ -6,10 +6,10 @@ const path = require('node:path');
 const vm = require('node:vm');
 const read = file => fs.readFileSync(path.join(__dirname, '..', file), 'utf8');
 const script = read('site-theme.js');
-const block = script.slice(script.indexOf('/* Real search everywhere:'), script.indexOf('\nfunction rememberSearchFocus()'));
+const block = script.slice(script.indexOf('/* One field contract for the Discover form'), script.indexOf('\nfunction rememberSearchFocus()'));
 assert.ok(block.includes('link.replaceWith(form)'));
 
-function hydrate({focused = true, visible = true, route = '../index.html#/search'} = {}) {
+function hydrate({focused = true, visible = true, route = '../index.html#/search', discover = false} = {}) {
   const other = {}, body = {};
   let active, handler, replacement, focusOptions;
   const link = {
@@ -22,10 +22,16 @@ function hydrate({focused = true, visible = true, route = '../index.html#/search
     }
   };
   active = focused ? link : other;
+  const discoverField = {attributes: {}, setAttribute(key, value) { this.attributes[key] = value; }};
+  const discoverForm = {
+    attributes: {}, setAttribute(key, value) { this.attributes[key] = value; },
+    querySelector(selector) { assert.equal(selector, 'input[type="search"]'); return discoverField; }
+  };
   const document = {
     get activeElement() { return active; },
     addEventListener(event, callback) { assert.equal(event, 'DOMContentLoaded'); handler = callback; },
-    querySelectorAll: () => [link],
+    querySelector(selector) { assert.equal(selector, '#global-search'); return discover ? discoverForm : null; },
+    querySelectorAll: () => discover ? [] : [link],
     createElement(tag) {
       return {
         tag, dataset: {}, children: [], attributes: {},
@@ -38,8 +44,8 @@ function hydrate({focused = true, visible = true, route = '../index.html#/search
   };
   vm.runInNewContext(block, {document});
   handler();
-  const field = replacement.children.find(child => child.tag === 'input');
-  return {field, active, other, body, replacement, focusOptions};
+  const field = discover ? discoverField : replacement.children.find(child => child.tag === 'input');
+  return {field, active, other, body, replacement, focusOptions, discoverForm};
 }
 
 test('native search hydration retains keyboard focus at root and nested routes', () => {
@@ -58,6 +64,17 @@ test('native search hydration never steals unrelated focus or focuses a hidden f
   assert.equal(untouched.active, untouched.other);
   const hidden = hydrate({visible:false});
   assert.equal(hidden.active, hidden.body);
+});
+
+test('Discover hydration configures its existing search field without replacing it or stealing focus', () => {
+  const result = hydrate({discover:true, focused:false});
+  assert.equal(result.active, result.other);
+  assert.equal(result.replacement, undefined);
+  assert.equal(result.field.type, 'search');
+  assert.equal(result.field.maxLength, 200);
+  assert.equal(result.field.autocomplete, 'off');
+  assert.equal(result.field.attributes['aria-label'], 'Search AI Updates');
+  assert.equal(result.discoverForm.attributes.role, 'search');
 });
 
 test('offline application embeds the exact shared search hydration behavior', () => {
