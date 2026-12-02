@@ -15,7 +15,7 @@ test('December 2 reviewed edition retains immutable provenance and certification
  assert.equal(e.news.filter(x=>x.release_status==='preprint'&&x.submission_date==='2026-12-01'&&x.publication_date==='2026-12-02').length,7);
  assert.ok(e.news.every(x=>x.caveat&&x.review_status.startsWith('publisher_reviewed_')));
  assert.equal(e.coverage.status,'partial');assert.deepEqual([e.technologies.length,e.terms.length,e.corrections.length,r.deferred_news_ids.length,r.deferred_catalog_proposal_ids.length],[0,0,0,0,5]);
- const norm=s=>(s||'').toLowerCase().replace(/\\/$/,'').replace(/v[0-9]+$/,'');
+ const norm=s=>{let u=(s||'').toLowerCase();if(u.endsWith('/'))u=u.slice(0,-1);return u.replace(/v[0-9]+$/,'');};
  assert.equal(new Set(e.news.map(x=>norm(x.source_url))).size,15);
  for(const prior of index.editions.filter(x=>x.date<ref.date)){
   const blob=fs.readFileSync(prior.path);assert.equal(blob.length,prior.bytes);assert.equal(crypto.createHash('sha256').update(blob).digest('hex'),prior.sha256);
