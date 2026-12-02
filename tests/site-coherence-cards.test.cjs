@@ -545,12 +545,14 @@ test('Discover and Games primary appearance controls share pressed state with ed
   assert.ok(script.includes('syncPrimaryThemeButton(theme);'));
   assert.match(script, /function toggleSharedTheme\(\) \{[\s\S]*?syncSharedStoredTheme\(chosen\)/,
     'The shared appearance action updates the effective theme and pressed state together');
-  assert.match(script, /function bindSharedDiscoverAppearance\(\) \{[\s\S]*?button\.addEventListener\('click', toggleSharedTheme\)/,
-    'Discover binds the same shell action before the catalog loads');
+  assert.match(script, /function bindSharedPrimaryAppearance\(\) \{[\s\S]*?querySelector\('#sidebar #theme-toggle'\)[\s\S]*?querySelector\('\.games-header__inner > #theme-toggle'\)[\s\S]*?button\.addEventListener\('click', toggleSharedTheme\)/,
+    'Discover and Games bind the same shell action before the catalog loads');
   assert.doesNotMatch(fs.readFileSync(path.join(__dirname, '..', 'app.js'), 'utf8'), /\$\('theme-toggle'\)\.addEventListener/,
     'Discover does not bind a second appearance listener after hydration');
-  assert.match(script, /if \(existing && existing !== discoverThemeButton\)\s+existing\.addEventListener\('click', \(\) => queueMicrotask\(syncThemeButtons\)\)/,
-    'Shared controls must read final state after the existing Games click handler');
+  assert.doesNotMatch(fs.readFileSync(path.join(__dirname, '..', 'games.js'), 'utf8'), /theme-toggle|atlas\.theme/,
+    'Games does not register a second appearance listener');
+  assert.doesNotMatch(script, /queueMicrotask\(syncThemeButtons\)/,
+    'No legacy Games click handler or delayed duplicate synchronization remains');
   assert.ok(offline.includes(script), 'The offline workspace must embed the exact current shared theme behavior');
 });
 
