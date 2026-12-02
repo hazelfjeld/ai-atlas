@@ -209,95 +209,95 @@ test('shared native mobile drawer reuses canonical desktop wordmark without dupl
 test('Discover and standalone Games share the mobile drawer appearance action while preserving their original desktop controls', () => {
   const script = read('site-theme.js');
   new vm.Script(script);
-  const handlers = {};
-  const saved = [];
-  const root = {dataset:{}};
-  const buttons = [];
-  const brand = {};
-  const menu = {
-    querySelector(selector) {
-      return selector === '.site-mobile-chrome__brand' ? brand :
-        selector === '.site-chrome__theme-toggle' ? buttons[0] || null : null;
-    },
-    append(button) { buttons.push(button); }
-  };
-  const mobileToggle={attrs:{},setAttribute(name, value){this.attrs[name]=value;}};
-  const chrome = {dataset:{}, attrs:{},
-    setAttribute(name, value){this.attrs[name]=value;},
-    querySelector: selector =>
-      selector.startsWith(':scope > details.site-mobile-chrome__nav') ? mobileToggle : menu};
-  const existing = {
-    listeners:{}, attrs:{},
-    setAttribute(name, value) { this.attrs[name] = value; },
-    addEventListener(name, handler) { this.listeners[name] = handler; },
-    click() {
-      // Shared listener can run before the app's later click listener.
-      this.listeners.click?.();
-      root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+
+  // Each document has its own chrome, listeners and storage. Discover now
+  // owns the shared action; only Games still has a legacy desktop handler.
+  function exercise(workspace) {
+    const discover = workspace === 'Discover';
+    const handlers = {};
+    const saved = [];
+    const root = {dataset:{}};
+    const buttons = [];
+    const brand = {};
+    const menu = {
+      querySelector(selector) {
+        return selector === '.site-mobile-chrome__brand' ? brand :
+          selector === '.site-chrome__theme-toggle' ? buttons[0] || null : null;
+      },
+      append(button) { buttons.push(button); }
+    };
+    const mobileToggle={attrs:{},setAttribute(name, value){this.attrs[name]=value;}};
+    const chrome = {dataset:{}, attrs:{},
+      setAttribute(name, value){this.attrs[name]=value;},
+      querySelector: selector =>
+        selector.startsWith(':scope > details.site-mobile-chrome__nav') ? mobileToggle : menu};
+    const existing = {
+      listeners:new Set(), attrs:{},
+      setAttribute(name, value) { this.attrs[name] = value; },
+      addEventListener(name, handler) { if (name === 'click') this.listeners.add(handler); },
+      click() {
+        for (const listener of this.listeners) listener();
+        // Games' existing action registers after the shared chrome listener.
+        if (!discover) root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      }
+    };
+    const document = {
+      documentElement:root, title:workspace + ' · AI Updates',
+      addEventListener(name, handler) {handlers[name] = handler;},
+      querySelector(selector) {
+        if (selector === '.site-mobile-chrome') return chrome;
+        if (selector === '#sidebar #theme-toggle') return discover ? existing : null;
+        if (selector === '.site-chrome') return discover ? null : {};
+        return null;
+      },
+      querySelectorAll(selector) {
+        return selector === '.site-chrome__theme-toggle' ? buttons.slice() : [];
+      },
+      getElementById(id) {return id === 'theme-toggle' ? existing : null;},
+      createElement(tag) {
+        assert.equal(tag, 'button');
+        return {
+          attrs:{}, listeners:{},
+          setAttribute(name, value) {this.attrs[name] = value;},
+          addEventListener(name, handler) {this.listeners[name] = handler;}
+        };
+      }
+    };
+    const window = {innerWidth:390, addEventListener() {}, matchMedia:()=>({matches:false})};
+    const microtasks = [];
+    vm.runInNewContext(script, {
+      document, window, queueMicrotask: task => microtasks.push(task),
+      localStorage: {getItem:()=> 'dark',setItem:(key,value)=>saved.push([key,value])}
+    });
+    handlers.DOMContentLoaded();
+    assert.equal(buttons.length,1,workspace + ' adds one mobile control, not another desktop button');
+    assert.equal(chrome.attrs['aria-label'],'AI Updates mobile header · ' + workspace);
+    assert.equal(mobileToggle.attrs['aria-label'],'Toggle navigation · ' + workspace);
+    assert.equal(buttons[0].className,'site-chrome__theme-toggle');
+    assert.equal(buttons[0].attrs['aria-pressed'],'true');
+    assert.equal(existing.attrs['aria-pressed'],'true');
+    buttons[0].listeners.click();
+    assert.equal(root.dataset.theme,'light');
+    assert.deepEqual(saved,[['atlas.theme','light']]);
+    assert.equal(buttons[0].attrs['aria-pressed'],'false');
+    assert.equal(existing.attrs['aria-pressed'],'false','Mobile theme change updates desktop state');
+    existing.click();
+    assert.equal(root.dataset.theme,'dark','Desktop action toggles exactly once');
+    assert.equal(existing.attrs['aria-pressed'],discover ? 'true' : 'false',
+      'Discover updates immediately; Games waits for its legacy action to finish');
+    if (discover) {
+      assert.deepEqual(saved,[['atlas.theme','light'],['atlas.theme','dark']]);
+      assert.equal(microtasks.length,0,'Discover must not register a legacy synchronization listener');
     }
-  };
-  const document = {
-    documentElement:root, title:'Discover · AI Updates',
-    addEventListener(name, handler) {handlers[name] = handler;},
-    querySelector(selector) {return selector === '.site-mobile-chrome' ? chrome : null;},
-    getElementById(id) {return id === 'theme-toggle' ? existing : null;},
-    createElement(tag) {
-      assert.equal(tag, 'button');
-      return {
-        attrs:{}, listeners:{},
-        setAttribute(name, value) {this.attrs[name] = value;},
-        addEventListener(name, handler) {this.listeners[name] = handler;}
-      };
-    }
-  };
-  const window = {innerWidth:390, addEventListener() {}, matchMedia:()=>({matches:false})};
-  const microtasks = [];
-  vm.runInNewContext(script, {
-    document, window, queueMicrotask: task => microtasks.push(task),
-    localStorage: {getItem:()=> 'dark',setItem:(key,value)=>saved.push([key,value])}
-  });
-  handlers.DOMContentLoaded();
-  assert.equal(buttons.length,1,'Discover adds one mobile control, not another desktop button');
-  assert.equal(chrome.attrs['aria-label'],'AI Updates mobile header · Discover',
-    'The enhanced native mobile header shares Discover\'s accessible workspace identity');
-  assert.equal(mobileToggle.attrs['aria-label'],'Toggle navigation · Discover',
-    'The Discover menu trigger must announce the same workspace as the header');
-  assert.equal(buttons[0].className,'site-chrome__theme-toggle');
-  assert.equal(buttons[0].attrs['aria-pressed'],'true');
-  assert.equal(existing.attrs['aria-pressed'],'true', 'Discover sidebar mirrors the saved dark state');
-  buttons[0].listeners.click();
-  assert.equal(root.dataset.theme,'light');
-  assert.deepEqual(saved,[['atlas.theme','light']]);
-  assert.equal(buttons[0].attrs['aria-pressed'],'false');
-  assert.equal(existing.attrs['aria-pressed'],'false', 'Mobile theme change updates Discover sidebar state');
-  existing.click();
-  assert.equal(existing.attrs['aria-pressed'],'false',
-    'The early listener must wait rather than report a stale palette');
-  for (const task of microtasks.splice(0)) task();
-  assert.equal(root.dataset.theme,'dark');
-  assert.equal(buttons[0].attrs['aria-pressed'],'true','desktop theme action keeps mobile label synchronized');
-  assert.equal(existing.attrs['aria-pressed'],'true', 'Desktop theme change updates its own accessible state');
-  handlers.DOMContentLoaded();
-  assert.equal(buttons.length,1,'re-entering the shared initializer cannot duplicate the button');
-  // Enter Games with both its own theme button and a desktop rail. The Games
-  // header must no longer grow a third mobile control, while its menu gets the
-  // same real appearance action available on Discover and editorial pages.
-  buttons.length=0;
-  document.querySelector = selector => selector === '.site-mobile-chrome' ? chrome :
-    selector === '.site-chrome' ? {} : null;
-  handlers.DOMContentLoaded();
-  assert.equal(buttons.length,1,'Games must have one shared mobile drawer appearance action');
-  assert.equal(buttons[0].attrs['aria-pressed'],'true');
-  buttons[0].listeners.click();
-  assert.equal(root.dataset.theme,'light');
-  assert.equal(existing.attrs['aria-pressed'],'false');
-  assert.deepEqual(saved.at(-1),['atlas.theme','light'],'Mobile Games persists the selected appearance');
-  existing.click();
-  for (const task of microtasks.splice(0)) task();
-  assert.equal(root.dataset.theme,'dark');
-  assert.equal(buttons[0].attrs['aria-pressed'],'true','Games desktop action synchronizes its drawer');
-  handlers.DOMContentLoaded();
-  assert.equal(buttons.length,1,'Repeated Games initialization must not create another action');
+    for (const task of microtasks.splice(0)) task();
+    assert.equal(buttons[0].attrs['aria-pressed'],'true','Desktop action keeps mobile label synchronized');
+    assert.equal(existing.attrs['aria-pressed'],'true','Desktop action updates its accessible state');
+    handlers.DOMContentLoaded();
+    assert.equal(buttons.length,1,'Re-entering the initializer cannot duplicate the mobile button');
+    assert.equal(existing.listeners.size,1,'Re-entering cannot duplicate the desktop listener');
+  }
+  exercise('Discover');
+  exercise('Games');
   assert.match(read('site-chrome.css'), /\.games-header__inner > #theme-toggle\{display:none\}/,
     'Games must not show its original desktop theme control beside the mobile search');
 });
