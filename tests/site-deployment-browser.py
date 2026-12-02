@@ -786,6 +786,37 @@ with sync_playwright() as p:
                       and actual['right'] <= actual['available'] + 1)
                 if scheme == 'dark' and width == 1280 and route in ('about.html', 'hardware-review.html'):
                     reading_page.screenshot(path=str(out / ('longform-' + route.split('.')[0] + '-1280-dark.png')))
+        # Scope/evidence callouts belong to the same narrow reading measure
+        # as reference prose. Keep the underlying directory and filter grids
+        # at their native widths, and do not hide the note on small screens.
+        for width in (320, 390, 768, 1280):
+            reading_page.set_viewport_size({'width':width, 'height':844})
+            for route, selector in (
+                ('research.html', 'main > .notice'),
+                ('technologies.html', 'main > .tech-warning'),
+                ('playbooks.html', 'main > .playbook-note'),
+            ):
+                reading_page.goto(base + route, wait_until='load')
+                note = reading_page.locator(selector)
+                expect(note).to_be_visible()
+                geometry = note.evaluate("""el => {
+                    const style = getComputedStyle(el), parent = el.parentElement;
+                    const p = getComputedStyle(parent), box = el.getBoundingClientRect();
+                    const available = parent.clientWidth - parseFloat(p.paddingLeft)
+                        - parseFloat(p.paddingRight);
+                    return {width: box.width, available, max: parseFloat(style.maxWidth),
+                        borderBox: style.boxSizing === 'border-box',
+                        fits: document.documentElement.scrollWidth <= innerWidth};
+                }""")
+                check('Shared editorial evidence reading measure ' + route + ' ' + scheme
+                      + ' ' + str(width) + ' ' + json.dumps(geometry),
+                      geometry['borderBox'] and geometry['fits']
+                      and 500 <= geometry['max'] <= 650
+                      and abs(geometry['width'] - min(geometry['available'], geometry['max'])) <= 2
+                      and (width != 1280 or geometry['available'] - geometry['width'] >= 200))
+                if width == 1280:
+                    reading_page.screenshot(path=str(out / ('shared-evidence-measure-'
+                        + route.split('.')[0] + '-' + scheme + '.png')))
         reading_ctx.close()
     # The static technology and playbook directories used to keep separate
     # narrow footer treatments even after moving outside their article main.

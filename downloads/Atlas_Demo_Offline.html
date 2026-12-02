@@ -1598,7 +1598,11 @@ main .discover-heading + p,
 :is(.term-shell > .notice,
     .review-shell > header > .review-callout,
     .shell:has(> .site-chrome.nav) > main > .notice,
+    .shell:has(> .site-chrome.research-site-chrome) > main > .notice,
+    .tech-shell > main > .tech-warning,
+    .playbook-shell > main > .playbook-note,
     body:has(> .site-chrome.demo-site-chrome) > main > .site-info-callout){
+  box-sizing:border-box;
   max-width:calc(70ch + 45px);
 }
 /* atlas-longform-reading-measure:end */
