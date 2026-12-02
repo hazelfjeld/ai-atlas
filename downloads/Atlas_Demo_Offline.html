@@ -1671,16 +1671,16 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
 
 /* Shared rail footer: the existing Discover markup and the hydrated native
    page families use the same .sidebar-bottom CSS, not page-specific copies. */
-.sidebar-bottom{margin-top:auto;padding:45px 12px 0}
-.snapshot{display:flex;gap:10px;align-items:flex-start;font-size:11px;color:#e0e7de}
-.snapshot i{width:6px;height:6px;background:#deb58b;border-radius:50%;margin-top:7px}
-.snapshot small{display:block;font-size:10px;color:#9baa9d;margin-top:3px}
-.sidebar-bottom p{font:15px/1.6 Georgia,serif;color:#a7b4a8;margin:22px 0 18px}
-.sidebar-bottom>a{font-size:10px;color:#bdcbbc}
-.sidebar-actions{display:flex;justify-content:space-between;align-items:center;margin-top:22px;color:#859888;font-size:10px}
+.sidebar-bottom{margin-top:auto;padding:20px 12px 0}
+.sidebar-bottom .snapshot{display:flex;gap:10px;align-items:flex-start;font-size:11px;color:#e0e7de;margin:0}
+.sidebar-bottom .snapshot i{width:6px;height:6px;flex:none;background:#deb58b;border-radius:50%;margin-top:7px}
+.sidebar-bottom .snapshot small{display:block;font-size:10px;color:#9baa9d;margin-top:3px}
+.sidebar-bottom p{font:15px/1.6 Georgia,serif;color:#a7b4a8;margin:12px 0 8px}
+.sidebar-bottom>a{display:flex;align-items:center;min-height:44px;font-size:11px;line-height:1.4;color:#bdcbbc}
+.sidebar-actions{display:flex;justify-content:space-between;align-items:center;margin-top:12px;color:#859888;font-size:10px}
 .sidebar-actions .icon-button{border-color:#435446;color:#d2dfd3;background:none}
 @media(min-width:651px){
-  .sidebar-bottom{width:100%;box-sizing:border-box;padding:45px 12px 0;line-height:1.55}
+  .sidebar-bottom{flex:0 0 auto;width:100%;box-sizing:border-box;padding:20px 12px 0;line-height:1.55}
   .sidebar-bottom .sidebar-actions > button.icon-button{
     box-sizing:border-box;display:flex;align-items:center;justify-content:center;
     width:44px;height:44px;min-height:44px;padding:0;margin:0;
