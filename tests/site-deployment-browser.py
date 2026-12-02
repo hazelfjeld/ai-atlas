@@ -1136,6 +1136,30 @@ with sync_playwright() as p:
                   story_page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
             check('Verified news card retains readable source links '+story_scheme+' '+str(story_width),
                   archive_story.locator('xpath=..').locator('a[href^="https://"]').first.is_visible())
+            # The real article keeps its source link as the focus target,
+            # but its surrounding border uses the shared editorial affordance.
+            archive_card = archive_story.locator('xpath=..')
+            archive_source = archive_card.locator('a[href^="https://"]').first
+            card_geometry = """el => {
+                const s = getComputedStyle(el), r = el.getBoundingClientRect();
+                return [s.borderColor, r.width, r.height];
+            }"""
+            archive_card.scroll_into_view_if_needed()
+            story_page.mouse.move(1, 1)
+            archive_card.evaluate("el => { if (el.contains(document.activeElement)) document.activeElement.blur(); }")
+            resting = archive_card.evaluate(card_geometry)
+            archive_card.hover()
+            hovering = archive_card.evaluate(card_geometry)
+            story_page.mouse.move(1, 1)
+            archive_source.focus()
+            focused = archive_card.evaluate(card_geometry)
+            expected_border = {'light': 'rgb(154, 173, 156)', 'dark': 'rgb(145, 188, 163)'}[story_scheme]
+            check('Archive card shares pointer and focus border '+story_scheme+' '+str(story_width),
+                  resting[0] != expected_border and hovering[0] == focused[0] == expected_border
+                  and resting[1:] == hovering[1:] == focused[1:]
+                  and archive_source.evaluate('el => document.activeElement === el')
+                  and archive_card.get_attribute('tabindex') is None)
+
         story_context.close()
     # Compact reference cards share Discover's responsive title and primary
     # summary scale while retaining their own native interactions.

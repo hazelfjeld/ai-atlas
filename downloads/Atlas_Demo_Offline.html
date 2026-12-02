@@ -750,7 +750,8 @@ body > .site-mobile-chrome:not([data-page-label]):has(+ .site-chrome .site-chrom
 :is(.playbook-shell .playbook,
     .tech-shell .tech-card,
     .shell:has(> .site-chrome.nav) article.card,
-    .shell:has(> .site-chrome.research-site-chrome) .cards > .card):is(:hover,:focus-within){
+    .shell:has(> .site-chrome.research-site-chrome) .cards > .card,
+    :where(#edition-content) .item):is(:hover,:focus-within){
  border-color:var(--atlas-card-interactive-line);
 }
 /* atlas-card-interactions:end */

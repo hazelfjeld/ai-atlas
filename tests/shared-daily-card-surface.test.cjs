@@ -19,3 +19,12 @@ test('Daily edition cards reuse the existing editorial surface and responsive in
   assert.match(read('whats-new.js'), /element\('article',undefined,'item'\)/);
   assert.match(read('whats-new.html'), /href="site-chrome.css"/);
 });
+
+test('Daily edition cards reuse the shared pointer and descendant-focus border', () => {
+  const css = read('site-chrome.css');
+  const interaction = css.split('/* atlas-card-interactions:begin */')[1]
+    ?.split('/* atlas-card-interactions:end */')[0];
+  assert.ok(interaction);
+  assert.match(interaction, /\.cards > \.card,\s*:where\(#edition-content\) \.item\):is\(:hover,:focus-within\)\{\s*border-color:var\(--atlas-card-interactive-line\);\s*\}/);
+  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css));
+});
