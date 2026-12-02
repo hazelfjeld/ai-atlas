@@ -35,11 +35,12 @@ test('native appearance controls, BFCache and cross-tab synchronization share th
   assert.match(script,/themePersistenceAllowed && event\.key === 'atlas\.theme'/);
   assert.match(script,/if \(themePersistenceAllowed\) \{\s*try \{ localStorage\.setItem\('atlas\.theme', chosen\)/);
   const games = read('games.html');
-  assert.match(games,/\['raw\.githack\.com','rawcdn\.githack\.com'\]/);
+  assert.match(games,/<script src="site-theme\.js"><\/script>/);
+  assert.doesNotMatch(games,/localStorage\.(getItem|setItem)\('atlas\.theme'/,'Games delegates storage to the guarded script');
   const app = read('app.js');
   assert.match(app,/SHARED_HOST=/);
   assert.doesNotMatch(app,/localStorage\.(getItem|setItem)\('atlas\.theme'/,'Discover delegates appearance storage to the guarded shared action');
-  assert.match(script,/function bindSharedDiscoverAppearance\(\)[\s\S]*?button\.addEventListener\('click', toggleSharedTheme\)/);
+  assert.match(script,/function bindSharedPrimaryAppearance\(\)[\s\S]*?button\.addEventListener\('click', toggleSharedTheme\)/);
 });
 
 test('offline demo embeds exactly the same site-wide appearance script', () => {

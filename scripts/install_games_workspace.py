@@ -103,8 +103,8 @@ def build_tab():
     ui = ui.replace('document.body.classList', 'root.classList')
     ui = ui.replace("document.querySelectorAll('[data-answer]')", "root.querySelectorAll('[data-answer]')")
     ui = replace_once(ui, "    if (mode !== 'quiz' || event.altKey", "    if (mode !== 'quiz' || document.querySelector('dialog[open]') || event.altKey")
-    ui = replace_once(ui, "  });\n  $('theme-toggle').onclick", "  }, {signal: lifecycle.signal});\n  $('theme-toggle').onclick")
-    start = ui.index("  $('theme-toggle').onclick")
+    ui = replace_once(ui, "  });\n  // Standalone lifecycle (the shared shell owns appearance).", "  }, {signal: lifecycle.signal});\n  // Standalone lifecycle (the shared shell owns appearance).")
+    start = ui.index("  // Standalone lifecycle (the shared shell owns appearance).")
     end = ui.index('  try {\n    const data = await window.ATLAS_READY;', start)
     ui = ui[:start] + '''  window.addEventListener('pagehide', clearTimers, {signal: lifecycle.signal});
   window.addEventListener('pageshow', event => {

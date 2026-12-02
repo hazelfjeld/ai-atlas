@@ -83,7 +83,9 @@ test('Standalone game links still work with shared game engine', () => {
   assert.match(html, /<main id="main" tabindex="-1">/, 'Skip-link destination must be keyboard-focusable');
   assert.match(html, /id="theme-toggle"[^>]*aria-label="Dark theme" aria-pressed="false"/, 'Theme toggle must expose a stable name and an initial state');
   assert.match(html, /id="theme-toggle"[^>]*min-width:44px;min-height:44px/, 'Standalone theme button must meet the 44px mobile touch-target baseline');
-  assert.match(read('games.js'), /setAttribute\('aria-pressed', String\(document.documentElement.dataset.theme === 'dark'\)\)/);
+  assert.doesNotMatch(read('games.js'), /theme-toggle|atlas\.theme/, 'Game engine must not own appearance');
+  assert.match(read('site-theme.js'), /button\.setAttribute\('aria-pressed', String\(theme === 'dark'\)\)/);
+  assert.ok(html.indexOf('<script src="site-theme.js"></script>') < html.indexOf('<link rel="stylesheet" href="games.css">'), 'Restore preference before CSS paint');
 });
 test('Offline fallback embeds Games without redirecting learners to another site', () => {
   const html = read('downloads/Atlas_Demo_Offline.html');
@@ -210,8 +212,8 @@ test('Discover and standalone Games share the mobile drawer appearance action wh
   const script = read('site-theme.js');
   new vm.Script(script);
 
-  // Each document has its own chrome, listeners and storage. Discover now
-  // owns the shared action; only Games still has a legacy desktop handler.
+  // Each document has its own chrome, listeners and storage. Both original
+  // desktop controls must work without their workspace engine.
   function exercise(workspace) {
     const discover = workspace === 'Discover';
     const handlers = {};
@@ -237,8 +239,6 @@ test('Discover and standalone Games share the mobile drawer appearance action wh
       addEventListener(name, handler) { if (name === 'click') this.listeners.add(handler); },
       click() {
         for (const listener of this.listeners) listener();
-        // Games' existing action registers after the shared chrome listener.
-        if (!discover) root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
       }
     };
     const document = {
@@ -247,6 +247,7 @@ test('Discover and standalone Games share the mobile drawer appearance action wh
       querySelector(selector) {
         if (selector === '.site-mobile-chrome') return chrome;
         if (selector === '#sidebar #theme-toggle') return discover ? existing : null;
+        if (selector === '.games-header__inner > #theme-toggle') return discover ? null : existing;
         if (selector === '.site-chrome') return discover ? null : {};
         return null;
       },
@@ -283,12 +284,9 @@ test('Discover and standalone Games share the mobile drawer appearance action wh
     assert.equal(existing.attrs['aria-pressed'],'false','Mobile theme change updates desktop state');
     existing.click();
     assert.equal(root.dataset.theme,'dark','Desktop action toggles exactly once');
-    assert.equal(existing.attrs['aria-pressed'],discover ? 'true' : 'false',
-      'Discover updates immediately; Games waits for its legacy action to finish');
-    if (discover) {
-      assert.deepEqual(saved,[['atlas.theme','light'],['atlas.theme','dark']]);
-      assert.equal(microtasks.length,0,'Discover must not register a legacy synchronization listener');
-    }
+    assert.equal(existing.attrs['aria-pressed'],'true','Both controls update immediately');
+    assert.deepEqual(saved,[['atlas.theme','light'],['atlas.theme','dark']]);
+    assert.equal(microtasks.length,0,'Neither workspace registers a legacy synchronization listener');
     for (const task of microtasks.splice(0)) task();
     assert.equal(buttons[0].attrs['aria-pressed'],'true','Desktop action keeps mobile label synchronized');
     assert.equal(existing.attrs['aria-pressed'],'true','Desktop action updates its accessible state');
@@ -1196,8 +1194,9 @@ test('existing shared standalone chrome exposes the Discover appearance action w
     'Games and Discover both expose the shared mobile drawer action and retain one desktop button');
   assert.match(css, /\.games-header__inner > #theme-toggle\{display:none\}/,
     'The Games desktop theme action must not become a third mobile header button');
-  assert.match(js, /if \(existing && existing !== discoverThemeButton\)\s+existing\.addEventListener\('click', \(\) => queueMicrotask\(syncThemeButtons\)\)/,
-    'The original Games desktop action must synchronize the mobile drawer appearance');
+  assert.match(js, /function bindSharedPrimaryAppearance\(\)[\s\S]*?querySelector\('\.games-header__inner > #theme-toggle'\)[\s\S]*?button\.addEventListener\('click', toggleSharedTheme\)/,
+    'The original Games desktop action must use the same shared appearance controller');
+  assert.doesNotMatch(js, /queueMicrotask\(syncThemeButtons\)/, 'No legacy synchronization listener');
   assert.match(js, /for \(const container of containers\)/,
     'Standalone desktop and mobile actions share one implementation');
   assert.match(js, /localStorage\.setItem\('atlas\.theme', chosen\)/,

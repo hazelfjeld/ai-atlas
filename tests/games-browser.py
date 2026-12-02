@@ -12,16 +12,22 @@ def open_page(page, failure=False):
             page.route('**/catalog-loader.js',lambda route:route.fulfill(status=200,content_type='text/javascript',body="window.ATLAS_READY=Promise.reject(new Error('Integrity mismatch: fixture'));window.ATLAS_READY.catch(()=>{});"))
         page.goto(base+'games.html')
         return
-    html=(root/'games.html').read_text()
-    html=re.sub(r'<script[^>]*>.*?</script>', '', html)
-    html=html.replace('<link rel="stylesheet" href="games.css">', '<style>'+(root/'games.css').read_text()+'</style>')
-    page.set_content(html)
+    # Inline the real shell in parser order; only the catalog transport is mocked.
+    # In particular, do not bypass DOMContentLoaded or the shared theme action.
+    html=(root/'games.html').read_text(encoding='utf-8')
+    def inline_script(code):
+        return '<script>'+code.replace('</script','<\\/script')+'</script>'
+    html=html.replace('<script src="site-theme.js"></script>',inline_script((root/'site-theme.js').read_text(encoding='utf-8')))
+    for name in ('games.css','brand.css','site-chrome.css'):
+        html=html.replace(f'<link rel="stylesheet" href="{name}">','<style>'+(root/name).read_text(encoding='utf-8')+'</style>')
+    for name in ('catalog-loader.js','core.js','games-core.js','games.js'):
+        html=html.replace(f'<script defer src="{name}"></script>','')
     if failure:
         setup="window.ATLAS_READY=Promise.reject(new Error('Integrity mismatch: fixture'));window.ATLAS_READY.catch(()=>{});"
     else:
         setup='window.ATLAS_READY=Promise.resolve({terms:'+ (root/'data/terms.fixture.json').read_text()+',publication:{snapshot_date:"2026-11-01"}});'
-    page.add_script_tag(content=setup)
-    for name in ['core.js','games-core.js','games.js']:page.add_script_tag(content=(root/name).read_text())
+    html=html.replace('</body>',inline_script(setup)+''.join(inline_script((root/name).read_text(encoding='utf-8')) for name in ('core.js','games-core.js','games.js'))+'</body>')
+    page.set_content(html,wait_until='domcontentloaded')
 def check(name, value):
     if not value: raise AssertionError(name)
     checks.append(name)
@@ -32,12 +38,9 @@ with sync_playwright() as p:
     check('Games primary appearance control reports the actual palette',
           page.locator('#theme-toggle').get_attribute('aria-pressed') ==
           str(page.locator('html').get_attribute('data-theme') == 'dark').lower())
-    if not args.fixture:
-        # The isolated fixture strips site-theme.js. Verify the *real* hosted
-        # shared chrome instead of its legacy pre-enhancement label.
-        check('Games primary and drawer theme actions share Discover accessible name',
-              page.locator('#theme-toggle').get_attribute('aria-label') == 'Toggle color theme' and
-              page.locator('#games-mobile-nav .site-chrome__theme-toggle').get_attribute('aria-label') == 'Toggle color theme')
+    check('Games primary and drawer theme actions share Discover accessible name',
+          page.locator('#theme-toggle').get_attribute('aria-label') == 'Toggle color theme' and
+          page.locator('#games-mobile-nav .site-chrome__theme-toggle').get_attribute('aria-label') == 'Toggle color theme')
     # A fragment skip target needs programmatic focus so Tab stays in game content.
     # Without tabindex=-1 on main, the fragment can scroll while focus stays in the header.
     if not args.fixture:
@@ -101,14 +104,10 @@ with sync_playwright() as p:
     check('390px Games heading and dictionary count use the full mobile reading width',games_hero_is_stacked())
     page.locator('#start-match').click();page.screenshot(path=str(out/'match-mobile.png'),full_page=True);check('mobile match has no horizontal overflow',page.evaluate('document.documentElement.scrollWidth <= innerWidth'));check('mobile full definitions untruncated',page.locator('.tile').evaluate_all('(els)=>els.every(el=>el.scrollHeight<=el.clientHeight+1)'))
     page.locator('[data-action=menu]').click()
-    if args.fixture:
-        page.locator('#theme-toggle').click()
-    else:
-        # Use the same mobile drawer appearance control as Discover, rather
-        # than the desktop button that no longer occupies a third header slot.
-        page.locator('#games-mobile-nav > summary').click()
-        page.locator('#games-mobile-nav .site-chrome__theme-toggle').click()
-        page.locator('#games-mobile-nav > summary').click()
+    # Both hosted and fixture runs exercise the actual shared mobile action.
+    page.locator('#games-mobile-nav > summary').click()
+    page.locator('#games-mobile-nav .site-chrome__theme-toggle').click()
+    page.locator('#games-mobile-nav > summary').click()
     page.screenshot(path=str(out/'games-dark.png'),full_page=True)
     # At 320px the old header compressed four links into tiny targets. Shared
     # navigation now reveals all seven canonical sections via a native details
@@ -117,24 +116,16 @@ with sync_playwright() as p:
     check('320px Games introduction stays full-width instead of two squeezed columns',games_hero_is_stacked())
     for palette in ('dark','light'):
         if page.locator('html').get_attribute('data-theme') != palette:
-            if args.fixture:
-                page.locator('#theme-toggle').click()
-            else:
-                page.locator('#games-mobile-nav > summary').click()
-                page.locator('#games-mobile-nav .site-chrome__theme-toggle').click()
-                page.locator('#games-mobile-nav > summary').click()
+            page.locator('#games-mobile-nav > summary').click()
+            page.locator('#games-mobile-nav .site-chrome__theme-toggle').click()
+            page.locator('#games-mobile-nav > summary').click()
         check(f'320px {palette} Games theme toggle state is accurate',
               page.locator('#theme-toggle').get_attribute('aria-pressed') == str(palette == 'dark').lower())
-        if not args.fixture:
-            check(f'320px {palette} Games primary appearance name stays shared after toggling',
-                  page.locator('#theme-toggle').get_attribute('aria-label') == 'Toggle color theme')
-        if args.fixture:
-            check(f'320px {palette} fixture theme button retains a touch-sized control',
-                  page.locator('#theme-toggle').evaluate("el => el.getBoundingClientRect().height >= 44"))
-        else:
-            check(f'320px {palette} Games now has the same two-control mobile header as Discover',
-                  not page.locator('#theme-toggle').is_visible()
-                  and page.locator('#games-mobile-nav .site-chrome__theme-toggle').count() == 1)
+        check(f'320px {palette} Games primary appearance name stays shared after toggling',
+              page.locator('#theme-toggle').get_attribute('aria-label') == 'Toggle color theme')
+        check(f'320px {palette} Games now has the same two-control mobile header as Discover',
+              not page.locator('#theme-toggle').is_visible()
+              and page.locator('#games-mobile-nav .site-chrome__theme-toggle').count() == 1)
         check(f'320px {palette} standalone header has 44px menu and real search targets',
               page.locator('.site-mobile-chrome').evaluate("""el => {
                 const toggle=el.querySelector('summary'), search=el.querySelector('.site-mobile-chrome__search');
@@ -144,13 +135,12 @@ with sync_playwright() as p:
                 });
               }"""))
         page.locator('#games-mobile-nav > summary').click()
-        if not args.fixture:
-            shared_theme=page.locator('#games-mobile-nav .site-chrome__theme-toggle')
-            check(f'320px {palette} Games mobile drawer retains real keyboard-friendly theme control',
-                  shared_theme.is_visible()
-                  and shared_theme.get_attribute('aria-label') == 'Toggle color theme'
-                  and shared_theme.get_attribute('aria-pressed') == str(palette == 'dark').lower()
-                  and shared_theme.evaluate("el => el.getBoundingClientRect().height >= 44"))
+        shared_theme=page.locator('#games-mobile-nav .site-chrome__theme-toggle')
+        check(f'320px {palette} Games mobile drawer retains real keyboard-friendly theme control',
+              shared_theme.is_visible()
+              and shared_theme.get_attribute('aria-label') == 'Toggle color theme'
+              and shared_theme.get_attribute('aria-pressed') == str(palette == 'dark').lower()
+              and shared_theme.evaluate("el => el.getBoundingClientRect().height >= 44"))
         check(f'320px {palette} drawer uses the canonical desktop wordmark',
               page.locator('#games-mobile-nav .site-mobile-chrome__brand').count() == 1
               and page.locator('#games-mobile-nav .site-mobile-chrome__brand').is_visible()
@@ -175,6 +165,10 @@ with sync_playwright() as p:
     check('no runtime errors',not errors)
     # An actual rejected catalog promise must give a recoverable UI, not a partial deck.
     fail=browser.new_page();open_page(fail,True);fail.get_by_role('button',name='Retry',exact=True).wait_for();check('load failure shows retry and hides deck',not fail.locator('#games').is_visible())
+    # Even a rejected catalog must not disable appearance in the shared shell.
+    before=fail.locator('#theme-toggle').get_attribute('aria-pressed')
+    fail.locator('#theme-toggle').click()
+    check('failed catalog leaves desktop appearance independently functional',fail.locator('#theme-toggle').get_attribute('aria-pressed') != before)
     browser.close()
 report={'checks_passed':len(checks),'checks':checks,'base':'in-memory original-catalog fixture' if args.fixture else base,'errors':errors,'note':'Uses actual page UI. Local run uses original dictionary fixture; hosted run uses the production loader.'}
 (out/'browser-report.json').write_text(json.dumps(report,indent=2));print(json.dumps(report,indent=2))

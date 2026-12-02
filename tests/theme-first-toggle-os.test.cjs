@@ -21,14 +21,18 @@ function setup({osDark, saved, allowStorage = true, blockedStorage = false, disc
   const mobile = {attributes:{}, setAttribute(key,value) {this.attributes[key]=value;}};
   const sandbox = {
     document:{documentElement:{dataset},
-      querySelector(selector) {assert.equal(selector,'#sidebar #theme-toggle'); return discover ? primary : null;},
-      getElementById(id) {assert.equal(id,'theme-toggle'); return discover ? primary : null;},
+      querySelector(selector) {
+        if(selector==='#sidebar #theme-toggle') return discover ? primary : null;
+        assert.equal(selector,'.games-header__inner > #theme-toggle');
+        return discover ? null : primary;
+      },
+      getElementById(id) {assert.equal(id,'theme-toggle'); return primary;},
       querySelectorAll(selector) {assert.equal(selector,'.site-chrome__theme-toggle'); return [mobile];}},
     window:{matchMedia(query) {assert.equal(query,'(prefers-color-scheme: dark)'); return {matches:osDark};}},
     themePersistenceAllowed:allowStorage,
     localStorage:{setItem(key,value) {assert.equal(key,'atlas.theme'); writes++; if(blockedStorage) throw Error('blocked'); stored=value;}}
   };
-  vm.runInNewContext(implementation+'\nbindSharedDiscoverAppearance();',sandbox);
+  vm.runInNewContext(implementation+'\nbindSharedPrimaryAppearance();',sandbox);
   return {dataset,primary,mobile,click:listener,nativeClick:sandbox.toggleSharedTheme,get stored(){return stored;},get writes(){return writes;}};
 }
 
@@ -40,14 +44,14 @@ test('Discover and native controls toggle actual OS-default or saved appearance 
     {osDark:false, saved:'dark', expected:'light'},
   ]) for (const discover of [true,false]) {
     const s=setup({osDark,saved,discover});
-    const click=discover?s.click:s.nativeClick;
+    const click=s.click;
     assert.equal(typeof click,'function');
-    if(discover) assert.equal(s.primary.attributes['aria-pressed'],String(expected!=='dark'));
+    assert.equal(s.primary.attributes['aria-pressed'],String(expected!=='dark'));
     click();
     assert.equal(s.dataset.theme,expected,'first click changes the effective appearance');
     assert.equal(s.stored,expected,'stored choice matches visible choice');
     assert.equal(s.mobile.attributes['aria-pressed'],String(expected==='dark'));
-    if(discover) assert.equal(s.primary.attributes['aria-pressed'],String(expected==='dark'));
+    assert.equal(s.primary.attributes['aria-pressed'],String(expected==='dark'));
     assert.equal(s.writes,1,'one click writes once');
     click();
     assert.equal(s.dataset.theme,expected==='dark'?'light':'dark','second click reverses the choice');
@@ -55,11 +59,12 @@ test('Discover and native controls toggle actual OS-default or saved appearance 
 });
 
 test('Discover shell owns the action independently of catalog hydration, without duplicate handlers',()=>{
-  assert.match(shared,/document\.addEventListener\('DOMContentLoaded', \(\) => \{[\s\S]*?const discoverThemeButton = bindSharedDiscoverAppearance\(\)/);
+  assert.match(shared,/document\.addEventListener\('DOMContentLoaded', \(\) => \{[\s\S]*?bindSharedPrimaryAppearance\(\)/);
   assert.match(shared,/button\.addEventListener\('click', toggleSharedTheme\)/);
   assert.doesNotMatch(app,/\$\('theme-toggle'\)\.addEventListener/);
   assert.doesNotMatch(app,/localStorage\.getItem\('atlas\.theme'\)/,'late catalog hydration must not replace the explicit shell choice');
-  assert.match(shared,/if \(existing && existing !== discoverThemeButton\)/,'legacy Games synchronization is retained without rebinding Discover');
+  assert.doesNotMatch(read('games.js'), /theme-toggle|atlas\.theme/,'Games delegates appearance to the shared shell');
+  assert.doesNotMatch(shared,/queueMicrotask\(syncThemeButtons\)/,'No duplicate legacy synchronization handler');
   assert.ok(offline.includes(implementation),'offline embeds the same shared appearance behavior');
 });
 

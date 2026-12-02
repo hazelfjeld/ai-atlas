@@ -40,13 +40,15 @@ test('shared mobile chrome has native keyboard controls and touch-sized navigati
   assert.match(css, /@media print\{\.site-mobile-chrome\{display:none!important\}\}/);
 });
 test('standalone Games participates in the workspace theme choice without depending on localStorage', () => {
-  const games=read('games.js'),html=read('games.html');
-  assert.match(games,/setAttribute\('aria-pressed', String\(document.documentElement.dataset.theme === 'dark'\)\)/);
-  assert.match(html,/localStorage\.setItem\('atlas\.theme', document\.documentElement\.dataset\.theme\)/);
-  assert.match(html,/document.addEventListener\('DOMContentLoaded'/);
-  assert.match(html,/localStorage\.getItem\('atlas\.theme'\)/);
-  assert.match(html,/if \(saved === 'dark' \|\| saved === 'light'\)/);
-  assert.ok(html.indexOf('localStorage.getItem')<html.indexOf('href="games.css"'), 'saved theme is applied before CSS paint');
+  const games=read('games.js'),html=read('games.html'),shared=read('site-theme.js');
+  assert.doesNotMatch(games,/theme-toggle|atlas\.theme/, 'Game engine does not own appearance');
+  assert.match(shared,/button\.setAttribute\('aria-pressed', String\(theme === 'dark'\)\)/);
+  assert.match(shared,/if \(themePersistenceAllowed\) \{\s*try \{ localStorage\.setItem\('atlas\.theme', chosen\)/);
+  assert.match(shared,/document\.addEventListener\('DOMContentLoaded', \(\) => \{[\s\S]*?bindSharedPrimaryAppearance\(\)/);
+  assert.match(shared,/localStorage\.getItem\('atlas\.theme'\)/);
+  assert.match(shared,/if \(savedTheme === 'dark' \|\| savedTheme === 'light'\)/);
+  assert.equal((html.match(/<script src="site-theme\.js"><\/script>/g)||[]).length,1);
+  assert.ok(html.indexOf('<script src="site-theme.js"></script>')<html.indexOf('href="games.css"'), 'saved theme is applied before CSS paint');
 });
 
 test('secondary static destinations are identified in the shared rail before hydration', () => {
