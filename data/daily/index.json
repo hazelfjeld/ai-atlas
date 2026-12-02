@@ -459,7 +459,7 @@
       "published_at": "2026-12-02T15:23:06Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-01T15:53:06Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-02 v1 pending production verification; partial coverage, fifteen reviewed news records and five deferred catalog proposals. Prior certified clock preserved."
+  "last_successful_publish_at": "2026-12-02T15:52:21Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-02 v1 production verified; partial coverage, fifteen reviewed news records and five deferred catalog proposals. No exhaustive coverage claimed."
 }

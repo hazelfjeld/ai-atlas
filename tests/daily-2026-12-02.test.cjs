@@ -25,4 +25,5 @@ test('December 2 reviewed edition retains immutable provenance and certification
  }
  assert.equal(index.last_successful_publish_at,[...ledger.receipts].reverse().find(x=>x.production_verified_at).production_verified_at);
  const preview=fs.readFileSync('whats-new.html','utf8').split('id="scriptfree-daily-archive"')[1].split('</section>')[0];if(!r.production_verified_at)assert.ok(!preview.includes('href="'+ref.path+'"'));
+ if(r.production_verified_at&&index.editions.at(-1).path===ref.path){assert.equal(r.production_verified_revision,ref.revision);assert.ok(preview.includes('href="'+ref.path+'"'));assert.ok(preview.includes('data-edition-date="'+ref.date+'"'));assert.ok(preview.includes('15 reports total'));for(const item of e.news.slice(0,3))assert.ok(preview.includes('href="'+item.source_url+'"'));}
 });
