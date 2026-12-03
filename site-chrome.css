@@ -1892,20 +1892,30 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
 
 /* atlas-shared-card-heading-rhythm:begin */
 /* Discover's metadata-to-title and title-to-summary gaps are the common
-   editorial card rhythm. Keep illustrated cards, news flex gaps, evidence
-   callouts, details and controls otherwise unchanged. */
+   editorial card rhythm. Archive flex gaps count toward that same rhythm;
+   evidence callouts, details and controls retain their existing spacing. */
+:root{
+  --atlas-card-heading-before:12px;
+  --atlas-card-heading-after:11px;
+  --atlas-daily-card-gap:9px;
+}
 .story-body > h3,
 .playbook-shell .playbook > h2,
 .tech-shell .tech-card > h2,
 .shell:has(> .site-chrome.nav) article.card > h3,
 .shell:has(> .site-chrome.research-site-chrome) .cards > .card > h2{
-  margin-block:12px 11px;
+  margin-block:var(--atlas-card-heading-before) var(--atlas-card-heading-after);
+}
+#edition-content .item{row-gap:var(--atlas-daily-card-gap)}
+#edition-content .item > h3{
+  margin-block:calc(var(--atlas-card-heading-before) - var(--atlas-daily-card-gap)) calc(var(--atlas-card-heading-after) - var(--atlas-daily-card-gap));
 }
 .story-body > h3 + p,
 .playbook-shell .playbook > h2 + p,
 .tech-shell .tech-card > .lede,
 .shell:has(> .site-chrome.nav) article.card > h3 + p,
-.shell:has(> .site-chrome.research-site-chrome) .cards > .card > h2 + p{
+.shell:has(> .site-chrome.research-site-chrome) .cards > .card > h2 + p,
+#edition-content .item > h3 + p{
   margin-block-start:0;
 }
 /* atlas-shared-card-heading-rhythm:end */
