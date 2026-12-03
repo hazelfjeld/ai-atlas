@@ -2948,18 +2948,35 @@ with sync_playwright() as p:
         review_options = page.locator('#evidence-filter option').all_text_contents()
         check('evidence label control populated only from verified edition records',
               len(review_options) > 1 and review_options[0] == 'All review labels')
-        first_review = page.locator('#edition-content article.item .tags .tag').first.inner_text()
-        page.locator('#evidence-filter').select_option(first_review)
+        # The pinned Reuters records have a machine-oriented canonical status.
+        # The readable presentation is deliberately not the filter/URL/CSV value.
+        review_value = 'original_reuters_reporting_source_checked_not_independently_corroborated'
+        review_label = 'Original reuters reporting source checked not independently corroborated'
+        review_tags = page.locator('#edition-content article.item > .tags:first-child > .tag:first-child')
+        check('review cards and select expose readable text and preserve exact evidence values',
+              review_tags.all_inner_texts() == [review_label] * 4
+              and review_tags.evaluate_all('els => els.map(el => el.title)') == [review_value] * 4
+              and page.locator('#evidence-filter option[value="' + review_value + '"]').inner_text() == review_label)
+        page.locator('#evidence-filter').select_option(value=review_value)
         check('review label narrows news and updates shareable research URL',
-              0 < page.locator('#edition-content article.item').count() <= 4
-              and all(x == first_review for x in
-                      page.locator('#edition-content article.item > .tags:first-child > .tag:first-child').all_inner_texts())
-              and 'review=' in page.url)
+              page.locator('#edition-content article.item h3').all_inner_texts() == visible_titles
+              and review_tags.all_inner_texts() == [review_label] * 4
+              and page.evaluate("new URL(location.href).searchParams.get('review')") == review_value)
+        # Without keyword search, the same exact evidence filter must still exclude
+        # the five differently reviewed news records in this immutable edition.
+        page.locator('#edition-search').fill('')
+        check('exact review value independently filters the nine archived reports',
+              page.locator('#edition-content article.item h3').all_inner_texts() == visible_titles)
+        page.locator('#edition-search').fill('Reuters')
         share_url = page.url
         page.goto(share_url)
         page.wait_for_function("!document.getElementById('export-verified').disabled", timeout=45000)
         check('review label restores from URL only after verified archive read',
-              page.locator('#evidence-filter').input_value() == first_review)
+              page.locator('#evidence-filter').input_value() == review_value
+              and page.locator('#evidence-filter option:checked').inner_text() == review_label
+              and page.locator('#edition-content article.item h3').all_inner_texts() == visible_titles
+              and review_tags.all_inner_texts() == [review_label] * 4
+              and page.locator('#edition-search').input_value() == 'Reuters')
         with page.expect_download() as review_download:
             page.locator('#export-verified').click()
         review_path = out / 'review-label-evidence.csv'
@@ -2967,7 +2984,8 @@ with sync_playwright() as p:
         filtered_rows = list(csv.DictReader(io.StringIO(review_path.read_text(encoding='utf-8-sig'))))
         check('download preserves exactly the visible review-label subset',
               len(filtered_rows) == page.locator('#edition-content article.item').count()
-              and all(row['review_status'] == first_review for row in filtered_rows))
+              and sorted(row['title'] for row in filtered_rows) == sorted(visible_titles)
+              and all(row['review_status'] == review_value for row in filtered_rows))
         review_path.unlink()
         page.locator('#evidence-filter').select_option('all')
         source_options = page.locator('#source-filter option').all_text_contents()
