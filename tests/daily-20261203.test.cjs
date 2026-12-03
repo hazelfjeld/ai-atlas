@@ -24,6 +24,20 @@ test('December 3 immutable edition preserves source dates and pending catalog re
  assert.equal(e.coverage.status,'partial');
  const latestVerified=[...ledger.receipts].reverse().find(r=>r.production_verified_at);
  assert.equal(index.last_successful_publish_at,latestVerified.production_verified_at);
- const newest=[...index.editions].sort((a,b)=>b.date.localeCompare(a.date)||b.revision-a.revision).find(x=>x.date==='2026-12-03');
- if(index.editions.at(-1).date==='2026-12-03')assert.ok(fs.readFileSync('whats-new.html','utf8').includes('href="'+newest.path+'"'));
+ // The native preview must advertise only production-certified editions.
+ // Pending immutable editions remain discoverable in the canonical register.
+ const html=fs.readFileSync('whats-new.html','utf8');
+ const block=html.match(/<section class="site-static-fallback" id="scriptfree-daily-archive"[\s\S]*?<\/section>/);
+ assert.ok(block,'Native archive fallback exists');
+ assert.ok(block[0].includes('href="data/daily/index.json"'));
+ const paths=[...block[0].matchAll(/<a href="(data\/daily\/editions\/[^"]+)"/g)].map(m=>m[1]);
+ const verified=new Set(ledger.receipts.filter(row=>row.production_verified_at&&row.publication_outcome.endsWith('_verified')).map(row=>'data/daily/editions/'+row.publication_edition+'.json'));
+ const newestByDate=new Map();
+ for(const item of index.editions.filter(item=>verified.has(item.path))){
+  const old=newestByDate.get(item.date);
+  if(!old||item.revision>old.revision)newestByDate.set(item.date,item);
+ }
+ const expected=[...newestByDate.values()].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3).map(item=>item.path);
+ assert.deepEqual(paths,expected,'Native fallback keeps the three newest certified dates');
+ if(!r.production_verified_at)assert.ok(!paths.includes(entry.path),'Pending edition must not displace certified links');
 });
