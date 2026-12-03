@@ -81,16 +81,17 @@ function card(item,kind){
  const article=element('article',undefined,'item');
  const top=element('div',undefined,'tags');
  const review=element('span',C.displayReviewStatus(item.review_status),'tag');
+ review.classList.add('atlas-status','atlas-status--evidence');
  review.title=item.review_status; // Exact original evidence remains in filters and CSV.
  top.append(review);
- if(item.release_status)top.append(element('span',item.release_status,'tag'));
- if(item.category)top.append(element('span',item.category,'tag'));
+ if(item.release_status)top.append(element('span',item.release_status,'tag atlas-status'));
+ if(item.category)top.append(element('span',item.category,'tag atlas-topic'));
  if(kind==='news'){
   // Publisher date is not an event, discovery, or newly-added-to-Atlas date.
   const timing=item.publication_date===edition.edition_date?'Published on edition date':
    !item.publication_date?'Publisher date unreported':
    item.publication_date<edition.edition_date?'Earlier report · catch-up':'Published after edition date';
-  top.append(element('span',timing,'tag'));
+  top.append(element('span',timing,'tag atlas-status'));
  }
  article.append(top,element('h3',item.title),element('p',item.summary));
  if(item.why_it_matters){const p=element('p',undefined,'why');p.append(element('strong','Why it matters: '),document.createTextNode(item.why_it_matters));article.append(p);}

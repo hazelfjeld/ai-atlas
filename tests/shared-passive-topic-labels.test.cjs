@@ -14,7 +14,8 @@ test('Passive topics share a wrap-safe workspace style without styling filter bu
     '.shell:has(> .site-chrome.research-site-chrome) .cards .card .tags > span.tag',
     '.tech-shell .tech-card .tags > span.tag',
     '.playbook-shell .playbook .tags > span.tag',
-    '#edition-content .item > .tags:not(:first-child) > span.tag'
+    '#edition-content .item > .tags:not(:first-child) > span.tag',
+    '#edition-content .item > .tags:first-child > span.atlas-topic'
   ];
   const rule = block.slice(block.indexOf(selectors[0]));
   assert.deepEqual(rule.split('{')[0].split(',').map(s => s.trim()), selectors);
