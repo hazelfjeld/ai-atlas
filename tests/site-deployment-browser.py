@@ -723,10 +723,36 @@ with sync_playwright() as p:
                   and heading_geometry['actionRight'] <= width
                   and (heading_geometry['actionTop'] >= heading_geometry['titleBottom']
                        if width == 320 else heading_geometry['actionTop'] < heading_geometry['titleBottom']))
-            intro_page.locator('.discover-heading > .edition-link').click()
-            check('Shared compact heading archive link works without scripts ' + scheme + ' ' + str(width),
-                  intro_page.url.endswith('whats-new.html')
-                  and intro_page.locator('main h1').is_visible())
+            # Match the explicit native-navigation wait used by the other
+            # script-free checks. Do not retry a failed click or navigate directly.
+            navigation_events = []
+            def record_failure(request):
+                navigation_events.append({'url': request.url, 'failure': request.failure})
+            def record_response(response):
+                if response.request.is_navigation_request():
+                    navigation_events.append({'url': response.url, 'status': response.status})
+            intro_page.on('requestfailed', record_failure)
+            intro_page.on('response', record_response)
+            try:
+                intro_page.locator('.discover-heading > .edition-link').click()
+                intro_page.wait_for_url(base + 'whats-new.html', wait_until='load', timeout=15000)
+                expect(intro_page.locator('main h1')).to_be_visible(timeout=15000)
+                check('Shared compact heading archive link works without scripts ' + scheme + ' ' + str(width),
+                      intro_page.url.endswith('whats-new.html')
+                      and intro_page.locator('main h1').is_visible())
+            except Exception:
+                print('Native archive navigation diagnostics: ' + json.dumps({
+                    'scheme': scheme, 'width': width, 'url': intro_page.url,
+                    'events': navigation_events}), flush=True)
+                try:
+                    intro_page.screenshot(path=str(out / (
+                        'native-archive-failure-' + scheme + '-' + str(width) + '.png')), timeout=5000)
+                except Exception as screenshot_error:
+                    print('Unable to capture archive navigation failure: ' + str(screenshot_error), flush=True)
+                raise
+            finally:
+                intro_page.remove_listener('requestfailed', record_failure)
+                intro_page.remove_listener('response', record_response)
             intro_page.go_back(wait_until='load')
             for route in (
                 'about.html',
