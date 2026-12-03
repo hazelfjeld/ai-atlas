@@ -1,5 +1,23 @@
 (async () => {
 'use strict';
+/* atlas-search-recovery:begin */
+// Native pages retain their browse link if shared chrome cannot load. Discover
+// must still submit its real catalog search when app.js itself is available.
+// The parser-loaded shared handler remains the only handler on normal loads.
+if (!document.documentElement.classList.contains('atlas-enhanced')) {
+  const form = document.getElementById('global-search');
+  if (form) {
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const query = (form.querySelector('input[type="search"]')?.value || '').trim();
+      const destination = '#/search' + (query ? '?q=' + encodeURIComponent(query) : '');
+      if (window.location.hash === destination) window.dispatchEvent(new Event('hashchange'));
+      else window.location.hash = destination;
+    });
+    form.classList.add('atlas-search-recovery');
+  }
+}
+/* atlas-search-recovery:end */
 let D;
 try { D = await window.ATLAS_READY; } catch(error) { const page = document.getElementById('page'); page.classList.add('catalog-recovery'); page.setAttribute('role','status'); page.textContent = 'Catalog could not load: ' + error.message + ' No incomplete catalog is shown. '; const retry = document.createElement('button'); retry.textContent = 'Retry loading'; retry.onclick = () => location.reload(); page.append(retry); return; }
 const C=window.AtlasCore;

@@ -1661,11 +1661,15 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
    in Discover. Keep desktop's slash shortcut hint; never expose an inert
    submit button on the no-JavaScript fallback. */
 .global-search > .site-mobile-chrome__search-submit{display:none}
+/* A recovered search has no shared keyboard shortcut; do not advertise one. */
+.global-search.atlas-search-recovery > kbd{display:none}
 @media(max-width:650px){
+  .topbar:has(.discover-mobile-chrome) .global-search.atlas-search-recovery,
   html.atlas-enhanced .topbar:has(.discover-mobile-chrome) .global-search{
     /* 36px shared submit + 3px top/bottom + 2px border = 44px. */
     padding-block:3px;
   }
+  .topbar:has(.discover-mobile-chrome) .global-search.atlas-search-recovery > .site-mobile-chrome__search-submit,
   html.atlas-enhanced .topbar:has(.discover-mobile-chrome) .global-search > .site-mobile-chrome__search-submit{
     display:grid;
   }
@@ -2026,10 +2030,12 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
   }
   /* Keep the existing functional submit available in both desktop headers.
      The 36px control fits the same 40px search row on every page family. */
+  .app-shell .topbar .global-search.atlas-search-recovery,
   :is(html.atlas-enhanced .app-shell .topbar .global-search,
       body:has(.site-chrome) .site-mobile-chrome__search-form){
     padding-block:1px;
   }
+  .app-shell .topbar .global-search.atlas-search-recovery > .site-mobile-chrome__search-submit,
   html.atlas-enhanced .app-shell .topbar .global-search > .site-mobile-chrome__search-submit{
     display:grid;
   }
@@ -4059,6 +4065,24 @@ function syncCanonicalResearchEntry() {
 
 (async () => {
 'use strict';
+/* atlas-search-recovery:begin */
+// Native pages retain their browse link if shared chrome cannot load. Discover
+// must still submit its real catalog search when app.js itself is available.
+// The parser-loaded shared handler remains the only handler on normal loads.
+if (!document.documentElement.classList.contains('atlas-enhanced')) {
+  const form = document.getElementById('global-search');
+  if (form) {
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const query = (form.querySelector('input[type="search"]')?.value || '').trim();
+      const destination = '#/search' + (query ? '?q=' + encodeURIComponent(query) : '');
+      if (window.location.hash === destination) window.dispatchEvent(new Event('hashchange'));
+      else window.location.hash = destination;
+    });
+    form.classList.add('atlas-search-recovery');
+  }
+}
+/* atlas-search-recovery:end */
 let D;
 try { D = await window.ATLAS_READY; } catch(error) { const page = document.getElementById('page'); page.classList.add('catalog-recovery'); page.setAttribute('role','status'); page.textContent = 'Catalog could not load: ' + error.message + ' No incomplete catalog is shown. '; const retry = document.createElement('button'); retry.textContent = 'Retry loading'; retry.onclick = () => location.reload(); page.append(retry); return; }
 const C=window.AtlasCore;

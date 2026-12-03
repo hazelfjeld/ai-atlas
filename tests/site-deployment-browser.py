@@ -3724,6 +3724,42 @@ with sync_playwright() as p:
                                full_page=False)
     first_paint.close()
 
+    # Unlike a JavaScript-disabled context, a dropped shared script leaves the
+    # independent app/catalog scripts available. Follow real native navigation
+    # into Discover and require its existing search form to remain functional.
+    for recovery_scheme in ('light', 'dark'):
+        recovery = browser.new_page(viewport={'width':320, 'height':844},
+                                    color_scheme=recovery_scheme, reduced_motion='reduce')
+        recovery.on('pageerror', lambda e: errors.append(str(e)))
+        recovery.route('**/site-theme.js', lambda route: route.abort())
+        for recovery_width in (320, 390, 768, 1280):
+            recovery.set_viewport_size({'width':recovery_width, 'height':844})
+            recovery.goto(base + 'playbooks.html', wait_until='load')
+            label = recovery_scheme + ' ' + str(recovery_width)
+            check('missing chrome script preserves native browse link ' + label,
+                  recovery.locator('a.site-mobile-chrome__search').is_visible()
+                  and recovery.locator('a.site-mobile-chrome__search').get_attribute('href') == 'terms/index.html')
+            if recovery_width <= 650:
+                recovery.locator('details.site-mobile-chrome__nav > summary').click()
+                recovery.locator('.site-mobile-chrome__menu a[href="index.html#/overview"]:not(.site-mobile-chrome__brand)').click()
+            else:
+                recovery.locator('.site-chrome__links a[href="index.html#/overview"]').click()
+            recovery.wait_for_url('**/index.html#/overview', timeout=15000)
+            expect(recovery.locator('#global-search.atlas-search-recovery')).to_be_visible(timeout=15000)
+            expect(recovery.locator('#catalog-loading')).to_have_count(0, timeout=45000)
+            recovery_button = recovery.locator('#global-search > button[type="submit"]')
+            check('missing chrome script exposes real Discover submit ' + label,
+                  recovery_button.is_visible() and recovery.locator('#global-search kbd').is_hidden()
+                  and not recovery.evaluate("document.documentElement.classList.contains('atlas-enhanced')"))
+            recovery.locator('#global-query').fill('reward hacking')
+            recovery_button.click()
+            expect(recovery.locator('#all-query')).to_have_value('reward hacking', timeout=15000)
+            check('missing chrome script retains real catalog search and route ' + label,
+                  recovery.evaluate("new URLSearchParams(location.hash.split('?')[1]).get('q')") == 'reward hacking'
+                  and recovery.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"))
+            recovery.screenshot(path=str(out / ('search-recovery-' + recovery_scheme + '-' + str(recovery_width) + '.png')))
+        recovery.close()
+
     script_free = browser.new_page(viewport={'width': 320, 'height': 720},
                                    java_script_enabled=False)
     script_free.goto(base + 'terms/index.html')
