@@ -2544,6 +2544,36 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
   max-width:44rem;
 }
 /* atlas-shared-reference-section-measure:end */
+
+/* atlas-shared-passive-topic-labels:begin */
+/* Match the workspace's non-interactive chips across editorial card families.
+   Evidence, release status, and filter buttons are not topic labels. */
+:root{--atlas-topic-bg:#F6F6F2;--atlas-topic-ink:#5D6861}
+:root[data-theme="dark"]{--atlas-topic-bg:#18211E;--atlas-topic-ink:#AFBEB2}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--atlas-topic-bg:#18211E;--atlas-topic-ink:#AFBEB2}
+}
+.app-shell span.chip,
+.shell:has(> .site-chrome.research-site-chrome) .cards .card .tags > span.tag,
+.tech-shell .tech-card .tags > span.tag,
+.playbook-shell .playbook .tags > span.tag,
+#edition-content .item > .tags:not(:first-child) > span.tag{
+  box-sizing:border-box;
+  display:inline-block;
+  max-width:100%;
+  min-width:0;
+  background:var(--atlas-topic-bg);
+  color:var(--atlas-topic-ink);
+  border:1px solid var(--atlas-card-line);
+  border-radius:4px;
+  padding:3px 6px;
+  font-size:11px;
+  font-weight:400;
+  line-height:1.2;
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+/* atlas-shared-passive-topic-labels:end */
 </style><script>/* Enhance the native dropdown only when scripts can make its drawer modal.
    Without JavaScript, keep the accessible, nonmodal <details> fallback. */
 document.documentElement.classList?.add('atlas-enhanced');
