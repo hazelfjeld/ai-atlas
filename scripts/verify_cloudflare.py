@@ -74,6 +74,14 @@ def open_current_revision(request, path, revision, attempts=5, interval=2, pause
                          + ' checks: ' + (path or '/') + ', observed ' + repr(observed))
 
 
+def check_cache_policy(path, cache):
+    if path == 'site-theme.js':
+        directives = {part.strip().lower() for part in cache.split(',')}
+        assert directives == {'no-store', 'no-transform'}, (path, cache)
+    else:
+        assert 'max-age=0' in cache and 'must-revalidate' in cache and 'no-transform' in cache, (path, cache)
+
+
 def verify(base, directory, revision):
     u = urlsplit(base)
     assert u.scheme == 'https' or (u.scheme == 'http' and u.hostname in ('localhost', '127.0.0.1'))
@@ -97,7 +105,7 @@ def verify(base, directory, revision):
             assert response.status == 200 and response.url == base + path, path
             assert len(body) == expected['bytes'] and hashlib.sha256(body).hexdigest() == expected['sha256'], 'Mixed/incomplete asset: ' + path
             cache = response.headers.get('Cache-Control', '')
-            assert 'max-age=0' in cache and 'must-revalidate' in cache and 'no-transform' in cache, (path, cache)
+            check_cache_policy(path, cache)
             assert response.headers.get('X-Atlas-Revision') == revision, path
             assert response.headers.get('ETag'), 'Missing ETag: ' + path
             mime = response.headers.get_content_type()

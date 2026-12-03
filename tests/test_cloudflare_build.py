@@ -16,6 +16,25 @@ import verify_cloudflare as verifier
 
 
 class Packaging(unittest.TestCase):
+    def test_only_shared_theme_script_bypasses_browser_storage(self):
+        revision = 'a' * 40
+        headers = build.deployment_headers(revision).decode()
+        self.assertEqual(headers.splitlines(), [
+            '/*', '  Cache-Control: public, max-age=0, must-revalidate, no-transform',
+            '  X-Content-Type-Options: nosniff', '  X-Atlas-Revision: ' + revision,
+            '/site-theme.js', '  ! Cache-Control', '  Cache-Control: no-store, no-transform',
+        ])
+
+    def test_cache_verifier_rejects_missing_or_conflicting_theme_policy(self):
+        verifier.check_cache_policy('site-theme.js', 'no-store, no-transform')
+        verifier.check_cache_policy('publication.json', 'public, max-age=0, must-revalidate, no-transform')
+        for cache in ('', 'public, max-age=0, must-revalidate, no-transform',
+                      'no-store', 'public, max-age=0, no-store, no-transform'):
+            with self.assertRaises(AssertionError):
+                verifier.check_cache_policy('site-theme.js', cache)
+        with self.assertRaises(AssertionError):
+            verifier.check_cache_policy('publication.json', 'no-store, no-transform')
+
     def test_allowlist_preserves_all_public_sections_and_excludes_repository_controls(self):
         paths = set(build.public_files())
         for path in ('index.html', 'games-tab.js', 'games-tab.css', 'games-core.js', 'whats-new.html', 'data/daily/index.json', 'terms/MLD-0691-machine-learning.html', 'downloads/atlas_catalog.sqlite', 'content/technology-release-updates.json'):

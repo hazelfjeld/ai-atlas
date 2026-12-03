@@ -15,6 +15,8 @@ import validate_checkpoint as checkpoint
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / 'dist/cloudflare'
 MAX_FILES, MAX_BYTES = 20_000, 25 * 1024 * 1024
+DEFAULT_CACHE_POLICY = 'public, max-age=0, must-revalidate, no-transform'
+THEME_CACHE_POLICY = 'no-store, no-transform'
 
 
 def sha(blob):
@@ -60,6 +62,15 @@ def public_files():
     return sorted(files)
 
 
+def deployment_headers(revision):
+    # Hosted Chromium intermittently loses the shared navigation script during
+    # HTTP/2 304 revalidation. Avoid storing this one critical bootstrap.
+    # Keep ordinary catalog, archive and asset revalidation unchanged.
+    return (f'/*\n  Cache-Control: {DEFAULT_CACHE_POLICY}\n'
+            f'  X-Content-Type-Options: nosniff\n  X-Atlas-Revision: {revision}\n'
+            f'/site-theme.js\n  ! Cache-Control\n  Cache-Control: {THEME_CACHE_POLICY}\n').encode()
+
+
 def build(revision=None):
     validation = checkpoint.validate()
     head = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip()
@@ -90,10 +101,11 @@ def build(revision=None):
             checkpoint.ROOT = source_root
         # Keep literal .html routes and every hash route; only / is internally rewritten.
         (stage / '_redirects').write_bytes(b'/ /index.html 200\n')
-        (stage / '_headers').write_bytes((f'/*\n  Cache-Control: public, max-age=0, must-revalidate, no-transform\n  X-Content-Type-Options: nosniff\n  X-Atlas-Revision: {revision}\n').encode())
+        (stage / '_headers').write_bytes(deployment_headers(revision))
         report = {'schema': 1, 'revision': revision, 'files': metadata,
                   'counts': validation['counts'], 'term_pages': validation['term_pages'],
-                  'daily': validation['daily'], 'cache_policy': 'public, max-age=0, must-revalidate, no-transform'}
+                  'daily': validation['daily'], 'cache_policy': DEFAULT_CACHE_POLICY,
+                  'cache_policy_overrides': {'site-theme.js': THEME_CACHE_POLICY}}
         (stage / 'deployment.json').write_bytes((json.dumps(report, indent=2) + '\n').encode())
         if OUTPUT.exists():
             shutil.rmtree(OUTPUT)
