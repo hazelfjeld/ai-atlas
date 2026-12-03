@@ -467,7 +467,7 @@
       "published_at": "2026-12-03T15:29:10Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-02T15:52:21Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-03 v1 pending production verification; thirteen reviewed news records and five deferred catalog proposals. Partial coverage."
+  "last_successful_publish_at": "2026-12-03T16:52:26Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-03 v1 production verified; thirteen reviewed news records and five deferred catalog proposals. Partial coverage."
 }

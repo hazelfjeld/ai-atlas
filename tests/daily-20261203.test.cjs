@@ -40,4 +40,11 @@ test('December 3 immutable edition preserves source dates and pending catalog re
  const expected=[...newestByDate.values()].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3).map(item=>item.path);
  assert.deepEqual(paths,expected,'Native fallback keeps the three newest certified dates');
  if(!r.production_verified_at)assert.ok(!paths.includes(entry.path),'Pending edition must not displace certified links');
+ if(r.production_verified_at&&index.editions.at(-1).path===entry.path){
+  assert.equal(r.production_verified_revision,entry.revision);
+  assert.ok(paths.includes(entry.path));
+  assert.ok(block[0].includes('data-edition-date="'+entry.date+'"'));
+  assert.ok(block[0].includes('13 reports total'));
+  for(const item of e.news.slice(0,3))assert.ok(block[0].includes('href="'+item.source_url+'"'));
+ }
 });

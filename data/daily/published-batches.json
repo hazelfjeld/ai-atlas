@@ -2737,7 +2737,7 @@
       "edition_date": "2026-12-03",
       "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_recent_archive_dedup_primary_source_review",
       "status": "partially_published_13_news_5_catalog_deferred",
-      "publication_outcome": "pending_production_verification",
+      "publication_outcome": "immutable_revision_1_cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-03-v1",
       "accepted_news_ids": [
         "ai-news-ai2-molmoweb2-2026-12-02",
@@ -2794,9 +2794,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-03T15:29:10Z",
           "note": "Thirteen reviewed stories; five catalog proposals deferred. Edition SHA-256 c51769abda566d242fb2f2e9a7ee2041954769939fb7aaf95f4f158e0a709c80, 32324 UTF-8 bytes. Public verification pending."
+        },
+        {
+          "edition": "2026-12-03-v1",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 35be1745a8bc8d7922a7b1a46462f04f942b5c70 passed Cloudflare workflow 47151450110 on December 3, 2026: 522 exact HTTP assets per hostname across three production hosts; hosted archive reader and permalink, script-free recovery, responsive navigation in both themes and Games checks passed. Catalog/GitHack workflow 47151449827 passed (589 Node tests, exact immutable December 3 edition). Production workflow completed at 2026-12-03T16:52:26Z. Direct retrieval of the dated permalink was unavailable; hosted archive tests and exact edition HTTP verification establish the release, not a separate manual visit. Immutable edition SHA-256 c51769abda566d242fb2f2e9a7ee2041954769939fb7aaf95f4f158e0a709c80, 32324 UTF-8 bytes.",
+          "verified_at": "2026-12-03T16:52:26Z"
         }
       ],
-      "production_verified_at": null
+      "production_verified_at": "2026-12-03T16:52:26Z",
+      "production_verified_revision": 1,
+      "last_verified_at": "2026-12-03T16:52:26Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-03&revision=1",
+      "production_commit": "35be1745a8bc8d7922a7b1a46462f04f942b5c70",
+      "production_workflow_run_id": 47151450110,
+      "githack_workflow_run_id": 47151449827,
+      "verification_scope": "Exact main 35be1745a8bc8d7922a7b1a46462f04f942b5c70 passed Cloudflare workflow 47151450110 on December 3, 2026: 522 exact HTTP assets per hostname across three production hosts; hosted archive reader and permalink, script-free recovery, responsive navigation in both themes and Games checks passed. Catalog/GitHack workflow 47151449827 passed (589 Node tests, exact immutable December 3 edition). Production workflow completed at 2026-12-03T16:52:26Z. Direct retrieval of the dated permalink was unavailable; hosted archive tests and exact edition HTTP verification establish the release, not a separate manual visit. Immutable edition SHA-256 c51769abda566d242fb2f2e9a7ee2041954769939fb7aaf95f4f158e0a709c80, 32324 UTF-8 bytes."
     }
   ]
 }
