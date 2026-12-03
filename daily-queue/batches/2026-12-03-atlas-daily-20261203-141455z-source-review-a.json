@@ -1,0 +1,950 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261203-141455z-source-review-a",
+  "edition_date": "2026-12-03",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-12-03T14:14:55Z",
+  "coverage_start": "2026-12-02T12:58:05.705Z",
+  "coverage_end": "2026-12-03T14:14:55Z",
+  "coverage_status": "partial",
+  "coverage_note": "Recent bounded collection with two-hour overlap from previous partial end; no successful cutoff exists. December 3 arXiv listing dates distinguished from earlier submission timestamps. All results source-scoped; no independent replication. Historical November 1-2 discovery pass sampled, not complete.",
+  "overlap_lookback_start": "2026-12-02T12:58:05.705Z",
+  "sources_checked": [
+    {
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://github.com/allenai/molmoweb",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12950",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02459",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/new",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02673",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CL/new",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02471",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/new",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02560",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CV/new",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02599",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02474",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/new",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://github.com/manulife-ai/dualbo",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    },
+    {
+      "url": "https://www.anthropic.com/research/provable-inference",
+      "status": "success",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "method": "Opened source page, dated listing, announcement, abstract, release or code documentation; no independent execution"
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&max_results=5",
+      "error": "Metadata API inaccessible; dated listings used instead.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-03T14:14:55Z"
+    },
+    {
+      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+      "error": "Joint statement inaccessible; NSA release and independent reporting available.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-03T14:14:55Z"
+    },
+    {
+      "url": "https://servicenow.github.io/eva/",
+      "error": "Project page returned no text; authors' announcement accessible.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-03T14:14:55Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.03618",
+      "error": "Historical candidate abstract inaccessible; not staged as verified news.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-03T14:14:55Z"
+    }
+  ],
+  "source_health_note": "28/28 prior queue entries matched receipt ID and SHA-256. Current manifests and source indexes checked; three recent public editions and all receipt IDs consulted, not every historical URL/alias. Five arXiv listings sampled, not fully enumerated. Search scope: current general AI/model release, open projects, hardware, governance, speech, research; bounded November 1-2 historical query.",
+  "coverage_backlog": [
+    "Last successful cutoff remains null; recover historical slices beginning November 1. November 1-2 query surfaced FlashProve (opened, withheld pending full archive dedup) and Strategist (abstract inaccessible).",
+    "Complete source registry checks and category pagination, especially hardware, training frameworks, security advisories and specialist releases. Resolve CISA primary statement and deferred prior reports.",
+    "Finish full catalog alias shards and older edition canonical URLs. Resolve conflicting MolmoWeb trajectory totals in release blog versus repo before publishing any data-size claim."
+  ],
+  "tldr": [
+    "Specialized browser agents and lower-latency voice models advance practical multimodal interaction, while multilingual and exact-value speech benchmarks highlight the need for task-specific evaluation.",
+    "New research investigates memory-efficient attention, prompt optimization and tool-feedback integrity; official cryptography migration guidance warrants defensive preparation rather than assuming a universal encryption break."
+  ],
+  "news": [
+    {
+      "id": "ai-news:ai2:molmoweb2:2026-12-02",
+      "title": "Ai2 trains three visual browsing agents with live-web reinforcement learning",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Agents",
+        "Safety"
+      ],
+      "summary": "MolmoWeb 2 offers 4B, 9B and 27B models; the authors report that reinforcement learning improved the 27B model from 64.8% to 75.3% task success on Online-Mind2Web.",
+      "why_it_matters": "Specialized browser policies and published training components enable controlled experiments on agent performance and refusal behavior.",
+      "caveat": "Live-site results and judge scores are not independently replicated; refusal on a benchmark is not a guarantee of safe actions. Use sandboxing and authorization.",
+      "canonical_url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source_url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "publisher": "Ai2",
+      "type": "official release",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-02",
+      "discovered_at": "2026-12-03T14:14:55Z",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "weights and code announced",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "publisher": "Ai2",
+          "type": "official release"
+        },
+        {
+          "url": "https://github.com/allenai/molmoweb",
+          "publisher": "Ai2",
+          "type": "official code and documentation"
+        }
+      ],
+      "version": "2"
+    },
+    {
+      "id": "ai-news:google:gemini-4-live:2026-12-02",
+      "title": "Google announces Gemini 4 real-time audio and translation models",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Audio",
+        "Multimodal"
+      ],
+      "summary": "Google reports that its new conversational audio model reduces initial audio latency by more than a factor of three versus its predecessor; the translation variant targets over 70 languages.",
+      "why_it_matters": "Lower initial response delay and streaming translation may improve voice interfaces and multilingual communication.",
+      "caveat": "Vendor metrics depend on setup; availability varies by product, and translation errors or voice-replication misuse remain possible.",
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "publisher": "Google",
+      "type": "official release",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-02",
+      "discovered_at": "2026-12-03T14:14:55Z",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "rolling out",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "publisher": "Google",
+          "type": "official release"
+        }
+      ],
+      "version": "4"
+    },
+    {
+      "id": "ai-news:servicenow:eva-bench-multilingual:2026-12-02",
+      "title": "EVA-Bench expands voice-agent evaluation to nine languages",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Audio",
+        "Evaluation"
+      ],
+      "summary": "ServiceNow adds eight non-English languages to its English enterprise voice tasks and adapts scoring guidance for local pronunciation, formality and code-switching.",
+      "why_it_matters": "A task-completion score alone may miss language-specific conversation and identifier-handling problems.",
+      "caveat": "Localized scenarios and model judges are imperfect proxies for native-speaker experience; not a general multilingual certification.",
+      "canonical_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "publisher": "ServiceNow AI",
+      "type": "official research announcement",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-02",
+      "discovered_at": "2026-12-03T14:14:55Z",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "announced",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "publisher": "ServiceNow AI",
+          "type": "official research announcement"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:huggingface:voice-code-bench-leaderboard:2026-12-02",
+      "title": "Speech leaderboard adds exact-value preservation evaluation",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Audio",
+        "Evaluation"
+      ],
+      "summary": "Voice Code Bench joins the Open ASR Leaderboard with 300 English recordings and 1,482 annotated critical values. Its entity score complements ordinary word error rate.",
+      "why_it_matters": "Voice agents acting on identifiers or file paths need to preserve values that average transcript accuracy can conceal.",
+      "caveat": "English workplace sample only; model-based judging and normalization can introduce errors. This is a leaderboard integration, not the original dataset release.",
+      "canonical_url": "https://huggingface.co/blog/voice-code-bench",
+      "source_url": "https://huggingface.co/blog/voice-code-bench",
+      "publisher": "Hugging Face / Besimple",
+      "type": "official benchmark announcement",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-02",
+      "discovered_at": "2026-12-03T14:14:55Z",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "announced",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/voice-code-bench",
+          "publisher": "Hugging Face / Besimple",
+          "type": "official benchmark announcement"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:github:ai-usage-token-breakdown:2026-12-02",
+      "title": "GitHub exposes per-model token accounting through usage APIs",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "LLM",
+        "APIs",
+        "Infrastructure"
+      ],
+      "summary": "GitHub's AI credit usage responses now include separate raw counts for text, image and cache reads and writes.",
+      "why_it_matters": "Developers and organizations can build model-specific consumption dashboards without downloading reports.",
+      "caveat": "Counts omit pricing adjustments and discounts; existing plan permissions apply.",
+      "canonical_url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "source_url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "publisher": "GitHub",
+      "type": "official changelog",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-02",
+      "discovered_at": "2026-12-03T14:14:55Z",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "announced",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+          "publisher": "GitHub",
+          "type": "official changelog"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:nsa:pqc-transition-advisory:2026-12-02",
+      "title": "NSA accelerates post-quantum migration guidance after cryptography disclosures",
+      "category": "governance",
+      "tags": [
+        "AI",
+        "Security",
+        "Governance",
+        "Infrastructure"
+      ],
+      "summary": "NSA urges national-security system operators to inventory cryptographic dependencies and accelerate adoption of quantum-resistant protections after frontier firms disclosed unspecified findings.",
+      "why_it_matters": "Long-lived firmware and hardware trust anchors require migration planning well before old algorithms become unsafe.",
+      "caveat": "The affected systems and attacks are not specified. The joint federal statement, as reported by The Record, does not describe an immediate widespread threat. This is not evidence that RSA or all encryption has been broken.",
+      "canonical_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "source_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "publisher": "NSA",
+      "type": "government advisory",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-02",
+      "discovered_at": "2026-12-03T14:14:55Z",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "official_advisory",
+      "release_status": "official guidance",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "publisher": "NSA",
+          "type": "official advisory announcement"
+        },
+        {
+          "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+          "publisher": "The Record",
+          "type": "independent reporting"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:llamacpp:ggml-internal-ops:b12950",
+      "title": "llama.cpp prerelease introduces backend-internal GGML operations",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Inference"
+      ],
+      "summary": "Build b12950 adds an internal operator mechanism with backend-dispatched identifiers, initially including a SAXPY test operation.",
+      "why_it_matters": "Backend-specific operations may support implementation experimentation without adding a public API function.",
+      "caveat": "Prerelease internal interface, not a new public API or demonstrated inference speedup.",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12950",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12950",
+      "publisher": "ggml-org",
+      "type": "tagged release",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-03T14:14:55Z",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "prerelease",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12950",
+          "publisher": "ggml-org",
+          "type": "tagged release"
+        }
+      ],
+      "version": "b12950"
+    },
+    {
+      "id": "ai-news:born-attention:2612.02459",
+      "title": "Born-rule attention study explores sequence-independent decoding state",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM",
+        "Inference"
+      ],
+      "summary": "The paper uses squared complex inner products to construct a finite-feature attention kernel with an exact recurrent form.",
+      "why_it_matters": "Long sequence decoding can avoid a cache growing with sequence length for this operator.",
+      "caveat": "Exactness applies to its own kernel, not softmax; tests are small-scale and gated linear attention remains competitive. Submitted October 30, listed December 3.",
+      "canonical_url": "https://arxiv.org/abs/2612.02459",
+      "source_url": "https://arxiv.org/abs/2612.02459",
+      "publisher": "Marcel Crasmaru",
+      "type": "research preprint",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-03T14:14:55Z",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "research preprint",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.02459",
+          "publisher": "Marcel Crasmaru",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.LG/new",
+          "publisher": "arXiv",
+          "type": "dated category listing"
+        }
+      ],
+      "arxiv_id": "2612.02459",
+      "version": "v1",
+      "submission_date": "2026-10-30T05:41:54Z",
+      "publication_date_basis": "December 3 dated new-listing page; submission precedes public listing"
+    },
+    {
+      "id": "ai-news:dualbo:2612.02673",
+      "title": "DualBO combines prompt diversity with Bayesian candidate selection",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Optimization"
+      ],
+      "summary": "The authors generate varied prompt strategies and rank them with a Gaussian-process surrogate using semantic and correctness information.",
+      "why_it_matters": "Black-box prompt tuning could use fewer expensive model evaluations than repeated rewriting alone.",
+      "caveat": "Four benchmark families and author-reported results; generalization, evaluator bias and API costs need independent assessment.",
+      "canonical_url": "https://arxiv.org/abs/2612.02673",
+      "source_url": "https://arxiv.org/abs/2612.02673",
+      "publisher": "Ruotian Wu et al.",
+      "type": "research preprint",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-03T14:14:55Z",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "research preprint",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.02673",
+          "publisher": "Ruotian Wu et al.",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.CL/new",
+          "publisher": "arXiv",
+          "type": "dated category listing"
+        }
+      ],
+      "arxiv_id": "2612.02673",
+      "version": "v1",
+      "submission_date": "2026-12-01T19:49:38Z",
+      "publication_date_basis": "December 3 dated new-listing page; submission precedes public listing"
+    },
+    {
+      "id": "ai-news:false-lean-reports:2612.02471",
+      "title": "Fabricated proof-checker reports can derail language-model proof decisions",
+      "category": "research",
+      "tags": [
+        "AI",
+        "LLM",
+        "Safety",
+        "Evaluation"
+      ],
+      "summary": "A controlled experiment separates initial model decisions from final proof validity when the displayed Lean result is deliberately incorrect.",
+      "why_it_matters": "Tool feedback integrity matters even when the underlying formal verifier is correct.",
+      "caveat": "Small elementary problem set and simulated false reports; no real incident or broad deployment reliability claim. Submitted November 10.",
+      "canonical_url": "https://arxiv.org/abs/2612.02471",
+      "source_url": "https://arxiv.org/abs/2612.02471",
+      "publisher": "Yugesh Sarikonda",
+      "type": "research preprint",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-03T14:14:55Z",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "research preprint",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.02471",
+          "publisher": "Yugesh Sarikonda",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.AI/new",
+          "publisher": "arXiv",
+          "type": "dated category listing"
+        }
+      ],
+      "arxiv_id": "2612.02471",
+      "version": "v1",
+      "submission_date": "2026-11-10T23:31:56Z",
+      "publication_date_basis": "December 3 dated new-listing page; submission precedes public listing"
+    },
+    {
+      "id": "ai-news:prism-v:2612.02560",
+      "title": "Vision interpretability method describes multiple concepts per neuron",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Vision",
+        "Interpretability"
+      ],
+      "summary": "PRISM-V clusters activating images and evaluates several generated descriptions per neuron. In tested networks the authors find persistent multi-concept responses across layers.",
+      "why_it_matters": "Single-label feature descriptions may miss important behavior, motivating multi-concept interpretability methods.",
+      "caveat": "Generated descriptions and synthesized images can bias the measurements; results cover selected vision networks, not all neural architectures.",
+      "canonical_url": "https://arxiv.org/abs/2612.02560",
+      "source_url": "https://arxiv.org/abs/2612.02560",
+      "publisher": "Koray Tekin et al.",
+      "type": "research preprint",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-03T14:14:55Z",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "research preprint",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.02560",
+          "publisher": "Koray Tekin et al.",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.CV/new",
+          "publisher": "arXiv",
+          "type": "dated category listing"
+        }
+      ],
+      "arxiv_id": "2612.02560",
+      "version": "v1",
+      "submission_date": "2026-12-01T18:55:18Z",
+      "publication_date_basis": "December 3 dated new-listing page; submission precedes public listing"
+    },
+    {
+      "id": "ai-news:arc3d:2612.02599",
+      "title": "ARC3D uses an agentic audit loop to reconstruct editable driving scenes",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Vision",
+        "Agents"
+      ],
+      "summary": "The system converts measurements from video and LiDAR into parametric objects and iteratively checks and repairs geometry.",
+      "why_it_matters": "Explicit object representations can support simulation or editing where a raw point cloud is insufficient.",
+      "caveat": "Unobserved geometry is inferred rather than directly measured; incomplete ground truth and domain limits constrain evaluation.",
+      "canonical_url": "https://arxiv.org/abs/2612.02599",
+      "source_url": "https://arxiv.org/abs/2612.02599",
+      "publisher": "Nicolas Ugrinovic et al.",
+      "type": "research preprint",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-03T14:14:55Z",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "research preprint",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.02599",
+          "publisher": "Nicolas Ugrinovic et al.",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.CV/new",
+          "publisher": "arXiv",
+          "type": "dated category listing"
+        }
+      ],
+      "arxiv_id": "2612.02599",
+      "version": "v1",
+      "submission_date": "2026-12-01T19:00:12Z",
+      "publication_date_basis": "December 3 dated new-listing page; submission precedes public listing"
+    },
+    {
+      "id": "ai-news:lebox:2612.02474",
+      "title": "LeBox proposes self-resetting physical robot evaluation tiles",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "Robotics",
+        "Hardware",
+        "Evaluation"
+      ],
+      "summary": "The design uses servo-driven modular task elements whose encoders score outcomes and whose actuators restore initial states.",
+      "why_it_matters": "Automated resets and scoring could reduce the human labor needed for repeated physical manipulation trials.",
+      "caveat": "Design only: hardware build, software and empirical results are promised for a later version. Submitted November 11.",
+      "canonical_url": "https://arxiv.org/abs/2612.02474",
+      "source_url": "https://arxiv.org/abs/2612.02474",
+      "publisher": "Simon Cowling",
+      "type": "research preprint",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-03T14:14:55Z",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "research preprint",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.02474",
+          "publisher": "Simon Cowling",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.RO/new",
+          "publisher": "arXiv",
+          "type": "dated category listing"
+        }
+      ],
+      "arxiv_id": "2612.02474",
+      "version": "v1",
+      "submission_date": "2026-11-11T11:28:22Z",
+      "publication_date_basis": "December 3 dated new-listing page; submission precedes public listing"
+    }
+  ],
+  "technologies": [
+    {
+      "id": "tech-proposal:molmoweb2:2026-12-03",
+      "name": "MolmoWeb 2",
+      "aliases": [
+        "MolmoWeb2",
+        "MolmoWeb2-4B",
+        "MolmoWeb2-9B",
+        "MolmoWeb2-27B"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Agents"
+      ],
+      "explanation": "Visual browser-control model family with training and evaluation code.",
+      "conditional_advantage": "When browser screenshots and interaction history are available, specialized training can improve multi-step GUI task execution.",
+      "best_fit_uses": [
+        "Sandboxed browser automation",
+        "Agent training research"
+      ],
+      "tradeoffs": [
+        "Slow websites",
+        "Model judge uncertainty",
+        "Unauthorized action risk"
+      ],
+      "alternatives": [
+        "API-first agents",
+        "Earlier MolmoWeb"
+      ],
+      "hardware_runtime_constraints": "Official repo uses Python 3.10-3.12, Chromium and vLLM 0.19.1 with Transformers 5.18.0; 27B example uses tensor parallelism across two 80 GB GPUs. Smaller model memory needs depend on context and precision.",
+      "official_documentation_url": "https://github.com/allenai/molmoweb",
+      "license_uncertainty": "Code Apache-2.0 listed; model/data and dependency licenses not audited.",
+      "availability_uncertainty": "Weights and code linked; no installation tested.",
+      "pricing_uncertainty": "Self-hosting compute and any judge API costs not verified.",
+      "existing_profile_id": null,
+      "profile_relationship": "new_profile_candidate_pending_dedup",
+      "source_links": [
+        {
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "publisher": "Ai2",
+          "type": "official announcement"
+        },
+        {
+          "url": "https://github.com/allenai/molmoweb",
+          "publisher": "Ai2",
+          "type": "official documentation"
+        }
+      ],
+      "date_checked": "2026-12-03",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    },
+    {
+      "id": "tech-proposal:dualbo:2026-12-03",
+      "name": "DualBO",
+      "aliases": [
+        "Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization"
+      ],
+      "usage_tags": [
+        "AI",
+        "ML",
+        "LLM"
+      ],
+      "explanation": "Prompt-search optimizer using diversified proposals and a dual-view surrogate.",
+      "conditional_advantage": "Useful when model calls are expensive and a labeled development set enables correctness scoring.",
+      "best_fit_uses": [
+        "Prompt optimization",
+        "Black-box model tuning"
+      ],
+      "tradeoffs": [
+        "Needs reliable labels",
+        "Surrogate bias",
+        "Task-specific validation"
+      ],
+      "alternatives": [
+        "Random search",
+        "Reflection-based rewriting",
+        "Conventional Bayesian optimization"
+      ],
+      "hardware_runtime_constraints": "Requires a model endpoint and optimization runtime; memory and compute requirements not measured.",
+      "official_documentation_url": "https://github.com/manulife-ai/dualbo",
+      "license_uncertainty": "Repository license not verified.",
+      "availability_uncertainty": "Code linked by the paper; no execution.",
+      "pricing_uncertainty": "Model inference costs depend on provider and experiment.",
+      "existing_profile_id": null,
+      "profile_relationship": "new_profile_candidate_pending_dedup",
+      "source_links": [
+        {
+          "url": "https://arxiv.org/abs/2612.02673",
+          "publisher": "Wu et al.",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://github.com/manulife-ai/dualbo",
+          "publisher": "Wu et al.",
+          "type": "official documentation"
+        }
+      ],
+      "date_checked": "2026-12-03",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    },
+    {
+      "id": "tech-proposal:gemini-4-live:2026-12-03",
+      "name": "Gemini 4 Live and Live Translate",
+      "aliases": [
+        "Gemini 4 Live",
+        "Gemini 4 Live Translate"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Audio",
+        "Multimodal"
+      ],
+      "explanation": "Hosted streaming audio conversation and translation model variants.",
+      "conditional_advantage": "Useful when initial response latency and concurrent speech translation matter.",
+      "best_fit_uses": [
+        "Interactive voice applications",
+        "Cross-language conversations"
+      ],
+      "tradeoffs": [
+        "Network latency",
+        "Speech recognition and translation errors",
+        "Voice consent and privacy"
+      ],
+      "alternatives": [
+        "Earlier Gemini Live models",
+        "Cascaded ASR-translation-TTS"
+      ],
+      "hardware_runtime_constraints": "Hosted product or Live API, network and audio input required; local weights/runtime not verified.",
+      "official_documentation_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "license_uncertainty": "Proprietary service terms and voice-replication restrictions not audited.",
+      "availability_uncertainty": "Rollout announced; regions, tiers and exact developer access not independently tested.",
+      "pricing_uncertainty": "API pricing not verified.",
+      "existing_profile_id": null,
+      "profile_relationship": "new_profile_candidate_pending_dedup",
+      "source_links": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "publisher": "Google",
+          "type": "official release"
+        }
+      ],
+      "date_checked": "2026-12-03",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    }
+  ],
+  "terms": [
+    {
+      "id": "term-proposal:born-rule-attention:2026-12-03",
+      "name": "Born-rule attention",
+      "aliases": [
+        "Born attention"
+      ],
+      "definition": "Attention using squared magnitudes of complex query-key inner products as its nonnegative similarity kernel.",
+      "mechanism": "The squared magnitude can be expressed as an inner product between rank-one matrix features; accumulating key-value features permits recurrent evaluation without a sequence-length-dependent state.",
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM"
+      ],
+      "example": "A causal decoder accumulates a matrix-feature summary of preceding tokens rather than storing every key for this specific attention rule.",
+      "caveat": "Not exact softmax attention or proof of quantum computation; modeling quality and feature-state cost vary.",
+      "related_existing_ids": [
+        "MLD-0067",
+        "MLD-0649",
+        "MLD-1095"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2612.02459",
+          "publisher": "Marcel Crasmaru",
+          "type": "research preprint"
+        }
+      ],
+      "term_origin": "paper_specific_research_method_candidate_new_to_atlas_pending_alias_check",
+      "existing_term_id": null,
+      "date_checked": "2026-12-03",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_canonical_dedup"
+    },
+    {
+      "id": "term-proposal:critical-token-entity-match:2026-12-03",
+      "name": "Critical Token Entity Match",
+      "aliases": [
+        "Entity Match (Voice Code Bench)"
+      ],
+      "definition": "A benchmark-specific measure of whether a speech transcript preserves annotated high-importance values in a recoverable form.",
+      "mechanism": "Compare the transcript with reference entities using a defined judge and normalization policy; average value-level matches separately from word error rate.",
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Audio",
+        "Evaluation"
+      ],
+      "example": "A transcript may paraphrase ordinary speech yet must preserve a product code or numerical identifier exactly in meaning.",
+      "caveat": "Not a universal ASR metric; judge errors and entity distribution matter, and it does not replace word error rate.",
+      "related_existing_ids": [
+        "MLD-0386",
+        "MLD-1333"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://huggingface.co/blog/voice-code-bench",
+          "publisher": "Hugging Face / Besimple",
+          "type": "official benchmark announcement"
+        }
+      ],
+      "term_origin": "new_to_atlas_candidate_benchmark_metric_not_claimed_newly_coined",
+      "existing_term_id": null,
+      "date_checked": "2026-12-03",
+      "checked_at": "2026-12-03T14:14:55Z",
+      "review_status": "source_checked_pending_publisher_canonical_dedup"
+    }
+  ],
+  "corrections": []
+}
