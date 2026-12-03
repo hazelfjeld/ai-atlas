@@ -2726,6 +2726,77 @@
       "production_workflow_run_id": 46914826314,
       "githack_workflow_run_id": 46914826203,
       "verification_scope": "Exact main 7f87dd3f138c47e621e1cd55a66cabc0cb5aa96f passed Cloudflare workflow 46914826314 on December 2, 2026: 521 exact HTTP assets per hostname across three production hosts; hosted archive reader and permalink, script-free recovery, responsive navigation in both themes and Games checks passed. Catalog/GitHack workflow 46914826203 passed (574 Node tests, exact immutable December 2 edition). Production workflow completed at 2026-12-02T15:52:21Z. Direct retrieval of the dated permalink was unavailable; hosted archive tests and exact edition HTTP verification establish the release, not a separate manual visit. Immutable edition SHA-256 80f736b28fff69e99bf3b96618f14cbcaa3e27b1605113eb3f413d4a93b40955, 32764 UTF-8 bytes."
+    },
+    {
+      "batch_id": "atlas-daily-20261203-141455z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "dabb8c7766e4966c0b094fd3badc876d1ac96a8e",
+      "source_batch_path": "daily-queue/batches/2026-12-03-atlas-daily-20261203-141455z-source-review-a.json",
+      "source_batch_sha256": "1eb8af047f512c7b36c0760083219688a68a5ae1e602afc6cfad801a7334270f",
+      "source_batch_bytes": 43029,
+      "edition_date": "2026-12-03",
+      "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_recent_archive_dedup_primary_source_review",
+      "status": "partially_published_13_news_5_catalog_deferred",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-03-v1",
+      "accepted_news_ids": [
+        "ai-news-ai2-molmoweb2-2026-12-02",
+        "ai-news-google-gemini-4-live-2026-12-02",
+        "ai-news-servicenow-eva-bench-multilingual-2026-12-02",
+        "ai-news-huggingface-voice-code-bench-leaderboard-2026-12-02",
+        "ai-news-github-ai-usage-token-breakdown-2026-12-02",
+        "ai-news-nsa-pqc-transition-advisory-2026-12-02",
+        "ai-news-llamacpp-ggml-internal-ops-b12950",
+        "ai-news-born-attention-2612-02459",
+        "ai-news-dualbo-2612-02673",
+        "ai-news-false-lean-reports-2612-02471",
+        "ai-news-prism-v-2612-02560",
+        "ai-news-arc3d-2612-02599",
+        "ai-news-lebox-2612-02474"
+      ],
+      "source_news_ids": [
+        "ai-news:ai2:molmoweb2:2026-12-02",
+        "ai-news:google:gemini-4-live:2026-12-02",
+        "ai-news:servicenow:eva-bench-multilingual:2026-12-02",
+        "ai-news:huggingface:voice-code-bench-leaderboard:2026-12-02",
+        "ai-news:github:ai-usage-token-breakdown:2026-12-02",
+        "ai-news:nsa:pqc-transition-advisory:2026-12-02",
+        "ai-news:llamacpp:ggml-internal-ops:b12950",
+        "ai-news:born-attention:2612.02459",
+        "ai-news:dualbo:2612.02673",
+        "ai-news:false-lean-reports:2612.02471",
+        "ai-news:prism-v:2612.02560",
+        "ai-news:arc3d:2612.02599",
+        "ai-news:lebox:2612.02474"
+      ],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:molmoweb2:2026-12-03",
+        "tech-proposal:dualbo:2026-12-03",
+        "tech-proposal:gemini-4-live:2026-12-03",
+        "term-proposal:born-rule-attention:2026-12-03",
+        "term-proposal:critical-token-entity-match:2026-12-03"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 13,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 5,
+        "technology_updated": 0
+      },
+      "review_notes": "Thirteen source-reviewed news reports: seven December 3 listings/releases and six earlier reports. Six arXiv preprints were publicly listed December 3; submission dates are separately recorded. Source claims were checked against primary pages, not independently replicated. Three technology and two term proposals remain deferred pending canonical alias, relationship, licensing and generated-catalog checks. Coverage partial; no successful collection cutoff advanced.",
+      "publication_history": [
+        {
+          "edition": "2026-12-03-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-03T15:29:10Z",
+          "note": "Thirteen reviewed stories; five catalog proposals deferred. Edition SHA-256 c51769abda566d242fb2f2e9a7ee2041954769939fb7aaf95f4f158e0a709c80, 32324 UTF-8 bytes. Public verification pending."
+        }
+      ],
+      "production_verified_at": null
     }
   ]
 }
