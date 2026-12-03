@@ -19,13 +19,20 @@ const TOPIC_ALIASES=Object.freeze({
  hardware:['hardware','gpu','chip','semiconductor','accelerator','compute','infrastructure','cuda'],
  policy:['policy','governance','regulation','legislation','law','compliance']
 });
+// Present machine-oriented review labels as readable words without changing evidence.
+function displayReviewStatus(value){
+ if(typeof value!=='string')return '';
+ if(!/^[a-z0-9]+(?:_[a-z0-9]+)+$/i.test(value))return value;
+ const words=value.replace(/_/g,' ');
+ return words[0].toUpperCase()+words.slice(1);
+}
 // A local, literal multiword search; only reviewed edition fields enter this index.
 function matchesQuery(item,query){
  if(!item||typeof item!=='object')return false;
  if(typeof query!=='string'||!query.trim())return true;
  const norm=value=>String(value).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
  const words=norm(query.slice(0,120)).trim().split(/\s+/).filter(Boolean);
- const corpus=norm([item.id,item.title,item.summary,item.why_it_matters,item.caveat,item.review_status,item.release_status,item.category,item.source_url,...(Array.isArray(item.tags)?item.tags:[])].filter(x=>typeof x==='string').join(' '));
+ const corpus=norm([item.id,item.title,item.summary,item.why_it_matters,item.caveat,item.review_status,displayReviewStatus(item.review_status),item.release_status,item.category,item.source_url,...(Array.isArray(item.tags)?item.tags:[])].filter(x=>typeof x==='string').join(' '));
  return words.every(word=>corpus.includes(word));
 }
 // Match actual source review labels; never promote them into guessed certainty tiers.
@@ -273,5 +280,5 @@ function citationCsv(edition,entry,filters={}){
  // UTF-8 BOM improves non-ASCII compatibility with common spreadsheet software.
  return '\ufeff'+result.join('\r\n')+'\r\n';
 }
-return {KINDS,editionSnapshot,matchesTopic,matchesReviewStatus,matchesSource,matchesPublicationTiming,matchesQuery,sourceHost,validDate,validTimestamp,chicagoDate,safeSource,safeCatalogPath,validateIndex,validateEdition,selection,fallbackOrder,revisionDiff,requestedEdition,permalink,viewFilters,filterPermalink,citationCsv};
+return {KINDS,editionSnapshot,displayReviewStatus,matchesTopic,matchesReviewStatus,matchesSource,matchesPublicationTiming,matchesQuery,sourceHost,validDate,validTimestamp,chicagoDate,safeSource,safeCatalogPath,validateIndex,validateEdition,selection,fallbackOrder,revisionDiff,requestedEdition,permalink,viewFilters,filterPermalink,citationCsv};
 });

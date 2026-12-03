@@ -33,7 +33,7 @@ function populateReviewOptions(e){
  const select=$('evidence-filter'),desired=pendingReview===null?select.value:pendingReview;
  // Source review labels are exact, not inferred evidence categories.
  const statuses=[...new Set(kinds.flatMap(([kind])=>e[kind].map(item=>item.review_status)).filter(x=>typeof x==='string'&&x.length<=120))].sort((a,b)=>a.localeCompare(b));
- select.replaceChildren(new Option('All review labels','all'),...statuses.map(s=>new Option(s,s)));
+ select.replaceChildren(new Option('All review labels','all'),...statuses.map(s=>new Option(C.displayReviewStatus(s),s)));
  select.value=statuses.includes(desired)?desired:'all';
  select.disabled=false;pendingReview=null;
 }
@@ -80,7 +80,9 @@ function localHref(path,label){
 function card(item,kind){
  const article=element('article',undefined,'item');
  const top=element('div',undefined,'tags');
- top.append(element('span',item.review_status,'tag'));
+ const review=element('span',C.displayReviewStatus(item.review_status),'tag');
+ review.title=item.review_status; // Exact original evidence remains in filters and CSV.
+ top.append(review);
  if(item.release_status)top.append(element('span',item.release_status,'tag'));
  if(item.category)top.append(element('span',item.category,'tag'));
  if(kind==='news'){
