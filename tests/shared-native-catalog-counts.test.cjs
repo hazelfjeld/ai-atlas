@@ -14,14 +14,19 @@ test('native rail counts are generated from the published catalog and bundled of
   assert.deepEqual(JSON.parse(block[1]), {
     'index.html#/dictionary': counts.terms,
     'index.html#/technologies': counts.technologies,
+    'index.html#/safety': counts.alerts,
+    'index.html#/papers': counts.papers,
+    'research.html': counts.papers,
   });
   const css = read('site-chrome.css');
   assert.match(css, /#navigation > \.site-chrome__links > a\.nav-link > \.nav-count,\s*\.site-chrome \.site-chrome__links a\[data-atlas-catalog-count\]::after\{/);
+  assert.match(css, /#navigation > details\.nav-more \.nav-more-links a\.nav-link > \.nav-count,\s*\.site-chrome \.site-chrome__more-links a\[data-atlas-catalog-count\]::after,/);
   assert.match(css, /content:attr\(data-atlas-catalog-count\)/);
   const offline = read('downloads/Atlas_Demo_Offline.html');
   assert.ok(offline.includes(css));
   assert.ok(offline.includes(block[0]));
   assert.match(script, /syncSharedNativeCatalogCounts\(desktopPrimary\)/);
+  assert.ok(script.includes("syncSharedNativeCatalogCounts(desktopRail?.querySelector?.('.site-chrome__more-links'));"));
 });
 
 test('shared native enhancement preserves destination labels, routes and active state', () => {
@@ -33,12 +38,16 @@ test('shared native enhancement preserves destination labels, routes and active 
   };
   const dictionary = make('../index.html#/dictionary', 'Concept dictionary');
   const technology = make('index.html#/technologies', 'Technology profiles');
+  const safety = make('../index.html#/safety', 'Safety observatory');
+  const legacyResearch = make('index.html#/papers', 'Research library');
+  const nativeResearch = make('../research.html', 'Research library');
+  const notebook = make('index.html#/saved', 'Your notebook');
   const games = make('index.html#/games', 'Games');
   const external = make('https://example.com/index.html#/dictionary', 'External');
-  const links = [dictionary, technology, games, external];
+  const links = [dictionary, technology, safety, legacyResearch, nativeResearch, notebook, games, external];
   const context = {primary:{querySelectorAll:()=>links}};
   vm.runInNewContext(fn+'\nsyncSharedNativeCatalogCounts(null);\nsyncSharedNativeCatalogCounts(primary);\nsyncSharedNativeCatalogCounts(primary);', context);
-  for (const [link,count] of [[dictionary,counts.terms],[technology,counts.technologies]]) {
+  for (const [link,count] of [[dictionary,counts.terms],[technology,counts.technologies],[safety,counts.alerts],[legacyResearch,counts.papers],[nativeResearch,counts.papers]]) {
     const formatted = count.toLocaleString('en-US');
     assert.equal(link.attrs['data-atlas-catalog-count'], formatted);
     assert.equal(link.attrs['aria-label'],link.textContent);
@@ -47,6 +56,10 @@ test('shared native enhancement preserves destination labels, routes and active 
   }
   assert.equal(dictionary.attrs.href,'../index.html#/dictionary');
   assert.equal(technology.attrs.href,'index.html#/technologies');
+  assert.equal(safety.attrs.href,'../index.html#/safety');
+  assert.equal(legacyResearch.attrs.href,'index.html#/papers');
+  assert.equal(nativeResearch.attrs.href,'../research.html');
+  assert.equal(notebook.attrs['data-atlas-catalog-count'],undefined);
   assert.equal(games.attrs['data-atlas-catalog-count'],undefined);
   assert.equal(external.attrs['data-atlas-catalog-count'],undefined);
 });

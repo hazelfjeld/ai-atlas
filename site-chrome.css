@@ -1506,12 +1506,15 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
 /* Keep native and Discover catalog totals in the same desktop badge slot.
    Native link text remains the route label, including without JavaScript. */
 @media (min-width:651px){
+  #navigation > details.nav-more .nav-more-links a.nav-link > .nav-count,
+  .site-chrome .site-chrome__more-links a[data-atlas-catalog-count]::after,
   #navigation > .site-chrome__links > a.nav-link > .nav-count,
   .site-chrome .site-chrome__links a[data-atlas-catalog-count]::after{
     margin-left:auto;background:#ffffff10;color:#aebdaf;font-size:10px;
     font-weight:540;line-height:1.55;min-width:24px;text-align:center;
     border-radius:4px;padding:2px 3px;flex:none;box-sizing:border-box;
   }
+  .site-chrome .site-chrome__more-links a[data-atlas-catalog-count]::after,
   .site-chrome .site-chrome__links a[data-atlas-catalog-count]::after{
     content:attr(data-atlas-catalog-count);
   }

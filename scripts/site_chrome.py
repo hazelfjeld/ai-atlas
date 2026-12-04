@@ -78,12 +78,16 @@ def sync_secondary_navigation_script(script):
     assert count == 1, "Missing secondary navigation data block"
     return replaced
 
-def sync_native_catalog_counts_script(script, term_count, tech_count):
+def sync_native_catalog_counts_script(script, term_count, tech_count, alert_count, paper_count):
     """Generate native desktop counts from the same catalog rows as Discover."""
     import json
     routes = {key: route for (route, _), (key, _, _) in
               zip(DESTINATIONS, DISCOVER_LINKS, strict=True)}
-    counts = {routes["dictionary"]: term_count, routes["technologies"]: tech_count}
+    secondary_routes = {key: route for key, _, route, _ in SECONDARY_DESTINATIONS}
+    counts = {routes["dictionary"]: term_count, routes["technologies"]: tech_count,
+              secondary_routes["safety"]: alert_count, secondary_routes["papers"]: paper_count,
+              secondary_destination_href("", "papers", secondary_routes["papers"],
+                                         canonical_research=True): paper_count}
     assert all(type(value) is int and value >= 0 for value in counts.values())
     start = "  /* atlas-native-catalog-counts:begin */"
     end = "  /* atlas-native-catalog-counts:end */"

@@ -168,7 +168,8 @@ def main():
     theme_path = ROOT / 'site-theme.js'
     theme = theme_path.read_text(encoding='utf-8')
     synced_theme = sync_secondary_navigation_script(theme)
-    synced_theme = sync_native_catalog_counts_script(synced_theme, len(terms), len(techs))
+    synced_theme = sync_native_catalog_counts_script(synced_theme, len(terms), len(techs),
+                                                     len(rows("alerts")), len(rows("papers")))
     if synced_theme != theme:
         theme_path.write_text(synced_theme, encoding='utf-8')
     new_count = len(techs) - 300
