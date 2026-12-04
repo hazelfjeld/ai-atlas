@@ -2000,7 +2000,9 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
 }
 :is(.story-footer,
     .tech-shell .tech-card .card-actions,
-    .shell:has(> .site-chrome.research-site-chrome) .cards .card-bottom) > a{
+    .shell:has(> .site-chrome.research-site-chrome) .cards .card-bottom) > a,
+:is(.playbook-shell .playbook .playbook-disclosure summary,
+    .tech-shell .tech-card details > summary){
   font-size:14px;
   line-height:1.5;
   font-weight:600;
@@ -2011,9 +2013,21 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
 }
 :is(.story-footer,
     .tech-shell .tech-card .card-actions,
-    .shell:has(> .site-chrome.research-site-chrome) .cards .card-bottom) > :is(a,button):focus-visible{
+    .shell:has(> .site-chrome.research-site-chrome) .cards .card-bottom) > :is(a,button):focus-visible,
+:is(.playbook-shell .playbook .playbook-disclosure summary,
+    .tech-shell .tech-card details > summary):focus-visible{
   outline:3px solid var(--orange,#b77833);
   outline-offset:3px;
+}
+/* Native card disclosures are actions too. Keep the browser marker and
+   native keyboard activation, while sharing the action text and focus ring. */
+:is(.playbook-shell .playbook .playbook-disclosure summary,
+    .tech-shell .tech-card details > summary){
+  display:list-item;
+  box-sizing:border-box;
+  min-height:44px;
+  padding-block:11px;
+  cursor:pointer;
 }
 /* atlas-shared-card-action-row:end */
 /* atlas-shared-card-secondary-facts:begin */
