@@ -11,7 +11,12 @@ test('December 4 combined edition preserves both batch receipts, source dates an
  const e=D.validateEdition(JSON.parse(raw),entry);
  assert.deepEqual([e.news.length,e.technologies.length,e.terms.length,e.corrections.length],[18,0,0,0]);
  assert.equal(e.coverage.status,'partial');
- assert.equal(e.news.filter(n=>n.arxiv_id&&n.publication_date==='2026-12-04'&&n.submission_date).length,6);
+ const listed=e.news.filter(n=>n.arxiv_id&&n.publication_date==='2026-12-04'&&n.submission_date&&n.publication_date_basis?.startsWith('Public new-listing date'));
+ assert.equal(listed.length,6);
+ assert.equal(e.news.filter(n=>n.arxiv_id).length,7);
+ const flung=e.news.find(n=>n.arxiv_id==='2612.06003');
+ assert.equal(flung.submission_date,'2026-12-03');
+ assert.match(flung.publication_date_basis,/Model release reported December 4/);
  const receipts=JSON.parse(fs.readFileSync('data/daily/published-batches.json','utf8')).receipts;
  const pair=receipts.filter(r=>r.batch_id==="atlas-daily-20261204-20261204t140924355z-source-review-a"||r.batch_id==="atlas-daily-20261204-supplement-b");
  assert.equal(pair.length,2);assert.deepEqual(pair.map(r=>r.source_batch_sha256),["015ec5bee0895c10fb833035cf8ebc775be0d2dd2a66ea6e959977e13dbed0a7","81710e5eec758e2c088af93868185d50da22dd9158b1a5a84db56005bdf8efbc"]);
