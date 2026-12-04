@@ -1,0 +1,973 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261204-20261204t140924355z-source-review-a",
+  "edition_date": "2026-12-04",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-12-04T14:09:24.355Z",
+  "coverage_start": "2026-12-03T12:14:55Z",
+  "coverage_end": "2026-12-04T14:09:24.355Z",
+  "coverage_status": "partial",
+  "coverage_note": "Recent bounded slice with two-hour overlap on previous attempted endpoint; no successful cutoff exists. Historical recovery not complete. Papers use dated arXiv listings rather than submission date as public discovery evidence; FLUNG release date is day precision.",
+  "overlap_lookback_start": "2026-12-03T12:14:55Z",
+  "sources_checked": [
+    {
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://huggingface.co/blog/qwen4",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://huggingface.co/blog/litert-community/qwen4-in-litertlm",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06003",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls?ftag=YHF4eb9d17",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04365",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CL/new",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04379",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/new",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04367",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04420",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/new",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04415",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/new",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04372",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://huggingface.co/blog",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CV/new",
+      "status": "success",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&max_results=1",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "error": "Metadata API unavailable; category listings substituted."
+    },
+    {
+      "url": "https://github.com/hazelfjeld/ai-atlas/blob/main/technology/manifest.json",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "error": "404 on guessed manifest path; publication and technology source index read instead; full alias shards outstanding."
+    }
+  ],
+  "source_health_note": "29 indexed prior batches matched receipts; candidate stable IDs checked against receipt source and deferred IDs; term manifest and technology-source index checked, not exhaustive canonical URL or alias-shard audit. FLUNG model card initial error recovered via paper link.",
+  "coverage_backlog": [
+    "No successful coverage cutoff; oldest uncompleted interval begins November 1. Bounded Nov 1–2 search attempted; candidates not promoted without primary review and archive dedup.",
+    "Complete arXiv metadata and listing pagination, historical batches, broader specialist sources, framework/security and hardware release coverage.",
+    "Full canonical alias shards, existing deferred catalog records and older archive URL reconciliation remain outstanding. No independent execution, clinical validation or research replication."
+  ],
+  "tldr": [
+    "Qwen 4 and FLUNG explore different routes to efficient inference, while symbolic deduction data and sparse loss-aware factorization offer promising training and compression experiments.",
+    "New speech and medical models, robot planning feedback and cluster-scale RL engineering illustrate the value of specialized systems; reported results require independent evaluation and appropriate safety controls."
+  ],
+  "news": [
+    {
+      "id": "ai-news:qwen:qwen4-35b-a3b:2026-12-04",
+      "title": "Qwen 4 combines sparse experts with layer-specific token-pattern embeddings",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Multimodal",
+        "Inference"
+      ],
+      "summary": "The new multimodal checkpoint supports text, image and video inputs and a million-token context. Hugging Face describes about 35B main parameters, 3.8B active per token and another 20.5B embedding parameters.",
+      "why_it_matters": "Sparse compute and lookup-heavy architecture offer a different path to local agent inference.",
+      "caveat": "Active parameter count is not storage size; long context, weights, hardware and precision determine memory. No independent tests.",
+      "canonical_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "publisher": "Alibaba Qwen Team",
+      "type": "official model card",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "weights available per model card",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "publisher": "Alibaba Qwen Team",
+          "type": "official model card"
+        },
+        {
+          "url": "https://huggingface.co/blog/qwen4",
+          "publisher": "Hugging Face",
+          "type": "official integration announcement"
+        },
+        {
+          "url": "https://huggingface.co/blog/litert-community/qwen4-in-litertlm",
+          "publisher": "LiteRT community",
+          "type": "maintainer technical announcement"
+        }
+      ],
+      "version": "Qwen4-35B-A3B"
+    },
+    {
+      "id": "ai-news:bfl:flung-8b:2026-12-04",
+      "title": "Black Forest Labs applies flow-based parallel decoding to language",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Inference"
+      ],
+      "summary": "FLUNG uses a denoising process to revise blocks of 128 tokens in parallel. Its authors report up to 6.5 decoded tokens per forward pass with a reduced-step sampler.",
+      "why_it_matters": "A downloadable research checkpoint permits controlled comparisons of parallel and sequential generation.",
+      "caveat": "Tokens per forward pass are not wall-clock tokens per second. English-heavy evaluation; CC BY-NC 4.0 weights and code restrict commercial use.",
+      "canonical_url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "source_url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "publisher": "Black Forest Labs",
+      "type": "official model card",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_model_and_preprint",
+      "release_status": "noncommercial research artifact",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://huggingface.co/black-forest-labs/flung-8b",
+          "publisher": "Black Forest Labs",
+          "type": "official model card"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.06003",
+          "publisher": "Abdessaied et al.",
+          "type": "research preprint"
+        }
+      ],
+      "version": "8B",
+      "arxiv_id": "2612.06003",
+      "submission_date": "2026-12-03",
+      "publication_date_basis": "Model release reported December 4; paper submitted December 3"
+    },
+    {
+      "id": "ai-news:google:medgemma2:2026-12-03",
+      "title": "MedGemma 2 adds medical tool calling in server and edge variants",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Healthcare",
+        "Multimodal"
+      ],
+      "summary": "Google announces a 26B MoE with 4B active parameters and an E4B model, adding grounding and medical tool interfaces. A mixed-precision edge build is reported to use approximately 4–5 GB inference memory.",
+      "why_it_matters": "Developers can evaluate locally hosted medical workflow components on different hardware tiers.",
+      "caveat": "Developer foundation models are not validated diagnostic devices; clinical safety, privacy, local regulation and accuracy need separate evaluation.",
+      "canonical_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "publisher": "Google Research",
+      "type": "official release",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "general availability announced",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "publisher": "Google Research",
+          "type": "official release"
+        }
+      ],
+      "version": "2"
+    },
+    {
+      "id": "ai-news:salesforce:sov-omni-1-mini:2026-12-03",
+      "title": "Salesforce combines speech recognition and reasoning in an agentic model",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Audio",
+        "Agents"
+      ],
+      "summary": "SOV-Omni-1-Mini pairs a speech encoder with a Gemma 4 31B backbone to reason over audio and call tools. The announced voice-conversation harness uses an external speech synthesizer.",
+      "why_it_matters": "Direct audio understanding can preserve information discarded by a transcript-only pipeline.",
+      "caveat": "Not an end-to-end audio-output model; latency, authorization and accuracy need independent testing. Apache-2.0 weight release is reported by the publisher.",
+      "canonical_url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+      "source_url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+      "publisher": "Salesforce",
+      "type": "official release",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "weights announced",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+          "publisher": "Salesforce",
+          "type": "official release"
+        }
+      ],
+      "version": "1-Mini"
+    },
+    {
+      "id": "ai-news:minimax:forge-v2:2026-12-04",
+      "title": "MiniMax details scheduling and distillation for cluster-scale agent RL",
+      "category": "training",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "RL",
+        "Infrastructure"
+      ],
+      "summary": "Forge V2 describes predictive scheduling, separated vision encoding, checkpoint services and a standard agent-harness gateway. The report describes training at 3T parameter and 10,000-accelerator scale.",
+      "why_it_matters": "Rollout scheduling and teacher allocation can dominate the efficiency of long-horizon reinforcement learning.",
+      "caveat": "First-party engineering account, not independent benchmarks or evidence that the complete stack is publicly downloadable.",
+      "canonical_url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+      "source_url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+      "publisher": "MiniMax",
+      "type": "first-party technical report",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_technical_report",
+      "release_status": "technical report; software availability not established",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+          "publisher": "MiniMax",
+          "type": "first-party technical report"
+        }
+      ],
+      "version": "2.0"
+    },
+    {
+      "id": "ai-news:llamacpp:v1.1.1",
+      "title": "llama.cpp updates model support and decision-model interfaces",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Inference",
+        "Tools"
+      ],
+      "summary": "Version 1.1.1 adds model formats including Qwen4 and Ergo, revises pooling and attention-scope APIs, and supports background shell-tool tasks in the server.",
+      "why_it_matters": "Local runtimes gain model compatibility and more flexible execution interfaces.",
+      "caveat": "API changes may require client migration; tool execution should be isolated and authorized. No runtime tests performed.",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases",
+      "publisher": "ggml-org",
+      "type": "official release notes",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "official_release_notes",
+      "release_status": "tagged release listed",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases",
+          "publisher": "ggml-org",
+          "type": "official release notes"
+        }
+      ],
+      "version": "v1.1.1"
+    },
+    {
+      "id": "ai-news:us-senate:nvidia-export-oversight:2026-12-03",
+      "title": "Senate hearing scrutinizes AI accelerator export controls",
+      "category": "governance",
+      "tags": [
+        "AI",
+        "Hardware",
+        "Governance",
+        "Security"
+      ],
+      "summary": "The Senate Banking Committee held oversight proceedings on AI export restrictions with NVIDIA's CEO as witness; the committee also published minority questioning.",
+      "why_it_matters": "Chip distribution and compliance obligations affect infrastructure access and governance.",
+      "caveat": "Hearing testimony and allegations are not adjudicated findings; this is not a new export rule or proof of illegal diversion.",
+      "canonical_url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls?ftag=YHF4eb9d17",
+      "source_url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls?ftag=YHF4eb9d17",
+      "publisher": "US Senate Banking Committee",
+      "type": "official hearing record",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "official_government_proceeding",
+      "release_status": "hearing held",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls?ftag=YHF4eb9d17",
+          "publisher": "US Senate Banking Committee",
+          "type": "official hearing record"
+        },
+        {
+          "url": "https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang",
+          "publisher": "US Senate Banking Committee minority",
+          "type": "official questioning transcript"
+        }
+      ],
+      "version": null
+    },
+    {
+      "id": "ai-news:2612.04365",
+      "title": "Program-generated deduction examples improve tested small-model reasoning",
+      "category": "training",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM"
+      ],
+      "summary": "Replacing 5–10% of instruction examples with programmatically generated deduction problems reportedly raises Qwen2.5-7B ProofWriter accuracy by 14 percentage points without increasing example count.",
+      "why_it_matters": "A cheap, verifiable data source could complement expensive teacher-generated traces.",
+      "caveat": "Benchmark-specific results from a preprint; transfer to open-ended reasoning is not established.",
+      "canonical_url": "https://arxiv.org/abs/2612.04365",
+      "source_url": "https://arxiv.org/abs/2612.04365",
+      "publisher": "Laitenberger et al.",
+      "type": "research preprint",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-10-22",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; abstract reviewed",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.04365",
+          "publisher": "Laitenberger et al.",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.CL/new",
+          "publisher": "arXiv",
+          "type": "dated new listings"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.04365",
+      "doi": "10.48550/arXiv.2612.04365",
+      "submission_date": "2026-10-22",
+      "publication_date_basis": "Public new-listing date; submission date separate; first publication elsewhere unknown"
+    },
+    {
+      "id": "ai-news:2612.04379",
+      "title": "MORS uses loss-aware sparse factorization for model compression",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Compression"
+      ],
+      "summary": "The method uses approximate second-order loss information to select sparse weight factors with a curvature-aware orthogonality constraint. Authors report advantages over SVD baselines.",
+      "why_it_matters": "Compression that accounts for model sensitivity may preserve quality better than weight reconstruction alone.",
+      "caveat": "No independent reproduction, actual hardware speed or memory savings established from the abstract.",
+      "canonical_url": "https://arxiv.org/abs/2612.04379",
+      "source_url": "https://arxiv.org/abs/2612.04379",
+      "publisher": "Makhov et al.",
+      "type": "research preprint",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-11-27",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; abstract reviewed",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.04379",
+          "publisher": "Makhov et al.",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.LG/new",
+          "publisher": "arXiv",
+          "type": "dated new listings"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.04379",
+      "doi": "10.48550/arXiv.2612.04379",
+      "submission_date": "2026-11-27",
+      "publication_date_basis": "Public new-listing date; submission date separate; first publication elsewhere unknown"
+    },
+    {
+      "id": "ai-news:2612.04367",
+      "title": "Brain-imaging foundation models train on less heavily aligned data",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Healthcare"
+      ],
+      "summary": "The authors describe preprocessing native-space fMRI and using 22,373 recording hours across 837 studies. In their tests the resulting approach performs roughly on par with template-space pretraining.",
+      "why_it_matters": "Simpler preprocessing could make heterogeneous scientific datasets easier to use.",
+      "caveat": "Seven classification tasks are not evidence of diagnostic utility or broad clinical generalization.",
+      "canonical_url": "https://arxiv.org/abs/2612.04367",
+      "source_url": "https://arxiv.org/abs/2612.04367",
+      "publisher": "Liu et al.",
+      "type": "research preprint",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-11-05",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; abstract reviewed",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.04367",
+          "publisher": "Liu et al.",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.LG/new",
+          "publisher": "arXiv",
+          "type": "dated new listings"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.04367",
+      "doi": "10.48550/arXiv.2612.04367",
+      "submission_date": "2026-11-05",
+      "publication_date_basis": "Public new-listing date; submission date separate; first publication elsewhere unknown"
+    },
+    {
+      "id": "ai-news:2612.04420",
+      "title": "Multi-stakeholder alignment analysis identifies unavoidable tradeoffs",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "ML",
+        "Safety",
+        "Agents",
+        "Governance"
+      ],
+      "summary": "The authors use social-choice and repeated-training models to argue that alignment procedures cannot simultaneously satisfy all desired properties under their assumptions.",
+      "why_it_matters": "Motivates system-level protections that remain effective when preference alignment fails.",
+      "caveat": "The impossibility results depend on formal assumptions; not a proof that all practical alignment is impossible.",
+      "canonical_url": "https://arxiv.org/abs/2612.04420",
+      "source_url": "https://arxiv.org/abs/2612.04420",
+      "publisher": "Sarker et al.",
+      "type": "research preprint",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-01",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; abstract reviewed",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.04420",
+          "publisher": "Sarker et al.",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.AI/new",
+          "publisher": "arXiv",
+          "type": "dated new listings"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.04420",
+      "doi": "10.48550/arXiv.2612.04420",
+      "submission_date": "2026-12-01",
+      "publication_date_basis": "Public new-listing date; submission date separate; first publication elsewhere unknown"
+    },
+    {
+      "id": "ai-news:2612.04415",
+      "title": "InSync trains robot planners to account for action outcomes",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "DL",
+        "ML",
+        "RL",
+        "Robotics"
+      ],
+      "summary": "A training-only state verifier rewards commands that anticipate changes and plans that respond to observed execution outcomes. The authors report improved efficiency and transfer across low-level policies.",
+      "why_it_matters": "Better coordination between a high-level planner and a physical controller may reduce inconsistent commands.",
+      "caveat": "Results are benchmark- and policy-dependent; not a guarantee of safe real-world execution.",
+      "canonical_url": "https://arxiv.org/abs/2612.04415",
+      "source_url": "https://arxiv.org/abs/2612.04415",
+      "publisher": "Yu et al.",
+      "type": "research preprint",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-01",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; abstract reviewed",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.04415",
+          "publisher": "Yu et al.",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.RO/new",
+          "publisher": "arXiv",
+          "type": "dated new listings"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.04415",
+      "doi": "10.48550/arXiv.2612.04415",
+      "submission_date": "2026-12-01",
+      "publication_date_basis": "Public new-listing date; submission date separate; first publication elsewhere unknown"
+    },
+    {
+      "id": "ai-news:2612.04372",
+      "title": "Formal-math study measures how reusable AI-generated proofs are",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Evaluation"
+      ],
+      "summary": "Analysis of Lean theorem dependencies finds that the sampled agent-generated proofs tend to be longer and less modular than human contributions with similarly sized statements.",
+      "why_it_matters": "Correctness alone misses maintainability and cumulative reuse, important for autonomous research.",
+      "caveat": "Observational comparison with limited agent sample; proof length is not a universal quality metric.",
+      "canonical_url": "https://arxiv.org/abs/2612.04372",
+      "source_url": "https://arxiv.org/abs/2612.04372",
+      "publisher": "He et al.",
+      "type": "research preprint",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-11-23",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; abstract reviewed",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.04372",
+          "publisher": "He et al.",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.AI/new",
+          "publisher": "arXiv",
+          "type": "dated new listings"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.04372",
+      "doi": "10.48550/arXiv.2612.04372",
+      "submission_date": "2026-11-23",
+      "publication_date_basis": "Public new-listing date; submission date separate; first publication elsewhere unknown"
+    }
+  ],
+  "technologies": [
+    {
+      "id": "tech-proposal:qwen4-35b-a3b:2026-12-04",
+      "name": "Qwen4-35B-A3B",
+      "aliases": [
+        "Qwen 4 35B A3B"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM"
+      ],
+      "explanation": "Hybrid multimodal sparse model with additional per-layer n-gram embeddings.",
+      "conditional_advantage": "Low active compute may help when the full compressed model and cache fit the available memory.",
+      "best_fit_uses": [
+        "Local coding agents",
+        "Multimodal retrieval and reasoning experiments"
+      ],
+      "tradeoffs": [
+        "Large total weight storage",
+        "Context cost",
+        "Untrusted tool execution"
+      ],
+      "alternatives": [
+        "Qwen3.8-Flash-Next",
+        "Dense multimodal models"
+      ],
+      "hardware_runtime_constraints": "LiteRT integration reports 1M context on a 36 GB Mac in its configuration; other systems and precisions vary. Not a 3B-sized model.",
+      "official_documentation_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "license_uncertainty": "Apache-2.0 on model card; dependencies not audited.",
+      "availability_uncertainty": "Downloadable checkpoint and runtime integrations documented; no execution tested.",
+      "pricing_uncertainty": "Local compute and hosted prices unverified.",
+      "existing_profile_id": null,
+      "profile_relationship": "new_profile_candidate_pending_dedup",
+      "source_links": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "publisher": "Alibaba Qwen Team",
+          "type": "official model card"
+        },
+        {
+          "url": "https://huggingface.co/blog/qwen4",
+          "publisher": "Hugging Face",
+          "type": "official integration announcement"
+        },
+        {
+          "url": "https://huggingface.co/blog/litert-community/qwen4-in-litertlm",
+          "publisher": "LiteRT community",
+          "type": "maintainer technical announcement"
+        }
+      ],
+      "date_checked": "2026-12-04",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    },
+    {
+      "id": "tech-proposal:flung-8b:2026-12-04",
+      "name": "FLUNG 8B",
+      "aliases": [
+        "FLUNG",
+        "FLUNG-8B"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM"
+      ],
+      "explanation": "Language flow transformer with parallel token-block refinement.",
+      "conditional_advantage": "Potentially reduces sequential forward passes when quality remains adequate at lower sampler steps.",
+      "best_fit_uses": [
+        "Noncommercial parallel decoding research",
+        "Sampler ablations"
+      ],
+      "tradeoffs": [
+        "Noncommercial restriction",
+        "Block latency",
+        "Custom model code and limited language evaluation"
+      ],
+      "alternatives": [
+        "Autoregressive 8B models",
+        "Discrete diffusion language models"
+      ],
+      "hardware_runtime_constraints": "PyTorch and Transformers 4.57.6 tested by authors; BF16 CUDA example; 9B including embeddings implies about 18 GB raw BF16 weight storage before overhead.",
+      "official_documentation_url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "license_uncertainty": "Weights and code CC BY-NC 4.0; tokenizer Apache-2.0; no license audit.",
+      "availability_uncertainty": "Weights linked; no independent installation.",
+      "pricing_uncertainty": "No hosted pricing verified; local GPU cost varies.",
+      "existing_profile_id": null,
+      "profile_relationship": "new_profile_candidate_pending_dedup",
+      "source_links": [
+        {
+          "url": "https://huggingface.co/black-forest-labs/flung-8b",
+          "publisher": "Black Forest Labs",
+          "type": "official model card"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.06003",
+          "publisher": "Abdessaied et al.",
+          "type": "research preprint"
+        }
+      ],
+      "date_checked": "2026-12-04",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    },
+    {
+      "id": "tech-proposal:medgemma2:2026-12-04",
+      "name": "MedGemma 2",
+      "aliases": [
+        "MedGemma 2 E4B",
+        "MedGemma 2 26B MoE"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM"
+      ],
+      "explanation": "Medical multimodal foundation models with tool calling and grounding.",
+      "conditional_advantage": "Mixed-precision E4B may enable locally evaluated clinical workflow prototypes when privacy and memory constraints matter.",
+      "best_fit_uses": [
+        "Research prototypes",
+        "Document and imaging workflow evaluation"
+      ],
+      "tradeoffs": [
+        "Clinical error risk",
+        "Regulatory and privacy obligations",
+        "Domain and device variation"
+      ],
+      "alternatives": [
+        "Earlier MedGemma",
+        "Task-specific medical models"
+      ],
+      "hardware_runtime_constraints": "Google estimates 4–5 GB inference memory for mixed-precision E4B; BF16 variants about 18 GB and 58 GB respectively.",
+      "official_documentation_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "license_uncertainty": "Applicable model terms and redistribution conditions not audited.",
+      "availability_uncertainty": "General availability announced; no installation or clinical validation performed.",
+      "pricing_uncertainty": "Cloud and local deployment prices unverified.",
+      "existing_profile_id": null,
+      "profile_relationship": "new_profile_candidate_pending_dedup",
+      "source_links": [
+        {
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "publisher": "Google Research",
+          "type": "official release"
+        }
+      ],
+      "date_checked": "2026-12-04",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    },
+    {
+      "id": "tech-proposal:litert-qwen4:2026-12-04",
+      "name": "LiteRT Qwen 4 integration",
+      "aliases": [
+        "LiteRT-LM Qwen4 support"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM"
+      ],
+      "explanation": "Cross-platform local runtime integration for the new Qwen checkpoint.",
+      "conditional_advantage": "A common packaged model and local API may reduce integration work across supported devices.",
+      "best_fit_uses": [
+        "Local private agent prototypes",
+        "Cross-platform multimodal inference"
+      ],
+      "tradeoffs": [
+        "Nightly software",
+        "Memory and backend variability",
+        "Security of local tool endpoints"
+      ],
+      "alternatives": [
+        "llama.cpp",
+        "MLX",
+        "vLLM"
+      ],
+      "hardware_runtime_constraints": "Maintainer reports 1M context on 36 GB Apple Silicon; RTX acceleration requires compatible backend. No measured performance here.",
+      "official_documentation_url": "https://huggingface.co/blog/litert-community/qwen4-in-litertlm",
+      "license_uncertainty": "Runtime and model dependencies not audited; Qwen checkpoint Apache-2.0.",
+      "availability_uncertainty": "Nightly instructions and checkpoint linked; no installation.",
+      "pricing_uncertainty": "Local resource cost unverified.",
+      "existing_profile_id": "TECH-0145",
+      "profile_relationship": "existing_profile_update_candidate",
+      "source_links": [
+        {
+          "url": "https://huggingface.co/blog/litert-community/qwen4-in-litertlm",
+          "publisher": "LiteRT community",
+          "type": "maintainer technical announcement"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "publisher": "Alibaba Qwen Team",
+          "type": "official model card"
+        }
+      ],
+      "date_checked": "2026-12-04",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    }
+  ],
+  "terms": [
+    {
+      "id": "term-proposal:compression-debt-formal-proofs:2026-12-04",
+      "name": "Compression debt (formal proofs)",
+      "aliases": [
+        "Compression debt"
+      ],
+      "definition": "In the cited formal-math study, a measure of how much proof reasoning remains written out rather than extracted into reusable named lemmas.",
+      "mechanism": "The authors analyze theorem and proof dependencies to quantify conceptual, technical and deductive compression; higher debt indicates less reusable organization.",
+      "usage_tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Evaluation"
+      ],
+      "example": "Two correct Lean proofs establish the same result, but one repeats a long argument instead of invoking a reusable lemma; it may incur more compression debt.",
+      "caveat": "Paper-specific metric, not a general software-debt score or an exact proxy for mathematical value.",
+      "related_existing_ids": [
+        "MLD-0754"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2612.04372",
+          "publisher": "He et al.",
+          "type": "research preprint"
+        }
+      ],
+      "term_origin": "paper_specific_research_concept_new_to_atlas_pending_alias_check",
+      "existing_term_id": null,
+      "date_checked": "2026-12-04",
+      "checked_at": "2026-12-04T14:09:24.355Z",
+      "review_status": "source_checked_pending_publisher_canonical_dedup"
+    }
+  ],
+  "corrections": []
+}
