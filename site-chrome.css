@@ -446,9 +446,9 @@ body > .site-mobile-chrome:not([data-page-label]):has(+ .site-chrome .site-chrom
     .playbook-shell .playbook,
     .tech-shell .tech-card,
     .shell:has(> .site-chrome.nav) article.card,
+    .site-static-fallback__stories > li,
     .shell:has(> .site-chrome.research-site-chrome) .cards > .card,
     .shell:has(> .site-chrome.top) .panel,
-    .site-static-fallback__stories > li,
     :where(#edition-content) .item){
   box-sizing:border-box;
   min-width:0;
@@ -471,8 +471,8 @@ body > .site-mobile-chrome:not([data-page-label]):has(+ .site-chrome .site-chrom
 :is(.playbook-shell .playbook,
     .tech-shell .tech-card,
     .shell:has(> .site-chrome.nav) article.card,
-    .shell:has(> .site-chrome.research-site-chrome) .cards > .card,
     .site-static-fallback__stories > li,
+    .shell:has(> .site-chrome.research-site-chrome) .cards > .card,
     :where(#edition-content) .item):is(:hover,:focus-within){
  border-color:var(--atlas-card-interactive-line);
 }
