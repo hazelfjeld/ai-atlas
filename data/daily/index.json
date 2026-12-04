@@ -476,6 +476,6 @@
     }
   ],
   "last_successful_publish_at": "2026-12-04T15:52:34Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-04 v1 pending production verification; eighteen reviewed news records, eight deferred catalog proposals, partial coverage. Last certified publication clock retained."
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-04 v1 production verified; eighteen reviewed news records, eight deferred catalog proposals, partial coverage. Verified through exact Cloudflare HTTP, hosted browser and GitHack checks."
 }
