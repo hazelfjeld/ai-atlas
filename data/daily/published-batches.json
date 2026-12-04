@@ -2821,7 +2821,7 @@
       "edition_date": "2026-12-04",
       "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_recent_archive_dedup_primary_source_review",
       "status": "partially_published_13_news_5_catalog_deferred",
-      "publication_outcome": "immutable_revision_1_pending_production_verification",
+      "publication_outcome": "immutable_revision_1_cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-04-v1",
       "accepted_news_ids": [
         "ai-news-qwen-qwen4-35b-a3b-2026-12-04",
@@ -2878,10 +2878,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-04T15:25:15Z",
           "note": "Combined edition: 18 source-reviewed stories; 8 deferred catalog proposals. SHA-256 a27c546c65699937b54eb5af28ecb6914eef2c7228a07f4687268eb2a4199525, 47383 bytes."
+        },
+        {
+          "edition": "2026-12-04-v1",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 72a06d52a8747622ed0575a39bb1a205f71400c0 passed Cloudflare workflow 47365005292 on December 4, 2026: 523 exact HTTP assets per hostname across three production hosts, hosted archive reader/permalink, script-free recovery, responsive navigation in both themes and Games checks. Catalog/GitHack workflow 47365005242 passed (606 Node tests and reproducible generated pages/offline). Production workflow completed at 2026-12-04T15:52:34Z. Direct retrieval of the dated permalink was unavailable; hosted archive tests and exact edition HTTP verification establish the release, not a separate manual visit. Immutable edition SHA-256 a27c546c65699937b54eb5af28ecb6914eef2c7228a07f4687268eb2a4199525, 47383 UTF-8 bytes.",
+          "verified_at": "2026-12-04T15:52:34Z"
         }
       ],
-      "production_verified_at": null,
-      "production_verified_revision": null
+      "production_verified_at": "2026-12-04T15:52:34Z",
+      "production_verified_revision": 1,
+      "last_verified_at": "2026-12-04T15:52:34Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-04&revision=1",
+      "production_commit": "72a06d52a8747622ed0575a39bb1a205f71400c0",
+      "production_workflow_run_id": 47365005292,
+      "githack_workflow_run_id": 47365005242,
+      "verification_scope": "Exact main 72a06d52a8747622ed0575a39bb1a205f71400c0 passed Cloudflare workflow 47365005292 on December 4, 2026: 523 exact HTTP assets per hostname across three production hosts, hosted archive reader/permalink, script-free recovery, responsive navigation in both themes and Games checks. Catalog/GitHack workflow 47365005242 passed (606 Node tests and reproducible generated pages/offline). Production workflow completed at 2026-12-04T15:52:34Z. Direct retrieval of the dated permalink was unavailable; hosted archive tests and exact edition HTTP verification establish the release, not a separate manual visit. Immutable edition SHA-256 a27c546c65699937b54eb5af28ecb6914eef2c7228a07f4687268eb2a4199525, 47383 UTF-8 bytes."
     },
     {
       "batch_id": "atlas-daily-20261204-supplement-b",
@@ -2893,7 +2905,7 @@
       "edition_date": "2026-12-04",
       "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_recent_archive_dedup_primary_source_review",
       "status": "partially_published_5_news_3_catalog_deferred",
-      "publication_outcome": "immutable_revision_1_pending_production_verification",
+      "publication_outcome": "immutable_revision_1_cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-04-v1",
       "accepted_news_ids": [
         "ai-news-fujitsu-kozuchi-photon-2026-12-04",
@@ -2932,10 +2944,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-04T15:25:15Z",
           "note": "Combined edition: 18 source-reviewed stories; 8 deferred catalog proposals. SHA-256 a27c546c65699937b54eb5af28ecb6914eef2c7228a07f4687268eb2a4199525, 47383 bytes."
+        },
+        {
+          "edition": "2026-12-04-v1",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 72a06d52a8747622ed0575a39bb1a205f71400c0 passed Cloudflare workflow 47365005292 on December 4, 2026: 523 exact HTTP assets per hostname across three production hosts, hosted archive reader/permalink, script-free recovery, responsive navigation in both themes and Games checks. Catalog/GitHack workflow 47365005242 passed (606 Node tests and reproducible generated pages/offline). Production workflow completed at 2026-12-04T15:52:34Z. Direct retrieval of the dated permalink was unavailable; hosted archive tests and exact edition HTTP verification establish the release, not a separate manual visit. Immutable edition SHA-256 a27c546c65699937b54eb5af28ecb6914eef2c7228a07f4687268eb2a4199525, 47383 UTF-8 bytes.",
+          "verified_at": "2026-12-04T15:52:34Z"
         }
       ],
-      "production_verified_at": null,
-      "production_verified_revision": null
+      "production_verified_at": "2026-12-04T15:52:34Z",
+      "production_verified_revision": 1,
+      "last_verified_at": "2026-12-04T15:52:34Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-04&revision=1",
+      "production_commit": "72a06d52a8747622ed0575a39bb1a205f71400c0",
+      "production_workflow_run_id": 47365005292,
+      "githack_workflow_run_id": 47365005242,
+      "verification_scope": "Exact main 72a06d52a8747622ed0575a39bb1a205f71400c0 passed Cloudflare workflow 47365005292 on December 4, 2026: 523 exact HTTP assets per hostname across three production hosts, hosted archive reader/permalink, script-free recovery, responsive navigation in both themes and Games checks. Catalog/GitHack workflow 47365005242 passed (606 Node tests and reproducible generated pages/offline). Production workflow completed at 2026-12-04T15:52:34Z. Direct retrieval of the dated permalink was unavailable; hosted archive tests and exact edition HTTP verification establish the release, not a separate manual visit. Immutable edition SHA-256 a27c546c65699937b54eb5af28ecb6914eef2c7228a07f4687268eb2a4199525, 47383 UTF-8 bytes."
     }
   ]
 }

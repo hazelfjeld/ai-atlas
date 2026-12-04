@@ -25,4 +25,13 @@ test('December 4 combined edition preserves both batch receipts, source dates an
  assert.equal(index.last_successful_publish_at,[...receipts].reverse().find(r=>r.production_verified_at).production_verified_at);
  const html=fs.readFileSync('whats-new.html','utf8');
  if(!pair.some(r=>r.production_verified_at))assert.ok(!html.includes('href="'+entry.path+'"'),'Pending edition must not displace certified script-free preview');
+ if(pair.some(r=>r.production_verified_at)){
+  assert.ok(pair.every(r=>r.production_verified_at===pair[0].production_verified_at&&r.production_verified_revision===entry.revision),'Both receipts certify the same combined edition');
+  if(index.editions.at(-1).path===entry.path){
+   const block=html.match(/<section class="site-static-fallback" id="scriptfree-daily-archive"[\s\S]*?<\/section>/)?.[0];
+   assert.ok(block?.includes('data-edition-date="'+entry.date+'"'));
+   assert.ok(block.includes('18 reports total'));
+   assert.ok(block.includes('href="'+entry.path+'"'));
+  }
+ }
 });
