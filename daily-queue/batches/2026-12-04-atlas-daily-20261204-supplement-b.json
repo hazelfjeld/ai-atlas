@@ -1,0 +1,469 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261204-supplement-b",
+  "edition_date": "2026-12-04",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-12-04T14:15:51.899Z",
+  "coverage_start": "2026-12-01T00:00:00-06:00",
+  "coverage_end": "2026-12-04T14:15:51.899Z",
+  "coverage_status": "partial",
+  "coverage_note": "Supplement to immutable December 4 batch; bounded Dec 1–4 catch-up and same-day primary source review, not a replacement or complete interval.",
+  "overlap_lookback_start": "2026-12-01T00:00:00-06:00",
+  "sources_checked": [
+    {
+      "url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
+      "publisher": "Fujitsu",
+      "type": "official press release",
+      "status": "success",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "method": "Opened primary page or dated source index; no independent execution."
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "publisher": "Mistral",
+      "type": "official research announcement",
+      "status": "success",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "method": "Opened primary page or dated source index; no independent execution."
+    },
+    {
+      "url": "https://mistral.ai/news/?categories=company",
+      "publisher": "Mistral",
+      "type": "dated news index",
+      "status": "success",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "method": "Opened primary page or dated source index; no independent execution."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "publisher": "Google",
+      "type": "official developer announcement",
+      "status": "success",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "method": "Opened primary page or dated source index; no independent execution."
+    },
+    {
+      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "publisher": "NASA",
+      "type": "official science announcement",
+      "status": "success",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "method": "Opened primary page or dated source index; no independent execution."
+    },
+    {
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "publisher": "Mistral",
+      "type": "technical research report",
+      "status": "success",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "method": "Opened primary page or dated source index; no independent execution."
+    },
+    {
+      "url": "https://mistral.ai/news/content-authenticity/",
+      "publisher": "Mistral",
+      "type": "official release announcement",
+      "status": "success",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "method": "Opened primary page or dated source index; no independent execution."
+    },
+    {
+      "url": "https://docs.mistral.ai/inference/watermarking",
+      "publisher": "Mistral",
+      "type": "official API documentation",
+      "status": "success",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "method": "Opened primary page or dated source index; no independent execution."
+    },
+    {
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "publisher": "Google",
+      "type": "official announcement",
+      "status": "success",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "method": "Opened primary page or dated source index; no independent execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04365",
+      "publisher": "arXiv",
+      "type": "abstract",
+      "status": "success",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "method": "Opened primary page or dated source index; no independent execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04379",
+      "publisher": "arXiv",
+      "type": "abstract",
+      "status": "success",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "method": "Opened primary page or dated source index; no independent execution."
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "error": "Independent repeat opening failed in this supplemental run; does not negate original batch's documented source checks."
+    },
+    {
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "error": "Independent repeat opening failed in this supplemental run; does not negate original batch's documented source checks."
+    }
+  ],
+  "source_health_note": "Original Dec 4 batch checksum recomputed and matched; 29 prior receipts checked for candidate names/IDs; current term manifest and technology/dictionary source indexes checked for candidates. Full alias shards, historical archive source URLs and arXiv metadata coverage remain incomplete.",
+  "coverage_backlog": [
+    "Retain original Dec 4 batch and all older receipts; no successful historical collection cutoff exists, oldest unresolved interval starts Nov 1.",
+    "Recover historical intervals in bounded slices; expand arXiv metadata, independent specialist framework/hardware/security source checks, and canonical aliases before integration.",
+    "No paid APIs, runtime experiments, clinical validation or independent research replication. Two repeat model-card opens failed."
+  ],
+  "tldr": [
+    "Fujitsu's hierarchical inference trial and Mistral's crash simulation preview illustrate specialized alternatives to standard transformer and physics workloads.",
+    "New Gemini instruction-update controls and Mistral provenance marking highlight engineering around agent deployment; NASA's BridgeRNA extends scientific foundation models, with all performance and safety claims limited to the evidence reviewed."
+  ],
+  "news": [
+    {
+      "id": "ai-news:fujitsu:kozuchi-photon:2026-12-04",
+      "title": "Fujitsu trials hierarchical inference architecture and sparse 35B model",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Inference",
+        "Hardware"
+      ],
+      "summary": "Fujitsu describes a model conversion architecture for hierarchical text processing and a separately trained 35B model with approximately 3B active parameters. In its GPU tests on parallel long-document workloads, converted Laguna S 2.1 and Inkling 2 Small achieved 11.4x and 9.3x throughput respectively.",
+      "why_it_matters": "The conversion approach may reduce compute for private long-context workloads if model quality and workload characteristics hold.",
+      "caveat": "Vendor measurements in a specific million-token processing regime; throughput is not interactive decoding latency. Customer trials are not a general release; no public weights, conversion code, pricing or independent replication verified.",
+      "canonical_url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
+      "source_url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
+      "publisher": "Fujitsu",
+      "type": "official press release",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-04T14:15:51.899Z",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "customer proof-of-concept trials",
+      "collection_classification": "same-day",
+      "sources": [
+        {
+          "url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
+          "publisher": "Fujitsu",
+          "type": "official press release"
+        }
+      ],
+      "version": "Kozuchi PHOTON"
+    },
+    {
+      "id": "ai-news:mistral:crashtral:2026-12-03",
+      "title": "Mistral previews a learned surrogate for vehicle crash simulation",
+      "category": "applications",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Scientific ML",
+        "Engineering"
+      ],
+      "summary": "Crashtral predicts deformation, stress and strain of vehicle meshes in frontal impacts. The largest 1.5B model was trained using around 40,000 simulated crashes across eight vehicle designs.",
+      "why_it_matters": "A reusable physics surrogate may help engineers screen design alternatives before spending compute on higher-fidelity simulations.",
+      "caveat": "Early preview, not a certification tool; the scope is frontal impacts, and real-world or out-of-distribution designs still need engineering validation. Open weights are planned for January 2027, not verified as available now.",
+      "canonical_url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "source_url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "publisher": "Mistral",
+      "type": "official research announcement",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-04T14:15:51.899Z",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_research_announcement",
+      "release_status": "early preview; weights planned January 2027",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+          "publisher": "Mistral",
+          "type": "official research announcement"
+        },
+        {
+          "url": "https://mistral.ai/news/?categories=company",
+          "publisher": "Mistral",
+          "type": "dated news index"
+        }
+      ],
+      "version": "Crashtral"
+    },
+    {
+      "id": "ai-news:google:gemini-interactions-system-input:2026-12-03",
+      "title": "Gemini preview allows agent instructions and tools to change without dropping the prefix cache",
+      "category": "agents",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "API",
+        "Inference",
+        "Safety"
+      ],
+      "summary": "The Interactions API introduces a system-input step for changing higher-priority instructions and available tools within a running conversation, while leaving previously cached turns intact.",
+      "why_it_matters": "Long-running agents can adapt to changes in operating policy without repeatedly processing the full conversation.",
+      "caveat": "Preview behavior and savings depend on API support and caching conditions. Model instructions do not enforce permissions; tool authorization, revocation and execution controls must remain outside the model.",
+      "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "publisher": "Google",
+      "type": "official developer announcement",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-04T14:15:51.899Z",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "API preview",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "publisher": "Google",
+          "type": "official developer announcement"
+        }
+      ],
+      "version": "Interactions API system_input"
+    },
+    {
+      "id": "ai-news:nasa:bridgerna:2026-12-01",
+      "title": "NASA releases BridgeRNA biological foundation model",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Biology",
+        "Scientific ML"
+      ],
+      "summary": "NASA describes a downloadable gene-expression model trained with public biological datasets, including data from spaceflight experiments. A public codebase and sample exploration portal accompany the model.",
+      "why_it_matters": "A shared representation could support research into biological effects of spaceflight and exploratory analysis of disease-related gene expression.",
+      "caveat": "Research model, not a clinically validated diagnostic or treatment-selection system. Parameter count, license terms and training cost were not independently verified.",
+      "canonical_url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "source_url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "publisher": "NASA",
+      "type": "official science announcement",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-01",
+      "discovered_at": "2026-12-04T14:15:51.899Z",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_research_announcement",
+      "release_status": "public model and code reported",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+          "publisher": "NASA",
+          "type": "official science announcement"
+        }
+      ],
+      "version": "BridgeRNA"
+    },
+    {
+      "id": "ai-news:mistral:keyrings-textorca:2026-12-02",
+      "title": "Mistral combines text watermark research with deployed provenance marking",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "Safety",
+        "Provenance",
+        "Inference",
+        "Evaluation"
+      ],
+      "summary": "Keyrings uses keyed sampling designed to preserve individual token probabilities; TextOrca estimates watermark evidence with probability-weighted scores. Mistral separately announced output marking and detection interfaces using embedded signals and signed file metadata.",
+      "why_it_matters": "Provenance marking compatible with fast decoding may make voluntary or regulated disclosure easier to integrate.",
+      "caveat": "The reported 91–95% detection at 0.1% target false-positive rate applies to specified 256-token experiments, not arbitrary texts. No mark does not establish human authorship, and marks do not establish factual accuracy; independent robustness and implementation testing remain outstanding.",
+      "canonical_url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "source_url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "publisher": "Mistral",
+      "type": "technical research report",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-02",
+      "discovered_at": "2026-12-04T14:15:51.899Z",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_research_and_release_announcement",
+      "release_status": "technical method reported; hosted marking available per docs",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+          "publisher": "Mistral",
+          "type": "technical research report"
+        },
+        {
+          "url": "https://mistral.ai/news/content-authenticity/",
+          "publisher": "Mistral",
+          "type": "official release announcement"
+        },
+        {
+          "url": "https://docs.mistral.ai/inference/watermarking",
+          "publisher": "Mistral",
+          "type": "official API documentation"
+        }
+      ],
+      "version": "Keyrings / TextOrca"
+    }
+  ],
+  "technologies": [
+    {
+      "id": "tech-proposal:fujitsu-kozuchi-photon:2026-12-04",
+      "name": "Fujitsu Kozuchi PHOTON",
+      "aliases": [
+        "Kozuchi PHOTON",
+        "Parallel Hierarchical Operation for Top-down Networks"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM"
+      ],
+      "explanation": "Hierarchical inference architecture with a reported conversion process for existing transformer models and a native sparse model.",
+      "conditional_advantage": "May improve throughput for batches of extremely long texts in supported conversion and hardware configurations.",
+      "best_fit_uses": [
+        "Enterprise long-document inference",
+        "Private model deployment trials"
+      ],
+      "tradeoffs": [
+        "Vendor-only measurements",
+        "Unverified quality preservation across models",
+        "No verified public conversion implementation"
+      ],
+      "alternatives": [
+        "Standard transformer inference",
+        "Sparse or hierarchical attention",
+        "Prompt caching"
+      ],
+      "hardware_runtime_constraints": "Vendor GPU tests; exact general deployment requirements and latency are not established. CPU evaluation is planned.",
+      "official_documentation_url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
+      "license_uncertainty": "Conversion and native model licensing not verified.",
+      "availability_uncertainty": "Customer proof-of-concept stage; public weights or SDK not confirmed.",
+      "pricing_uncertainty": "Not verified.",
+      "existing_profile_id": null,
+      "profile_relationship": "new_profile_candidate_pending_dedup",
+      "source_links": [
+        {
+          "url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
+          "publisher": "Fujitsu",
+          "type": "official press release"
+        }
+      ],
+      "date_checked": "2026-12-04",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    },
+    {
+      "id": "tech-proposal:mistral-crashtral:2026-12-04",
+      "name": "Mistral Crash Dynamics (Crashtral)",
+      "aliases": [
+        "Crashtral",
+        "Mistral Crash Dynamics"
+      ],
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL"
+      ],
+      "explanation": "Learned physics surrogate for predicting frontal vehicle impact fields from mesh and impact conditions.",
+      "conditional_advantage": "May accelerate early design screening when training coverage and target geometry are sufficiently similar.",
+      "best_fit_uses": [
+        "Automotive design exploration",
+        "Simulation-assisted engineering",
+        "Research on learned physical surrogates"
+      ],
+      "tradeoffs": [
+        "Restricted impact scope",
+        "Simulation-to-reality gap",
+        "Cannot replace safety certification"
+      ],
+      "alternatives": [
+        "Explicit finite-element analysis",
+        "Vehicle-specific surrogate networks"
+      ],
+      "hardware_runtime_constraints": "1.5B largest model; large meshes may require accelerator memory and batching. Public hardware benchmarks and deployment requirements not independently verified.",
+      "official_documentation_url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "license_uncertainty": "Open-weight release announced for January 2027; actual license not yet verified.",
+      "availability_uncertainty": "Early preview; general downloadable weights not verified.",
+      "pricing_uncertainty": "Not verified.",
+      "existing_profile_id": null,
+      "profile_relationship": "new_profile_candidate_pending_dedup",
+      "source_links": [
+        {
+          "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+          "publisher": "Mistral",
+          "type": "official research announcement"
+        },
+        {
+          "url": "https://mistral.ai/news/?categories=company",
+          "publisher": "Mistral",
+          "type": "dated news index"
+        }
+      ],
+      "date_checked": "2026-12-04",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    }
+  ],
+  "terms": [
+    {
+      "id": "term-proposal:distortion-free-watermarking:2026-12-04",
+      "name": "Distortion-free watermarking",
+      "aliases": [
+        "Distribution-preserving watermarking"
+      ],
+      "definition": "A generation watermark that embeds detectable statistical evidence without changing the intended marginal token probabilities under its stated randomness assumptions.",
+      "mechanism": "Instead of biasing logits toward favored tokens, a keyed sampler uses pseudorandom choices drawn from the intended noise distribution; a verifier tests whether the resulting sequence matches keyed statistical evidence.",
+      "usage_tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Safety",
+        "Inference"
+      ],
+      "example": "A text generator uses keyed randomness to pick among its ordinary next-token probabilities. A verifier possessing the matching keys evaluates statistical evidence across the generated passage.",
+      "caveat": "Distribution preservation does not imply unlimited diversity, perfect detection, immunity to editing, or proof of human authorship when detection fails. Guarantees rely on assumptions and operating conditions.",
+      "related_existing_ids": [
+        "MLD-1072",
+        "MLD-0866",
+        "MLD-0414",
+        "MLD-1155"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+          "publisher": "Mistral",
+          "type": "technical research report"
+        }
+      ],
+      "term_origin": "established_research_concept_new_to_atlas_pending_alias_check",
+      "existing_term_id": null,
+      "date_checked": "2026-12-04",
+      "checked_at": "2026-12-04T14:15:51.899Z",
+      "review_status": "source_checked_pending_publisher_canonical_dedup"
+    }
+  ],
+  "corrections": []
+}
