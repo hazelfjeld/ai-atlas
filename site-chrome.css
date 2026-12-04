@@ -2481,3 +2481,26 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
   }
 }
 /* atlas-shared-collection-grid:end */
+
+/* atlas-shared-collection-card-footer:begin */
+/* Follow Discover's flex-column body and trailing action row. Native cards
+   keep their existing evidence disclosures and actions in DOM order. */
+@media screen{
+  :is(.app-shell .story-body,
+      .tech-shell #tech-results > .tech-card,
+      .playbook-shell #playbook-results > .playbook,
+      .shell:has(> .site-chrome.research-site-chrome) #results > .card){
+    display:flex;
+    flex-direction:column;
+  }
+  :is(.app-shell .story-body,
+      .tech-shell #tech-results > .tech-card,
+      .playbook-shell #playbook-results > .playbook,
+      .shell:has(> .site-chrome.research-site-chrome) #results > .card) > :is(.story-footer,.card-actions,.card-bottom){
+    margin-block-start:auto;
+  }
+  /* Preserve the native Technology disclosure-to-action spacing after the
+     action row's former fixed top margin becomes flexible. */
+  .tech-shell #tech-results > .tech-card > details{margin-block-end:13px}
+}
+/* atlas-shared-collection-card-footer:end */
