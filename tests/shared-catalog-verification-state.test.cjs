@@ -24,6 +24,9 @@ for (const [file,statusId,searchId,filterId,resetId,exportId,resultsId,recoveryH
       remove() {}
     }
     const get = id => { if (!nodes.has(id)) nodes.set(id,new Element()); return nodes.get(id); };
+    const fallbackId = file === 'technologies.js' ? 'scriptfree-technology-catalog' :
+      file === 'playbooks.js' ? 'scriptfree-playbook-catalog' : null;
+    if (fallbackId) get(fallbackId).hidden = false;
     const status = get(statusId);
     status.textContent = 'Loading and verifying catalog…';
     get(exportId).disabled = file !== 'checkpoint.js';
@@ -46,6 +49,7 @@ for (const [file,statusId,searchId,filterId,resetId,exportId,resultsId,recoveryH
     };
     exercise();
     assert.equal(status.textContent,'Loading and verifying catalog…');
+    if (fallbackId) assert.equal(get(fallbackId).hidden,false,'Pending catalog retains native links');
     assert.equal(get(resultsId).children.length,0);
     assert.equal(exports,0);
     assert.equal(get(exportId).disabled,true);
@@ -56,6 +60,7 @@ for (const [file,statusId,searchId,filterId,resetId,exportId,resultsId,recoveryH
     assert.match(failure,/No (?:incomplete catalog|partial data|unverified partial data)/);
     exercise();
     assert.equal(status.textContent,failure);
+    if (fallbackId) assert.equal(get(fallbackId).hidden,false,'Failed verification retains native links');
     assert.equal(get(resultsId).children.length,0);
     assert.equal(exports,0);
     assert.equal(get(exportId).disabled,true);

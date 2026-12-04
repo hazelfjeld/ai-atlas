@@ -62,6 +62,7 @@ async function load() {
   catalogReady = true;
   render();
   $('export').disabled = false;
+  $('scriptfree-playbook-catalog').hidden = true;
  } catch(error) {
   catalogReady = false;
   $('export').disabled = true;

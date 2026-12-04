@@ -154,6 +154,7 @@ async function start() {
   }
   catalogReady = true;
   render(); anchor();
+  $('scriptfree-technology-catalog').hidden = true;
  } catch(error) {
   catalogReady = false;
   $('tech-export').disabled = true;

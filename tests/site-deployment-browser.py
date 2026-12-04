@@ -4663,15 +4663,34 @@ with sync_playwright() as p:
         live_page=browser.new_page(viewport={'width':390,'height':844})
         live_page.goto(base+route)
         live_page.locator(search_control).wait_for(state='visible')
-        if route == 'research.html':
-            live_page.wait_for_function("document.documentElement.classList.contains('atlas-research-ready')")
+        fallback = live_page.locator('section.site-static-fallback')
+        fallback.wait_for(state='hidden')
         check('Enhanced catalog keeps real search '+route,
               live_page.locator('html.atlas-enhanced').count()==1
               and live_page.locator(search_control).is_visible()
-              and (live_page.locator('#scriptfree-research-catalog').is_hidden()
-                   if route == 'research.html'
-                   else live_page.locator('section.site-static-fallback').count()==0))
+              and fallback.count()==1 and fallback.is_hidden())
         live_page.close()
+
+    # The native links must remain available even with JavaScript enabled
+    # when the reader itself fails to load or the catalog request fails.
+    for scheme in ('light','dark'):
+        for route, reader, resource in (
+            ('technologies.html','technologies.js','technology/index.html'),
+            ('playbooks.html','playbooks.js','data/playbooks-01.json'),
+        ):
+            for blocked in (reader, 'publication.json'):
+                context = browser.new_context(viewport={'width':390,'height':844}, color_scheme=scheme)
+                page = context.new_page()
+                page.route('**/'+blocked, lambda request: request.abort())
+                page.goto(base+route)
+                fallback = page.locator('section.site-static-fallback')
+                if blocked == 'publication.json':
+                    page.get_by_role('button', name='Retry loading').wait_for(state='visible')
+                check('Interrupted native catalog retains links '+route+' '+scheme+' '+blocked,
+                      fallback.count()==1 and fallback.is_visible()
+                      and fallback.locator('a[href="'+resource+'"]').is_visible()
+                      and fallback.evaluate('el => el.getBoundingClientRect().right <= document.documentElement.clientWidth+1'))
+                context.close()
 
     # A keyboard skip on mobile must land below the same shared sticky header
     # on Discover, news, article, Games and generated reference routes. Verify
