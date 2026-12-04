@@ -1,0 +1,927 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-04",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-04T15:25:15Z",
+  "coverage": {
+    "start": "2026-12-01T00:00:00-06:00",
+    "end": "2026-12-04T14:15:51.899Z",
+    "status": "partial",
+    "note": "Eighteen source-reviewed news reports from two bounded December 4 batches. Six arXiv papers were publicly listed December 4; submission dates are retained separately. FLUNG's direct model card could not be reopened, so the paper and official lab activity were used and sampler-specific throughput omitted. Vendor and author results are not independently replicated. Six technology and two term proposals remain deferred pending canonical alias, licensing, related-ID and generated-catalog validation. Coverage partial; no successful collection cutoff advanced.",
+    "sources_checked": [
+      {
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://huggingface.co/blog/qwen4",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://huggingface.co/blog/litert-community/qwen4-in-litertlm",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://huggingface.co/black-forest-labs/flung-8b",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.06003",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls?ftag=YHF4eb9d17",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.04365",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/new",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.04379",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/new",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.04367",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.04420",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.AI/new",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.04415",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.RO/new",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.04372",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://huggingface.co/blog",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CV/new",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "method": "Opened dated source page, model card, release note or abstract; no independent execution"
+      },
+      {
+        "url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
+        "publisher": "Fujitsu",
+        "type": "official press release",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:15:51.899Z",
+        "method": "Opened primary page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+        "publisher": "Mistral",
+        "type": "official research announcement",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:15:51.899Z",
+        "method": "Opened primary page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://mistral.ai/news/?categories=company",
+        "publisher": "Mistral",
+        "type": "dated news index",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:15:51.899Z",
+        "method": "Opened primary page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "publisher": "Google",
+        "type": "official developer announcement",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:15:51.899Z",
+        "method": "Opened primary page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+        "publisher": "NASA",
+        "type": "official science announcement",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:15:51.899Z",
+        "method": "Opened primary page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "publisher": "Mistral",
+        "type": "technical research report",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:15:51.899Z",
+        "method": "Opened primary page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://mistral.ai/news/content-authenticity/",
+        "publisher": "Mistral",
+        "type": "official release announcement",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:15:51.899Z",
+        "method": "Opened primary page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://docs.mistral.ai/inference/watermarking",
+        "publisher": "Mistral",
+        "type": "official API documentation",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:15:51.899Z",
+        "method": "Opened primary page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "publisher": "Google",
+        "type": "official announcement",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:15:51.899Z",
+        "method": "Opened primary page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.04365",
+        "publisher": "arXiv",
+        "type": "abstract",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:15:51.899Z",
+        "method": "Opened primary page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.04379",
+        "publisher": "arXiv",
+        "type": "abstract",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-04T14:15:51.899Z",
+        "method": "Opened primary page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://huggingface.co/blog/qwen4",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.06003",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://www.minimax.io/blog/forge-v2",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.04365",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.04379",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.04367",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.04420",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.04415",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.04372",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Primary announcement, official tagged release, hearing record or author abstract; no independent runtime replication"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.AI/new",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Dated public listing or corroborating official release evidence"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/new",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Dated public listing or corroborating official release evidence"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/new",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Dated public listing or corroborating official release evidence"
+      },
+      {
+        "url": "https://arxiv.org/list/cs.RO/new",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Dated public listing or corroborating official release evidence"
+      },
+      {
+        "url": "https://github.com/QwenLM/Qwen4",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Dated public listing or corroborating official release evidence"
+      },
+      {
+        "url": "https://huggingface.co/black-forest-labs",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Dated public listing or corroborating official release evidence"
+      },
+      {
+        "url": "https://mistral.ai/news/content-authenticity/",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Dated public listing or corroborating official release evidence"
+      },
+      {
+        "url": "https://mistral.ai/news/?categories=company",
+        "status": "publisher_reviewed",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "method": "Dated public listing or corroborating official release evidence"
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&max_results=1",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "error": "Metadata API unavailable; category listings substituted."
+      },
+      {
+        "url": "https://github.com/hazelfjeld/ai-atlas/blob/main/technology/manifest.json",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-04T14:09:24.355Z",
+        "error": "404 on guessed manifest path; publication and technology source index read instead; full alias shards outstanding."
+      },
+      {
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-04T14:15:51.899Z",
+        "error": "Independent repeat opening failed in this supplemental run; does not negate original batch's documented source checks."
+      },
+      {
+        "url": "https://huggingface.co/black-forest-labs/flung-8b",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-04T14:15:51.899Z",
+        "error": "Independent repeat opening failed in this supplemental run; does not negate original batch's documented source checks."
+      },
+      {
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "error": "Publisher could not reopen direct source; alternate first-party announcement or author paper reviewed."
+      },
+      {
+        "url": "https://huggingface.co/black-forest-labs/flung-8b",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "error": "Publisher could not reopen direct source; alternate first-party announcement or author paper reviewed."
+      },
+      {
+        "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-04T15:25:15Z",
+        "error": "Publisher could not reopen direct source; alternate first-party announcement or author paper reviewed."
+      }
+    ]
+  },
+  "tldr": [
+    "Sparse and parallel language models, medical tools and agent-training infrastructure lead the model reports.",
+    "New papers examine symbolic deduction data, model compression, formal proof reuse, multi-stakeholder alignment and robot planning; industry reports cover inference conversion, crash simulation and provenance."
+  ],
+  "news": [
+    {
+      "id": "ai-news-qwen-qwen4-35b-a3b-2026-12-04",
+      "title": "Qwen 4 combines sparse experts with layer-specific token-pattern embeddings",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Multimodal",
+        "Inference"
+      ],
+      "summary": "The new multimodal checkpoint supports text, image and video inputs and a million-token context. Hugging Face describes about 35B main parameters, 3.8B active per token and another 20.5B embedding parameters.",
+      "why_it_matters": "Sparse compute and lookup-heavy architecture offer a different path to local agent inference.",
+      "caveat": "Active parameter count is not storage size; long context, weights, hardware and precision determine memory. No independent tests.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "weights available per model card",
+      "source_url": "https://huggingface.co/blog/qwen4",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:qwen:qwen4-35b-a3b:2026-12-04",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-bfl-flung-8b-2026-12-04",
+      "title": "Black Forest Labs applies flow-based parallel decoding to language",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Inference"
+      ],
+      "summary": "Black Forest Labs reports training an 8B language flow model on roughly one trillion text tokens. The model refines blocks in parallel, rather than committing to one next token at a time.",
+      "why_it_matters": "A downloadable research checkpoint permits controlled comparisons of parallel and sequential generation.",
+      "caveat": "Tokens per forward pass are not wall-clock tokens per second. English-heavy evaluation; CC BY-NC 4.0 weights and code restrict commercial use. The model card could not be reopened; the paper and official lab activity confirm the release, but the sampler-specific throughput figure is omitted.",
+      "review_status": "publisher_reviewed_author_preprint_and_release",
+      "release_status": "research checkpoint announced; paper reviewed",
+      "source_url": "https://arxiv.org/abs/2612.06003",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:bfl:flung-8b:2026-12-04",
+      "publication_date_precision": "day",
+      "submission_date": "2026-12-03",
+      "publication_date_basis": "Model release reported December 4; paper submitted December 3",
+      "arxiv_id": "2612.06003"
+    },
+    {
+      "id": "ai-news-google-medgemma2-2026-12-03",
+      "title": "MedGemma 2 adds medical tool calling in server and edge variants",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Healthcare",
+        "Multimodal"
+      ],
+      "summary": "Google announces a 26B MoE with 4B active parameters and an E4B model, adding grounding and medical tool interfaces. A mixed-precision edge build is reported to use approximately 4–5 GB inference memory.",
+      "why_it_matters": "Developers can evaluate locally hosted medical workflow components on different hardware tiers.",
+      "caveat": "Developer foundation models are not validated diagnostic devices; clinical safety, privacy, local regulation and accuracy need separate evaluation.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "general availability announced",
+      "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "publication_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:google:medgemma2:2026-12-03",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-salesforce-sov-omni-1-mini-2026-12-03",
+      "title": "Salesforce combines speech recognition and reasoning in an agentic model",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Audio",
+        "Agents"
+      ],
+      "summary": "SOV-Omni-1-Mini pairs a speech encoder with a Gemma 4 31B backbone to reason over audio and call tools. The announced voice-conversation harness uses an external speech synthesizer.",
+      "why_it_matters": "Direct audio understanding can preserve information discarded by a transcript-only pipeline.",
+      "caveat": "Not an end-to-end audio-output model; latency, authorization and accuracy need independent testing. Apache-2.0 weight release is reported by the publisher.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "weights announced",
+      "source_url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+      "publication_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:salesforce:sov-omni-1-mini:2026-12-03",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-minimax-forge-v2-2026-12-04",
+      "title": "MiniMax details scheduling and distillation for cluster-scale agent RL",
+      "category": "training",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "RL",
+        "Infrastructure"
+      ],
+      "summary": "Forge V2 describes predictive scheduling, separated vision encoding, checkpoint services and a standard agent-harness gateway. The report describes training at 3T parameter and 10,000-accelerator scale.",
+      "why_it_matters": "Rollout scheduling and teacher allocation can dominate the efficiency of long-horizon reinforcement learning.",
+      "caveat": "First-party engineering account, not independent benchmarks or evidence that the complete stack is publicly downloadable.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "technical report; software availability not established",
+      "source_url": "https://www.minimax.io/blog/forge-v2",
+      "publication_date": "2026-12-04",
+      "event_date": null,
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:minimax:forge-v2:2026-12-04",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-llamacpp-v1-1-1",
+      "title": "llama.cpp updates model support and decision-model interfaces",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Inference",
+        "Tools"
+      ],
+      "summary": "Version 1.1.1 adds model formats including Qwen4 and Ergo, revises pooling and attention-scope APIs, and supports background shell-tool tasks in the server.",
+      "why_it_matters": "Local runtimes gain model compatibility and more flexible execution interfaces.",
+      "caveat": "API changes may require client migration; tool execution should be isolated and authorized. No runtime tests performed.",
+      "review_status": "publisher_reviewed_tagged_release",
+      "release_status": "tagged release listed",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:llamacpp:v1.1.1",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-us-senate-nvidia-export-oversight-2026-12-03",
+      "title": "Senate hearing scrutinizes AI accelerator export controls",
+      "category": "governance",
+      "tags": [
+        "AI",
+        "Hardware",
+        "Governance",
+        "Security"
+      ],
+      "summary": "The Senate Banking Committee held oversight proceedings on AI export restrictions with NVIDIA's CEO as witness; the committee also published minority questioning.",
+      "why_it_matters": "Chip distribution and compliance obligations affect infrastructure access and governance.",
+      "caveat": "Hearing testimony and allegations are not adjudicated findings; this is not a new export rule or proof of illegal diversion.",
+      "review_status": "publisher_reviewed_official_hearing",
+      "release_status": "hearing held",
+      "source_url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "publication_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:us-senate:nvidia-export-oversight:2026-12-03",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-2612-04365",
+      "title": "Program-generated deduction examples improve tested small-model reasoning",
+      "category": "training",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM"
+      ],
+      "summary": "Replacing 5–10% of instruction examples with programmatically generated deduction problems reportedly raises Qwen2.5-7B ProofWriter accuracy by 14 percentage points without increasing example count.",
+      "why_it_matters": "A cheap, verifiable data source could complement expensive teacher-generated traces.",
+      "caveat": "Benchmark-specific results from a preprint; transfer to open-ended reasoning is not established.",
+      "review_status": "publisher_reviewed_author_preprint",
+      "release_status": "preprint; abstract reviewed",
+      "source_url": "https://arxiv.org/abs/2612.04365",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-10-22",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:2612.04365",
+      "publication_date_precision": "day",
+      "submission_date": "2026-10-22",
+      "publication_date_basis": "Public new-listing date; submission date separate; first publication elsewhere unknown",
+      "arxiv_id": "2612.04365",
+      "doi": "10.48550/arXiv.2612.04365"
+    },
+    {
+      "id": "ai-news-2612-04379",
+      "title": "MORS uses loss-aware sparse factorization for model compression",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Compression"
+      ],
+      "summary": "The method uses approximate second-order loss information to select sparse weight factors with a curvature-aware orthogonality constraint. Authors report advantages over SVD baselines.",
+      "why_it_matters": "Compression that accounts for model sensitivity may preserve quality better than weight reconstruction alone.",
+      "caveat": "No independent reproduction, actual hardware speed or memory savings established from the abstract.",
+      "review_status": "publisher_reviewed_author_preprint",
+      "release_status": "preprint; abstract reviewed",
+      "source_url": "https://arxiv.org/abs/2612.04379",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-11-27",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:2612.04379",
+      "publication_date_precision": "day",
+      "submission_date": "2026-11-27",
+      "publication_date_basis": "Public new-listing date; submission date separate; first publication elsewhere unknown",
+      "arxiv_id": "2612.04379",
+      "doi": "10.48550/arXiv.2612.04379"
+    },
+    {
+      "id": "ai-news-2612-04367",
+      "title": "Brain-imaging foundation models train on less heavily aligned data",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Healthcare"
+      ],
+      "summary": "The authors describe preprocessing native-space fMRI and using 22,373 recording hours across 837 studies. In their tests the resulting approach performs roughly on par with template-space pretraining.",
+      "why_it_matters": "Simpler preprocessing could make heterogeneous scientific datasets easier to use.",
+      "caveat": "Seven classification tasks are not evidence of diagnostic utility or broad clinical generalization.",
+      "review_status": "publisher_reviewed_author_preprint",
+      "release_status": "preprint; abstract reviewed",
+      "source_url": "https://arxiv.org/abs/2612.04367",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-11-05",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:2612.04367",
+      "publication_date_precision": "day",
+      "submission_date": "2026-11-05",
+      "publication_date_basis": "Public new-listing date; submission date separate; first publication elsewhere unknown",
+      "arxiv_id": "2612.04367",
+      "doi": "10.48550/arXiv.2612.04367"
+    },
+    {
+      "id": "ai-news-2612-04420",
+      "title": "Multi-stakeholder alignment analysis identifies unavoidable tradeoffs",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "ML",
+        "Safety",
+        "Agents",
+        "Governance"
+      ],
+      "summary": "The authors use social-choice and repeated-training models to argue that alignment procedures cannot simultaneously satisfy all desired properties under their assumptions.",
+      "why_it_matters": "Motivates system-level protections that remain effective when preference alignment fails.",
+      "caveat": "The impossibility results depend on formal assumptions; not a proof that all practical alignment is impossible.",
+      "review_status": "publisher_reviewed_author_preprint",
+      "release_status": "preprint; abstract reviewed",
+      "source_url": "https://arxiv.org/abs/2612.04420",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-12-01",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:2612.04420",
+      "publication_date_precision": "day",
+      "submission_date": "2026-12-01",
+      "publication_date_basis": "Public new-listing date; submission date separate; first publication elsewhere unknown",
+      "arxiv_id": "2612.04420",
+      "doi": "10.48550/arXiv.2612.04420"
+    },
+    {
+      "id": "ai-news-2612-04415",
+      "title": "InSync trains robot planners to account for action outcomes",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "DL",
+        "ML",
+        "RL",
+        "Robotics"
+      ],
+      "summary": "A training-only state verifier rewards commands that anticipate changes and plans that respond to observed execution outcomes. The authors report improved efficiency and transfer across low-level policies.",
+      "why_it_matters": "Better coordination between a high-level planner and a physical controller may reduce inconsistent commands.",
+      "caveat": "Results are benchmark- and policy-dependent; not a guarantee of safe real-world execution.",
+      "review_status": "publisher_reviewed_author_preprint",
+      "release_status": "preprint; abstract reviewed",
+      "source_url": "https://arxiv.org/abs/2612.04415",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-12-01",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:2612.04415",
+      "publication_date_precision": "day",
+      "submission_date": "2026-12-01",
+      "publication_date_basis": "Public new-listing date; submission date separate; first publication elsewhere unknown",
+      "arxiv_id": "2612.04415",
+      "doi": "10.48550/arXiv.2612.04415"
+    },
+    {
+      "id": "ai-news-2612-04372",
+      "title": "Formal-math study measures how reusable AI-generated proofs are",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Evaluation"
+      ],
+      "summary": "Analysis of Lean theorem dependencies finds that the sampled agent-generated proofs tend to be longer and less modular than human contributions with similarly sized statements.",
+      "why_it_matters": "Correctness alone misses maintainability and cumulative reuse, important for autonomous research.",
+      "caveat": "Observational comparison with limited agent sample; proof length is not a universal quality metric.",
+      "review_status": "publisher_reviewed_author_preprint",
+      "release_status": "preprint; abstract reviewed",
+      "source_url": "https://arxiv.org/abs/2612.04372",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-11-23",
+      "discovered_at": "2026-12-04T14:09:24.355Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:2612.04372",
+      "publication_date_precision": "day",
+      "submission_date": "2026-11-23",
+      "publication_date_basis": "Public new-listing date; submission date separate; first publication elsewhere unknown",
+      "arxiv_id": "2612.04372",
+      "doi": "10.48550/arXiv.2612.04372"
+    },
+    {
+      "id": "ai-news-fujitsu-kozuchi-photon-2026-12-04",
+      "title": "Fujitsu trials hierarchical inference architecture and sparse 35B model",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Inference",
+        "Hardware"
+      ],
+      "summary": "Fujitsu describes a model conversion architecture for hierarchical text processing and a separately trained 35B model with approximately 3B active parameters. In its GPU tests on parallel long-document workloads, converted Laguna S 2.1 and Inkling 2 Small achieved 11.4x and 9.3x throughput respectively.",
+      "why_it_matters": "The conversion approach may reduce compute for private long-context workloads if model quality and workload characteristics hold.",
+      "caveat": "Vendor measurements in a specific million-token processing regime; throughput is not interactive decoding latency. Customer trials are not a general release; no public weights, conversion code, pricing or independent replication verified.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "customer proof-of-concept trials",
+      "source_url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-04T14:15:51.899Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:fujitsu:kozuchi-photon:2026-12-04",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-mistral-crashtral-2026-12-03",
+      "title": "Mistral previews a learned surrogate for vehicle crash simulation",
+      "category": "applications",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Scientific ML",
+        "Engineering"
+      ],
+      "summary": "Crashtral predicts deformation, stress and strain of vehicle meshes in frontal impacts. The largest 1.5B model was trained using around 40,000 simulated crashes across eight vehicle designs.",
+      "why_it_matters": "A reusable physics surrogate may help engineers screen design alternatives before spending compute on higher-fidelity simulations.",
+      "caveat": "Early preview, not a certification tool; the scope is frontal impacts, and real-world or out-of-distribution designs still need engineering validation. Open weights are planned for January 2027, not verified as available now.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "early preview; weights planned January 2027",
+      "source_url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "publication_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-04T14:15:51.899Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:mistral:crashtral:2026-12-03",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-google-gemini-interactions-system-input-2026-12-03",
+      "title": "Gemini preview allows agent instructions and tools to change without dropping the prefix cache",
+      "category": "agents",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "API",
+        "Inference",
+        "Safety"
+      ],
+      "summary": "The Interactions API introduces a system-input step for changing higher-priority instructions and available tools within a running conversation, while leaving previously cached turns intact.",
+      "why_it_matters": "Long-running agents can adapt to changes in operating policy without repeatedly processing the full conversation.",
+      "caveat": "Preview behavior and savings depend on API support and caching conditions. Model instructions do not enforce permissions; tool authorization, revocation and execution controls must remain outside the model.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "API preview",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "publication_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-04T14:15:51.899Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:google:gemini-interactions-system-input:2026-12-03",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-nasa-bridgerna-2026-12-01",
+      "title": "NASA releases BridgeRNA biological foundation model",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Biology",
+        "Scientific ML"
+      ],
+      "summary": "NASA describes a downloadable gene-expression model trained with public biological datasets, including data from spaceflight experiments. A public codebase and sample exploration portal accompany the model.",
+      "why_it_matters": "A shared representation could support research into biological effects of spaceflight and exploratory analysis of disease-related gene expression.",
+      "caveat": "Research model, not a clinically validated diagnostic or treatment-selection system. Parameter count, license terms and training cost were not independently verified.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "public model and code reported",
+      "source_url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "publication_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "discovered_at": "2026-12-04T14:15:51.899Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:nasa:bridgerna:2026-12-01",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-mistral-keyrings-textorca-2026-12-02",
+      "title": "Mistral combines text watermark research with deployed provenance marking",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "Safety",
+        "Provenance",
+        "Inference",
+        "Evaluation"
+      ],
+      "summary": "Keyrings uses keyed sampling designed to preserve individual token probabilities; TextOrca estimates watermark evidence with probability-weighted scores. Mistral separately announced output marking and detection interfaces using embedded signals and signed file metadata.",
+      "why_it_matters": "Provenance marking compatible with fast decoding may make voluntary or regulated disclosure easier to integrate.",
+      "caveat": "The reported 91–95% detection at 0.1% target false-positive rate applies to specified 256-token experiments, not arbitrary texts. No mark does not establish human authorship, and marks do not establish factual accuracy; independent robustness and implementation testing remain outstanding. The marking and detection metrics are vendor-reported.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "technical method reported; hosted marking available per docs",
+      "source_url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "publication_date": "2026-12-02",
+      "event_date": "2026-12-02",
+      "discovered_at": "2026-12-04T14:15:51.899Z",
+      "added_to_atlas_at": "2026-12-04T15:25:15Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:mistral:keyrings-textorca:2026-12-02",
+      "publication_date_precision": "day"
+    }
+  ],
+  "technologies": [],
+  "terms": [],
+  "site_changes": [],
+  "corrections": []
+}
