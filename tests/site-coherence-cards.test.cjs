@@ -1068,20 +1068,33 @@ test('script-free native catalogs offer source links instead of inert search and
   for(const [route,required] of Object.entries(routes)){
     const html=fs.readFileSync(path.join(__dirname,'..',route),'utf8');
     assert.ok(html.includes('<script src="site-theme.js"></script>'),route+' must set shared enhancement state');
-    // Research progressively enhances the same verified cards while loading;
-    // other native catalogs expose them only in no-JavaScript mode.
-    const research=route==='research.html';
-    if(research){
-      assert.match(html, /<section class="site-static-fallback" id="scriptfree-research-catalog"/,route+' needs first-paint preview');
+    // All three catalogs expose ordinary HTML until verified rendering succeeds.
+    const fallbackIds = {
+      'research.html':'scriptfree-research-catalog',
+      'playbooks.html':'scriptfree-playbook-catalog',
+      'technologies.html':'scriptfree-technology-catalog'
+    };
+    const id = fallbackIds[route];
+    const fallback = html.match(new RegExp('<section class="site-static-fallback" id="'+id+'"[^>]*>[\\s\\S]*?<\\/section>'));
+    assert.ok(fallback,route+' needs a first-paint native fallback');
+    assert.equal((html.match(new RegExp('id="'+id+'"','g'))||[]).length,1,route+' must expose exactly one fallback');
+    assert.doesNotMatch(fallback[0].split('>')[0],/\s(?:hidden|inert|aria-hidden)(?:\s|=|$)/,route+' native fallback must start visible');
+    assert.doesNotMatch(html, /<noscript\b[^>]*>(?:(?!<\/noscript>)[\s\S])*?<section class="site-static-fallback"/,route+' fallback must not depend on scripts being disabled');
+    if(route==='research.html'){
       assert.match(html, /html\.atlas-research-ready #scriptfree-research-catalog\{display:none!important\}/,
         route+' must hide the preview only on verified hydration');
     }else{
-      assert.match(html, /<noscript><section class="site-static-fallback"/,route+' needs native visible fallback');
+      const runtime=fs.readFileSync(path.join(__dirname,'..',route.replace('.html','.js')),'utf8');
+      const hide="$('"+id+"').hidden = true;";
+      assert.equal(runtime.split(hide).length,2,route+' must hide native links exactly once');
+      const ready=runtime.indexOf('catalogReady = true;');
+      const render=runtime.indexOf('render();',ready);
+      const handoff=runtime.indexOf(hide);
+      const failure=runtime.indexOf('} catch(error) {',handoff);
+      assert.ok(ready>=0 && render>ready && handoff>render && failure>handoff,
+        route+' may hide native links only after verified rendering, before the failure handler');
     }
     assert.ok(html.includes('class="site-js-only"'),route+' must hide controls when scripts are absent');
-    const fallback=research
-      ? html.match(/<section class="site-static-fallback" id="scriptfree-research-catalog"[\s\S]*?<\/section>/)
-      : html.match(/<noscript><section class="site-static-fallback"[\s\S]*?<\/section><\/noscript>/);
     assert.ok(fallback,route+' must expose published source links');
     for(const href of required){
       assert.ok(fallback[0].includes('href="'+href+'"'),route+' missing '+href);
