@@ -72,3 +72,38 @@ test('pending archive controls use neutral initial copy across Discover and the 
  assert.match(h,/<div id="edition-content" aria-busy="true">/);
  assert.match(h,/<section class="site-static-fallback" id="scriptfree-daily-archive"/);
 });
+
+test('Technology and Playbooks reuse source-faithful native preview cards before verified rendering',()=>{
+ const tech=fs.readFileSync('technologies.html','utf8'),playbooks=fs.readFileSync('playbooks.html','utf8');
+ const pairs=[
+  [tech,'scriptfree-technology-catalog','data/technologies-01.json','Browse the full technology catalog'],
+  [playbooks,'scriptfree-playbook-catalog','data/playbooks-01.json','Browse all 20 published playbooks']
+ ];
+ for(const [html,id,source,heading] of pairs){
+  const start=html.indexOf('<section class="site-static-fallback" id="'+id+'"');
+  assert.ok(start>=0);
+  const native=html.slice(start,html.indexOf('</section>',start));
+  const preview=native.match(/<ol class="site-static-fallback__stories" data-catalog-date="2026-11-01">([\s\S]*?)<\/ol>/);
+  assert.ok(preview,id+' uses the same native card grid as news and Research');
+  assert.ok(native.indexOf('</ol>')<native.indexOf(heading));
+  assert.ok(native.indexOf(heading)<native.indexOf('site-static-fallback__links'));
+  const records=JSON.parse(fs.readFileSync(source,'utf8')).slice(0,3);
+  const cards=[...preview[1].matchAll(/<li><article>([\s\S]*?)<\/article><\/li>/g)].map(x=>x[1]);
+  assert.equal(cards.length,3);
+  for(const [i,row] of records.entries()){
+   const card=cards[i];
+   if(row.id.startsWith('TECH-')){
+    const href=card.match(/<h3><a href="(technology\/[^"]+)">/);
+    assert.ok(href&&href[1].startsWith('technology/'+row.id+'-'));
+    assert.ok(fs.existsSync(href[1]));
+    assert.ok(card.includes('>'+esc(row.name)+'</a></h3>'));
+    assert.ok(card.includes('<p>'+esc(row.what)+'</p>'));
+    assert.ok(card.includes('<small>'+esc(row.evidence_status)+' · '+esc(row.watch_out)+'</small>'));
+   }else{
+    assert.ok(card.includes('<h3>'+esc(row.title)+'</h3>'));
+    assert.ok(card.includes('<p>'+esc(row.problem)+' '+esc(row.first_step)+'</p>'));
+    assert.ok(card.includes('<small>'+esc(row.status)+' · '+esc(row.caveat)+'</small>'));
+   }
+  }
+ }
+});
