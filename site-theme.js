@@ -767,6 +767,24 @@ if (typeof window !== 'undefined' && window.addEventListener) {
 
 /* Use the existing canonical selected link as the standalone workspace
    breadcrumb, matching Discover without introducing duplicate navigation. */
+// Catalog totals come from the same validated rows as Discover's first-paint
+// rail. Native pages use them without fetching a manifest or changing labels.
+function syncSharedNativeCatalogCounts(primary) {
+  if (!primary || typeof primary.querySelectorAll !== 'function') return;
+  /* atlas-native-catalog-counts:begin */
+  const counts = {"index.html#/dictionary":1345,"index.html#/technologies":303};
+  /* atlas-native-catalog-counts:end */
+  for (const link of primary.querySelectorAll('a[href]')) {
+    const route = link.getAttribute('href').replace(/^\.\.\//, '');
+    if (!Object.hasOwn(counts, route)) continue;
+    const count = counts[route].toLocaleString('en-US');
+    link.setAttribute('data-atlas-catalog-count', count);
+    // Keep the destination name unchanged; expose the visual count separately.
+    link.setAttribute('aria-label', link.textContent.trim());
+    link.setAttribute('aria-description', count + ' catalog records');
+  }
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   // Discover has no native .site-mobile-chrome element. Normalize its
   // script-free navigation before the early return, then again for generated
@@ -807,6 +825,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // links, mobile drawer and script-free navigation remain unchanged.
   const desktopRail = document.querySelector('.site-chrome');
   const desktopPrimary = desktopRail?.querySelector?.('.site-chrome__links');
+  syncSharedNativeCatalogCounts(desktopPrimary);
   if (desktopPrimary && !desktopRail.querySelector('.site-chrome__more')) {
     // The brand is the canonical relative-root link for both root and nested
     // concept/technology routes. Never guess the deployment's base pathname.

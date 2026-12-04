@@ -13,7 +13,7 @@ import subprocess
 from xml.etree.ElementTree import Element, SubElement, tostring
 from site_seo import absolute, metadata, breadcrumbs, replace_head, technology_path, ORIGIN
 from build_term_pages import rows, term_path, external
-from site_chrome import render_directory_nav, DIRECTORY_MOBILE_CSS, STANDALONE_NAVS, normalize_standalone_chrome, ensure_footer_resources, normalize_discover_sidebar, sync_desktop_rail_icons_css, sync_app_primary_labels_js, ensure_skip_destination_focusable, native_directory_article_skip, render_directory_hero, sync_secondary_navigation_script, REFERENCE_LANDING_PATHS, REFERENCE_LANDING_HERO_CSS, wrap_reference_shell, render_reference_breadcrumb
+from site_chrome import render_directory_nav, DIRECTORY_MOBILE_CSS, STANDALONE_NAVS, normalize_standalone_chrome, ensure_footer_resources, normalize_discover_sidebar, sync_desktop_rail_icons_css, sync_app_primary_labels_js, ensure_skip_destination_focusable, native_directory_article_skip, render_directory_hero, sync_secondary_navigation_script, sync_native_catalog_counts_script, REFERENCE_LANDING_PATHS, REFERENCE_LANDING_HERO_CSS, wrap_reference_shell, render_reference_breadcrumb
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = {
@@ -163,13 +163,14 @@ def main():
     synced_app = sync_app_primary_labels_js(previous_app)
     if synced_app != previous_app:
         app_path.write_text(synced_app, encoding='utf-8')
+    terms, techs = rows('terms'), rows('technologies')
     # Build the native rail from the same definitions used by Discover.
     theme_path = ROOT / 'site-theme.js'
     theme = theme_path.read_text(encoding='utf-8')
     synced_theme = sync_secondary_navigation_script(theme)
+    synced_theme = sync_native_catalog_counts_script(synced_theme, len(terms), len(techs))
     if synced_theme != theme:
         theme_path.write_text(synced_theme, encoding='utf-8')
-    terms, techs = rows('terms'), rows('technologies')
     new_count = len(techs) - 300
     assert new_count >= 0
     PAGES['index.html'] = (PAGES['index.html'][0], PAGES['index.html'][1].replace('300 technology profiles', f'{len(techs)} technology profiles'))

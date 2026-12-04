@@ -1502,6 +1502,22 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
 }
 /* atlas-unified-desktop-rail-frame:end */
 
+/* atlas-shared-primary-catalog-counts:begin */
+/* Keep native and Discover catalog totals in the same desktop badge slot.
+   Native link text remains the route label, including without JavaScript. */
+@media (min-width:651px){
+  #navigation > .site-chrome__links > a.nav-link > .nav-count,
+  .site-chrome .site-chrome__links a[data-atlas-catalog-count]::after{
+    margin-left:auto;background:#ffffff10;color:#aebdaf;font-size:10px;
+    font-weight:540;line-height:1.55;min-width:24px;text-align:center;
+    border-radius:4px;padding:2px 3px;flex:none;box-sizing:border-box;
+  }
+  .site-chrome .site-chrome__links a[data-atlas-catalog-count]::after{
+    content:attr(data-atlas-catalog-count);
+  }
+}
+/* atlas-shared-primary-catalog-counts:end */
+
 /* atlas-shared-desktop-brand-rhythm:begin */
 @media (min-width:651px){
   :root{--atlas-rail-wordmark-size:25px;--atlas-rail-mark-width:35px}
