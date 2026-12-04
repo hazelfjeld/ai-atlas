@@ -3135,11 +3135,34 @@ with sync_playwright() as p:
               and page.locator('#edition-search').is_visible()
               and page.locator('#edition-content article.item').first.is_visible())
     page.screenshot(path=str(out / 'daily-mobile-390-compact.png'), full_page=True)
+    # Match the existing search-first collection workspaces: even when the
+    # archive refinement disclosure is expanded, search and reset come first.
+    if index['editions']:
+        page.locator('#edition-select').focus()
+        page.keyboard.press('Tab')
+        check('390px archive keyboard order reaches search before optional filters',
+              page.evaluate("document.activeElement.id === 'edition-search'"))
+        page.keyboard.press('Tab')
+        check('390px archive keyboard order reaches reset next',
+              page.evaluate("document.activeElement.id === 'reset-filters'"))
+        page.keyboard.press('Tab')
+        check('390px archive keyboard order reaches advanced disclosure after search',
+              page.evaluate("document.activeElement === document.querySelector('#edition-refine > summary')"))
     page.locator('#edition-refine > summary').click()
     check('390px native disclosure reveals real archive filters and export',
           page.locator('#edition-refine').evaluate('(el) => el.open')
           and page.locator('#topic-filter').is_visible()
           and page.locator('#export-verified').is_visible())
+    for width in (320, 390, 768, 1280):
+        page.set_viewport_size({'width':width,'height':1024})
+        check(f'{width}px archive search remains above expanded advanced filters',
+              page.evaluate("""() => {
+                  const search = document.querySelector('#edition-search').getBoundingClientRect();
+                  const filters = document.querySelector('#edition-refine').getBoundingClientRect();
+                  return search.bottom <= filters.top
+                      && document.documentElement.scrollWidth <= innerWidth + 1;
+              }"""))
+    page.set_viewport_size({'width':390,'height':844})
     expanded_panel = page.locator('main > .panel').bounding_box()
     check('390px news disclosure saves substantial vertical space before opening',
           compact_panel is not None and expanded_panel is not None

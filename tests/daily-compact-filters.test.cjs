@@ -10,12 +10,15 @@ test('news archive keeps the date picker and working search outside native advan
  const archive=panel.indexOf('id="edition-select"');
  const refine=panel.indexOf('id="edition-refine"');
  const search=panel.indexOf('id="edition-search"');
- assert.ok(archive>=0&&refine>archive&&search>refine);
+ const reset=panel.indexOf('id="reset-filters"');
+ assert.ok(archive>=0&&search>archive&&reset>search&&refine>reset,
+  'date, working search and reset precede optional advanced filters in DOM order');
  const details=panel.slice(refine,panel.indexOf('</details>',refine));
  for(const id of ['section-filter','topic-filter','publication-filter','evidence-filter','source-filter','export-verified']){
   assert.ok(details.includes('id="'+id+'"'),id+' is a real, revealed control');
  }
  assert.ok(!details.includes('id="edition-search"'));
+ assert.ok(!details.includes('id="reset-filters"'));
  assert.match(panel,/<details class="edition-filter-disclosure" id="edition-refine" open>/);
  assert.match(html,/id="scriptfree-daily-archive"/);
 });

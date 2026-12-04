@@ -159,6 +159,7 @@ html:root[data-theme=dark] .summary{background:var(--soft)}
 .edition-filter-disclosure>summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 .edition-filter-disclosure .controls{margin:8px 0 0}
 .edition-filter-disclosure .search-controls{margin-top:12px}
+.panel > .search-controls{margin:0 0 12px}
 @media(max-width:780px){.archive-picker select{font-size:16px;min-height:44px}}
 @media(max-width:560px){.archive-picker label{width:100%}.edition-filter-disclosure>summary span{display:block;margin-left:0}}
 
@@ -214,6 +215,7 @@ html:root[data-theme=dark] .summary{background:var(--soft)}
   <label for="edition-select">Edition archive<select id="edition-select" aria-describedby="edition-selection-error" disabled><option value="">Checking published editions…</option></select></label>
  </div>
  <p id="edition-selection-error" class="selection-error" role="note" hidden></p>
+ <div class="search-controls"><label for="edition-search">Search this edition<input id="edition-search" type="search" maxlength="120" autocomplete="off" disabled aria-describedby="filter-results" placeholder="Search headlines, caveats, sources, tags"></label><button id="reset-filters" type="button">Reset filters</button></div>
  <details class="edition-filter-disclosure" id="edition-refine" open>
   <summary>Refine results <span>Topics, dates, sources and review labels</span></summary>
   <div class="controls">
@@ -226,7 +228,6 @@ html:root[data-theme=dark] .summary{background:var(--soft)}
  <p class="fact" style="margin:9px 0 0">News source date compares the reported publisher date with the selected archive's Chicago edition date. Choosing a date scope shows AI news only, not Atlas website changes; event, discovery and catalog-addition dates remain separate.</p>
  <div class="search-controls"><button id="export-verified" type="button" disabled title="Enabled after an edition passes SHA-256 and schema checks">Download filtered evidence list (.csv)</button><span class="fact">Exports source dates, review labels, caveats and links from the verified archive, not a live news search. Spreadsheet formula text is neutralized.</span></div>
  </details>
- <div class="search-controls"><label for="edition-search">Search this edition<input id="edition-search" type="search" maxlength="120" autocomplete="off" disabled aria-describedby="filter-results" placeholder="Search headlines, caveats, sources, tags"></label><button id="reset-filters" type="button">Reset filters</button></div>
  <p class="filter-count" id="filter-results" role="status" aria-live="polite">Search becomes available after the edition is verified.</p>
 </div>
 
