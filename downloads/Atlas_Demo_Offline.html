@@ -1318,6 +1318,29 @@ body:has(.site-chrome) .tech-actions > div{
 }
 /* atlas-card-copy-contrast:end */
 
+/* atlas-shared-card-title-links:begin */
+/* Match Discover's headline links without changing native record targets. */
+:is(.story-body > h3 > a,
+    #playbook-results .playbook > h2 > a,
+    #tech-results .tech-card > h2 > a){
+  color:var(--ink);
+  text-decoration:none;
+  text-underline-offset:4px;
+}
+:is(.story-body > h3 > a,
+    #playbook-results .playbook > h2 > a,
+    #tech-results .tech-card > h2 > a):hover{
+  text-decoration:underline;
+}
+:is(.story-body > h3 > a,
+    #playbook-results .playbook > h2 > a,
+    #tech-results .tech-card > h2 > a):focus-visible{
+  text-decoration:underline;
+  outline:3px solid var(--orange,#b77833);
+  outline-offset:3px;
+}
+/* atlas-shared-card-title-links:end */
+
 /* atlas-shared-primary-card-summary:begin */
 /* Use the existing archive's readable 14px/1.65 body rhythm across
    editorial cards. Only primary summaries change: details, metadata, tags,
