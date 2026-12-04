@@ -2436,3 +2436,32 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
   margin-block-end:0;
 }
 /* atlas-shared-reading-prose:end */
+
+/* atlas-shared-collection-toolbar-layout:begin */
+/* Use Discover's search-first reading rhythm in native collections. Size
+   filter rows from available content width, not viewport width: the shared
+   navigation rail occupies part of the desktop viewport. Keep DOM order. */
+@media screen{
+  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls){
+    display:flex;
+    flex-wrap:wrap;
+    gap:13px;
+    align-items:end;
+  }
+  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls) > label{
+    flex:1 1 12rem;
+    min-width:0;
+  }
+  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls) > label:has(> input[type="search"]){
+    flex-basis:100%;
+  }
+  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls) > label > :is(input[type="search"],select){
+    max-width:none;
+  }
+  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls) > button{
+    flex:0 0 auto;
+    max-width:100%;
+    white-space:normal;
+  }
+}
+/* atlas-shared-collection-toolbar-layout:end */
