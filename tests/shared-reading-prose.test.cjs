@@ -1,0 +1,40 @@
+'use strict';
+const {test} = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const read = file => fs.readFileSync(path.resolve(__dirname, '..', file), 'utf8');
+const css = read('site-chrome.css');
+
+test('narrative reference and evidence prose shares a bounded reading measure and list gutter', () => {
+  const block = css.split('/* atlas-shared-reading-prose:begin */')[1]?.split('/* atlas-shared-reading-prose:end */')[0];
+  assert.ok(block);
+  assert.match(block, /--atlas-reading-size:15px;--atlas-reading-leading:1\.75;--atlas-reading-measure:70ch;--atlas-reading-gap:12px/);
+  for (const selector of ['.term-shell > .profile-section', '.term-shell > .detail-block', '.review-shell > section', '.shell:has(> .site-chrome.nav) > main > section']) {
+    assert.ok(block.includes(selector), selector);
+  }
+  assert.match(block, /> :is\(p,ul,ol\):not\(\[class\]\)\{\s*box-sizing:border-box;\s*max-width:var\(--atlas-reading-measure\);\s*font-size:var\(--atlas-reading-size\);\s*line-height:var\(--atlas-reading-leading\);/);
+  assert.match(block, /> :is\(ul,ol\):not\(\[class\]\)\{\s*padding-inline-start:1\.4em;/);
+  assert.match(block, /> :is\(ul,ol\):not\(\[class\]\) > li\{\s*font-size:inherit;\s*line-height:inherit;/);
+  assert.doesNotMatch(block, /list-style\s*:|display\s*:\s*none|!important/);
+  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css));
+});
+
+test('real native article templates retain prose, native list markers and source links', () => {
+  for (const [file, heading] of [
+    ['about.html', 'Sources first. Claims in context.'],
+    ['terms/MLD-0724-memory-bandwidth.html', 'Prerequisites'],
+    ['technology/TECH-0303-tohoku-aisin-16-nm-stt-mram-edge-ai-soc.html', 'Connected concepts'],
+    ['hardware-review.html', 'Limits that change the conclusion'],
+    ['catalog-review.html', 'What publication still requires'],
+  ]) {
+    const html = read(file);
+    assert.ok(html.includes(heading), file);
+    assert.match(html, /<link rel="stylesheet" href="(?:\.\.\/)?site-chrome\.css">/);
+    assert.match(html, /<p>[^<]/);
+  }
+  const evidence = read('hardware-review.html');
+  assert.match(evidence, /<ul>\s*<li>/);
+  assert.match(evidence, /<ol>\s*<li>/);
+  assert.match(evidence, /<a href="https:\/\//);
+});

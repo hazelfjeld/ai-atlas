@@ -2355,3 +2355,47 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
   background:var(--atlas-control-surface);
 }
 /* atlas-shared-editorial-metadata:end */
+
+/* atlas-shared-reading-prose:begin */
+/* Narrative paragraphs and lists belong to the same reading component.
+   Native reference cards and evidence desks previously inherited different
+   body leading and the browser's 40px list indent, wasting narrow screens.
+   Keep source links, list semantics, tables and interactive cards intact. */
+:root{--atlas-reading-size:15px;--atlas-reading-leading:1.75;--atlas-reading-measure:70ch;--atlas-reading-gap:12px}
+:is(.term-shell > .profile-section,
+    .term-shell > .detail-block,
+    .review-shell > section,
+    .shell:has(> .site-chrome.nav) > main > section) > :is(p,ul,ol):not([class]){
+  box-sizing:border-box;
+  max-width:var(--atlas-reading-measure);
+  font-size:var(--atlas-reading-size);
+  line-height:var(--atlas-reading-leading);
+  margin-block:0 var(--atlas-reading-gap);
+  overflow-wrap:anywhere;
+}
+:is(.term-shell > .profile-section,
+    .term-shell > .detail-block,
+    .review-shell > section,
+    .shell:has(> .site-chrome.nav) > main > section) > :is(ul,ol):not([class]){
+  padding-inline-start:1.4em;
+}
+:is(.term-shell > .profile-section,
+    .term-shell > .detail-block,
+    .review-shell > section,
+    .shell:has(> .site-chrome.nav) > main > section) > :is(ul,ol):not([class]) > li{
+  font-size:inherit;
+  line-height:inherit;
+}
+:is(.term-shell > .profile-section,
+    .term-shell > .detail-block,
+    .review-shell > section,
+    .shell:has(> .site-chrome.nav) > main > section) > :is(ul,ol):not([class]) > li + li{
+  margin-block-start:.5em;
+}
+:is(.term-shell > .profile-section,
+    .term-shell > .detail-block,
+    .review-shell > section,
+    .shell:has(> .site-chrome.nav) > main > section) > :is(p,ul,ol):not([class]):last-child{
+  margin-block-end:0;
+}
+/* atlas-shared-reading-prose:end */
