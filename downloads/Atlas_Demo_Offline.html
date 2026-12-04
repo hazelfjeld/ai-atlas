@@ -2745,6 +2745,22 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
   }
 }
 /* atlas-shared-collection-toolbar-layout:end */
+
+/* atlas-shared-collection-grid:begin */
+/* Discover and native collections share a card measure based on actual
+   available content width, including the desktop rail. Keep empty slots
+   stable when filters reduce the results; do not alter print or detail grids. */
+@media screen{
+  :is(.app-shell .discovery-grid,
+      .tech-shell #tech-results,
+      .playbook-shell #playbook-results,
+      .shell:has(> .site-chrome.research-site-chrome) #results){
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));
+    gap:16px;
+  }
+}
+/* atlas-shared-collection-grid:end */
 </style><script>/* Enhance the native dropdown only when scripts can make its drawer modal.
    Without JavaScript, keep the accessible, nonmodal <details> fallback. */
 document.documentElement.classList?.add('atlas-enhanced');
