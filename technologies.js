@@ -190,6 +190,20 @@ $('compare-button').onclick=compare;
 $('compare-close').onclick=()=>$('compare-dialog').close();
 $('tech-export').onclick=download;
 $('show-more').onclick=()=>{visible+=40;draw();};
-window.addEventListener('hashchange',anchor);
+// An explicit history/deep-link navigation must reach a known record even
+// if the current collection filters would hide it. Ordinary filtering must
+// not reset itself merely because an older record fragment remains in the URL.
+function navigateRecordHash() {
+ if (!catalogReady) return;
+ let id; try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+ if (!/^TECH-\d{4}$/.test(id) || !records.some(r => r.id === id)) return;
+ if (!matches.some(r => r.id === id)) {
+  for (const key of ["tech-search","tech-section","tech-tag","tech-stage"]) $(key).value = '';
+  render(); anchor();
+  return;
+ }
+ anchor();
+}
+window.addEventListener('hashchange',navigateRecordHash);
 start();
 })();

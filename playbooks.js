@@ -93,6 +93,20 @@ $('export').onclick = () => {
  if (!catalogReady) return;
  const url = URL.createObjectURL(new Blob([JSON.stringify(matching,null,2)],{type:'application/json'})); const a = el('a'); a.download = 'atlas-playbooks.json'; a.href = url; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url),3000);
 };
-window.addEventListener('hashchange', restoreAnchor);
+// An explicit history/deep-link navigation must reach a known record even
+// if the current collection filters would hide it. Ordinary filtering must
+// not reset itself merely because an older record fragment remains in the URL.
+function navigateRecordHash() {
+ if (!catalogReady) return;
+ let id; try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+ if (!/^PB-\d{2}$/.test(id) || !records.some(r => r.id === id)) return;
+ if (!matching.some(r => r.id === id)) {
+  for (const key of ["search","tag"]) $(key).value = '';
+  render();
+  return;
+ }
+ restoreAnchor();
+}
+window.addEventListener('hashchange',navigateRecordHash);
 load();
 })();
