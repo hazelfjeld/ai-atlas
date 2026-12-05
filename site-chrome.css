@@ -2624,10 +2624,29 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
     align-items:flex-start;
   }
   :is(#record-dialog .dialog-head,#detail .modal-head) .eyebrow{color:var(--muted)}
-  #record-dialog .dialog-head > div{min-width:0;overflow-wrap:anywhere}
+  :is(#record-dialog .dialog-head,#detail .modal-head) > div{min-width:0;overflow-wrap:anywhere}
+  :is(#record-dialog #record-title,#detail #detail-title){
+    font-size:27px;line-height:1.25;font-weight:650;letter-spacing:-.025em;
+    margin:9px 0 12px;overflow-wrap:anywhere;
+  }
+  #detail .modal-head .pill{
+    display:inline-flex;align-items:center;gap:5px;border-radius:4px;
+    font-size:9px;font-weight:650;padding:4px 7px;line-height:1.35;
+    color:var(--muted);background:var(--bg);border:1px solid var(--atlas-card-line);
+  }
+  :is(#record-dialog,#detail) .dialog-actions{
+    display:flex;gap:8px;flex-wrap:wrap;margin:0 0 23px;
+  }
+  :is(#record-dialog,#detail) .dialog-actions > button{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-height:44px;padding:10px 15px;border:1px solid var(--atlas-card-line);
+    border-radius:7px;background:var(--atlas-card-surface);color:var(--ink);
+    font-size:12px;font-weight:600;white-space:normal;text-align:center;
+  }
+  :is(#record-dialog,#detail) .dialog-actions > button:hover{background:var(--accent-soft)}
   :is(#record-dialog .dialog-head .icon-button,#detail #close-detail){
-    min-width:44px;
-    min-height:44px;
+    width:44px;height:44px;min-width:44px;min-height:44px;
+    display:grid;place-items:center;padding:0;margin-left:auto;
     flex-shrink:0;
     border:1px solid var(--atlas-card-line);
     border-radius:7px;
@@ -2636,7 +2655,15 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
   }
   :is(#record-dialog .dialog-head .icon-button,#detail #close-detail):hover{background:var(--accent-soft)}
   :is(#record-dialog .dialog-body,#detail #detail-body){padding:26px 32px 32px}
+  @media(max-width:850px){
+    :is(#record-dialog #record-title,#detail #detail-title){font-size:24px}
+  }
+  /* A long paper title must not consume the whole scrollport in landscape. */
+  @media(max-height:500px){
+    :is(#record-dialog .dialog-head,#detail .modal-head){position:relative}
+  }
   @media(max-width:650px){
+    :is(#record-dialog #record-title,#detail #detail-title){font-size:22px}
     :is(#record-dialog,#detail){width:calc(100% - 20px);max-height:94vh;max-height:94dvh;border-radius:12px}
     :is(#record-dialog .dialog-head,#detail .modal-head){padding:23px 20px 18px;gap:12px}
     :is(#record-dialog .dialog-body,#detail #detail-body){padding:21px 20px 25px}

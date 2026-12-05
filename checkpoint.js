@@ -13,7 +13,10 @@ function showRecord(record) {
  const body = $('detail-body'); body.replaceChildren();
  const tags = element('div', undefined, 'tags'); (record.tags || []).forEach(t => tags.append(element('span', t, 'tag')));
  const title = element('h2', record.title); title.id = 'detail-title';
- body.append(element('span', record.kind || 'Research paper', 'pill'), title, tags);
+ $('detail-heading').replaceChildren(element('div', (record.kind ? 'Safety observatory' : 'Research library') + ' · ' + record.id, 'eyebrow'), title, element('span', record.kind || 'Research paper', 'pill'));
+ const actions = element('div', undefined, 'dialog-actions');
+ const exportButton = element('button', 'Export this complete record ↓'); exportButton.type = 'button'; exportButton.onclick = () => download(record.id + '.json', record); actions.append(exportButton);
+ body.append(actions, tags);
  body.append(element('p', 'Published: ' + record.published_at + ' · Updated: ' + record.updated_at, 'metadata'));
  if (Object.hasOwn(record, 'event_date')) body.append(element('p', 'Event date: ' + (record.event_date || 'Not specified') + ' · ' + record.event_date_precision, 'metadata'));
  if (record.authors) body.append(block('Authors', record.authors.join(', ') + (record.authors_complete ? '' : ' et al. (partial author list)')));
@@ -29,7 +32,6 @@ function showRecord(record) {
  const entries = record.sources || [{label: 'Primary abstract / metadata', url: record.source_url}, {label: 'Paper PDF', url: record.pdf_url}];
  entries.filter(s => s.url).forEach(s => { const p = element('p'); p.append(link(s.url, s.label), document.createTextNode(s.role ? ' · ' + s.role : '')); sources.append(p); });
  body.append(sources);
- const exportButton = element('button', 'Export this complete record ↓'); exportButton.type = 'button'; exportButton.onclick = () => download(record.id + '.json', record); body.append(exportButton);
  const raw = element('details'); raw.append(element('summary', 'Inspect all original record fields'), element('pre', JSON.stringify(record, null, 2))); body.append(raw);
  if (!$('detail').open) $('detail').showModal(); $('detail').scrollTop = 0;
 }

@@ -1316,6 +1316,22 @@ with sync_playwright() as p:
                         head.position === 'sticky', close.getBoundingClientRect().width >= 44,
                         close.getBoundingClientRect().height >= 44, el.scrollWidth <= el.clientWidth + 1];
             }"""
+            dialog_hierarchy_style = """el => {
+                const head = el.querySelector('.modal-head,.dialog-head'),
+                      title = el.querySelector('#detail-title,#record-title'),
+                      actions = el.querySelector('.dialog-actions'),
+                      action = actions.querySelector('button'),
+                      t = getComputedStyle(title), a = getComputedStyle(action);
+                return [t.fontSize, t.lineHeight, t.fontWeight, t.letterSpacing,
+                        a.fontSize, a.borderRadius, a.backgroundColor, a.color,
+                        head.contains(title), actions === actions.parentElement.firstElementChild,
+                        action.getBoundingClientRect().height >= 44];
+            }"""
+            research_hierarchy = compact_page.locator('#detail').evaluate(dialog_hierarchy_style)
+            check('Research title, record identity and export precede evidence ' + compact_scheme + ' ' + str(compact_width),
+                  research_hierarchy[-3:] == [True, True, True]
+                  and 'PAPER-' in compact_page.locator('#detail .eyebrow').inner_text()
+                  and compact_page.locator('#detail .dialog-actions button').inner_text() == 'Export this complete record ↓')
             research_frame = compact_page.locator('#detail').evaluate(dialog_frame_style)
             check('Research record frame has sticky header, usable close and no overflow ' + compact_scheme + ' ' + str(compact_width),
                   research_frame[-4:] == [True, True, True, True])
@@ -1352,6 +1368,8 @@ with sync_playwright() as p:
             discover_dialog = compact_page.locator('#record-dialog')
             check('Research and Discover share record dialog frame ' + compact_scheme + ' ' + str(compact_width),
                   discover_dialog.evaluate(dialog_frame_style) == research_frame)
+            check('Research and Discover share record heading and action hierarchy ' + compact_scheme + ' ' + str(compact_width),
+                  discover_dialog.evaluate(dialog_hierarchy_style) == research_hierarchy)
             compact_page.screenshot(path=str(out / f'discover-dialog-frame-{compact_scheme}-{compact_width}.png'))
             compact_page.keyboard.press('Escape')
             discover_dialog.wait_for(state='hidden')
