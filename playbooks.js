@@ -18,6 +18,9 @@ function drawRecord(record) {
  const tags = el('div', undefined, 'tags'); record.tags.forEach(tag => tags.append(el('span', tag, 'tag')));
  article.append(el('span', record.id, 'pill'), title, el('p', record.problem), tags);
  const details = el('details'); const summary = el('summary', 'Read steps, checks and tradeoffs'); details.append(summary);
+ // A repeated title activation need not change the URL hash. Keep native
+ // link navigation, but open the associated disclosure on ordinary activation.
+ anchor.addEventListener('click', event => { if (!event.defaultPrevented && event.button === 0 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) details.open = true; });
  field(details, 'Recommended starting point', record.rationale);
  field(details, 'First step', record.first_step);
  field(details, 'How to validate', record.validation);

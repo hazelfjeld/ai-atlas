@@ -49,6 +49,9 @@ function card(r) {
   ['Runtime',r.runtime],['Access',r.access],['Complexity',r.complexity],['Lifecycle',r.lifecycle],
   ['Related concepts',r.linked_concepts || r.concepts],['Stages',r.stages],
   ['Evidence status',r.evidence_status],['Reviewed on',r.reviewed_on || 'Not independently re-audited']]) line(dl,label,value);
+ // A repeated title activation need not change the URL hash. Keep native
+ // link navigation, but open the associated disclosure on ordinary activation.
+ route.addEventListener('click', event => { if (!event.defaultPrevented && event.button === 0 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) details.open = true; });
  details.append(dl);
  for (const u of releaseUpdates[r.id] || []) {
   const review=el('section',undefined,'release-update');
