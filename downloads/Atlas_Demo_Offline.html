@@ -2805,6 +2805,36 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
   .tech-shell #tech-results > .tech-card > details{margin-block-end:13px}
 }
 /* atlas-shared-collection-card-footer:end */
+
+/* atlas-shared-expanded-record-reading:begin */
+/* Expanded catalog records use the same reading tokens as reference prose.
+   Keep native definition lists/disclosures and the workspace dialog intact. */
+:is(:where(#record-dialog) .detail-block > h3,
+    .tech-shell .tech-card > details > dl > dt,
+    .playbook-shell .playbook .playbook-disclosure details > section > h3){
+  font-size:11px;
+  line-height:1.5;
+  font-weight:700;
+  letter-spacing:.09em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin:0 0 4px;
+  overflow-wrap:anywhere;
+}
+:is(:where(#record-dialog) .detail-block > p:not([class]),
+    .tech-shell .tech-card > details > dl > dd,
+    .playbook-shell .playbook .playbook-disclosure details > section > p){
+  font-size:var(--atlas-reading-size);
+  line-height:var(--atlas-reading-leading);
+  color:var(--ink);
+  max-width:var(--atlas-reading-measure);
+  overflow-wrap:anywhere;
+}
+.tech-shell .tech-card > details > dl{row-gap:0}
+.tech-shell .tech-card > details > dl > dt:not(:first-child){margin-block-start:var(--atlas-reading-gap)}
+.playbook-shell .playbook .playbook-disclosure details > section{padding-block-start:var(--atlas-reading-gap)}
+.playbook-shell .playbook .playbook-disclosure details > section > p{margin-block:0}
+/* atlas-shared-expanded-record-reading:end */
 </style><script>/* Enhance the native dropdown only when scripts can make its drawer modal.
    Without JavaScript, keep the accessible, nonmodal <details> fallback. */
 document.documentElement.classList?.add('atlas-enhanced');
