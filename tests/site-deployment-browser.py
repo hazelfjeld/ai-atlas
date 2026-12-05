@@ -2774,6 +2774,25 @@ with sync_playwright() as p:
         # The revision diff previously repeated 'Source' and 'Catalog record'
         # for every changed entry; link-list navigation could not distinguish them.
         newest = index['editions'][-1]
+        # Do not let a stale edition satisfy the generic archive-render check.
+        # Open the exact newest immutable permalink and compare its visible titles
+        # with the checked-out edition, including honest empty collections.
+        latest_link = f"whats-new.html?date={newest['date']}&revision={newest['revision']}"
+        latest_data = json.loads((ROOT / newest['path']).read_bytes())
+        expected_titles = [item['title']
+                           for kind in ('news', 'technologies', 'terms', 'site_changes', 'corrections')
+                           for item in latest_data[kind]]
+        page.goto(base + latest_link)
+        page.wait_for_function("""() => !document.getElementById('edition-select').disabled
+            && document.getElementById('edition-content').getAttribute('aria-busy') === 'false'""",
+                               timeout=45000)
+        check('newest immutable archive permalink renders the exact selected edition',
+              page.locator('#edition-select').input_value() == newest['path']
+              and page.locator('#edition-content article.item h3').all_text_contents() == expected_titles
+              and page.locator('#edition-permalink').evaluate(
+                  "(el) => new URL(el.href).searchParams.get('date')") == newest['date']
+              and page.locator('#edition-permalink').evaluate(
+                  "(el) => new URL(el.href).searchParams.get('revision')") == str(newest['revision']))
         if not any(e['date'] == newest['date'] and e['revision'] < newest['revision']
                    for e in index['editions']):
             check('a first dated revision cannot fabricate previous revision links',
