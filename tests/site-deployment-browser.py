@@ -4688,6 +4688,28 @@ with sync_playwright() as p:
             for route, field, target, query, group_title, title in parity_cases:
                 parity_page.goto(base + route)
                 parity_page.locator('section.site-static-fallback').wait_for(state='hidden')
+                # Open and close a real record before filtering. Only the
+                # opened disclosure should enlarge its own card, not its peers.
+                grid = parity_page.locator('#tech-results, #playbook-results')
+                cards = grid.locator(':scope > article')
+                first_card, peer_card = cards.nth(0), cards.nth(1)
+                peer_card.wait_for(state='visible')
+                summary = first_card.locator('summary').first
+                closed_alignment = grid.evaluate('el => getComputedStyle(el).alignItems')
+                peer_before = peer_card.bounding_box()['height']
+                summary.press('Enter')
+                check('Expanded native record leaves peer compact '+route+' '+scheme+' '+str(width),
+                      first_card.locator('details').first.evaluate('el => el.open')
+                      and grid.evaluate('el => getComputedStyle(el).alignItems') == 'start'
+                      and peer_card.bounding_box()['height'] <= peer_before + 1
+                      and parity_page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
+                if width == 1280:
+                    parity_page.screenshot(path=str(out / ('native-expanded-grid-'+route+'-'+scheme+'.png')))
+                summary.press('Enter')
+                check('Closed native record restores aligned cards '+route+' '+scheme+' '+str(width),
+                      not first_card.locator('details').first.evaluate('el => el.open')
+                      and grid.evaluate('el => getComputedStyle(el).alignItems') == closed_alignment
+                      and abs(peer_card.bounding_box()['height'] - peer_before) <= 1)
                 parity_page.locator(field).fill(query)
                 parity_page.locator(target).wait_for(state='visible')
                 check('Native stable-ID search '+route+' '+scheme+' '+str(width),
