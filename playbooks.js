@@ -49,7 +49,7 @@ function render() {
  $('playbook-results').replaceChildren(...matching.map(drawRecord));
  if (!matching.length) $('playbook-results').append(el('p', 'No matches. Clear filters or try another phrase.', 'empty'));
  $('status').textContent = matching.length + " of " + records.length + " playbooks · source snapshot November 1, 2026 · integrity checked";
- restoreAnchor();
+ // Filtering is not a navigation event: do not reopen or scroll to an old hash.
 }
 async function load() {
  try {
@@ -73,7 +73,7 @@ async function load() {
   const tags = [...new Set(records.flatMap(r => r.tags))].sort();
   for (const tag of tags) $('tag').add(new Option(tag,tag));
   catalogReady = true;
-  render();
+  render(); restoreAnchor();
   $('export').disabled = false;
   $('scriptfree-playbook-catalog').hidden = true;
  } catch(error) {
@@ -102,7 +102,7 @@ function navigateRecordHash() {
  if (!/^PB-\d{2}$/.test(id) || !records.some(r => r.id === id)) return;
  if (!matching.some(r => r.id === id)) {
   for (const key of ["search","tag"]) $(key).value = '';
-  render();
+  render(); restoreAnchor();
   return;
  }
  restoreAnchor();

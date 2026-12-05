@@ -19,7 +19,7 @@ for (const [file, anchor, collection, keys, id, other] of [
   const matching = visible ? [records[0]] : [records[1]];
   const counts = {render:0,open:0};
   const open = ()=>{if(matching.some(r=>r.id===id)) counts.open++;};
-  const render = ()=>{counts.render++; matching.splice(0,matching.length,...records); if(file==='playbooks.js')open();};
+  const render = ()=>{counts.render++; matching.splice(0,matching.length,...records);};
   const navigate = Function('location','catalogReady','records',collection,'$','render',anchor,
     source.slice(start,end)+'\nreturn navigateRecordHash;')(location,ready,records,matching,k=>controls[k],render,open);
   return {navigate,location,counts,values:()=>keys.map(k=>controls[k].value)};
@@ -49,3 +49,21 @@ for (const [file, anchor, collection, keys, id, other] of [
   assert.deepEqual(x.values(),keys.map(()=> 'active filter'));
  });
 }
+
+test('ordinary Playbooks filtering never reopens or scrolls to an older record fragment',()=>{
+ const source=fs.readFileSync(path.join(__dirname,'..','playbooks.js'),'utf8');
+ const code=source.slice(source.indexOf('function render()'),source.indexOf('async function load()'));
+ const records=[{id:'PB-01',tags:['one']},{id:'PB-02',tags:['two']}];
+ const controls={search:{value:''},tag:{value:''},status:{},
+   'playbook-results':{replaceChildren(...rows){this.rows=rows;},append(row){this.rows.push(row);}}};
+ let anchors=0;
+ const render=Function('catalogReady','records','matching','$','playbookMatches','drawRecord','el','restoreAnchor',
+   code+'\nreturn render;')(true,records,[],k=>controls[k],(r,q)=>r.id.includes(q),r=>r,()=>({empty:true}),()=>{anchors++;});
+ for(const [query,tag,expected] of [['PB-01','',['PB-01']],['','one',['PB-01']],['PB-02','',['PB-02']],['','',['PB-01','PB-02']]]){
+   controls.search.value=query;controls.tag.value=tag;render();
+   assert.deepEqual(controls['playbook-results'].rows.map(r=>r.id),expected);
+   assert.equal(anchors,0,'filtering must not trigger fragment navigation');
+ }
+ assert.match(source,/catalogReady = true;\s*render\(\); restoreAnchor\(\);/,
+   'initial page load still honors direct record links');
+});
