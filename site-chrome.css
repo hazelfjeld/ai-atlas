@@ -1534,6 +1534,9 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
 /* Keep native and Discover catalog totals in the same desktop badge slot.
    Native link text remains the route label, including without JavaScript. */
 @media (min-width:651px){
+  /* atlas-native-count-selector:begin */
+  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/dictionary'],[href='../index.html#/dictionary'],[href='index.html#/technologies'],[href='../index.html#/technologies'],[href='index.html#/safety'],[href='../index.html#/safety'],[href='index.html#/papers'],[href='../index.html#/papers'],[href='research.html'],[href='../research.html'])::after,
+  /* atlas-native-count-selector:end */
   #navigation > details.nav-more .nav-more-links a.nav-link > .nav-count,
   .site-chrome .site-chrome__more-links a[data-atlas-catalog-count]::after,
   #navigation > .site-chrome__links > a.nav-link > .nav-count,
@@ -1546,6 +1549,13 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
   .site-chrome .site-chrome__links a[data-atlas-catalog-count]::after{
     content:attr(data-atlas-catalog-count);
   }
+  /* atlas-native-count-content:begin */
+  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/dictionary'],[href='../index.html#/dictionary'])::after{content:"1,345" / "";}
+  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/technologies'],[href='../index.html#/technologies'])::after{content:"303" / "";}
+  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/safety'],[href='../index.html#/safety'])::after{content:"10" / "";}
+  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/papers'],[href='../index.html#/papers'])::after{content:"30" / "";}
+  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='research.html'],[href='../research.html'])::after{content:"30" / "";}
+  /* atlas-native-count-content:end */
 }
 /* atlas-shared-primary-catalog-counts:end */
 

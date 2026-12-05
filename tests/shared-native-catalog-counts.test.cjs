@@ -63,3 +63,19 @@ test('shared native enhancement preserves destination labels, routes and active 
   assert.equal(games.attrs['data-atlas-catalog-count'],undefined);
   assert.equal(external.attrs['data-atlas-catalog-count'],undefined);
 });
+
+test('native first-paint rail shares the same count values and badge slot as hydration', () => {
+  const css = read('site-chrome.css');
+  const offline = read('downloads/Atlas_Demo_Offline.html');
+  const selectorBlock = css.split('/* atlas-native-count-selector:begin */')[1].split('/* atlas-native-count-selector:end */')[0];
+  const contentBlock = css.split('/* atlas-native-count-content:begin */')[1].split('/* atlas-native-count-content:end */')[0];
+  const nativeSelector = routes => '  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is(' +
+    routes.flatMap(route => ['', '../'].map(prefix => "[href='" + prefix + route + "']")).join(',') + ')::after';
+  const generated = JSON.parse(block[1]);
+  assert.equal(selectorBlock.trim(), (nativeSelector(Object.keys(generated)) + ',').trim());
+  assert.equal(contentBlock.trim(), Object.entries(generated).map(([route, count]) =>
+    nativeSelector([route]) + '{content:' + JSON.stringify(count.toLocaleString('en-US')) + ' / "";}').join('\n').trim());
+  assert.ok(offline.includes(css), 'offline must embed the exact shared CSS, including first-paint counts');
+  assert.match(read('scripts/build_seo.py'), /sync_native_catalog_counts_css\(synced_css, \*catalog_counts\)/);
+  assert.match(read('scripts/site_chrome.py'), /counts = native_catalog_counts\(term_count, tech_count, alert_count, paper_count\)/);
+});

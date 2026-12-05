@@ -78,9 +78,8 @@ def sync_secondary_navigation_script(script):
     assert count == 1, "Missing secondary navigation data block"
     return replaced
 
-def sync_native_catalog_counts_script(script, term_count, tech_count, alert_count, paper_count):
-    """Generate native desktop counts from the same catalog rows as Discover."""
-    import json
+def native_catalog_counts(term_count, tech_count, alert_count, paper_count):
+    """One count mapping for the native rail's first paint and enhancement."""
     routes = {key: route for (route, _), (key, _, _) in
               zip(DESTINATIONS, DISCOVER_LINKS, strict=True)}
     secondary_routes = {key: route for key, _, route, _ in SECONDARY_DESTINATIONS}
@@ -89,6 +88,43 @@ def sync_native_catalog_counts_script(script, term_count, tech_count, alert_coun
               secondary_destination_href("", "papers", secondary_routes["papers"],
                                          canonical_research=True): paper_count}
     assert all(type(value) is int and value >= 0 for value in counts.values())
+    return counts
+
+
+def sync_native_catalog_counts_css(css, term_count, tech_count, alert_count, paper_count):
+    """Generate only the first-paint selectors/content; reuse the live badge style.
+
+    CSS alternative text is intentionally empty: destination names stay stable.
+    Hydration adds the existing accessible catalog-count description. Single
+    quotes keep CSS selectors separate from offline HTML href rewrites.
+    """
+    import json
+    counts = native_catalog_counts(term_count, tech_count, alert_count, paper_count)
+
+    def selector(routes):
+        attrs = ",".join("[href='" + prefix + route + "']"
+                         for route in routes for prefix in ("", "../"))
+        return ("  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links)"
+                " a:not([data-atlas-catalog-count]):is(" + attrs + ")::after")
+
+    def replace_block(source, name, lines):
+        start, end = "  /* atlas-native-count-" + name + ":begin */", "  /* atlas-native-count-" + name + ":end */"
+        assert source.count(start) == source.count(end) == 1, "Ambiguous native count CSS markers"
+        first, last = source.index(start), source.index(end) + len(end)
+        assert first < last
+        return source[:first] + start + "\n" + "\n".join(lines) + "\n" + end + source[last:]
+
+    css = replace_block(css, "selector", [selector(counts) + ","])
+    return replace_block(css, "content", [
+        selector([route]) + "{content:" + json.dumps(format(value, ",")) + ' / "";}'
+        for route, value in counts.items()
+    ])
+
+
+def sync_native_catalog_counts_script(script, term_count, tech_count, alert_count, paper_count):
+    """Generate native desktop counts from the same catalog rows as Discover."""
+    import json
+    counts = native_catalog_counts(term_count, tech_count, alert_count, paper_count)
     start = "  /* atlas-native-catalog-counts:begin */"
     end = "  /* atlas-native-catalog-counts:end */"
     assert script.count(start) == script.count(end) == 1, "Ambiguous native catalog count markers"
