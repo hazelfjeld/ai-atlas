@@ -27,7 +27,7 @@ function drawRecord(record) {
  const actions = el('div', undefined, 'story-footer playbook-disclosure');
  actions.append(details); article.append(actions); return article;
 }
-function restoreAnchor() { const id = decodeURIComponent(location.hash.slice(1)); if (!/^PB-\d{2}$/.test(id)) return; const record = document.getElementById(id); if (record) { const details = record.querySelector('details'); if (details) details.open = true; record.scrollIntoView({block:'start'}); } }
+function restoreAnchor() { let id; try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; } if (!/^PB-\d{2}$/.test(id)) return; const record = document.getElementById(id); if (record) { const details = record.querySelector('details'); if (details) details.open = true; record.scrollIntoView({block:'start'}); } }
 // Canonical IDs and related technology IDs must be searchable here just as
 // they are in the main workspace. Retain a literal-field/transport fallback.
 function playbookMatches(r, query) {

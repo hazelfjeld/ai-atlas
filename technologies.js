@@ -78,7 +78,7 @@ function refreshComparisonControls() {
  $('compare-button').disabled = selected.size < 2;
 }
 function anchor() {
- const id = decodeURIComponent(location.hash.slice(1)); if (!/^TECH-\d{4}$/.test(id)) return;
+ let id; try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; } if (!/^TECH-\d{4}$/.test(id)) return;
  const index = matches.findIndex(r => r.id === id);
  if (index < 0) return;
  if (index >= visible) { visible = Math.ceil((index+1)/40)*40; draw(); }
