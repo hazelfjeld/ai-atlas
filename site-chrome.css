@@ -2555,3 +2555,24 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
 .playbook-shell .playbook .playbook-disclosure details > section{padding-block-start:var(--atlas-reading-gap)}
 .playbook-shell .playbook .playbook-disclosure details > section > p{margin-block:0}
 /* atlas-shared-expanded-record-reading:end */
+
+/* atlas-shared-expanded-record-panel:begin */
+/* The dialog is the visual reference. Keep technology's definition list as
+   one compact facts panel, while playbook steps remain individual sections.
+   Preserve native disclosures and the dialog's semantic caution/highlight fills. */
+:is(:where(#record-dialog) .detail-block,
+    .tech-shell .tech-card > details > dl,
+    .playbook-shell .playbook .playbook-disclosure details > section){
+  box-sizing:border-box;
+  min-width:0;
+  padding:clamp(12px,3vw,18px);
+  border:1px solid var(--line);
+  border-radius:9px;
+  overflow-wrap:anywhere;
+}
+:is(.tech-shell .tech-card > details > dl,
+    .playbook-shell .playbook .playbook-disclosure details > section){
+  background:var(--bg);
+  margin-block:var(--atlas-reading-gap) 0;
+}
+/* atlas-shared-expanded-record-panel:end */
