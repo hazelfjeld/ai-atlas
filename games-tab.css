@@ -1,7 +1,7 @@
 .atlas-games{color-scheme:light;--paper:#f7f6f0;--panel:#fff;--ink:#202d27;--muted:#59685f;--line:#dce1d7;--green:#225e47;--pale:#eaf0e5;--accent:#f1ba86;--wrong:#a53629;--wrong-bg:#fff0eb;--shadow:0 12px 36px #233a2610}
 html[data-theme=dark] .atlas-games{color-scheme:dark;--paper:#141c19;--panel:#1b2721;--ink:#e9eee8;--muted:#abbbae;--line:#35483b;--green:#9bd7b2;--pale:#263a2d;--accent:#eabd8f;--wrong:#ffad9b;--wrong-bg:#412923;--shadow:none}
 .atlas-games *{box-sizing:border-box}
-.atlas-games{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.atlas-games{margin:0;background:var(--bg,var(--paper));color:var(--ink);font:15px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 .atlas-games button,.atlas-games input,.atlas-games select{font:inherit}
 .atlas-games button,.atlas-games a,.atlas-games input,.atlas-games select{-webkit-tap-highlight-color:transparent}
 .atlas-games button{cursor:pointer}
