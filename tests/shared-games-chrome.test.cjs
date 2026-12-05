@@ -125,7 +125,7 @@ test('standalone Games reuses the shared in-main script-free fallback, never an 
   const main = html.indexOf('<main id="main" tabindex="-1">');
   const end = html.indexOf('</main>', main);
   const fallback = html.indexOf('<section class="site-static-fallback" id="scriptfree-games-catalog"', main);
-  const loader = html.indexOf('<div id="load-status" class="notice site-js-only"', main);
+  const loader = html.indexOf('<div id="load-status" class="notice site-info-callout site-js-only"', main);
   assert.ok(main >= 0 && fallback > main && loader > fallback && end > loader,
     'Games must render its native reference fallback before the JS-only loading state inside main');
   const section = html.slice(fallback, html.indexOf('</section>', fallback));
@@ -186,7 +186,7 @@ test('native Games generation strips only the standalone script-free fallback', 
     .replace(' · <a href="about.html">Editorial policy & coverage</a>', '')
     .replace(fallback, '')
     .replace('class="catalog-badge site-js-only"', 'class="catalog-badge"')
-    .replace('id="load-status" class="notice site-js-only"', 'id="load-status" class="notice"');
+    .replace('id="load-status" class="notice site-info-callout site-js-only"', 'id="load-status" class="notice site-info-callout"');
   const embedded = native.match(/html: \(\) => ("(?:\\.|[^"\\])*"),\s*mount/);
   assert.ok(embedded, 'native Games exposes an embedded deterministic template');
   assert.equal(JSON.parse(embedded[1]), '<div class="atlas-games">' + body + '</div>',
@@ -197,4 +197,21 @@ test('native Games generation strips only the standalone script-free fallback', 
     'native app must not embed a redundant standalone fallback');
   assert.ok(read('scripts/install_games_workspace.py').includes('fallback_count == 1'),
     'generator must fail rather than silently drifting when the fallback changes');
+});
+
+test('Games status reuses the shared evidence callout in standalone, embedded and offline modes', () => {
+  const html = read('games.html');
+  const native = read('games-tab.js');
+  const offline = read('downloads/Atlas_Demo_Offline.html');
+  assert.match(html, /<div id="load-status" class="notice site-info-callout site-js-only" role="status">/);
+  const embedded = native.match(/html: \(\) => ("(?:\\.|[^"\\])*"),\s*mount/);
+  assert.ok(embedded);
+  assert.match(JSON.parse(embedded[1]), /<div id="load-status" class="notice site-info-callout" role="status">/);
+  assert.ok(offline.includes(embedded[1]), 'offline Games uses the same generated status markup');
+  const shared = read('site-chrome.css');
+  const block = shared.split('/* atlas-shared-evidence-callouts:begin */')[1].split('/* atlas-shared-evidence-callouts:end */')[0];
+  assert.match(block, /\.site-info-callout,[\s\S]*?background:var\(--accent-soft/);
+  assert.match(block, /color:var\(--ink/);
+  assert.match(block, /border-left:4px solid var\(--accent/);
+  assert.match(read('games.js'), /retry\.onclick = \(\) => location\.reload\(\)/);
 });

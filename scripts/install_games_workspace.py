@@ -79,10 +79,10 @@ def build_tab():
     )
     assert fallback_count == 1, 'Standalone Games script-free fallback missing or changed'
     assert 'class="catalog-badge site-js-only"' in body
-    assert 'id="load-status" class="notice site-js-only"' in body
+    assert 'id="load-status" class="notice site-info-callout site-js-only"' in body
     body = body.replace('class="catalog-badge site-js-only"', 'class="catalog-badge"', 1)
-    body = body.replace('id="load-status" class="notice site-js-only"',
-                        'id="load-status" class="notice"', 1)
+    body = body.replace('id="load-status" class="notice site-info-callout site-js-only"',
+                        'id="load-status" class="notice site-info-callout"', 1)
     body = body.replace('Scores and missed concepts stay in this tab’s memory.', 'Leaving Games ends the current round. Best times stay in this browser tab’s memory.')
     # The standalone page needs its own script-free policy link; the native
     # workspace already has the canonical app-shell policy footer. Avoid duplicates
