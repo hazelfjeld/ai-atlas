@@ -1327,6 +1327,26 @@ with sync_playwright() as p:
                         head.contains(title), actions === actions.parentElement.firstElementChild,
                         action.getBoundingClientRect().height >= 44];
             }"""
+            dialog_label_style = """el => {
+                const s = getComputedStyle(el);
+                const lum = c => {
+                    const rgb = c.match(/[\\d.]+/g).slice(0,3).map(Number).map(v => {
+                        v /= 255; return v <= .04045 ? v/12.92 : ((v+.055)/1.055)**2.4;
+                    });
+                    return .2126*rgb[0]+.7152*rgb[1]+.0722*rgb[2];
+                };
+                const a = lum(s.color), b = lum(s.backgroundColor);
+                return [s.fontSize, s.fontWeight, s.lineHeight, s.padding,
+                        s.borderRadius, s.borderTopWidth, s.borderTopColor,
+                        s.color, s.backgroundColor, s.display,
+                        s.whiteSpace, (Math.max(a,b)+.05)/(Math.min(a,b)+.05) >= 4.5,
+                        el.scrollWidth <= el.clientWidth + 1];
+            }"""
+            research_topic = compact_page.locator('#detail .tags > span.tag').first.evaluate(dialog_label_style)
+            research_kind = compact_page.locator('#detail .modal-head span.pill').evaluate(dialog_label_style)
+            check('Research dialog metadata is readable and wraps ' + compact_scheme + ' ' + str(compact_width),
+                  research_topic[0] == research_kind[0] == '11px'
+                  and research_topic[-3:] == research_kind[-3:] == ['normal', True, True])
             research_hierarchy = compact_page.locator('#detail').evaluate(dialog_hierarchy_style)
             check('Research title, record identity and export precede evidence ' + compact_scheme + ' ' + str(compact_width),
                   research_hierarchy[-3:] == [True, True, True]
@@ -1370,6 +1390,9 @@ with sync_playwright() as p:
                   discover_dialog.evaluate(dialog_frame_style) == research_frame)
             check('Research and Discover share record heading and action hierarchy ' + compact_scheme + ' ' + str(compact_width),
                   discover_dialog.evaluate(dialog_hierarchy_style) == research_hierarchy)
+            check('Discover and Research share passive dialog topic and neutral metadata labels ' + compact_scheme + ' ' + str(compact_width),
+                  discover_dialog.locator('span.chip').first.evaluate(dialog_label_style) == research_topic
+                  and discover_dialog.locator('.dialog-head span.pill.muted').evaluate(dialog_label_style) == research_kind)
             compact_page.screenshot(path=str(out / f'discover-dialog-frame-{compact_scheme}-{compact_width}.png'))
             compact_page.keyboard.press('Escape')
             discover_dialog.wait_for(state='hidden')

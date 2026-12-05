@@ -2637,6 +2637,8 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
   :root:not([data-theme="light"]){--atlas-topic-bg:#18211E;--atlas-topic-ink:#AFBEB2}
 }
 .app-shell span.chip,
+#record-dialog span.chip,
+#detail .tags > span.tag,
 .shell:has(> .site-chrome.research-site-chrome) .cards .card .tags > span.tag,
 .tech-shell .tech-card .tags > span.tag,
 .playbook-shell .playbook .tags > span.tag,
@@ -2664,6 +2666,8 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
    Retain Discover's meaningful warning/incident/evaluation colors; native
    record IDs and archive evidence must not imply an independent verification. */
 .app-shell span.pill,
+#record-dialog span.pill,
+#detail .modal-head span.pill,
 .shell:has(> .site-chrome.research-site-chrome) span.pill,
 .playbook-shell .playbook span.pill,
 #edition-content .item > .tags:first-child > span.atlas-status{
@@ -2678,6 +2682,14 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
 .playbook-shell .playbook span.pill,
 #edition-content .item > .tags:first-child > span.atlas-status{
   display:inline-block;
+  background:var(--atlas-topic-bg);color:var(--atlas-topic-ink);
+  border:1px solid var(--atlas-card-line);
+}
+/* Dialogs are siblings of their workspace shells, not descendants. Share
+   neutral metadata without overriding semantic safety/evaluation colors. */
+#record-dialog .dialog-head span.pill.muted,
+#detail .modal-head span.pill{
+  display:inline-flex;align-items:center;gap:5px;
   background:var(--atlas-topic-bg);color:var(--atlas-topic-ink);
   border:1px solid var(--atlas-card-line);
 }
@@ -2908,11 +2920,6 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
   :is(#record-dialog #record-title,#detail #detail-title){
     font-size:27px;line-height:1.25;font-weight:650;letter-spacing:-.025em;
     margin:9px 0 12px;overflow-wrap:anywhere;
-  }
-  #detail .modal-head .pill{
-    display:inline-flex;align-items:center;gap:5px;border-radius:4px;
-    font-size:9px;font-weight:650;padding:4px 7px;line-height:1.35;
-    color:var(--muted);background:var(--bg);border:1px solid var(--atlas-card-line);
   }
   :is(#record-dialog,#detail) .dialog-actions{
     display:flex;gap:8px;flex-wrap:wrap;margin:0 0 23px;
