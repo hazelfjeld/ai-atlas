@@ -1,0 +1,436 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-05",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-05T15:33:45.158Z",
+  "coverage": {
+    "start": "2026-12-04T12:09:24.355Z",
+    "end": "2026-12-05T14:26:50.239Z",
+    "status": "partial",
+    "note": "Nine primary-source-reviewed catch-up or undated reports; author and vendor measurements are not independently replicated. The energy-permitting report is deferred because its independent reporting could not be reopened and statutory details remain unverified. Three technology and two terminology proposals remain deferred pending canonical alias, relationship, licensing and generated-catalog validation. Coverage partial; no successful collection cutoff advanced.",
+    "sources_checked": [
+      {
+        "url": "https://huggingface.co/microsoft/Sico-GUI-9B",
+        "status": "publisher_reopened_primary_source",
+        "checked_at": "2026-12-05T15:33:45.158Z",
+        "method": "Publisher reopened primary source; no independent execution."
+      },
+      {
+        "url": "https://huggingface.co/microsoft/Sico-GUI-0.8B",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-05T14:26:50.239Z",
+        "method": "Opened source page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.06122",
+        "status": "publisher_reopened_primary_source",
+        "checked_at": "2026-12-05T15:33:45.158Z",
+        "method": "Publisher reopened primary source; no independent execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.03907",
+        "status": "publisher_reopened_primary_source",
+        "checked_at": "2026-12-05T15:33:45.158Z",
+        "method": "Publisher reopened primary source; no independent execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.06285",
+        "status": "publisher_reopened_primary_source",
+        "checked_at": "2026-12-05T15:33:45.158Z",
+        "method": "Publisher reopened primary source; no independent execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.03411",
+        "status": "publisher_reopened_primary_source",
+        "checked_at": "2026-12-05T15:33:45.158Z",
+        "method": "Publisher reopened primary source; no independent execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.41659",
+        "status": "publisher_reopened_primary_source",
+        "checked_at": "2026-12-05T15:33:45.158Z",
+        "method": "Publisher reopened primary source; no independent execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.02061",
+        "status": "publisher_reopened_primary_source",
+        "checked_at": "2026-12-05T15:33:45.158Z",
+        "method": "Publisher reopened primary source; no independent execution."
+      },
+      {
+        "url": "https://github.com/wb1936/drift-monitor",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-05T14:26:50.239Z",
+        "method": "Opened source page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://github.com/zgcagi/Recurloop",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-05T14:26:50.239Z",
+        "method": "Opened source page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://nvlabs.github.io/USDCraft/v2/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-05T14:26:50.239Z",
+        "method": "Opened source page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://allenai.org/blog/molmo3",
+        "status": "publisher_reopened_primary_source",
+        "checked_at": "2026-12-05T15:33:45.158Z",
+        "method": "Publisher reopened primary source; no independent execution."
+      },
+      {
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "status": "publisher_reopened_primary_source",
+        "checked_at": "2026-12-05T15:33:45.158Z",
+        "method": "Publisher reopened primary source; no independent execution."
+      },
+      {
+        "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-05T14:26:50.239Z",
+        "method": "Opened source page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://apnews.com/article/trump-energy-projects-permitting-bill-e36c563b6bb8bdb4d8a090db4729a2bc",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-05T14:26:50.239Z",
+        "method": "Opened source page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://huggingface.co/papers/date/2026-12-04",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-05T14:26:50.239Z",
+        "method": "Opened source page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.AI/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-05T14:26:50.239Z",
+        "method": "Opened source page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-05T14:26:50.239Z",
+        "method": "Opened source page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/recent",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-05T14:26:50.239Z",
+        "method": "Opened source page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-05T14:26:50.239Z",
+        "method": "Opened source page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://www.adacore.com/press/adacore-releases-demonstrator-for-trustworthy-development-with-ai",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-05T14:26:50.239Z",
+        "method": "Opened source page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-05T14:26:50.239Z",
+        "method": "Opened source page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://www.cbsnews.com/news/jensen-huang-transcript-release/",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-05T14:26:50.239Z",
+        "method": "Opened source page or dated source index; no independent execution."
+      },
+      {
+        "url": "https://commoncrawl.org/blog",
+        "status": "collector_reported_success",
+        "checked_at": "2026-12-05T14:26:50.239Z",
+        "method": "Opened source page or dated source index; no independent execution."
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=3",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-05T14:26:50.239Z",
+        "error": "Metadata endpoint inaccessible; manual listing samples used."
+      },
+      {
+        "url": "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-05T14:26:50.239Z",
+        "error": "Direct dataset card unavailable; paper only used for material claims."
+      },
+      {
+        "url": "https://apnews.com/article/trump-energy-projects-permitting-bill-e36c563b6bb8bdb4d8a090db4729a2bc",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-05T15:33:45.158Z",
+        "error": "Independent reporting could not be reopened; policy story deferred."
+      }
+    ]
+  },
+  "tldr": [
+    "Compact phone agents, recurrent model architectures and selective agent oversight explore alternatives to relying exclusively on larger models.",
+    "Research on API-first mobile control, physics-ready robot assets and web-data curation joins speech recognition and spatial perception releases. Coverage is partial and the reported evaluations are not independently replicated."
+  ],
+  "news": [
+    {
+      "id": "ai-news-microsoft-sico-gui-2026-12-04",
+      "title": "Microsoft releases four compact Android GUI agents",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Agents",
+        "Vision"
+      ],
+      "summary": "Sico-GUI comes in 0.8B, 2B, 4B and 9B variants. Across seven iterative data and model training rounds, the 9B checkpoint reached 61.5% AndroidWorld task success versus 45.4% for its base model; the 0.8B reached 29.0%.",
+      "why_it_matters": "Specialization and feedback from interactions may improve small agents without increasing parameters.",
+      "caveat": "Vendor evaluation on 116 AndroidWorld tasks, averaged over three runs; other platforms and real accounts are not validated. Use supervised test emulators.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "weights published",
+      "source_url": "https://huggingface.co/microsoft/Sico-GUI-9B",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-05T14:26:50.239Z",
+      "added_to_atlas_at": "2026-12-05T15:33:45.158Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:microsoft:sico-gui:2026-12-04",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-arxiv-2612-06122",
+      "title": "Small monitor selectively calls a stronger coding-agent advisor",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Agents",
+        "Safety",
+        "Evaluation"
+      ],
+      "summary": "A 3.35B monitor scores deviation from a user's task using session logs. On 770 held-out sessions the authors report AUROC 0.960; in 256 live sessions, task checks rose from 84% to 99% while using 29% of per-turn advisor calls on drifting sessions.",
+      "why_it_matters": "Conditional oversight could reduce the cost of supervising inexpensive agents.",
+      "caveat": "Single hackathon research project; failures include deletions, refusal to follow corrections and changes inside authorized files. Not a security boundary or independent replication.",
+      "review_status": "publisher_reviewed_author_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2612.06122",
+      "publication_date": "2026-12-04",
+      "event_date": null,
+      "discovered_at": "2026-12-05T14:26:50.239Z",
+      "added_to_atlas_at": "2026-12-05T15:33:45.158Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:arxiv:2612.06122",
+      "publication_date_precision": "day",
+      "arxiv_id": "2612.06122",
+      "submission_date": "2026-12-03",
+      "publication_date_basis": "Collector recorded December 4 public listing; arXiv submission date recorded separately."
+    },
+    {
+      "id": "ai-news-arxiv-2612-03907",
+      "title": "Recurloop shares computation across depth and token positions",
+      "category": "training",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM",
+        "Architecture"
+      ],
+      "summary": "Recurloop combines repeated layers with feedback across token positions, separating current-token and carried-state information. At 113M to 1.3B parameters the authors report up to 2.39x FLOP efficiency, or 2.0x without data repetition, against tested baselines.",
+      "why_it_matters": "Weight reuse can make small models more computationally effective at a fixed parameter count.",
+      "caveat": "Results depend on training regime, architecture and decoding implementation; no independent replication or general frontier comparison.",
+      "review_status": "publisher_reviewed_author_preprint",
+      "release_status": "preprint and author-reported released artifacts",
+      "source_url": "https://arxiv.org/abs/2612.03907",
+      "publication_date": null,
+      "event_date": null,
+      "discovered_at": "2026-12-05T14:26:50.239Z",
+      "added_to_atlas_at": "2026-12-05T15:33:45.158Z",
+      "collection_classification": "undated",
+      "source_record_id": "ai-news:arxiv:2612.03907",
+      "publication_date_precision": "unknown; submission or discovery date retained",
+      "arxiv_id": "2612.03907",
+      "submission_date": "2026-12-02",
+      "publication_date_basis": "Public listing observed on Hugging Face Dec 4; initial arXiv announcement date not independently pinned."
+    },
+    {
+      "id": "ai-news-arxiv-2612-06285",
+      "title": "FireAnt explores API-first mobile agents instead of screenshot control",
+      "category": "agents",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Agents",
+        "Inference"
+      ],
+      "summary": "The framework trains on inexpensive simulated application APIs and maps actions through a portable interface to real phone applications. Authors report a better success-efficiency tradeoff on two mobile benchmarks than tested GUI-based baselines.",
+      "why_it_matters": "Designing interfaces for agents may save more compute than shrinking screenshot-based models alone.",
+      "caveat": "Requires compatible action interfaces and permission enforcement; benchmark results do not imply universal app support.",
+      "review_status": "publisher_reviewed_author_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2612.06285",
+      "publication_date": "2026-12-04",
+      "event_date": null,
+      "discovered_at": "2026-12-05T14:26:50.239Z",
+      "added_to_atlas_at": "2026-12-05T15:33:45.158Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:arxiv:2612.06285",
+      "publication_date_precision": "day",
+      "arxiv_id": "2612.06285",
+      "submission_date": "2026-12-03",
+      "publication_date_basis": "Collector recorded December 4 public listing; arXiv submission date recorded separately."
+    },
+    {
+      "id": "ai-news-arxiv-2612-03411",
+      "title": "USDCraft v2 retains simulation fixes across generated objects",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "DL",
+        "Robotics",
+        "Agents",
+        "Simulation"
+      ],
+      "summary": "A coding agent writes object-part programs with distinct physical behaviors and retains corrections from simulation failures for subsequent assets. The authors demonstrate transfer of policies trained on generated deformable objects to a physical robot.",
+      "why_it_matters": "Reusable physics validation could improve robot-training asset pipelines.",
+      "caveat": "Research demonstrations only; general physical accuracy, full licensing and runtime costs are not established.",
+      "review_status": "publisher_reviewed_author_preprint",
+      "release_status": "preprint and project demo",
+      "source_url": "https://arxiv.org/abs/2612.03411",
+      "publication_date": null,
+      "event_date": null,
+      "discovered_at": "2026-12-05T14:26:50.239Z",
+      "added_to_atlas_at": "2026-12-05T15:33:45.158Z",
+      "collection_classification": "undated",
+      "source_record_id": "ai-news:arxiv:2612.03411",
+      "publication_date_precision": "unknown; submission or discovery date retained",
+      "arxiv_id": "2612.03411",
+      "submission_date": "2026-12-02",
+      "publication_date_basis": "Dec 4 discovery listing; initial public announcement date not independently pinned."
+    },
+    {
+      "id": "ai-news-arxiv-2611-41659",
+      "title": "ScreenSpot-Efficiency measures GUI grounding accuracy against human time",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "ML",
+        "Vision",
+        "Agents",
+        "Evaluation"
+      ],
+      "summary": "The benchmark includes 9,160 tasks across 36 scenario types and compares model grounding latency and correctness to expert completion times. Authors report substantial gaps on small targets and time-sensitive interfaces.",
+      "why_it_matters": "Accuracy alone can obscure unusably slow visual agents.",
+      "caveat": "Not a complete end-to-end task benchmark; hardware, annotation and timing protocol affect comparisons.",
+      "review_status": "publisher_reviewed_author_preprint",
+      "release_status": "preprint",
+      "source_url": "https://arxiv.org/abs/2611.41659",
+      "publication_date": null,
+      "event_date": null,
+      "discovered_at": "2026-12-05T14:26:50.239Z",
+      "added_to_atlas_at": "2026-12-05T15:33:45.158Z",
+      "collection_classification": "undated",
+      "source_record_id": "ai-news:arxiv:2611.41659",
+      "publication_date_precision": "unknown; submission or discovery date retained",
+      "arxiv_id": "2611.41659",
+      "submission_date": "2026-11-30",
+      "publication_date_basis": "Dec 4 discovery listing; submitted Nov 30, not a new Dec 5 paper."
+    },
+    {
+      "id": "ai-news-ai2-molmo3-2026-12-03",
+      "title": "Molmo 3 adds geometric perception to open vision-language models",
+      "category": "multimodal",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Vision",
+        "Robotics"
+      ],
+      "summary": "Ai2 announced 4B and 8B checkpoints, training data and code, with 3D grounding, geometry and spatial reasoning alongside image and video understanding.",
+      "why_it_matters": "Inspectable spatial models may support robotics and augmented-reality research.",
+      "caveat": "Author evaluations are not independent; accurate geometry in benchmarks does not guarantee safe physical actions.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "weights/data/code announced",
+      "source_url": "https://allenai.org/blog/molmo3",
+      "publication_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-05T14:26:50.239Z",
+      "added_to_atlas_at": "2026-12-05T15:33:45.158Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:ai2:molmo3:2026-12-03",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-microsoft-mai-transcribe-2-5-2026-12-03",
+      "title": "Microsoft expands speech recognition vocabulary biasing and diarization",
+      "category": "audio",
+      "tags": [
+        "AI",
+        "DL",
+        "Audio",
+        "ASR"
+      ],
+      "summary": "MAI Transcribe 2.5 supports 65 languages and up to 10,000 supplied keywords. Microsoft reports a 23% relative word-error-rate reduction on the previously supported 60 languages versus Transcribe 2.",
+      "why_it_matters": "Domain-specific transcription and speaker attribution can improve downstream search and summarization.",
+      "caveat": "Vendor metrics and throughput are workload-specific; transcription still needs review for critical uses. Hosted service pricing and availability may vary.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "hosted availability announced",
+      "source_url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "publication_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-05T14:26:50.239Z",
+      "added_to_atlas_at": "2026-12-05T15:33:45.158Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:microsoft:mai-transcribe-2-5:2026-12-03",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "ai-news-arxiv-2612-02061",
+      "title": "Atlantic-CC research distills a generative web-data curator",
+      "category": "data",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM",
+        "Data",
+        "Pretraining"
+      ],
+      "summary": "Researchers use an instruction-following model to extract and filter web text, then distill filtering into a cascade of cheaper classifiers. They report constructing a 17.1-trillion-token corpus and improved compression-based language modeling metrics on tested small models.",
+      "why_it_matters": "More sophisticated data curation may improve pretraining efficiency without simply collecting more raw pages.",
+      "caveat": "Direct dataset card could not be opened; corpus availability, rights, contamination and downstream generalization remain unverified. No blanket permission to reuse web content.",
+      "review_status": "publisher_reviewed_author_preprint",
+      "release_status": "preprint; dataset described by authors",
+      "source_url": "https://arxiv.org/abs/2612.02061",
+      "publication_date": null,
+      "event_date": null,
+      "discovered_at": "2026-12-05T14:26:50.239Z",
+      "added_to_atlas_at": "2026-12-05T15:33:45.158Z",
+      "collection_classification": "undated",
+      "source_record_id": "ai-news:arxiv:2612.02061",
+      "publication_date_precision": "unknown; submission or discovery date retained",
+      "arxiv_id": "2612.02061",
+      "submission_date": "2026-12-01",
+      "publication_date_basis": "Catch-up from Dec 1 submission; exact first public listing not verified."
+    }
+  ],
+  "technologies": [],
+  "terms": [],
+  "site_changes": [],
+  "corrections": []
+}

@@ -2960,6 +2960,70 @@
       "production_workflow_run_id": 47365005292,
       "githack_workflow_run_id": 47365005242,
       "verification_scope": "Exact main 72a06d52a8747622ed0575a39bb1a205f71400c0 passed Cloudflare workflow 47365005292 on December 4, 2026: 523 exact HTTP assets per hostname across three production hosts, hosted archive reader/permalink, script-free recovery, responsive navigation in both themes and Games checks. Catalog/GitHack workflow 47365005242 passed (606 Node tests and reproducible generated pages/offline). Production workflow completed at 2026-12-04T15:52:34Z. Direct retrieval of the dated permalink was unavailable; hosted archive tests and exact edition HTTP verification establish the release, not a separate manual visit. Immutable edition SHA-256 a27c546c65699937b54eb5af28ecb6914eef2c7228a07f4687268eb2a4199525, 47383 UTF-8 bytes."
+    },
+    {
+      "batch_id": "atlas-daily-20261205-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "4c800d1d37845140f2936b48a13575b0a487d375",
+      "source_batch_path": "daily-queue/batches/2026-12-05-atlas-daily-20261205-source-review-a.json",
+      "source_batch_sha256": "98210cfb337f8e084f216502f781ba187ee01e6c07f1503f68c8e7301bb8c9df",
+      "source_batch_bytes": 39510,
+      "edition_date": "2026-12-05",
+      "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_recent_archive_dedup_primary_source_review",
+      "status": "partially_published_9_news_1_news_deferred_5_catalog_deferred",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-05-v1",
+      "accepted_news_ids": [
+        "ai-news-microsoft-sico-gui-2026-12-04",
+        "ai-news-arxiv-2612-06122",
+        "ai-news-arxiv-2612-03907",
+        "ai-news-arxiv-2612-06285",
+        "ai-news-arxiv-2612-03411",
+        "ai-news-arxiv-2611-41659",
+        "ai-news-ai2-molmo3-2026-12-03",
+        "ai-news-microsoft-mai-transcribe-2-5-2026-12-03",
+        "ai-news-arxiv-2612-02061"
+      ],
+      "source_news_ids": [
+        "ai-news:microsoft:sico-gui:2026-12-04",
+        "ai-news:arxiv:2612.06122",
+        "ai-news:arxiv:2612.03907",
+        "ai-news:arxiv:2612.06285",
+        "ai-news:arxiv:2612.03411",
+        "ai-news:arxiv:2611.41659",
+        "ai-news:ai2:molmo3:2026-12-03",
+        "ai-news:microsoft:mai-transcribe-2-5:2026-12-03",
+        "ai-news:arxiv:2612.02061"
+      ],
+      "deferred_news_ids": [
+        "ai-news:us:baaja-permitting:2026-12-03"
+      ],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:microsoft-sico-gui:2026-12-05",
+        "tech-proposal:recurloop-transformer:2026-12-05",
+        "tech-proposal:drift-monitor:2026-12-05",
+        "term-proposal:generative-curation:2026-12-05",
+        "term-proposal:human-referenced-grounding-accuracy-time-efficiency:2026-12-05"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 9,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 1,
+        "catalog_deferred": 5,
+        "technology_updated": 0
+      },
+      "review_notes": "Nine primary-source-reviewed catch-up or undated reports; author and vendor measurements are not independently replicated. The energy-permitting report is deferred because its independent reporting could not be reopened and statutory details remain unverified. Three technology and two terminology proposals remain deferred pending canonical alias, relationship, licensing and generated-catalog validation. Coverage partial; no successful collection cutoff advanced.",
+      "publication_history": [
+        {
+          "edition": "2026-12-05-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-05T15:33:45.158Z",
+          "note": "SHA-256 1f7ab50e44eb89781db6dd1eac9dad7bbace37038d1b8f9f4a5f20ac6a6ffd93, 21756 UTF-8 bytes. Full CI pre-deployment checks required; public availability not certified."
+        }
+      ]
     }
   ]
 }
