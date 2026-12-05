@@ -484,6 +484,6 @@
     }
   ],
   "last_successful_publish_at": "2026-12-05T15:59:25Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-05 v1 prepared: nine reviewed news records, one deferred news record, five deferred catalog proposals, partial coverage. Production verification pending; last verified publication clock unchanged."
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-05 v1 production verified: nine reviewed news records, one deferred news record, five deferred catalog proposals, partial coverage. Cloudflare HTTP, hosted browser and GitHack verification completed at 2026-12-05T15:59:25Z."
 }
