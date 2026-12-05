@@ -2591,3 +2591,55 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
 }
 #detail .detail-block.caveat{border-inline-start:3px solid var(--orange)}
 /* atlas-shared-dialog-evidence-surfaces:end */
+
+/* atlas-shared-record-dialog-frame:begin */
+/* Both native dialogs use the Discover frame. Keep their distinct record
+   headers, actions and native focus/dismissal behavior. */
+@media screen{
+  :is(#record-dialog,#detail){
+    width:calc(100% - 48px);
+    max-width:960px;
+    max-height:90vh;
+    max-height:90dvh;
+    border:1px solid var(--atlas-card-line);
+    border-radius:16px;
+    background:var(--atlas-card-surface);
+    color:var(--ink);
+    box-shadow:0 25px 100px #0004;
+    padding:0;
+  }
+  :is(#record-dialog,#detail)::backdrop{
+    background:#11271c88;
+    backdrop-filter:blur(5px);
+  }
+  :is(#record-dialog .dialog-head,#detail .modal-head){
+    background:var(--atlas-card-surface);
+    color:var(--ink);
+    border-bottom:1px solid var(--atlas-card-line);
+    position:sticky;
+    top:0;
+    z-index:2;
+    padding:28px 32px 22px;
+    gap:20px;
+    align-items:flex-start;
+  }
+  :is(#record-dialog .dialog-head,#detail .modal-head) .eyebrow{color:var(--muted)}
+  #record-dialog .dialog-head > div{min-width:0;overflow-wrap:anywhere}
+  :is(#record-dialog .dialog-head .icon-button,#detail #close-detail){
+    min-width:44px;
+    min-height:44px;
+    flex-shrink:0;
+    border:1px solid var(--atlas-card-line);
+    border-radius:7px;
+    color:var(--ink);
+    background:var(--atlas-card-surface);
+  }
+  :is(#record-dialog .dialog-head .icon-button,#detail #close-detail):hover{background:var(--accent-soft)}
+  :is(#record-dialog .dialog-body,#detail #detail-body){padding:26px 32px 32px}
+  @media(max-width:650px){
+    :is(#record-dialog,#detail){width:calc(100% - 20px);max-height:94vh;max-height:94dvh;border-radius:12px}
+    :is(#record-dialog .dialog-head,#detail .modal-head){padding:23px 20px 18px;gap:12px}
+    :is(#record-dialog .dialog-body,#detail #detail-body){padding:21px 20px 25px}
+  }
+}
+/* atlas-shared-record-dialog-frame:end */

@@ -1306,6 +1306,19 @@ with sync_playwright() as p:
                 evidence = compact_page.locator(evidence_selector).first
                 check('Research dialog shared reading and evidence contrast ' + compact_scheme + ' ' + str(compact_width) + ' ' + evidence_selector,
                       evidence.evaluate(research_evidence_style) == ['15px', '26.25px', '11px', '9px', True, True, True])
+            dialog_frame_style = """el => {
+                const frame = getComputedStyle(el),
+                      head = getComputedStyle(el.querySelector('.modal-head,.dialog-head')),
+                      body = getComputedStyle(el.querySelector('#detail-body,.dialog-body')),
+                      close = el.querySelector('#close-detail,[data-action="close-record"]');
+                return [frame.width, frame.maxHeight, frame.borderRadius, frame.backgroundColor,
+                        frame.borderTopColor, head.backgroundColor, head.paddingLeft, body.paddingLeft,
+                        head.position === 'sticky', close.getBoundingClientRect().width >= 44,
+                        close.getBoundingClientRect().height >= 44, el.scrollWidth <= el.clientWidth + 1];
+            }"""
+            research_frame = compact_page.locator('#detail').evaluate(dialog_frame_style)
+            check('Research record frame has sticky header, usable close and no overflow ' + compact_scheme + ' ' + str(compact_width),
+                  research_frame[-4:] == [True, True, True, True])
             compact_page.screenshot(path=str(out / f'research-evidence-{compact_scheme}-{compact_width}.png'))
             compact_page.locator('#close-detail').click()
             compact_page.goto(base + 'catalog-review.html')
@@ -1334,6 +1347,16 @@ with sync_playwright() as p:
             expected_inset = '20px' if compact_width <= 520 else '13px' if compact_width <= 650 else '16px' if compact_width <= 1150 else '17px'
             check('Shared editorial card inline inset ' + compact_scheme + ' ' + str(compact_width),
                   tech_inset == play_inset == research_inset == review_inset == discover_inset == [expected_inset, expected_inset])
+            compact_page.goto(base + 'index.html#/technologies?record=TECH-0216')
+            compact_page.locator('#record-title').wait_for(state='visible', timeout=45000)
+            discover_dialog = compact_page.locator('#record-dialog')
+            check('Research and Discover share record dialog frame ' + compact_scheme + ' ' + str(compact_width),
+                  discover_dialog.evaluate(dialog_frame_style) == research_frame)
+            compact_page.screenshot(path=str(out / f'discover-dialog-frame-{compact_scheme}-{compact_width}.png'))
+            compact_page.keyboard.press('Escape')
+            discover_dialog.wait_for(state='hidden')
+            check('Discover record frame preserves Escape dismissal ' + compact_scheme + ' ' + str(compact_width),
+                  not discover_dialog.evaluate('el => el.open'))
         compact_context.close()
     # Check actual Discover-to-editorial transitions, not CSS similarity alone.
     for width in (320, 390, 768, 1280):
