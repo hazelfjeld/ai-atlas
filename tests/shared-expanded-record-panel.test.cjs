@@ -14,6 +14,7 @@ test('expanded native records and workspace dialogs share one responsive panel r
   const [geometry, native] = rules;
   for (const selector of [
     ':where(#record-dialog) .detail-block',
+    ':where(#detail) .detail-block',
     '.tech-shell .tech-card > details > dl',
     '.playbook-shell .playbook .playbook-disclosure details > section',
   ]) assert.ok(geometry[1].includes(selector), selector);
@@ -26,4 +27,17 @@ test('expanded native records and workspace dialogs share one responsive panel r
   assert.ok(native[2].includes('margin-block:var(--atlas-reading-gap) 0'));
   assert.doesNotMatch(block, /!important|display\s*:\s*none/);
   assert.equal(read('downloads/Atlas_Demo_Offline.html').split(css).length, 2, 'offline embeds the exact shared stylesheet once');
+});
+
+test('Research and workspace dialog evidence surfaces use theme tokens and preserve caveats', () => {
+  const css = read('site-chrome.css');
+  const block = css.split('/* atlas-shared-dialog-evidence-surfaces:begin */')[1]?.split('/* atlas-shared-dialog-evidence-surfaces:end */')[0];
+  assert.ok(block);
+  assert.ok(block.includes(':is(#record-dialog,#detail) .detail-block:not(.highlight,.caution,.caveat)'));
+  assert.ok(block.includes('background:var(--bg)'));
+  assert.ok(block.includes(':is(#record-dialog,#detail) .detail-block:is(.caution,.caveat)'));
+  assert.ok(block.includes('background:var(--orange-soft,var(--accent-soft))'));
+  assert.ok(block.includes('#detail .detail-block.caveat{border-inline-start:3px solid var(--orange)}'));
+  assert.doesNotMatch(block, /!important|display\s*:\s*none/);
+  assert.equal(read('downloads/Atlas_Demo_Offline.html').split(css).length, 2);
 });

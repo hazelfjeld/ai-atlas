@@ -1287,6 +1287,26 @@ with sync_playwright() as p:
             compact_page.keyboard.press('Enter')
             check('Shared Research card preserves keyboard dialog ' + compact_scheme + str(compact_width),
                   compact_page.locator('#detail').evaluate('el => el.open'))
+            research_evidence_style = """el => {
+                const panel = getComputedStyle(el), text = getComputedStyle(el.querySelector('p')),
+                      heading = getComputedStyle(el.querySelector('h3'));
+                const luminance = color => color.match(/[\\d.]+/g).slice(0, 3).map(Number)
+                    .map(v => v / 255).map(v => v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4)
+                    .reduce((sum, v, i) => sum + v * [.2126, .7152, .0722][i], 0);
+                const ratio = (a, b) => {
+                    const l = [luminance(a), luminance(b)].sort((x, y) => y - x);
+                    return (l[0] + .05) / (l[1] + .05);
+                };
+                return [text.fontSize, text.lineHeight, heading.fontSize, panel.borderRadius,
+                        ratio(text.color, panel.backgroundColor) >= 4.5,
+                        ratio(heading.color, panel.backgroundColor) >= 4.5,
+                        el.scrollWidth <= el.clientWidth + 1];
+            }"""
+            for evidence_selector in ('#detail .detail-block:not(.caveat)', '#detail .detail-block.caveat'):
+                evidence = compact_page.locator(evidence_selector).first
+                check('Research dialog shared reading and evidence contrast ' + compact_scheme + ' ' + str(compact_width) + ' ' + evidence_selector,
+                      evidence.evaluate(research_evidence_style) == ['15px', '26.25px', '11px', '9px', True, True, True])
+            compact_page.screenshot(path=str(out / f'research-evidence-{compact_scheme}-{compact_width}.png'))
             compact_page.locator('#close-detail').click()
             compact_page.goto(base + 'catalog-review.html')
             review_title = compact_page.locator('article.card > h3').first

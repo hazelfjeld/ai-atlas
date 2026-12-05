@@ -2530,6 +2530,7 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
 /* Expanded catalog records use the same reading tokens as reference prose.
    Keep native definition lists/disclosures and the workspace dialog intact. */
 :is(:where(#record-dialog) .detail-block > h3,
+    :where(#detail) .detail-block > h3,
     .tech-shell .tech-card > details > dl > dt,
     .playbook-shell .playbook .playbook-disclosure details > section > h3){
   font-size:11px;
@@ -2542,6 +2543,7 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
   overflow-wrap:anywhere;
 }
 :is(:where(#record-dialog) .detail-block > p:not([class]),
+    :where(#detail) .detail-block > p:not([class]),
     .tech-shell .tech-card > details > dl > dd,
     .playbook-shell .playbook .playbook-disclosure details > section > p){
   font-size:var(--atlas-reading-size);
@@ -2561,6 +2563,7 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
    one compact facts panel, while playbook steps remain individual sections.
    Preserve native disclosures and the dialog's semantic caution/highlight fills. */
 :is(:where(#record-dialog) .detail-block,
+    :where(#detail) .detail-block,
     .tech-shell .tech-card > details > dl,
     .playbook-shell .playbook .playbook-disclosure details > section){
   box-sizing:border-box;
@@ -2576,3 +2579,15 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
   margin-block:var(--atlas-reading-gap) 0;
 }
 /* atlas-shared-expanded-record-panel:end */
+
+/* atlas-shared-dialog-evidence-surfaces:begin */
+/* Research and the workspace share evidence panels. The native Research
+   caveat keeps its orange leading edge, without a fixed light-theme fill. */
+:is(#record-dialog,#detail) .detail-block:not(.highlight,.caution,.caveat){
+  background:var(--bg);
+}
+:is(#record-dialog,#detail) .detail-block:is(.caution,.caveat){
+  background:var(--orange-soft,var(--accent-soft));
+}
+#detail .detail-block.caveat{border-inline-start:3px solid var(--orange)}
+/* atlas-shared-dialog-evidence-surfaces:end */

@@ -11,9 +11,11 @@ test('expanded native and workspace records share narrative typography and foreg
   assert.ok(block);
   for (const selector of [
     ':where(#record-dialog) .detail-block > h3',
+    ':where(#detail) .detail-block > h3',
     '.tech-shell .tech-card > details > dl > dt',
     '.playbook-shell .playbook .playbook-disclosure details > section > h3',
     ':where(#record-dialog) .detail-block > p:not([class])',
+    ':where(#detail) .detail-block > p:not([class])',
     '.tech-shell .tech-card > details > dl > dd',
     '.playbook-shell .playbook .playbook-disclosure details > section > p',
   ]) assert.ok(block.includes(selector), selector);
@@ -35,4 +37,6 @@ test('shared record reading styles target existing semantic renderers', () => {
   assert.ok(playbook.includes("'story-footer playbook-disclosure'"));
   assert.ok(app.includes('class="detail-block ${cls}"'));
   assert.ok(read('index.html').includes('id="record-dialog"'));
+  assert.ok(read('research.html').includes('<dialog id="detail" aria-labelledby="detail-title">'));
+  assert.ok(read('checkpoint.js').includes("b.append(element('h3', title), element('p', text))"));
 });
