@@ -8,7 +8,7 @@ test('native collection toolbars share a search-first layout sized by available 
   const css = read('site-chrome.css');
   const block = css.split('/* atlas-shared-collection-toolbar-layout:begin */')[1]?.split('/* atlas-shared-collection-toolbar-layout:end */')[0];
   assert.ok(block);
-  const group = 'body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls)';
+  const group = 'body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters)';
   assert.ok(block.includes('@media screen{'));
   assert.ok(block.includes(group + '{\n    display:flex;\n    flex-wrap:wrap;'));
   assert.ok(block.includes(group + ' > label{\n    flex:1 1 12rem;\n    min-width:0;'));
@@ -21,7 +21,8 @@ test('native collection controls retain search, filter and action DOM order', ()
   for (const [file,ids] of [
     ['technologies.html',['tech-search','tech-section','tech-tag','tech-stage','tech-reset']],
     ['playbooks.html',['search','tag','reset','export']],
-    ['research.html',['query','topic','kind','reset']]
+    ['research.html',['query','topic','kind','reset']],
+    ['games.html',['query','topic','tag','level','reset-filters']]
   ]) {
     const html = read(file);
     let previous = -1;
@@ -31,4 +32,19 @@ test('native collection controls retain search, filter and action DOM order', ()
       previous = current;
     }
   }
+});
+
+test('embedded Games and standalone Games participate in the same collection toolbar', () => {
+  const css=read('site-chrome.css');
+  const block=css.split('/* atlas-shared-collection-toolbar-layout:begin */')[1].split('/* atlas-shared-collection-toolbar-layout:end */')[0];
+  const group='.app-shell .atlas-games #setup > .filters';
+  assert.ok(block.includes(group + ','));
+  assert.ok(block.includes(group + ' > label:has(> input[type="search"]),'));
+  const native=read('games-tab.js');
+  const embedded=native.match(/html: \(\) => ("(?:\\.|[^"\\])*"),\s*mount/);
+  assert.ok(embedded);
+  const row=JSON.parse(embedded[1]).match(/<div class="filters">([\s\S]*?)<\/div>/)[1];
+  assert.equal(row,read('games.html').match(/<div class="filters">([\s\S]*?)<\/div>/)[1]);
+  assert.match(row,/^<label class="search-label">Keyword<input id="query"/);
+  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(JSON.stringify('<div class="filters">'+row+'</div>').slice(1,-1)));
 });

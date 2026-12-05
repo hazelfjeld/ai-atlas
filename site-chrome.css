@@ -600,6 +600,7 @@ body:has(.site-chrome) footer a:focus-visible{
     --atlas-control-muted:#afbeb2;
   }
 }
+.app-shell .atlas-games #setup > .filters label,
 .app-shell .toolbar .filter-row label,
 body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.search-controls) label{
   color:var(--atlas-control-muted);
@@ -609,6 +610,7 @@ body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.se
   line-height:1.35;
   text-transform:uppercase;
 }
+.app-shell .atlas-games #setup > .filters :is(input[type="search"],select),
 .app-shell .toolbar :is(.query-row input[type="search"],.filter-row select),
 body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.search-controls) :is(input[type="search"],select){
   display:block;
@@ -625,16 +627,19 @@ body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.se
   font:500 13px/1.4 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
 }
 .app-shell .toolbar .query-row input[type="search"]{margin:0;flex:1}
+.app-shell .atlas-games #setup > .filters input[type="search"],
 .app-shell .toolbar .query-row input[type="search"],
 body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.search-controls) input[type="search"]{
   min-height:48px;
   font-size:15px;
 }
+.app-shell .atlas-games #setup > .filters input[type="search"]::placeholder,
 .app-shell .toolbar .query-row input[type="search"]::placeholder,
 body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.search-controls) input[type="search"]::placeholder{
   color:var(--atlas-control-muted);
   opacity:1;
 }
+.app-shell .atlas-games #setup > .filters :is(input[type="search"],select):focus-visible,
 .app-shell .toolbar :is(.query-row input[type="search"],.filter-row select):focus-visible,
 body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.search-controls) :is(input[type="search"],select):focus-visible{
   outline:3px solid #b76d32;
@@ -667,6 +672,7 @@ body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.search-cont
   outline-offset:2px;
 }
 @media (max-width:650px){
+  .app-shell .atlas-games #setup > .filters :is(input[type="search"],select),
   .app-shell .toolbar :is(.query-row input[type="search"],.filter-row select),
   body:has(.site-chrome) :is(.tech-controls,.playbook-tools,.controls,.filters,.search-controls) :is(input[type="search"],select){
     min-height:44px;
@@ -2452,23 +2458,28 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
    filter rows from available content width, not viewport width: the shared
    navigation rail occupies part of the desktop viewport. Keep DOM order. */
 @media screen{
-  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls){
+  .app-shell .atlas-games #setup > .filters,
+  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters){
     display:flex;
     flex-wrap:wrap;
     gap:13px;
     align-items:end;
   }
-  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls) > label{
+  .app-shell .atlas-games #setup > .filters > label,
+  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters) > label{
     flex:1 1 12rem;
     min-width:0;
   }
-  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls) > label:has(> input[type="search"]){
+  .app-shell .atlas-games #setup > .filters > label:has(> input[type="search"]),
+  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters) > label:has(> input[type="search"]){
     flex-basis:100%;
   }
-  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls) > label > :is(input[type="search"],select){
+  .app-shell .atlas-games #setup > .filters > label > :is(input[type="search"],select),
+  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters) > label > :is(input[type="search"],select){
     max-width:none;
   }
-  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls) > button{
+  .app-shell .atlas-games #setup > .filters > button,
+  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters) > button{
     flex:0 0 auto;
     max-width:100%;
     white-space:normal;

@@ -29,3 +29,12 @@ test('interactive and standalone filter fields share one native control rule', (
   }
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css));
 });
+
+test('embedded Games uses the same search and select styles as native collections', () => {
+  const block=read('site-chrome.css').split('/* atlas-filter-controls:begin */')[1].split('/* atlas-filter-controls:end */')[0];
+  const scope='.app-shell .atlas-games #setup > .filters';
+  for (const suffix of [' label',' :is(input[type="search"],select)',' input[type="search"]',' input[type="search"]::placeholder',' :is(input[type="search"],select):focus-visible']) {
+    assert.ok(block.includes(scope+suffix+','),suffix);
+  }
+  assert.ok(block.split('@media (max-width:650px)')[1].includes(scope+' :is(input[type="search"],select),'));
+});
