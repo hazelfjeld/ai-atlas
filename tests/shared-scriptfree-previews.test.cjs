@@ -14,11 +14,19 @@ test('script-free news headlines come from a verified immutable edition',()=>{
  const html=h.slice(h.indexOf('<section class="site-static-fallback" id="scriptfree-daily-archive"'),h.indexOf('<p class="status" id="edition-status"'));
  assert.ok(html.includes('data-edition-date="'+edition.edition_date+'"'));
  assert.ok(html.indexOf('site-static-fallback__stories')<html.indexOf('Browse immutable editions'));
- for(const row of edition.news.slice(0,3)){
+ const preview=html.match(/<ol class="site-static-fallback__stories"[^>]*>([\s\S]*?)<\/ol>/);
+ assert.ok(preview,'Native news preview must contain the reviewed cards');
+ const cards=[...preview[1].matchAll(/<li><article>([\s\S]*?)<\/article><\/li>/g)].map(x=>x[1]);
+ const rows=edition.news.slice(0,3);
+ assert.equal(cards.length,rows.length);
+ for(const [i,row] of rows.entries()){
+  const card=cards[i];
   assert.ok(row.review_status.startsWith('publisher_reviewed_'));
-  assert.ok(html.includes('<a href="'+esc(row.source_url)+'" rel="noopener noreferrer">'+esc(row.title)+'</a>'));
-  assert.ok(html.includes(esc(row.summary)));
-  assert.ok(html.includes('Source published '+row.publication_date));
+  assert.ok(card.includes('<a href="'+esc(row.source_url)+'" rel="noopener noreferrer">'+esc(row.title)+'</a>'));
+  assert.ok(card.includes('<p>'+esc(row.summary)+'</p>'));
+  const sourceDate=row.publication_date===null?'unreported':row.publication_date;
+  assert.ok(card.includes('<small>Source published '+esc(sourceDate)+' · '+esc(row.caveat)+'</small>'),
+   'Native preview must preserve the record’s source date (including unreported dates) and caveat: '+row.id);
  }
  const certifiedPaths=new Set(certified.map(r=>'data/daily/editions/'+r.publication_edition+'.json'));
  const newestByDate=new Map();
