@@ -28,11 +28,21 @@ function drawRecord(record) {
  actions.append(details); article.append(actions); return article;
 }
 function restoreAnchor() { const id = decodeURIComponent(location.hash.slice(1)); if (!/^PB-\d{2}$/.test(id)) return; const record = document.getElementById(id); if (record) { const details = record.querySelector('details'); if (details) details.open = true; record.scrollIntoView({block:'start'}); } }
+// Canonical IDs and related technology IDs must be searchable here just as
+// they are in the main workspace. Retain a literal-field/transport fallback.
+function playbookMatches(r, query) {
+ const indexed={...r,_type:'playbooks',_title:r.title};
+ if(window.AtlasCore?.matches(indexed,query)) return true;
+ const words=norm(query).trim().split(/\s+/).filter(Boolean);
+ const canonical=norm(JSON.stringify(indexed));
+ const legacy=norm([r.title,r.problem,r.rationale,r.first_step,r.validation,r.caveat,...r.technologies,...r.tags].join(' '));
+ return words.every(w=>canonical.includes(w)||legacy.includes(w));
+}
 function render() {
  if (!catalogReady) return;
- const words = norm($('search').value).trim().split(/\s+/).filter(Boolean);
+ const query = $('search').value;
  const tag = $('tag').value;
- matching = records.filter(r => (!tag || r.tags.includes(tag)) && words.every(w => norm([r.title,r.problem,r.rationale,r.first_step,r.validation,r.caveat,...r.technologies,...r.tags].join(' ')).includes(w)));
+ matching = records.filter(r => (!tag || r.tags.includes(tag)) && playbookMatches(r,query));
  $('playbook-results').replaceChildren(...matching.map(drawRecord));
  if (!matching.length) $('playbook-results').append(el('p', 'No matches. Clear filters or try another phrase.', 'empty'));
  $('status').textContent = matching.length + " of " + records.length + " playbooks · source snapshot November 1, 2026 · integrity checked";

@@ -95,12 +95,25 @@ function draw() {
  $('compare-button').disabled = selected.size < 2;
  $('tech-export').disabled = records.length === 0;
 }
+// Use the same searchable canonical record as the main workspace. Keep
+// native release-note search and the original literal-field behavior.
+function technologyMatches(r, query) {
+ const annotations=(releaseUpdates[r.id]||[]).flatMap(u=>[u.summary,u.compatibility,u.version,u.status_note]);
+ const indexed={...r,_type:'technologies',_title:r.name};
+ if(annotations.length) indexed.release_annotations=annotations;
+ if(window.AtlasCore?.matches(indexed,query)) return true;
+ // The standalone catalog remains searchable if core.js cannot load.
+ const words=norm(query).trim().split(/\s+/).filter(Boolean);
+ const canonical=norm(JSON.stringify(indexed));
+ const legacy=norm([r.name,r.kind,r.what,r.edge,r.best_for,r.watch_out,r.section,r.source_url,...r.tags,...r.stages,...r.alternatives,...(r.concepts||[]),...annotations].join(' '));
+ return words.every(w=>canonical.includes(w)||legacy.includes(w));
+}
 function render(reset=true) {
  if (!catalogReady) return;
  if(reset) visible=40;
- const words = norm($('tech-search').value).trim().split(/\s+/).filter(Boolean);
+ const query = $('tech-search').value;
  const section=$('tech-section').value,tag=$('tech-tag').value,stage=$('tech-stage').value;
- matches=records.filter(r => (!section || r.section === section) && (!tag || r.tags.includes(tag)) && (!stage || r.stages.includes(stage)) && words.every(w => norm([r.name,r.kind,r.what,r.edge,r.best_for,r.watch_out,r.section,r.source_url,...r.tags,...r.stages,...r.alternatives,...(r.concepts||[]),...(releaseUpdates[r.id]||[]).flatMap(u=>[u.summary,u.compatibility,u.version,u.status_note])].join(' ')).includes(w)));
+ matches=records.filter(r => (!section || r.section === section) && (!tag || r.tags.includes(tag)) && (!stage || r.stages.includes(stage)) && technologyMatches(r,query));
  draw();
  if(!reset) anchor();
 }

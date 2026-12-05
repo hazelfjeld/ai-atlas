@@ -4671,6 +4671,62 @@ with sync_playwright() as p:
               and fallback.count()==1 and fallback.is_hidden())
         live_page.close()
 
+    # Search stable identifiers in the native collections, then submit the
+    # same query through the shared global header and open its matching group.
+    parity_cases = (
+        ('technologies.html', '#tech-search', '#tech-results #TECH-0001',
+         'TECH-0001 adversarial robustness toolbox', 'Technology profiles',
+         'Adversarial Robustness Toolbox'),
+        ('playbooks.html', '#search', '#playbook-results #PB-01',
+         'PB-01 tabular baseline', 'Playbooks', 'Build a strong tabular baseline'),
+    )
+    for scheme in ('light', 'dark'):
+        parity_context = browser.new_context(color_scheme=scheme, reduced_motion='reduce')
+        parity_page = parity_context.new_page()
+        for width in (320, 390, 768, 1280):
+            parity_page.set_viewport_size({'width': width, 'height': 900})
+            for route, field, target, query, group_title, title in parity_cases:
+                parity_page.goto(base + route)
+                parity_page.locator('section.site-static-fallback').wait_for(state='hidden')
+                parity_page.locator(field).fill(query)
+                parity_page.locator(target).wait_for(state='visible')
+                check('Native stable-ID search '+route+' '+scheme+' '+str(width),
+                      parity_page.locator(field).input_value() == query
+                      and parity_page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
+                if width == 390:
+                    parity_page.screenshot(path=str(out / ('native-id-search-'+route+'-'+scheme+'.png')))
+                parity_page.locator('.site-mobile-chrome__search-input').fill(query)
+                parity_page.locator('.site-mobile-chrome__search-submit').click()
+                parity_page.locator('#all-query').wait_for(state='visible')
+                group = parity_page.locator('.search-group').filter(
+                    has=parity_page.get_by_role('heading', name=group_title, exact=True))
+                group.get_by_role('link', name=title, exact=True).wait_for(state='visible')
+                check('Shared global search preserves native stable-ID query '+route+' '+scheme+' '+str(width),
+                      parity_page.locator('#all-query').input_value() == query)
+                group.locator('.section-heading > a').click()
+                parity_page.locator('#local-query').wait_for(state='visible')
+                parity_page.locator('#collection').get_by_role('link', name=title, exact=True).wait_for(state='visible')
+                check('Embedded collection retains stable-ID result '+route+' '+scheme+' '+str(width),
+                      parity_page.locator('#local-query').input_value() == query
+                      and parity_page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
+                if width == 390:
+                    parity_page.screenshot(path=str(out / ('embedded-id-search-'+route+'-'+scheme+'.png')))
+        parity_context.close()
+
+    # The existing standalone reader stays functional if the shared helper
+    # is interrupted, not just if its catalog bytes arrive successfully.
+    for route, field, target, query, _, _ in parity_cases:
+        parity_context = browser.new_context(viewport={'width':390, 'height':844})
+        parity_page = parity_context.new_page()
+        parity_page.route('**/core.js', lambda request: request.abort())
+        parity_page.goto(base + route)
+        parity_page.locator('section.site-static-fallback').wait_for(state='hidden')
+        parity_page.locator(field).fill(query)
+        parity_page.locator(target).wait_for(state='visible')
+        check('Interrupted shared matcher retains native stable-ID search '+route,
+              parity_page.locator(target).is_visible())
+        parity_context.close()
+
     # The native links must remain available even with JavaScript enabled
     # when the reader itself fails to load or the catalog request fails.
     for scheme in ('light','dark'):
