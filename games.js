@@ -222,6 +222,7 @@
     $('reset-filters').onclick = () => { for (const id of ['topic','tag','level','query']) $(id).value = ''; refreshPool(); };
     $('start-quiz').onclick = () => startQuiz(); $('start-match').onclick = startMatch; $('start-flashcards').onclick = startFlashcards;
     $('games').hidden = false; refreshPool();
+    $('scriptfree-games-catalog').hidden = true;
   } catch(error) {
     $('load-status').textContent = 'Games could not load: ' + error.message + ' No partial deck is shown. ';
     const retry = document.createElement('button'); retry.className = 'button'; retry.textContent = 'Retry'; retry.onclick = () => location.reload(); $('load-status').append(retry);

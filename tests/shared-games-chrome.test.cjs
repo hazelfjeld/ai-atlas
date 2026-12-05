@@ -124,11 +124,22 @@ test('standalone Games reuses the shared in-main script-free fallback, never an 
   const html = read('games.html');
   const main = html.indexOf('<main id="main" tabindex="-1">');
   const end = html.indexOf('</main>', main);
-  const fallback = html.indexOf('<noscript><section class="site-static-fallback"', main);
+  const fallback = html.indexOf('<section class="site-static-fallback" id="scriptfree-games-catalog"', main);
   const loader = html.indexOf('<div id="load-status" class="notice site-js-only"', main);
   assert.ok(main >= 0 && fallback > main && loader > fallback && end > loader,
     'Games must render its native reference fallback before the JS-only loading state inside main');
-  const section = html.slice(fallback, html.indexOf('</section></noscript>', fallback));
+  const section = html.slice(fallback, html.indexOf('</section>', fallback));
+  assert.ok(!html.includes('<noscript><section class="site-static-fallback"'),
+    'Fallback must remain visible if scripts are enabled but unavailable');
+  assert.doesNotMatch(section, /<section[^>]*\bhidden\b/);
+  const ui = read('games.js');
+  const verified = ui.indexOf('const data = await window.ATLAS_READY;');
+  const render = ui.indexOf("$('games').hidden = false; refreshPool();", verified);
+  const handoff = ui.indexOf("$('scriptfree-games-catalog').hidden = true;", render);
+  const failure = ui.indexOf('} catch(error) {', render);
+  assert.ok(verified >= 0 && render > verified && handoff > render && failure > handoff,
+    'Hide the fallback only after the verified deck has rendered successfully');
+  assert.equal(ui.split("$('scriptfree-games-catalog').hidden = true;").length, 2);
   for (const href of ['terms/index.html', 'technology/index.html']) {
     assert.ok(section.includes('href="' + href + '"'), 'Fallback must retain ' + href);
     assert.ok(fs.existsSync(path.join(__dirname, '..', href)), 'Fallback target missing ' + href);
@@ -163,7 +174,7 @@ test('native Games generation strips only the standalone script-free fallback', 
   const native = read('games-tab.js');
   const main = standalone.match(/<main id="main"(?: tabindex="-1")?>([\s\S]*?)<\/main>/);
   assert.ok(main, 'standalone Games main is required for native generation');
-  const fallback = /<noscript><section class="site-static-fallback"[^>]*>[\s\S]*?<\/section><\/noscript>\n?/g;
+  const fallback = /<section class="site-static-fallback" id="scriptfree-games-catalog"[^>]*>[\s\S]*?<\/section>\n?/g;
   assert.equal([...main[1].matchAll(fallback)].length, 1,
     'script-free fallback must appear exactly once on the standalone Games page');
   const globalFooter = standalone.match(/<\/main>\s*<footer class="site-chrome__footer">([\s\S]*?)<\/footer>/);
@@ -182,7 +193,7 @@ test('native Games generation strips only the standalone script-free fallback', 
     'native Games must remain byte-reproducible from standalone source without no-JS-only content');
   assert.match(JSON.parse(embedded[1]), /<footer class="site-chrome__footer"><span class="site-chrome__footer-note">[^<]+<\/span> <span class="site-chrome__footer-links">/);
   assert.match(JSON.parse(embedded[1]), /href="#\/sources">Sources & downloads<\/a>/);
-  assert.ok(!native.includes('Browse concepts without JavaScript'),
+  assert.ok(!native.includes('scriptfree-games-catalog'),
     'native app must not embed a redundant standalone fallback');
   assert.ok(read('scripts/install_games_workspace.py').includes('fallback_count == 1'),
     'generator must fail rather than silently drifting when the fallback changes');

@@ -71,10 +71,10 @@ def build_tab():
     # The standalone Games page provides a native no-JavaScript path to the
     # encyclopedia. The embedded Games *app* only mounts after JavaScript
     # hydration and has its own source-backed fallback. Do not duplicate the
-    # standalone-only noscript block or its loader-hiding classes in the native
+    # standalone-only progressive fallback or its loader-hiding classes in the native
     # template; doing so breaks reproducible games-tab.js and offline builds.
     body, fallback_count = re.subn(
-        r'<noscript><section class="site-static-fallback"[^>]*>.*?</section></noscript>\n?',
+        r'<section class="site-static-fallback" id="scriptfree-games-catalog"[^>]*>.*?</section>\n?',
         '', body, count=1, flags=re.S,
     )
     assert fallback_count == 1, 'Standalone Games script-free fallback missing or changed'
@@ -92,6 +92,8 @@ def build_tab():
     body = body.replace(policy, '', 1)
     template = '<div class="atlas-games">' + body + '</div>'
     ui = (ROOT / 'games.js').read_text(encoding='utf-8')
+    # The embedded app has its own verified-data handoff and no standalone fallback.
+    ui = replace_once(ui, "    $('scriptfree-games-catalog').hidden = true;\n", '')
     ui = replace_once(ui, '(async () => {', '''(function () {
   const bestTimes = new Map();
   window.AtlasGamesTab = {
