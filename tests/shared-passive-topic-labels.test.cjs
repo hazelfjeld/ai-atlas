@@ -11,6 +11,8 @@ test('Passive topics share a wrap-safe workspace style without styling filter bu
   assert.ok(block, 'Missing shared passive topic labels');
   const selectors = [
     '.app-shell span.chip',
+    '#record-dialog span.chip',
+    '#detail .tags > span.tag',
     '.shell:has(> .site-chrome.research-site-chrome) .cards .card .tags > span.tag',
     '.tech-shell .tech-card .tags > span.tag',
     '.playbook-shell .playbook .tags > span.tag',

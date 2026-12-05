@@ -8,10 +8,15 @@ test('Editorial status pills share wrap-safe geometry without replacing warning 
  const block=css.split('/* atlas-shared-editorial-metadata:begin */')[1]?.split('/* atlas-shared-editorial-metadata:end */')[0];
  assert.ok(block);
  const selectors=block.slice(block.indexOf('.app-shell span.pill')).split('{')[0].split(',').map(s=>s.trim());
- assert.deepEqual(selectors,['.app-shell span.pill','.shell:has(> .site-chrome.research-site-chrome) span.pill','.playbook-shell .playbook span.pill','#edition-content .item > .tags:first-child > span.atlas-status']);
+ assert.deepEqual(selectors,['.app-shell span.pill','#record-dialog span.pill','#detail .modal-head span.pill','.shell:has(> .site-chrome.research-site-chrome) span.pill','.playbook-shell .playbook span.pill','#edition-content .item > .tags:first-child > span.atlas-status']);
  const geometry=block.split('{')[1].split('}')[0];
  for(const v of ['max-width:100%','min-width:0','font-size:11px','border-radius:4px','white-space:normal','overflow-wrap:anywhere'])assert.ok(geometry.includes(v),v);
  assert.doesNotMatch(geometry,/background:|color:/);
+ const neutral=block.match(/#record-dialog \.dialog-head span\.pill\.muted,\s*#detail \.modal-head span\.pill\{([^}]+)\}/);
+ assert.ok(neutral, 'Neutral dialog labels share a narrowly scoped palette');
+ for(const v of ['background:var(--atlas-topic-bg)','color:var(--atlas-topic-ink)','border:1px solid var(--atlas-card-line)'])assert.ok(neutral[1].includes(v),v);
+ assert.ok(read('app.css').includes('.pill.evaluation{background:#eaf0f7;color:#416884}'));
+ assert.ok(read('app.js').includes("r._type==='safety'?reportPill(r.kind):pill(plainStatus(r),'muted')"));
  assert.ok(read('app.css').includes('.pill.warning{background:var(--orange-soft);color:var(--orange)}'));
  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes('<style>'+css+'</style>'));
 });
