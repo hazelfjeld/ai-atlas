@@ -2777,6 +2777,11 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
     white-space:normal;
   }
 }
+/* Narrow workspace selects need the same readable full-width labels as the
+   native collection toolbars. Two 121px columns clip the selected value. */
+@media screen and (max-width:420px){
+  .app-shell .toolbar .filter-row{grid-template-columns:minmax(0,1fr)}
+}
 /* atlas-shared-collection-toolbar-layout:end */
 
 /* atlas-shared-collection-grid:begin */

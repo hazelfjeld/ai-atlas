@@ -4909,6 +4909,42 @@ with sync_playwright() as p:
                     parity_page.screenshot(path=str(out / ('embedded-id-search-'+route+'-'+scheme+'.png')))
         parity_context.close()
 
+    # The native directory uses full-width selects on narrow phones. The
+    # equivalent workspace used two 121px columns at 320px, clipping values.
+    # Keep desktop density and exercise both served and bundled workspaces.
+    for scheme in ('light', 'dark'):
+        filter_context = browser.new_context(color_scheme=scheme, reduced_motion='reduce')
+        filter_page = filter_context.new_page()
+        for width in (320, 390, 768, 1280):
+            filter_page.set_viewport_size({'width': width, 'height': 900})
+            for route in ('index.html#/technologies',
+                          'downloads/Atlas_Demo_Offline.html#/technologies'):
+                filter_page.goto(base + route)
+                filter_page.locator('#local-query').wait_for(state='visible', timeout=45000)
+                filters = filter_page.locator('.toolbar .filter-row')
+                check('workspace filter columns fit narrow phones ' + route + ' ' + scheme + ' ' + str(width),
+                      filters.evaluate("""el => {
+                          const fields = [...el.querySelectorAll('select')];
+                          const w = el.getBoundingClientRect().width;
+                          return fields.length === 3 &&
+                              fields.every(f => f.getBoundingClientRect().height >= 42) &&
+                              (innerWidth <= 420
+                                ? fields.every(f => Math.abs(f.getBoundingClientRect().width - w) <= 1)
+                                : fields.every(f => f.getBoundingClientRect().width < w - 1)) &&
+                              document.documentElement.scrollWidth <= innerWidth + 1;
+                      }"""))
+                execution = filters.locator('select[data-filter="execution"]')
+                value = execution.locator('option').nth(1).get_attribute('value')
+                execution.select_option(value=value)
+                check('workspace execution filter remains functional ' + route + ' ' + scheme + ' ' + str(width),
+                      execution.input_value() == value
+                      and filter_page.locator('#result-count').is_visible()
+                      and filter_page.evaluate("new URLSearchParams(location.hash.split('?')[1]).get('execution')") == value)
+                if width == 320:
+                    filters.screenshot(path=str(out / ('workspace-filter-' +
+                        ('offline' if route.startswith('downloads/') else 'online') + '-' + scheme + '.png')))
+        filter_context.close()
+
     # The existing standalone reader stays functional if the shared helper
     # is interrupted, not just if its catalog bytes arrive successfully.
     for route, field, target, query, _, _ in parity_cases:
