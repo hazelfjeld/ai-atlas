@@ -1934,6 +1934,41 @@ with sync_playwright() as p:
                   playbook_scheme + ' ' + str(playbook_width),
                   playbook_probe.url.split('#')[0].endswith('/index.html') and
                   playbook_probe.locator('.discover-heading h1').count() == 1)
+            # Exercise the same real document history at a different breakpoint.
+            # A normal history reload may reset focus to body; do not demand
+            # BFCache restoration unless the browser actually provides it.
+            resized_width = {320:768, 390:1280, 768:320, 1280:390}[playbook_width]
+            playbook_probe.set_viewport_size({'width':resized_width, 'height':844})
+            playbook_probe.go_forward(wait_until='load')
+            playbook_probe.wait_for_url('**/playbooks.html')
+            drawer = playbook_probe.locator('details.site-mobile-chrome__nav')
+            expect(drawer).to_have_count(1)
+            check('Resized Forward restores Playbooks shared navigation ' +
+                  playbook_scheme + ' ' + str(resized_width),
+                  playbook_probe.locator('main.playbook-content').count() == 1
+                  and playbook_probe.locator('.site-chrome__links a[aria-current="page"]').text_content().strip() == 'Playbooks'
+                  and not drawer.evaluate('(el) => el.open')
+                  and (desktop_shared_navigation(playbook_probe) if resized_width > 650
+                       else drawer.locator(':scope > summary').is_visible()))
+            playbook_probe.screenshot(path=str(out / (
+                'shared-history-playbooks-' + playbook_scheme + '-' +
+                str(resized_width) + '.png')))
+            playbook_probe.go_back(wait_until='load')
+            playbook_probe.wait_for_url('**/index.html*')
+            expect(playbook_probe.locator('.discover-heading h1')).to_be_visible(timeout=45000)
+            # Real keyboard access matters even on a normal non-cached reload.
+            playbook_probe.locator('main#main').focus()
+            playbook_probe.keyboard.press('/')
+            expect(playbook_probe.locator('#global-query')).to_be_focused()
+            check('Resized Back restores live Discover search and visible chrome ' +
+                  playbook_scheme + ' ' + str(resized_width),
+                  playbook_probe.locator('#global-query').is_visible()
+                  and not playbook_probe.locator('details.site-mobile-chrome__nav').evaluate('(el) => el.open')
+                  and playbook_probe.evaluate('document.documentElement.scrollWidth <= innerWidth')
+                  and playbook_probe.evaluate('!document.activeElement.closest("[inert]")'))
+            playbook_probe.screenshot(path=str(out / (
+                'shared-history-discover-' + playbook_scheme + '-' +
+                str(resized_width) + '.png')))
             playbook_probe.close()
 
     # Compare Discover with news, Games and generated references in both
