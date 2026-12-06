@@ -26,3 +26,17 @@ test('December 6 reviewed edition reconciles the immutable queue batch and origi
  const llama=e.news.find(n=>n.id.includes('b13024'));assert.equal(llama.publication_date,'2026-12-06');assert.equal(D.chicagoDate(llama.publication_time_utc),llama.event_date);assert.equal(llama.event_date,'2026-12-05');
  const lastVerified=[...ledger.receipts].reverse().find(x=>x.production_verified_at);assert.equal(index.last_successful_publish_at,lastVerified.production_verified_at);
 });
+
+test('certified December 6 script-free archive offers the three newest edition shortcuts and reviewed evidence',()=>{
+ const index=read('data/daily/index.json');const ledger=read('data/daily/published-batches.json');
+ const latest=[...ledger.receipts].reverse().find(r=>r.production_verified_at);
+ if(latest?.publication_edition!=='2026-12-06-v1')return;
+ const html=fs.readFileSync('whats-new.html','utf8');
+ const block=html.match(/<section class="site-static-fallback" id="scriptfree-daily-archive"[\s\S]*?<\/section>/)?.[0];
+ assert.ok(block?.includes('data-edition-date="2026-12-06"'));
+ assert.ok(block.includes('13 reports total'));
+ const paths=[...block.matchAll(/href="(data\/daily\/editions\/[^"]+\.json)"/g)].map(m=>m[1]);
+ assert.deepEqual(paths,['data/daily/editions/2026-12-06-v1.json','data/daily/editions/2026-12-05-v1.json','data/daily/editions/2026-12-04-v1.json']);
+ assert.ok(block.includes('href="data/daily/index.json"'));
+ if(index.editions.at(-1).path===paths[0])assert.equal(index.status,'edition_revision_1_production_verified');
+});
