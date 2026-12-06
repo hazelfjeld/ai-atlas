@@ -307,20 +307,46 @@ test('committed query is restored before and after hydration without erasing a d
   assert.equal(state.searchField.value, 'reward hacking');
   state.searchField.value = 'draft';
   state.finishLoading();
-  state.syncSearch('search', 'reward hacking');
+  const app = read('app.js');
+  const start = app.indexOf('function route(){');
+  const end = app.indexOf('\nfunction bindControls()', start);
+  assert.ok(start >= 0 && end > start, 'locate the actual hydrated router');
+  const calls = [];
+  const noop = () => {};
+  const context = {
+    window: {atlasSyncDiscoverSearchQuery(...args) {calls.push(args); state.syncSearch(...args);}},
+    view: 'search', state: {q: 'reward hacking'}, routeInitialized: false,
+    disposeGames: null, timer: null, clearTimeout: noop,
+    page: {contains: () => false}, document: {activeElement: null}, dialog: {open: false},
+    renderNav: noop, closeMobileNavigation: noop, bindControls: noop,
+    searchPage: () => '', listPage: () => '', renderCollection: noop,
+    $: id => {
+      if (id === 'discover-mobile-nav') return {open: false};
+      if (id === 'main') return {focus: noop, scrollIntoView: noop};
+      assert.fail('normal hydration must delegate to the shared helper, not write ' + id);
+    },
+  };
+  vm.createContext(context);
+  vm.runInContext(app.slice(start, end), context);
+  function hydrate(view, query) {
+    context.parse = () => {context.view = view; context.state = {q: query};};
+    vm.runInContext('route();', context);
+    assert.deepEqual(calls.pop(), [view, query], 'hydrated route delegates the committed query');
+    assert.equal(calls.length, 0, 'exactly one shared helper invocation per route');
+  }
+  hydrate('search', 'reward hacking');
   assert.equal(state.searchField.value, 'draft');
-  state.syncSearch('search', 'LoRA & safety');
+  hydrate('search', 'LoRA & safety');
   assert.equal(state.searchField.value, 'LoRA & safety');
-  state.syncSearch('search', '');
+  hydrate('search', '');
   assert.equal(state.searchField.value, '');
   state.searchField.value = 'another draft';
-  state.syncSearch('dictionary', '');
+  hydrate('dictionary', '');
   assert.equal(state.searchField.value, 'another draft');
-  state.syncSearch('search', '');
+  hydrate('search', '');
   assert.equal(state.searchField.value, '');
   const direct = exercise('#/search?q=first&q=last%20query');
   assert.equal(direct.searchField.value, 'last query');
-  assert.ok(read('app.js').includes("window.atlasSyncDiscoverSearchQuery?.(view, state.q || '')"));
 });
 
 test('slashless legacy hashes have the same rail and search state as hydrated routes', () => {
