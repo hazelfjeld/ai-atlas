@@ -1,0 +1,728 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-06",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-06T14:28:59Z",
+  "coverage": {
+    "start": "2026-12-05T12:26:50.239Z",
+    "end": "2026-12-06T14:09:34Z",
+    "status": "partial",
+    "note": "Bounded collection with historical catch-up; publisher independently reopened 14 record sources and six corroborating pages. Research and vendor results are not independently replicated. Two collector failures retained; the successful collection cutoff remains unset. December 6 UTC llama.cpp release occurred December 5 Chicago time. Five catalog proposals remain deferred pending canonical integration checks.",
+    "sources_checked": [
+      {
+        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+        "publisher": "SGLang maintainers",
+        "type": "tagged release notes",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/performance-qualified-fp16-inference-and-expanded-quantization-o.html",
+        "publisher": "AMD",
+        "type": "official technical article",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13024",
+        "publisher": "ggml-org",
+        "type": "tagged prerelease notes",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.50",
+        "publisher": "CrewAI",
+        "type": "tagged release notes",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+        "publisher": "PaddlePaddle",
+        "type": "author technical announcement",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+        "publisher": "PaddlePaddle",
+        "type": "official model card",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://github.com/PaddlePaddle/PaddleOCR",
+        "publisher": "PaddlePaddle",
+        "type": "project release history",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+        "publisher": "Berkeley AI Research / FrontierCS team",
+        "type": "author research announcement",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.05210",
+        "publisher": "Research authors",
+        "type": "author research preprint",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.05163",
+        "publisher": "Research authors",
+        "type": "author research preprint",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://xpeng-robotics.github.io/EviPilot/",
+        "publisher": "XPENG Robotics / Hong Kong Polytechnic University",
+        "type": "author project page",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.06298",
+        "publisher": "Research authors",
+        "type": "author research preprint",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.06319",
+        "publisher": "Research authors",
+        "type": "author research preprint",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.06321",
+        "publisher": "Research authors",
+        "type": "author research preprint",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf27-504/solicitation",
+        "publisher": "US National Science Foundation",
+        "type": "official solicitation",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "publisher": "Google DeepMind",
+        "type": "official announcement",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://deepmind.google/models/gemma/cellgemma/",
+        "publisher": "Google DeepMind",
+        "type": "official model overview",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "publisher": "Anthropic and OpenAI",
+        "type": "joint first-party statement",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/recent",
+        "publisher": "arXiv",
+        "type": "recent research listing",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "publisher": "arXiv",
+        "type": "recent research listing",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://huggingface.co/blog",
+        "publisher": "Hugging Face",
+        "type": "community source index",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": false
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases",
+        "publisher": "ggml-org",
+        "type": "release index",
+        "status": "success",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "method": "Opened source page or dated index; no independent execution.",
+        "publisher_reopened": false
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=3",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "error": "Metadata endpoint inaccessible; sampled recent listings instead."
+      },
+      {
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-06T14:09:34Z",
+        "error": "Tagged page unavailable; no claims promoted."
+      }
+    ]
+  },
+  "tldr": [
+    "Serving-stack changes, lower-precision CPU inference and specialized document parsing are joined by research on agent memory, code improvement and efficient video/robotics generation. Reported performance is conditional and not independently replicated.",
+    "A joint lab statement adds context to the previously reported cryptography advisory; a materials-research funding solicitation and a cell-response research model also feature. This is a partial catch-up edition, not a comprehensive record of today's events."
+  ],
+  "news": [
+    {
+      "id": "ai-news-sglang-v1-0-0",
+      "title": "SGLang 1.0 consolidates its serving stack and tightens configuration validation",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "LLM",
+        "SLM",
+        "Infrastructure",
+        "Security"
+      ],
+      "summary": "The 1.0 release replaces the legacy gateway with a Rust router, introduces an optional Rust HTTP frontend, and rejects more unsupported settings and malformed requests. Administrative routes now require a separate key.",
+      "why_it_matters": "Serving teams get clearer upgrade behavior and more explicit privilege boundaries; the router supports disaggregated inference deployments.",
+      "caveat": "Breaking configuration changes require migration testing; the Rust frontend is experimental, and access controls do not replace isolation.",
+      "review_status": "publisher_reviewed_tagged_release",
+      "release_status": "tagged stable release",
+      "source_url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-06T14:28:59Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:sglang:v1.0.0",
+      "publication_date_precision": "day",
+      "sources": [
+        {
+          "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+          "publisher": "SGLang maintainers",
+          "type": "tagged release notes"
+        }
+      ]
+    },
+    {
+      "id": "ai-news-amd-zendnn-6-1",
+      "title": "ZenDNN expands low-precision CPU inference on EPYC",
+      "category": "hardware",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "SLM",
+        "Inference",
+        "Quantization",
+        "Audio"
+      ],
+      "summary": "AMD adds dynamic eight-bit activation/four-bit weight support for dense and mixture-of-experts models, speculative decoding and more vLLM compatibility. Its dual-socket Turin tests report up to 2.54× output-token throughput versus BF16 for Mixtral-8x7B.",
+      "why_it_matters": "CPU serving is a practical alternative for some workloads when accelerator availability or utilization is constrained.",
+      "caveat": "Vendor-specific server benchmarks are not laptop results. Quantization reduced some reported accuracy scores, and throughput does not establish lower single-request latency.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "source announcement",
+      "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/performance-qualified-fp16-inference-and-expanded-quantization-o.html",
+      "publication_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-06T14:28:59Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:amd:zendnn:6.1",
+      "publication_date_precision": "day",
+      "sources": [
+        {
+          "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/performance-qualified-fp16-inference-and-expanded-quantization-o.html",
+          "publisher": "AMD",
+          "type": "official technical article"
+        }
+      ]
+    },
+    {
+      "id": "ai-news-llamacpp-moe-cache-b13024",
+      "title": "llama.cpp experiments with pipelined reads of MoE experts",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "LLM",
+        "MoE",
+        "Local inference"
+      ],
+      "summary": "Prerelease b13024 lists a change to pipeline direct I/O reads for cached mixture-of-experts weights.",
+      "why_it_matters": "Overlapping storage operations could reduce stalls when expert weights do not fit entirely in fast memory.",
+      "caveat": "Release notes provide no speed measurements; this is a prerelease and storage/backend compatibility needs testing. The UTC release date is December 6; it was December 5 at 9:52 p.m. in Chicago.",
+      "review_status": "publisher_reviewed_tagged_release",
+      "release_status": "prerelease",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13024",
+      "publication_date": "2026-12-06",
+      "event_date": "2026-12-05",
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-06T14:28:59Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:llamacpp:moe-cache:b13024",
+      "publication_date_precision": "minute",
+      "publication_time_utc": "2026-12-06T03:52:00Z",
+      "date_note": "UTC December 6 corresponds to December 5 at 21:52 CST; not a new Chicago-day event.",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13024",
+          "publisher": "ggml-org",
+          "type": "tagged prerelease notes"
+        }
+      ]
+    },
+    {
+      "id": "ai-news-crewai-1-15-50",
+      "title": "CrewAI improves resumed-call approval and dependency safety",
+      "category": "agents",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Frameworks",
+        "Security"
+      ],
+      "summary": "Version 1.15.50 adds an approval stand-in carrying a reason for resumed calls, fixes schema preservation and increases its minimum Transformers dependency to 5.17.0 in response to a security advisory.",
+      "why_it_matters": "Agent orchestration upgrades can improve approval audit trails and dependency hygiene without changing model weights.",
+      "caveat": "The release notes do not identify the advisory in detail; no security audit or runtime test was conducted.",
+      "review_status": "publisher_reviewed_tagged_release",
+      "release_status": "tagged release",
+      "source_url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.50",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-06T14:28:59Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:crewai:1.15.50",
+      "publication_date_precision": "day",
+      "sources": [
+        {
+          "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.50",
+          "publisher": "CrewAI",
+          "type": "tagged release notes"
+        }
+      ]
+    },
+    {
+      "id": "ai-news-paddlepaddle-paddleocr-vl-1-8-2026-12-03",
+      "title": "PaddleOCR-VL upgrades compact document parsing and page geometry",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "Vision",
+        "OCR",
+        "Multilingual"
+      ],
+      "summary": "The 0.9B recognition stage is retained with refreshed weights; a new layout model predicts quadrilateral regions, page distortion and reading order. The team reports 97.44 on OmniDocBench v1.6 and improved cross-page reconstruction.",
+      "why_it_matters": "Small specialized recognition models can be paired with layout-specific models to handle difficult scanned documents.",
+      "caveat": "Reported scores are vendor evaluations; tables, charts and uncommon scripts still require validation. Page parsing needs the full layout pipeline, not just the recognition model.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "model weights listed",
+      "source_url": "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-06T14:28:59Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:paddlepaddle:paddleocr-vl-1.8:2026-12-03",
+      "publication_date_precision": "day",
+      "date_note": "Repository announces availability December 3; technical article published December 4.",
+      "arxiv_id": "2612.04209",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+          "publisher": "PaddlePaddle",
+          "type": "author technical announcement"
+        },
+        {
+          "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+          "publisher": "PaddlePaddle",
+          "type": "official model card"
+        },
+        {
+          "url": "https://github.com/PaddlePaddle/PaddleOCR",
+          "publisher": "PaddlePaddle",
+          "type": "project release history"
+        }
+      ]
+    },
+    {
+      "id": "ai-news-frontiercs-frontiercs2-2026-12-02",
+      "title": "FrontierCS 2 measures research-code improvements on hidden workloads",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Benchmarks",
+        "Research"
+      ],
+      "summary": "The benchmark removes the contribution from each of 48 published computer-science repositories spanning 13 domains. Agents get five hours to propose patches; final code must beat the original implementation on every held-out metric and workload. The strongest evaluated pairing passed 28 tasks.",
+      "why_it_matters": "This assesses iterative engineering and experimental decision-making rather than merely passing conventional unit tests.",
+      "caveat": "One run per model-harness-task in the reported leaderboard; selected tasks are not a general measure of scientific creativity. Closely ranked systems have uncertain differences.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "benchmark announcement",
+      "source_url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "publication_date": "2026-12-02",
+      "event_date": "2026-12-02",
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-06T14:28:59Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:frontiercs:frontiercs2:2026-12-02",
+      "publication_date_precision": "day",
+      "date_note": "Canonical BAIR page shows December 2; a mirrored page shows December 3. Use canonical page date.",
+      "sources": [
+        {
+          "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+          "publisher": "Berkeley AI Research / FrontierCS team",
+          "type": "author research announcement"
+        }
+      ]
+    },
+    {
+      "id": "ai-news-arxiv-2612-05210",
+      "title": "SpecWAM compresses robotic action denoising with draft-and-correct inference",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "Robotics",
+        "Inference",
+        "Distillation"
+      ],
+      "summary": "A lightweight student proposes an entire action chunk using cached video features, then the frozen teacher refines or redraws it in a batched call. The authors train 3.3M adapter parameters in under one GPU-hour and report up to 23.7× acceleration versus the official teacher with their optimized engine.",
+      "why_it_matters": "A specialized inference adapter may reduce robot-control latency without retraining the full world-action model.",
+      "caveat": "Preprint abstract-level review. Reported acceleration combines algorithm and execution engine; no independent replication or physical deployment safety guarantee.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "research preprint",
+      "source_url": "https://arxiv.org/abs/2612.05210",
+      "publication_date": null,
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-06T14:28:59Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:arxiv:2612.05210",
+      "publication_date_precision": "unknown",
+      "date_note": "Submission day confirmed; first public listing day not independently established.",
+      "arxiv_id": "2612.05210",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.05210",
+          "publisher": "Research authors",
+          "type": "author research preprint"
+        }
+      ]
+    },
+    {
+      "id": "ai-news-arxiv-2612-05163",
+      "title": "EviPilot transfers visual-question training to embodied tasks",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Robotics",
+        "Vision",
+        "RL"
+      ],
+      "summary": "EviPilot learns to combine visual tools inside a persistent Python workspace through supervised warm-up and reward-based training on fixed images. The resulting policy is tested in closed-loop embodied benchmarks without simulator rollouts during its initial post-training.",
+      "why_it_matters": "Static datasets could reduce the cost of teaching agents to acquire and verify evidence before acting.",
+      "caveat": "Authors report simulation/benchmark transfer; not proof of reliable physical robot control. Project page lists code and weights as forthcoming.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "research preprint",
+      "source_url": "https://arxiv.org/abs/2612.05163",
+      "publication_date": null,
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-06T14:28:59Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:arxiv:2612.05163",
+      "publication_date_precision": "unknown",
+      "date_note": "Submission timestamp known; first public listing date not established.",
+      "arxiv_id": "2612.05163",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.05163",
+          "publisher": "Research authors",
+          "type": "author research preprint"
+        },
+        {
+          "url": "https://xpeng-robotics.github.io/EviPilot/",
+          "publisher": "XPENG Robotics / Hong Kong Polytechnic University",
+          "type": "author project page"
+        }
+      ]
+    },
+    {
+      "id": "ai-news-arxiv-2612-06298",
+      "title": "DDMD-V distills discrete video diffusion into a single network pass",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "Video",
+        "Distillation",
+        "Diffusion"
+      ],
+      "summary": "The student Mei generates 49 frames at 320×512 in one network evaluation. Authors report VBench Total 82.25 versus 81.75 for their 50-step teacher, with generation throughput above 50 frames per second on an H200.",
+      "why_it_matters": "Reducing iterative denoising may make interactive video generation more practical.",
+      "caveat": "Preprint abstract-level review; network pass count does not include all preprocessing or decoding costs. H200 throughput does not establish consumer-device performance.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "research preprint",
+      "source_url": "https://arxiv.org/abs/2612.06298",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-06T14:28:59Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:arxiv:2612.06298",
+      "publication_date_precision": "day",
+      "date_note": "Submitted December 3 UTC; listed in December 4 cs.LG recent submissions.",
+      "arxiv_id": "2612.06298",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06298",
+          "publisher": "Research authors",
+          "type": "author research preprint"
+        }
+      ]
+    },
+    {
+      "id": "ai-news-arxiv-2612-06319",
+      "title": "NoteTaker learns which agent experiences to retain",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "SLM",
+        "Agents",
+        "Memory",
+        "RL"
+      ],
+      "summary": "A separate 9B notebook model learns to rewrite persistent textual memory using supervised examples and rewards from subsequent tasks. With a 9B task-solving model, the reported held-out average success rises from 33.6% to 53.8% on 40-task streams across three environments.",
+      "why_it_matters": "Training a memory-update policy rather than hard-coding summaries may improve reuse of prior experience.",
+      "caveat": "Preprint abstract-level review; two model roles and benchmark-specific streams add cost and do not guarantee lifelong learning or safe memory retention.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "research preprint",
+      "source_url": "https://arxiv.org/abs/2612.06319",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-06T14:28:59Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:arxiv:2612.06319",
+      "publication_date_precision": "day",
+      "date_note": "Submitted December 3 UTC; listed December 4 in cs.CL.",
+      "arxiv_id": "2612.06319",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06319",
+          "publisher": "Research authors",
+          "type": "author research preprint"
+        }
+      ]
+    },
+    {
+      "id": "ai-news-arxiv-2612-06321",
+      "title": "Linear representation study separates decoding from causal control",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Interpretability",
+        "Evaluation"
+      ],
+      "summary": "The authors organize different linear-representation claims into seven categories. Experiments on numerical concepts find strong linear decoding alongside weaker prompt transfer and unsuccessful interventions based on probe predictions.",
+      "why_it_matters": "Interpretability studies should distinguish reading a feature from reliably changing behavior through that feature.",
+      "caveat": "A preprint and narrow experimental case; the results do not refute all linear representation claims.",
+      "review_status": "publisher_reviewed_author_reported_preprint",
+      "release_status": "research preprint",
+      "source_url": "https://arxiv.org/abs/2612.06321",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-06T14:28:59Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:arxiv:2612.06321",
+      "publication_date_precision": "day",
+      "date_note": "Submitted December 3; listed December 4 in cs.CL.",
+      "arxiv_id": "2612.06321",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06321",
+          "publisher": "Research authors",
+          "type": "author research preprint"
+        }
+      ]
+    },
+    {
+      "id": "ai-news-nsf-dmref-27-504-2026-12-04",
+      "title": "NSF calls for materials research combining machine learning and physical models",
+      "category": "applications",
+      "tags": [
+        "AI",
+        "ML",
+        "Science",
+        "Governance",
+        "Research funding"
+      ],
+      "summary": "Solicitation 27-504 encourages materials-design collaborations using data-driven methods, physical modeling and automated experimentation. NSF anticipates $40 million across 20–25 awards, with proposals due February 1, 2027.",
+      "why_it_matters": "AI-enabled materials discovery can benefit from reproducible experimental feedback and shared data infrastructure.",
+      "caveat": "Funding and award counts are conditional; eligibility and proposal requirements apply. This is a solicitation, not awards already made.",
+      "review_status": "publisher_reviewed_official_solicitation",
+      "release_status": "funding solicitation",
+      "source_url": "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf27-504/solicitation",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-06T14:28:59Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:nsf:dmref-27-504:2026-12-04",
+      "publication_date_precision": "day",
+      "sources": [
+        {
+          "url": "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf27-504/solicitation",
+          "publisher": "US National Science Foundation",
+          "type": "official solicitation"
+        }
+      ]
+    },
+    {
+      "id": "ai-news-google-deepmind-cellgemma-2026-12-01",
+      "title": "CellGemma predicts cellular responses for experimental research",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "Science",
+        "Biology"
+      ],
+      "summary": "DeepMind's Gemma E4B-based model predicts cellular responses to interventions. The company reports that a research collaboration used virtual screening to prioritize a candidate and subsequently validated the finding in cell-line experiments.",
+      "why_it_matters": "Specialized biological models may help researchers prioritize which experiments to conduct.",
+      "caveat": "Preclinical work is not evidence of patient benefit or treatment efficacy. Results are first-party reports; independent clinical validation is not established.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "open model announced",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "publication_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-06T14:28:59Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:google-deepmind:cellgemma:2026-12-01",
+      "publication_date_precision": "day",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "publisher": "Google DeepMind",
+          "type": "official announcement"
+        },
+        {
+          "url": "https://deepmind.google/models/gemma/cellgemma/",
+          "publisher": "Google DeepMind",
+          "type": "official model overview"
+        }
+      ]
+    }
+  ],
+  "technologies": [],
+  "terms": [],
+  "site_changes": [],
+  "corrections": [
+    {
+      "id": "update-ai-news-nsa-pqc-transition-advisory-2026-12-02-2026-12-05",
+      "title": "Joint lab statement clarifies the earlier cryptography migration advisory",
+      "category": "governance",
+      "tags": [
+        "AI",
+        "Security",
+        "Governance"
+      ],
+      "summary": "Update to the December 3 Atlas edition's report on the December 2 NSA advisory. The December 5 statement attributes the earlier advisory to separate findings during tests of unreleased models. The companies say NIST post-quantum standards are unaffected and announce accelerated internal migration.",
+      "why_it_matters": "Provides new first-party context for the December 2 government advisory.",
+      "caveat": "No affected algorithms or methods disclosed. This is not evidence of a public compromise or that standard encryption as a whole is broken. The laboratories say there is no immediate public threat; their statement does not independently establish the technical scope of the weaknesses.",
+      "review_status": "publisher_reviewed_first_party_material_update",
+      "release_status": "joint statement",
+      "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "publication_date": "2026-12-05",
+      "event_date": null,
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-06T14:28:59Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "update:ai-news:nsa:pqc-transition-advisory:2026-12-02:2026-12-05",
+      "publication_date_precision": "day",
+      "date_note": "Statement dated December 5; discovery dates withheld by authors.",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "publisher": "Anthropic and OpenAI",
+          "type": "joint first-party statement"
+        }
+      ],
+      "target_id": "ai-news-nsa-pqc-transition-advisory-2026-12-02",
+      "original_edition_date": "2026-12-03",
+      "correction_type": "material_update_not_retraction"
+    }
+  ]
+}

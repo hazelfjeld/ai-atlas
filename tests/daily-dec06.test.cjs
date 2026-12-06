@@ -1,0 +1,28 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const crypto=require('node:crypto');
+const D=require('../daily-core.js');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+test('December 6 reviewed edition reconciles the immutable queue batch and original advisory',()=>{
+ const index=D.validateIndex(read('data/daily/index.json'));
+ const ledger=read('data/daily/published-batches.json');
+ const matches=ledger.receipts.filter(r=>r.batch_id==='atlas-daily-20261206-140934z-source-review-a');
+ assert.equal(matches.length,1);const r=matches[0];
+ assert.equal(r.source_batch_sha256,'b61c7dd1361f44088923f82ab0585f025a949c34b6d0a79474929edc51d79b71');
+ assert.equal(r.source_batch_bytes,47064);
+ const ref=index.editions.find(e=>e.path==='data/daily/editions/2026-12-06-v1.json');assert.ok(ref);
+ const bytes=fs.readFileSync(ref.path);assert.equal(bytes.length,ref.bytes);assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),ref.sha256);
+ const e=D.validateEdition(JSON.parse(bytes),ref);
+ assert.deepEqual(e.news.map(n=>n.id),r.accepted_news_ids);
+ assert.deepEqual(e.corrections.map(n=>n.id),r.accepted_correction_ids);
+ assert.deepEqual([e.news.length,e.technologies.length,e.terms.length,e.corrections.length,r.deferred_catalog_proposal_ids.length],[13,0,0,1,5]);
+ assert.equal(e.coverage.status,'partial');assert.equal(e.coverage.sources_failed.length,2);
+ assert.ok(e.news.every(n=>n.review_status.startsWith('publisher_reviewed_')&&n.caveat));
+ const c=e.corrections[0];assert.equal(c.correction_type,'material_update_not_retraction');assert.equal(c.original_edition_date,'2026-12-03');
+ const original=index.editions.find(x=>x.date==='2026-12-03'&&x.revision===1);const old=fs.readFileSync(original.path);
+ assert.equal(crypto.createHash('sha256').update(old).digest('hex'),'c51769abda566d242fb2f2e9a7ee2041954769939fb7aaf95f4f158e0a709c80');
+ assert.ok(JSON.parse(old).news.some(n=>n.id===c.target_id));
+ const llama=e.news.find(n=>n.id.includes('b13024'));assert.equal(llama.publication_date,'2026-12-06');assert.equal(D.chicagoDate(llama.publication_time_utc),llama.event_date);assert.equal(llama.event_date,'2026-12-05');
+ const lastVerified=[...ledger.receipts].reverse().find(x=>x.production_verified_at);assert.equal(index.last_successful_publish_at,lastVerified.production_verified_at);
+});
