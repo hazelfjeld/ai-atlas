@@ -3927,12 +3927,25 @@ with sync_playwright() as p:
                     ('#/overview', 'Discover', False)):
                 recovery.evaluate('(route) => location.hash = route', route)
                 expect(recovery.locator('#breadcrumb')).to_have_text(section, timeout=15000)
+                # Native details is intentionally closed after a section change.
+                # inner_text() is empty for a link inside closed details in Chromium;
+                # assert the semantic label first, then exercise the visible rail.
+                active_desktop = recovery.locator('#navigation a[aria-current="page"] span:not(.nav-count)')
                 check('missing chrome script synchronizes active rails and disclosure ' + route + ' ' + label,
-                      active_mobile.count() == 1 and active_mobile.inner_text().strip() == section
-                      and recovery.locator('#navigation a[aria-current="page"] span:not(.nav-count)').inner_text().strip() == section
+                      active_mobile.count() == 1 and active_mobile.text_content().strip() == section
+                      and active_desktop.count() == 1 and active_desktop.inner_text().strip() == section
                       and mobile_more.evaluate('el => el.open') == secondary
                       and desktop_more.evaluate('el => el.open') == secondary
                       and recovery.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
+                if recovery_width <= 650:
+                    trigger = recovery_nav.locator(':scope > summary')
+                    trigger.click()
+                    check('missing chrome script reveals the selected mobile link ' + route + ' ' + label,
+                          active_mobile.is_visible() and active_mobile.inner_text().strip() == section)
+                    trigger.click()
+                else:
+                    check('missing chrome script reveals the selected desktop link ' + route + ' ' + label,
+                          active_desktop.is_visible())
         recovery.close()
 
     script_free = browser.new_page(viewport={'width': 320, 'height': 720},
