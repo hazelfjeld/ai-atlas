@@ -20,7 +20,7 @@ def check(name, condition):
     print('PASS', name, flush=True)
 
 
-def capture_mobile_frame_failure(page, box, out, route, width, theme, baseline, metrics):
+def capture_mobile_frame_failure(page, box, out, route, width, theme, baseline, metrics, events):
     """Record the original failed frame, not a retried or settled measurement."""
     details = box.evaluate("""el => {
         const root = document.documentElement;
@@ -40,10 +40,17 @@ def capture_mobile_frame_failure(page, box, out, route, width, theme, baseline, 
                 fontStatus:document.fonts.status,rootClasses:root.className,
                 frame:{x:rect.x,y:rect.y,width:rect.width,height:rect.height},
                 researchStatus:document.getElementById('loading-status')?.textContent ?? null,
+                themeScripts:Array.from(document.scripts).filter(s =>
+                    s.src.split('?')[0].endsWith('/site-theme.js')).map(s =>
+                    ({src:s.src,defer:s.defer,async:s.async})),
+                themeResources:performance.getEntriesByType('resource').filter(e =>
+                    e.name.split('?')[0].endsWith('/site-theme.js')).map(e =>
+                    ({name:e.name,duration:e.duration,transferSize:e.transferSize,
+                      responseStatus:e.responseStatus ?? null,decodedBodySize:e.decodedBodySize})),
                 overflowCandidates:overflow};
     }""")
     record = {'route':route,'width':width,'theme':theme,'baseline':baseline,
-              'originalMetrics':metrics,'diagnostic':details}
+              'originalMetrics':metrics,'diagnostic':details,'events':list(events)}
     stem = f'mobile-frame-failure-{route.replace("/", "-")}-{width}-{theme}'
     (out / (stem + '.json')).write_text(json.dumps(record,indent=2))
     print('MOBILE FRAME FAILURE',json.dumps(record),flush=True)
@@ -2508,6 +2515,31 @@ with sync_playwright() as p:
                     page.screenshot(path=str(out / f'editorial-card-{route}-390-dark.png'))
 
 
+    # Observe the same shared-script requests in BOTH mobile regression loops.
+    # The frame loop runs first, and used to fail before the More diagnostics
+    # could attach. Keep the original failure; never retry to pass.
+    chrome_events = []
+    chrome_phase = 'initial'
+    def chrome_request_failed(request):
+        if request.url.split('?')[0].endswith('/site-theme.js'):
+            chrome_events.append({'phase':chrome_phase,'event':'requestfailed',
+                                  'url':request.url,'failure':request.failure})
+    def chrome_response(response):
+        if response.url.split('?')[0].endswith('/site-theme.js'):
+            chrome_events.append({'phase':chrome_phase,'event':'response','url':response.url,
+                                  'status':response.status,
+                                  'contentType':response.headers.get('content-type'),
+                                  'cacheStatus':response.headers.get('cf-cache-status')})
+    def chrome_page_error(error):
+        chrome_events.append({'phase':chrome_phase,'event':'pageerror','message':str(error)})
+    def chrome_console(message):
+        if message.type == 'error':
+            chrome_events.append({'phase':chrome_phase,'event':'consoleerror','message':message.text})
+    page.on('requestfailed', chrome_request_failed)
+    page.on('response', chrome_response)
+    page.on('pageerror', chrome_page_error)
+    page.on('console', chrome_console)
+
     # Discover is the source for the shared 68px mobile menu/search bar.
     # Measure actual rendered frames while crossing distinct site families,
     # not just checking duplicated CSS declarations or one page alone.
@@ -2526,8 +2558,11 @@ with sync_playwright() as p:
                 ('about.html','.site-mobile-chrome'),
                 ('games.html','.games-header__inner'),
             ):
+                chrome_events.clear()
+                chrome_phase = 'frame-initial'
                 page.goto(base+route)
                 page.evaluate('(t)=>localStorage.setItem("atlas.theme",t)',theme)
+                chrome_phase = 'frame-reload'
                 page.reload()
                 box=page.locator(selector).first
                 box.wait_for(state='visible',timeout=10000)
@@ -2552,7 +2587,7 @@ with sync_playwright() as p:
                             not metrics['overflow'] and metrics['theme']==theme)
                 if not frame_ok:
                     try:
-                        capture_mobile_frame_failure(page, box, out, route, width, theme, baseline, metrics)
+                        capture_mobile_frame_failure(page, box, out, route, width, theme, baseline, metrics, chrome_events)
                     except Exception as diagnostic_error:
                         print('MOBILE FRAME DIAGNOSTIC ERROR',repr(diagnostic_error),flush=True)
                 check(f'{route} {width}px {theme} shared mobile header frame', frame_ok)
@@ -2564,26 +2599,16 @@ with sync_playwright() as p:
     # BOTH themes: matching light-theme body ink here was nearly invisible.
     # Capture the first failing state, including the script's network outcome;
     # never wait or retry merely to make a broken drawer appear healthy.
-    more_events = []
-    def more_request_failed(request):
-        if request.url.split('?')[0].endswith('/site-theme.js'):
-            more_events.append({'event':'requestfailed','url':request.url,'failure':request.failure})
-    def more_response(response):
-        if response.url.split('?')[0].endswith('/site-theme.js'):
-            more_events.append({'event':'response','url':response.url,'status':response.status})
-    def more_page_error(error):
-        more_events.append({'event':'pageerror','message':str(error)})
-    page.on('requestfailed', more_request_failed)
-    page.on('response', more_response)
-    page.on('pageerror', more_page_error)
     for width in (320, 390):
         page.set_viewport_size({'width':width,'height':844})
         for theme in ('light', 'dark'):
             for route in ('index.html', 'whats-new.html', 'research.html',
                           'terms/index.html', 'games.html'):
-                more_events.clear()
+                chrome_events.clear()
+                chrome_phase = 'more-initial'
                 page.goto(base + route)
                 page.evaluate('(value) => localStorage.setItem("atlas.theme", value)', theme)
+                chrome_phase = 'more-reload'
                 page.reload()
                 # Count the unsliced locators: .first.count() cannot detect duplicates.
                 # A duplicate drawer or an orphaned More is a real navigation failure.
@@ -2617,7 +2642,7 @@ with sync_playwright() as p:
                 }""")
                 if more_state['disclosureCount'] != 1 or more_state['enhancedCount'] != 1:
                     failure = {'route':route,'url':page.url,'width':width,'theme':theme,
-                               'state':more_state,'events':list(more_events)}
+                               'state':more_state,'events':list(chrome_events)}
                     stem = f'mobile-more-failure-{route.replace("/", "-")}-{width}-{theme}'
                     print('MOBILE MORE FAILURE',json.dumps(failure),flush=True)
                     (out / (stem + '.json')).write_text(json.dumps(failure,indent=2))
@@ -2664,9 +2689,10 @@ with sync_playwright() as p:
                 if width == 390 and route == 'research.html':
                     page.screenshot(path=str(out / f'enhanced-more-research-{theme}.png'))
 
-    page.remove_listener('requestfailed', more_request_failed)
-    page.remove_listener('response', more_response)
-    page.remove_listener('pageerror', more_page_error)
+    page.remove_listener('requestfailed', chrome_request_failed)
+    page.remove_listener('response', chrome_response)
+    page.remove_listener('pageerror', chrome_page_error)
+    page.remove_listener('console', chrome_console)
 
     # One footer frame across Discover, dated news, reference directories and
     # Games. Verify the actual computed layout with scripts unavailable: static
