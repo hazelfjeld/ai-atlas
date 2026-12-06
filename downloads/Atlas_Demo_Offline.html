@@ -4670,9 +4670,19 @@ function route(){
   const focusWasInPage = page.contains(document.activeElement);
   const wasRecordOpen = dialog.open;
   const previousView = view;
+  const previousQuery = state.q || '';
   if(disposeGames){disposeGames();disposeGames=null;}
   parse();
-  window.atlasSyncDiscoverSearchQuery?.(view, state.q || '');
+  /* atlas-search-query-recovery:begin */
+  if (typeof window.atlasSyncDiscoverSearchQuery === 'function') {
+    window.atlasSyncDiscoverSearchQuery(view, state.q || '');
+  } else if (view === 'search' && (!routeInitialized || previousView !== view || previousQuery !== (state.q || ''))) {
+    // The catalog can still render without shared chrome. Restore the committed
+    // query on arrival or route change, but preserve a draft on repeated renders.
+    const field = $('global-query');
+    if (field) field.value = state.q || '';
+  }
+  /* atlas-search-query-recovery:end */
   const changedSection = routeInitialized && previousView !== view;
   renderNav();
   const fromMobileNav = $('discover-mobile-nav').open;
