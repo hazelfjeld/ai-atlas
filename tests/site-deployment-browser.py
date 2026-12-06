@@ -3910,6 +3910,29 @@ with sync_playwright() as p:
                   recovery.evaluate("new URLSearchParams(location.hash.split('?')[1]).get('q')") == 'reward hacking'
                   and recovery.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"))
             recovery.screenshot(path=str(out / ('search-recovery-' + recovery_scheme + '-' + str(recovery_width) + '.png')))
+            # The same interrupted-script path must preserve active workspace
+            # semantics and visual state, not merely keep the search form alive.
+            recovery.mouse.move(0, 0)
+            recovery_nav = recovery.locator('#discover-mobile-nav')
+            active_mobile = recovery_nav.locator('.site-mobile-chrome__menu a[aria-current="page"]')
+            discover_link = recovery_nav.locator('.site-mobile-chrome__menu > a[href="#/overview"]:not(.site-mobile-chrome__brand)')
+            mobile_more = recovery_nav.locator('details.site-mobile-chrome__more')
+            desktop_more = recovery.locator('#additional-navigation')
+            check('missing chrome script does not highlight Discover on Search ' + label,
+                  active_mobile.count() == 0
+                  and discover_link.evaluate('el => getComputedStyle(el).backgroundColor') == 'rgba(0, 0, 0, 0)')
+            for route, section, secondary in (
+                    ('#/dictionary?q=transformer', 'Concept dictionary', False),
+                    ('#/safety', 'Safety observatory', True),
+                    ('#/overview', 'Discover', False)):
+                recovery.evaluate('(route) => location.hash = route', route)
+                expect(recovery.locator('#breadcrumb')).to_have_text(section, timeout=15000)
+                check('missing chrome script synchronizes active rails and disclosure ' + route + ' ' + label,
+                      active_mobile.count() == 1 and active_mobile.inner_text().strip() == section
+                      and recovery.locator('#navigation a[aria-current="page"] span:not(.nav-count)').inner_text().strip() == section
+                      and mobile_more.evaluate('el => el.open') == secondary
+                      and desktop_more.evaluate('el => el.open') == secondary
+                      and recovery.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
         recovery.close()
 
     script_free = browser.new_page(viewport={'width': 320, 'height': 720},

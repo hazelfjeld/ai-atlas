@@ -80,10 +80,22 @@ function renderNav(){
   // Keep both primary AND secondary mobile destinations synchronized with the
   // canonical desktop rail. A deep-linked secondary section must not look like
   // Discover is still selected or hide its active destination in More sections.
-  window.atlasSyncDiscoverMobileSelection?.(
-    document.getElementById('discover-mobile-nav'),
-    nav.querySelector('a.nav-link[aria-current="page"]')
-  );
+  const mobileNav = document.getElementById('discover-mobile-nav');
+  const current = nav.querySelector('a.nav-link[aria-current="page"]');
+  if (window.atlasSyncDiscoverMobileSelection) {
+    window.atlasSyncDiscoverMobileSelection(mobileNav, current);
+  } else if (mobileNav) {
+    // Recovery only: derive the selected native link from the existing rail.
+    // Never mark the default Discover link current after app hydration.
+    const links = [...mobileNav.querySelectorAll('.site-mobile-chrome__menu a[href]:not(.site-mobile-chrome__brand)')];
+    const label = current?.querySelector('span:not(.nav-count)')?.textContent?.trim();
+    const selected = label && links.find(link => link.textContent.trim() === label);
+    for (const link of links) {
+      if (link === selected) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    }
+    mobileNav.dataset.atlasSelectionRecovered = 'true';
+  }
   const mobileMore=document.querySelector('#discover-mobile-nav details.site-mobile-chrome__more');
   const more=$('additional-navigation');
   // Auto-reveal the active secondary route in both rails. A later primary
@@ -93,6 +105,27 @@ function renderNav(){
   if(syncAutomaticDisclosure){
     syncAutomaticDisclosure(mobileMore,!!mobileMore?.querySelector('a[aria-current="page"]'));
     syncAutomaticDisclosure(more,!!more?.querySelector('a[aria-current="page"]'));
+  } else {
+    // Native recovery: expose an active secondary route, without overriding
+    // a visitor's deliberate disclosure choice on later hash transitions.
+    for (const disclosure of [mobileMore, more]) {
+      if (!disclosure) continue;
+      if (!disclosure.dataset.atlasRecoveryBound) {
+        disclosure.querySelector(':scope > summary')?.addEventListener('click', () => {
+          delete disclosure.dataset.atlasAutoOpened;
+          disclosure.dataset.atlasManualTouched = 'true';
+        });
+        disclosure.dataset.atlasRecoveryBound = 'true';
+      }
+      const selected = !!disclosure.querySelector('a[aria-current="page"]');
+      if (selected && !disclosure.open && disclosure.dataset.atlasManualTouched !== 'true') {
+        disclosure.open = true;
+        disclosure.dataset.atlasAutoOpened = 'true';
+      } else if (!selected && disclosure.dataset.atlasAutoOpened === 'true') {
+        disclosure.open = false;
+        delete disclosure.dataset.atlasAutoOpened;
+      }
+    }
   }
   if(window.ATLAS_OFFLINE){
     for(const id of ['daily','offline'])nav.querySelector(`[data-static="${id}"]`)?.setAttribute('hidden','');

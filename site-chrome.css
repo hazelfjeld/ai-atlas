@@ -55,7 +55,7 @@
    aria-current on its mobile link. Use the native current-link surface only
    while no route-specific fallback is targeted; never select the wordmark. */
 .site-mobile-chrome__menu a:hover,.site-mobile-chrome__menu a[aria-current=page],.site-mobile-chrome__menu a[aria-current=location],
-html:not(.atlas-enhanced):not(:has(.nojs-primary-routes > .notice:target)) .discover-mobile-chrome .site-mobile-chrome__menu > a[href="#/overview"]:not(.site-mobile-chrome__brand){background:var(--soft,#eaf1ea);color:var(--green,#28664f)}
+html:not(.atlas-enhanced):not(:has(.nojs-primary-routes > .notice:target)) .discover-mobile-chrome #discover-mobile-nav:not([data-atlas-selection-recovered]) .site-mobile-chrome__menu > a[href="#/overview"]:not(.site-mobile-chrome__brand){background:var(--soft,#eaf1ea);color:var(--green,#28664f)}
 /* The same eight desktop secondary routes remain discoverable in the mobile
    drawer as one nested disclosure, rather than growing another primary list. */
 .site-mobile-chrome__more{min-width:0;margin:7px 0 2px;padding-top:6px;border-top:1px solid var(--line,#dce1d7)}

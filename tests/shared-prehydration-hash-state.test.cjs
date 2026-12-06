@@ -127,7 +127,7 @@ test('native Research entry remains current when its canonical mobile href diffe
   state.navigate('#/overview');
   assert.equal(research.attrs.has('aria-current'),false);
   assert.equal(state.mobile.filter(link=>link.attrs.has('aria-current')).length,1);
-  assert.ok(read('app.js').includes('window.atlasSyncDiscoverMobileSelection?.('),
+  assert.match(read('app.js'), /if \(window\.atlasSyncDiscoverMobileSelection\) \{\s*window\.atlasSyncDiscoverMobileSelection\(mobileNav, current\);/,
     'hydrated navigation must reuse the same shared selector');
 });
 
