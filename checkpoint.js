@@ -69,7 +69,17 @@ function route() {
  if (!manifest) return;
  const state = routeState(); view = state.name;
  // The parser-loaded shared chrome owns the same route context before and after hydration.
- window.atlasSyncResearchNavigation(view);
+ if (typeof window.atlasSyncResearchNavigation === 'function') window.atlasSyncResearchNavigation(view);
+ else {
+  // A missing chrome asset must not turn verified records into a catalog error.
+  // Keep the existing local hash links usable; shared rails remain native fallbacks.
+  for (const link of document.querySelectorAll('.research-local-nav a[data-nav]')) {
+   const active = link.dataset.nav === view;
+   link.classList.toggle('active', active);
+   if (active) link.setAttribute('aria-current', 'page');
+   else link.removeAttribute('aria-current');
+  }
+ }
  const names = {papers:['RESEARCH LIBRARY','Follow the evidence.','Search the research, inspect the caveats, and go straight to the original source.'],alerts:['SAFETY OBSERVATORY','Signals, with context.','Real-world reports, controlled tests, and mitigations — kept distinct, with their limitations attached.'],coverage:['PUBLICATION PROGRESS','Small steps. Real progress.','A transparent inventory of what is published, what is prepared, and what is not running.']};
  const [label,title,desc] = names[view]; $('section-label').textContent = label; $('view-title').textContent = title; $('view-description').textContent = desc;
  $('collection').hidden = view === 'coverage'; $('coverage').hidden = view !== 'coverage';
