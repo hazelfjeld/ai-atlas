@@ -1406,7 +1406,7 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
   background:var(--accent-soft,var(--soft,#e9eee7));
   color:var(--ink,#18211e);
   border:1px solid var(--line,#dfe3dc);
-  border-left:4px solid var(--accent,#27664e);
+  border-left:4px solid var(--atlas-info-accent);
   border-radius:10px;
   padding:16px 20px;
   font-size:14px;
@@ -1419,7 +1419,7 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
     .review-shell .review-callout,
     .site-info-callout,
     .term-shell .notice) a{
-  color:var(--accent,#27664e);
+  color:var(--atlas-info-accent);
   white-space:normal;
   text-underline-offset:3px;
   overflow-wrap:anywhere;
@@ -1443,7 +1443,10 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
 }
 /* The archive retains one historical inline border declaration; preserve its
    content while giving that notice the identical four-pixel accent edge. */
-.shell:has(> .site-chrome.top) .notice{border-left:4px solid var(--accent,#27664e)!important}
+.shell:has(> .site-chrome.top) .notice{border-left:4px solid var(--atlas-info-accent)!important}
+/* Inline editorial reference links use the same readable, theme-aware
+   accent as evidence-callout links. Do not alter primary navigation. */
+.review-shell :is(p,li,td) a{color:var(--atlas-info-accent)}
 /* atlas-shared-evidence-callouts:end */
 
 /* atlas-secondary-navigation:begin */
@@ -2450,7 +2453,7 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
 .discover-heading .eyebrow,
 .term-shell > .hero > .eyebrow{
   font-size:10px;line-height:1.5;font-weight:700;letter-spacing:.15em;
-  color:var(--accent);margin-bottom:11px;overflow-wrap:anywhere;
+  color:var(--atlas-info-accent);margin-bottom:11px;overflow-wrap:anywhere;
 }
 @media(max-width:650px){
   .page-head .eyebrow,

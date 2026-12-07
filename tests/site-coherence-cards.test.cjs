@@ -598,7 +598,7 @@ test('Research, Playbooks, news, editorial reviews and reference directories reu
     assert.ok(block.includes(sel), 'Missing callout family: ' + sel);
   }
   for (const property of ['background:var(--accent-soft', 'border:1px solid var(--line',
-    'border-left:4px solid var(--accent', 'color:var(--ink',
+    'border-left:4px solid var(--atlas-info-accent)', 'color:var(--ink', 'color:var(--atlas-info-accent)',
     'a:focus-visible', 'white-space:normal', '@media (max-width:650px)']) {
     assert.ok(block.includes(property), 'Missing shared surface/accessibility treatment: ' + property);
   }
@@ -622,7 +622,13 @@ test('Research, Playbooks, news, editorial reviews and reference directories reu
   }
   const brand=fs.readFileSync(path.join(__dirname,'..','brand.css'),'utf8');
   assert.ok(brand.includes(':root[data-theme=dark]') && brand.includes('--accent:#B1D5BD'),
-    'Shared callouts inherit the readable dark-theme accent');
+    'Discover retains the reference dark-theme accent');
+  assert.match(css, /:root\{[^}]*--atlas-info-accent:#27664e;/s);
+  assert.match(css, /:root\[data-theme="dark"\]\{[^}]*--atlas-info-accent:#b1d5bd;/s);
+  assert.match(css, /:root:not\(\[data-theme="light"\]\)\{[^}]*--atlas-info-accent:#b1d5bd;/s);
+  assert.ok(block.includes('.review-shell :is(p,li,td) a{color:var(--atlas-info-accent)}'));
+  const eyebrow = css.split('/* atlas-shared-reference-eyebrow:begin */')[1]?.split('/* atlas-shared-reference-eyebrow:end */')[0];
+  assert.ok(eyebrow?.includes('color:var(--atlas-info-accent)'));
   const offline=fs.readFileSync(path.join(__dirname,'..','downloads/Atlas_Demo_Offline.html'),'utf8');
   assert.ok(offline.includes(css), 'Offline fallback must embed the exact shared stylesheet');
 });

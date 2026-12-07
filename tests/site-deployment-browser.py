@@ -5297,6 +5297,48 @@ with sync_playwright() as p:
             status_page.locator('[data-action="close-record"]').click()
         status_context.close()
 
+
+    # Editorial accents must be readable on the actual rendered surface:
+    # the archive's local --accent was copper, not Discover's green.
+    # Resolve transparent ancestors rather than treating them as black.
+    editorial_ink = r"""el => {
+        const rgba = s => s.match(/[\d.]+/g).map(Number);
+        const lum = c => c.slice(0,3).map(v => v/255)
+            .map(v => v<=.04045?v/12.92:((v+.055)/1.055)**2.4)
+            .reduce((sum,v,i)=>sum+v*[.2126,.7152,.0722][i],0);
+        const blend = (a,b) => a.slice(0,3).map((v,i)=>v*(a[3]??1)+b[i]*(1-(a[3]??1)));
+        let bg=[255,255,255], chain=[];
+        for(let p=el;p;p=p.parentElement) chain.unshift(p);
+        for(let p of chain) bg=blend(rgba(getComputedStyle(p).backgroundColor),bg);
+        const s=getComputedStyle(el), a=lum(blend(rgba(s.color),bg)), b=lum(bg);
+        return [s.color,(Math.max(a,b)+.05)/(Math.min(a,b)+.05)];
+    }"""
+    editorial_routes = (
+        ('index.html#/overview', ('.discover-heading .eyebrow',)),
+        ('whats-new.html', ('.discover-heading .eyebrow', '#catalog-review-notice a')),
+        ('hardware-review.html', ('a[href="terms/MLD-0724-memory-bandwidth.html"]',)),
+        ('terms/MLD-0002-ablation-study.html', ('.hero .eyebrow',)),
+    )
+    for os_theme, saved_theme in (('light', None), ('dark', None), ('dark', 'light'), ('light', 'dark')):
+        editorial_context = browser.new_context(color_scheme=os_theme, reduced_motion='reduce')
+        if saved_theme:
+            editorial_context.add_init_script("try { localStorage.setItem('atlas.theme', " + json.dumps(saved_theme) + "); } catch (_) {}")
+        editorial_page = editorial_context.new_page()
+        editorial_page.on('pageerror', lambda e: errors.append(str(e)))
+        expected_ink = 'rgb(177, 213, 189)' if (saved_theme or os_theme) == 'dark' else 'rgb(39, 102, 78)'
+        for width in (320, 390, 768, 1280):
+            editorial_page.set_viewport_size({'width':width,'height':844})
+            for route, selectors in editorial_routes:
+                editorial_page.goto(base + route, wait_until='load')
+                for selector in selectors:
+                    item = editorial_page.locator(selector).first
+                    expect(item).to_be_visible(timeout=20000)
+                    ink, contrast = item.evaluate(editorial_ink)
+                    check(f'Editorial shared ink {route} {selector} {os_theme}/{saved_theme} {width}',
+                          ink == expected_ink and contrast >= 4.5 and
+                          editorial_page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+        editorial_context.close()
+
     check('no application runtime exceptions', not errors)
     browser.close()
 (out / 'report.json').write_text(json.dumps({'base':base, 'checks':checks, 'checks_passed':len(checks), 'errors':errors}, indent=2), encoding='utf-8')
