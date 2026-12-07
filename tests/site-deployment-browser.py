@@ -1352,6 +1352,11 @@ with sync_playwright() as p:
                   research_hierarchy[-3:] == [True, True, True]
                   and 'PAPER-' in compact_page.locator('#detail .eyebrow').inner_text()
                   and compact_page.locator('#detail .dialog-actions button').inner_text() == 'Export this complete record ↓')
+            research_caution_bg = compact_page.locator('#detail .detail-block.caveat').first.evaluate(
+                'el => getComputedStyle(el).backgroundColor')
+            expected_caution_bg = 'rgb(58, 49, 38)' if compact_scheme == 'dark' else 'rgb(252, 240, 227)'
+            check('Research caution uses shared theme-aware amber surface ' + compact_scheme + ' ' + str(compact_width),
+                  research_caution_bg == expected_caution_bg)
             research_frame = compact_page.locator('#detail').evaluate(dialog_frame_style)
             check('Research record frame has sticky header, usable close and no overflow ' + compact_scheme + ' ' + str(compact_width),
                   research_frame[-4:] == [True, True, True, True])
@@ -1393,6 +1398,10 @@ with sync_playwright() as p:
             check('Discover and Research share passive dialog topic and neutral metadata labels ' + compact_scheme + ' ' + str(compact_width),
                   discover_dialog.locator('span.chip').first.evaluate(dialog_label_style) == research_topic
                   and discover_dialog.locator('.dialog-head span.pill.muted').evaluate(dialog_label_style) == research_kind)
+            workspace_caution = discover_dialog.locator('.detail-block.caution').first
+            check('Discover and Research caution panels share accessible theme surface ' + compact_scheme + ' ' + str(compact_width),
+                  workspace_caution.evaluate('el => getComputedStyle(el).backgroundColor') == research_caution_bg
+                  and workspace_caution.evaluate(research_evidence_style) == ['15px', '26.25px', '11px', '9px', True, True, True])
             compact_page.screenshot(path=str(out / f'discover-dialog-frame-{compact_scheme}-{compact_width}.png'))
             compact_page.keyboard.press('Escape')
             discover_dialog.wait_for(state='hidden')

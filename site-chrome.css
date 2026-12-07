@@ -2598,13 +2598,19 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
 /* atlas-shared-expanded-record-panel:end */
 
 /* atlas-shared-dialog-evidence-surfaces:begin */
-/* Research and the workspace share evidence panels. The native Research
-   caveat keeps its orange leading edge, without a fixed light-theme fill. */
+/* Research and the workspace share evidence panels. Use the workspace's
+   amber palette for caution in both explicit and system-selected themes.
+   The native Research caveat keeps its orange leading edge. */
+:root{--atlas-caution-surface:#fcf0e3}
+:root[data-theme="dark"]{--atlas-caution-surface:#3a3126}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme]){--atlas-caution-surface:#3a3126}
+}
 :is(#record-dialog,#detail) .detail-block:not(.highlight,.caution,.caveat){
   background:var(--bg);
 }
 :is(#record-dialog,#detail) .detail-block:is(.caution,.caveat){
-  background:var(--orange-soft,var(--accent-soft));
+  background:var(--atlas-caution-surface);
 }
 #detail .detail-block.caveat{border-inline-start:3px solid var(--orange)}
 /* atlas-shared-dialog-evidence-surfaces:end */
