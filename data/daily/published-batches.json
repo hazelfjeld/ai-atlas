@@ -3128,6 +3128,72 @@
       "production_workflow_run_id": 47661309338,
       "githack_workflow_run_id": 47661309509,
       "verification_scope": "Exact main 3e4c95cbbe764f60129dd4dcb37b6510effcaa65 passed Cloudflare workflow 47661309338 on December 6, 2026: 525 exact HTTP assets per hostname on three hosts, including the immutable edition; hosted browser assertion confirms the newest exact permalink and all selected edition titles, responsive shared navigation and Games checks. Catalog/GitHack workflow 47661309509 passed (646 Node tests and reproducible generated pages/offline). Production workflow completed at 2026-12-06T14:52:55Z. Direct independent permalink retrieval was unavailable; verification is based on hosted browser and HTTP evidence. Immutable edition SHA-256 98d45695f9c3af276d90813492a0419396085b4f9e5fdba8372ea22d84125ec1, 34508 UTF-8 bytes."
+    },
+    {
+      "batch_id": "atlas-daily-20261207-142846z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "06dd9404e74e331af91398d4a397cfc202c84428",
+      "source_batch_path": "daily-queue/batches/2026-12-07-atlas-daily-20261207-142846z-source-review-a.json",
+      "source_batch_sha256": "3b69e75ecddeb9819023c553ecab696118215be17cf8be9cb71b232f7ba7c1ea",
+      "source_batch_bytes": 37712,
+      "edition_date": "2026-12-07",
+      "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_recent_archive_dedup_primary_source_review",
+      "status": "partially_published_11_news_3_catalog_deferred",
+      "publication_outcome": "immutable_revision_1_pending_production_verification",
+      "publication_edition": "2026-12-07-v1",
+      "accepted_news_ids": [
+        "ai-news-arxiv-2612-07984",
+        "ai-news-arxiv-2612-07896",
+        "ai-news-arxiv-2612-07894",
+        "ai-news-arxiv-2612-07980",
+        "ai-news-arxiv-2612-07089",
+        "ai-news-arxiv-2612-06721",
+        "ai-news-arxiv-2612-07472",
+        "ai-news-llamacpp-hexagon-b13032",
+        "ai-news-multiverse-computing-ash-2026-12-04",
+        "ai-news-qvac-visionpsy2-2026-12-03",
+        "ai-news-datologyai-series-b-2026-12-07"
+      ],
+      "source_news_ids": [
+        "ai-news:arxiv:2612.07984",
+        "ai-news:arxiv:2612.07896",
+        "ai-news:arxiv:2612.07894",
+        "ai-news:arxiv:2612.07980",
+        "ai-news:arxiv:2612.07089",
+        "ai-news:arxiv:2612.06721",
+        "ai-news:arxiv:2612.07472",
+        "ai-news:llamacpp:hexagon:b13032",
+        "ai-news:multiverse-computing:ash:2026-12-04",
+        "ai-news:qvac:visionpsy2:2026-12-03",
+        "ai-news:datologyai:series-b:2026-12-07"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:qvac-visionpsy2:2026-12-07",
+        "tech-proposal:multiverse-ash:2026-12-07",
+        "term-proposal:function-space-endpoint-forecasting:2026-12-07"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 11,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 3,
+        "technology_updated": 0
+      },
+      "review_notes": "All existing receipt IDs checked; previous five immutable editions checked for source URLs. Seven preprint abstracts and dated listings checked, tagged release and model announcements reopened, company press release and syndicated Reuters report checked. Two technology proposals and one research-specific term still require canonical alias and license/relationship validation plus generated builds; no catalog records promoted. Partial coverage. No successful collection cutoff or verified publication clock advanced.",
+      "publication_history": [
+        {
+          "edition": "2026-12-07-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-07T15:29:51Z",
+          "note": "SHA-256 c0c99f307388ada700e8715af18f6a55454eb425f4d0bbd02beb7779ff415a4e, 30795 UTF-8 bytes. Full CI pre-deployment checks required; public availability not certified."
+        }
+      ]
     }
   ]
 }

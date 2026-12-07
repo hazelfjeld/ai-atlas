@@ -2077,3 +2077,23 @@ test('desktop secondary links share row geometry and selected state across both 
  assert.match(block,/a\[aria-current\]\{background:#374b3c;color:#f5f7ef\}/);
  assert.ok(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8').includes(css),'offline embeds shared CSS');
 });
+
+test('December 7 reviewed queue maps to a distinct immutable edition without promoting unintegrated catalog proposals',()=>{
+ const crypto=require('node:crypto'), index=JSON.parse(fs.readFileSync('data/daily/index.json','utf8'));
+ const entry=index.editions.find(e=>e.date==='2026-12-07'&&e.revision===1);
+ assert.ok(entry); const raw=fs.readFileSync(entry.path);
+ assert.equal(raw.length,entry.bytes); assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),entry.sha256);
+ const edition=D.validateEdition(JSON.parse(raw),entry);
+ assert.equal(edition.news.length,11); assert.equal(edition.technologies.length,0); assert.equal(edition.terms.length,0); assert.equal(edition.corrections.length,0);
+ assert.equal(edition.coverage.status,'partial');
+ assert.equal(edition.news.filter(n=>n.publication_date==='2026-12-07').length,8);
+ assert.equal(edition.news.filter(n=>n.submission_time_utc?.startsWith('2026-12-04')).length,7);
+ assert.ok(edition.news.every(n=>n.caveat&&n.source_url.startsWith('https://')));
+ const ledger=JSON.parse(fs.readFileSync('data/daily/published-batches.json','utf8'));
+ const receipt=ledger.receipts.find(r=>r.batch_id==='atlas-daily-20261207-142846z-source-review-a');
+ assert.equal(receipt.source_batch_sha256,'3b69e75ecddeb9819023c553ecab696118215be17cf8be9cb71b232f7ba7c1ea');
+ assert.deepEqual(receipt.accepted_news_ids,edition.news.map(n=>n.id));
+ assert.equal(receipt.deferred_catalog_proposal_ids.length,3);
+ assertNoScriptArchiveDiscovery(index,entry.path);
+ assert.equal(index.last_successful_publish_at,verifiedPublicationClock());
+});

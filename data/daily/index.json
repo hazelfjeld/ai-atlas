@@ -489,9 +489,17 @@
       "sha256": "98d45695f9c3af276d90813492a0419396085b4f9e5fdba8372ea22d84125ec1",
       "bytes": 34508,
       "published_at": "2026-12-06T14:28:59Z"
+    },
+    {
+      "date": "2026-12-07",
+      "revision": 1,
+      "path": "data/daily/editions/2026-12-07-v1.json",
+      "sha256": "c0c99f307388ada700e8715af18f6a55454eb425f4d0bbd02beb7779ff415a4e",
+      "bytes": 30795,
+      "published_at": "2026-12-07T15:29:51Z"
     }
   ],
   "last_successful_publish_at": "2026-12-06T14:52:55Z",
-  "status": "edition_revision_1_production_verified",
-  "coverage_note": "2026-12-06 v1 production-verified: 13 primary-source-reviewed news records, one material update to December 3 archive report, five deferred catalog proposals, partial coverage."
+  "status": "edition_revision_1_pending_production_verification",
+  "coverage_note": "2026-12-07 v1 pending production verification: 11 source-reviewed news records, 3 deferred catalog proposals, partial coverage. Last successful publication time remains unchanged."
 }
