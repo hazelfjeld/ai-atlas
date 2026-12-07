@@ -236,6 +236,7 @@ function route(){
   // Replacing #page detaches its focused control. Also announce a changed
   // workspace section by moving focus to the existing main landmark.
   const focusWasInPage = page.contains(document.activeElement);
+  const focusedReset = focusWasInPage && document.activeElement.matches('[data-action="reset"]');
   const wasRecordOpen = dialog.open;
   const previousView = view;
   const previousQuery = state.q || '';
@@ -274,7 +275,11 @@ function route(){
   // Recover focus if that replacement removed the visitor's active control.
   const focusMain = !state.record && (wasRecordOpen || navigatedFromMobileNav || changedSection || focusWasInPage);
   routeInitialized = true;
-  if(focusMain){$('main').focus({preventScroll:true});$('main').scrollIntoView({block:'start'});}
+  // A same-section reset replaces its own control; mirror native catalogs by
+  // returning focus to the persistent toolbar Reset, including empty results.
+  const resetTarget = !state.record && !changedSection && !wasRecordOpen && focusedReset && page.querySelector('.toolbar [data-action="reset"]');
+  if(resetTarget){resetTarget.focus();}
+  else if(focusMain){$('main').focus({preventScroll:true});$('main').scrollIntoView({block:'start'});}
 }
 function bindControls(){const local=$('local-query');if(local)local.addEventListener('input',()=>{clearTimeout(timer);const originRoute=location.hash.split('?')[0];timer=setTimeout(()=>{if(!local.isConnected||location.hash.split('?')[0]!==originRoute)return;state.q=local.value;state.page='';updateURL();renderCollection();},150);});document.querySelectorAll('[data-filter]').forEach(el=>el.addEventListener('change',()=>{state[el.dataset.filter]=el.value;state.page='';updateURL();renderCollection();}));const global=$('all-query');if(global)global.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();goto('search',{q:global.value.trim()});}});}
 function download(filename,text,type='application/json'){const blob=new Blob([text],{type}),u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000);}
