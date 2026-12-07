@@ -14,9 +14,18 @@ function assertNoScriptArchiveDiscovery(index,path){
  assert.ok(start>0&&end>start,'No-script archive remains present');
  const block=html.slice(start,end);
  assert.ok(block.includes('href="data/daily/index.json"'),'Every archived revision remains discoverable in the persistent register');
- const newest=[...new Map(index.editions.map(e=>[e.date,e])).values()].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3).map(e=>e.path);
+ const ledger=JSON.parse(fs.readFileSync('data/daily/published-batches.json','utf8'));
+ const certified=new Set(ledger.receipts.filter(r=>r.production_verified_at&&r.publication_outcome.endsWith('_verified')).map(r=>'data/daily/editions/'+r.publication_edition+'.json'));
+ const newestByDate=new Map();
+ for(const edition of index.editions.filter(e=>certified.has(e.path))){
+  const previous=newestByDate.get(edition.date);
+  if(!previous||edition.revision>previous.revision)newestByDate.set(edition.date,edition);
+ }
+ const newest=[...newestByDate.values()].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3).map(e=>e.path);
+ const links=[...block.matchAll(/<a href="(data\/daily\/editions\/[^"]+)"/g)].map(m=>m[1]);
  assert.ok(index.editions.some(e=>e.path===path),'Historical archive path must remain indexed');
- if(newest.includes(path))assert.ok(block.includes('href="'+path+'"'),'Recent edition needs a direct no-script shortcut');
+ assert.deepEqual(links,newest,'Direct no-script shortcuts must be exactly the three newest certified dates');
+ if(!certified.has(path))assert.ok(!links.includes(path),'Pending edition stays discoverable through the register without a certified shortcut');
 }
 test('archive keeps source-linked recovery visible until the reader verifies and renders an edition',()=>{
  const html=fs.readFileSync('whats-new.html','utf8');
