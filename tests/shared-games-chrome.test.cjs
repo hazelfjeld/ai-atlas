@@ -212,6 +212,7 @@ test('Games status reuses the shared evidence callout in standalone, embedded an
   const block = shared.split('/* atlas-shared-evidence-callouts:begin */')[1].split('/* atlas-shared-evidence-callouts:end */')[0];
   assert.match(block, /\.site-info-callout,[\s\S]*?background:var\(--accent-soft/);
   assert.match(block, /color:var\(--ink/);
-  assert.match(block, /border-left:4px solid var\(--accent/);
+  assert.match(block, /border-left:4px solid var\(--atlas-info-accent\)/);
+  assert.match(block, /color:var\(--atlas-info-accent\)/);
   assert.match(read('games.js'), /retry\.onclick = \(\) => location\.reload\(\)/);
 });

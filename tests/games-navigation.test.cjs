@@ -1528,7 +1528,7 @@ test('technology and playbook evidence notes share the Discover palette in both 
   assert.ok(offline.includes(rule),'offline uses the same shared evidence component');
   for (const token of ['.tech-shell .tech-warning', '.playbook-shell .playbook-note',
     'background:var(--accent-soft', 'color:var(--ink',
-    'border-left:4px solid var(--accent', 'a:focus-visible']) {
+    'border-left:4px solid var(--atlas-info-accent)', 'color:var(--atlas-info-accent)', 'a:focus-visible']) {
     assert.ok(rule.includes(token),'missing accessible shared evidence treatment: '+token);
   }
   assert.ok(!css.includes('/* atlas-note-contrast:begin */'),
