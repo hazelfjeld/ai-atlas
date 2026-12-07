@@ -716,17 +716,31 @@ function syncPrimaryThemeButton(theme) {
   button.setAttribute('aria-label', 'Toggle color theme');
   button.setAttribute('aria-pressed', String(theme === 'dark'));
 }
-function syncSharedStoredTheme(theme) {
-  if (theme !== 'dark' && theme !== 'light') return;
-  document.documentElement.dataset.theme = theme;
+function syncSharedThemeControls(theme) {
   syncPrimaryThemeButton(theme);
   document.querySelectorAll('.site-chrome__theme-toggle').forEach(button => {
     syncSharedThemeAction(button, theme);
   });
 }
+function syncSharedStoredTheme(theme) {
+  if (theme !== 'dark' && theme !== 'light') return;
+  document.documentElement.dataset.theme = theme;
+  syncSharedThemeControls(theme);
+}
 function effectiveSharedTheme() {
   return document.documentElement.dataset.theme ||
     (window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+}
+// CSS already follows the operating system when no explicit theme is chosen.
+// Keep the shared desktop rail and mobile drawer controls in step without
+// persisting an OS change as a user selection (including the offline demo).
+if (typeof window !== 'undefined' && typeof window.matchMedia === 'function') {
+  const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
+  const syncSystemTheme = () => {
+    if (!document.documentElement.dataset.theme) syncSharedThemeControls(effectiveSharedTheme());
+  };
+  if (systemTheme.addEventListener) systemTheme.addEventListener('change', syncSystemTheme);
+  else if (systemTheme.addListener) systemTheme.addListener(syncSystemTheme);
 }
 function toggleSharedTheme() {
   const chosen = effectiveSharedTheme() === 'dark' ? 'light' : 'dark';

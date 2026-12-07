@@ -3503,6 +3503,36 @@ with sync_playwright() as p:
               && getComputedStyle(document.documentElement).colorScheme === 'light'
               && getComputedStyle(document.body).backgroundColor !== 'rgb(34, 45, 39)'"""))
     page.emulate_media(color_scheme='light')
+    # A live operating-system appearance change updates the shared rail and
+    # drawer controls without turning system mode into an explicit preference.
+    for width in (320, 390, 768, 1280):
+        system_ctx = browser.new_context(color_scheme='light', viewport={'width':width, 'height':844})
+        system_page = system_ctx.new_page()
+        for route in ('index.html#/overview', 'whats-new.html', 'technologies.html'):
+            system_page.emulate_media(color_scheme='light')
+            system_page.goto(base + route)
+            for scheme in ('dark', 'light'):
+                system_page.emulate_media(color_scheme=scheme)
+                system_page.wait_for_function("""(scheme) => {
+                    const buttons = [...document.querySelectorAll('button[aria-label="Toggle color theme"]')];
+                    return buttons.length >= 2 && buttons.every(button =>
+                        button.getAttribute('aria-pressed') === String(scheme === 'dark'));
+                }""", arg=scheme)
+                check('shared theme controls track live OS ' + scheme + ' ' + route + ' ' + str(width),
+                      system_page.evaluate("""() => !document.documentElement.dataset.theme
+                          && localStorage.getItem('atlas.theme') === null"""))
+        if width <= 650:
+            system_page.locator('details.site-mobile-chrome__nav > summary').click()
+        system_page.get_by_role('button', name='Toggle color theme', exact=True).click()
+        system_page.emulate_media(color_scheme='dark')
+        system_page.emulate_media(color_scheme='light')
+        system_page.goto(base + 'whats-new.html')
+        check('explicit shared appearance survives OS changes and navigation ' + str(width),
+              system_page.evaluate("""() => document.documentElement.dataset.theme === 'dark'
+                  && localStorage.getItem('atlas.theme') === 'dark'
+                  && [...document.querySelectorAll('button[aria-label="Toggle color theme"]')]
+                     .every(button => button.getAttribute('aria-pressed') === 'true')"""))
+        system_ctx.close()
     # The editorial page canvas must match Discover in both themes, including
     # the OS-only first paint and an explicit preference opposing the OS.
     # Returning through the real navigation must preserve the selected theme.
