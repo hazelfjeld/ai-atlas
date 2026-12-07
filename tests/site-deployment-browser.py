@@ -66,6 +66,10 @@ with sync_playwright() as p:
                   and scriptless_page.locator('.nojs-primary-routes').is_hidden()
                   and scriptless_page.locator('#catalog-loading').is_hidden()
                   and scriptless_page.locator('#page').is_visible())
+            check('Discover script-free footer links ' + scriptless_scheme + ' ' + str(scriptless_width),
+                  scriptless_page.locator('footer.site-chrome__footer a').count() >= 2
+                  and scriptless_page.locator('footer.site-chrome__footer a').evaluate_all(
+                      "els => els.every(a => getComputedStyle(a).textDecorationLine.includes('underline'))"))
             if scriptless_width == 768:
                 for grid in ('.featured-story', '.discovery-grid', '.discover-rail'):
                     check('Tablet Discover reading column ' + scriptless_scheme + ' ' + grid,
@@ -853,6 +857,38 @@ with sync_playwright() as p:
                     reading_page.screenshot(path=str(out / ('shared-evidence-measure-'
                         + route.split('.')[0] + '-' + scheme + '.png')))
         reading_ctx.close()
+    # Global footer links are real navigation, not merely differently colored
+    # words. The same resting affordance must survive page-family changes,
+    # explicit viewport changes and the offline stylesheet in both themes.
+    for scheme in ('light', 'dark'):
+        footer_link_context = browser.new_context(color_scheme=scheme, reduced_motion='reduce')
+        footer_link_page = footer_link_context.new_page()
+        for width in (320, 390, 768, 1280):
+            footer_link_page.set_viewport_size({'width':width, 'height':844})
+            for route in ('index.html', 'whats-new.html', 'catalog-review.html',
+                          'downloads/Atlas_Demo_Offline.html'):
+                footer_link_page.goto(base + route, wait_until='load')
+                footer = footer_link_page.locator('footer.site-chrome__footer')
+                expect(footer).to_have_count(1)
+                footer.scroll_into_view_if_needed()
+                footer_link_page.mouse.move(0, 0)
+                links = footer.locator('a')
+                check('Shared footer resting link affordance ' + route + ' ' + scheme + ' ' + str(width),
+                      links.count() >= 2 and links.evaluate_all("""els => els.every(a => {
+                          const s = getComputedStyle(a);
+                          return a.hasAttribute('href') && s.textDecorationLine.includes('underline')
+                              && s.textUnderlineOffset === '3px';
+                      })"""))
+                if route == 'index.html' and width == 390:
+                    policy = footer.locator('a[href="about.html"]')
+                    policy.focus()
+                    policy.press('Enter')
+                    footer_link_page.wait_for_url(base + 'about.html', wait_until='load')
+                    check('Shared footer keyboard navigation to policy ' + scheme,
+                          footer_link_page.locator('footer.site-chrome__footer').count() == 1)
+                    footer_link_page.go_back(wait_until='load')
+                    footer_link_page.wait_for_url(base + 'index.html', wait_until='load')
+        footer_link_context.close()
     # The static technology and playbook directories used to keep separate
     # narrow footer treatments even after moving outside their article main.
     # Confirm the shared global component is a true contentinfo landmark in
@@ -873,6 +909,8 @@ with sync_playwright() as p:
                       and shared_footer_page.locator('main footer').count() == 0
                       and footer.locator('a[href="about.html"]').count() == 1
                       and footer.locator('a[href="index.html#/sources"]').count() == 1
+                      and footer.locator('a').evaluate_all(
+                          "els => els.every(a => getComputedStyle(a).textDecorationLine.includes('underline'))")
                       and footer.evaluate("""el => {
                           const s = getComputedStyle(el), r = el.getBoundingClientRect();
                           return s.borderTopStyle === 'solid' && s.fontSize === '13px'
