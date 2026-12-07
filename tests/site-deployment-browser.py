@@ -5258,6 +5258,45 @@ with sync_playwright() as p:
                 'shared-metadata-review-' + scheme + '-' + str(width) + '.png')))
         heading_context.close()
 
+    # Semantic status colors must agree for system and saved themes in the
+    # live Safety catalog and its real record dialog, including explicit light
+    # overriding a dark OS. These are actual catalog records, not mock pills.
+    status_style = """el => {
+        const s = getComputedStyle(el);
+        const lum = c => c.match(/[\\d.]+/g).slice(0,3).map(Number)
+            .map(v => v/255).map(v => v<=.04045?v/12.92:((v+.055)/1.055)**2.4)
+            .reduce((sum,v,i)=>sum+v*[.2126,.7152,.0722][i],0);
+        const a=lum(s.color), b=lum(s.backgroundColor);
+        return [s.color,s.backgroundColor,(Math.max(a,b)+.05)/(Math.min(a,b)+.05)];
+    }"""
+    for os_theme, saved_theme in (('light', None), ('dark', None), ('dark', 'dark'), ('dark', 'light')):
+        status_context = browser.new_context(color_scheme=os_theme, reduced_motion='reduce')
+        if saved_theme:
+            status_context.add_init_script("try { localStorage.setItem('atlas.theme', " + json.dumps(saved_theme) + "); } catch (_) {}")
+        status_page = status_context.new_page()
+        status_page.on('pageerror', lambda e: errors.append(str(e)))
+        effective_dark = (saved_theme or os_theme) == 'dark'
+        caution = ['rgb(217, 161, 111)', 'rgb(58, 49, 38)'] if effective_dark else ['rgb(138, 75, 34)', 'rgb(252, 240, 227)']
+        evaluation = ['rgb(167, 197, 221)', 'rgb(38, 59, 74)'] if effective_dark else ['rgb(65, 104, 132)', 'rgb(234, 240, 247)']
+        paper = ['rgb(192, 173, 220)', 'rgb(56, 48, 71)'] if effective_dark else ['rgb(109, 89, 140)', 'rgb(240, 237, 249)']
+        for status_width in (320, 390, 768, 1280):
+            status_page.set_viewport_size({'width':status_width,'height':844})
+            status_page.goto(base + 'index.html#/safety', wait_until='load')
+            status_page.locator('#catalog-loading').wait_for(state='detached', timeout=45000)
+            suffix = f'{os_theme}/{saved_theme} {status_width}'
+            for kind, expected in (('incident', caution), ('warning', caution), ('evaluation', evaluation), ('paper', paper)):
+                badge = status_page.locator('.app-shell .pill.' + kind).first
+                expect(badge).to_be_visible(timeout=20000)
+                style = badge.evaluate(status_style)
+                check('Safety semantic status ' + kind + ' ' + suffix, style[:2] == expected and style[2] >= 4.5)
+            status_page.goto(base + 'index.html#/safety?record=ALERT-HF-2026')
+            badge = status_page.locator('#record-dialog .pill.incident')
+            expect(badge).to_be_visible(timeout=45000)
+            style = badge.evaluate(status_style)
+            check('Safety dialog shares caution label ' + suffix, style[:2] == caution and style[2] >= 4.5)
+            status_page.locator('[data-action="close-record"]').click()
+        status_context.close()
+
     check('no application runtime exceptions', not errors)
     browser.close()
 (out / 'report.json').write_text(json.dumps({'base':base, 'checks':checks, 'checks_passed':len(checks), 'errors':errors}, indent=2), encoding='utf-8')

@@ -2615,6 +2615,23 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
 #detail .detail-block.caveat{border-inline-start:3px solid var(--orange)}
 /* atlas-shared-dialog-evidence-surfaces:end */
 
+/* atlas-shared-semantic-status:begin */
+/* Preserve the meaning of the workspace's Safety labels in cards and dialogs.
+   Use the shared caution surface, with a darker ink for light-mode small text.
+   System dark must match saved dark, without overriding an explicit light choice. */
+:root{--atlas-status-caution-ink:#8a4b22}
+:root[data-theme="dark"]{--atlas-status-caution-ink:var(--orange)}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme]){--atlas-status-caution-ink:var(--orange)}
+  :root:not([data-theme]) .pill.evaluation{background:#263b4a;color:#a7c5dd}
+  :root:not([data-theme]) .pill.paper{background:#383047;color:#c0addc}
+}
+:is(.app-shell,#record-dialog) .pill:is(.incident,.warning){
+  background:var(--atlas-caution-surface);
+  color:var(--atlas-status-caution-ink);
+}
+/* atlas-shared-semantic-status:end */
+
 /* atlas-shared-record-dialog-frame:begin */
 /* Both native dialogs use the Discover frame. Keep their distinct record
    headers, actions and native focus/dismissal behavior. */
