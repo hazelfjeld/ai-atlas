@@ -5314,7 +5314,7 @@ with sync_playwright() as p:
         return [s.color,(Math.max(a,b)+.05)/(Math.min(a,b)+.05)];
     }"""
     editorial_routes = (
-        ('index.html#/overview', ('.discover-heading .eyebrow',)),
+        ('index.html#/overview', ('.discover-heading .eyebrow', '.discover-rail .rail-label')),
         ('whats-new.html', ('.discover-heading .eyebrow', '#catalog-review-notice a')),
         ('hardware-review.html', ('a[href="terms/MLD-0724-memory-bandwidth.html"]',)),
         ('terms/MLD-0002-ablation-study.html', ('.hero .eyebrow',)),

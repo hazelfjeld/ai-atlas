@@ -2180,6 +2180,7 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
 .discover-heading .eyebrow,
   .term-shell > .hero > .eyebrow{font-size:10px;letter-spacing:.12em}
 }
+.discover-rail .rail-label{color:var(--atlas-info-accent)}
 /* atlas-shared-reference-eyebrow:end */
 
 
