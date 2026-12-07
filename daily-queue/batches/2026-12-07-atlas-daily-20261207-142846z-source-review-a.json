@@ -1,0 +1,804 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261207-142846z-source-review-a",
+  "edition_date": "2026-12-07",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-12-07T14:28:46.734Z",
+  "coverage_start": "2026-12-06T12:09:34Z",
+  "coverage_end": "2026-12-07T14:28:46.734Z",
+  "coverage_status": "partial",
+  "coverage_note": "Bounded incremental recovery from last attempted batch with two-hour overlap; no successful cutoff exists. Older discoveries explicitly identified; arXiv announcement listing date separated from submission. Not exhaustive.",
+  "overlap_lookback_start": "2026-12-06T12:09:34Z",
+  "catch_up_window_start": "2026-12-03T00:00:00-06:00",
+  "sources_checked": [
+    {
+      "url": "https://arxiv.org/abs/2612.07984",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.07896",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.07894",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.07980",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.07089",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06721",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.07472",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13032",
+      "publisher": "llama.cpp maintainers",
+      "type": "tagged prerelease",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "publisher": "Multiverse Computing",
+      "type": "author technical announcement",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "publisher": "Tether AI Research / QVAC",
+      "type": "author technical announcement",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+      "publisher": "DatologyAI via PR Newswire",
+      "type": "company press release",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07/",
+      "publisher": "Reuters",
+      "type": "independent reporting",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "publisher": "arXiv",
+      "type": "recent listing",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CL/recent",
+      "publisher": "arXiv",
+      "type": "recent listing",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/recent",
+      "publisher": "arXiv",
+      "type": "recent listing",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.SD/recent",
+      "publisher": "arXiv",
+      "type": "recent listing",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://huggingface.co/blog",
+      "publisher": "Hugging Face",
+      "type": "community index",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm/releases",
+      "publisher": "vLLM maintainers",
+      "type": "release index",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://research.google/conferences-and-events/google-at-neurips-2026-sydney/",
+      "publisher": "Google Research",
+      "type": "conference program",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "publisher": "Reuters",
+      "type": "independent report",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+      "publisher": "MiniMax",
+      "type": "technical article; prior receipt match",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+      "publisher": "Salesforce",
+      "type": "technical article; prior receipt match",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini",
+      "publisher": "Salesforce",
+      "type": "model card; prior receipt match",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://huggingface.co/blog/litert-community/qwen4-in-litertlm",
+      "publisher": "LiteRT community",
+      "type": "technical article; prior related proposal",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    },
+    {
+      "url": "https://github.com/deepseek-ai/DeepInfer",
+      "publisher": "DeepSeek",
+      "type": "repository; date not verified",
+      "status": "success",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "method": "Opened page; research abstracts and selected release notes; no execution."
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=3",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "error": "Metadata endpoint inaccessible; recent listings sampled instead."
+    }
+  ],
+  "source_health_note": "Receipt ledger and three recent published editions reviewed; source and manifest indexes checked, not full catalog aliases.",
+  "coverage_backlog": [
+    "Historical recovery from November 1 remains unresolved; retain null last successful cutoff.",
+    "Expand API, language/framework, hardware, video, independent news and governance coverage; sampled arXiv listings are not exhaustive.",
+    "Reuters December 6 report on possible NSA restrictions remains pending primary confirmation; not an enacted rule, not a duplicate confirmed incident. DeepInfer date/version not verified; defer. Prior Forge V2 and SOV-Omni reports excluded; LiteRT Qwen4 related proposal already exists.",
+    "Full catalog synonym checks and license/relationship validation deferred to publisher."
+  ],
+  "tldr": [
+    "New research examines how training trajectories, sparse features and multimodal objectives influence model behavior, while robot policies and compact perception models target deployment constraints.",
+    "Benchmark results are author-reported; audio detector shortcuts and narrative reasoning gaps reinforce the need for representative evaluation."
+  ],
+  "news": [
+    {
+      "id": "ai-news:arxiv:2612.07984",
+      "title": "Forecasting individual model predictions before training finishes",
+      "category": "training",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Vision"
+      ],
+      "summary": "An analog estimator uses prediction distributions from similar completed runs to forecast the final behavior of an unfinished CLIP training run. Across 1,061 runs, the authors report useful forecasts from the first fifth of training.",
+      "why_it_matters": "Could enable earlier experiment selection using example-level behavior instead of only aggregate loss.",
+      "caveat": "Results concern the tested vision encoders and reference runs; transfer to LLMs and other training regimes is not established.",
+      "canonical_url": "https://arxiv.org/abs/2612.07984",
+      "source_url": "https://arxiv.org/abs/2612.07984",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day (arXiv recent listing; submission timestamp separate)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-07T14:28:46.734Z",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_finding",
+      "release_status": "v1 preprint; abstract reviewed",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.07984",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "submission_time_utc": "2026-12-04T18:59:56Z",
+      "version": "v1",
+      "arxiv_id": "2612.07984",
+      "doi": "10.48550/arXiv.2612.07984",
+      "publication_date_note": "December 7 announcement listing; submitted December 4 UTC; earlier independent publication not established."
+    },
+    {
+      "id": "ai-news:arxiv:2612.07896",
+      "title": "Sparse features in a protein model are linked causally to active-site predictions",
+      "category": "interpretability",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Interpretability",
+        "Science"
+      ],
+      "summary": "Researchers locate enzyme-function information in an intermediate ESM-2 layer and intervene on sparse autoencoder features. Removing selected features degraded active-site predictions relative to random controls.",
+      "why_it_matters": "Provides a more direct test of feature importance than decoding accuracy alone.",
+      "caveat": "Controlled intervention in one protein model; not evidence of a universal feature interpretation or experimentally confirmed enzyme function.",
+      "canonical_url": "https://arxiv.org/abs/2612.07896",
+      "source_url": "https://arxiv.org/abs/2612.07896",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day (arXiv recent listing; submission timestamp separate)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-07T14:28:46.734Z",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_finding",
+      "release_status": "v1 preprint; abstract reviewed",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.07896",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "submission_time_utc": "2026-12-04T18:02:32Z",
+      "version": "v1",
+      "arxiv_id": "2612.07896",
+      "doi": "10.48550/arXiv.2612.07896",
+      "publication_date_note": "December 7 announcement listing; submitted December 4 UTC; earlier independent publication not established."
+    },
+    {
+      "id": "ai-news:arxiv:2612.07894",
+      "title": "Cross-modal embedding imputation targets missing sensor or record inputs",
+      "category": "multimodal",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Multimodal"
+      ],
+      "summary": "CEPA learns task-relevant representations for absent input modalities using adaptive masking and conditional distribution matching. The authors report competitive results on clinical and sentiment benchmarks.",
+      "why_it_matters": "May improve robustness when a modality is unavailable without synthesizing the raw missing record.",
+      "caveat": "Imputed representations are not recovered observations; controlled benchmark patterns do not establish clinical readiness.",
+      "canonical_url": "https://arxiv.org/abs/2612.07894",
+      "source_url": "https://arxiv.org/abs/2612.07894",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day (arXiv recent listing; submission timestamp separate)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-07T14:28:46.734Z",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_finding",
+      "release_status": "v1 preprint; abstract reviewed",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.07894",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "submission_time_utc": "2026-12-04T18:01:50Z",
+      "version": "v1",
+      "arxiv_id": "2612.07894",
+      "doi": "10.48550/arXiv.2612.07894",
+      "publication_date_note": "December 7 announcement listing; submitted December 4 UTC; earlier independent publication not established."
+    },
+    {
+      "id": "ai-news:arxiv:2612.07980",
+      "title": "Robot policies learn from assisted retries in simulation",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Robotics",
+        "Training"
+      ],
+      "summary": "AOPSI collects successful retries after a scene-graph-based diagnostic intervenes on failed rollouts. The authors report a 15.6-point gain on the first composite RoboCasa task at a matched training budget.",
+      "why_it_matters": "Can broaden policy training beyond demonstrations by collecting experience from the policy's own mistakes.",
+      "caveat": "Simulated tasks and privileged diagnostic assistance; real robot transfer and public code availability are not established.",
+      "canonical_url": "https://arxiv.org/abs/2612.07980",
+      "source_url": "https://arxiv.org/abs/2612.07980",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day (arXiv recent listing; submission timestamp separate)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-07T14:28:46.734Z",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_finding",
+      "release_status": "v1 preprint; abstract reviewed",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.07980",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "submission_time_utc": "2026-12-04T18:59:39Z",
+      "version": "v1",
+      "arxiv_id": "2612.07980",
+      "doi": "10.48550/arXiv.2612.07980",
+      "publication_date_note": "December 7 announcement listing; submitted December 4 UTC; earlier independent publication not established."
+    },
+    {
+      "id": "ai-news:arxiv:2612.07089",
+      "title": "Audio deepfake detection can depend on superficial dataset artifacts",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "ML",
+        "Audio",
+        "Safety",
+        "Evaluation"
+      ],
+      "summary": "An audit of 20 speech corpora finds that recording properties can correlate with real-versus-synthetic labels. Controlled tests show that detector false positives can increase when benign recordings are shortened.",
+      "why_it_matters": "Supports dataset balancing and evaluation under realistic recording conditions rather than relying on a single detector score.",
+      "caveat": "Controlled evaluation, not an observed attack. Results do not generalize to every detector or prove any particular recording is synthetic.",
+      "canonical_url": "https://arxiv.org/abs/2612.07089",
+      "source_url": "https://arxiv.org/abs/2612.07089",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day (arXiv recent listing; submission timestamp separate)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-07T14:28:46.734Z",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_finding",
+      "release_status": "v1 preprint; abstract reviewed",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.07089",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "submission_time_utc": "2026-12-04T08:52:09Z",
+      "version": "v1",
+      "arxiv_id": "2612.07089",
+      "doi": "10.48550/arXiv.2612.07089",
+      "publication_date_note": "December 7 announcement listing; submitted December 4 UTC; earlier independent publication not established."
+    },
+    {
+      "id": "ai-news:arxiv:2612.06721",
+      "title": "Joint audio-text pretraining challenges text-first initialization",
+      "category": "training",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Audio"
+      ],
+      "summary": "Matched-budget experiments compare training audio and text together from initialization with adding audio after text pretraining. Joint training generally produced a better balance across the tested text and audio tasks.",
+      "why_it_matters": "Suggests that timing of multimodal objectives matters even when total token allocations are held constant.",
+      "caveat": "Authors report objective interference remains; findings do not establish a universal recipe for all data, scales or architectures.",
+      "canonical_url": "https://arxiv.org/abs/2612.06721",
+      "source_url": "https://arxiv.org/abs/2612.06721",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day (arXiv recent listing; submission timestamp separate)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-07T14:28:46.734Z",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_finding",
+      "release_status": "v1 preprint; abstract reviewed",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06721",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "submission_time_utc": "2026-12-04T02:24:37Z",
+      "version": "v1",
+      "arxiv_id": "2612.06721",
+      "doi": "10.48550/arXiv.2612.06721",
+      "publication_date_note": "December 7 announcement listing; submitted December 4 UTC; earlier independent publication not established."
+    },
+    {
+      "id": "ai-news:arxiv:2612.07472",
+      "title": "Causal reasoning benchmark finds a gap between rules and narrative descriptions",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "LLM",
+        "Evaluation",
+        "Reasoning"
+      ],
+      "summary": "Across three tested models, mean accuracy was 97.38% for explicit rules but 32.46% for corresponding stories; length-matched rules retained high accuracy.",
+      "why_it_matters": "Shows why evaluation should vary representation rather than only problem length or logical structure.",
+      "caveat": "Only three models; human review found some narratives did not preserve the intended answer. Not a universal causal reasoning score.",
+      "canonical_url": "https://arxiv.org/abs/2612.07472",
+      "source_url": "https://arxiv.org/abs/2612.07472",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day (arXiv recent listing; submission timestamp separate)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-07T14:28:46.734Z",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_finding",
+      "release_status": "v1 preprint; abstract reviewed",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.07472",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "submission_time_utc": "2026-12-04T13:38:14Z",
+      "version": "v1",
+      "arxiv_id": "2612.07472",
+      "doi": "10.48550/arXiv.2612.07472",
+      "publication_date_note": "December 7 announcement listing; submitted December 4 UTC; earlier independent publication not established."
+    },
+    {
+      "id": "ai-news:llamacpp:hexagon:b13032",
+      "title": "llama.cpp prerelease extends mixed-quantization matrix support on Hexagon",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "LLM",
+        "SLM",
+        "Hardware"
+      ],
+      "summary": "The b13032 build adds mixed quantization type support to a fused matrix operation in the Hexagon backend.",
+      "why_it_matters": "Potentially expands compatibility for local inference on supported Snapdragon accelerators.",
+      "caveat": "Prerelease; no speed or power improvement established by the release note. Device and backend support varies.",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13032",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13032",
+      "publisher": "llama.cpp maintainers",
+      "type": "tagged prerelease",
+      "publication_date": "2026-12-06",
+      "publication_date_precision": "day; displayed release time 15:24, timezone not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-06",
+      "discovered_at": "2026-12-07T14:28:46.734Z",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "prerelease",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13032",
+          "publisher": "llama.cpp maintainers",
+          "type": "tagged prerelease"
+        }
+      ],
+      "version": "b13032"
+    },
+    {
+      "id": "ai-news:multiverse-computing:ash:2026-12-04",
+      "title": "Ash compresses robot action models for edge hardware",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Robotics",
+        "Hardware"
+      ],
+      "summary": "Ash-Droid and Ash-Libero compress pi0.5 checkpoints to 1.51B and 1.46B parameters, then retrain and specialize them. The provider reports reduced inference memory and latency on its tests.",
+      "why_it_matters": "Smaller robot policies may fit on edge hardware with limited memory while preserving useful behavior.",
+      "caveat": "Provider benchmarks informed checkpoint selection; independent held-out validation and physical safety tests are needed. Commercial license terms depend on organization revenue.",
+      "canonical_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "publisher": "Multiverse Computing",
+      "type": "author technical announcement",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-04",
+      "discovered_at": "2026-12-07T14:28:46.734Z",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "weights announced",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "publisher": "Multiverse Computing",
+          "type": "author technical announcement"
+        }
+      ],
+      "version": "Ash-Droid / Ash-Libero"
+    },
+    {
+      "id": "ai-news:qvac:visionpsy2:2026-12-03",
+      "title": "VisionPsy2 offers two sub-billion-parameter vision-language models",
+      "category": "models",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "Vision"
+      ],
+      "summary": "The 850M and compressed 490M variants target local document and image understanding; quantized builds are listed for local runtimes.",
+      "why_it_matters": "Provides an option for on-device perception where larger models are difficult to deploy.",
+      "caveat": "Benchmark claims are vendor-reported, with model-judged tasks; accuracy, latency and memory need local validation. Not suitable for unverified high-stakes decisions.",
+      "canonical_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "publisher": "Tether AI Research / QVAC",
+      "type": "author technical announcement",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-07T14:28:46.734Z",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "weights announced",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "publisher": "Tether AI Research / QVAC",
+          "type": "author technical announcement"
+        }
+      ],
+      "version": "850M / 490M"
+    },
+    {
+      "id": "ai-news:datologyai:series-b:2026-12-07",
+      "title": "DatologyAI announces $100M funding for training-data curation",
+      "category": "industry",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Data",
+        "Industry"
+      ],
+      "summary": "The company announced a Series B at a $1B valuation led by Bain Capital Ventures and NEA. Its software prepares training data within customer-controlled infrastructure.",
+      "why_it_matters": "Investment highlights commercial interest in dataset quality and specialized model ownership as alternatives to exclusively renting general models.",
+      "caveat": "Funding is company-announced and reported by Reuters, whose parent is a customer; vendor compute savings are not independently established.",
+      "canonical_url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+      "source_url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+      "publisher": "DatologyAI via PR Newswire",
+      "type": "company press release",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "minute (company release)",
+      "publication_time_utc": "2026-12-07T12:00:00Z",
+      "event_date": "2026-12-07",
+      "discovered_at": "2026-12-07T14:28:46.734Z",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "company_announcement_with_independent_reporting",
+      "release_status": "announced",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+          "publisher": "DatologyAI via PR Newswire",
+          "type": "company press release"
+        },
+        {
+          "url": "https://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07/",
+          "publisher": "Reuters",
+          "type": "independent reporting"
+        }
+      ]
+    }
+  ],
+  "technologies": [
+    {
+      "id": "tech-proposal:qvac-visionpsy2:2026-12-07",
+      "name": "VisionPsy2",
+      "aliases": [
+        "VisionPsy2-850M",
+        "VisionPsy2-490M"
+      ],
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM"
+      ],
+      "explanation": "Compact image-to-text models for local perception; smaller variant prunes depth, intermediate width and vocabulary.",
+      "conditional_advantage": "When memory or network access constrains image understanding, smaller quantized weights may be easier to deploy than multi-billion-parameter VLMs.",
+      "best_fit_uses": [
+        "Local OCR and document extraction",
+        "Screen understanding",
+        "Edge perception prototypes"
+      ],
+      "tradeoffs": [
+        "Quality depends on task and quantization",
+        "Model-judged benchmarks need independent checks",
+        "Not appropriate for unsupervised high-stakes use"
+      ],
+      "alternatives": [
+        "PaddleOCR-VL",
+        "SmolVLM"
+      ],
+      "hardware_runtime_constraints": "Provider lists Transformers, vLLM, llama.cpp and QVAC SDK with Q4/Q8 GGUF; verify device memory, image resolution and runtime compatibility.",
+      "official_documentation_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "license_uncertainty": "Announcement states Apache 2.0 and describes research/educational use; exact weight licenses and upstream conditions need review.",
+      "availability_uncertainty": "Model and GGUF links listed; downloads and execution not tested.",
+      "pricing_uncertainty": "No hosted pricing or deployment costs independently verified.",
+      "existing_profile_id": null,
+      "profile_relationship": "candidate_new_profile_pending_full_alias_review",
+      "source_links": [
+        {
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "publisher": "Tether AI Research / QVAC",
+          "type": "author technical announcement"
+        }
+      ],
+      "date_checked": "2026-12-07",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    },
+    {
+      "id": "tech-proposal:multiverse-ash:2026-12-07",
+      "name": "Ash robot action models",
+      "aliases": [
+        "Ash-Droid",
+        "Ash-Libero"
+      ],
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Robotics"
+      ],
+      "explanation": "Compressed vision-language-action variants of pi0.5, retrained with the teacher and fine-tuned for particular environments.",
+      "conditional_advantage": "Reduced weight size may enable onboard policy inference where the original model does not fit.",
+      "best_fit_uses": [
+        "Robot manipulation research",
+        "Simulation prototyping",
+        "Hardware-specific policy adaptation"
+      ],
+      "tradeoffs": [
+        "Checkpoint selection used benchmark evaluations",
+        "Distribution shift and physical safety require testing",
+        "Custom commercial license conditions"
+      ],
+      "alternatives": [
+        "pi0.5",
+        "OpenVLA"
+      ],
+      "hardware_runtime_constraints": "Reported weights around 3 GB each; runtime memory is larger and depends on hardware, precision and action execution stack.",
+      "official_documentation_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "license_uncertainty": "Provider describes free commercial use below USD 20M annual organization revenue and separate commercial licensing above; exact license files not reviewed.",
+      "availability_uncertainty": "Two checkpoints linked in announcement; execution and hardware compatibility not tested.",
+      "pricing_uncertainty": "No hosted pricing or deployment costs independently verified.",
+      "existing_profile_id": null,
+      "profile_relationship": "candidate_new_profile_pending_full_alias_review",
+      "source_links": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "publisher": "Multiverse Computing",
+          "type": "author technical announcement"
+        }
+      ],
+      "date_checked": "2026-12-07",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup"
+    }
+  ],
+  "terms": [
+    {
+      "id": "term-proposal:function-space-endpoint-forecasting:2026-12-07",
+      "name": "Function-space endpoint forecasting",
+      "aliases": [
+        "Function-space endpoint prediction"
+      ],
+      "definition": "Estimating the final predictions of a model from its partially observed training trajectory.",
+      "mechanism": "Represent checkpoints by their prediction distributions on a fixed evaluation set, then estimate later changes from comparable completed training runs.",
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Evaluation",
+        "Training"
+      ],
+      "example": "After one fifth of a vision encoder's training, use the predicted class distributions and similar past runs to estimate its final confusion matrix.",
+      "caveat": "This predicts behavior on a chosen evaluation set, not final weights or guaranteed performance on new domains.",
+      "related_existing_ids": [
+        "MLD-0637"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2612.07984",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "term_origin": "research_specific_new_to_atlas_pending_alias_check",
+      "existing_term_id": null,
+      "date_checked": "2026-12-07",
+      "checked_at": "2026-12-07T14:28:46.734Z",
+      "review_status": "source_checked_pending_publisher_canonical_dedup"
+    }
+  ],
+  "corrections": []
+}
