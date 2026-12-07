@@ -284,10 +284,23 @@ function route(){
 function bindControls(){const local=$('local-query');if(local)local.addEventListener('input',()=>{clearTimeout(timer);const originRoute=location.hash.split('?')[0];timer=setTimeout(()=>{if(!local.isConnected||location.hash.split('?')[0]!==originRoute)return;state.q=local.value;state.page='';updateURL();renderCollection();},150);});document.querySelectorAll('[data-filter]').forEach(el=>el.addEventListener('change',()=>{state[el.dataset.filter]=el.value;state.page='';updateURL();renderCollection();}));const global=$('all-query');if(global)global.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();goto('search',{q:global.value.trim()});}});}
 function download(filename,text,type='application/json'){const blob=new Blob([text],{type}),u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000);}
 function exportJSON(name,value){download(name+'.json',JSON.stringify(value,null,2));}
+// A removal may replace the focused control. Keep the same record when a
+// note remains, otherwise move to the adjacent removal or the empty-state link.
+function renderRemovalPage(button, selector, render, fallback){
+ const controls=[...page.querySelectorAll(selector)];
+ const index=controls.indexOf(button);
+ const restore=index>=0&&document.activeElement===button;
+ const id=button.getAttribute(selector.slice(1,-1));
+ page.innerHTML=render();
+ if(!restore)return;
+ const remaining=[...page.querySelectorAll(selector)];
+ const target=remaining.find(el=>el.getAttribute(selector.slice(1,-1))===id)||remaining[Math.min(index,remaining.length-1)]||page.querySelector(fallback);
+ target?.focus();
+}
 function refreshButtons(id){document.querySelectorAll(`[data-save="${id}"]`).forEach(b=>{const yes=notebook.saved.includes(id),r=byID.get(id);if(b.classList.contains('icon-button')){b.classList.toggle('saved',yes);b.setAttribute('aria-pressed',yes);b.setAttribute('aria-label',(yes?'Unsave ':'Save ')+r._title);b.title=yes?'Remove from notebook':'Save to notebook';}else b.textContent=yes?'Saved ✓':'Save to notebook';});document.querySelectorAll(`[data-compare="${id}"]`).forEach(b=>{if(b.closest('#compare-dock'))return;const yes=notebook.compare.includes(id);if(b.closest('#record-dialog'))b.textContent=yes?'Remove from comparison':'Compare +';else if(b.classList.contains('small')){b.textContent=yes?'Selected':'Compare +';b.classList.toggle('primary',yes);b.setAttribute('aria-pressed',yes);}});renderNav();}
 document.addEventListener('click',async e=>{if(e.target.closest('.skip-link')){e.preventDefault();$('main').focus();$('main').scrollIntoView({block:'start'});return;}const original=e.target.closest('[data-original-file]');if(original&&window.ATLAS_OFFLINE){e.preventDefault();toast('Original downloads require the served edition. Catalog JSON exports work offline.');return;}if(original&&window.ATLAS_FILES?.[original.dataset.originalFile]){e.preventDefault();const file=window.ATLAS_FILES[original.dataset.originalFile],bytes=Uint8Array.from(atob(file.base64),c=>c.charCodeAt(0));download(original.dataset.originalFile,bytes,file.mime);return;}const b=e.target.closest('button,[data-action]');if(!b)return;
- if(b.dataset.save){const id=b.dataset.save;if(notebook.saved.includes(id))notebook.saved=notebook.saved.filter(x=>x!==id);else notebook.saved.push(id);saveNotebook();refreshButtons(id);if(view==='saved')page.innerHTML=notebookPage();return;}
- if(b.dataset.compare){const id=b.dataset.compare;if(notebook.compare.includes(id))notebook.compare=notebook.compare.filter(x=>x!==id);else if(notebook.compare.length<3)notebook.compare.push(id);else{toast('Compare up to three technologies. Remove one first.');return;}saveNotebook();refreshButtons(id);if(view==='compare')page.innerHTML=comparePage();return;}
+ if(b.dataset.save){const id=b.dataset.save;if(notebook.saved.includes(id))notebook.saved=notebook.saved.filter(x=>x!==id);else notebook.saved.push(id);saveNotebook();refreshButtons(id);if(view==='saved')renderRemovalPage(b,'[data-save]',notebookPage,'.empty a');return;}
+ if(b.dataset.compare){const id=b.dataset.compare;if(notebook.compare.includes(id))notebook.compare=notebook.compare.filter(x=>x!==id);else if(notebook.compare.length<3)notebook.compare.push(id);else{toast('Compare up to three technologies. Remove one first.');return;}saveNotebook();refreshButtons(id);if(view==='compare')renderRemovalPage(b,'[data-compare]',comparePage,'.empty a');return;}
  if(b.dataset.go){goto(b.dataset.go,{tag:b.dataset.tag});return;}
  if(b.dataset.page){state.page=b.dataset.page;updateURL();renderCollection();if(typeof focusNewCollectionResult!=='function'||!focusNewCollectionResult($('collection'))){$('main').focus({preventScroll:true});$('main').scrollIntoView({block:'start'});}return;}
  if(b.dataset.bibtex){const r=byID.get(b.dataset.bibtex);download(r.id+'.bib',bibtex(r),'application/x-bibtex');return;}

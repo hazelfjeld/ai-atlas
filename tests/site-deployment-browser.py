@@ -5377,6 +5377,28 @@ with sync_playwright() as p:
             check(f'Workspace empty reset focus {scheme} {width}',
                   paging_page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
             paging_page.screenshot(path=str(out / f'reset-workspace-{scheme}-{width}.png'))
+            # Like the native directory's in-place controls, workspace removal
+            # must leave a usable focus target rather than the document body.
+            for i in range(2):
+                paging_page.locator('#collection [data-save]').nth(i).press('Enter')
+                paging_page.locator('#collection [data-compare]').nth(i).press('Enter')
+            for route, attribute in (('saved', 'data-save'), ('compare', 'data-compare')):
+                paging_page.evaluate("route => location.hash = '#/' + route", route)
+                controls = paging_page.locator(f'#page [{attribute}]')
+                expect(controls).to_have_count(2)
+                adjacent_id = controls.nth(1).get_attribute(attribute)
+                controls.first.press('Enter')
+                expect(controls).to_have_count(1)
+                expect(controls.first).to_be_focused()
+                check(f'Workspace {route} adjacent removal focus {scheme} {width}',
+                      controls.first.get_attribute(attribute) == adjacent_id)
+                paging_page.screenshot(path=str(out / f'removal-{route}-{scheme}-{width}.png'))
+                controls.first.press('Enter')
+                expect(controls).to_have_count(0)
+                empty_link = paging_page.locator('#page .empty a')
+                expect(empty_link).to_be_focused()
+                check(f'Workspace {route} empty-state focus {scheme} {width}',
+                      empty_link.evaluate('el => document.activeElement === el'))
             paging_page.goto(base + 'technologies.html', wait_until='load')
             expect(paging_page.locator('#tech-results > article')).to_have_count(40, timeout=45000)
             paging_page.locator('#show-more').press('Enter')
@@ -5397,6 +5419,14 @@ with sync_playwright() as p:
             expect(paging_page.locator('#tech-results > article')).to_have_count(40)
             check(f'Native directory reset focus {scheme} {width}',
                   paging_page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+            native_toggle = paging_page.locator('#tech-results .card-actions > button').first
+            native_toggle.press('Enter')
+            expect(native_toggle).to_have_attribute('aria-pressed', 'true')
+            native_toggle.press('Enter')
+            expect(native_toggle).to_have_attribute('aria-pressed', 'false')
+            expect(native_toggle).to_be_focused()
+            check(f'Native directory removal focus {scheme} {width}',
+                  native_toggle.evaluate('el => document.activeElement === el'))
         paging_context.close()
 
     check('no application runtime exceptions', not errors)
