@@ -499,7 +499,7 @@
       "published_at": "2026-12-07T15:29:51Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-06T14:52:55Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-07 v1 pending production verification: 11 source-reviewed news records, 3 deferred catalog proposals, partial coverage. Last successful publication time remains unchanged."
+  "last_successful_publish_at": "2026-12-07T17:00:48Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-07 v1 production-verified: 11 source-reviewed news records, 3 deferred catalog proposals, partial coverage. Verified publication clock reflects the completed deployment."
 }
