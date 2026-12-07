@@ -5427,6 +5427,34 @@ with sync_playwright() as p:
             expect(native_toggle).to_be_focused()
             check(f'Native directory removal focus {scheme} {width}',
                   native_toggle.evaluate('el => document.activeElement === el'))
+            # A dismissed deep-link must not reopen on refresh. The remaining
+            # filter and main focus should match the Discover workspace.
+            for record_route, dialog, close, query_selector in (
+                ('index.html', '#record-dialog', '[data-action="close-record"]', '#local-query'),
+                ('research.html', '#detail', '#close-detail', '#query'),
+            ):
+                for method in ('escape', 'button'):
+                    paging_page.goto(base + record_route + '#/papers?q=a&record=PAPER-2610.40627', wait_until='load')
+                    modal = paging_page.locator(dialog)
+                    expect(modal).to_be_visible(timeout=45000)
+                    if method == 'escape':
+                        paging_page.keyboard.press('Escape')
+                    else:
+                        modal.locator(close).press('Enter')
+                    expect(modal).not_to_be_visible()
+                    expect(paging_page.locator('#main')).to_be_focused()
+                    expect(paging_page.locator(query_selector)).to_have_value('a')
+                    check(f'Deep record dismissal {record_route} {method} {scheme} {width}',
+                          paging_page.evaluate("location.hash === '#/papers?q=a'"))
+                if record_route == 'research.html':
+                    opener = paging_page.locator('#results .title-button').first
+                    opener.press('Enter')
+                    expect(modal).to_be_visible()
+                    paging_page.keyboard.press('Escape')
+                    expect(opener).to_be_focused()
+                    check(f'Research record opener restoration {scheme} {width}',
+                          opener.evaluate('el => document.activeElement === el'))
+                    paging_page.screenshot(path=str(out / f'record-close-research-{scheme}-{width}.png'))
         paging_context.close()
 
     check('no application runtime exceptions', not errors)

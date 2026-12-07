@@ -3,13 +3,14 @@
 const $ = id => document.getElementById(id);
 const rows = {papers: [], alerts: []};
 let manifest, current = [], view = 'papers';
+let recordReturnFocus = null;
 const normalize = value => String(value || '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
 function element(tag, text, cls) { const e = document.createElement(tag); if (text !== undefined) e.textContent = text; if (cls) e.className = cls; return e; }
 function link(url, text) { try { const u = new URL(url); if (!['https:', 'http:'].includes(u.protocol)) throw new Error('Unsafe link'); const a = element('a', text); a.href = u.href; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a; } catch { return element('span', text + ' · link unavailable'); } }
 function routeState() { const [name, query] = location.hash.replace(/^#\/?/, '').split('?'); return {name: ['papers', 'alerts', 'coverage'].includes(name) ? name : 'papers', params: new URLSearchParams(query || '')}; }
 function download(name, value) { const url = URL.createObjectURL(new Blob([JSON.stringify(value, null, 2)], {type: 'application/json'})); const a = element('a'); a.href = url; a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 3000); }
 function block(title, text, cls = '') { const b = element('section', undefined, 'detail-block ' + cls); b.append(element('h3', title), element('p', text)); return b; }
-function showRecord(record) {
+function showRecord(record, opener = null) {
  const body = $('detail-body'); body.replaceChildren();
  const tags = element('div', undefined, 'tags'); (record.tags || []).forEach(t => tags.append(element('span', t, 'tag')));
  const title = element('h2', record.title); title.id = 'detail-title';
@@ -33,15 +34,31 @@ function showRecord(record) {
  entries.filter(s => s.url).forEach(s => { const p = element('p'); p.append(link(s.url, s.label), document.createTextNode(s.role ? ' · ' + s.role : '')); sources.append(p); });
  body.append(sources);
  const raw = element('details'); raw.append(element('summary', 'Inspect all original record fields'), element('pre', JSON.stringify(record, null, 2))); body.append(raw);
- if (!$('detail').open) $('detail').showModal(); $('detail').scrollTop = 0;
+ if (!$('detail').open) { recordReturnFocus = opener; $('detail').showModal(); } $('detail').scrollTop = 0;
+}
+// Match Discover: dismiss a deep-linked record without discarding its filters.
+function closeRecord() {
+ const dialog = $('detail');
+ if (!dialog.open) return;
+ const state = routeState();
+ if (state.params.has('record')) {
+  state.params.delete('record');
+  const url = new URL(location.href);
+  url.hash = '/' + state.name + (state.params.size ? '?' + state.params : '');
+  try { history.replaceState(null, '', url.href); } catch { location.hash = url.hash; }
+ }
+ dialog.close();
+ const target = recordReturnFocus; recordReturnFocus = null;
+ if (target?.isConnected && !target.closest('[inert]')) target.focus({preventScroll:true});
+ else $('main').focus({preventScroll:true});
 }
 function card(record) {
  const c = element('article', undefined, 'card');
  const top = element('div', undefined, 'card-top'); const date = element('time', record.published_at); date.dateTime = record.published_at;
  top.append(element('span', record.kind || 'Research paper', 'pill'), date);
- const h = element('h2'), button = element('button', record.title, 'title-button'); button.type = 'button'; button.onclick = () => showRecord(record); h.append(button);
+ const h = element('h2'), button = element('button', record.title, 'title-button'); button.type = 'button'; button.onclick = () => showRecord(record, button); h.append(button);
  const tags = element('div', undefined, 'tags'); (record.tags || []).forEach(t => tags.append(element('span', t, 'tag')));
- const bottom = element('div', undefined, 'card-bottom'), details = element('button', 'Read record ↗'); details.type = 'button'; details.onclick = () => showRecord(record);
+ const bottom = element('div', undefined, 'card-bottom'), details = element('button', 'Read record ↗'); details.type = 'button'; details.onclick = () => showRecord(record, details);
  bottom.append(link(record.source_url, 'Original source ↗'), details);
  c.append(top, h, element('p', record.summary), tags, bottom); return c;
 }
@@ -83,7 +100,7 @@ function route() {
  const names = {papers:['RESEARCH LIBRARY','Follow the evidence.','Search the research, inspect the caveats, and go straight to the original source.'],alerts:['SAFETY OBSERVATORY','Signals, with context.','Real-world reports, controlled tests, and mitigations — kept distinct, with their limitations attached.'],coverage:['PUBLICATION PROGRESS','Small steps. Real progress.','A transparent inventory of what is published, what is prepared, and what is not running.']};
  const [label,title,desc] = names[view]; $('section-label').textContent = label; $('view-title').textContent = title; $('view-description').textContent = desc;
  $('collection').hidden = view === 'coverage'; $('coverage').hidden = view !== 'coverage';
- if ($('detail').open) $('detail').close();
+ if ($('detail').open) { recordReturnFocus = null; $('detail').close(); }
  if (view === 'coverage') { coverage(); return; }
  $('query').value = state.params.get('q') || ''; $('kind-label').hidden = view !== 'alerts';
  for (const [id, values] of [['topic', [...new Set(rows[view].flatMap(r => r.tags))]], ['kind', [...new Set(rows.alerts.map(r => r.kind))]]]) {
@@ -133,7 +150,8 @@ $('query').addEventListener('input', render); $('topic').addEventListener('chang
 $('reset').onclick = () => { $('query').value = ''; $('topic').value = ''; $('kind').value = ''; render(); };
 $('export').disabled = true;
 $('export').onclick = () => { if (manifest) download('atlas-' + view + '.json', current); };
-$('close-detail').onclick = () => $('detail').close();
+$('close-detail').onclick = closeRecord;
+$('detail').addEventListener('cancel', e => { e.preventDefault(); closeRecord(); });
 window.addEventListener('hashchange', route);
 // The shared site-theme.js owns '/' on every page: it opens the real Discover
 // search and focuses its input after navigation. Do not attach a second Research
