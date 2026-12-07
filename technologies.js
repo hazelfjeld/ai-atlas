@@ -189,7 +189,7 @@ $('tech-reset').onclick=()=>{for(const id of ['tech-search','tech-section','tech
 $('compare-button').onclick=compare;
 $('compare-close').onclick=()=>$('compare-dialog').close();
 $('tech-export').onclick=download;
-$('show-more').onclick=()=>{visible+=40;draw();};
+$('show-more').onclick=()=>{const firstNew=visible;visible+=40;draw();if(typeof focusNewCollectionResult==='function')focusNewCollectionResult($('tech-results'),firstNew);};
 // An explicit history/deep-link navigation must reach a known record even
 // if the current collection filters would hide it. Ordinary filtering must
 // not reset itself merely because an older record fragment remains in the URL.

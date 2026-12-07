@@ -5339,6 +5339,36 @@ with sync_playwright() as p:
                           editorial_page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
         editorial_context.close()
 
+    # Continuation must land on new results rather than a detached pager
+    # or the native Show more button below the newly inserted cards.
+    for scheme in ('light', 'dark'):
+        paging_context = browser.new_context(color_scheme=scheme, reduced_motion='reduce')
+        paging_page = paging_context.new_page()
+        paging_page.on('pageerror', lambda e: errors.append(str(e)))
+        for width in (320, 390, 768, 1280):
+            paging_page.set_viewport_size({'width':width,'height':844})
+            paging_page.goto(base + 'index.html#/technologies', wait_until='load')
+            first_result = paging_page.locator('#collection > article h3 a').first
+            expect(first_result).to_be_visible(timeout=45000)
+            original = first_result.inner_text()
+            paging_page.locator('#pagination button').last.press('Enter')
+            expect(first_result).to_be_focused()
+            check(f'Workspace new page result focus {scheme} {width}',
+                  'Page 2 of' in paging_page.locator('#pagination').inner_text()
+                  and first_result.inner_text() != original)
+            paging_page.screenshot(path=str(out / f'pagination-workspace-{scheme}-{width}.png'))
+            paging_page.goto(base + 'technologies.html', wait_until='load')
+            expect(paging_page.locator('#tech-results > article')).to_have_count(40, timeout=45000)
+            paging_page.locator('#show-more').press('Enter')
+            expect(paging_page.locator('#tech-results > article')).to_have_count(80)
+            newly_visible = paging_page.locator('#tech-results > article').nth(40).locator('h2 a')
+            expect(newly_visible).to_be_focused()
+            check(f'Native directory new result focus {scheme} {width}',
+                  newly_visible.evaluate('el => document.activeElement === el')
+                  and paging_page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
+            paging_page.screenshot(path=str(out / f'pagination-native-{scheme}-{width}.png'))
+        paging_context.close()
+
     check('no application runtime exceptions', not errors)
     browser.close()
 (out / 'report.json').write_text(json.dumps({'base':base, 'checks':checks, 'checks_passed':len(checks), 'errors':errors}, indent=2), encoding='utf-8')

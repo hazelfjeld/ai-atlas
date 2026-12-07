@@ -3351,6 +3351,17 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
+// Move keyboard and visual context to the first newly displayed catalog result.
+// Both paginated workspace lists and the native directory use this contract.
+function focusNewCollectionResult(container, index = 0) {
+  const card = container?.querySelectorAll(':scope > article')[index];
+  const target = card?.querySelector('h2 a, h3 a, h2 button, h3 button');
+  if (!target) return false;
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:'center'});
+  return true;
+}
+
 function rememberSearchFocus() {
   try { sessionStorage.setItem('atlas.searchShortcutPending', '1'); }
   catch (_) { /* The native search link still works without storage. */ }
@@ -4748,7 +4759,7 @@ document.addEventListener('click',async e=>{if(e.target.closest('.skip-link')){e
  if(b.dataset.save){const id=b.dataset.save;if(notebook.saved.includes(id))notebook.saved=notebook.saved.filter(x=>x!==id);else notebook.saved.push(id);saveNotebook();refreshButtons(id);if(view==='saved')page.innerHTML=notebookPage();return;}
  if(b.dataset.compare){const id=b.dataset.compare;if(notebook.compare.includes(id))notebook.compare=notebook.compare.filter(x=>x!==id);else if(notebook.compare.length<3)notebook.compare.push(id);else{toast('Compare up to three technologies. Remove one first.');return;}saveNotebook();refreshButtons(id);if(view==='compare')page.innerHTML=comparePage();return;}
  if(b.dataset.go){goto(b.dataset.go,{tag:b.dataset.tag});return;}
- if(b.dataset.page){state.page=b.dataset.page;updateURL();renderCollection();$('main').scrollIntoView({block:'start'});return;}
+ if(b.dataset.page){state.page=b.dataset.page;updateURL();renderCollection();if(typeof focusNewCollectionResult!=='function'||!focusNewCollectionResult($('collection'))){$('main').focus({preventScroll:true});$('main').scrollIntoView({block:'start'});}return;}
  if(b.dataset.bibtex){const r=byID.get(b.dataset.bibtex);download(r.id+'.bib',bibtex(r),'application/x-bibtex');return;}
  if(b.dataset.exportRecord){const r=byID.get(b.dataset.exportRecord);exportJSON(r.id,cleaned(r));return;}
  if(b.dataset.copyLink){const r=byID.get(b.dataset.copyLink),url=new URL(recordHref(r),location.href).href;try{await navigator.clipboard.writeText(url);toast(location.protocol==='file:'?'Local-file link copied; it is not a hosted share URL.':'Record link copied.');}catch{toast('Clipboard unavailable. The record URL is in the address bar.');}return;}

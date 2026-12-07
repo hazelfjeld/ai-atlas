@@ -360,6 +360,17 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
+// Move keyboard and visual context to the first newly displayed catalog result.
+// Both paginated workspace lists and the native directory use this contract.
+function focusNewCollectionResult(container, index = 0) {
+  const card = container?.querySelectorAll(':scope > article')[index];
+  const target = card?.querySelector('h2 a, h3 a, h2 button, h3 button');
+  if (!target) return false;
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:'center'});
+  return true;
+}
+
 function rememberSearchFocus() {
   try { sessionStorage.setItem('atlas.searchShortcutPending', '1'); }
   catch (_) { /* The native search link still works without storage. */ }
