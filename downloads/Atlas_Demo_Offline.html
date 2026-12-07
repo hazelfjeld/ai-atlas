@@ -2917,10 +2917,10 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
 /* atlas-shared-semantic-status:end */
 
 /* atlas-shared-record-dialog-frame:begin */
-/* Both native dialogs use the Discover frame. Keep their distinct record
-   headers, actions and native focus/dismissal behavior. */
+/* Record and comparison dialogs use the Discover frame. Keep their distinct
+   content and native focus/dismissal behavior. */
 @media screen{
-  :is(#record-dialog,#detail){
+  :is(#record-dialog,#detail,#compare-dialog){
     width:calc(100% - 48px);
     max-width:960px;
     max-height:90vh;
@@ -2932,11 +2932,11 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
     box-shadow:0 25px 100px #0004;
     padding:0;
   }
-  :is(#record-dialog,#detail)::backdrop{
+  :is(#record-dialog,#detail,#compare-dialog)::backdrop{
     background:#11271c88;
     backdrop-filter:blur(5px);
   }
-  :is(#record-dialog .dialog-head,#detail .modal-head){
+  :is(#record-dialog .dialog-head,#detail .modal-head,#compare-dialog .compare-head){
     background:var(--atlas-card-surface);
     color:var(--ink);
     border-bottom:1px solid var(--atlas-card-line);
@@ -2947,9 +2947,9 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
     gap:20px;
     align-items:flex-start;
   }
-  :is(#record-dialog .dialog-head,#detail .modal-head) .eyebrow{color:var(--muted)}
-  :is(#record-dialog .dialog-head,#detail .modal-head) > div{min-width:0;overflow-wrap:anywhere}
-  :is(#record-dialog #record-title,#detail #detail-title){
+  :is(#record-dialog .dialog-head,#detail .modal-head,#compare-dialog .compare-head) .eyebrow{color:var(--muted)}
+  :is(#record-dialog .dialog-head,#detail .modal-head,#compare-dialog .compare-head) > div{min-width:0;overflow-wrap:anywhere}
+  :is(#record-dialog #record-title,#detail #detail-title,#compare-dialog #compare-heading){
     font-size:27px;line-height:1.25;font-weight:650;letter-spacing:-.025em;
     margin:9px 0 12px;overflow-wrap:anywhere;
   }
@@ -2963,7 +2963,7 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
     font-size:12px;font-weight:600;white-space:normal;text-align:center;
   }
   :is(#record-dialog,#detail) .dialog-actions > button:hover{background:var(--accent-soft)}
-  :is(#record-dialog .dialog-head .icon-button,#detail #close-detail){
+  :is(#record-dialog .dialog-head .icon-button,#detail #close-detail,#compare-dialog #compare-close){
     width:44px;height:44px;min-width:44px;min-height:44px;
     display:grid;place-items:center;padding:0;margin-left:auto;
     flex-shrink:0;
@@ -2972,20 +2972,20 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
     color:var(--ink);
     background:var(--atlas-card-surface);
   }
-  :is(#record-dialog .dialog-head .icon-button,#detail #close-detail):hover{background:var(--accent-soft)}
-  :is(#record-dialog .dialog-body,#detail #detail-body){padding:26px 32px 32px}
+  :is(#record-dialog .dialog-head .icon-button,#detail #close-detail,#compare-dialog #compare-close):hover{background:var(--accent-soft)}
+  :is(#record-dialog .dialog-body,#detail #detail-body,#compare-dialog .compare-body){padding:26px 32px 32px}
   @media(max-width:850px){
-    :is(#record-dialog #record-title,#detail #detail-title){font-size:24px}
+    :is(#record-dialog #record-title,#detail #detail-title,#compare-dialog #compare-heading){font-size:24px}
   }
   /* A long paper title must not consume the whole scrollport in landscape. */
   @media(max-height:500px){
-    :is(#record-dialog .dialog-head,#detail .modal-head){position:relative}
+    :is(#record-dialog .dialog-head,#detail .modal-head,#compare-dialog .compare-head){position:relative}
   }
   @media(max-width:650px){
-    :is(#record-dialog #record-title,#detail #detail-title){font-size:22px}
-    :is(#record-dialog,#detail){width:calc(100% - 20px);max-height:94vh;max-height:94dvh;border-radius:12px}
-    :is(#record-dialog .dialog-head,#detail .modal-head){padding:23px 20px 18px;gap:12px}
-    :is(#record-dialog .dialog-body,#detail #detail-body){padding:21px 20px 25px}
+    :is(#record-dialog #record-title,#detail #detail-title,#compare-dialog #compare-heading){font-size:22px}
+    :is(#record-dialog,#detail,#compare-dialog){width:calc(100% - 20px);max-height:94vh;max-height:94dvh;border-radius:12px}
+    :is(#record-dialog .dialog-head,#detail .modal-head,#compare-dialog .compare-head){padding:23px 20px 18px;gap:12px}
+    :is(#record-dialog .dialog-body,#detail #detail-body,#compare-dialog .compare-body){padding:21px 20px 25px}
   }
 }
 /* atlas-shared-record-dialog-frame:end */

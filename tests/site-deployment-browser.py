@@ -1308,9 +1308,9 @@ with sync_playwright() as p:
                       evidence.evaluate(research_evidence_style) == ['15px', '26.25px', '11px', '9px', True, True, True])
             dialog_frame_style = """el => {
                 const frame = getComputedStyle(el),
-                      head = getComputedStyle(el.querySelector('.modal-head,.dialog-head')),
-                      body = getComputedStyle(el.querySelector('#detail-body,.dialog-body')),
-                      close = el.querySelector('#close-detail,[data-action="close-record"]');
+                      head = getComputedStyle(el.querySelector('.modal-head,.dialog-head,.compare-head')),
+                      body = getComputedStyle(el.querySelector('#detail-body,.dialog-body,.compare-body')),
+                      close = el.querySelector('#close-detail,[data-action="close-record"],#compare-close');
                 return [frame.width, frame.maxHeight, frame.borderRadius, frame.backgroundColor,
                         frame.borderTopColor, head.backgroundColor, head.paddingLeft, body.paddingLeft,
                         head.position === 'sticky', close.getBoundingClientRect().width >= 44,
@@ -1407,6 +1407,54 @@ with sync_playwright() as p:
             discover_dialog.wait_for(state='hidden')
             check('Discover record frame preserves Escape dismissal ' + compact_scheme + ' ' + str(compact_width),
                   not discover_dialog.evaluate('el => el.open'))
+
+            # The native comparison keeps its table, but uses the same frame
+            # and a keyboard-scrollable, named region rather than page overflow.
+            compact_page.goto(base + 'technologies.html')
+            compare_cards = compact_page.locator('#tech-results .card-actions > button')
+            compare_cards.nth(1).wait_for(state='visible', timeout=45000)
+            compare_cards.nth(0).click()
+            compare_cards.nth(1).click()
+            compare_opener = compact_page.locator('#compare-button')
+            compare_opener.focus()
+            compact_page.keyboard.press('Enter')
+            compare_dialog = compact_page.locator('#compare-dialog')
+            compare_dialog.wait_for(state='visible')
+            compare_region = compact_page.locator('#compare-content')
+            compare_close = compact_page.locator('#compare-close')
+            check('Native comparison shares Discover dialog frame ' + compact_scheme + ' ' + str(compact_width),
+                  compare_dialog.evaluate(dialog_frame_style) == research_frame
+                  and compare_close.evaluate('el => document.activeElement === el')
+                  and compare_region.locator('table tr').count() == 8)
+            compare_contrast = compare_region.locator('th').first.evaluate("""el => {
+                const s = getComputedStyle(el);
+                const lum = c => c.match(/[0-9.]+/g).slice(0,3).map(Number)
+                    .map(v => v/255).map(v => v <= .04045 ? v/12.92 : ((v+.055)/1.055)**2.4)
+                    .reduce((sum,v,i)=>sum+v*[.2126,.7152,.0722][i],0);
+                const a=lum(s.color), b=lum(s.backgroundColor);
+                return (Math.max(a,b)+.05)/(Math.min(a,b)+.05);
+            }""")
+            check('Native comparison headings have readable contrast ' + compact_scheme + ' ' + str(compact_width),
+                  compare_contrast >= 4.5)
+            compact_page.screenshot(path=str(out / f'technology-comparison-frame-{compact_scheme}-{compact_width}.png'))
+            compact_page.keyboard.press('Tab')
+            check('Native comparison table is a named keyboard region ' + compact_scheme + ' ' + str(compact_width),
+                  compare_region.evaluate('el => document.activeElement === el')
+                  and compare_region.get_attribute('aria-label') == 'Technology comparison table')
+            if compact_width <= 390:
+                compact_page.keyboard.press('ArrowRight')
+                compact_page.wait_for_function("document.getElementById('compare-content').scrollLeft > 0")
+                check('Native comparison keyboard horizontal scrolling ' + compact_scheme + ' ' + str(compact_width),
+                      compare_region.evaluate('el => el.scrollLeft > 0'))
+            compact_page.keyboard.press('Escape')
+            compare_dialog.wait_for(state='hidden')
+            check('Native comparison Escape restores opener ' + compact_scheme + ' ' + str(compact_width),
+                  compare_opener.evaluate('el => document.activeElement === el'))
+            compact_page.keyboard.press('Enter')
+            compare_close.click()
+            compare_dialog.wait_for(state='hidden')
+            check('Native comparison close restores opener ' + compact_scheme + ' ' + str(compact_width),
+                  compare_opener.evaluate('el => document.activeElement === el'))
         compact_context.close()
     # Check actual Discover-to-editorial transitions, not CSS similarity alone.
     for width in (320, 390, 768, 1280):

@@ -41,13 +41,12 @@
 .tech-card .card-actions{margin-top:13px}
 .tech-card .card-actions a{font-size:12px}
 .tech-card pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px;max-height:220px;overflow:auto}
-#compare-dialog{max-width:min(1100px,96vw);width:100%;max-height:90vh;padding:25px;border:1px solid var(--line);border-radius:12px}
-#compare-dialog::backdrop{background:rgba(14,22,19,.6)}
 .compare-head{display:flex;justify-content:space-between;gap:18px;align-items:center}
-.compare-scroll{overflow:auto;margin-top:20px}
+.compare-scroll{overflow:auto;margin-top:20px;max-height:55vh;max-height:55dvh}
+.compare-scroll:focus-visible{outline:3px solid var(--orange,#bd7944);outline-offset:2px}
 .compare-scroll table{border-collapse:collapse;width:100%;min-width:620px}
 .compare-scroll th,.compare-scroll td{border:1px solid var(--line);padding:12px;text-align:left;vertical-align:top;min-width:145px;font-size:12px}
-.compare-scroll th{background:#e6ece5}
+.compare-scroll th{background:var(--accent-soft);color:var(--ink)}
 #show-more{display:block;margin:25px auto}
 a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bd7944;outline-offset:3px}
 @media(max-width:920px){.tech-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.tech-controls label:first-child{grid-column:1/-1}}
@@ -111,7 +110,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 <section class="site-static-fallback" id="scriptfree-technology-catalog" aria-label="Browse published records while the catalog loads or without JavaScript"><h2>Browse published technology profiles</h2><p>Interactive search and comparison appear after the catalog is verified. The static technology directory and individual profile pages remain available while it loads or without JavaScript.</p><ol class="site-static-fallback__stories" data-catalog-date="2026-11-01"><li><article><h3><a href="technology/TECH-0001-adversarial-robustness-toolbox.html">Adversarial Robustness Toolbox</a></h3><p>Toolkit for adversarial ML evaluation and defenses.</p><small>Reference link only — not reviewed this edition · Robustness against tested attacks does not imply robustness against all attacks.</small></article></li><li><article><h3><a href="technology/TECH-0002-agent2agent-a2a.html">Agent2Agent (A2A)</a></h3><p>Protocol for interoperable communication between agent systems.</p><small>Official page located/opened — partial review · Protocol compatibility does not imply shared trust, permissions or reasoning quality.</small></article></li><li><article><h3><a href="technology/TECH-0003-albumentations-albumentationsx.html">Albumentations / AlbumentationsX</a></h3><p>Image augmentation family with a legacy package and an actively developed AlbumentationsX successor.</p><small>Core capability checked in primary documentation · Legacy Albumentations and AlbumentationsX have different licenses; the successor offers AGPL-3.0-only or commercial terms. Review the exact distribution.</small></article></li></ol><h3 class="site-static-fallback__archive-title">Browse the full technology catalog</h3><div class="site-static-fallback__links"><a href="technology/index.html">Browse all technology profile pages</a><a href="terms/index.html">Explore the concept encyclopedia</a><a href="publication.json">Published catalog manifest</a></div></section>
 
 </main><footer class="site-chrome__footer"><span class="site-chrome__footer-note">Preserved source fields · verified content checksums · partial publication. Always consult linked documentation for current API, pricing, security, licensing and support details.</span> <span class="site-chrome__footer-links"><a href="https://github.com/hazelfjeld/ai-atlas">Inspect the source repository</a> · <a href="about.html">Editorial policy & coverage</a> · <a href="index.html#/sources">Sources & downloads</a></span></footer></div>
-<dialog id="compare-dialog" aria-labelledby="compare-heading"><div class="compare-head"><h2 id="compare-heading">Compare technologies</h2><button id="compare-close" type="button">Close ✕</button></div><p>Editorial problem-fit considerations, not measured winners.</p><div id="compare-content" class="compare-scroll"></div></dialog>
+<dialog id="compare-dialog" aria-labelledby="compare-heading"><div class="compare-head"><h2 id="compare-heading">Compare technologies</h2><button id="compare-close" type="button" aria-label="Close comparison" autofocus>✕</button></div><div class="compare-body"><p>Editorial problem-fit considerations, not measured winners.</p><div id="compare-content" class="compare-scroll" tabindex="0" role="region" aria-label="Technology comparison table"></div></div></dialog>
 
 </body>
 </html>
