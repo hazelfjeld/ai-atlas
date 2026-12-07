@@ -36,7 +36,10 @@ test('Research and workspace dialog evidence surfaces use theme tokens and prese
   assert.ok(block.includes(':is(#record-dialog,#detail) .detail-block:not(.highlight,.caution,.caveat)'));
   assert.ok(block.includes('background:var(--bg)'));
   assert.ok(block.includes(':is(#record-dialog,#detail) .detail-block:is(.caution,.caveat)'));
-  assert.ok(block.includes('background:var(--orange-soft,var(--accent-soft))'));
+  assert.ok(block.includes('background:var(--atlas-caution-surface)'));
+  assert.ok(block.includes(':root{--atlas-caution-surface:#fcf0e3}'));
+  assert.ok(block.includes(':root[data-theme="dark"]{--atlas-caution-surface:#3a3126}'));
+  assert.match(block, /@media\(prefers-color-scheme:dark\)\{\s*:root:not\(\[data-theme\]\)\{--atlas-caution-surface:#3a3126\}/);
   assert.ok(block.includes('#detail .detail-block.caveat{border-inline-start:3px solid var(--orange)}'));
   assert.doesNotMatch(block, /!important|display\s*:\s*none/);
   assert.equal(read('downloads/Atlas_Demo_Offline.html').split(css).length, 2);
