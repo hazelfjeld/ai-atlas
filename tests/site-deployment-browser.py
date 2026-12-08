@@ -1360,7 +1360,7 @@ with sync_playwright() as p:
                       actions = el.querySelector('.dialog-actions'),
                       action = actions.querySelector('button'),
                       t = getComputedStyle(title), a = getComputedStyle(action);
-                return [t.fontSize, t.lineHeight, t.fontWeight, t.letterSpacing,
+                return [t.fontFamily, t.fontSize, t.lineHeight, t.fontWeight, t.letterSpacing,
                         a.fontSize, a.borderRadius, a.backgroundColor, a.color,
                         head.contains(title), actions === actions.parentElement.firstElementChild,
                         action.getBoundingClientRect().height >= 44];
@@ -1388,6 +1388,8 @@ with sync_playwright() as p:
             research_hierarchy = compact_page.locator('#detail').evaluate(dialog_hierarchy_style)
             check('Research title, record identity and export precede evidence ' + compact_scheme + ' ' + str(compact_width),
                   research_hierarchy[-3:] == [True, True, True]
+                  and research_hierarchy[0].lower().startswith('georgia')
+                  and research_hierarchy[3] == '400'
                   and 'PAPER-' in compact_page.locator('#detail .eyebrow').inner_text()
                   and compact_page.locator('#detail .dialog-actions button').inner_text() == 'Export this complete record ↓')
             research_caution_bg = compact_page.locator('#detail .detail-block.caveat').first.evaluate(
@@ -1463,7 +1465,10 @@ with sync_playwright() as p:
             check('Native comparison shares Discover dialog frame ' + compact_scheme + ' ' + str(compact_width),
                   compare_dialog.evaluate(dialog_frame_style) == research_frame
                   and compare_close.evaluate('el => document.activeElement === el')
-                  and compare_region.locator('table tr').count() == 8)
+                  and compare_region.locator('table tr').count() == 8
+                  and compare_dialog.locator('#compare-heading').evaluate("""el => {
+                      const s=getComputedStyle(el);return [s.fontFamily,s.fontWeight];
+                  }""") == [research_hierarchy[0], research_hierarchy[3]])
             compare_contrast = compare_region.locator('th').first.evaluate("""el => {
                 const s = getComputedStyle(el);
                 const lum = c => c.match(/[0-9.]+/g).slice(0,3).map(Number)
@@ -1859,6 +1864,8 @@ with sync_playwright() as p:
                       journey.locator('main h1').inner_text() == 'Tohoku-AISIN 16 nm STT-MRAM edge AI SoC'
                       and verify_editorial_parent(journey, context_width, 'Technology profiles', '../index.html#/technologies'))
                 profile_lead_style = journey.locator('main .hero .lead').evaluate("""el => {const s=getComputedStyle(el);return [s.fontSize,s.lineHeight]}""")
+                heading_face = """el => {const s=getComputedStyle(el);return [s.fontFamily,s.fontWeight]}"""
+                profile_heading_face = journey.locator('main .profile-section > h2').first.evaluate(heading_face)
                 evidence_style = """el => {const s=getComputedStyle(el);return [s.fontSize,s.lineHeight,s.color,s.backgroundColor,s.borderLeftWidth]}"""
                 profile_evidence = journey.locator('main > .notice')
                 profile_evidence_text = profile_evidence.inner_text()
@@ -1871,6 +1878,17 @@ with sync_playwright() as p:
                 check('Profile to Discover opens correct record and active workspace ' + case,
                       journey.locator('#record-dialog').evaluate('el => el.open')
                       and journey.locator('#navigation a[data-view="technologies"][aria-current="page"]').count() == 1)
+                record_heading = journey.locator('#record-title')
+                check('Expanded record uses the shared editorial headline face and compact scale ' + case,
+                      record_heading.evaluate(heading_face) == profile_heading_face
+                      and profile_heading_face[1] == '400'
+                      and record_heading.evaluate("""el => {
+                          const head = el.closest('.dialog-head'), dialog = el.closest('dialog');
+                          return el.scrollWidth <= el.clientWidth + 1 &&
+                              head.getBoundingClientRect().height < dialog.clientHeight / 2 &&
+                              parseFloat(getComputedStyle(el).fontSize) ===
+                                  (innerWidth <= 650 ? 22 : innerWidth <= 850 ? 24 : 27);
+                      }"""))
                 record_lead = journey.locator('#record-dialog .dialog-body > .lead')
                 check('Expanded record shares reference reading typography ' + case,
                       record_lead.evaluate("""el => {const s=getComputedStyle(el);return [s.fontSize,s.lineHeight]}""") == profile_lead_style

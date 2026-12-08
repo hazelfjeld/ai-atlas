@@ -1403,7 +1403,11 @@ test('Daily archive collection headings reuse the shared reference subsection ty
   assert.ok(rule, 'Shared narrative heading rule must exist');
   assert.ok(rule.includes(':where(#edition-content) > section > .heading'),
     'The news collection heading belongs in the existing shared type rule, without increasing specificity');
-  assert.match(rule, /font:400 clamp\(21px,2\.2vw,25px\)\/1\.25 Georgia/);
+  assert.match(css, /--atlas-reading-heading-family:Georgia,'Times New Roman',serif/);
+  assert.match(rule, /font:400 clamp\(21px,2\.2vw,25px\)\/1\.25 var\(--atlas-reading-heading-family\)/);
+  const dialogRule = css.split('/* atlas-shared-record-dialog-frame:begin */')[1]
+    .split('/* atlas-shared-record-dialog-frame:end */')[0];
+  assert.match(dialogRule, /:is\(#record-dialog #record-title,#detail #detail-title,#compare-dialog #compare-heading\)\{[^}]*font-family:var\(--atlas-reading-heading-family\);[^}]*font-weight:400;/);
   assert.match(rule, /letter-spacing:-\.025em;/);
   const archive = fs.readFileSync(path.join(__dirname, '..', 'whats-new.js'), 'utf8');
   assert.ok(archive.includes("heading=element('div',undefined,'heading'),title=element('h2',label)"));

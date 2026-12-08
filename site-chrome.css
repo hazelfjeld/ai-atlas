@@ -369,6 +369,7 @@ body > .site-mobile-chrome:not([data-page-label]):has(+ .site-chrome .site-chrom
    belongs inside that topbar on phones only. Avoid a duplicate fixed header. */
 @media (min-width:651px){.discover-mobile-chrome{display:none!important}}
 
+:root{--atlas-reading-heading-family:Georgia,'Times New Roman',serif}
 /* Editorial/reference subsections use Discover's existing reading-desk type.
    Keep article-specific spacing and card layouts; share only the narrative
    heading treatment across About, directories, detail pages and evidence reviews. */
@@ -376,7 +377,7 @@ body > .site-mobile-chrome:not([data-page-label]):has(+ .site-chrome .site-chrom
     .review-shell > section, .shell > main > section,
     body:has(> .site-chrome.demo-site-chrome) > main > :is(.quick-intro,.site-info-callout),
     :where(#edition-content) > section > .heading) > h2{
-  font:400 clamp(21px,2.2vw,25px)/1.25 Georgia,'Times New Roman',serif;
+  font:400 clamp(21px,2.2vw,25px)/1.25 var(--atlas-reading-heading-family);
   letter-spacing:-.025em;
   color:var(--ink);
 }
@@ -2693,7 +2694,9 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
   :is(#record-dialog .dialog-head,#detail .modal-head,#compare-dialog .compare-head) .eyebrow{color:var(--muted)}
   :is(#record-dialog .dialog-head,#detail .modal-head,#compare-dialog .compare-head) > div{min-width:0;overflow-wrap:anywhere}
   :is(#record-dialog #record-title,#detail #detail-title,#compare-dialog #compare-heading){
-    font-size:27px;line-height:1.25;font-weight:650;letter-spacing:-.025em;
+    /* Use the shared reading headline face at the compact dialog scale. */
+    font-family:var(--atlas-reading-heading-family);
+    font-size:27px;line-height:1.25;font-weight:400;letter-spacing:-.025em;
     margin:9px 0 12px;overflow-wrap:anywhere;
   }
   :is(#record-dialog,#detail) .dialog-actions{
