@@ -1796,6 +1796,30 @@ with sync_playwright() as p:
     # Exercise the actual editorial -> reference -> workspace route, not just
     # independent page visits. Keep historical article links and the return
     # fragment intact, and verify the same saved theme throughout the journey.
+    def verify_editorial_parent(page, width, label, href):
+        # A closed native details menu can yield an empty innerText even
+        # though its current link has the correct DOM text. Assert the exact
+        # state on both rails, then open the actual mobile drawer to verify
+        # what a visitor sees and its keyboard dismissal.
+        desktop = page.locator('.site-chrome__links a[aria-current="location"]')
+        mobile = page.locator('.site-mobile-chrome__menu a[aria-current="location"]')
+        for active in (desktop, mobile):
+            expect(active).to_have_count(1)
+            expect(active).to_have_text(label)
+            expect(active).to_have_attribute('href', href)
+        if width <= 650:
+            toggle = page.locator('details.site-mobile-chrome__nav > summary')
+            toggle.click()
+            expect(mobile).to_be_visible()
+            assert mobile.inner_text().strip() == label
+            page.keyboard.press('Escape')
+            expect(toggle).to_be_focused()
+            assert not toggle.locator('..').evaluate('el => el.open')
+        else:
+            expect(desktop).to_be_visible()
+            assert desktop.inner_text().strip() == label
+        return True
+
     for context_scheme in ('light', 'dark'):
         for context_width in (320, 390, 768, 1280):
             journey = browser.new_page(viewport={'width': context_width, 'height': 844},
@@ -1826,16 +1850,14 @@ with sync_playwright() as p:
                 journey.wait_for_url('**/hardware-review.html')
                 expect(journey.locator('html')).to_have_attribute('data-theme', chosen_theme)
                 check('Catalog review to Hardware evidence preserves selected section ' + case,
-                      journey.locator('.site-chrome__links a[aria-current="location"]').inner_text() == 'What’s New Today'
-                      and journey.locator('.site-mobile-chrome__menu a[aria-current="location"]').inner_text() == 'What’s New Today')
+                      verify_editorial_parent(journey, context_width, 'What’s New Today', 'whats-new.html'))
                 profile_route = 'technology/TECH-0303-tohoku-aisin-16-nm-stt-mram-edge-ai-soc.html'
                 journey.locator('main a[href="' + profile_route + '"]').first.click()
                 journey.wait_for_url('**/' + profile_route)
                 expect(journey.locator('html')).to_have_attribute('data-theme', chosen_theme)
-                expect(journey.locator('.site-chrome__links a[aria-current="location"]')).to_have_text('Technology profiles')
                 check('Editorial link reaches canonical hardware profile ' + case,
                       journey.locator('main h1').inner_text() == 'Tohoku-AISIN 16 nm STT-MRAM edge AI SoC'
-                      and journey.locator('.site-mobile-chrome__menu a[aria-current="location"]').inner_text() == 'Technology profiles')
+                      and verify_editorial_parent(journey, context_width, 'Technology profiles', '../index.html#/technologies'))
                 journey.screenshot(path=str(out / ('context-profile-' + context_scheme + '-' + str(context_width) + '.png')))
                 journey.locator('main a[href="../index.html#/technologies?record=TECH-0303"]').click()
                 journey.wait_for_url('**/index.html#/technologies?record=TECH-0303')
