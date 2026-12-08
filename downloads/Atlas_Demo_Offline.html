@@ -1546,6 +1546,7 @@ body:has(.site-chrome) > a.skip:focus{
    unrelated introduction sizes and line lengths. Share Discover's restrained
    editorial reading rhythm without changing their cards, controls or routes. */
 :is(.page-head > div:first-child > p,
+    :where(#record-dialog) .dialog-body > .lead,
     .term-shell > .hero > p:not(.eyebrow),
     .playbook-shell > main > .playbook-hero > p,
     .tech-shell > main > .tech-hero > p,
@@ -1563,6 +1564,7 @@ body:has(.site-chrome) > a.skip:focus{
 }
 @media(max-width:650px){
 :is(.page-head > div:first-child > p,
+    :where(#record-dialog) .dialog-body > .lead,
     .term-shell > .hero > p:not(.eyebrow),
     .playbook-shell > main > .playbook-hero > p,
     .tech-shell > main > .tech-hero > p,
@@ -1574,6 +1576,8 @@ body:has(.site-chrome) > a.skip:focus{
     body:has(> .games-header):not(.is-playing) > main > .hero > div > .lead,
     .atlas-games > .hero > div > .lead){font-size:16px}
 }
+/* Expanded records retain their stronger foreground contrast. */
+#record-dialog .dialog-body > .lead{color:var(--ink);overflow-wrap:anywhere}
 /* These editorial landings had independent h1 margins on top of the
    shared Discover heading wrapper. Match the Research/Playbooks rhythm. */
 :is(.shell:has(> .site-chrome.nav) > main > header,

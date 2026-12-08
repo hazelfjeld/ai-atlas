@@ -1858,6 +1858,7 @@ with sync_playwright() as p:
                 check('Editorial link reaches canonical hardware profile ' + case,
                       journey.locator('main h1').inner_text() == 'Tohoku-AISIN 16 nm STT-MRAM edge AI SoC'
                       and verify_editorial_parent(journey, context_width, 'Technology profiles', '../index.html#/technologies'))
+                profile_lead_style = journey.locator('main .hero .lead').evaluate("""el => {const s=getComputedStyle(el);return [s.fontSize,s.lineHeight]}""")
                 journey.screenshot(path=str(out / ('context-profile-' + context_scheme + '-' + str(context_width) + '.png')))
                 journey.locator('main a[href="../index.html#/technologies?record=TECH-0303"]').click()
                 journey.wait_for_url('**/index.html#/technologies?record=TECH-0303')
@@ -1866,6 +1867,10 @@ with sync_playwright() as p:
                 check('Profile to Discover opens correct record and active workspace ' + case,
                       journey.locator('#record-dialog').evaluate('el => el.open')
                       and journey.locator('#navigation a[data-view="technologies"][aria-current="page"]').count() == 1)
+                record_lead = journey.locator('#record-dialog .dialog-body > .lead')
+                check('Expanded record shares reference reading typography ' + case,
+                      record_lead.evaluate("""el => {const s=getComputedStyle(el);return [s.fontSize,s.lineHeight]}""") == profile_lead_style
+                      and record_lead.evaluate('el => el.scrollWidth <= el.clientWidth + 1'))
                 journey.screenshot(path=str(out / ('context-workspace-' + context_scheme + '-' + str(context_width) + '.png')))
                 journey.locator('[data-action="close-record"]').click()
                 expect(journey.locator('main#main')).to_be_focused()
