@@ -2066,6 +2066,23 @@ with sync_playwright() as p:
                 str(resized_width) + '.png')))
             playbook_probe.close()
 
+    # The shared narrow search must gain text space without shrinking controls
+    # or dropping below the 16px mobile input size (iOS focus zoom prevention).
+    def narrow_search_room(field):
+        return field.evaluate("""el => {
+            const form = el.closest('form');
+            const submit = form.querySelector('button[type="submit"]');
+            const style = getComputedStyle(el), frame = getComputedStyle(form);
+            const width = el.getBoundingClientRect().width;
+            const target = submit.getBoundingClientRect();
+            const canvas = document.createElement('canvas').getContext('2d');
+            canvas.font = style.fontWeight + ' ' + style.fontSize + ' ' + style.fontFamily;
+            return width >= 145 && width >= Math.ceil(canvas.measureText('reward hacking').width) + 20
+                && style.fontSize === '16px' && frame.columnGap === '6px'
+                && target.width >= 34 && target.height >= 36
+                && form.getBoundingClientRect().height >= 44;
+        }""")
+
     # Compare Discover with news, Games, Research, technology and editorial references in both
     # themes and at four responsive widths; actually submit and navigate.
     for scheme in ('light', 'dark'):
@@ -2099,6 +2116,9 @@ with sync_playwright() as p:
                 check('native search reaches actual Discover results '+route+' '+scheme+' '+str(width),
                       live_page.locator('#all-query').input_value() == 'reward hacking'
                       and live_page.locator('#global-query').is_visible())
+                if width == 320:
+                    check('narrow Discover search retains readable query room '+route+' '+scheme,
+                          narrow_search_room(live_page.locator('#global-query')))
                 # The last submitted query must survive an uncached Back traversal.
                 # Browser-native focus restoration is not required; never force it.
                 live_page.go_back(wait_until='load')
@@ -2107,6 +2127,9 @@ with sync_playwright() as p:
                     live_page.wait_for_function("() => document.documentElement.classList.contains('atlas-daily-ready')", timeout=45000)
                 expect(field).to_be_visible()
                 expect(field).to_have_value('reward hacking')
+                if width == 320:
+                    check('narrow native restored search retains readable query room '+route+' '+scheme,
+                          narrow_search_room(field))
                 observation = field.evaluate("""el => ({
                     query: el.value,
                     focused: document.activeElement === el,

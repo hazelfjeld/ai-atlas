@@ -1179,6 +1179,19 @@ body:has(.site-chrome) .tech-actions > div{
 }
 /* atlas-mobile-search-frame:end */
 
+/* atlas-narrow-mobile-search-space:begin */
+/* At 320px the restored "reward hacking" query clips in both workspace
+   and native headers. Recover 22px from internal whitespace, not from the
+   16px input type, real submit target, menu target or script-free browse link. */
+@media(max-width:360px){
+  :is(.topbar:has(.discover-mobile-chrome) .global-search:has(> input),
+      .site-mobile-chrome__search.site-mobile-chrome__search-form){
+    gap:6px;padding-inline:8px;
+  }
+}
+/* atlas-narrow-mobile-search-space:end */
+
+
 /* atlas-mobile-sticky-frame:begin */
 /* Discover keeps its compact menu/search header in view while browsing.
    Reuse that behavior on existing articles, directories, news and Games.
