@@ -1859,6 +1859,10 @@ with sync_playwright() as p:
                       journey.locator('main h1').inner_text() == 'Tohoku-AISIN 16 nm STT-MRAM edge AI SoC'
                       and verify_editorial_parent(journey, context_width, 'Technology profiles', '../index.html#/technologies'))
                 profile_lead_style = journey.locator('main .hero .lead').evaluate("""el => {const s=getComputedStyle(el);return [s.fontSize,s.lineHeight]}""")
+                evidence_style = """el => {const s=getComputedStyle(el);return [s.fontSize,s.lineHeight,s.color,s.backgroundColor,s.borderLeftWidth]}"""
+                profile_evidence = journey.locator('main > .notice')
+                profile_evidence_text = profile_evidence.inner_text()
+                profile_evidence_style = profile_evidence.evaluate(evidence_style)
                 journey.screenshot(path=str(out / ('context-profile-' + context_scheme + '-' + str(context_width) + '.png')))
                 journey.locator('main a[href="../index.html#/technologies?record=TECH-0303"]').click()
                 journey.wait_for_url('**/index.html#/technologies?record=TECH-0303')
@@ -1871,6 +1875,15 @@ with sync_playwright() as p:
                 check('Expanded record shares reference reading typography ' + case,
                       record_lead.evaluate("""el => {const s=getComputedStyle(el);return [s.fontSize,s.lineHeight]}""") == profile_lead_style
                       and record_lead.evaluate('el => el.scrollWidth <= el.clientWidth + 1'))
+                record_evidence = journey.locator('#record-dialog .record-evidence-notice')
+                check('Long technology evidence shares permanent reference notice styling ' + case,
+                      record_evidence.is_visible()
+                      and profile_evidence_text.startswith(record_evidence.inner_text())
+                      and record_evidence.inner_text().strip() != ''
+                      and record_evidence.evaluate(evidence_style) == profile_evidence_style
+                      and profile_evidence_style[:2] == ['14px', '23.1px']
+                      and record_evidence.evaluate('el => el.scrollWidth <= el.clientWidth + 1 && el.previousElementSibling.classList.contains("lead") && el.nextElementSibling.classList.contains("detail-grid")')
+                      and journey.locator('#record-dialog .dialog-head span.pill.muted').count() == 0)
                 journey.screenshot(path=str(out / ('context-workspace-' + context_scheme + '-' + str(context_width) + '.png')))
                 journey.locator('[data-action="close-record"]').click()
                 expect(journey.locator('main#main')).to_be_focused()

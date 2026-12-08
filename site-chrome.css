@@ -1135,7 +1135,8 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
     .playbook-shell .playbook-note,
     .review-shell .review-callout,
     .site-info-callout,
-    .term-shell .notice){
+    .term-shell .notice,
+    #record-dialog .record-evidence-notice){
   background:var(--accent-soft,var(--soft,#e9eee7));
   color:var(--ink,#18211e);
   border:1px solid var(--line,#dfe3dc);
@@ -1151,7 +1152,8 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
     .playbook-shell .playbook-note,
     .review-shell .review-callout,
     .site-info-callout,
-    .term-shell .notice) a{
+    .term-shell .notice,
+    #record-dialog .record-evidence-notice) a{
   color:var(--atlas-info-accent);
   white-space:normal;
   text-underline-offset:3px;
@@ -1162,7 +1164,8 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
     .playbook-shell .playbook-note,
     .review-shell .review-callout,
     .site-info-callout,
-    .term-shell .notice) a:focus-visible{
+    .term-shell .notice,
+    #record-dialog .record-evidence-notice) a:focus-visible{
   outline:3px solid var(--orange,#b76d32);
   outline-offset:3px;
 }
@@ -1172,8 +1175,11 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
       .playbook-shell .playbook-note,
       .review-shell .review-callout,
       .site-info-callout,
-      .term-shell .notice){padding:14px 16px}
+      .term-shell .notice,
+    #record-dialog .record-evidence-notice){padding:14px 16px}
 }
+/* Long evidence belongs in the scrollable reading body, not a sticky badge. */
+#record-dialog .record-evidence-notice{box-sizing:border-box;margin:0 0 20px;max-width:calc(70ch + 45px)}
 /* The archive retains one historical inline border declaration; preserve its
    content while giving that notice the identical four-pixel accent edge. */
 .shell:has(> .site-chrome.top) .notice{border-left:4px solid var(--atlas-info-accent)!important}
