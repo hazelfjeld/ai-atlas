@@ -1793,6 +1793,83 @@ with sync_playwright() as p:
     page.locator('#record-title').wait_for()
     check('technology profile deep link retains caveats and references', page.locator('#record-title').inner_text() == 'PyTorch' and page.get_by_role('heading', name='Tradeoffs & cautions', exact=True).is_visible())
     page.locator('[data-action=close-record]').click()
+    # Exercise the actual editorial -> reference -> workspace route, not just
+    # independent page visits. Keep historical article links and the return
+    # fragment intact, and verify the same saved theme throughout the journey.
+    for context_scheme in ('light', 'dark'):
+        for context_width in (320, 390, 768, 1280):
+            journey = browser.new_page(viewport={'width': context_width, 'height': 844},
+                                       color_scheme=context_scheme, reduced_motion='reduce')
+            case = context_scheme + ' ' + str(context_width)
+            try:
+                journey.goto(base + 'catalog-review.html#nov03-queue')
+                article = journey.locator('#nov03-queue')
+                expect(article.locator('h2')).to_be_visible()
+                check('Editorial return fragment clears shared fixed header ' + case,
+                      article.locator('h2').evaluate('''el => el.getBoundingClientRect().top >=
+                          document.querySelector('.site-mobile-chrome').getBoundingClientRect().bottom - 1'''))
+                # Save the opposite theme explicitly rather than merely testing
+                # the OS default independently on each document.
+                chosen_theme = 'dark' if context_scheme == 'light' else 'light'
+                if context_width <= 650:
+                    journey.locator('details.site-mobile-chrome__nav > summary').click()
+                    theme_action = journey.locator('.site-mobile-chrome__menu .site-chrome__theme-toggle')
+                else:
+                    theme_action = journey.locator('.site-chrome .site-chrome__theme-toggle--rail')
+                theme_action.click()
+                expect(journey.locator('html')).to_have_attribute('data-theme', chosen_theme)
+                if context_width <= 650:
+                    journey.keyboard.press('Escape')
+                evidence_link = article.locator('a[href="hardware-review.html"]').first
+                evidence_link.focus()
+                journey.keyboard.press('Enter')
+                journey.wait_for_url('**/hardware-review.html')
+                expect(journey.locator('html')).to_have_attribute('data-theme', chosen_theme)
+                check('Catalog review to Hardware evidence preserves selected section ' + case,
+                      journey.locator('.site-chrome__links a[aria-current="location"]').inner_text() == 'What’s New Today'
+                      and journey.locator('.site-mobile-chrome__menu a[aria-current="location"]').inner_text() == 'What’s New Today')
+                profile_route = 'technology/TECH-0303-tohoku-aisin-16-nm-stt-mram-edge-ai-soc.html'
+                journey.locator('main a[href="' + profile_route + '"]').first.click()
+                journey.wait_for_url('**/' + profile_route)
+                expect(journey.locator('html')).to_have_attribute('data-theme', chosen_theme)
+                expect(journey.locator('.site-chrome__links a[aria-current="location"]')).to_have_text('Technology profiles')
+                check('Editorial link reaches canonical hardware profile ' + case,
+                      journey.locator('main h1').inner_text() == 'Tohoku-AISIN 16 nm STT-MRAM edge AI SoC'
+                      and journey.locator('.site-mobile-chrome__menu a[aria-current="location"]').inner_text() == 'Technology profiles')
+                journey.screenshot(path=str(out / ('context-profile-' + context_scheme + '-' + str(context_width) + '.png')))
+                journey.locator('main a[href="../index.html#/technologies?record=TECH-0303"]').click()
+                journey.wait_for_url('**/index.html#/technologies?record=TECH-0303')
+                expect(journey.locator('#record-title')).to_have_text('Tohoku-AISIN 16 nm STT-MRAM edge AI SoC', timeout=45000)
+                expect(journey.locator('html')).to_have_attribute('data-theme', chosen_theme)
+                check('Profile to Discover opens correct record and active workspace ' + case,
+                      journey.locator('#record-dialog').evaluate('el => el.open')
+                      and journey.locator('#navigation a[data-view="technologies"][aria-current="page"]').count() == 1)
+                journey.screenshot(path=str(out / ('context-workspace-' + context_scheme + '-' + str(context_width) + '.png')))
+                journey.locator('[data-action="close-record"]').click()
+                expect(journey.locator('main#main')).to_be_focused()
+                journey.go_back(wait_until='load')
+                journey.wait_for_url('**/' + profile_route)
+                expect(journey.locator('html')).to_have_attribute('data-theme', chosen_theme)
+                journey.locator('main .breadcrumb-links a[href="index.html"]').click()
+                journey.wait_for_url('**/technology/index.html')
+                expect(journey.locator('html')).to_have_attribute('data-theme', chosen_theme)
+                check('Profile breadcrumb reaches original directory ' + case,
+                      journey.locator('main a[href="TECH-0303-tohoku-aisin-16-nm-stt-mram-edge-ai-soc.html"]').count() == 1
+                      and journey.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
+                journey.go_back(wait_until='load')
+                journey.wait_for_url('**/' + profile_route)
+                journey.go_back(wait_until='load')
+                journey.wait_for_url('**/hardware-review.html')
+                journey.locator('footer a[href="catalog-review.html#nov03-queue"]').click()
+                journey.wait_for_url('**/catalog-review.html#nov03-queue')
+                expect(journey.locator('html')).to_have_attribute('data-theme', chosen_theme)
+                check('Hardware evidence returns to exact historical review section ' + case,
+                      journey.locator('#nov03-review-title').evaluate('''el => el.getBoundingClientRect().top >=
+                          document.querySelector('.site-mobile-chrome').getBoundingClientRect().bottom - 1''')
+                      and not journey.locator('details.site-mobile-chrome__nav').evaluate('el => el.open'))
+                journey.screenshot(path=str(out / ('context-return-' + context_scheme + '-' + str(context_width) + '.png')))
+            finally:
+                journey.close()
     # An interrupted archive-index fetch must never leave a usable keyword input:
     # there is no verified edition to search, even though the HTML controls exist.
     failed_archive = browser.new_page(viewport={'width':320, 'height':720}, reduced_motion='reduce')
