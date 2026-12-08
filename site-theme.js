@@ -287,6 +287,18 @@ document.addEventListener('DOMContentLoaded', () => {
 /* atlas-native-research-prehydration:end */
 
 /* atlas-shared-search-submit:begin */
+// Keep the submitted native query in its own browser history entry. A
+// dynamically created input has no reliable native form restoration on Back.
+// Do not use shared-origin storage or modify the URL or unrelated state.
+function rememberNativeSearchQuery(query) {
+  if (typeof query !== 'string' || query.length > 200) return;
+  try {
+    const history = window.history;
+    const state = history.state;
+    if (state !== null && Object.prototype.toString.call(state) !== '[object Object]') return;
+    history.replaceState({...state, atlasNativeSearchQuery: query}, '');
+  } catch (_) { /* Search still works if history state is unavailable. */ }
+}
 /* One real submit handler for Discover and native pages. This parser-loaded
    script catches Discover searches before the catalog finishes loading, while
    native forms retain their no-JavaScript navigation-link fallback. */
@@ -301,6 +313,7 @@ document.addEventListener('submit', event => {
     if (window.location.hash === destination) window.dispatchEvent(new Event('hashchange'));
     else window.location.hash = destination;
   } else {
+    rememberNativeSearchQuery(query);
     rememberSearchFocus();
     window.location.assign(destination);
   }
@@ -318,6 +331,15 @@ function configureSharedSearchField(form, field) {
   field.placeholder = 'Search tools, research, concepts…';
   field.autocomplete = 'off';
   field.maxLength = 200;
+}
+
+// Rehydrate only the native entry's last submitted query. No autofocus:
+// a Back traversal must not unexpectedly open a phone's keyboard.
+function restoreNativeSearchQuery(field) {
+  try {
+    const query = window.history.state?.atlasNativeSearchQuery;
+    if (typeof query === 'string' && query.length <= 200) field.value = query;
+  } catch (_) { /* A fresh visit or restricted history retains the empty field. */ }
 }
 
 /* Real search everywhere: keep the static link as the no-JavaScript fallback,
@@ -339,6 +361,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const field = document.createElement('input');
     field.className = 'site-mobile-chrome__search-input';
     configureSharedSearchField(form, field);
+    restoreNativeSearchQuery(field);
     const submit = document.createElement('button');
     submit.type = 'submit';
     submit.className = 'site-mobile-chrome__search-submit';
