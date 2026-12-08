@@ -1336,6 +1336,8 @@ with sync_playwright() as p:
                     return (l[0] + .05) / (l[1] + .05);
                 };
                 return [text.fontSize, text.lineHeight, heading.fontSize, panel.borderRadius,
+                        heading.fontFamily.startsWith('Georgia') && heading.fontWeight === '400' &&
+                        heading.lineHeight === '22.5px' && heading.textTransform === 'none',
                         ratio(text.color, panel.backgroundColor) >= 4.5,
                         ratio(heading.color, panel.backgroundColor) >= 4.5,
                         el.scrollWidth <= el.clientWidth + 1];
@@ -1343,7 +1345,7 @@ with sync_playwright() as p:
             for evidence_selector in ('#detail .detail-block:not(.caveat)', '#detail .detail-block.caveat'):
                 evidence = compact_page.locator(evidence_selector).first
                 check('Research dialog shared reading and evidence contrast ' + compact_scheme + ' ' + str(compact_width) + ' ' + evidence_selector,
-                      evidence.evaluate(research_evidence_style) == ['15px', '26.25px', '11px', '9px', True, True, True])
+                      evidence.evaluate(research_evidence_style) == ['15px', '26.25px', '18px', '9px', True, True, True, True])
             dialog_frame_style = """el => {
                 const frame = getComputedStyle(el),
                       head = getComputedStyle(el.querySelector('.modal-head,.dialog-head,.compare-head')),
@@ -1441,7 +1443,7 @@ with sync_playwright() as p:
             workspace_caution = discover_dialog.locator('.detail-block.caution').first
             check('Discover and Research caution panels share accessible theme surface ' + compact_scheme + ' ' + str(compact_width),
                   workspace_caution.evaluate('el => getComputedStyle(el).backgroundColor') == research_caution_bg
-                  and workspace_caution.evaluate(research_evidence_style) == ['15px', '26.25px', '11px', '9px', True, True, True])
+                  and workspace_caution.evaluate(research_evidence_style) == ['15px', '26.25px', '18px', '9px', True, True, True, True])
             compact_page.screenshot(path=str(out / f'discover-dialog-frame-{compact_scheme}-{compact_width}.png'))
             compact_page.keyboard.press('Escape')
             discover_dialog.wait_for(state='hidden')

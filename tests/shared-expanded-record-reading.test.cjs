@@ -22,7 +22,12 @@ test('expanded native and workspace records share narrative typography and foreg
   assert.ok(block.includes('font-size:var(--atlas-reading-size)'));
   assert.ok(block.includes('line-height:var(--atlas-reading-leading)'));
   assert.ok(block.includes('color:var(--ink)'));
-  assert.ok(block.includes('color:var(--accent)'));
+  const headingRule = block.slice(0, block.indexOf('}'));
+  assert.ok(css.includes("--atlas-reading-heading-family:Georgia,'Times New Roman',serif"));
+  assert.ok(headingRule.includes('font:400 18px/1.25 var(--atlas-reading-heading-family)'));
+  assert.ok(headingRule.includes('text-transform:none'));
+  assert.ok(headingRule.includes('color:var(--ink)'));
+  assert.ok(headingRule.includes('overflow-wrap:anywhere'));
   assert.ok(block.includes('dt:not(:first-child){margin-block-start:var(--atlas-reading-gap)}'));
   assert.ok(block.includes('max-width:var(--atlas-reading-measure)'));
   assert.doesNotMatch(block, /!important|display\s*:\s*none|list-style\s*:\s*none/);

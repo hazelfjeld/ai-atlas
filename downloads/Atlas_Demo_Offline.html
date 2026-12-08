@@ -2858,12 +2858,11 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
     :where(#detail) .detail-block > h3,
     .tech-shell .tech-card > details > dl > dt,
     .playbook-shell .playbook .playbook-disclosure details > section > h3){
-  font-size:11px;
-  line-height:1.5;
-  font-weight:700;
-  letter-spacing:.09em;
-  text-transform:uppercase;
-  color:var(--accent);
+  /* Editorial section face, one level below the permanent page's h2. */
+  font:400 18px/1.25 var(--atlas-reading-heading-family);
+  letter-spacing:-.015em;
+  text-transform:none;
+  color:var(--ink);
   margin:0 0 4px;
   overflow-wrap:anywhere;
 }
