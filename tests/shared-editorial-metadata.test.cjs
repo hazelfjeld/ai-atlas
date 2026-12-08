@@ -16,7 +16,24 @@ test('Editorial status pills share wrap-safe geometry without replacing warning 
  assert.ok(neutral, 'Neutral dialog labels share a narrowly scoped palette');
  for(const v of ['background:var(--atlas-topic-bg)','color:var(--atlas-topic-ink)','border:1px solid var(--atlas-card-line)'])assert.ok(neutral[1].includes(v),v);
  assert.ok(read('app.css').includes('.pill.evaluation{background:#eaf0f7;color:#416884}'));
- assert.ok(read('app.js').includes("r._type==='safety'?reportPill(r.kind):pill(plainStatus(r),'muted')"));
+ const app=read('app.js');
+ const offline=read('downloads/Atlas_Demo_Offline.html');
+ const headerExpression="r._type==='safety'?reportPill(r.kind):hasEvidenceNotice(r)?'':pill(plainStatus(r),'muted')";
+ assert.ok(app.includes(headerExpression), 'Safety warning path retains priority; compact metadata still uses a neutral pill');
+ assert.ok(offline.includes(headerExpression), 'Offline header retains the identical branching');
+ const vm=require('node:vm');
+ const status=app.match(/^function plainStatus\(r\)\{[^\n]+\}/m)?.[0];
+ const notice=app.match(/^function hasEvidenceNotice\(r\)\{[^\n]+\}/m)?.[0];
+ assert.ok(status && notice, 'Use the actual status and notice predicates');
+ const render=(r)=>vm.runInNewContext(status+'\n'+notice+'\n'+headerExpression,{
+  r,reportPill:kind=>'report:'+kind,pill:(value,tone)=>tone+':'+value
+ });
+ assert.equal(render({_type:'safety',kind:'incident',evidence_status:'x'.repeat(100)}),'report:incident');
+ assert.equal(render({_type:'technologies',evidence_status:'x'.repeat(80)}),'muted:'+'x'.repeat(80));
+ assert.equal(render({_type:'technologies',evidence_status:'x'.repeat(81)}),'');
+ assert.equal(render({_type:'papers',review_status:'x'.repeat(100)}),'muted:'+'x'.repeat(100));
+ const bodyNotice="hasEvidenceNotice(r)?\x60<p class=\"record-evidence-notice\">\x24{E(plainStatus(r))}</p>\x60:''";
+ assert.ok(app.includes(bodyNotice) && offline.includes(bodyNotice),'Long evidence remains escaped and visible in the reading body');
  assert.ok(read('app.css').includes('.pill.warning{background:var(--orange-soft);color:var(--orange)}'));
  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes('<style>'+css+'</style>'));
 });
