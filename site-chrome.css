@@ -2734,3 +2734,25 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
   }
 }
 /* atlas-shared-record-dialog-frame:end */
+
+/* atlas-shared-expanded-metadata:begin */
+/* Metadata inside a reading panel is content, not a compact status chip.
+   Share the reading scale across workspace and Research records while keeping
+   narrow value columns from squeezing labels into unreadable fragments. */
+:is(#record-dialog .detail-block .meta-line,#detail #detail-body > .metadata){
+  font-size:calc(var(--atlas-reading-size) - 1px);
+  line-height:1.5;
+  overflow-wrap:anywhere;
+}
+#record-dialog .detail-block .meta-line{
+  display:grid;
+  grid-template-columns:minmax(0,2fr) minmax(0,3fr);
+  gap:8px;
+  padding-block:8px;
+}
+#record-dialog .detail-block .meta-line > span{max-width:none}
+@media(max-width:420px){
+  #record-dialog .detail-block .meta-line{grid-template-columns:minmax(0,1fr);gap:2px}
+  #record-dialog .detail-block .meta-line > span{text-align:start}
+}
+/* atlas-shared-expanded-metadata:end */

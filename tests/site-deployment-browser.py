@@ -1904,6 +1904,17 @@ with sync_playwright() as p:
                       and profile_evidence_style[:2] == ['14px', '23.1px']
                       and record_evidence.evaluate('el => el.scrollWidth <= el.clientWidth + 1 && el.previousElementSibling.classList.contains("lead") && el.nextElementSibling.classList.contains("detail-grid")')
                       and journey.locator('#record-dialog .dialog-head span.pill.muted').count() == 0)
+                metadata_rows = journey.locator('#record-dialog .detail-block .meta-line')
+                check('Expanded record metadata uses readable responsive label and value rows ' + case,
+                      metadata_rows.count() > 0 and metadata_rows.evaluate_all(r"""rows => rows.every(el => {
+                          const style = getComputedStyle(el);
+                          return style.fontSize === '14px' && style.lineHeight === '21px' &&
+                              style.display === 'grid' &&
+                              style.gridTemplateColumns.trim().split(/\s+/).length === (innerWidth <= 420 ? 1 : 2) &&
+                              el.scrollWidth <= el.clientWidth + 1 &&
+                              [...el.children].every(child => child.scrollWidth <= child.clientWidth + 1) &&
+                              (innerWidth > 420 || getComputedStyle(el.lastElementChild).textAlign === 'start');
+                      })"""))
                 journey.screenshot(path=str(out / ('context-workspace-' + context_scheme + '-' + str(context_width) + '.png')))
                 journey.locator('[data-action="close-record"]').click()
                 expect(journey.locator('main#main')).to_be_focused()
