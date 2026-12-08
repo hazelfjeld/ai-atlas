@@ -2078,6 +2078,10 @@ with sync_playwright() as p:
             live_page.goto(base + 'index.html')
             for route in ('whats-new.html','games.html','terms/MLD-0002-ablation-study.html'):
                 live_page.goto(base + route)
+                if route == 'whats-new.html':
+                    # The verified archive canonicalizes its URL to date/revision.
+                    live_page.wait_for_function("() => document.documentElement.classList.contains('atlas-daily-ready')", timeout=45000)
+                source_url = live_page.url
                 form = live_page.locator('form.site-mobile-chrome__search')
                 field = form.locator('input[type="search"]')
                 check('shared real search '+route+' '+scheme+' '+str(width),
@@ -2097,7 +2101,9 @@ with sync_playwright() as p:
                 # The last submitted query must survive an uncached Back traversal.
                 # Browser-native focus restoration is not required; never force it.
                 live_page.go_back(wait_until='load')
-                live_page.wait_for_url('**/' + route)
+                live_page.wait_for_url(source_url)
+                if route == 'whats-new.html':
+                    live_page.wait_for_function("() => document.documentElement.classList.contains('atlas-daily-ready')", timeout=45000)
                 expect(field).to_be_visible()
                 expect(field).to_have_value('reward hacking')
                 observation = field.evaluate("""el => ({
@@ -2124,6 +2130,14 @@ with sync_playwright() as p:
                 expect(live_page.locator('#all-query')).to_have_value('reward hacking')
                 check('native search Forward preserves committed query '+route+' '+scheme+' '+str(width),
                       live_page.locator('#global-query').input_value() == 'reward hacking')
+                if route == 'whats-new.html':
+                    # A second traversal catches archive URL canonicalization erasing history state.
+                    live_page.go_back(wait_until='load')
+                    live_page.wait_for_url(source_url)
+                    live_page.wait_for_function("() => document.documentElement.classList.contains('atlas-daily-ready')", timeout=45000)
+                    expect(field).to_have_value('reward hacking')
+                    check('archive permalink retains shared search state on repeated Back '+scheme+' '+str(width),
+                          live_page.evaluate('history.state?.atlasNativeSearchQuery') == 'reward hacking')
         live_ctx.close()
 
     # The archive formerly showed a multi-row legacy masthead on a 320px

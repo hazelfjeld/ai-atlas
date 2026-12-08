@@ -240,10 +240,28 @@ test('Shareable daily links restore verified edition filters without trusting ar
 test('Reader changes the visible permalink only for a successfully integrity-verified edition',()=>{
  const script=fs.readFileSync('whats-new.js','utf8');
  assert.match(script,/if\(!edition\|\|!active\)return/);
- assert.match(script,/window\.history\.replaceState\(null,'',link\)/);
+ assert.match(script,/window\.history\.replaceState\(window\.history\.state,'',link\)/);
  assert.match(script,/const filters=C\.viewFilters\(window\.location\.search\)/);
  assert.match(script,/syncVerifiedUrl\(\)/);
  assert.match(script,/Keeping the previously verified/);
+});
+
+test('Archive permalink updates retain the shared native search history entry',()=>{
+ const script=fs.readFileSync('whats-new.js','utf8');
+ const source=script.slice(script.indexOf('function syncVerifiedUrl(){'),script.indexOf('function humanDate('));
+ const link='whats-new.html?date=2026-12-07&revision=1';
+ for(const state of [null,{atlasNativeSearchQuery:'reward hacking',other:'keep'}]){
+  const anchor={href:''};
+  const writes=[];
+  const ctx={edition:{},active:{},C:{filterPermalink:()=>link},currentFilters:()=>({}),
+   $:()=>anchor,window:{history:{state,replaceState:(...args)=>writes.push(args)}}};
+  vm.runInNewContext(source+';syncVerifiedUrl();',ctx);
+  assert.deepEqual(writes,[[state,'',link]]);
+  assert.equal(anchor.href,link);
+  ctx.edition=null;
+  vm.runInNewContext(source+';syncVerifiedUrl();',ctx);
+  assert.equal(writes.length,1);
+ }
 });
 
 test('Dated permalink only appears for a hash-verified edition; failed selection retains verified link',()=>{

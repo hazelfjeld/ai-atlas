@@ -50,7 +50,8 @@ function syncVerifiedUrl(){
  if(!edition||!active)return;
  const link=C.filterPermalink(active,currentFilters());
  $('edition-permalink').href=link;
- try{window.history.replaceState(null,'',link);}
+ // Preserve shared native search and any other entry-local history state.
+ try{window.history.replaceState(window.history.state,'',link);}
  catch(_){/* Some embedded previews forbid URL changes; the share link remains valid. */}
 }
 function humanDate(s){
