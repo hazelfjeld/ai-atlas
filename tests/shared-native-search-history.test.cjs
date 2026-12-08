@@ -71,3 +71,24 @@ test('native hydration restores the field from the shared source without adding 
   assert.doesNotMatch(restoreSource,/\.focus\(|autofocus/);
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(source));
 });
+
+test('Research deep-record dismissal preserves native search history and filter URL', () => {
+  const checkpoint = read('checkpoint.js');
+  const closeSource = checkpoint.slice(checkpoint.indexOf('function closeRecord()'),
+    checkpoint.indexOf('function card(record)'));
+  const url = 'https://aiupdates.app/research.html#/papers?q=a&record=PAPER-2610.40627';
+  for (const state of [null, {atlasNativeSearchQuery:'reward hacking', other:'keep'}]) {
+    const writes = [];
+    let focused = false;
+    const dialog = {open:true, close(){this.open=false;}};
+    const history = {state, replaceState(next, title, href){writes.push([next,title,href]);}};
+    vm.runInNewContext(closeSource + '\ncloseRecord();', {
+      $:id=>id==='detail'?dialog:{focus(){focused=true;}},
+      recordReturnFocus:null, history, location:{href:url}, URL,
+      routeState:()=>({name:'papers', params:new URLSearchParams('q=a&record=PAPER-2610.40627')})
+    });
+    assert.deepEqual(writes, [[state,'','https://aiupdates.app/research.html#/papers?q=a']]);
+    assert.equal(dialog.open,false);
+    assert.equal(focused,true);
+  }
+});

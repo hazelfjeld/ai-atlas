@@ -45,7 +45,8 @@ function closeRecord() {
   state.params.delete('record');
   const url = new URL(location.href);
   url.hash = '/' + state.name + (state.params.size ? '?' + state.params : '');
-  try { history.replaceState(null, '', url.href); } catch { location.hash = url.hash; }
+  // Match the daily archive: keep the entry-local shared search state.
+  try { history.replaceState(history.state, '', url.href); } catch { location.hash = url.hash; }
  }
  dialog.close();
  const target = recordReturnFocus; recordReturnFocus = null;

@@ -2066,7 +2066,7 @@ with sync_playwright() as p:
                 str(resized_width) + '.png')))
             playbook_probe.close()
 
-    # Compare Discover with news, Games and generated references in both
+    # Compare Discover with news, Games, Research, technology and editorial references in both
     # themes and at four responsive widths; actually submit and navigate.
     for scheme in ('light', 'dark'):
         live_ctx = browser.new_context(color_scheme=scheme, reduced_motion='reduce')
@@ -2076,7 +2076,8 @@ with sync_playwright() as p:
         for width in (320, 390, 768, 1280):
             live_page.set_viewport_size({'width':width,'height':844})
             live_page.goto(base + 'index.html')
-            for route in ('whats-new.html','games.html','terms/MLD-0002-ablation-study.html'):
+            for route in ('whats-new.html','games.html','terms/MLD-0002-ablation-study.html',
+                          'research.html','technologies.html','about.html'):
                 live_page.goto(base + route)
                 if route == 'whats-new.html':
                     # The verified archive canonicalizes its URL to date/revision.
@@ -5599,6 +5600,10 @@ with sync_playwright() as p:
                     paging_page.goto(base + record_route + '#/papers?q=a&record=PAPER-2610.40627', wait_until='load')
                     modal = paging_page.locator(dialog)
                     expect(modal).to_be_visible(timeout=45000)
+                    if record_route == 'research.html':
+                        # Seed the shared component's real entry-local state; dismissing
+                        # the deep link must not clear it or unrelated history data.
+                        paging_page.evaluate("history.replaceState({atlasNativeSearchQuery:'reward hacking', atlasTestMarker:'keep'}, '')")
                     if method == 'escape':
                         paging_page.keyboard.press('Escape')
                     else:
@@ -5608,6 +5613,9 @@ with sync_playwright() as p:
                     expect(paging_page.locator(query_selector)).to_have_value('a')
                     check(f'Deep record dismissal {record_route} {method} {scheme} {width}',
                           paging_page.evaluate("location.hash === '#/papers?q=a'"))
+                    if record_route == 'research.html':
+                        check(f'Research record dismissal preserves shared history {method} {scheme} {width}',
+                              paging_page.evaluate("history.state?.atlasNativeSearchQuery === 'reward hacking' && history.state?.atlasTestMarker === 'keep'"))
                 if record_route == 'research.html':
                     opener = paging_page.locator('#results .title-button').first
                     opener.press('Enter')
