@@ -1,0 +1,710 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-08",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-08T15:31:49Z",
+  "coverage": {
+    "start": "2026-12-07T12:28:46.734Z",
+    "end": "2026-12-08T14:44:40.187Z",
+    "status": "partial",
+    "note": "Six preprint abstracts and their dated listings, a first-party engineering report, the indexed official SSH advisory, two dated regional API entries, an official policy proposal, a tagged prerelease and Amazon's forecasting announcement were independently checked. The Inco AI funding report is deferred because the cited reporting could not be independently reopened and a funding-amount discrepancy remains unresolved. Two technology proposals and one term proposal remain in review pending full canonical alias/relationship checks and reproducible generated builds. Partial collection; no successful coverage cutoff advanced.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/2612.11691",
+        "publisher": "Research authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.11636",
+        "publisher": "Research authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.11435",
+        "publisher": "Research authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.11705",
+        "publisher": "Research authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://contactforge.github.io/",
+        "publisher": "ContactForge authors",
+        "type": "project documentation",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.11651",
+        "publisher": "Research authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.11416",
+        "publisher": "Research authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+        "publisher": "Meta Engineering",
+        "type": "first-party engineering report",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://huggingface.co/blog/ssh-post-quantum",
+        "publisher": "Hugging Face",
+        "type": "official service announcement",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": true,
+        "publisher_method": "Official dated announcement verified through search-indexed page; direct retrieval failed."
+      },
+      {
+        "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+        "publisher": "Alibaba Cloud",
+        "type": "official API release log",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/",
+        "publisher": "Office of Senator Elissa Slotkin",
+        "type": "official policy announcement",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13065",
+        "publisher": "llama.cpp maintainers",
+        "type": "tagged prerelease notes",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+        "publisher": "Amazon Science",
+        "type": "first-party research announcement",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://github.com/amazon-science/chronos-forecasting",
+        "publisher": "Amazon Science",
+        "type": "official project documentation",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": false
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+        "publisher": "TechCrunch",
+        "type": "independent journalism",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": false
+      },
+      {
+        "url": "https://inco.ai/",
+        "publisher": "Inco AI",
+        "type": "first-party product description",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": false
+      },
+      {
+        "url": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
+        "publisher": "SiliconANGLE",
+        "type": "independent journalism",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": false
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "publisher": "arXiv",
+        "type": "dated research listing",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/recent",
+        "publisher": "arXiv",
+        "type": "dated research listing",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/list/cs.RO/recent",
+        "publisher": "arXiv",
+        "type": "dated research listing",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+        "publisher": "NVIDIA",
+        "type": "conference announcement",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": false
+      },
+      {
+        "url": "https://research.nvidia.com/labs/genair/sigma/",
+        "publisher": "NVIDIA",
+        "type": "research project documentation",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": false
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "publisher": "Google DeepMind",
+        "type": "official research announcement",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": false
+      },
+      {
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/open-models/cellgemma",
+        "publisher": "Google Cloud",
+        "type": "official documentation",
+        "status": "success",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "method": "Opened source page or dated listing; abstracts and selected documentation, no execution.",
+        "publisher_reopened": false
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=3",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "error": "Metadata endpoint inaccessible; recent listings sampled instead."
+      },
+      {
+        "url": "https://www.redhat.com/en/products/ai/openshift-ai",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-08T14:44:40.187Z",
+        "error": "Could not establish Red Hat AI 3.6 release from a dated primary source; deferred, not a confirmed launch."
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-08T15:31:49Z",
+        "error": "Direct publisher retrieval failed; reported funding amount and apparent source-slug discrepancy unresolved."
+      },
+      {
+        "url": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-08T15:31:49Z",
+        "error": "Direct publisher retrieval failed; reported funding amount and apparent source-slug discrepancy unresolved."
+      }
+    ]
+  },
+  "tldr": [
+    "Research explores how post-training transfers errors, changes the value of layer repetition and affects factuality evaluation; new robotics and multimodal decision work examines more specialized inference.",
+    "Provider announcements cover inference optimization, regional audio and video APIs, a scheduled SSH host-key change, and text-conditioned forecasting. Policy proposals are not enacted rules, and research benchmarks are not independently replicated."
+  ],
+  "news": [
+    {
+      "id": "ai-news-arxiv-2612-11691",
+      "title": "How teacher errors propagate through different post-training methods",
+      "category": "training",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Distillation"
+      ],
+      "summary": "The authors trace incorrect teacher labels through reasoning distillation, student-sample fine-tuning and RL. Their experiments distinguish newly imported errors from reinforcement of mistakes already present in student samples.",
+      "why_it_matters": "Auditing training labels according to student agreement may reduce systematic errors that ordinary accuracy measures conceal.",
+      "caveat": "The analysis assumes the studied training setups; findings do not establish safety of other teacher/student pipelines. No independent replication.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "v1 preprint; abstract reviewed",
+      "source_url": "https://arxiv.org/abs/2612.11691",
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "discovered_at": "2026-12-08T14:44:40.187Z",
+      "added_to_atlas_at": "2026-12-08T15:31:49Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.11691",
+      "publication_date_precision": "day (arXiv announcement listing)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.11691",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "publication_date_note": "Announced in December 8 recent listing; submitted December 7 UTC; earlier public versions not established.",
+      "submission_time_utc": "2026-12-07T18:54:29Z",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news-arxiv-2612-11636",
+      "title": "Factuality evaluation separates unlikely errors from consequential errors",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "LLM",
+        "Safety",
+        "Evaluation"
+      ],
+      "summary": "A summarization evaluation framework rates unsupported statements by implausibility and potential impact. Severity-aware scoring changes model rankings; model judges have difficulty finding plausible but consequential errors.",
+      "why_it_matters": "Counting all unsupported claims equally can hide the errors that matter most in deployment.",
+      "caveat": "Human judgments and domain context matter; model-judge ratings are imperfect and are not a substitute for verification.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "v1 preprint; abstract reviewed",
+      "source_url": "https://arxiv.org/abs/2612.11636",
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "discovered_at": "2026-12-08T14:44:40.187Z",
+      "added_to_atlas_at": "2026-12-08T15:31:49Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.11636",
+      "publication_date_precision": "day (arXiv announcement listing)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.11636",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "publication_date_note": "Announced in December 8 recent listing; submitted December 7 UTC; earlier public versions not established.",
+      "submission_time_utc": "2026-12-07T18:30:18Z",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news-arxiv-2612-11435",
+      "title": "Post-training changes the value of repeating transformer layers",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Multimodal",
+        "Inference"
+      ],
+      "summary": "In the studied multimodal model pipeline, layer-repetition routing that helps the pretrained model offers little benefit after post-training. Training with fixed category-specific recursion routes improves selected reasoning and perception evaluations.",
+      "why_it_matters": "Architectural interventions that help base models may become redundant after fine-tuning; this motivates stage-specific evaluation.",
+      "caveat": "The proposed training method uses category-specific models and requires knowing the category at inference. Generalization and compute-matched gains need review.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "v1 preprint; abstract reviewed",
+      "source_url": "https://arxiv.org/abs/2612.11435",
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "discovered_at": "2026-12-08T14:44:40.187Z",
+      "added_to_atlas_at": "2026-12-08T15:31:49Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.11435",
+      "publication_date_precision": "day (arXiv announcement listing)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.11435",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "publication_date_note": "Announced in December 8 recent listing; submitted December 7 UTC; earlier public versions not established.",
+      "submission_time_utc": "2026-12-07T16:36:41Z",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news-arxiv-2612-11705",
+      "title": "ContactForge reuses learned contact dynamics across robot skills",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Robotics"
+      ],
+      "summary": "A differentiable world model shares hand-object interaction knowledge across policies. Experiments on 100 pick-and-place and 60 in-hand rotation trajectories suggest faster acquisition of additional manipulation skills.",
+      "why_it_matters": "Reusable contact modeling could avoid retraining each dexterous skill from scratch.",
+      "caveat": "Reported demonstrations are bounded; hardware transfer, safety, reproducibility and runtime requirements need independent testing.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "v1 preprint; abstract reviewed",
+      "source_url": "https://arxiv.org/abs/2612.11705",
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "discovered_at": "2026-12-08T14:44:40.187Z",
+      "added_to_atlas_at": "2026-12-08T15:31:49Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.11705",
+      "publication_date_precision": "day (arXiv announcement listing)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.11705",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://contactforge.github.io/",
+          "publisher": "ContactForge authors",
+          "type": "project documentation"
+        }
+      ],
+      "publication_date_note": "Announced in December 8 recent listing; submitted December 7 UTC; earlier public versions not established.",
+      "submission_time_utc": "2026-12-07T18:58:35Z",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news-arxiv-2612-11651",
+      "title": "TinyLlama adaptation tests vocabulary compatibility for Sindhi",
+      "category": "training",
+      "tags": [
+        "AI",
+        "ML",
+        "SLM",
+        "LLM",
+        "Language"
+      ],
+      "summary": "SindhiLLM adapts TinyLlama-1.1B with continued pretraining and instruction tuning. Rebuilding the vocabulary reduces fragmentation but sacrifices original token IDs; an append-only vocabulary retains them. News and sentiment probes improve while the inference probe remains below baseline.",
+      "why_it_matters": "Language coverage and tokenizer compatibility are separate engineering considerations for compact multilingual models.",
+      "caveat": "Probe improvements do not establish general conversational quality; the append-only variant was evaluated without model training.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "v1 preprint; abstract reviewed",
+      "source_url": "https://arxiv.org/abs/2612.11651",
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "discovered_at": "2026-12-08T14:44:40.187Z",
+      "added_to_atlas_at": "2026-12-08T15:31:49Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.11651",
+      "publication_date_precision": "day (arXiv announcement listing)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.11651",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "publication_date_note": "Announced in December 8 recent listing; submitted December 7 UTC; earlier public versions not established.",
+      "submission_time_utc": "2026-12-07T18:40:21Z",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news-arxiv-2612-11416",
+      "title": "VLX-Decide ranks multimodal action candidates in one forward pass",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Vision",
+        "Agents"
+      ],
+      "summary": "The authors train 2B and 27B candidate-selection models with a mixture of readouts and iterative error-driven training. On their 4,400-example multimodal decision benchmark, the 2B model scores 80.4 and the 27B model 85.9.",
+      "why_it_matters": "Selecting among feasible options directly may avoid the token-generation overhead of general-purpose agents.",
+      "caveat": "Scores are author-reported on a specific benchmark with supplied candidates; no evidence of universally safe autonomous action, independently verified latency or released weights.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "v1 preprint; abstract reviewed",
+      "source_url": "https://arxiv.org/abs/2612.11416",
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "discovered_at": "2026-12-08T14:44:40.187Z",
+      "added_to_atlas_at": "2026-12-08T15:31:49Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.11416",
+      "publication_date_precision": "day (arXiv announcement listing)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.11416",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "publication_date_note": "Announced in December 8 recent listing; submitted December 7 UTC; earlier public versions not established.",
+      "submission_time_utc": "2026-12-07T16:28:11Z",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news-meta-asea-2026-12-07",
+      "title": "Meta uses an orchestration agent to tune its ads inference fleet",
+      "category": "infrastructure",
+      "tags": [
+        "AI",
+        "ML",
+        "Agents",
+        "Inference"
+      ],
+      "summary": "Meta describes ASEA coordinating load testing and serving optimization. It says the system contributed roughly two-thirds of its four-month capacity-efficiency target, and that validating proposed changes is now a major bottleneck.",
+      "why_it_matters": "Fleet efficiency depends on operational validation, not merely finding faster configurations.",
+      "caveat": "Internal company deployment and metrics; two-thirds of a target is not a two-thirds reduction in total capacity. No general-purpose release or independent replication verified.",
+      "review_status": "publisher_reviewed_first_party_engineering",
+      "release_status": "internal production engineering report",
+      "source_url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+      "publication_date": "2026-12-07",
+      "event_date": null,
+      "discovered_at": "2026-12-08T14:44:40.187Z",
+      "added_to_atlas_at": "2026-12-08T15:31:49Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:meta:asea:2026-12-07",
+      "publication_date_precision": "day",
+      "sources": [
+        {
+          "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+          "publisher": "Meta Engineering",
+          "type": "first-party engineering report"
+        }
+      ]
+    },
+    {
+      "id": "ai-news-huggingface-post-quantum-ssh-rotation-2026-12-08",
+      "title": "Hugging Face schedules SSH host-key rotation for December 9",
+      "category": "security",
+      "tags": [
+        "AI",
+        "ML",
+        "Security",
+        "Developer tools"
+      ],
+      "summary": "Hugging Face plans to replace Hub, Spaces and Jobs SSH host keys on December 9 at 09:00 UTC, including post-quantum keys. HTTPS and token access are unaffected; legacy SHA-1 RSA signatures will be refused.",
+      "why_it_matters": "SSH-based CI and model-repository workflows may fail unless operators update trusted host keys from official documentation.",
+      "caveat": "Scheduled change, not a confirmed compromise or a completed rotation. Do not bypass strict host-key verification; follow official fingerprints.",
+      "review_status": "publisher_reviewed_official_announcement",
+      "release_status": "scheduled service change",
+      "source_url": "https://huggingface.co/blog/ssh-post-quantum",
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-09",
+      "discovered_at": "2026-12-08T14:44:40.187Z",
+      "added_to_atlas_at": "2026-12-08T15:31:49Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:huggingface:post-quantum-ssh-rotation:2026-12-08",
+      "publication_date_precision": "day",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "publisher": "Hugging Face",
+          "type": "official service announcement"
+        }
+      ],
+      "event_time_utc": "2026-12-09T09:00:00Z"
+    },
+    {
+      "id": "ai-news-alibaba-happywan-2026-12-07",
+      "title": "HappyWan and Prime combine several video-generation workflows",
+      "category": "multimodal",
+      "tags": [
+        "AI",
+        "DL",
+        "Video",
+        "API"
+      ],
+      "summary": "Alibaba lists standard and faster HappyWan variants for text, image and reference-guided video generation and extension, with outputs up to 45 seconds and 1080p. A US-scoped Prime endpoint is listed December 8.",
+      "why_it_matters": "A unified hosted interface may reduce the need for separate generation and extension tools.",
+      "caveat": "Provider capability claims; quality, actual latency, limits by mode, regional entitlement, cost and weight availability not independently checked.",
+      "review_status": "publisher_reviewed_official_release_documentation",
+      "release_status": "hosted API listing",
+      "source_url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "publication_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "discovered_at": "2026-12-08T14:44:40.187Z",
+      "added_to_atlas_at": "2026-12-08T15:31:49Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:alibaba:happywan:2026-12-07",
+      "publication_date_precision": "day",
+      "sources": [
+        {
+          "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+          "publisher": "Alibaba Cloud",
+          "type": "official API release log"
+        }
+      ],
+      "publication_date_note": "Dated December 7 entries in a release log updated December 8; additional US Prime entry dated December 8.",
+      "version": "happywan / happywan-prime"
+    },
+    {
+      "id": "ai-news-alibaba-qwen-audio-3-1-understanding-2026-12-08",
+      "title": "Alibaba lists Qwen Audio 3.1 Understanding in Singapore",
+      "category": "multimodal",
+      "tags": [
+        "AI",
+        "DL",
+        "Audio",
+        "API"
+      ],
+      "summary": "The December 8 release log lists an audio-language model that combines speech transcription, speaker-attributed text and interpretation of speech, environmental sounds and music.",
+      "why_it_matters": "One interface may support multi-speaker transcript workflows and broader audio analysis.",
+      "caveat": "Regional listing only; supported languages, accuracy, pricing, latency and weight availability were not verified.",
+      "review_status": "publisher_reviewed_official_release_documentation",
+      "release_status": "Singapore API release listing",
+      "source_url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-08T14:44:40.187Z",
+      "added_to_atlas_at": "2026-12-08T15:31:49Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:alibaba:qwen-audio-3.1-understanding:2026-12-08",
+      "publication_date_precision": "day",
+      "sources": [
+        {
+          "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+          "publisher": "Alibaba Cloud",
+          "type": "official API release log"
+        }
+      ],
+      "version": "qwen-audio-3.1-understanding"
+    },
+    {
+      "id": "ai-news-us-senate-slotkin-ai-plan-2026-12-07",
+      "title": "US senator outlines proposed AI oversight and temporary pauses",
+      "category": "governance",
+      "tags": [
+        "AI",
+        "Safety",
+        "Policy",
+        "Infrastructure"
+      ],
+      "summary": "Senator Elissa Slotkin announced a plan calling for congressional oversight and pauses on frontier AI development, data-center construction pending state safeguards, and certain chip sales to China.",
+      "why_it_matters": "The proposal illustrates ongoing debate about oversight of model capabilities and infrastructure.",
+      "caveat": "A policy proposal from one senator, not enacted legislation or an operative prohibition. Scope and prospects require legislative follow-up.",
+      "review_status": "publisher_reviewed_official_policy_proposal",
+      "release_status": "announced proposal; not law",
+      "source_url": "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/",
+      "publication_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "discovered_at": "2026-12-08T14:44:40.187Z",
+      "added_to_atlas_at": "2026-12-08T15:31:49Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:us-senate:slotkin-ai-plan:2026-12-07",
+      "publication_date_precision": "day",
+      "sources": [
+        {
+          "url": "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/",
+          "publisher": "Office of Senator Elissa Slotkin",
+          "type": "official policy announcement"
+        }
+      ]
+    },
+    {
+      "id": "ai-news-llamacpp-b13065-2026-12-08",
+      "title": "llama.cpp prerelease supports untied output heads for two model families",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "LLM",
+        "Inference",
+        "Open source"
+      ],
+      "summary": "Tagged prerelease b13065 adds conversion and model support for separate output-projection weights in Command-R and Cohere2.",
+      "why_it_matters": "Conversion compatibility matters when deploying models whose embeddings and output head do not share weights.",
+      "caveat": "Prerelease only; no device or model execution tests, and no speed improvement established.",
+      "review_status": "publisher_reviewed_tagged_prerelease",
+      "release_status": "prerelease",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13065",
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-08T14:44:40.187Z",
+      "added_to_atlas_at": "2026-12-08T15:31:49Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:llamacpp:b13065:2026-12-08",
+      "publication_date_precision": "day",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13065",
+          "publisher": "llama.cpp maintainers",
+          "type": "tagged prerelease notes"
+        }
+      ],
+      "version": "b13065"
+    },
+    {
+      "id": "ai-news-amazon-chronos-3-2026-12-04",
+      "title": "Chronos-3 steers time-series forecasts with text",
+      "category": "models",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Forecasting"
+      ],
+      "summary": "Amazon introduces a five-size forecasting family that incorporates event descriptions using a text encoder and predicts horizon-level aggregates. Its fev-text evaluation reports around 30% lower average forecast error with textual context.",
+      "why_it_matters": "Operational changes not visible in numeric history can be represented explicitly without replacing the forecasting model with a text generator.",
+      "caveat": "Benchmark includes simulated scenarios; benefits rely on accurate contextual inputs and translation into the model vocabulary. No independent runtime or performance verification.",
+      "review_status": "publisher_reviewed_first_party_announcement",
+      "release_status": "open weights announced by Amazon; exact initial artifact availability not verified",
+      "source_url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "publication_date": "2026-12-04",
+      "event_date": null,
+      "discovered_at": "2026-12-08T14:44:40.187Z",
+      "added_to_atlas_at": "2026-12-08T15:31:49Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:amazon:chronos-3:2026-12-04",
+      "publication_date_precision": "day",
+      "sources": [
+        {
+          "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+          "publisher": "Amazon Science",
+          "type": "first-party research announcement"
+        },
+        {
+          "url": "https://github.com/amazon-science/chronos-forecasting",
+          "publisher": "Amazon Science",
+          "type": "official project documentation"
+        }
+      ],
+      "publication_date_note": "December 4 first-party article announces open weights; exact initial availability time remains unresolved.",
+      "version": "Chronos-3"
+    }
+  ],
+  "technologies": [],
+  "terms": [],
+  "site_changes": [],
+  "corrections": []
+}

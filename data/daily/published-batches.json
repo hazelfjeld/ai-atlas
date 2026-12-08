@@ -3208,6 +3208,78 @@
       "production_workflow_run_id": 47866990812,
       "githack_workflow_run_id": 47866990854,
       "verification_scope": "Exact main 344325eb3aaa31d1b8f092dcda4ed1ecb6efef69 passed Cloudflare workflow 47866990812 on December 7, 2026: 526 exact HTTP assets per hostname on three hosts, including the immutable edition; hosted browser assertion confirmed the newest exact permalink and all selected edition titles, responsive shared navigation and Games checks. Catalog/GitHack workflow 47866990854 passed (648 Node tests and reproducible generated pages/offline). Production workflow completed at 2026-12-07T17:00:48Z. Direct independent permalink retrieval was unavailable; verification is based on hosted browser and HTTP evidence. Immutable edition SHA-256 c0c99f307388ada700e8715af18f6a55454eb425f4d0bbd02beb7779ff415a4e, 30795 UTF-8 bytes."
+    },
+    {
+      "batch_id": "atlas-daily-20261208-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "66614df964e85c0c2e14810a795b9e9a617c3992",
+      "source_batch_path": "daily-queue/batches/2026-12-08-atlas-daily-20261208-source-review-a.json",
+      "source_batch_sha256": "4a2737c75a7b6bf8266503cc551270867f8d9aff819ec1e0b2436a60c4766eeb",
+      "source_batch_bytes": 45430,
+      "edition_date": "2026-12-08",
+      "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_recent_archive_dedup_primary_source_review",
+      "status": "partially_published_13_news_1_news_deferred_3_catalog_deferred",
+      "publication_outcome": "immutable_revision_1_pending_production_verification",
+      "publication_edition": "2026-12-08-v1",
+      "accepted_news_ids": [
+        "ai-news-arxiv-2612-11691",
+        "ai-news-arxiv-2612-11636",
+        "ai-news-arxiv-2612-11435",
+        "ai-news-arxiv-2612-11705",
+        "ai-news-arxiv-2612-11651",
+        "ai-news-arxiv-2612-11416",
+        "ai-news-meta-asea-2026-12-07",
+        "ai-news-huggingface-post-quantum-ssh-rotation-2026-12-08",
+        "ai-news-alibaba-happywan-2026-12-07",
+        "ai-news-alibaba-qwen-audio-3-1-understanding-2026-12-08",
+        "ai-news-us-senate-slotkin-ai-plan-2026-12-07",
+        "ai-news-llamacpp-b13065-2026-12-08",
+        "ai-news-amazon-chronos-3-2026-12-04"
+      ],
+      "source_news_ids": [
+        "ai-news:arxiv:2612.11691",
+        "ai-news:arxiv:2612.11636",
+        "ai-news:arxiv:2612.11435",
+        "ai-news:arxiv:2612.11705",
+        "ai-news:arxiv:2612.11651",
+        "ai-news:arxiv:2612.11416",
+        "ai-news:meta:asea:2026-12-07",
+        "ai-news:huggingface:post-quantum-ssh-rotation:2026-12-08",
+        "ai-news:alibaba:happywan:2026-12-07",
+        "ai-news:alibaba:qwen-audio-3.1-understanding:2026-12-08",
+        "ai-news:us-senate:slotkin-ai-plan:2026-12-07",
+        "ai-news:llamacpp:b13065:2026-12-08",
+        "ai-news:amazon:chronos-3:2026-12-04"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [
+        "ai-news:inco-ai:seed-launch:2026-12-08"
+      ],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:amazon-chronos-3:2026-12-08",
+        "tech-proposal:alibaba-happywan:2026-12-08",
+        "term-proposal:severity-aware-factuality-evaluation:2026-12-08"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 13,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 1,
+        "catalog_deferred": 3,
+        "technology_updated": 0
+      },
+      "review_notes": "All prior 34 staging entries reconcile with ledger IDs and hashes; seven recent editions independently hash-checked and compared by URL; all receipt news IDs checked. Six abstracts and announcement listings reviewed, official dated sources checked; SSH advisory verified via search index. Inco AI reports not independently reopened; source-slug funding discrepancy unresolved. Full catalog alias/relationship review and reproducible generated catalog build unavailable in this pass. Keep unresolved proposals pending, do not advance verified publication clock.",
+      "publication_history": [
+        {
+          "edition": "2026-12-08-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-08T15:31:49Z",
+          "note": "SHA-256 068ff1cc15d51b6c768765eaa4126a35b86e5127611dfe4d46895e73214820ce, 35350 UTF-8 bytes. Full CI pre-deployment checks required; public availability not certified."
+        }
+      ]
     }
   ]
 }
