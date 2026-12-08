@@ -3219,7 +3219,7 @@
       "edition_date": "2026-12-08",
       "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_recent_archive_dedup_primary_source_review",
       "status": "partially_published_13_news_1_news_deferred_3_catalog_deferred",
-      "publication_outcome": "immutable_revision_1_pending_production_verification",
+      "publication_outcome": "immutable_revision_1_cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-08-v1",
       "accepted_news_ids": [
         "ai-news-arxiv-2612-11691",
@@ -3278,8 +3278,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-08T15:31:49Z",
           "note": "SHA-256 068ff1cc15d51b6c768765eaa4126a35b86e5127611dfe4d46895e73214820ce, 35350 UTF-8 bytes. Full CI pre-deployment checks required; public availability not certified."
+        },
+        {
+          "edition": "2026-12-08-v1",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main bf1e296273fd0cfada469ab4de534fb1a2c495dc passed Cloudflare workflow 48095001665 on December 8, 2026: 527 exact HTTP assets per hostname on three hosts; downloaded hosted production reports confirm 5,047 site checks, 3,233 design checks, 70 Games and 40 native Games checks. Newest immutable permalink and all selected edition titles verified by hosted browser. Catalog/GitHack workflow 48095001779 passed 655 Node tests and reproducible generated pages/offline. Production workflow completed at 2026-12-08T16:07:50Z. Direct independent public retrieval unavailable (DNS failure); verification based on hosted HTTP/browser reports and independent immutable edition SHA-256 and staging hash recomputation. Edition SHA-256 068ff1cc15d51b6c768765eaa4126a35b86e5127611dfe4d46895e73214820ce, 35350 UTF-8 bytes.",
+          "verified_at": "2026-12-08T16:07:50Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-08T16:07:50Z",
+      "production_verified_revision": 1,
+      "last_verified_at": "2026-12-08T16:07:50Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-08&revision=1",
+      "production_commit": "bf1e296273fd0cfada469ab4de534fb1a2c495dc",
+      "production_workflow_run_id": 48095001665,
+      "githack_workflow_run_id": 48095001779,
+      "verification_scope": "Exact main bf1e296273fd0cfada469ab4de534fb1a2c495dc passed Cloudflare workflow 48095001665 on December 8, 2026: 527 exact HTTP assets per hostname on three hosts; downloaded hosted production reports confirm 5,047 site checks, 3,233 design checks, 70 Games and 40 native Games checks. Newest immutable permalink and all selected edition titles verified by hosted browser. Catalog/GitHack workflow 48095001779 passed 655 Node tests and reproducible generated pages/offline. Production workflow completed at 2026-12-08T16:07:50Z. Direct independent public retrieval unavailable (DNS failure); verification based on hosted HTTP/browser reports and independent immutable edition SHA-256 and staging hash recomputation. Edition SHA-256 068ff1cc15d51b6c768765eaa4126a35b86e5127611dfe4d46895e73214820ce, 35350 UTF-8 bytes."
     }
   ]
 }
