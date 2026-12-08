@@ -2070,6 +2070,8 @@ with sync_playwright() as p:
     # themes and at four responsive widths; actually submit and navigate.
     for scheme in ('light', 'dark'):
         live_ctx = browser.new_context(color_scheme=scheme, reduced_motion='reduce')
+        live_ctx.add_init_script("window.__atlasSearchHistoryPersisted = null; "
+                                 "addEventListener('pageshow', e => { window.__atlasSearchHistoryPersisted = e.persisted; });")
         live_page = live_ctx.new_page()
         for width in (320, 390, 768, 1280):
             live_page.set_viewport_size({'width':width,'height':844})
@@ -2084,14 +2086,42 @@ with sync_playwright() as p:
                       and live_page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
                 if route == 'games.html' and width in (390,1280):
                     live_page.screenshot(path=str(out/('live-search-'+scheme+'-'+str(width)+'.png')))
-            if width in (390,1280):
-                field.fill('reward hacking')
-                field.press('Enter')
-                live_page.wait_for_url('**/index.html#/search?q=reward%20hacking')
-                live_page.locator('#catalog-loading').wait_for(state='detached', timeout=45000)
-                check('native search reaches actual Discover results '+scheme+' '+str(width),
-                      live_page.locator('#all-query').input_value() == 'reward hacking'
-                      and live_page.locator('#global-query').is_visible())
+            field.fill('reward hacking')
+            field.press('Enter')
+            live_page.wait_for_url('**/index.html#/search?q=reward%20hacking')
+            live_page.locator('#catalog-loading').wait_for(state='detached', timeout=45000)
+            check('native search reaches actual Discover results '+scheme+' '+str(width),
+                  live_page.locator('#all-query').input_value() == 'reward hacking'
+                  and live_page.locator('#global-query').is_visible())
+            # Record actual cross-document restoration before moving focus.
+            # Cached and uncached browser history may behave differently; do
+            # not yet assert draft/focus preservation on an uncached reload.
+            live_page.go_back(wait_until='load')
+            live_page.wait_for_url('**/' + route)
+            expect(field).to_be_visible()
+            observation = field.evaluate("""el => ({
+                query: el.value,
+                focused: document.activeElement === el,
+                persisted: window.__atlasSearchHistoryPersisted,
+                navigationType: performance.getEntriesByType('navigation')[0]?.type || null
+            })""")
+            print('NATIVE SEARCH HISTORY', json.dumps({'route':route, 'scheme':scheme,
+                  'width':width, **observation}), flush=True)
+            check('native search Back returns to visible shared chrome '+scheme+' '+str(width),
+                  live_page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
+                  and not live_page.locator('details.site-mobile-chrome__nav').evaluate('el => el.open'))
+            live_page.screenshot(path=str(out/('native-search-back-'+scheme+'-'+str(width)+'.png')))
+            live_page.locator('#main').focus()
+            live_page.keyboard.press('/')
+            expect(field).to_be_focused()
+            check('native search Back retains keyboard search access '+scheme+' '+str(width),
+                  field.evaluate('el => el === document.activeElement'))
+            live_page.go_forward(wait_until='load')
+            live_page.wait_for_url('**/index.html#/search?q=reward%20hacking')
+            live_page.locator('#catalog-loading').wait_for(state='detached', timeout=45000)
+            expect(live_page.locator('#all-query')).to_have_value('reward hacking')
+            check('native search Forward preserves committed query '+scheme+' '+str(width),
+                  live_page.locator('#global-query').input_value() == 'reward hacking')
         live_ctx.close()
 
     # The archive formerly showed a multi-row legacy masthead on a 320px
