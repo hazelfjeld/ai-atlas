@@ -22,7 +22,11 @@ test('December 9 edition reconciles reviewed records, date precision and deferre
  assert.equal(e.news.filter(n=>n.publication_date==='2026-12-09').length,7);
  assert.equal(e.news.filter(n=>n.publication_date==='2026-12-08').length,5);
  assert.equal(e.news.filter(n=>n.publication_date===null).length,1);
- assert.equal(e.news.filter(n=>n.submission_time_utc?.startsWith('2026-12-08')).length,7);
+ const listed=e.news.filter(n=>n.source_record_id.startsWith('ai-news:arxiv:'));
+ assert.equal(listed.length,7);
+ assert.ok(listed.every(n=>n.submission_time_utc?.startsWith('2026-12-08')&&n.publication_date==='2026-12-09'));
+ const atlas=e.news.find(n=>n.source_record_id==='ai-news:world-labs:atlas-technical-report:2026-12-08');
+ assert.ok(atlas.submission_time_utc.startsWith('2026-12-08')&&atlas.publication_date==='2026-12-08');
  assert.equal(e.coverage.status,'partial');
  assert.equal(r.deferred_catalog_proposal_ids.length,5);
  assert.equal(r.deferred_news_ids.length,0);
