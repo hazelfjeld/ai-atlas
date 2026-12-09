@@ -3304,8 +3304,8 @@
       "source_batch_bytes": 49446,
       "edition_date": "2026-12-09",
       "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_recent_archive_dedup_primary_source_review",
-      "status": "partially_prepared_13_news_5_catalog_deferred",
-      "publication_outcome": "pending_production_verification",
+      "status": "partially_published_13_news_5_catalog_deferred",
+      "publication_outcome": "immutable_revision_1_cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-09-v1",
       "accepted_news_ids": [
         "ai-news-arxiv-2612-13684",
@@ -3364,8 +3364,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-09T15:29:57Z",
           "note": "SHA-256 07eb8de467609cfa6498d7398d0560b8d1c24585529a7bd5edd4d54f7dd590bf, 36112 UTF-8 bytes. Hosted CI and public view required; do not advance verified clock."
+        },
+        {
+          "edition": "2026-12-09-v1",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main ef817225f4baa97ab03363e458fcdac60add57c4 passed Cloudflare workflow 48337444634 attempt 2: 528 exact HTTP assets per hostname on three hosts, 64 immutable editions and 36 receipts; hosted browser confirmed the newest exact permalink, responsive navigation, archive rendering and Games checks. Catalog/GitHack workflow 48337444689 passed. Workflow completed 2026-12-09T16:39:59Z. Direct independent public retrieval unavailable (DNS failure); verification based on actual hosted HTTP/browser logs and independently recomputed edition and staging SHA-256. Edition SHA-256 07eb8de467609cfa6498d7398d0560b8d1c24585529a7bd5edd4d54f7dd590bf, 36112 UTF-8 bytes.",
+          "verified_at": "2026-12-09T16:39:59Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-09T16:39:59Z",
+      "production_verified_revision": 1,
+      "last_verified_at": "2026-12-09T16:39:59Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-09&revision=1",
+      "production_commit": "ef817225f4baa97ab03363e458fcdac60add57c4",
+      "production_workflow_run_id": 48337444634,
+      "githack_workflow_run_id": 48337444689,
+      "verification_scope": "Exact main ef817225f4baa97ab03363e458fcdac60add57c4 passed Cloudflare workflow 48337444634 attempt 2: 528 exact HTTP assets per hostname on three hosts, 64 immutable editions and 36 receipts; hosted browser confirmed the newest exact permalink, responsive navigation, archive rendering and Games checks. Catalog/GitHack workflow 48337444689 passed. Workflow completed 2026-12-09T16:39:59Z. Direct independent public retrieval unavailable (DNS failure); verification based on actual hosted HTTP/browser logs and independently recomputed edition and staging SHA-256. Edition SHA-256 07eb8de467609cfa6498d7398d0560b8d1c24585529a7bd5edd4d54f7dd590bf, 36112 UTF-8 bytes."
     }
   ]
 }
