@@ -3294,6 +3294,78 @@
       "production_workflow_run_id": 48095001665,
       "githack_workflow_run_id": 48095001779,
       "verification_scope": "Exact main bf1e296273fd0cfada469ab4de534fb1a2c495dc passed Cloudflare workflow 48095001665 on December 8, 2026: 527 exact HTTP assets per hostname on three hosts; downloaded hosted production reports confirm 5,047 site checks, 3,233 design checks, 70 Games and 40 native Games checks. Newest immutable permalink and all selected edition titles verified by hosted browser. Catalog/GitHack workflow 48095001779 passed 655 Node tests and reproducible generated pages/offline. Production workflow completed at 2026-12-08T16:07:50Z. Direct independent public retrieval unavailable (DNS failure); verification based on hosted HTTP/browser reports and independent immutable edition SHA-256 and staging hash recomputation. Edition SHA-256 068ff1cc15d51b6c768765eaa4126a35b86e5127611dfe4d46895e73214820ce, 35350 UTF-8 bytes."
+    },
+    {
+      "batch_id": "atlas-daily-20261209-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "3f4912daa7619599d676ab2ead9aa4fe990688c3",
+      "source_batch_path": "daily-queue/batches/2026-12-09-atlas-daily-20261209-source-review-a.json",
+      "source_batch_sha256": "38fe669cc766f4199a002f616e1cc15dcb1db7c9aed3e2e95fb01fbd2a7f5c09",
+      "source_batch_bytes": 49446,
+      "edition_date": "2026-12-09",
+      "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_recent_archive_dedup_primary_source_review",
+      "status": "partially_prepared_13_news_5_catalog_deferred",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-09-v1",
+      "accepted_news_ids": [
+        "ai-news-arxiv-2612-13684",
+        "ai-news-arxiv-2612-13667",
+        "ai-news-arxiv-2612-13623",
+        "ai-news-arxiv-2612-13589",
+        "ai-news-arxiv-2612-13650",
+        "ai-news-arxiv-2612-13532",
+        "ai-news-arxiv-2612-13474",
+        "ai-news-world-labs-atlas-technical-report-2026-12-08",
+        "ai-news-google-nano-banana-3-2026-12-08",
+        "ai-news-microsoft-ai-safety-policy-proposal-2026-12-08",
+        "ai-news-llamacpp-b13077-2026-12-08",
+        "ai-news-mecka-series-c-2026-12-08",
+        "ai-news-openbmb-minicpm5-15b-a2-5b"
+      ],
+      "source_news_ids": [
+        "ai-news:arxiv:2612.13684",
+        "ai-news:arxiv:2612.13667",
+        "ai-news:arxiv:2612.13623",
+        "ai-news:arxiv:2612.13589",
+        "ai-news:arxiv:2612.13650",
+        "ai-news:arxiv:2612.13532",
+        "ai-news:arxiv:2612.13474",
+        "ai-news:world-labs:atlas-technical-report:2026-12-08",
+        "ai-news:google:nano-banana-3:2026-12-08",
+        "ai-news:microsoft:ai-safety-policy-proposal:2026-12-08",
+        "ai-news:llamacpp:b13077:2026-12-08",
+        "ai-news:mecka:series-c:2026-12-08",
+        "ai-news:openbmb:minicpm5-15b-a2-5b"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:amphionlive-1:2026-12-09",
+        "tech-proposal:openbmb-minicpm5-15b-a2-5b:2026-12-09",
+        "tech-proposal:world-labs-atlas:2026-12-09",
+        "term-proposal:full-duplex-voice-interaction:2026-12-09",
+        "term-proposal:covisibility:2026-12-09"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 13,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 5,
+        "technology_updated": 0
+      },
+      "review_notes": "35 prior queue entries reconcile with ledger IDs and SHA-256; seven recent archive editions independently hash-checked and compared by source URL; receipt news IDs checked. Seven abstracts and dated listings, World Labs, Google, Microsoft, llama.cpp, Mecka and OpenBMB pages reopened. Unknown MiniCPM5 publication date preserved. Catalog alias/relationship audit and reproducible generated catalog integration not completed; all five proposals deferred. No new catalog records. Public deployment not yet verified.",
+      "publication_history": [
+        {
+          "edition": "2026-12-09-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-09T15:29:57Z",
+          "note": "SHA-256 07eb8de467609cfa6498d7398d0560b8d1c24585529a7bd5edd4d54f7dd590bf, 36112 UTF-8 bytes. Hosted CI and public view required; do not advance verified clock."
+        }
+      ]
     }
   ]
 }

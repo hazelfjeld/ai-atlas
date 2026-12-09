@@ -1,0 +1,741 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-09",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-09T15:29:57Z",
+  "coverage": {
+    "start": "2026-12-08T12:44:40.187Z",
+    "end": "2026-12-09T14:30:11.750Z",
+    "status": "partial",
+    "note": "Seven arXiv abstracts and dated listings and six first-party release, policy, research, funding or model-card pages independently reviewed. Seven reports were listed December 9; five are December 8 catch-up, one has no independently established publication date. Three technology and two terminology proposals remain deferred pending full alias and relationship checks and reproducible catalog integration. Author/vendor results are not independently replicated. Partial coverage; no collector cutoff or verified publication clock advanced.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/2612.13684",
+        "publisher": "Research authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://github.com/AmphionTeam/AmphionLive",
+        "publisher": "Amphion Team",
+        "type": "official project documentation",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": false
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.13667",
+        "publisher": "Research authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.13623",
+        "publisher": "Research authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.13589",
+        "publisher": "Research authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.13650",
+        "publisher": "Research authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.13532",
+        "publisher": "Research authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.13474",
+        "publisher": "Research authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://worldlabs.ai/blog/atlas-paper",
+        "publisher": "World Labs",
+        "type": "first-party technical report",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.12474",
+        "publisher": "Research authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": false
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "publisher": "Google",
+        "type": "official release announcement",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+        "publisher": "Microsoft",
+        "type": "corporate policy proposal",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13077",
+        "publisher": "llama.cpp maintainers",
+        "type": "tagged release notes",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://www.mecka.ai/news",
+        "publisher": "Mecka",
+        "type": "company newsroom announcement",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/",
+        "publisher": "Forbes",
+        "type": "independent reporting (summary access)",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": false
+      },
+      {
+        "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+        "publisher": "OpenBMB",
+        "type": "official model card",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://huggingface.co/docs/transformers/main/model_doc/minicpm5_moe",
+        "publisher": "Hugging Face",
+        "type": "official framework documentation",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": false
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "publisher": "arXiv",
+        "type": "recent announcement listing",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/recent",
+        "publisher": "arXiv",
+        "type": "recent announcement listing",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://arxiv.org/list/cs.RO/recent",
+        "publisher": "arXiv",
+        "type": "recent announcement listing",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": true
+      },
+      {
+        "url": "https://huggingface.co/blog",
+        "publisher": "Hugging Face",
+        "type": "community discovery listing",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": false
+      },
+      {
+        "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+        "publisher": "Salesforce",
+        "type": "already published; excluded",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": false
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases",
+        "publisher": "llama.cpp maintainers",
+        "type": "release listing",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": false
+      },
+      {
+        "url": "https://www.nextplatform.com/hpc/2026/12/08/taccs-sagebrush-cluster-is-all-about-flexible-ai-inference-for-science/5315381",
+        "publisher": "The Next Platform",
+        "type": "industry reporting; older event excluded",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": false
+      },
+      {
+        "url": "https://tacc.utexas.edu/news/latest-news/2026/11/18/tacc-launches-sagebrush-an-always-on-ai-inference-service-for-the-nations-open-science-community/",
+        "publisher": "TACC",
+        "type": "primary older announcement; not a new launch",
+        "status": "success",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "method": "Opened source page, abstract, documentation, or dated listing; no artifact execution.",
+        "publisher_reopened": false
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=3",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "error": "Metadata API inaccessible; sampled recent listings instead."
+      },
+      {
+        "url": "https://amphionlive.github.io/",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "error": "Demo page inaccessible; report and GitHub documentation accessible."
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/modelbest-and-openbmb-release-minicpm5-15b-a2-5b-the-first-on-device-model-to-reach-gold-medal-level-at-both-the-imo-and-the-cmo-302961386.html",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-09T14:30:11.750Z",
+        "error": "Indexed press release was found but opening failed. Exact launch date and claimed contest results not independently verified; use accessible model card and framework docs."
+      }
+    ]
+  },
+  "tldr": [
+    "Research in this edition spans concurrent speech and tools, causal-label probing, toxicity measurement, diffusion-model trajectory search, delayed evaluation and tactile or recovery-aware robotics.",
+    "December 8 catch-up includes World Labs' technical report, Google's image editing launch, Microsoft's policy proposal, sparse CUDA decoding and a company-reported robotics funding round. An undated MiniCPM5 model card is also reviewed; catalog proposals remain pending."
+  ],
+  "news": [
+    {
+      "id": "ai-news-arxiv-2612-13684",
+      "title": "AmphionLive enables overlapping speech, listening and tool calls",
+      "category": "audio",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM",
+        "Audio",
+        "Agents"
+      ],
+      "summary": "AmphionLive adapts text backbones into a voice frontend with 1.7B, 4B and 9B variants. Its turn controller acts at 80 ms intervals, while a separate speech component and tool delegation can operate concurrently.",
+      "why_it_matters": "An open local voice stack permits research on interruption handling and conversational agents without making speech wait for each tool call.",
+      "caveat": "80 ms is a decision interval, not end-to-end response latency. The repository's hardware figures and benchmark rankings are author-reported; model and dataset licenses and tool permissions need separate checks.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "v1 preprint; abstract reviewed; no independent execution",
+      "source_url": "https://arxiv.org/abs/2612.13684",
+      "publication_date": "2026-12-09",
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-09T14:30:11.750Z",
+      "added_to_atlas_at": "2026-12-09T15:29:57Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.13684",
+      "publication_date_precision": "day (December 9 arXiv announcement listing)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13684",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://github.com/AmphionTeam/AmphionLive",
+          "publisher": "Amphion Team",
+          "type": "official project documentation"
+        }
+      ],
+      "publication_date_note": "Submitted December 8 UTC; listed December 9. Earlier external release not established.",
+      "submission_time_utc": "2026-12-08T18:56:50Z",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news-arxiv-2612-13667",
+      "title": "Linear probes recover causal-task labels that models fail to express",
+      "category": "interpretability",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Evaluation"
+      ],
+      "summary": "A non-archival workshop paper reports balanced accuracy of 91.2% and 88.3% for linear probes on two instruct models, versus 50% and 53% for their ordinary answers on the evaluated task.",
+      "why_it_matters": "Separating what can be decoded from what the model outputs may help diagnose reasoning failures.",
+      "caveat": "Probe success is correlational; it does not prove that a model actually reasons causally or that intervening on the representation would repair behavior.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "v1 preprint; abstract reviewed; no independent execution",
+      "source_url": "https://arxiv.org/abs/2612.13667",
+      "publication_date": "2026-12-09",
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-09T14:30:11.750Z",
+      "added_to_atlas_at": "2026-12-09T15:29:57Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.13667",
+      "publication_date_precision": "day (December 9 arXiv announcement listing)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13667",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "publication_date_note": "Submitted December 8 UTC; listed December 9. Earlier external release not established.",
+      "submission_time_utc": "2026-12-08T18:46:57Z",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news-arxiv-2612-13623",
+      "title": "Toxicity evaluation audit calls for traceable measurement instruments",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Safety",
+        "Reproducibility"
+      ],
+      "summary": "An audit of 8,215 papers and 21,729 instrument uses finds only 11.3% identify the measurement instrument at the needed version or date; 6.8% also specify the configuration. The authors introduce the ToxTrace reporting schema.",
+      "why_it_matters": "Explicit measurement provenance can make safety scores more comparable and auditable across model and API updates.",
+      "caveat": "These are author-reported census and survey findings. Reproducibility and measurement validity are distinct; archived toxicity scores can still be biased or invalid.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "v1 preprint; abstract reviewed; no independent execution",
+      "source_url": "https://arxiv.org/abs/2612.13623",
+      "publication_date": "2026-12-09",
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-09T14:30:11.750Z",
+      "added_to_atlas_at": "2026-12-09T15:29:57Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.13623",
+      "publication_date_precision": "day (December 9 arXiv announcement listing)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13623",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "publication_date_note": "Submitted December 8 UTC; listed December 9. Earlier external release not established.",
+      "submission_time_utc": "2026-12-08T18:12:27Z",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news-arxiv-2612-13589",
+      "title": "ReTrace searches diffusion-language generation paths to correct factual errors",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Diffusion",
+        "Safety"
+      ],
+      "summary": "ReTrace uses evidence from a completed denoising trajectory to decide which earlier generation states to revisit. On Dream/SimpleQA the authors report accuracy moving from 2.66% to 9.35%, with 60 errors repaired and two previously correct answers damaged.",
+      "why_it_matters": "Iterative language generation provides an opportunity to revise earlier choices without changing weights or retrieving external facts.",
+      "caveat": "Absolute accuracy remains low in this example; additional search costs compute and cannot replace external fact verification.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "v1 preprint; abstract reviewed; no independent execution",
+      "source_url": "https://arxiv.org/abs/2612.13589",
+      "publication_date": "2026-12-09",
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-09T14:30:11.750Z",
+      "added_to_atlas_at": "2026-12-09T15:29:57Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.13589",
+      "publication_date_precision": "day (December 9 arXiv announcement listing)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13589",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "publication_date_note": "Submitted December 8 UTC; listed December 9. Earlier external release not established.",
+      "submission_time_utc": "2026-12-08T17:48:11Z",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news-arxiv-2612-13650",
+      "title": "Delayed outcomes can reverse offline conversion-model comparisons",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "ML",
+        "Information retrieval",
+        "Evaluation"
+      ],
+      "summary": "A study using Criteo data reports that comparing models before conversion labels mature can systematically favor the worse model. It proposes requiring agreement between two bias corrections before selecting a winner.",
+      "why_it_matters": "The result matters for recommendation and advertising systems where outcomes arrive days after predictions.",
+      "caveat": "Replay results depend on the observed delays and assumptions; simultaneous shifts in conversion rate and timing may still defeat both corrections.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "v1 preprint; abstract reviewed; no independent execution",
+      "source_url": "https://arxiv.org/abs/2612.13650",
+      "publication_date": "2026-12-09",
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-09T14:30:11.750Z",
+      "added_to_atlas_at": "2026-12-09T15:29:57Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.13650",
+      "publication_date_precision": "day (December 9 arXiv announcement listing)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13650",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "publication_date_note": "Submitted December 8 UTC; listed December 9. Earlier external release not established.",
+      "submission_time_utc": "2026-12-08T18:35:04Z",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news-arxiv-2612-13532",
+      "title": "TouchCompass adds tactile feedback across robot-control timescales",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Robotics",
+        "Multimodal"
+      ],
+      "summary": "The proposed system combines slow predictions of visual and tactile observations with fast touch-driven action corrections and an intermediate feedback state for the next action chunk. The authors report a 73.75 mean task score, increasing to 79.75 after additional pretraining.",
+      "why_it_matters": "Contact sensing may let manipulation policies correct errors that cameras alone cannot reveal.",
+      "caveat": "Task scores are benchmark-specific, not general success percentages. Hardware, sensor calibration, unseen tasks and safe physical deployment require separate validation.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "v1 preprint; abstract reviewed; no independent execution",
+      "source_url": "https://arxiv.org/abs/2612.13532",
+      "publication_date": "2026-12-09",
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-09T14:30:11.750Z",
+      "added_to_atlas_at": "2026-12-09T15:29:57Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.13532",
+      "publication_date_precision": "day (December 9 arXiv announcement listing)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13532",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "publication_date_note": "Submitted December 8 UTC; listed December 9. Earlier external release not established.",
+      "submission_time_utc": "2026-12-08T17:13:06Z",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news-arxiv-2612-13474",
+      "title": "CoEvoDAgger learns robot recovery skills from reversible failures",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Robotics",
+        "Agents",
+        "Imitation learning"
+      ],
+      "summary": "A teacher agent searches reversible simulator states, retains successful repair strategies and hands control back to the student after local recovery. Recovered demonstrations are then used for retention-aware student fine-tuning.",
+      "why_it_matters": "The approach tries to reduce repeated expensive teacher interventions while collecting useful examples of failure recovery.",
+      "caveat": "Simulated rollback cannot be assumed safe or available in real physical systems. The reported transfer and physical task results are limited to the authors' environments.",
+      "review_status": "publisher_reviewed_preprint_abstract",
+      "release_status": "v1 preprint; abstract reviewed; no independent execution",
+      "source_url": "https://arxiv.org/abs/2612.13474",
+      "publication_date": "2026-12-09",
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-09T14:30:11.750Z",
+      "added_to_atlas_at": "2026-12-09T15:29:57Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.13474",
+      "publication_date_precision": "day (December 9 arXiv announcement listing)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13474",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "publication_date_note": "Submitted December 8 UTC; listed December 9. Earlier external release not established.",
+      "submission_time_utc": "2026-12-08T16:33:14Z",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news-world-labs-atlas-technical-report-2026-12-08",
+      "title": "World Labs details a unified 3D reconstruction and generation model",
+      "category": "multimodal",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Vision",
+        "World models",
+        "Robotics"
+      ],
+      "summary": "The technical report describes a 14B model that generates camera-conditioned views through framewise diffusion. It presents a hierarchy for long view sequences and an explicit 3D prediction variant.",
+      "why_it_matters": "Reconstruction and generation can share training and infrastructure, with applications to scene editing and robot simulation.",
+      "caveat": "The model was introduced in September and released through apps and APIs in November. The December 8 report is new, not the original product launch. Long sequences still drift; high-frame-rate videos can flicker. Code and weight release in early 2027 is a plan, not verified availability.",
+      "review_status": "publisher_reviewed_first_party_technical_report",
+      "release_status": "technical report; existing hosted product; open weights planned",
+      "source_url": "https://worldlabs.ai/blog/atlas-paper",
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-09T14:30:11.750Z",
+      "added_to_atlas_at": "2026-12-09T15:29:57Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:world-labs:atlas-technical-report:2026-12-08",
+      "publication_date_precision": "day",
+      "sources": [
+        {
+          "url": "https://worldlabs.ai/blog/atlas-paper",
+          "publisher": "World Labs",
+          "type": "first-party technical report"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.12474",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "publication_date_note": "Technical report date; initial API/app availability November 12, 2026.",
+      "submission_time_utc": "2026-12-08T04:55:21Z",
+      "version": "technical report v1"
+    },
+    {
+      "id": "ai-news-google-nano-banana-3-2026-12-08",
+      "title": "Nano Banana 3 adds object-level image editing and layered exports",
+      "category": "multimodal",
+      "tags": [
+        "AI",
+        "DL",
+        "Vision",
+        "Image generation",
+        "API"
+      ],
+      "summary": "Google announced a new image model with targeted edits, editable layers, transparency and improved consistency between editing turns. SVG export is available through selected product surfaces.",
+      "why_it_matters": "Structured editing could reduce the need to regenerate a whole scene for local changes and improve handoff to designers.",
+      "caveat": "Feature availability varies across products. Exact fidelity, pricing and rollout eligibility were not independently tested; vendor quality claims are not comparative proof.",
+      "review_status": "publisher_reviewed_first_party_product_announcement",
+      "release_status": "announced for Gemini app, Flow and Gemini API; feature-dependent rollout",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-09T14:30:11.750Z",
+      "added_to_atlas_at": "2026-12-09T15:29:57Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:google:nano-banana-3:2026-12-08",
+      "publication_date_precision": "day",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "publisher": "Google",
+          "type": "official release announcement"
+        }
+      ],
+      "version": "3"
+    },
+    {
+      "id": "ai-news-microsoft-ai-safety-policy-proposal-2026-12-08",
+      "title": "Microsoft proposes five steps for frontier AI governance",
+      "category": "governance",
+      "tags": [
+        "AI",
+        "LLM",
+        "Safety",
+        "Governance",
+        "Security"
+      ],
+      "summary": "Microsoft calls for legal constraints on dangerous capabilities, government model evaluation, provider-side misuse prevention, incident response and international cooperation.",
+      "why_it_matters": "The proposal illustrates how one major developer wants technical safety testing and legal oversight to intersect.",
+      "caveat": "Corporate advocacy, not enacted legislation, independent verification of claimed incidents, or a new safety incident. Proposals have competing privacy, competition and feasibility considerations.",
+      "review_status": "publisher_reviewed_first_party_policy_proposal",
+      "release_status": "published corporate position",
+      "source_url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-09T14:30:11.750Z",
+      "added_to_atlas_at": "2026-12-09T15:29:57Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:microsoft:ai-safety-policy-proposal:2026-12-08",
+      "publication_date_precision": "day",
+      "sources": [
+        {
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+          "publisher": "Microsoft",
+          "type": "corporate policy proposal"
+        }
+      ]
+    },
+    {
+      "id": "ai-news-llamacpp-b13077-2026-12-08",
+      "title": "llama.cpp extends sparse CUDA decoding to quantized KV caches",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Quantization",
+        "CUDA"
+      ],
+      "summary": "The b13077 change enables selected-row conversion for supported q8_0 key/value caches before sparse attention, rather than converting the entire cache for that path. Multi-stream configurations retain a fallback.",
+      "why_it_matters": "Supported sparse-attention models may avoid unnecessary work at long context depths.",
+      "caveat": "Tagged build notes are not performance measurements; hardware, model architecture and cache layout determine whether the path applies.",
+      "review_status": "publisher_reviewed_tagged_release_notes",
+      "release_status": "tagged build; not tested",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13077",
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-09T14:30:11.750Z",
+      "added_to_atlas_at": "2026-12-09T15:29:57Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:llamacpp:b13077:2026-12-08",
+      "publication_date_precision": "day",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13077",
+          "publisher": "llama.cpp maintainers",
+          "type": "tagged release notes"
+        }
+      ],
+      "publication_date_note": "GitHub displays 08 Dec 15:26; timezone not established.",
+      "version": "b13077"
+    },
+    {
+      "id": "ai-news-mecka-series-c-2026-12-08",
+      "title": "Mecka reports $126 million for robotics data collection",
+      "category": "industry",
+      "tags": [
+        "AI",
+        "ML",
+        "Robotics",
+        "Data",
+        "Industry"
+      ],
+      "summary": "Mecka's newsroom reports a Series C led by Lightspeed, with a stated valuation of $1.4 billion. Its business focuses on training data and infrastructure for physical AI.",
+      "why_it_matters": "Investment in demonstration collection and processing highlights the importance of embodied training data alongside robot hardware.",
+      "caveat": "Funding and valuation are reported by the company's newsroom, which links to Forbes. Detailed independent financial diligence was not performed.",
+      "review_status": "publisher_reviewed_company_reported_funding",
+      "release_status": "reported funding round",
+      "source_url": "https://www.mecka.ai/news",
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-09T14:30:11.750Z",
+      "added_to_atlas_at": "2026-12-09T15:29:57Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:mecka:series-c:2026-12-08",
+      "publication_date_precision": "day",
+      "sources": [
+        {
+          "url": "https://www.mecka.ai/news",
+          "publisher": "Mecka",
+          "type": "company newsroom announcement"
+        },
+        {
+          "url": "https://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/",
+          "publisher": "Forbes",
+          "type": "independent reporting (summary access)"
+        }
+      ]
+    },
+    {
+      "id": "ai-news-openbmb-minicpm5-15b-a2-5b",
+      "title": "MiniCPM5 uses sparse experts and prefetch routing for local agents",
+      "category": "models",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM",
+        "MoE",
+        "Edge AI"
+      ],
+      "summary": "The official model card lists a 15B-total, 2.5B-active model and several quantized formats. OpenBMB reports 30 tokens/s with roughly 3 GB RAM on an iPhone 18 Pro Max using its optimized setup.",
+      "why_it_matters": "Expert prefetching and low-bit storage may make a larger sparse model useful on constrained devices.",
+      "caveat": "The speed and memory figures are vendor-reported on a specific optimized device; memory use is not total model storage. The exact launch date remains unverified, so the record is undated.",
+      "review_status": "publisher_reviewed_official_model_card_undated",
+      "release_status": "model artifacts listed; first-publication date pending verification",
+      "source_url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "publication_date": null,
+      "event_date": null,
+      "discovered_at": "2026-12-09T14:30:11.750Z",
+      "added_to_atlas_at": "2026-12-09T15:29:57Z",
+      "collection_classification": "undated",
+      "source_record_id": "ai-news:openbmb:minicpm5-15b-a2-5b",
+      "publication_date_precision": "unknown",
+      "sources": [
+        {
+          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+          "publisher": "OpenBMB",
+          "type": "official model card"
+        },
+        {
+          "url": "https://huggingface.co/docs/transformers/main/model_doc/minicpm5_moe",
+          "publisher": "Hugging Face",
+          "type": "official framework documentation"
+        }
+      ],
+      "publication_date_note": "Release reportedly December 4; model card undated, press-release full page inaccessible. Transformers documentation indicates architecture contribution November 30.",
+      "version": "15B-A2.5B"
+    }
+  ],
+  "technologies": [],
+  "terms": [],
+  "site_changes": [],
+  "corrections": []
+}
