@@ -33,5 +33,12 @@ test('shared recovery styling includes all four workspaces and stays synchronize
   assert.ok(block.includes('var(--atlas-control-surface)'));
   assert.ok(block.includes(':focus-visible'));
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css));
-  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(read('app.js').replace('href="technology/index.html"', 'href="#/technologies"').replace(/<\/script/g,'<\\/script')));
+  const workspace = read('app.js');
+  const archiveLink = 'href="whats-new.html"';
+  const offlineArchiveLink = 'href="https://aiupdates.app/whats-new.html" title="Online daily archive; internet required"';
+  assert.ok(workspace.includes(archiveLink));
+  // Match the offline builder's intentional route rewrites, keeping full-script parity.
+  const offlineWorkspace = workspace.replaceAll('href="technology/index.html"', 'href="#/technologies"')
+    .replaceAll(archiveLink, offlineArchiveLink).replace(/<\/script/g,'<\\/script');
+  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(offlineWorkspace));
 });
