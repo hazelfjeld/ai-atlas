@@ -17,7 +17,9 @@ test('Discover and native forms share input constraints and accessible search na
   assert.equal(field.type, 'search');
   assert.equal(field.maxLength, 200);
   assert.equal(field.autocomplete, 'off');
-  assert.equal(field.placeholder, 'Search tools, research, concepts…');
+  assert.equal(field.placeholder, 'Search AI Updates');
+  assert.match(read('index.html'), /id="global-query"[^>]*placeholder="Search AI Updates"/);
+  assert.match(read('downloads/Atlas_Demo_Offline.html'), /id="global-query"[^>]*placeholder="Search AI Updates"/);
   assert.match(script, /if \(discoverField\) configureSharedSearchField\(discoverForm, discoverField\)/);
   assert.match(script, /configureSharedSearchField\(form, field\);/);
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(script));

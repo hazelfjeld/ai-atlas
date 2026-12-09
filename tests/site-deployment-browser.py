@@ -5485,6 +5485,31 @@ with sync_playwright() as p:
                         scheme+'-'+str(width)+'.png')))
         bar_context.close()
 
+    # The same live search prompt must fit the shared narrow header without
+    # shrinking its type or removing the functional submit/menu controls.
+    for scheme in ('light', 'dark'):
+        prompt_context = browser.new_context(color_scheme=scheme, reduced_motion='reduce')
+        prompt_page = prompt_context.new_page()
+        for width in (320, 390, 768, 1280):
+            prompt_page.set_viewport_size({'width': width, 'height': 844})
+            for route in ('index.html', 'whats-new.html', 'research.html',
+                          'playbooks.html', 'technologies.html', 'games.html',
+                          'terms/MLD-0002-ablation-study.html',
+                          'technology/TECH-0216-pytorch.html', 'about.html'):
+                prompt_page.goto(base + route)
+                field = prompt_page.locator('#global-query, .site-mobile-chrome__search-input').first
+                field.wait_for(state='visible')
+                check('Shared search prompt fits '+route+' '+scheme+' '+str(width),
+                      field.evaluate("""el => {
+                          const style = getComputedStyle(el);
+                          const canvas = document.createElement('canvas').getContext('2d');
+                          canvas.font = style.font;
+                          return el.placeholder === 'Search AI Updates'
+                              && el.getAttribute('aria-label') === 'Search AI Updates'
+                              && canvas.measureText(el.placeholder).width <= el.clientWidth + 1;
+                      }"""))
+        prompt_context.close()
+
     # News collection headings and long-form reference subsections have the
     # same narrative role. Compare actual rendered type, not card headlines.
     for scheme in ('light', 'dark'):
