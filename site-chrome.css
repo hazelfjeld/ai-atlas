@@ -2224,7 +2224,8 @@ main .discover-heading h1{margin-block-start:0}
 /* Keep actual empty-result messages in the same full-width reading panel as
    the main workspace. Native filters retain their existing reset actions. */
 .app-shell .empty,
-body:has(.site-chrome) :is(#tech-results,#results,#playbook-results) > .empty{
+body:has(.site-chrome) :is(#tech-results,#results,#playbook-results) > .empty,
+body:has(.site-chrome) #edition-content > .collection-empty{
   grid-column:1/-1;
   box-sizing:border-box;
   min-width:0;
@@ -2239,7 +2240,8 @@ body:has(.site-chrome) :is(#tech-results,#results,#playbook-results) > .empty{
   overflow-wrap:anywhere;
 }
 .app-shell .empty p,
-body:has(.site-chrome) :is(#tech-results,#results,#playbook-results) > p.empty{
+body:has(.site-chrome) :is(#tech-results,#results,#playbook-results) > p.empty,
+body:has(.site-chrome) #edition-content > p.collection-empty{
   color:var(--atlas-control-muted);
   font-size:13px;
   line-height:1.6;

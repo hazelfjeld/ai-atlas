@@ -258,7 +258,7 @@ function render(){
   content.append(s);
  }
  $('filter-results').textContent='Showing '+visible+' of '+total+' records in the selected collection'+(topic!=='all'||review!=='all'||source!=='all'||publication!=='all'||query.trim()?' matching your filters.':'.');
- if(!visible&&(topic!=='all'||review!=='all'||source!=='all'||publication!=='all'||query.trim()))content.append(element('div','No entries match those filters. Try a broader topic or search. This is not a claim that no AI news occurred.','empty'));
+ if(!visible&&(topic!=='all'||review!=='all'||source!=='all'||publication!=='all'||query.trim()))content.append(element('p','No entries match those filters. Try a broader topic or search. This is not a claim that no AI news occurred.','empty collection-empty'));
  syncVerifiedUrl();
  // An older verified edition may be filtered while a new revision is loading;
  // only the current revision request may clear its loading announcement.
