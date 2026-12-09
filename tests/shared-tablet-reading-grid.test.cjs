@@ -21,7 +21,10 @@ test('The daily archive follows the shared tablet reading grid with usable filte
   const css = read('site-chrome.css');
   const block = css.split('/* atlas-tablet-reading-grid:begin */')[1].split('/* atlas-tablet-reading-grid:end */')[0];
   assert.ok(block.includes('.shell:has(> .site-chrome.top) > main > header#main{gap:16px}'));
-  assert.ok(block.includes('.shell:has(> .site-chrome.top) #edition-refine > .controls{grid-template-columns:repeat(2,minmax(0,1fr))}'));
+  const toolbar = css.split('/* atlas-shared-collection-toolbar-layout:begin */')[1].split('/* atlas-shared-collection-toolbar-layout:end */')[0];
+  assert.ok(toolbar.includes('#edition-refine > .controls){\n    display:flex;\n    flex-wrap:wrap;'));
+  assert.ok(toolbar.includes('#edition-refine > .controls > label{flex-basis:max(13rem,calc((100% - 26px)/3))}'));
+  assert.ok(!block.includes('#edition-refine > .controls'), 'no competing viewport grid for archive filters');
   const archive = read('whats-new.html');
   assert.match(archive, /<details class="edition-filter-disclosure" id="edition-refine" open>/);
   assert.ok(archive.includes('id="edition-content"'));

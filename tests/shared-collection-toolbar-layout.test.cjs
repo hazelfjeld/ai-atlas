@@ -8,7 +8,7 @@ test('native collection toolbars share a search-first layout sized by available 
   const css = read('site-chrome.css');
   const block = css.split('/* atlas-shared-collection-toolbar-layout:begin */')[1]?.split('/* atlas-shared-collection-toolbar-layout:end */')[0];
   assert.ok(block);
-  const group = 'body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters)';
+  const group = 'body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters,#edition-refine > .controls)';
   assert.ok(block.includes('@media screen{'));
   assert.ok(block.includes(group + '{\n    display:flex;\n    flex-wrap:wrap;'));
   assert.ok(block.includes(group + ' > label{\n    flex:1 1 12rem;\n    min-width:0;'));
@@ -22,7 +22,8 @@ test('native collection controls retain search, filter and action DOM order', ()
     ['technologies.html',['tech-search','tech-section','tech-tag','tech-stage','tech-reset']],
     ['playbooks.html',['search','tag','reset','export']],
     ['research.html',['query','topic','kind','reset']],
-    ['games.html',['query','topic','tag','level','reset-filters']]
+    ['games.html',['query','topic','tag','level','reset-filters']],
+    ['whats-new.html',['edition-select','edition-search','reset-filters','section-filter','topic-filter','publication-filter','evidence-filter','source-filter','export-verified']]
   ]) {
     const html = read(file);
     let previous = -1;
@@ -47,4 +48,18 @@ test('embedded Games and standalone Games participate in the same collection too
   assert.equal(row,read('games.html').match(/<div class="filters">([\s\S]*?)<\/div>/)[1]);
   assert.match(row,/^<label class="search-label">Keyword<input id="query"/);
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(JSON.stringify('<div class="filters">'+row+'</div>').slice(1,-1)));
+});
+
+test('archive refinements use the shared toolbar, preserve native filter values and fit phones', () => {
+  const css = read('site-chrome.css');
+  const block = css.split('/* atlas-shared-collection-toolbar-layout:begin */')[1].split('/* atlas-shared-collection-toolbar-layout:end */')[0];
+  assert.ok(block.includes('#edition-refine > .controls > label{flex-basis:max(13rem,calc((100% - 26px)/3))}'));
+  assert.ok(block.includes('@media screen and (max-width:560px){\n  body:has(.site-chrome) #edition-refine > .controls > label{flex-basis:100%}'));
+  assert.doesNotMatch(block, /display\s*:\s*none|visibility\s*:\s*hidden/);
+  const html = read('whats-new.html');
+  for (const [id, values] of [['publication-filter',['all','same-day','catch-up','postdated','undated']],['section-filter',['all','news','technologies','terms','site_changes','corrections']]]) {
+    const options=html.split('<select id="'+id+'">')[1].split('</select>')[0];
+    assert.deepEqual([...options.matchAll(/<option value="([^"]+)">/g)].map(m=>m[1]), values);
+  }
+  assert.ok(html.includes('value="postdated">After edition date</option>'));
 });

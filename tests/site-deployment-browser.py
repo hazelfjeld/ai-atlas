@@ -3537,9 +3537,15 @@ with sync_playwright() as p:
     # Six archive filters used to stack into a long single column even on
     # 768px tablets. Keep a compact two-column layout there, but preserve
     # comfortable one-column controls on narrow phones.
-    filter_columns = """() => getComputedStyle(
-        document.querySelector('.controls')
-    ).gridTemplateColumns.trim().split(' ').length"""
+    filter_columns = """() => {
+        const toolbar = document.querySelector('#edition-refine > .controls');
+        const rows = new Map();
+        for (const label of toolbar.querySelectorAll(':scope > label')) {
+            const y = Math.round(label.getBoundingClientRect().bottom);
+            rows.set(y, (rows.get(y) || 0) + 1);
+        }
+        return Math.max(0, ...rows.values());
+    }"""
     page.set_viewport_size({'width':768,'height':1024})
     page.goto(base + 'whats-new.html')
     page.locator('#edition-search').wait_for()
@@ -3557,10 +3563,17 @@ with sync_playwright() as p:
                     const grid = document.querySelector('#edition-content .cards');
                     const header = document.querySelector('main > header#main');
                     const filters = document.querySelector('#edition-refine > .controls');
+                    const rows = new Map();
+                    for (const label of filters.querySelectorAll(':scope > label')) {
+                        const y = Math.round(label.getBoundingClientRect().bottom);
+                        rows.set(y, (rows.get(y) || 0) + 1);
+                    }
+                    const filterColumns = Math.max(0, ...rows.values());
                     const narrow = width <= 850;
                     return columns(grid) === (narrow ? 1 : 2)
                         && columns(header) === (narrow ? 1 : 2)
-                        && columns(filters) === (narrow ? 2 : 3)
+                        && getComputedStyle(filters).display === 'flex'
+                        && filterColumns === (width < 1000 ? 2 : 3)
                         && grid.querySelector('a[href^="https:"]') !== null
                         && document.documentElement.scrollWidth <= innerWidth + 1;
                   }''', width))
@@ -3613,6 +3626,18 @@ with sync_playwright() as p:
                   return search.bottom <= filters.top
                       && document.documentElement.scrollWidth <= innerWidth + 1;
               }"""))
+    # Check all static option labels, not merely the selected default.
+    for width in (320, 390, 768, 851, 1280):
+        page.set_viewport_size({'width':width,'height':1024})
+        check(f'{width}px archive static filter labels fit available control width', page.evaluate('''() => {
+            const canvas = document.createElement('canvas').getContext('2d');
+            return ['section-filter','topic-filter','publication-filter'].every(id => {
+                const el = document.getElementById(id), style = getComputedStyle(el);
+                canvas.font = style.font;
+                const available = el.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight) - 20;
+                return [...el.options].every(o => canvas.measureText(o.text).width <= available + 1);
+            });
+        }'''))
     page.set_viewport_size({'width':390,'height':844})
     expanded_panel = page.locator('main > .panel').bounding_box()
     check('390px news disclosure saves substantial vertical space before opening',

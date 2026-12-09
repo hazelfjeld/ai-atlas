@@ -2611,10 +2611,9 @@ html:not(.atlas-enhanced) :is(.sidebar-actions,.games-header__inner) > #theme-to
   .shell:has(> .site-chrome.research-site-chrome) #results{
     grid-template-columns:minmax(0,1fr);
   }
-  /* The dated archive uses the same available reading width; retain two
-     filter columns and move the edition metadata below its heading. */
+  /* The dated archive uses the same available reading width; move the
+     edition metadata below its heading. Filters use the shared toolbar. */
   .shell:has(> .site-chrome.top) > main > header#main{gap:16px}
-  .shell:has(> .site-chrome.top) #edition-refine > .controls{grid-template-columns:repeat(2,minmax(0,1fr))}
   /* Compact title-only index links can still use two columns when they fit. */
   .term-shell .reference-grid{
     grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));
@@ -2781,27 +2780,29 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
    navigation rail occupies part of the desktop viewport. Keep DOM order. */
 @media screen{
   .app-shell .atlas-games #setup > .filters,
-  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters){
+  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters,#edition-refine > .controls){
     display:flex;
     flex-wrap:wrap;
     gap:13px;
     align-items:end;
   }
   .app-shell .atlas-games #setup > .filters > label,
-  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters) > label{
+  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters,#edition-refine > .controls) > label{
     flex:1 1 12rem;
     min-width:0;
   }
+  /* Archive date and source labels need a wider available-width column. */
+  body:has(.site-chrome) #edition-refine > .controls > label{flex-basis:max(13rem,calc((100% - 26px)/3))}
   .app-shell .atlas-games #setup > .filters > label:has(> input[type="search"]),
-  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters) > label:has(> input[type="search"]){
+  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters,#edition-refine > .controls) > label:has(> input[type="search"]){
     flex-basis:100%;
   }
   .app-shell .atlas-games #setup > .filters > label > :is(input[type="search"],select),
-  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters) > label > :is(input[type="search"],select){
+  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters,#edition-refine > .controls) > label > :is(input[type="search"],select){
     max-width:none;
   }
   .app-shell .atlas-games #setup > .filters > button,
-  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters) > button{
+  body:has(.site-chrome) :is(.tech-controls,.playbook-tools,#collection > .controls,#setup > .filters,#edition-refine > .controls) > button{
     flex:0 0 auto;
     max-width:100%;
     white-space:normal;
@@ -2811,6 +2812,9 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
    native collection toolbars. Two 121px columns clip the selected value. */
 @media screen and (max-width:420px){
   .app-shell .toolbar .filter-row{grid-template-columns:minmax(0,1fr)}
+}
+@media screen and (max-width:560px){
+  body:has(.site-chrome) #edition-refine > .controls > label{flex-basis:100%}
 }
 /* atlas-shared-collection-toolbar-layout:end */
 
