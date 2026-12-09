@@ -17,6 +17,10 @@ test('Discover and native collections use one available-width grid on screen onl
 });
 test('collection grids keep real result containers, empty-state span and print behavior', () => {
   for (const [file, selector] of [['index.html','class="discovery-grid"'],['technologies.html','id="tech-results"'],['playbooks.html','id="playbook-results"'],['research.html','id="results"']]) assert.ok(read(file).includes(selector));
-  assert.match(read('site-chrome.css'), /:is\(#tech-results,#results,#playbook-results\) > \.empty\{\s*grid-column:1\/-1/);
+  const css = read('site-chrome.css');
+  const emptyBlock = css.split('/* atlas-shared-empty-state:begin */')[1]?.split('/* atlas-shared-empty-state:end */')[0];
+  assert.ok(emptyBlock);
+  assert.match(emptyBlock, /body:has\(\.site-chrome\) :is\(#tech-results,#results,#playbook-results\) > \.empty,\s*body:has\(\.site-chrome\) #edition-content > \.collection-empty\{\s*grid-column:1\/-1;/);
+  assert.doesNotMatch(emptyBlock, /display:\s*none|visibility:\s*hidden/);
   assert.match(read('technologies.html'), /@media print\{[^\n]*\.tech-grid\{display:block\}/);
 });
