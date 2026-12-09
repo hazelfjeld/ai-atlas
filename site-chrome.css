@@ -2102,6 +2102,7 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
    distinct, and let narrow cards wrap facts without losing text. */
 .story-body > .story-footer > span,
 .tech-shell .tech-card > .meta,
+.playbook-shell .playbook > .meta,
 .shell:has(> .site-chrome.research-site-chrome) .cards > .card > .card-top > time,
 #edition-content .item > .fact{
   font-size:12px;

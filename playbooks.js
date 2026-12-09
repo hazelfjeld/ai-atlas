@@ -16,7 +16,7 @@ function drawRecord(record) {
  const article = el('article', undefined, 'playbook'); article.id = record.id;
  const title = el('h2'); const anchor = el('a', record.title); anchor.href = '#' + record.id; title.append(anchor);
  const tags = el('div', undefined, 'tags'); record.tags.forEach(tag => tags.append(el('span', tag, 'tag')));
- article.append(el('span', record.id, 'pill'), title, el('p', record.problem), tags);
+ article.append(el('span', record.id, 'meta'), title, el('p', record.problem), tags);
  const details = el('details'); const summary = el('summary', 'Read steps, checks and tradeoffs'); details.append(summary);
  // A repeated title activation need not change the URL hash. Keep native
  // link navigation, but open the associated disclosure on ordinary activation.

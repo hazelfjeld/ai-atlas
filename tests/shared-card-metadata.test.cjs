@@ -19,3 +19,17 @@ test('Discover and catalog review overlines share readable metadata without chan
   const offline = read('downloads/Atlas_Demo_Offline.html');
   assert.ok(offline.includes(css) && offline.includes(brand));
 });
+
+test('Playbook identifiers reuse the shared neutral card facts, not status badges', () => {
+  const css = read('site-chrome.css');
+  const block = css.split('/* atlas-shared-card-secondary-facts:begin */')[1]?.split('/* atlas-shared-card-secondary-facts:end */')[0];
+  assert.ok(block);
+  assert.match(block, /\.tech-shell \.tech-card > \.meta,\s*\.playbook-shell \.playbook > \.meta,/);
+  for (const declaration of ['font-size:12px','line-height:1.5','color:var(--muted)','white-space:normal','overflow-wrap:anywhere']) {
+    assert.ok(block.includes(declaration), declaration);
+  }
+  const renderer = read('playbooks.js');
+  assert.ok(renderer.includes("article.append(el('span', record.id, 'meta'), title, el('p', record.problem), tags);"));
+  assert.ok(renderer.includes("field(details, 'Review status', record.status);"));
+  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes('<style>' + css + '</style>'));
+});

@@ -1280,6 +1280,10 @@ with sync_playwright() as p:
             play_title = compact_page.locator('.playbook-shell .playbook > h2').first
             play_title.wait_for(state='visible', timeout=45000)
             play_type = play_title.evaluate(compact_style)
+            play_identifier = compact_page.locator('#playbook-results .playbook > .meta').first
+            check('Playbook and Technology identifiers share secondary fact type '+compact_scheme+' '+str(compact_width),
+                  play_identifier.is_visible() and play_identifier.evaluate(compact_fact_style) == tech_fact
+                  and play_identifier.evaluate("el => el.textContent === el.parentElement.id && !el.classList.contains('pill') && getComputedStyle(el).borderTopWidth === '0px'"))
             if compact_width == 768:
                 check('Tablet Playbooks reading column ' + compact_scheme,
                       compact_page.locator('#playbook-results').evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length === 1"))
