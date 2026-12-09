@@ -328,7 +328,7 @@ function configureSharedSearchField(form, field) {
   form.setAttribute('aria-label', 'Search AI Updates');
   field.type = 'search';
   field.setAttribute('aria-label', 'Search AI Updates');
-  field.placeholder = 'Search AI Updates';
+  field.placeholder = 'Search';
   field.autocomplete = 'off';
   field.maxLength = 200;
 }

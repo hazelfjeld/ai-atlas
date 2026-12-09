@@ -5504,9 +5504,9 @@ with sync_playwright() as p:
                           const style = getComputedStyle(el);
                           const canvas = document.createElement('canvas').getContext('2d');
                           canvas.font = style.font;
-                          return el.placeholder === 'Search AI Updates'
+                          return el.placeholder === 'Search'
                               && el.getAttribute('aria-label') === 'Search AI Updates'
-                              && canvas.measureText(el.placeholder).width <= el.clientWidth + 1;
+                              && canvas.measureText(el.placeholder).width + 20 <= el.clientWidth + 1;
                       }"""))
         prompt_context.close()
 
