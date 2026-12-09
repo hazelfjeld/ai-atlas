@@ -1049,7 +1049,6 @@ test('all standalone page families share the Discover desktop sidebar frame', ()
     + '.shell:has(> .site-chrome.research-site-chrome) #results{ '
     + 'grid-template-columns:minmax(0,1fr); } '
     + '.shell:has(> .site-chrome.top) > main > header#main{gap:16px} '
-    + '.shell:has(> .site-chrome.top) #edition-refine > .controls{grid-template-columns:repeat(2,minmax(0,1fr))} '
     + '.term-shell .reference-grid{ grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); } }';
   assert.ok(tabletFrameGuard.includes(allowedTabletGrid), 'tablet exception must be content-grid-only');
   assert.ok(!tabletFrameGuard.replace(allowedTabletGrid, '').includes('@media (min-width:651px) and (max-width:850px)'), 'no other tablet breakpoint override may change the shared frame');
