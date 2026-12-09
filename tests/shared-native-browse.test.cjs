@@ -35,7 +35,7 @@ function hydrate(route,{focus=true,visible=true}={}){
 test('hydration retains explicit search destination and focused input without stealing focus',()=>{
  for(const route of ['index.html#/search','../index.html#/search']){
   const a=hydrate(route);const field=a.replacement.children.find(e=>e.tag==='input');
-  assert.equal(a.replacement.dataset.searchRoute,route);assert.equal(field.placeholder,'Search tools, research, concepts…');assert.equal(a.active,field);assert.equal(a.focusOptions.preventScroll,true);
+  assert.equal(a.replacement.dataset.searchRoute,route);assert.equal(field.placeholder,'Search');assert.equal(a.active,field);assert.equal(a.focusOptions.preventScroll,true);
   const b=hydrate(route,{focus:false});assert.equal(b.active,b.other);
   const c=hydrate(route,{visible:false});assert.equal(c.active,null);
  }
