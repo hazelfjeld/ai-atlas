@@ -647,8 +647,18 @@ function syncSharedDrawerIsolation() {
   }
 }
 // "toggle" is not reliably bubbling on <details>; capture it at the document.
+// A long drawer must start at its shared brand/primary destinations when
+// reopened, rather than retaining a previous visit's scrolled-down position.
+// Do not move the scroll position when focus is already inside the menu.
+function resetSharedDrawerScroll(drawer) {
+  const menu = drawer?.querySelector?.(':scope > .site-mobile-chrome__menu');
+  if (drawer?.open && menu && !menu.contains(document.activeElement)) menu.scrollTop = 0;
+}
 document.addEventListener('toggle', event => {
-  if (event.target?.matches?.('details.site-mobile-chrome__nav')) syncSharedDrawerIsolation();
+  if (event.target?.matches?.('details.site-mobile-chrome__nav')) {
+    syncSharedDrawerIsolation();
+    resetSharedDrawerScroll(event.target);
+  }
 }, true);
 // A desktop rail link can lose DOM focus when CSS hides the rail during a
 // desktop-to-mobile resize. Remember actual keyboard focus before the browser
@@ -663,6 +673,9 @@ document.addEventListener('focusin', event => {
   lastDesktopRailFocus = event.target?.closest?.('.site-chrome,#sidebar') ? event.target : null;
   lastMobileToggleFocus = event.target?.matches?.('details.site-mobile-chrome__nav summary')
     ? event.target : null;
+  // Keyboard wrap to the fixed outer toggle also restores the top of the rail.
+  if (event.target?.matches?.('details.site-mobile-chrome__nav > summary'))
+    resetSharedDrawerScroll(event.target.parentElement);
   lastSharedSearchFocus = event.target?.matches?.(
     '#global-query, .site-mobile-chrome__search-input, .site-mobile-chrome__search-submit'
   ) ? event.target : null;
