@@ -1645,6 +1645,18 @@ with sync_playwright() as p:
     no_script = browser.new_context(java_script_enabled=False, viewport={'width':320, 'height':844})
     scriptless = no_script.new_page()
     scriptless.goto(base + 'index.html#/overview')
+    scriptless_cdp = no_script.new_cdp_session(scriptless)
+
+    def scriptless_menu_name():
+        root = scriptless_cdp.send('DOM.getDocument')['root']['nodeId']
+        node = scriptless_cdp.send('DOM.querySelector', {
+            'nodeId': root, 'selector': '#discover-mobile-nav > summary',
+        })['nodeId']
+        nodes = scriptless_cdp.send('Accessibility.getPartialAXTree', {
+            'nodeId': node, 'fetchRelatives': False,
+        })['nodes']
+        return nodes[0].get('name', {}).get('value', '') if nodes else ''
+
     # Mobile intentionally gives its limited header space to real search;
     # the workspace title is visible in the shared desktop top bar. Both
     # breakpoints must preserve the script-free page identity and menu label.
@@ -1656,10 +1668,39 @@ with sync_playwright() as p:
             if width > 650 else True)
         check('Script-free Discover section-aware header at ' + str(width),
               header.get_attribute('data-page-label') == 'Discover'
-              and scriptless.locator('#discover-mobile-nav > summary').get_attribute('aria-label') == 'Toggle navigation · Discover'
+              and (scriptless_menu_name() == 'Toggle navigation · Discover' if width <= 650
+                   else scriptless.locator('#breadcrumb').inner_text() == 'Discover')
               and desktop_title
               and (width > 650 or scriptless.locator('#discover-mobile-nav > summary').is_visible()))
         scriptless.screenshot(path=str(out / f'discover-first-paint-{width}-nojs.png'))
+    # A no-script hash changes the visible desktop breadcrumb and the actual
+    # mobile disclosure's accessible name, not the stable native link set.
+    native_hash_contexts = (
+        ('dictionary', 'Concept dictionary'), ('terms', 'Concept dictionary'),
+        ('technologies', 'Technology profiles'), ('games', 'Games'),
+        ('safety', 'Safety observatory'), ('alerts', 'Safety observatory'),
+        ('papers', 'Research library'), ('compare', 'Compare tools'),
+        ('saved', 'Your notebook'), ('sources', 'Sources & coverage'),
+        ('coverage', 'Sources & coverage'), ('queue', 'Review queue'),
+        ('search', 'Search AI Updates'),
+    )
+    for width in (320, 390, 768, 1280):
+        scriptless.set_viewport_size({'width':width,'height':844})
+        for scheme in ('light', 'dark'):
+            scriptless.evaluate('(value) => { document.documentElement.dataset.theme = value; }', scheme)
+            for route, label in native_hash_contexts:
+                scriptless.evaluate('(value) => { location.hash = value; }', '#/' + route)
+                current = scriptless.locator('.nojs-primary-routes > .notice:target [aria-current="location"]')
+                check('Script-free native hash context ' + route + ' ' + scheme + ' ' + str(width),
+                      current.count() == 1 and current.inner_text() == label
+                      and (scriptless_menu_name() == 'Toggle navigation · ' + label if width <= 650
+                           else scriptless.locator('#breadcrumb').inner_text() == label))
+            scriptless.evaluate("location.hash = '#/overview'")
+            check('Script-free Discover context restored ' + scheme + ' ' + str(width),
+                  scriptless_menu_name() == 'Toggle navigation · Discover' if width <= 650
+                  else scriptless.locator('#breadcrumb').inner_text() == 'Discover')
+    scriptless.evaluate("document.documentElement.removeAttribute('data-theme')")
+    scriptless_cdp.detach()
     # Resume the existing mobile-drawer journey after checking desktop widths.
     scriptless.set_viewport_size({'width':320,'height':844})
     scriptless.locator('#discover-mobile-nav > summary').click()

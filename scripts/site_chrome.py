@@ -607,6 +607,56 @@ def render_discover_mobile():
                            'href="#/overview">Discover', 1))
 
 
+def sync_discover_hash_context(html):
+    """Derive native hash titles and accessible menu names from existing fallback headings.
+
+    CSS selects real text, not generated content or a second navigation tree.
+    The hydrated router still owns the precise aria-label and breadcrumb text.
+    """
+    import re
+    routes = html.split('<!-- atlas-nojs-primary-hash-routes:begin -->', 1)[1].split(
+        '<!-- atlas-nojs-primary-hash-routes:end -->', 1)[0]
+    rows = re.findall(
+        r'<section class="notice" id="/([a-z]+)"><div role="heading" aria-level="1" aria-current="location">([^<]+)</div>',
+        routes,
+    )
+    assert rows and len(rows) == len({key for key, _ in rows}), 'Missing or duplicate native hash contexts'
+    by_label = {}
+    for key, label in rows:
+        by_label.setdefault(label, []).append(key)
+    context = ('<span class="atlas-hash-context"><span class="atlas-hash-default">Discover</span>' +
+               ''.join('<span data-atlas-hash-context="' + ' '.join(keys) + '">' + label + '</span>'
+                       for label, keys in by_label.items()) + '</span>')
+    summary = ('<summary class="site-mobile-chrome__toggle"><span aria-hidden="true">☰</span>'
+               '<span class="atlas-hash-menu-name">Toggle navigation · ' + context + '</span></summary>')
+    html, count = re.subn(
+        r'(<details class="site-mobile-chrome__nav" id="discover-mobile-nav">)<summary class="site-mobile-chrome__toggle"[^>]*>.*?</summary>',
+        lambda match: match.group(1) + summary, html, flags=re.S)
+    assert count == 1, 'Missing shared Discover menu toggle'
+    html, count = re.subn(
+        r'(<span class="breadcrumb site-mobile-chrome__title" id="breadcrumb">).*?(</span><a class="topbar-status")',
+        lambda match: match.group(1) + context + match.group(2), html, flags=re.S)
+    assert count == 1, 'Missing Discover breadcrumb'
+    # Keep the route selectors generated from the very same native headings.
+    # The default remains usable where :has() is unsupported.
+    css = ('\n.atlas-hash-menu-name{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}\n'
+           '.atlas-hash-context [data-atlas-hash-context]{display:none}\n'
+           'html:has(.nojs-primary-routes > .notice:target) .atlas-hash-context > .atlas-hash-default{display:none}\n' +
+           ''.join('html:has(.nojs-primary-routes > .notice[id="/' + key + '"]:target) .atlas-hash-context > [data-atlas-hash-context~="' + key + '"]{display:inline}\n'
+                   for key, _ in rows))
+    start = '<!-- atlas-native-hash-context:begin -->'
+    end = '<!-- atlas-native-hash-context:end -->'
+    style = start + '\n<style>' + css + '</style>\n' + end
+    if start in html:
+        html, count = re.subn(re.escape(start) + '.*?' + re.escape(end), lambda _: style, html, flags=re.S)
+        assert count == 1, 'Duplicate generated native hash context styles'
+    else:
+        anchor = '</style></noscript>'
+        assert html.count(anchor) == 1, 'Missing native hash fallback head styles'
+        html = html.replace(anchor, anchor + '\n' + style, 1)
+    return html
+
+
 def normalize_discover_sidebar(html, term_count, tech_count):
     """Normalize the shared semantic desktop rail and canonical Discover links.
 
@@ -688,7 +738,7 @@ def normalize_discover_sidebar(html, term_count, tech_count):
         r'<footer class="main-footer site-chrome__footer">[\s\S]*?</footer>',
         lambda match: group_editorial_footer(match.group(0)), normalized)
     assert count == 1, 'Discover global footer missing or duplicated'
-    return normalized
+    return sync_discover_hash_context(normalized)
 
 
 

@@ -52,22 +52,49 @@ test('shared build-time menu normalization remains idempotent', () => {
 });
 
 test('Discover first-paint mobile context matches standalone pages without scripts', () => {
-  // Hash-route enhancement updates data-page-label later. Do not briefly show
-  // the generic site name (or a generic toggle) before catalog hydration.
   const bar = 'class="site-mobile-chrome discover-mobile-chrome" aria-label="AI Updates mobile header" data-page-label="Discover"';
-  const toggle = '<summary class="site-mobile-chrome__toggle" aria-label="Toggle navigation · Discover">';
+  const toggle = '<summary class="site-mobile-chrome__toggle"><span aria-hidden="true">☰</span><span class="atlas-hash-menu-name">Toggle navigation · ';
+  const defaultContext = '<span class="atlas-hash-context"><span class="atlas-hash-default">Discover</span>';
   for (const route of ['index.html', 'downloads/Atlas_Demo_Offline.html']) {
     const html = read(route);
     assert.equal(html.split(bar).length - 1, 1, route + ': Discover title on first paint');
-    assert.equal(html.split(toggle).length - 1, 1, route + ': keyboard menu context before JS');
+    assert.equal(html.split(toggle + defaultContext).length - 1, 1, route + ': one real accessible menu label');
+    assert.equal(html.split(defaultContext).length - 1, 2, route + ': menu and breadcrumb share the same context');
     assert.ok(html.includes('href="#/overview" aria-current="page"'),
-      route + ': initial active destination remains Discover');
+      route + ': initial active discovery topic remains For you');
+    const fallback = html.split('<!-- atlas-nojs-primary-hash-routes:begin -->')[1]
+      .split('<!-- atlas-nojs-primary-hash-routes:end -->')[0];
+    const rows = [...fallback.matchAll(/<section class="notice" id="\/([a-z]+)"><div role="heading" aria-level="1" aria-current="location">([^<]+)<\/div>/g)];
+    assert.equal(rows.length, 13, route + ': all original fallback routes preserved');
+    const style = html.split('<!-- atlas-native-hash-context:begin -->')[1]
+      .split('<!-- atlas-native-hash-context:end -->')[0];
+    assert.ok(style.includes('.atlas-hash-context [data-atlas-hash-context]{display:none}'));
+    assert.ok(style.includes('html:has(.nojs-primary-routes > .notice:target) .atlas-hash-context > .atlas-hash-default{display:none}'));
+    const names = [...html.matchAll(/<span data-atlas-hash-context="([^"]+)">([^<]+)<\/span>/g)];
+    for (const [, key, label] of rows) {
+      assert.equal(names.filter(([, keys, name]) => keys.split(' ').includes(key) && name === label).length, 2,
+        route + ': both real context labels match the native heading for ' + key);
+      assert.ok(style.includes('.notice[id="/' + key + '"]:target) .atlas-hash-context > [data-atlas-hash-context~="' + key + '"]{display:inline}'),
+        route + ': native target selects the right label for ' + key);
+    }
   }
   const source = read('scripts/site_chrome.py');
   assert.ok(source.includes('mobile_classes="site-mobile-chrome discover-mobile-chrome"') &&
     source.includes('page_label="Discover"') &&
-    source.includes('aria-label="Toggle navigation · Discover"'),
-    'rebuilding navigation must preserve the same first-paint context');
+    source.includes('return sync_discover_hash_context(normalized)'),
+    'the shared renderer regenerates the contextual names');
+  const check = [
+    'import sys',
+    'from pathlib import Path',
+    'sys.path.insert(0, "scripts")',
+    'from site_chrome import normalize_discover_sidebar, sync_discover_hash_context',
+    'html = Path("index.html").read_text(encoding="utf-8")',
+    'assert normalize_discover_sidebar(html, 1345, 303) == html',
+    'for p in ("index.html", "downloads/Atlas_Demo_Offline.html"):',
+    '    content = Path(p).read_text(encoding="utf-8")',
+    '    assert sync_discover_hash_context(content) == content, p',
+  ].join('\n');
+  execFileSync('python3', ['-c', check], {cwd: root, stdio: 'pipe'});
   const app = read('app.js');
   assert.ok(app.includes('mobileHeading.dataset.pageLabel=currentName;'),
     'real hash navigation must keep updating the canonical title');
