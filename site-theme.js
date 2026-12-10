@@ -568,6 +568,13 @@ function dismissSharedHashDrawer(event) {
   if (!sameRoute) document.getElementById('main')?.focus({preventScroll:true});
 }
 
+// A newly rendered record or comparison starts at its first evidence and
+// first column, without changing the native dialog's chosen focus target.
+function resetSharedDialogReadingPosition(dialog, region) {
+  dialog.scrollTop = 0;
+  if (region) region.scrollLeft = 0;
+}
+
 // A genuine backdrop tap dismisses a record, but a gesture starting inside
 // the reading panel must not discard it when the pointer leaves its edge.
 function bindSharedDialogBackdrop(dialog, close) {

@@ -134,6 +134,8 @@ function compare() {
  }
  table.append(tbody);$('compare-content').replaceChildren(table);
  $('compare-dialog').showModal();
+ if (typeof resetSharedDialogReadingPosition === 'function') resetSharedDialogReadingPosition($('compare-dialog'), $('compare-content'));
+ else { $('compare-dialog').scrollTop = 0; $('compare-content').scrollLeft = 0; }
 }
 function download() {
  if (!catalogReady) return;

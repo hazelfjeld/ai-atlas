@@ -41,7 +41,9 @@ function showRecord(record, opener = null) {
  // A card opened in the native library must expose the same existing record
  // permalink as a direct visit. Do not rerender the filtered list or lose focus.
  if (opener) writeRecordRoute(record.id);
- if (!$('detail').open) { recordReturnFocus = opener; $('detail').showModal(); } $('detail').scrollTop = 0;
+ if (!$('detail').open) { recordReturnFocus = opener; $('detail').showModal(); }
+ if (typeof resetSharedDialogReadingPosition === 'function') resetSharedDialogReadingPosition($('detail'));
+ else $('detail').scrollTop = 0;
 }
 function writeRecordRoute(recordId) {
  const state = routeState();
