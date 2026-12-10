@@ -523,7 +523,7 @@
       "published_at": "2026-12-10T14:29:52Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-09T16:39:59Z",
+  "last_successful_publish_at": "2026-12-10T15:43:02Z",
   "status": "edition_revision_1_pending_production_verification",
   "coverage_note": "2026-12-10 v1 prepared: 17 source-reviewed news records; 5 deferred catalog proposals; partial coverage. Last successful publication time remains the previous verified deployment until public verification completes."
 }
