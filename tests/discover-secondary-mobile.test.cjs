@@ -155,7 +155,11 @@ test('single-file chrome bundles its favicon and does not offer broken local re-
 
 test('Discover desktop route title uses the same existing shared title class as native pages', () => {
   const index=fs.readFileSync(path.join(root,'index.html'),'utf8');
-  assert.match(index, /<span class="breadcrumb site-mobile-chrome__title" id="breadcrumb">Discover<\/span>/);
+  const title = '<span class="breadcrumb site-mobile-chrome__title" id="breadcrumb"><span class="atlas-hash-context"><span class="atlas-hash-default">Discover</span>';
+  for (const html of [index, offline]) {
+    assert.equal(html.split(title).length - 1, 1, 'one shared desktop title with its real default name');
+    assert.match(html, /id="breadcrumb"><span class="atlas-hash-context">[\s\S]*?<span data-atlas-hash-context="dictionary terms">Concept dictionary<\/span>/,
+      'the shared title also carries the native dictionary and alias context');
+  }
   assert.ok(app.includes("$('breadcrumb').textContent=currentName"));
-  assert.ok(offline.includes('<span class="breadcrumb site-mobile-chrome__title" id="breadcrumb">Discover</span>'));
 });
