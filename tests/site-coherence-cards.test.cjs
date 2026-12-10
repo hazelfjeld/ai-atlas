@@ -1192,8 +1192,12 @@ test('Research shares the one global slash-to-search keyboard route without a co
     'Shared keyboard route must remain guarded and prevent duplicate handlers');
   assert.ok(shared.includes("document.querySelector('a.site-mobile-chrome__search[href]')"),
     'Shortcut must use the same real search destination as the visible control');
-  assert.ok(research.includes("$('query').addEventListener('input', render)"),
+  assert.ok(research.includes("$('query').addEventListener('input', applyFilters)"),
     'Keep the Research-local filter functional when people use its field');
+  const localFilter = research.match(/function applyFilters\(\) \{([\s\S]*?)\n\}\nfunction render\(/);
+  assert.ok(localFilter && localFilter[1].includes('writeCollectionRoute(state);') &&
+    localFilter[1].includes('render();'),
+    'The local input handler must preserve the shareable route and render filtered results');
   assert.ok(html.includes('href="terms/index.html" data-search-route="index.html#/search"'),
     'Research search link must reach the canonical real search view');
 });
