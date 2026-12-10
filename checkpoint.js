@@ -38,20 +38,28 @@ function showRecord(record, opener = null) {
  entries.filter(s => s.url).forEach(s => { const p = element('p'); p.append(link(s.url, s.label), document.createTextNode(s.role ? ' · ' + s.role : '')); sources.append(p); });
  body.append(sources);
  const raw = element('details'); raw.append(element('summary', 'Inspect all original record fields'), element('pre', JSON.stringify(record, null, 2))); body.append(raw);
+ // A card opened in the native library must expose the same existing record
+ // permalink as a direct visit. Do not rerender the filtered list or lose focus.
+ if (opener) writeRecordRoute(record.id);
  if (!$('detail').open) { recordReturnFocus = opener; $('detail').showModal(); } $('detail').scrollTop = 0;
+}
+function writeRecordRoute(recordId) {
+ const state = routeState();
+ if (recordId === null) {
+  if (!state.params.has('record')) return;
+  state.params.delete('record');
+ } else state.params.set('record', recordId);
+ const url = new URL(location.href);
+ url.hash = '/' + state.name + (state.params.size ? '?' + state.params : '');
+ if (url.hash === location.hash) return;
+ // Match the daily archive: keep the entry-local shared search state.
+ try { history.replaceState(history.state, '', url.href); } catch { location.hash = url.hash; }
 }
 // Match Discover: dismiss a deep-linked record without discarding its filters.
 function closeRecord() {
  const dialog = $('detail');
  if (!dialog.open) return;
- const state = routeState();
- if (state.params.has('record')) {
-  state.params.delete('record');
-  const url = new URL(location.href);
-  url.hash = '/' + state.name + (state.params.size ? '?' + state.params : '');
-  // Match the daily archive: keep the entry-local shared search state.
-  try { history.replaceState(history.state, '', url.href); } catch { location.hash = url.hash; }
- }
+ writeRecordRoute(null);
  dialog.close();
  const target = recordReturnFocus; recordReturnFocus = null;
  if (target?.isConnected && !target.closest('[inert]')) target.focus({preventScroll:true});
