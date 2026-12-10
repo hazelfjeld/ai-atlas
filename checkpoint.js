@@ -49,6 +49,9 @@ function writeRecordRoute(recordId) {
   if (!state.params.has('record')) return;
   state.params.delete('record');
  } else state.params.set('record', recordId);
+ writeCollectionRoute(state);
+}
+function writeCollectionRoute(state) {
  const url = new URL(location.href);
  url.hash = '/' + state.name + (state.params.size ? '?' + state.params : '');
  if (url.hash === location.hash) return;
@@ -74,6 +77,17 @@ function card(record) {
  const bottom = element('div', undefined, 'card-bottom'), details = element('button', 'Read record ↗'); details.type = 'button'; details.onclick = () => showRecord(record, details);
  bottom.append(link(record.source_url, 'Original source ↗'), details);
  c.append(top, h, element('p', record.summary), tags, bottom); return c;
+}
+function applyFilters() {
+ if (!manifest || view === 'coverage') return;
+ const state = routeState();
+ for (const [key, id] of [['q', 'query'], ['topic', 'topic'], ['kind', 'kind']]) {
+  const value = key === 'kind' && view !== 'alerts' ? '' : $(id).value;
+  if (value) state.params.set(key, value);
+  else state.params.delete(key);
+ }
+ writeCollectionRoute(state);
+ render();
 }
 function render() {
  if (!manifest || view === 'coverage') return;
@@ -118,6 +132,8 @@ function route() {
  $('query').value = state.params.get('q') || ''; $('kind-label').hidden = view !== 'alerts';
  for (const [id, values] of [['topic', [...new Set(rows[view].flatMap(r => r.tags))]], ['kind', [...new Set(rows.alerts.map(r => r.kind))]]]) {
   const select = $(id); select.replaceChildren(new Option(id === 'topic' ? 'All topics' : 'All types', '')); values.sort().forEach(value => select.add(new Option(value, value)));
+  const requested = state.params.get(id);
+  if (values.includes(requested) && (id !== 'kind' || view === 'alerts')) select.value = requested;
  }
  render(); const selected = state.params.get('record'); if (selected) { const r = rows[view].find(r => r.id === selected); if (r) showRecord(r); }
 }
@@ -159,8 +175,8 @@ async function start() {
   $('loading-status').append(document.createTextNode(' '), raw);
  }
 }
-$('query').addEventListener('input', render); $('topic').addEventListener('change', render); $('kind').addEventListener('change', render);
-$('reset').onclick = () => { $('query').value = ''; $('topic').value = ''; $('kind').value = ''; render(); };
+$('query').addEventListener('input', applyFilters); $('topic').addEventListener('change', applyFilters); $('kind').addEventListener('change', applyFilters);
+$('reset').onclick = () => { $('query').value = ''; $('topic').value = ''; $('kind').value = ''; applyFilters(); };
 $('export').disabled = true;
 $('export').onclick = () => { if (manifest) download('atlas-' + view + '.json', current); };
 $('close-detail').onclick = closeRecord;
