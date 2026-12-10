@@ -17,14 +17,16 @@ function showRecord(record, opener = null) {
  $('detail-heading').replaceChildren(element('div', (record.kind ? 'Safety observatory' : 'Research library') + ' · ' + record.id, 'eyebrow'), title, element('span', record.kind || 'Research paper', 'pill'));
  const actions = element('div', undefined, 'dialog-actions');
  const exportButton = element('button', 'Export this complete record ↓'); exportButton.type = 'button'; exportButton.onclick = () => download(record.id + '.json', record); actions.append(exportButton);
- body.append(actions, tags);
+ body.append(actions);
+ // Match the workspace's evidence-first reading order before bibliographic metadata.
+ body.append(block('Summary', record.summary));
+ if (record.why_it_matters) body.append(block('Why it matters', record.why_it_matters));
+ body.append(block('Limitations & context', record.caveat, 'caveat'));
+ body.append(tags);
  body.append(element('p', 'Published: ' + record.published_at + ' · Updated: ' + record.updated_at, 'metadata'));
  if (Object.hasOwn(record, 'event_date')) body.append(element('p', 'Event date: ' + (record.event_date || 'Not specified') + ' · ' + record.event_date_precision, 'metadata'));
  if (record.authors) body.append(block('Authors', record.authors.join(', ') + (record.authors_complete ? '' : ' et al. (partial author list)')));
  if (record.publisher) body.append(block('Reporting organization', record.publisher));
- body.append(block('Summary', record.summary));
- if (record.why_it_matters) body.append(block('Why it matters', record.why_it_matters));
- body.append(block('Limitations & context', record.caveat, 'caveat'));
  if (record.environment) body.append(block('Environment', record.environment));
  body.append(block('Imported evidence label', (record.review_status || 'Not reviewed') + ' · ' + (record.reviewed_on || 'No review date') + '. ' + (record.review_scope || '') + ' These labels come from the prepared snapshot; this publication step does not constitute a new source audit.'));
  if (record.publication_status) body.append(block('Publication status', record.publication_status));
