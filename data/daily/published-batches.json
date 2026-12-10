@@ -3380,6 +3380,86 @@
       "production_workflow_run_id": 48337444634,
       "githack_workflow_run_id": 48337444689,
       "verification_scope": "Exact main ef817225f4baa97ab03363e458fcdac60add57c4 passed Cloudflare workflow 48337444634 attempt 2: 528 exact HTTP assets per hostname on three hosts, 64 immutable editions and 36 receipts; hosted browser confirmed the newest exact permalink, responsive navigation, archive rendering and Games checks. Catalog/GitHack workflow 48337444689 passed. Workflow completed 2026-12-09T16:39:59Z. Direct independent public retrieval unavailable (DNS failure); verification based on actual hosted HTTP/browser logs and independently recomputed edition and staging SHA-256. Edition SHA-256 07eb8de467609cfa6498d7398d0560b8d1c24585529a7bd5edd4d54f7dd590bf, 36112 UTF-8 bytes."
+    },
+    {
+      "batch_id": "atlas-daily-20261210-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "de76fef95b1af9958cccb3378ef046b4495c0ddf",
+      "source_batch_path": "daily-queue/batches/2026-12-10-atlas-daily-20261210-source-review-a.json",
+      "source_batch_sha256": "bbb714c74c5083ec73502506ae61b0935ba6d9d90251fd880e2956279e583eeb",
+      "source_batch_bytes": 55310,
+      "edition_date": "2026-12-10",
+      "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_archive_source_dedup_primary_source_review",
+      "status": "partially_published_17_news_5_catalog_deferred",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-10-v1",
+      "accepted_news_ids": [
+        "ai-news-arxiv-2612-15488",
+        "ai-news-arxiv-2612-15445",
+        "ai-news-arxiv-2612-15491",
+        "ai-news-arxiv-2612-15311",
+        "ai-news-arxiv-2612-15479",
+        "ai-news-arxiv-2612-15332",
+        "ai-news-arxiv-2612-14996",
+        "ai-news-arxiv-2612-15466",
+        "ai-news-arxiv-2612-15274",
+        "ai-news-qvac-transcribepsy2-2026-12-10",
+        "ai-news-huggingface-recall-eval-2026-12-09",
+        "ai-news-ai2-specter3-2026-12-08",
+        "ai-news-ibm-cuga-event-runtime-2026-12-09",
+        "ai-news-google-ultra-third-party-coding-pilot-2026-12-09",
+        "ai-news-google-gemini-agent-business-expansion-2026-12-09",
+        "ai-news-llamacpp-b13101-2026-12-09",
+        "ai-news-llamacpp-b13097-2026-12-09"
+      ],
+      "source_news_ids": [
+        "ai-news:arxiv:2612.15488",
+        "ai-news:arxiv:2612.15445",
+        "ai-news:arxiv:2612.15491",
+        "ai-news:arxiv:2612.15311",
+        "ai-news:arxiv:2612.15479",
+        "ai-news:arxiv:2612.15332",
+        "ai-news:arxiv:2612.14996",
+        "ai-news:arxiv:2612.15466",
+        "ai-news:arxiv:2612.15274",
+        "ai-news:qvac:transcribepsy2:2026-12-10",
+        "ai-news:huggingface:recall-eval:2026-12-09",
+        "ai-news:ai2:specter3:2026-12-08",
+        "ai-news:ibm:cuga-event-runtime:2026-12-09",
+        "ai-news:google:ultra-third-party-coding-pilot:2026-12-09",
+        "ai-news:google:gemini-agent-business-expansion:2026-12-09",
+        "ai-news:llamacpp:b13101:2026-12-09",
+        "ai-news:llamacpp:b13097:2026-12-09"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:qvac-transcribepsy2:2026-12-10",
+        "tech-proposal:specter3:2026-12-10",
+        "tech-proposal:llamacpp-powervr-recurrent-cache:2026-12-10",
+        "term-proposal:contrastive-distillation:2026-12-10",
+        "term-proposal:cotangent-caching:2026-12-10"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 17,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 5,
+        "technology_updated": 0
+      },
+      "review_notes": "36 prior queue IDs/hashes reconciled. All 64 immutable archive checksums and 1,814 deployment file checksums matched in recovered production artifact; all 626 archived story instances checked by source URL/ID for overlap. All nine preprint abstracts, QVAC release, recall-eval, SPECTER3, IBM CUGA, two Google announcements and two llama.cpp tags rechecked. QVAC announcement rechecked via indexed primary article and official company notice. Existing llama.cpp TECH-0148 identified; no duplicate profile added. Full canonical alias/relationship and generated catalog integration review not completed; five proposals deferred, SPECTER3 artifact/license unresolved. Unverified incident AI attribution not imported. Production verification pending.",
+      "publication_history": [
+        {
+          "edition": "2026-12-10-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-10T14:29:52Z",
+          "note": "SHA-256 d1b2b20c07ebe8b53f006ef42e2ebc77ffc86361d1acfba3163864f58c98ec65, 40731 UTF-8 bytes. Hosted CI and public view required; verified clock unchanged."
+        }
+      ]
     }
   ]
 }
