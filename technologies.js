@@ -4,6 +4,7 @@ const $ = id => document.getElementById(id);
 const records = [], selected = new Set();
 let releaseUpdates = Object.create(null);
 let catalogReady = false;
+let collectionFilterPending = false;
 let matches = [], visible = 40, prepared = 300, snapshot = '';
 const norm = value => String(value ?? '').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase();
 function el(tag, value, className) { const node = document.createElement(tag); if (value !== undefined) node.textContent = value; if (className) node.className = className; return node; }
@@ -140,6 +141,15 @@ function download() {
  const a=el('a');a.href=url;a.download='atlas-technologies.json';document.body.append(a);a.click();a.remove();
  setTimeout(()=>URL.revokeObjectURL(url),2000);
 }
+function collectionFields() { return {q:$('tech-search'),section:$('tech-section'),tag:$('tech-tag'),stage:$('tech-stage')}; }
+function restoreCollectionFilters() { window.AtlasCore?.restoreNativeCollectionFilters?.(collectionFields(), location); }
+function applyCollectionFilters() {
+ if (!catalogReady) { collectionFilterPending = true; return; }
+ render();
+ let id; try { id = decodeURIComponent(location.hash.slice(1)); } catch { id = ''; }
+ const staleRecord = records.some(r => r.id === id) && !matches.some(r => r.id === id);
+ window.AtlasCore?.writeNativeCollectionFilters?.(collectionFields(), location, history, staleRecord);
+}
 async function start() {
  try {
   if (!globalThis.crypto?.subtle) throw new Error('Open over HTTPS or localhost to verify this catalog.');
@@ -169,7 +179,9 @@ async function start() {
     for(const v of [...values].sort()) $(''+id).add(new Option(v,v));
   }
   catalogReady = true;
-  render(); anchor();
+  if (collectionFilterPending) { collectionFilterPending = false; applyCollectionFilters(); }
+  else { restoreCollectionFilters(); render(); }
+  navigateRecordHash();
   $('scriptfree-technology-catalog').hidden = true;
  } catch(error) {
   catalogReady = false;
@@ -183,9 +195,9 @@ async function start() {
   $('tech-status').append(document.createTextNode(' '), retry, document.createTextNode(' '), archive);
  }
 }
-$('tech-search').addEventListener('input',()=>render());
-for(const id of ['tech-section','tech-tag','tech-stage']) $(id).addEventListener('change',()=>render());
-$('tech-reset').onclick=()=>{for(const id of ['tech-search','tech-section','tech-tag','tech-stage']) $(id).value='';render();};
+$('tech-search').addEventListener('input',applyCollectionFilters);
+for(const id of ['tech-section','tech-tag','tech-stage']) $(id).addEventListener('change',applyCollectionFilters);
+$('tech-reset').onclick=()=>{for(const id of ['tech-search','tech-section','tech-tag','tech-stage']) $(id).value='';applyCollectionFilters();};
 $('compare-button').onclick=compare;
 $('compare-close').onclick=()=>$('compare-dialog').close();
 if (typeof bindSharedDialogBackdrop === 'function') bindSharedDialogBackdrop($('compare-dialog'), () => $('compare-dialog').close());
@@ -200,11 +212,12 @@ function navigateRecordHash() {
  if (!/^TECH-\d{4}$/.test(id) || !records.some(r => r.id === id)) return;
  if (!matches.some(r => r.id === id)) {
   for (const key of ["tech-search","tech-section","tech-tag","tech-stage"]) $(key).value = '';
-  render(); anchor();
+  applyCollectionFilters(); anchor();
   return;
  }
  anchor();
 }
 window.addEventListener('hashchange',navigateRecordHash);
+window.addEventListener('popstate', () => { if (catalogReady) { restoreCollectionFilters(); render(); navigateRecordHash(); } });
 start();
 })();

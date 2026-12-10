@@ -3,6 +3,7 @@
 const $ = id => document.getElementById(id);
 let records = [], matching = [];
 let catalogReady = false;
+let collectionFilterPending = false;
 const norm = value => String(value ?? '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
 function el(tag, value, className) { const n = document.createElement(tag); if (value !== undefined) n.textContent = value; if (className) n.className = className; return n; }
 async function getBytes(path) {
@@ -51,6 +52,15 @@ function render() {
  $('status').textContent = matching.length + " of " + records.length + " playbooks · source snapshot November 1, 2026 · integrity checked";
  // Filtering is not a navigation event: do not reopen or scroll to an old hash.
 }
+function collectionFields() { return {q:$('search'),tag:$('tag')}; }
+function restoreCollectionFilters() { window.AtlasCore?.restoreNativeCollectionFilters?.(collectionFields(), location); }
+function applyCollectionFilters() {
+ if (!catalogReady) { collectionFilterPending = true; return; }
+ render();
+ let id; try { id = decodeURIComponent(location.hash.slice(1)); } catch { id = ''; }
+ const staleRecord = records.some(r => r.id === id) && !matching.some(r => r.id === id);
+ window.AtlasCore?.writeNativeCollectionFilters?.(collectionFields(), location, history, staleRecord);
+}
 async function load() {
  try {
   const manifest = JSON.parse(text(await getBytes('publication.json')));
@@ -73,7 +83,9 @@ async function load() {
   const tags = [...new Set(records.flatMap(r => r.tags))].sort();
   for (const tag of tags) $('tag').add(new Option(tag,tag));
   catalogReady = true;
-  render(); restoreAnchor();
+  if (collectionFilterPending) { collectionFilterPending = false; applyCollectionFilters(); }
+  else { restoreCollectionFilters(); render(); }
+  navigateRecordHash();
   $('export').disabled = false;
   $('scriptfree-playbook-catalog').hidden = true;
  } catch(error) {
@@ -86,9 +98,9 @@ async function load() {
   $('status').append(document.createTextNode(' '), retry, document.createTextNode(' '), raw);
  }
 }
-$('search').addEventListener('input', render);
-$('tag').addEventListener('change', render);
-$('reset').onclick = () => { $('search').value = ''; $('tag').value = ''; render(); };
+$('search').addEventListener('input', applyCollectionFilters);
+$('tag').addEventListener('change', applyCollectionFilters);
+$('reset').onclick = () => { $('search').value = ''; $('tag').value = ''; applyCollectionFilters(); };
 $('export').onclick = () => {
  if (!catalogReady) return;
  const url = URL.createObjectURL(new Blob([JSON.stringify(matching,null,2)],{type:'application/json'})); const a = el('a'); a.download = 'atlas-playbooks.json'; a.href = url; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url),3000);
@@ -102,11 +114,12 @@ function navigateRecordHash() {
  if (!/^PB-\d{2}$/.test(id) || !records.some(r => r.id === id)) return;
  if (!matching.some(r => r.id === id)) {
   for (const key of ["search","tag"]) $(key).value = '';
-  render(); restoreAnchor();
+  applyCollectionFilters(); restoreAnchor();
   return;
  }
  restoreAnchor();
 }
 window.addEventListener('hashchange',navigateRecordHash);
+window.addEventListener('popstate', () => { if (catalogReady) { restoreCollectionFilters(); render(); navigateRecordHash(); } });
 load();
 })();

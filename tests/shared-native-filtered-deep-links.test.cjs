@@ -3,6 +3,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const core = require('../core.js');
 
 for (const [file, anchor, collection, keys, id, other] of [
  ['technologies.js','anchor','matches',['tech-search','tech-section','tech-tag','tech-stage'],'TECH-0001','TECH-0002'],
@@ -14,14 +15,17 @@ for (const [file, anchor, collection, keys, id, other] of [
  assert.ok(start >= 0 && end > start);
  function fixture(hash, visible=false, ready=true) {
   const controls = Object.fromEntries(keys.map(k=>[k,{value:'active filter'}]));
-  const location = {hash};
+  const location = new URL('https://aiupdates.app/' + file.replace('.js','.html') + '?q=active+filter&keep=yes' + hash);
+  const state = {existing:true};
+  const history = {state,replaceState(next,title,url){assert.equal(next,state); location.href=url;}};
   const records = [{id},{id:other}];
   const matching = visible ? [records[0]] : [records[1]];
   const counts = {render:0,open:0};
   const open = ()=>{if(matching.some(r=>r.id===id)) counts.open++;};
   const render = ()=>{counts.render++; matching.splice(0,matching.length,...records);};
-  const navigate = Function('location','catalogReady','records',collection,'$','render',anchor,
-    source.slice(start,end)+'\nreturn navigateRecordHash;')(location,ready,records,matching,k=>controls[k],render,open);
+  const helpers = source.slice(source.indexOf('function collectionFields()'),source.indexOf('async function '+(file==='technologies.js'?'start':'load')+'()'));
+  const navigate = Function('location','catalogReady','records',collection,'$','render',anchor,'window','history',
+    helpers+'\n'+source.slice(start,end)+'\nreturn navigateRecordHash;')(location,ready,records,matching,k=>controls[k],render,open,{AtlasCore:core},history);
   return {navigate,location,counts,values:()=>keys.map(k=>controls[k].value)};
  }
  test(file+' opens a known deep link hidden by active filters',()=>{
@@ -29,6 +33,9 @@ for (const [file, anchor, collection, keys, id, other] of [
    const x=fixture(hash);x.navigate();
    assert.deepEqual(x.counts,{render:1,open:1});
    assert.deepEqual(x.values(),keys.map(()=> ''));
+   assert.equal(x.location.searchParams.has('q'),false);
+   assert.equal(x.location.searchParams.get('keep'),'yes');
+   assert.equal(decodeURIComponent(x.location.hash.slice(1)),id);
   }
  });
  test(file+' preserves filters when the requested record is visible',()=>{
@@ -64,6 +71,6 @@ test('ordinary Playbooks filtering never reopens or scrolls to an older record f
    assert.deepEqual(controls['playbook-results'].rows.map(r=>r.id),expected);
    assert.equal(anchors,0,'filtering must not trigger fragment navigation');
  }
- assert.match(source,/catalogReady = true;\s*render\(\); restoreAnchor\(\);/,
+ assert.match(source,/catalogReady = true;[\s\S]*?else \{ restoreCollectionFilters\(\); render\(\); \}\s*navigateRecordHash\(\);/,
    'initial page load still honors direct record links');
 });
