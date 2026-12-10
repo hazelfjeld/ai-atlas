@@ -10,11 +10,13 @@ function link(url, text) { try { const u = new URL(url); if (!['https:', 'http:'
 function routeState() { const [name, query] = location.hash.replace(/^#\/?/, '').split('?'); return {name: ['papers', 'alerts', 'coverage'].includes(name) ? name : 'papers', params: new URLSearchParams(query || '')}; }
 function download(name, value) { const url = URL.createObjectURL(new Blob([JSON.stringify(value, null, 2)], {type: 'application/json'})); const a = element('a'); a.href = url; a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 3000); }
 function block(title, text, cls = '') { const b = element('section', undefined, 'detail-block ' + cls); b.append(element('h3', title), element('p', text)); return b; }
+// Papers use their imported review label, as in Discover; safety retains its report type.
+function recordLabel(record) { return record.kind || record.review_status || 'Review status unavailable'; }
 function showRecord(record, opener = null) {
  const body = $('detail-body'); body.replaceChildren();
  const tags = element('div', undefined, 'tags'); (record.tags || []).forEach(t => tags.append(element('span', t, 'tag')));
  const title = element('h2', record.title); title.id = 'detail-title';
- $('detail-heading').replaceChildren(element('div', (record.kind ? 'Safety observatory' : 'Research library') + ' · ' + record.id, 'eyebrow'), title, element('span', record.kind || 'Research paper', 'pill'));
+ $('detail-heading').replaceChildren(element('div', (record.kind ? 'Safety observatory' : 'Research library') + ' · ' + record.id, 'eyebrow'), title, element('span', recordLabel(record), 'pill'));
  const actions = element('div', undefined, 'dialog-actions');
  const exportButton = element('button', 'Export this complete record ↓'); exportButton.type = 'button'; exportButton.onclick = () => download(record.id + '.json', record); actions.append(exportButton);
  body.append(actions);
@@ -58,7 +60,7 @@ function closeRecord() {
 function card(record) {
  const c = element('article', undefined, 'card');
  const top = element('div', undefined, 'card-top'); const date = element('time', record.published_at); date.dateTime = record.published_at;
- top.append(element('span', record.kind || 'Research paper', 'pill'), date);
+ top.append(element('span', recordLabel(record), 'pill'), date);
  const h = element('h2'), button = element('button', record.title, 'title-button'); button.type = 'button'; button.onclick = () => showRecord(record, button); h.append(button);
  const tags = element('div', undefined, 'tags'); (record.tags || []).forEach(t => tags.append(element('span', t, 'tag')));
  const bottom = element('div', undefined, 'card-bottom'), details = element('button', 'Read record ↗'); details.type = 'button'; details.onclick = () => showRecord(record, details);

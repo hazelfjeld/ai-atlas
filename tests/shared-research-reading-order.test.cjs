@@ -13,7 +13,7 @@ function node(tag, text, cls) {
 
 test('native research and safety records put evidence before bibliographic metadata', () => {
   const source = read('checkpoint.js');
-  const renderer = source.slice(source.indexOf('function showRecord('), source.indexOf('// Match Discover: dismiss'));
+  const renderer = source.slice(source.indexOf('function recordLabel('), source.indexOf('function render('));
   const manifest = JSON.parse(read('publication.json'));
   for (const file of manifest.files) for (const record of JSON.parse(read(file.path))) {
     const body = node('body'), heading = node('heading'), dialog = node('dialog');
@@ -21,7 +21,11 @@ test('native research and safety records put evidence before bibliographic metad
     function block(title, text, cls) { const n = node('section', title, cls); n.append(node('p', text)); return n; }
     const context = {record, element, block, link: (url, text) => ({url, text}),
       document: {createTextNode: text => text}, $: id => ({'detail-body':body,'detail-heading':heading,detail:dialog})[id]};
-    vm.runInNewContext('let recordReturnFocus;\n' + renderer + '\nshowRecord(record);', context);
+    const renderedCard = vm.runInNewContext('let recordReturnFocus;\n' + renderer + '\nshowRecord(record); card(record);', context);
+    const expectedLabel = record.kind || record.review_status || 'Review status unavailable';
+    assert.equal(heading.children.at(-1).text, expectedLabel, record.id);
+    assert.equal(renderedCard.children[0].children[0].text, expectedLabel, record.id);
+    assert.equal(vm.runInNewContext("recordLabel({})", context), 'Review status unavailable');
     const items = body.children;
     const expected = ['Summary', ...(record.why_it_matters ? ['Why it matters'] : []), 'Limitations & context'];
     assert.equal(items[0].cls, 'dialog-actions', record.id);
