@@ -188,6 +188,7 @@ for(const id of ['tech-section','tech-tag','tech-stage']) $(id).addEventListener
 $('tech-reset').onclick=()=>{for(const id of ['tech-search','tech-section','tech-tag','tech-stage']) $(id).value='';render();};
 $('compare-button').onclick=compare;
 $('compare-close').onclick=()=>$('compare-dialog').close();
+if (typeof bindSharedDialogBackdrop === 'function') bindSharedDialogBackdrop($('compare-dialog'), () => $('compare-dialog').close());
 $('tech-export').onclick=download;
 $('show-more').onclick=()=>{const firstNew=visible;visible+=40;draw();if(typeof focusNewCollectionResult==='function')focusNewCollectionResult($('tech-results'),firstNew);};
 // An explicit history/deep-link navigation must reach a known record even

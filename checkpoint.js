@@ -157,6 +157,7 @@ $('export').disabled = true;
 $('export').onclick = () => { if (manifest) download('atlas-' + view + '.json', current); };
 $('close-detail').onclick = closeRecord;
 $('detail').addEventListener('cancel', e => { e.preventDefault(); closeRecord(); });
+if (typeof bindSharedDialogBackdrop === 'function') bindSharedDialogBackdrop($('detail'), closeRecord);
 window.addEventListener('hashchange', route);
 // The shared site-theme.js owns '/' on every page: it opens the real Discover
 // search and focuses its input after navigation. Do not attach a second Research

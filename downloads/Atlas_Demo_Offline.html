@@ -3613,6 +3613,28 @@ function dismissSharedHashDrawer(event) {
   if (!sameRoute) document.getElementById('main')?.focus({preventScroll:true});
 }
 
+// A genuine backdrop tap dismisses a record, but a gesture starting inside
+// the reading panel must not discard it when the pointer leaves its edge.
+function bindSharedDialogBackdrop(dialog, close) {
+  let startedOutside = false;
+  const outside = event => {
+    if (event.target !== dialog) return false;
+    const rect = dialog.getBoundingClientRect();
+    return event.clientX < rect.left || event.clientX > rect.right ||
+      event.clientY < rect.top || event.clientY > rect.bottom;
+  };
+  dialog.addEventListener('pointerdown', event => {
+    startedOutside = event.isPrimary && event.button === 0 && outside(event);
+  });
+  dialog.addEventListener('pointercancel', () => { startedOutside = false; });
+  dialog.addEventListener('close', () => { startedOutside = false; });
+  dialog.addEventListener('click', event => {
+    const dismiss = startedOutside && event.detail > 0 && outside(event);
+    startedOutside = false;
+    if (dialog.open && dismiss) close();
+  });
+}
+
 // The same desktop More dismissal policy applies to pointer and keyboard
 // navigation across Discover and every native page. Preserve an active
 // secondary destination so its section indication remains visible.
@@ -4889,7 +4911,9 @@ function setMobileNavOpen(open,restoreFocus=false){
 function closeMobileNavigation(restoreFocus=false){setMobileNavOpen(false,restoreFocus);}
 // The shared native drawer uses site-theme.js for Escape, focus containment,
 // background inertness, outside dismissal and orientation changes.
-dialog.addEventListener('cancel',e=>{e.preventDefault();closeRecord();});dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeRecord();}});
+dialog.addEventListener('cancel',e=>{e.preventDefault();closeRecord();});
+if(typeof bindSharedDialogBackdrop==='function')bindSharedDialogBackdrop(dialog,closeRecord);
+else dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeRecord();}});
 window.addEventListener('hashchange',route);route();
 // Finish a slash-to-search journey only after catalog hydration. Consume the
 // one-shot hint on any arrival so a later unrelated visit cannot steal focus.

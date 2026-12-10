@@ -568,6 +568,28 @@ function dismissSharedHashDrawer(event) {
   if (!sameRoute) document.getElementById('main')?.focus({preventScroll:true});
 }
 
+// A genuine backdrop tap dismisses a record, but a gesture starting inside
+// the reading panel must not discard it when the pointer leaves its edge.
+function bindSharedDialogBackdrop(dialog, close) {
+  let startedOutside = false;
+  const outside = event => {
+    if (event.target !== dialog) return false;
+    const rect = dialog.getBoundingClientRect();
+    return event.clientX < rect.left || event.clientX > rect.right ||
+      event.clientY < rect.top || event.clientY > rect.bottom;
+  };
+  dialog.addEventListener('pointerdown', event => {
+    startedOutside = event.isPrimary && event.button === 0 && outside(event);
+  });
+  dialog.addEventListener('pointercancel', () => { startedOutside = false; });
+  dialog.addEventListener('close', () => { startedOutside = false; });
+  dialog.addEventListener('click', event => {
+    const dismiss = startedOutside && event.detail > 0 && outside(event);
+    startedOutside = false;
+    if (dialog.open && dismiss) close();
+  });
+}
+
 // The same desktop More dismissal policy applies to pointer and keyboard
 // navigation across Discover and every native page. Preserve an active
 // secondary destination so its section indication remains visible.
