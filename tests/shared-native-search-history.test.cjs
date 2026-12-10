@@ -74,7 +74,9 @@ test('native hydration restores the field from the shared source without adding 
 
 test('Research deep-record dismissal preserves native search history and filter URL', () => {
   const checkpoint = read('checkpoint.js');
-  const closeSource = checkpoint.slice(checkpoint.indexOf('function closeRecord()'),
+  const routeSource = checkpoint.slice(checkpoint.indexOf('function routeState()'),
+    checkpoint.indexOf('function download('));
+  const closeSource = checkpoint.slice(checkpoint.indexOf('function writeRecordRoute('),
     checkpoint.indexOf('function card(record)'));
   const url = 'https://aiupdates.app/research.html#/papers?q=a&record=PAPER-2610.40627';
   for (const state of [null, {atlasNativeSearchQuery:'reward hacking', other:'keep'}]) {
@@ -82,10 +84,9 @@ test('Research deep-record dismissal preserves native search history and filter 
     let focused = false;
     const dialog = {open:true, close(){this.open=false;}};
     const history = {state, replaceState(next, title, href){writes.push([next,title,href]);}};
-    vm.runInNewContext(closeSource + '\ncloseRecord();', {
+    vm.runInNewContext(routeSource + closeSource + '\ncloseRecord();', {
       $:id=>id==='detail'?dialog:{focus(){focused=true;}},
-      recordReturnFocus:null, history, location:{href:url}, URL,
-      routeState:()=>({name:'papers', params:new URLSearchParams('q=a&record=PAPER-2610.40627')})
+      recordReturnFocus:null, history, location:new URL(url), URL, URLSearchParams
     });
     assert.deepEqual(writes, [[state,'','https://aiupdates.app/research.html#/papers?q=a']]);
     assert.equal(dialog.open,false);
