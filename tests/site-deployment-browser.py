@@ -3300,23 +3300,46 @@ with sync_playwright() as p:
               page.evaluate('document.documentElement.scrollWidth <= window.innerWidth + 1'))
         page.set_viewport_size({'width':1440,'height':1000})
         audit = page.locator('#source-coverage .source-audit').inner_text()
-        # The coverage disclosure uses a native summary control. Keyboard users
-        # need the same clear focus ring as the archive's buttons and selects.
-        source_toggle = page.locator('#source-coverage .source-audit summary')
-        source_toggle.focus()
-        page.keyboard.press('Tab')
-        page.keyboard.press('Shift+Tab')
-        check('source-coverage summary has a visible keyboard focus ring',
-              source_toggle.evaluate("""(el) => document.activeElement === el
-                  && el.matches(':focus-visible')
-                  && getComputedStyle(el).outlineStyle === 'solid'
-                  && Number.parseFloat(getComputedStyle(el).outlineWidth) >= 3"""))
-        check('source-coverage focus ring contrasts against the light surface',
-              source_toggle.evaluate("(el) => getComputedStyle(el).outlineColor === 'rgb(164, 107, 28)'"))
-        page.emulate_media(color_scheme='dark')
-        check('source-coverage focus ring stays visible in dark mode',
-              source_toggle.evaluate("(el) => getComputedStyle(el).outlineColor === 'rgb(242, 189, 116)'"))
-        page.emulate_media(color_scheme='light')
+        # Both archive disclosures use the shared card-action focus palette.
+        # Measure the actual ring against the opaque details container instead
+        # of requiring the retired archive-only amber RGB values.
+        disclosure_outline_contrast = r"""(el) => {
+            if (document.activeElement !== el || !el.matches(':focus-visible')) return 0;
+            const style = getComputedStyle(el);
+            if (style.outlineStyle !== 'solid' || parseFloat(style.outlineWidth) < 3) return 0;
+            const luminance = css => {
+                const values = (css.match(/[\d.]+/g) || []).map(Number);
+                if (values.length < 3 || (values.length === 4 && values[3] !== 1)) return NaN;
+                const linear = values.slice(0, 3).map(x => {
+                    const c = x / 255;
+                    return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+                });
+                return linear[0] * 0.2126 + linear[1] * 0.7152 + linear[2] * 0.0722;
+            };
+            const a = luminance(style.outlineColor);
+            // The outline is outside the summary, on its opaque details container.
+            const b = luminance(getComputedStyle(el.parentElement).backgroundColor);
+            return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+        }"""
+        for label, selector in (
+            ('Refine results', '#edition-refine > summary'),
+            ('Source coverage', '#source-coverage .source-audit summary'),
+        ):
+            toggle = page.locator(selector)
+            toggle.focus()
+            page.keyboard.press('Tab')
+            page.keyboard.press('Shift+Tab')
+            check(f'{label} summary has a visible keyboard focus ring',
+                  toggle.evaluate("""(el) => document.activeElement === el
+                      && el.matches(':focus-visible')
+                      && getComputedStyle(el).outlineStyle === 'solid'
+                      && Number.parseFloat(getComputedStyle(el).outlineWidth) >= 3"""))
+            check(f'{label} focus ring contrasts at least 3:1 against the light surface',
+                  toggle.evaluate(disclosure_outline_contrast) >= 3)
+            page.emulate_media(color_scheme='dark')
+            check(f'{label} focus ring contrasts at least 3:1 against the dark surface',
+                  toggle.evaluate(disclosure_outline_contrast) >= 3)
+            page.emulate_media(color_scheme='light')
         if any(e['date'] == '2026-11-03' for e in index['editions']):
             check('new November 3 edition discloses exactly three source failures and partial scope',
                   'Source coverage (partial) · 14 checked · 3 failed' in audit
