@@ -28,6 +28,8 @@ test('compact mobile entry respects existing deep-linked archive filters',()=>{
  assert.match(js,/filters\[key\]!=='all'/);
  assert.match(js,/matchMedia\('\(max-width: 560px\)'\)/);
  assert.match(js,/refinements\.open=false/);
- assert.match(html,/\.edition-filter-disclosure>summary:focus-visible/);
+ const shared=fs.readFileSync('site-chrome.css','utf8').split('/* atlas-shared-card-action-row:begin */')[1]?.split('/* atlas-shared-card-action-row:end */')[0];
+ assert.ok(shared);
+ assert.match(shared,/\.edition-filter-disclosure > summary,\s*\.source-audit > summary\):focus-visible\{\s*outline:3px solid var\(--orange,#b77833\);\s*outline-offset:3px;/);
  assert.match(html,/\.archive-picker select\{font-size:16px;min-height:44px\}/);
 });

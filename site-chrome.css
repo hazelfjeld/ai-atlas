@@ -2071,7 +2071,9 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
     .shell:has(> .site-chrome.research-site-chrome) .cards .card-bottom) > a,
 :is(.playbook-shell .playbook .playbook-disclosure summary,
     .tech-shell .tech-card details > summary,
-    :where(#detail #detail-body) > details > summary){
+    :where(#detail #detail-body) > details > summary,
+    .edition-filter-disclosure > summary,
+    .source-audit > summary){
   font-size:14px;
   line-height:1.5;
   font-weight:600;
@@ -2085,7 +2087,9 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
     .shell:has(> .site-chrome.research-site-chrome) .cards .card-bottom) > :is(a,button):focus-visible,
 :is(.playbook-shell .playbook .playbook-disclosure summary,
     .tech-shell .tech-card details > summary,
-    :where(#detail #detail-body) > details > summary):focus-visible{
+    :where(#detail #detail-body) > details > summary,
+    .edition-filter-disclosure > summary,
+    .source-audit > summary):focus-visible{
   outline:3px solid var(--orange,#b77833);
   outline-offset:3px;
 }
@@ -2093,7 +2097,9 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
    native keyboard activation, while sharing the action text and focus ring. */
 :is(.playbook-shell .playbook .playbook-disclosure summary,
     .tech-shell .tech-card details > summary,
-    :where(#detail #detail-body) > details > summary){
+    :where(#detail #detail-body) > details > summary,
+    .edition-filter-disclosure > summary,
+    .source-audit > summary){
   display:list-item;
   box-sizing:border-box;
   min-height:44px;
