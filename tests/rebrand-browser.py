@@ -1829,6 +1829,44 @@ with sync_playwright() as p:
                 if (width,theme) in ((390,'light'),(1280,'dark')):
                     row.screenshot(path=str(out/f'card-actions-{route}-{width}-{theme}.png'))
 
+                # The native record evidence disclosures share one accessible
+                # action treatment. Research source links use the live palette.
+                if route in ('technologies.html','research.html'):
+                    if route=='technologies.html':
+                        card=page.locator('.tech-card').first
+                        card.locator(':scope > details > summary').click()
+                        evidence=card.locator('details details > summary')
+                    else:
+                        row.locator('button').click()
+                        evidence=page.locator('#detail #detail-body > details > summary')
+                        source=page.locator('#detail .detail-block a').first
+                        contrast=source.evaluate("""el => {
+                            const luminance = color => {
+                                const rgb=color.match(/[0-9.]+/g).slice(0,3).map(n=>Number(n)/255)
+                                    .map(v=>v<=0.04045?v/12.92:((v+0.055)/1.055)**2.4);
+                                return rgb[0]*0.2126+rgb[1]*0.7152+rgb[2]*0.0722;
+                            };
+                            const a=luminance(getComputedStyle(el).color);
+                            const b=luminance(getComputedStyle(el.closest('.detail-block')).backgroundColor);
+                            return (Math.max(a,b)+0.05)/(Math.min(a,b)+0.05);
+                        }""")
+                        check(f'Research {width}px {theme} original source contrast',contrast>=4.5)
+                    evidence.focus()
+                    evidence.press('Enter')
+                    check(f'{route} {width}px {theme} shared evidence disclosure opens with keyboard',
+                          evidence.evaluate("""el => {
+                              const s=getComputedStyle(el);
+                              return el.parentElement.open && document.activeElement===el
+                                  && s.display==='list-item' && s.fontSize==='14px'
+                                  && s.fontWeight==='600' && s.lineHeight==='21px'
+                                  && el.getBoundingClientRect().height>=44
+                                  && s.outlineStyle==='solid';
+                          }""")
+                          and evidence.locator('xpath=following-sibling::pre').is_visible())
+                    evidence.press('Space')
+                    check(f'{route} {width}px {theme} evidence disclosure closes with focus',
+                          evidence.evaluate('el => !el.parentElement.open && document.activeElement===el'))
+
 
             # Playbooks reuse the action frame, not an artificial button in place
             # of their native summary. Preserve keyboard and expanded content.

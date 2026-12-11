@@ -1043,11 +1043,13 @@ body:has(.site-chrome) .tech-actions > div{
 :is(.playbook-shell .playbook a,
     .tech-shell .tech-card .card-actions a,
     .tech-shell .tech-card details a,
-    .shell:has(> .site-chrome.research-site-chrome) .cards .card a){
+    .shell:has(> .site-chrome.research-site-chrome) .cards .card a,
+    :where(#detail) .detail-block a){
   color:var(--accent,#27664e);
 }
 :is(.playbook-shell .playbook summary,
-    .tech-shell .tech-card details > summary){
+    .tech-shell .tech-card details > summary,
+    :where(#detail #detail-body) > details > summary){
   color:var(--accent,#27664e);
 }
 :is(.playbook-shell .playbook p,
@@ -2068,7 +2070,8 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
     .tech-shell .tech-card .card-actions,
     .shell:has(> .site-chrome.research-site-chrome) .cards .card-bottom) > a,
 :is(.playbook-shell .playbook .playbook-disclosure summary,
-    .tech-shell .tech-card details > summary){
+    .tech-shell .tech-card details > summary,
+    :where(#detail #detail-body) > details > summary){
   font-size:14px;
   line-height:1.5;
   font-weight:600;
@@ -2081,14 +2084,16 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
     .tech-shell .tech-card .card-actions,
     .shell:has(> .site-chrome.research-site-chrome) .cards .card-bottom) > :is(a,button):focus-visible,
 :is(.playbook-shell .playbook .playbook-disclosure summary,
-    .tech-shell .tech-card details > summary):focus-visible{
+    .tech-shell .tech-card details > summary,
+    :where(#detail #detail-body) > details > summary):focus-visible{
   outline:3px solid var(--orange,#b77833);
   outline-offset:3px;
 }
 /* Native card disclosures are actions too. Keep the browser marker and
    native keyboard activation, while sharing the action text and focus ring. */
 :is(.playbook-shell .playbook .playbook-disclosure summary,
-    .tech-shell .tech-card details > summary){
+    .tech-shell .tech-card details > summary,
+    :where(#detail #detail-body) > details > summary){
   display:list-item;
   box-sizing:border-box;
   min-height:44px;
