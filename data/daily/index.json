@@ -531,7 +531,7 @@
       "published_at": "2026-12-11T14:27:07Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-10T15:43:02Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-11 v1 prepared: 11 source-reviewed news records; 2 deferred catalog proposals; partial coverage. Last successful publication time remains the previous verified deployment until public verification completes."
+  "last_successful_publish_at": "2026-12-11T15:05:51Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-11 v1 production verified: 11 source-reviewed news records; 2 deferred catalog proposals; partial coverage. Verified through hosted Cloudflare HTTP/browser and GitHack checks."
 }

@@ -3485,7 +3485,7 @@
       "edition_date": "2026-12-11",
       "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_archive_source_dedup_primary_source_review",
       "status": "partially_published_11_news_2_catalog_deferred",
-      "publication_outcome": "pending_production_verification",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-11-v1",
       "accepted_news_ids": [
         "ai-news-gradium-phonon-15-languages-2026-12-10",
@@ -3537,8 +3537,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-11T14:27:07Z",
           "note": "SHA-256 71ea1ba464233d1036affa93c527a93c9a8be864874c6be0a4206d0b7ea21c03, 27736 UTF-8 bytes. Hosted CI and public view required; verified clock unchanged."
+        },
+        {
+          "edition": "2026-12-11-v1",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main b8c3cfb3defec14700dd94bad1b55bae05920074 passed Cloudflare workflow 48802624602 attempt 1: 530 exact HTTP assets per hostname on three hosts, 66 immutable editions and 38 receipts; 8,618 hosted browser PASS assertions including the newest immutable archive permalink, responsive navigation, Games and offline checks. Catalog/GitHack workflow 48802624465 passed 688 Node tests and GitHack byte checks. Workflow completed 2026-12-11T15:05:51Z. Direct independent public retrieval unavailable (DNS failure); verification based on actual hosted HTTP/browser logs and independently recomputed edition and staging SHA-256. Edition SHA-256 71ea1ba464233d1036affa93c527a93c9a8be864874c6be0a4206d0b7ea21c03, 27736 UTF-8 bytes.",
+          "verified_at": "2026-12-11T15:05:51Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-11T15:05:51Z",
+      "production_verified_revision": 1,
+      "last_verified_at": "2026-12-11T15:05:51Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-11&revision=1",
+      "production_commit": "b8c3cfb3defec14700dd94bad1b55bae05920074",
+      "production_workflow_run_id": 48802624602,
+      "githack_workflow_run_id": 48802624465,
+      "verification_scope": "Exact main b8c3cfb3defec14700dd94bad1b55bae05920074 passed Cloudflare workflow 48802624602 attempt 1: 530 exact HTTP assets per hostname on three hosts, 66 immutable editions and 38 receipts; 8,618 hosted browser PASS assertions including the newest immutable archive permalink, responsive navigation, Games and offline checks. Catalog/GitHack workflow 48802624465 passed 688 Node tests and GitHack byte checks. Workflow completed 2026-12-11T15:05:51Z. Direct independent public retrieval unavailable (DNS failure); verification based on actual hosted HTTP/browser logs and independently recomputed edition and staging SHA-256. Edition SHA-256 71ea1ba464233d1036affa93c527a93c9a8be864874c6be0a4206d0b7ea21c03, 27736 UTF-8 bytes."
     }
   ]
 }
