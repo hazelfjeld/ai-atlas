@@ -521,9 +521,17 @@
       "sha256": "d1b2b20c07ebe8b53f006ef42e2ebc77ffc86361d1acfba3163864f58c98ec65",
       "bytes": 40731,
       "published_at": "2026-12-10T14:29:52Z"
+    },
+    {
+      "date": "2026-12-11",
+      "revision": 1,
+      "path": "data/daily/editions/2026-12-11-v1.json",
+      "sha256": "71ea1ba464233d1036affa93c527a93c9a8be864874c6be0a4206d0b7ea21c03",
+      "bytes": 27736,
+      "published_at": "2026-12-11T14:27:07Z"
     }
   ],
   "last_successful_publish_at": "2026-12-10T15:43:02Z",
-  "status": "edition_revision_1_production_verified",
-  "coverage_note": "2026-12-10 v1 production-verified: 17 source-reviewed news records, 5 deferred catalog proposals; partial coverage. Verified publication clock reflects the completed deployment."
+  "status": "edition_revision_1_pending_production_verification",
+  "coverage_note": "2026-12-11 v1 prepared: 11 source-reviewed news records; 2 deferred catalog proposals; partial coverage. Last successful publication time remains the previous verified deployment until public verification completes."
 }

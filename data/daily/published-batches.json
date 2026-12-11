@@ -3474,6 +3474,71 @@
       "production_workflow_run_id": 48568715780,
       "githack_workflow_run_id": 48568715801,
       "verification_scope": "Exact main 7908eb7b954adf53ca3b8ff19d74383b80255922 passed Cloudflare workflow 48568715780 attempt 2: 529 exact HTTP assets per hostname on three hosts, 65 immutable editions and 37 receipts; 8,421 hosted browser PASS assertions including the newest immutable archive permalink, responsive navigation, Games and offline checks. Catalog/GitHack workflow 48568715801 passed. Workflow completed 2026-12-10T15:43:02Z. Direct independent public retrieval unavailable (DNS failure); verification based on actual hosted HTTP/browser logs and independently recomputed edition and staging SHA-256. Edition SHA-256 d1b2b20c07ebe8b53f006ef42e2ebc77ffc86361d1acfba3163864f58c98ec65, 40731 UTF-8 bytes."
+    },
+    {
+      "batch_id": "atlas-daily-20261211-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "c2c69fe112bb82e91f40a7799cbab185466804c3",
+      "source_batch_path": "daily-queue/batches/2026-12-11-atlas-daily-20261211-source-review-a.json",
+      "source_batch_sha256": "2be7f5c5236ed75acf806d99cbce686ac5625f1b890a0707849c01be39897909",
+      "source_batch_bytes": 34931,
+      "edition_date": "2026-12-11",
+      "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_archive_source_dedup_primary_source_review",
+      "status": "partially_published_11_news_2_catalog_deferred",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-11-v1",
+      "accepted_news_ids": [
+        "ai-news-gradium-phonon-15-languages-2026-12-10",
+        "ai-news-ai2-olmo-tpu-training-report-2026-12-10",
+        "ai-news-nvidia-nemotron-training-data-overview-2026-12-10",
+        "ai-news-evaleval-eu-harmful-manipulation-reporting-2026-12-10",
+        "ai-news-rbi-responsible-ai-financial-sector-guidance-2026-12-10",
+        "ai-news-anthropic-alignment-rd-risk-update-2026-12-10",
+        "ai-news-llamacpp-b13145-2026-12-10",
+        "ai-news-llamacpp-b13146-2026-12-10",
+        "ai-news-arxiv-2612-17163",
+        "ai-news-arxiv-2612-15599",
+        "ai-news-arxiv-2612-15603"
+      ],
+      "source_news_ids": [
+        "ai-news:gradium:phonon-15-languages:2026-12-10",
+        "ai-news:ai2:olmo-tpu-training-report:2026-12-10",
+        "ai-news:nvidia:nemotron-training-data-overview:2026-12-10",
+        "ai-news:evaleval:eu-harmful-manipulation-reporting:2026-12-10",
+        "ai-news:rbi:responsible-ai-financial-sector-guidance:2026-12-10",
+        "ai-news:anthropic:alignment-rd-risk-update:2026-12-10",
+        "ai-news:llamacpp:b13145:2026-12-10",
+        "ai-news:llamacpp:b13146:2026-12-10",
+        "ai-news:arxiv:2612.17163",
+        "ai-news:arxiv:2612.15599",
+        "ai-news:arxiv:2612.15603"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:phonon-40m-language-expansion:2026-12-11",
+        "term-proposal:f-differential-privacy:2026-12-11"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 11,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 2,
+        "technology_updated": 0
+      },
+      "review_notes": "37 existing queue IDs/paths/hashes reconciled. All 65 immutable archives and 1815 deployment manifest assets checked against recovered exact main artifact; 643 archived news instances screened for source URL overlap and prior receipt IDs checked. All 11 primary sources rechecked, including indexed Anthropic and Reuters text and December 11 arXiv listings. Canonical term/technology names and aliases scanned; differential privacy MLD-0310 is related, Phonon family was previously deferred. Both proposals require coordinated catalog generation and relationship review; no duplicate entry or claimed addition. Production verification pending.",
+      "publication_history": [
+        {
+          "edition": "2026-12-11-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-11T14:27:07Z",
+          "note": "SHA-256 71ea1ba464233d1036affa93c527a93c9a8be864874c6be0a4206d0b7ea21c03, 27736 UTF-8 bytes. Hosted CI and public view required; verified clock unchanged."
+        }
+      ]
     }
   ]
 }
