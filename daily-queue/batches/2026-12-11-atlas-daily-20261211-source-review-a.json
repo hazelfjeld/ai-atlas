@@ -1,0 +1,722 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261211-source-review-a",
+  "edition_date": "2026-12-11",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-12-11T14:06:06.468Z",
+  "coverage_start": "2026-12-10T12:24:30.000Z",
+  "coverage_end": "2026-12-11T14:06:06.468Z",
+  "coverage_status": "partial",
+  "coverage_note": "Bounded overlapping latest interval plus selected older arXiv submissions newly listed December 11. No complete collection since baseline; successful cutoff remains null. Dates with day precision may overlap previous run; no claim of complete coverage.",
+  "overlap_lookback_start": "2026-12-10T12:24:30.000Z",
+  "catch_up_window_start": "2026-12-08T00:00:00Z",
+  "sources_checked": [
+    {
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "publisher": "Gradium / Hugging Face",
+      "type": "first-party technical announcement",
+      "status": "success",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "method": "Opened source page; no local execution or independent benchmark replication."
+    },
+    {
+      "url": "https://huggingface.co/gradium/phonon-40m-sv",
+      "publisher": "Gradium",
+      "type": "official model card",
+      "status": "success",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "method": "Opened source page; no local execution or independent benchmark replication."
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "publisher": "Ai2",
+      "type": "first-party training report",
+      "status": "success",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "method": "Opened source page; no local execution or independent benchmark replication."
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "publisher": "NVIDIA",
+      "type": "first-party data documentation",
+      "status": "success",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "method": "Opened source page; no local execution or independent benchmark replication."
+    },
+    {
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "publisher": "Hugging Face / EvalEval / Apart Research",
+      "type": "first-party evaluation reporting announcement",
+      "status": "success",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "method": "Opened source page; no local execution or independent benchmark replication."
+    },
+    {
+      "url": "https://eval.cards/collections/eu-aio-harmful-manipulation",
+      "publisher": "Evaluation Cards",
+      "type": "evaluation collection",
+      "status": "success",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "method": "Opened source page; no local execution or independent benchmark replication."
+    },
+    {
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+      "publisher": "Reserve Bank of India",
+      "type": "official press release",
+      "status": "success",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "method": "Opened source page; no local execution or independent benchmark replication."
+    },
+    {
+      "url": "https://www.reuters.com/technology/indian-central-bank-issues-guidelines-financial-sector-ai-adoption-2026-12-10/",
+      "publisher": "Reuters",
+      "type": "independent reporting",
+      "status": "success",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "method": "Opened source page; no local execution or independent benchmark replication."
+    },
+    {
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "publisher": "Anthropic",
+      "type": "first-party risk assessment",
+      "status": "success",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "method": "Opened source page; no local execution or independent benchmark replication."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13145",
+      "publisher": "llama.cpp",
+      "type": "official tagged prerelease",
+      "status": "success",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "method": "Opened source page; no local execution or independent benchmark replication."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13146",
+      "publisher": "llama.cpp",
+      "type": "official tagged prerelease",
+      "status": "success",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "method": "Opened source page; no local execution or independent benchmark replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17163",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "method": "Opened source page; no local execution or independent benchmark replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15599",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "method": "Opened source page; no local execution or independent benchmark replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15603",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "method": "Opened source page; no local execution or independent benchmark replication."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/new",
+      "publisher": "arXiv",
+      "type": "dated category listing",
+      "status": "success",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "method": "Opened source page; no local execution or independent benchmark replication."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/new",
+      "publisher": "arXiv",
+      "type": "dated category listing",
+      "status": "success",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "method": "Opened source page; no local execution or independent benchmark replication."
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=3",
+      "error": "Metadata API inaccessible; sampled dated listings and abstracts instead.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-11T14:06:06.468Z"
+    },
+    {
+      "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
+      "error": "Commission report could not be opened; reporting collaborators' separate release reviewed.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-11T14:06:06.468Z"
+    },
+    {
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13782&Mode=0",
+      "error": "Full guidance body retrieval incomplete; official press release and independent Reuters report opened.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-11T14:06:06.468Z"
+    }
+  ],
+  "source_health_note": "Primary announcements, model card, tagged releases, regulator press release, independent reporting, research abstracts and dated listings checked; search also sampled model releases, robotics, infrastructure, industry and policy. Three source checks failed or were incomplete.",
+  "coverage_backlog": [
+    "37 prior queue entries reconciled against receipt path/hash; 4 recent editions checked for canonical URLs; receipt IDs screened. Full historic URL and catalog alias scan not completed.",
+    "Historical coverage since November 1 remains incomplete; preserve null cutoff. Additional smaller project, vision/video, APIs, retrieval, hardware and international reporting needed.",
+    "Phonon family update relates to earlier deferred proposal; publisher should consolidate rather than add parallel profile. f-DP term needs full alias check.",
+    "No independent runtime, benchmark or artifact verification. Prior unresolved proposals remain pending."
+  ],
+  "pending_review": [
+    {
+      "topic": "Agent security exploit study",
+      "reason": "Secondary report found; primary paper not verified in this pass, no incident claim promoted."
+    },
+    {
+      "topic": "OmniDiMM",
+      "reason": "Secondary report found; primary project not verified."
+    },
+    {
+      "topic": "OECD survey",
+      "reason": "Publication landing page opened but release/full results not fully reviewed in this bounded pass."
+    }
+  ],
+  "tldr": [
+    "Compact local speech models and sparse hybrid training continue to advance while inference engines add architecture-specific improvements. New research emphasizes contact-aware robotic rewards, privacy auditing and evaluation design sensitivity.",
+    "Anthropic's revised risk assessment and India's financial-sector guidance highlight the importance of model-weight security, bounded authority and independently reviewable evaluation."
+  ],
+  "news": [
+    {
+      "id": "ai-news:gradium:phonon-15-languages:2026-12-10",
+      "title": "Phonon expands local speech synthesis to 15 languages",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "Audio",
+        "Edge"
+      ],
+      "summary": "Gradium announced ten additional language-specific speech checkpoints of roughly 40M parameters each. The developer reports 35 times real-time synthesis on one Apple M5 Pro CPU core and initial audio at about 5 ms.",
+      "why_it_matters": "Compact offline speech output can be useful on phones, laptops and embedded devices without cloud inference.",
+      "caveat": "Vendor measurements are configuration-specific; initial audio timing excludes the rest of a conversational pipeline. New models are CC BY-NC 4.0; voice use requires consent and appropriate rights.",
+      "canonical_url": "https://huggingface.co/blog/phonon-15-languages",
+      "source_url": "https://huggingface.co/blog/phonon-15-languages",
+      "publisher": "Gradium / Hugging Face",
+      "type": "first-party technical announcement",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day (source page date; time zone not established)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-10",
+      "discovered_at": "2026-12-11T14:06:06.468Z",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "publisher_announcement",
+      "release_status": "source reviewed; no independent execution",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/phonon-15-languages",
+          "publisher": "Gradium / Hugging Face",
+          "type": "first-party technical announcement"
+        },
+        {
+          "url": "https://huggingface.co/gradium/phonon-40m-sv",
+          "publisher": "Gradium",
+          "type": "official model card"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:ai2:olmo-tpu-training-report:2026-12-10",
+      "title": "Ai2 details training its next sparse hybrid Olmo on TPUs",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Training",
+        "Hardware"
+      ],
+      "summary": "Ai2 describes a 72.6B-parameter model with 4.1B active per token, using full attention every eighth layer and Kimi Delta Attention elsewhere. A routing change during pretraining removed dependence on future tokens when selecting expert pools. The report says pretraining finished November 18; reinforcement learning is underway.",
+      "why_it_matters": "The training report connects hardware-aware design with an approach to reducing expert residency requirements for domain-specific inference.",
+      "caveat": "Model release, independent evaluation and final post-training results are not established. The December report is not a December pretraining completion or a new weight launch.",
+      "canonical_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "publisher": "Ai2",
+      "type": "first-party training report",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day (source page date; time zone not established)",
+      "publication_time_utc": null,
+      "event_date": "2026-11-18",
+      "discovered_at": "2026-12-11T14:06:06.468Z",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "publisher_research_report",
+      "release_status": "source reviewed; no independent execution",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "publisher": "Ai2",
+          "type": "first-party training report"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:nvidia:nemotron-training-data-overview:2026-12-10",
+      "title": "NVIDIA documents public training data behind seven Nemotron models",
+      "category": "data",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Training",
+        "Data"
+      ],
+      "summary": "NVIDIA's new overview identifies 72 public datasets used across seven Nemotron 3 and 3.5 models and separates pretraining corpora, supervised examples and RL prompts/environments.",
+      "why_it_matters": "Researchers can compare data recipes and verification strategies instead of relying only on published model weights.",
+      "caveat": "This is a documentation update about existing datasets, not 72 newly released datasets. Public material is a subset of training data and does not guarantee full reproducibility or uniform licensing.",
+      "canonical_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "publisher": "NVIDIA",
+      "type": "first-party data documentation",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day (source page date; time zone not established)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-10",
+      "discovered_at": "2026-12-11T14:06:06.468Z",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "publisher_announcement",
+      "release_status": "source reviewed; no independent execution",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "publisher": "NVIDIA",
+          "type": "first-party data documentation"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:evaleval:eu-harmful-manipulation-reporting:2026-12-10",
+      "title": "Evaluation Cards exposes run settings for EU AI Office manipulation benchmarks",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "LLM",
+        "Evaluation",
+        "Safety",
+        "Governance"
+      ],
+      "summary": "The reporting collaborators released standardized records for 16 evaluations from a report they say was published by the European Commission on December 9. The records document task selections, repeat trials and simulated-user or judge settings.",
+      "why_it_matters": "Comparable experimental metadata helps researchers interpret and attempt to reproduce safety benchmarks.",
+      "caveat": "This covers controlled evaluations, not confirmed real-world manipulation incidents. The Commission report itself could not be reopened; the December 10 reporting release is independently distinguishable from the December 9 report.",
+      "canonical_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "publisher": "Hugging Face / EvalEval / Apart Research",
+      "type": "first-party evaluation reporting announcement",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day (source page date; time zone not established)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-10",
+      "discovered_at": "2026-12-11T14:06:06.468Z",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "publisher_announcement",
+      "release_status": "source reviewed; no independent execution",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "publisher": "Hugging Face / EvalEval / Apart Research",
+          "type": "first-party evaluation reporting announcement"
+        },
+        {
+          "url": "https://eval.cards/collections/eu-aio-harmful-manipulation",
+          "publisher": "Evaluation Cards",
+          "type": "evaluation collection"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:rbi:responsible-ai-financial-sector-guidance:2026-12-10",
+      "title": "India issues principle-based AI guidance for financial services",
+      "category": "governance",
+      "tags": [
+        "AI",
+        "Governance",
+        "Safety",
+        "Finance",
+        "Agents"
+      ],
+      "summary": "The Reserve Bank of India published its responsible AI framework covering lifecycle oversight, third-party dependencies, customer protection and resilience. Reuters reports recommendations to bound agent autonomy and retain human intervention mechanisms.",
+      "why_it_matters": "Financial AI deployments need clear accountability and authority limits beyond model accuracy.",
+      "caveat": "This is guidance rather than a newly enacted blanket binding AI law; existing regulations may still apply. Official press release opened; full guidance retrieval was incomplete.",
+      "canonical_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+      "publisher": "Reserve Bank of India",
+      "type": "official press release",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day (source page date; time zone not established)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-10",
+      "discovered_at": "2026-12-11T14:06:06.468Z",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "official_guidance",
+      "release_status": "source reviewed; no independent execution",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+          "publisher": "Reserve Bank of India",
+          "type": "official press release"
+        },
+        {
+          "url": "https://www.reuters.com/technology/indian-central-bank-issues-guidelines-financial-sector-ai-adoption-2026-12-10/",
+          "publisher": "Reuters",
+          "type": "independent reporting"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:anthropic:alignment-rd-risk-update:2026-12-10",
+      "title": "Anthropic revises automated AI research risk assessment and delays next frontier pretraining",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "Safety",
+        "Alignment",
+        "Security",
+        "AI R&D"
+      ],
+      "summary": "Anthropic now describes catastrophic risk from automated AI R&D as uncertain, while still rating misalignment risk low with reduced confidence. It says it is delaying its next frontier pretraining run until January while working on weight security and alignment, and has observed individual AI-generated improvements suitable for production.",
+      "why_it_matters": "The change illustrates how security and the ability to assess increasingly capable internal models can affect training decisions.",
+      "caveat": "Company self-assessment includes subjective judgments; no new alignment incident was cited as the reason, and the company explicitly says full automation of AI R&D has not been achieved. Smaller experiments and post-training continue.",
+      "canonical_url": "https://www.anthropic.com/news/risk-report-updates",
+      "source_url": "https://www.anthropic.com/news/risk-report-updates",
+      "publisher": "Anthropic",
+      "type": "first-party risk assessment",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day (source page date; time zone not established)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-10",
+      "discovered_at": "2026-12-11T14:06:06.468Z",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "company_risk_assessment",
+      "release_status": "source reviewed; no independent execution",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "publisher": "Anthropic",
+          "type": "first-party risk assessment"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:llamacpp:b13145:2026-12-10",
+      "title": "llama.cpp prerelease adds DSpark support and DeepSeek 4.1 prompt changes",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "LLM",
+        "Inference",
+        "Open source"
+      ],
+      "summary": "Tag b13145 includes prompt-processing changes, fixes for sliding-window masking across microbatches and DSpark support with a stale-KV fix.",
+      "why_it_matters": "Local inference users of the affected architecture have a versioned change to test for correctness and performance.",
+      "caveat": "Prerelease; no independent correctness, compatibility or throughput measurements. Exact release timezone not established.",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13145",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13145",
+      "publisher": "llama.cpp",
+      "type": "official tagged prerelease",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day (source page date; time zone not established)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-10",
+      "discovered_at": "2026-12-11T14:06:06.468Z",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "software_release",
+      "release_status": "tagged prerelease",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13145",
+          "publisher": "llama.cpp",
+          "type": "official tagged prerelease"
+        }
+      ],
+      "version": "b13145"
+    },
+    {
+      "id": "ai-news:llamacpp:b13146:2026-12-10",
+      "title": "llama.cpp moves MoE cache lookup and fill into computation graph",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "LLM",
+        "Inference",
+        "Open source"
+      ],
+      "summary": "The next tagged prerelease records a change placing mixture-of-experts cache lookup and population inside the computation graph.",
+      "why_it_matters": "This is relevant to ongoing work on efficient sparse model serving.",
+      "caveat": "Release notes establish the change but not a speedup, supported hardware matrix or numerical behavior.",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13146",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13146",
+      "publisher": "llama.cpp",
+      "type": "official tagged prerelease",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day (source page date; time zone not established)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-10",
+      "discovered_at": "2026-12-11T14:06:06.468Z",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "software_release",
+      "release_status": "tagged prerelease",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13146",
+          "publisher": "llama.cpp",
+          "type": "official tagged prerelease"
+        }
+      ],
+      "version": "b13146"
+    },
+    {
+      "id": "ai-news:arxiv:2612.17163",
+      "title": "TouchMeter learns robotic task progress from physical contact events",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Robotics",
+        "Multimodal"
+      ],
+      "summary": "A 4B multimodal reward model predicts task progress and interaction milestones using visual history and a pretrained encoder for tactile and gripper signals. The authors report improvements in contact-sensitive reward estimation and policy experiments.",
+      "why_it_matters": "Physical contact milestones can be more informative than elapsed arm motion for evaluating robotic manipulation.",
+      "caveat": "Author-reported preprint, not independently replicated; release of model, code and data is promised rather than verified.",
+      "canonical_url": "https://arxiv.org/abs/2612.17163",
+      "source_url": "https://arxiv.org/abs/2612.17163",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day (arXiv submission date; announcement date not independently established)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-10",
+      "discovered_at": "2026-12-11T14:06:06.468Z",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_finding",
+      "release_status": "v1 preprint; abstract reviewed; no independent replication",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.17163",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "arxiv_id": "2612.17163",
+      "doi": "10.48550/arXiv.2612.17163",
+      "version": "v1",
+      "submission_time_utc": "2026-12-10T17:31:21Z",
+      "publication_date_note": "Submission timestamp recorded; exact public announcement time unknown."
+    },
+    {
+      "id": "ai-news:arxiv:2612.15599",
+      "title": "Resume-screening bias audit outcomes depend heavily on evaluation design",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Evaluation",
+        "Fairness"
+      ],
+      "summary": "Researchers compare 40 papers and run 762 counterfactual evaluations, varying design choices used by prior studies. They report that conclusions changed in up to 81% of cases under particular alternative choices.",
+      "why_it_matters": "Sensitivity analysis across plausible evaluation designs can reveal fragility that a single benchmark score conceals.",
+      "caveat": "The maximum reported change is not a universal error rate; this is a preprint about generative AI resume screening.",
+      "canonical_url": "https://arxiv.org/abs/2612.15599",
+      "source_url": "https://arxiv.org/abs/2612.15599",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "day (December 11 arXiv announcement listing)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-11T14:06:06.468Z",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_finding",
+      "release_status": "v1 preprint; abstract reviewed; no independent replication",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15599",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.AI/new",
+          "publisher": "arXiv",
+          "type": "dated category listing"
+        }
+      ],
+      "arxiv_id": "2612.15599",
+      "doi": "10.48550/arXiv.2612.15599",
+      "version": "v1",
+      "submission_time_utc": "2026-12-08T18:54:10Z",
+      "publication_date_note": "Submitted earlier; listed December 11; earlier external publication not established."
+    },
+    {
+      "id": "ai-news:arxiv:2612.15603",
+      "title": "Privacy auditing method relaxes assumptions about score distributions",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Privacy",
+        "Evaluation"
+      ],
+      "summary": "A preprint proposes estimating the differential-privacy tradeoff function without assuming monotone likelihood ratios, smoothness or a parametric curve. Experiments include toy problems and black-box DP-SGD audits.",
+      "why_it_matters": "Auditors may obtain tighter confidence-qualified lower bounds on privacy loss when standard threshold tests are unsuitable.",
+      "caveat": "Empirical lower bounds do not certify that a mechanism meets its claimed privacy guarantee. Results are author-reported.",
+      "canonical_url": "https://arxiv.org/abs/2612.15603",
+      "source_url": "https://arxiv.org/abs/2612.15603",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "day (December 11 arXiv announcement listing)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-11T14:06:06.468Z",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_finding",
+      "release_status": "v1 preprint; abstract reviewed; no independent replication",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15603",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.LG/new",
+          "publisher": "arXiv",
+          "type": "dated category listing"
+        }
+      ],
+      "arxiv_id": "2612.15603",
+      "doi": "10.48550/arXiv.2612.15603",
+      "version": "v1",
+      "submission_time_utc": "2026-12-08T20:45:21Z",
+      "publication_date_note": "Submitted earlier; listed December 11; earlier external publication not established."
+    }
+  ],
+  "technologies": [
+    {
+      "id": "tech-proposal:phonon-40m-language-expansion:2026-12-11",
+      "name": "Phonon 40M language expansion",
+      "aliases": [
+        "Gradium Phonon",
+        "Phonon 40M"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "Audio",
+        "Edge"
+      ],
+      "explanation": "A family of small language-specific TTS checkpoints extended to ten more languages.",
+      "conditional_advantage": "When the target language has a checkpoint and noncommercial licensing fits, local CPU speech synthesis avoids network round trips and may suit limited memory devices.",
+      "best_fit_uses": [
+        "Noncommercial offline readers",
+        "Local accessibility research",
+        "Speech prototyping with authorized voices"
+      ],
+      "tradeoffs": [
+        "Separate language checkpoints",
+        "Noncommercial license",
+        "Vendor latency and quality results are not independent"
+      ],
+      "alternatives": [
+        "Kokoro",
+        "Supertonic 3",
+        "OmniVoice"
+      ],
+      "hardware_runtime_constraints": "About 40M parameters per language; developer demonstrates single-core Apple M5 Pro CPU. Transformers >=5.21 documented; actual memory and speed depend on runtime and device.",
+      "official_documentation_url": "https://huggingface.co/gradium/phonon-40m-sv",
+      "license_uncertainty": "CC BY-NC 4.0 model card; verify dependency, commercial and voice rights separately.",
+      "availability_uncertainty": "Swedish model card accessible; no artifact downloaded or tested.",
+      "pricing_uncertainty": "No commercial or hosted pricing checked.",
+      "source_links": [
+        {
+          "url": "https://huggingface.co/blog/phonon-15-languages",
+          "publisher": "Gradium / Hugging Face",
+          "type": "first-party technical announcement"
+        },
+        {
+          "url": "https://huggingface.co/gradium/phonon-40m-sv",
+          "publisher": "Gradium",
+          "type": "official model card"
+        }
+      ],
+      "date_checked": "2026-12-11",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "existing_profile_id": null,
+      "profile_relationship": "material update to previously deferred Phonon proposal; avoid parallel family entry",
+      "related_prior_proposal_id": "tech-proposal:phonon31m:2026-11-07"
+    }
+  ],
+  "terms": [
+    {
+      "id": "term-proposal:f-differential-privacy:2026-12-11",
+      "name": "f-differential privacy",
+      "aliases": [
+        "f-DP"
+      ],
+      "definition": "A differential privacy formulation that describes the limits of distinguishing outputs produced from neighboring datasets using an entire hypothesis-testing tradeoff curve.",
+      "mechanism": "For each allowed false-positive probability, bound how small the false-negative probability can be for tests comparing the two output distributions.",
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Privacy",
+        "Evaluation"
+      ],
+      "example": "An auditor compares output distributions from a trained model with and without one training example and estimates achievable detection error tradeoffs.",
+      "caveat": "An empirical audit can expose insufficient privacy but does not by itself prove a privacy guarantee. Related to rather than a replacement name for ordinary differential privacy.",
+      "related_existing_ids": [
+        "MLD-0310"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2612.15603",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "term_origin": "established_concept_new_to_atlas_pending_alias_check",
+      "existing_term_id": null,
+      "date_checked": "2026-12-11",
+      "checked_at": "2026-12-11T14:06:06.468Z",
+      "review_status": "source_checked_pending_publisher_canonical_dedup"
+    }
+  ],
+  "corrections": []
+}
