@@ -124,11 +124,11 @@ function render(reset=true) {
 function compare() {
  if(selected.size < 2) return;
  const chosen=Array.from(selected).map(id=>records.find(r=>r.id===id)).filter(Boolean);
- const table=el('table'), thead=el('thead'), hdr=el('tr'); hdr.append(el('th','Criterion'));
- for(const r of chosen) hdr.append(el('th',r.name)); thead.append(hdr); table.append(thead);
+ const table=el('table'), thead=el('thead'), hdr=el('tr'); const criterion=el('th','Criterion'); criterion.scope='col'; hdr.append(criterion);
+ for(const r of chosen) { const header=el('th',r.name); header.scope='col'; hdr.append(header); } thead.append(hdr); table.append(thead);
  const tbody=el('tbody');
  for(const [label,key] of [['What it does','what'],['Distinct advantage','edge'],['Best-fit use','best_for'],['Tradeoffs','watch_out'],['Alternatives','alternatives'],['Validation','test_before_choice'],['Evidence','evidence_status']]) {
-  const row=el('tr');row.append(el('th',label));
+  const row=el('tr'), header=el('th',label); header.scope='row'; row.append(header);
   for(const r of chosen) row.append(el('td',Array.isArray(r[key])?r[key].join(' · '):r[key]||'Not specified'));
   tbody.append(row);
  }

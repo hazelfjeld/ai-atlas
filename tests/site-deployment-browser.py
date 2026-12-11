@@ -1490,6 +1490,10 @@ with sync_playwright() as p:
             check('Native comparison table is a named keyboard region ' + compact_scheme + ' ' + str(compact_width),
                   compare_region.evaluate('el => document.activeElement === el')
                   and compare_region.get_attribute('aria-label') == 'Technology comparison table')
+            check('Native comparison scoped headers and shared reading style ' + compact_scheme + ' ' + str(compact_width),
+                  compare_region.locator('thead th:not([scope="col"])').count() == 0
+                  and compare_region.locator('tbody tr > th[scope="row"]').count() == 7
+                  and compare_region.locator('tbody td').first.evaluate('el => [getComputedStyle(el).fontSize, getComputedStyle(el).lineHeight]') == ['14px', '21px'])
             if compact_width <= 390:
                 compact_page.keyboard.press('ArrowRight')
                 compact_page.wait_for_function("document.getElementById('compare-content').scrollLeft > 0")
@@ -5815,6 +5819,20 @@ with sync_playwright() as p:
                 paging_page.evaluate("route => location.hash = '#/' + route", route)
                 controls = paging_page.locator(f'#page [{attribute}]')
                 expect(controls).to_have_count(2)
+                if route == 'compare':
+                    region = paging_page.locator('.compare-table-wrap')
+                    region.focus()
+                    expect(region).to_be_focused()
+                    check(f'Workspace comparison named region and scoped headers {scheme} {width}',
+                          region.get_attribute('tabindex') == '0'
+                          and region.get_attribute('role') == 'region'
+                          and region.get_attribute('aria-label') == 'Technology comparison table'
+                          and region.locator('thead th:not([scope="col"])').count() == 0
+                          and region.locator('tbody tr > th[scope="row"]').count() == 12
+                          and region.locator('tbody td').first.evaluate('el => [getComputedStyle(el).fontSize, getComputedStyle(el).lineHeight]') == ['14px', '21px'])
+                    if width <= 390:
+                        paging_page.keyboard.press('ArrowRight')
+                        paging_page.wait_for_function("document.querySelector('.compare-table-wrap').scrollLeft > 0")
                 adjacent_id = controls.nth(1).get_attribute(attribute)
                 controls.first.press('Enter')
                 expect(controls).to_have_count(1)
