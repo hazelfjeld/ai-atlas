@@ -763,8 +763,55 @@ with sync_playwright() as p:
           page.evaluate("document.activeElement.closest('#record-dialog') !== null"))
     page.keyboard.press('Escape')
     page.wait_for_function("!document.getElementById('record-dialog').open")
-    check('Escape from a record restores focus to the main landmark',
+    check('Escape from a keyboard-opened record restores its original link',
+          paper_link.evaluate('(el) => el === document.activeElement')
+          and page.evaluate("location.hash.startsWith('#/papers') && !location.hash.includes('record=')"))
+    paper_href = paper_link.get_attribute('href')
+    page.goto(base + 'index.html' + paper_href)
+    page.reload()
+    page.wait_for_function("document.getElementById('record-dialog').open")
+    page.keyboard.press('Escape')
+    page.wait_for_function("!document.getElementById('record-dialog').open")
+    check('Escape from a direct record link without an opener restores the main landmark',
           page.evaluate("document.activeElement.id === 'main' && location.hash.startsWith('#/papers') && !location.hash.includes('record=')"))
+    paper_link.focus()
+    page.keyboard.press('Enter')
+    page.wait_for_function("document.getElementById('record-dialog').open")
+    page.go_back()
+    page.wait_for_function("!document.getElementById('record-dialog').open")
+    check('browser Back from a keyboard-opened record restores its original link',
+          paper_link.evaluate('(el) => el === document.activeElement'))
+    # The offline dictionary can navigate between related records in a native
+    # modal. Check the actual generated application at every shared breakpoint.
+    for width in (320, 390, 768, 1280):
+        for theme in ('light', 'dark'):
+            focus_context = browser.new_context(viewport={'width':width,'height':900}, color_scheme=theme, reduced_motion='reduce')
+            focus_page = focus_context.new_page()
+            focus_page.goto(base + 'downloads/Atlas_Demo_Offline.html#/dictionary')
+            opener = focus_page.locator('#collection h3 a').first
+            opener.wait_for(state='visible')
+            opener.focus()
+            focus_page.keyboard.press('Enter')
+            modal = focus_page.locator('#record-dialog')
+            modal.wait_for(state='visible')
+            focus_page.keyboard.press('Escape')
+            modal.wait_for(state='hidden')
+            check(f'offline {width}px {theme} record restores original link', opener.evaluate('(el) => el === document.activeElement'))
+            opener.focus()
+            focus_page.keyboard.press('Enter')
+            modal.wait_for(state='visible')
+            related = modal.locator('a[href^="#/dictionary?record="]').first
+            related.wait_for(state='visible')
+            old_title = modal.locator('#record-title').inner_text()
+            related.focus()
+            focus_page.keyboard.press('Enter')
+            focus_page.wait_for_function("(old) => document.querySelector('#record-title').textContent !== old", arg=old_title)
+            check(f'offline {width}px {theme} related record retains modal focus',
+                  focus_page.evaluate("document.activeElement.closest('#record-dialog') !== null"))
+            focus_page.keyboard.press('Escape')
+            modal.wait_for(state='hidden')
+            check(f'offline {width}px {theme} nested close restores original link', opener.evaluate('(el) => el === document.activeElement'))
+            focus_context.close()
     # Removing a comparison from the floating dock previously detached the
     # focused button and returned keyboard users to the document body.
     page.goto(base+'#/technologies')
