@@ -45,6 +45,15 @@ class Page(HTMLParser):
 
 
 class SEOPublication(unittest.TestCase):
+    def test_research_readiness_styles_survive_metadata_regeneration(self):
+        from site_seo import replace_head
+        html = (ROOT / 'research.html').read_text(encoding='utf-8')
+        metadata = html.split('<!-- seo:start -->\n', 1)[1].split('\n<!-- seo:end -->', 1)[0]
+        self.assertIn('html:not(.atlas-research-ready) .research-local-nav', html)
+        self.assertEqual(replace_head(html, metadata), html)
+        self.assertLess(html.index('html:not(.atlas-research-ready) .research-local-nav'),
+                        html.index('<!-- seo:start -->'))
+
     def test_scriptfree_daily_preview_generator_executes_and_is_reproducible(self):
         # Import and execute the real generator, rather than just inspecting
         # its committed HTML. Syntax errors must fail this publication test.
