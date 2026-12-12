@@ -41,3 +41,6 @@
   .hero .catalog-badge small{flex:0 0 100%;margin-top:0;font-size:11px}
 }
 /* atlas-games-mobile-intro:end */
+
+/* Appearance initialization is not proof that the game reader started. */
+:root:not(.atlas-games-reader-started) :is(.catalog-badge,#load-status){display:none!important}

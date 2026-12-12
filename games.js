@@ -2,6 +2,7 @@
 (async () => {
   'use strict';
   const $ = id => document.getElementById(id), G = window.AtlasGames, C = window.AtlasCore;
+  if (!G || !C) return; // Keep published references available when a reader dependency is missing.
   const E = C.escapeHTML;
   let terms = [], pool = [], lastPool = [], questions = [], questionIndex = 0;
   let mode = 'setup', game = null, clock = null, mismatchTimeout = null, bestStreak = 0, streak = 0;
@@ -208,6 +209,7 @@
   // Standalone lifecycle (the shared shell owns appearance).
   window.addEventListener('pagehide', clearTimers);
   window.addEventListener('pageshow', event => { if (event.persisted && mode === 'match') { game.locked = false; $('play').querySelectorAll('.mismatch').forEach(b => b.classList.remove('mismatch')); clock = setInterval(() => { if (mode === 'match') $('match-time').textContent = seconds(G.matchTime(game, performance.now())); }, 100); } });
+  document.documentElement.classList.add('atlas-games-reader-started');
   try {
     const data = await window.ATLAS_READY;
     if (!Array.isArray(data?.terms)) throw new Error('The dictionary is unavailable.');
@@ -224,6 +226,7 @@
     $('games').hidden = false; refreshPool();
     $('scriptfree-games-catalog').hidden = true;
   } catch(error) {
+    $('catalog-date').textContent = 'Dictionary unavailable';
     $('load-status').textContent = 'Games could not load: ' + error.message + ' No partial deck is shown. ';
     const retry = document.createElement('button'); retry.className = 'button'; retry.textContent = 'Retry'; retry.onclick = () => location.reload(); $('load-status').append(retry);
   }
