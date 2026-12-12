@@ -25,7 +25,7 @@ for (const [file,statusId,searchId,filterId,resetId,exportId,resultsId,recoveryH
     }
     const get = id => { if (!nodes.has(id)) nodes.set(id,new Element()); return nodes.get(id); };
     const fallbackId = file === 'technologies.js' ? 'scriptfree-technology-catalog' :
-      file === 'playbooks.js' ? 'scriptfree-playbook-catalog' : null;
+      file === 'playbooks.js' ? 'scriptfree-playbook-catalog' : 'scriptfree-research-catalog';
     if (fallbackId) get(fallbackId).hidden = false;
     const status = get(statusId);
     status.textContent = 'Loading and verifying catalog…';
@@ -33,8 +33,9 @@ for (const [file,statusId,searchId,filterId,resetId,exportId,resultsId,recoveryH
     let finish;
     const pending = new Promise(resolve => { finish = resolve; });
     let exports = 0, reloads = 0;
+    const rootClasses = new Set();
     const context = {
-      document: {getElementById:get, createElement:tag=>new Element(tag), createTextNode:text=>({textContent:text}), body:new Element('body')},
+      document: {documentElement:{classList:{add:name=>rootClasses.add(name)}},getElementById:get, createElement:tag=>new Element(tag), createTextNode:text=>({textContent:text}), body:new Element('body')},
       window:{addEventListener(){}}, location:{hash:'',reload(){reloads++;}},
       fetch:()=>pending, crypto:{subtle:{}}, AbortController, setTimeout, clearTimeout, TextDecoder,
       URL:{createObjectURL(){exports++;return 'blob:test';},revokeObjectURL(){}}, Blob
@@ -48,6 +49,10 @@ for (const [file,statusId,searchId,filterId,resetId,exportId,resultsId,recoveryH
       get(exportId).onclick();
     };
     exercise();
+    if (file === 'checkpoint.js') {
+      assert.ok(rootClasses.has('atlas-research-reader-started'));
+      assert.ok(!rootClasses.has('atlas-research-ready'), 'Pending verification must not reveal local navigation');
+    }
     assert.equal(status.textContent,'Loading and verifying catalog…');
     if (fallbackId) assert.equal(get(fallbackId).hidden,false,'Pending catalog retains native links');
     assert.equal(get(resultsId).children.length,0);
@@ -60,6 +65,7 @@ for (const [file,statusId,searchId,filterId,resetId,exportId,resultsId,recoveryH
     assert.match(failure,/No (?:incomplete catalog|partial data|unverified partial data)/);
     exercise();
     assert.equal(status.textContent,failure);
+    if (file === 'checkpoint.js') assert.ok(!rootClasses.has('atlas-research-ready'), 'Failed verification must not reveal local navigation');
     if (fallbackId) assert.equal(get(fallbackId).hidden,false,'Failed verification retains native links');
     assert.equal(get(resultsId).children.length,0);
     assert.equal(exports,0);

@@ -24,7 +24,9 @@ for (const [file, statusId, recoveryHref] of cases) {
       append(...children) { this.children.push(...children); },
       setAttribute() {}
     });
+    const rootClasses = new Set();
     const document = {
+      documentElement: {classList: {add: name => rootClasses.add(name)}},
       getElementById(id) {
         if (!nodes.has(id)) nodes.set(id, makeNode());
         return nodes.get(id);
@@ -53,6 +55,10 @@ for (const [file, statusId, recoveryHref] of cases) {
     vm.runInNewContext(source, context, {filename: file, timeout: 2000});
     await new Promise(resolve => setImmediate(resolve));
     await new Promise(resolve => setImmediate(resolve));
+    if (file === 'checkpoint.js') {
+      assert.ok(rootClasses.has('atlas-research-reader-started'));
+      assert.ok(!rootClasses.has('atlas-research-ready'), 'Failed catalog must keep the native fallback available');
+    }
     const status = document.getElementById(statusId);
     assert.match(status.textContent, /could not load|could not be verified|unavailable/i);
     assert.match(status.textContent, /No (?:incomplete catalog|partial data|unverified partial data)/);

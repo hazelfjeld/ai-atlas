@@ -23,11 +23,12 @@ function fixture(href) {
     showRecord = record => { selected.id=record.id; };
     globalThis.actions = {route, writeRecordRoute}; route();
   })();`);
-  const selected = {};
+  const selected = {}, rootClasses = new Set();
   const context = {URL,URLSearchParams,location,history,records,selected,
     Option:class {constructor(label,value){this.label=label;this.value=value;}},
-    document:{getElementById:field,querySelectorAll:()=>[],createElement:()=>({})},window:{addEventListener(){}}};
+    document:{documentElement:{classList:{add:name=>rootClasses.add(name)}},getElementById:field,querySelectorAll:()=>[],createElement:()=>({})},window:{addEventListener(){}}};
   vm.runInNewContext(loaded,context);
+  assert.ok(rootClasses.has('atlas-research-reader-started'));
   const params=()=>new URLSearchParams(location.hash.split('?')[1]);
   return {field,location,writes,params,selected,actions:context.actions};
 }
