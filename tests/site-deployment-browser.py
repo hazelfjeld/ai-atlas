@@ -80,6 +80,23 @@ with sync_playwright() as p:
                 check(f'Forced colors independent focus {forced_route} {forced_scheme} {forced_width}',
                       forced_current.evaluate('el => el.matches(":focus-visible") && getComputedStyle(el).outlineStyle !== "none" && getComputedStyle(el).outlineWidth !== "0px"')
                       and forced_page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
+                if forced_width >= 651:
+                    icon_selector = ('#navigation a.nav-link' if forced_route.startswith('index.html')
+                                     else 'nav.site-chrome .site-chrome__links a, nav.site-chrome .site-chrome__more-links a:not([download])')
+                    check(f'Forced colors rail icons follow link color {forced_route} {forced_scheme} {forced_width}',
+                          forced_page.locator(icon_selector).evaluate_all(
+                              """links => {
+                                const visible = links.filter(a => a.getClientRects().length);
+                                const icons = visible.map(a => {
+                                  const pseudo = getComputedStyle(a, '::before');
+                                  const svg = a.querySelector('svg');
+                                  const ink = getComputedStyle(a).color;
+                                  if (pseudo.maskImage !== 'none') return pseudo.backgroundColor === ink;
+                                  if (svg) return getComputedStyle(svg).color === ink;
+                                  return null;
+                                }).filter(value => value !== null);
+                                return icons.length >= 7 && icons.every(Boolean);
+                              }"""))
         forced_context.close()
 
     page = browser.new_page(viewport={'width':1440, 'height':1000}, reduced_motion='reduce')
