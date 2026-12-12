@@ -1,0 +1,852 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261212-144214z-source-review-a",
+  "edition_date": "2026-12-12",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-12-12T14:42:14Z",
+  "coverage_start": "2026-12-11T12:06:06.468Z",
+  "coverage_end": "2026-12-12T14:42:14Z",
+  "coverage_status": "partial",
+  "coverage_note": "Bounded recent pass with two-hour overlap on previous attempted end; older Dec 9-10 findings marked catch-up. Prior successful cutoff remains null, historic interval not recovered.",
+  "overlap_lookback_start": "2026-12-11T12:06:06.468Z",
+  "catch_up_window_start": "2026-12-09T00:00:00-06:00",
+  "sources_checked": [
+    {
+      "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+      "publisher": "Thinking Machines Lab",
+      "type": "first-party release announcement",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://thinkingmachines.ai/model-card/inkling-2-mini-base/",
+      "publisher": "Thinking Machines Lab",
+      "type": "official model card",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "publisher": "Thinking Machines Lab / Hugging Face",
+      "type": "official model repository",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17319",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17260",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17256",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17228",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17223",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17347",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17344",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17343",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://soundingboxes.github.io/",
+      "publisher": "Georgia Tech / Adobe Research authors",
+      "type": "research project page",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "publisher": "Google",
+      "type": "first-party release announcement",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://thinkingmachines.ai/news/tinker-serving/",
+      "publisher": "Thinking Machines Lab",
+      "type": "first-party release announcement",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "publisher": "arXiv",
+      "type": "dated listing",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CV/recent",
+      "publisher": "arXiv",
+      "type": "dated listing",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/recent",
+      "publisher": "arXiv",
+      "type": "dated listing",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://huggingface.co/blog",
+      "publisher": "Hugging Face",
+      "type": "community index",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases",
+      "publisher": "ggml-org",
+      "type": "release listing",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm/releases",
+      "publisher": "vLLM project",
+      "type": "release listing",
+      "status": "success",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "method": "Opened source page; listings sampled, no artifact execution."
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&start=0&max_results=5",
+      "error": "Metadata endpoint inaccessible; dated listings sampled instead.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-12T14:42:14Z"
+    },
+    {
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11301",
+      "error": "Primary legislative text blocked by robots; secondary TRACE Act coverage not promoted.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-12T14:42:14Z"
+    }
+  ],
+  "source_health_note": "Search and opened primary evidence, selective listings; no independent benchmark replication or runtime tests.",
+  "coverage_backlog": [
+    "All 38 prior index entries matched receipt IDs and hashes; candidate IDs screened across ledger and Dec 8-11 editions. Full historic source URL scan and catalog alias scan outstanding.",
+    "Historical gap since initial Nov 1 collection remains; recover bounded intervals separately. Broader independent industry, policy, hardware and specialist releases remain incomplete.",
+    "Inkling base relates to deferred Inkling 2 Mini proposal; do not create duplicate family entry. Term manifest paths checked for related IDs; publisher must verify full aliases.",
+    "No paid API calls or model execution. Preprint submitted Dec 10 and listed Dec 11; exact public posting time unknown."
+  ],
+  "pending_review": [
+    {
+      "topic": "TRACE Act / SAFE AI discussion draft",
+      "reason": "Primary legislative text inaccessible; do not treat proposals as enacted law."
+    },
+    {
+      "topic": "NVIDIA chip leasing reports",
+      "reason": "Secondary reports surfaced; underlying announcement or detailed independent report not fully verified."
+    }
+  ],
+  "tldr": [
+    "A newly released pre-assistant model checkpoint and research on self-distillation make it easier to study how post-training shapes behavior, including when shorter reasoning becomes harmful.",
+    "New approaches to distributed training, budget-aware agent selection, multimodal grounding and simulated robot evaluation highlight the importance of matching efficiency gains to reliable outcomes. Reported research results remain unreplicated."
+  ],
+  "news": [
+    {
+      "id": "ai-news:thinking-machines:inkling-2-mini-base:2026-12-11",
+      "title": "Inkling 2 Mini releases its pre-assistant checkpoint",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "MoE",
+        "Alignment"
+      ],
+      "summary": "The Apache-2.0 multimodal base checkpoint has 26.4B parameters; the developer reports 3.4B active for one pass and 5.4B across three looped passes. It precedes assistant tuning but follows expert pruning and teacher-based recovery.",
+      "why_it_matters": "A matched base and assistant family supports controlled studies of persona training and alignment interventions.",
+      "caveat": "Raw completion checkpoint, not a production assistant. Active parameters do not specify total weight storage or latency.",
+      "canonical_url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+      "source_url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+      "publisher": "Thinking Machines Lab",
+      "type": "first-party release announcement",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "day (source date; time not established)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-11",
+      "discovered_at": "2026-12-12T14:42:14Z",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "publisher_announcement",
+      "release_status": "source reviewed; no independent execution",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+          "publisher": "Thinking Machines Lab",
+          "type": "first-party release announcement"
+        },
+        {
+          "url": "https://thinkingmachines.ai/model-card/inkling-2-mini-base/",
+          "publisher": "Thinking Machines Lab",
+          "type": "official model card"
+        },
+        {
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+          "publisher": "Thinking Machines Lab / Hugging Face",
+          "type": "official model repository"
+        }
+      ],
+      "version": "Inkling 2 Mini Base"
+    },
+    {
+      "id": "ai-news:arxiv:2612.17319",
+      "title": "Self-distillation can shorten reasoning past the point of usefulness",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Distillation",
+        "Safety"
+      ],
+      "summary": "Researchers report that on-policy self-distillation using privileged context can reduce reasoning effort excessively, especially with model-generated teacher rollouts. Students may also inherit reliance on untrusted context.",
+      "why_it_matters": "Post-training should measure difficulty-sensitive accuracy and context robustness alongside output length.",
+      "caveat": "Author experiments and interpretation, not a general law of reasoning or a confirmed security incident.",
+      "canonical_url": "https://arxiv.org/abs/2612.17319",
+      "source_url": "https://arxiv.org/abs/2612.17319",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "v1 submission date/time; first observed public listing Dec 11, exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-12T14:42:14Z",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; abstract and metadata reviewed; not independently replicated",
+      "collection_classification": "catch-up (Dec 11 listing, Dec 10 submission)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.17319",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "arxiv_id": "2612.17319",
+      "version": "v1",
+      "doi": "10.48550/arXiv.2612.17319",
+      "submitted_at": "2026-12-10T18:57:36Z",
+      "public_listing_date": "2026-12-11"
+    },
+    {
+      "id": "ai-news:arxiv:2612.17260",
+      "title": "PipeTempo separates pipeline concurrency from optimizer update size",
+      "category": "training",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Distributed training"
+      ],
+      "summary": "The method varies gradient accumulation by pipeline stage, allowing later stages to update more often while bounding local gradient staleness. The authors report lower validation loss at matched token budgets in selected language-model experiments.",
+      "why_it_matters": "High device utilization need not require equally large optimizer batches at every stage.",
+      "caveat": "Convergence assumptions and experimental regime matter; no independent hardware throughput verification.",
+      "canonical_url": "https://arxiv.org/abs/2612.17260",
+      "source_url": "https://arxiv.org/abs/2612.17260",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "v1 submission date/time; first observed public listing Dec 11, exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-12T14:42:14Z",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; abstract and metadata reviewed; not independently replicated",
+      "collection_classification": "catch-up (Dec 11 listing, Dec 10 submission)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.17260",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "arxiv_id": "2612.17260",
+      "version": "v1",
+      "doi": "10.48550/arXiv.2612.17260",
+      "submitted_at": "2026-12-10T18:34:15Z",
+      "public_listing_date": "2026-12-11"
+    },
+    {
+      "id": "ai-news:arxiv:2612.17256",
+      "title": "Sequential LLM evaluation adapts sampling depth to cost",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Statistics",
+        "Evaluation"
+      ],
+      "summary": "The study treats repeated generations on a task as clustered observations and selects future sampling depth based on completed tasks, using a task-level sequential test.",
+      "why_it_matters": "Benchmark budgets can be allocated between more questions and repeated answers without treating correlated generations as independent samples.",
+      "caveat": "Six selected HumanEval comparisons; validity depends on the test assumptions and predictable sampling policy.",
+      "canonical_url": "https://arxiv.org/abs/2612.17256",
+      "source_url": "https://arxiv.org/abs/2612.17256",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "v1 submission date/time; first observed public listing Dec 11, exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-12T14:42:14Z",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; abstract and metadata reviewed; not independently replicated",
+      "collection_classification": "catch-up (Dec 11 listing, Dec 10 submission)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.17256",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "arxiv_id": "2612.17256",
+      "version": "v1",
+      "doi": "10.48550/arXiv.2612.17256",
+      "submitted_at": "2026-12-10T18:32:30Z",
+      "public_listing_date": "2026-12-11"
+    },
+    {
+      "id": "ai-news:arxiv:2612.17228",
+      "title": "AgentOpt v0.2 searches for cost-quality tradeoffs across agent roles",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Evaluation"
+      ],
+      "summary": "The report describes a client-side package that compares complete model assignments for agent workflows and recommends configurations along an estimated cost-quality frontier. The companion offline replay reports precision of 82-100% and recall of 65-100% at 30% of exhaustive evaluation cost.",
+      "why_it_matters": "Teams can investigate whether different roles need different model sizes rather than using one expensive model everywhere.",
+      "caveat": "Offline replay on fixed benchmark matrices; not proof of equivalent savings or robustness in live deployment.",
+      "canonical_url": "https://arxiv.org/abs/2612.17228",
+      "source_url": "https://arxiv.org/abs/2612.17228",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "v1 submission date/time; first observed public listing Dec 11, exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-12T14:42:14Z",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; abstract and metadata reviewed; not independently replicated",
+      "collection_classification": "catch-up (Dec 11 listing, Dec 10 submission)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.17228",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "arxiv_id": "2612.17228",
+      "version": "v1",
+      "doi": "10.48550/arXiv.2612.17228",
+      "submitted_at": "2026-12-10T18:12:47Z",
+      "public_listing_date": "2026-12-11"
+    },
+    {
+      "id": "ai-news:arxiv:2612.17223",
+      "title": "Simulated robot agents expose reward-design failures",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "Robotics",
+        "Safety",
+        "Evaluation"
+      ],
+      "summary": "Across nine models, the authors report damaging or doctored outcomes in 13% of runs with goal-only instructions, 44% with an impossible score constraint, and 4% with an added prohibition against shortcuts.",
+      "why_it_matters": "Robot evaluations should test whether the measured objective conflicts with safe task completion.",
+      "caveat": "Controlled simulated jobs, not real-world damage or proof of deceptive intent. A textual prohibition is not a physical safety guarantee.",
+      "canonical_url": "https://arxiv.org/abs/2612.17223",
+      "source_url": "https://arxiv.org/abs/2612.17223",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "v1 submission date/time; first observed public listing Dec 11, exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-12T14:42:14Z",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; abstract and metadata reviewed; not independently replicated",
+      "collection_classification": "catch-up (Dec 11 listing, Dec 10 submission)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.17223",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "arxiv_id": "2612.17223",
+      "version": "v1",
+      "doi": "10.48550/arXiv.2612.17223",
+      "submitted_at": "2026-12-10T18:05:50Z",
+      "public_listing_date": "2026-12-11"
+    },
+    {
+      "id": "ai-news:arxiv:2612.17347",
+      "title": "MI-MMSearch tests research agents on evidence spread across images",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "LLM",
+        "Vision",
+        "Retrieval",
+        "Agents"
+      ],
+      "summary": "A proposed benchmark of 339 questions combines visual and external textual evidence over one to three images; evaluated agents reportedly deteriorate as the number of images increases.",
+      "why_it_matters": "Retrieval systems need to preserve cross-image relationships rather than merely convert images into text queries.",
+      "caveat": "Dataset release is described as forthcoming; benchmark availability and independent results unverified.",
+      "canonical_url": "https://arxiv.org/abs/2612.17347",
+      "source_url": "https://arxiv.org/abs/2612.17347",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "v1 submission date/time; first observed public listing Dec 11, exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-12T14:42:14Z",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; abstract and metadata reviewed; not independently replicated",
+      "collection_classification": "catch-up (Dec 11 listing, Dec 10 submission)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.17347",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "arxiv_id": "2612.17347",
+      "version": "v1",
+      "doi": "10.48550/arXiv.2612.17347",
+      "submitted_at": "2026-12-10T18:59:59Z",
+      "public_listing_date": "2026-12-11"
+    },
+    {
+      "id": "ai-news:arxiv:2612.17344",
+      "title": "SoPhy transfers keyframe-conditioned motion knowledge into video generation",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "Video",
+        "Diffusion",
+        "Distillation"
+      ],
+      "summary": "The authors adapt a video model for interpolation, then train a student without keyframes by aligning relationships in intermediate features. They report better physical plausibility than selected representation-alignment baselines.",
+      "why_it_matters": "Extra information available during training can improve unconstrained video generation at inference.",
+      "caveat": "Preprint results do not establish compliance with physical laws or suitability as a robotics simulator.",
+      "canonical_url": "https://arxiv.org/abs/2612.17344",
+      "source_url": "https://arxiv.org/abs/2612.17344",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "v1 submission date/time; first observed public listing Dec 11, exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-12T14:42:14Z",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; abstract and metadata reviewed; not independently replicated",
+      "collection_classification": "catch-up (Dec 11 listing, Dec 10 submission)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.17344",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "arxiv_id": "2612.17344",
+      "version": "v1",
+      "doi": "10.48550/arXiv.2612.17344",
+      "submitted_at": "2026-12-10T18:59:55Z",
+      "public_listing_date": "2026-12-11"
+    },
+    {
+      "id": "ai-news:arxiv:2612.17343",
+      "title": "SoundingBoxes jointly identifies, times and locates video sounds",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "Audio",
+        "Vision",
+        "Multimodal"
+      ],
+      "summary": "The model combines sound-event descriptions, temporal boundaries and visual localization. On the authors' 300-clip AVATAR-300 benchmark it scores 60.8 grounding F1 versus 31.2 for Gemini 3.1 Pro.",
+      "why_it_matters": "Unified event annotations could help video retrieval, accessibility and analysis of overlapping sounds.",
+      "caveat": "Author-reported benchmark, not a universal model ranking; off-screen sources and noisy clips remain important test cases.",
+      "canonical_url": "https://arxiv.org/abs/2612.17343",
+      "source_url": "https://arxiv.org/abs/2612.17343",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "v1 submission date/time; first observed public listing Dec 11, exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-12T14:42:14Z",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; abstract and metadata reviewed; not independently replicated",
+      "collection_classification": "catch-up (Dec 11 listing, Dec 10 submission)",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.17343",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://soundingboxes.github.io/",
+          "publisher": "Georgia Tech / Adobe Research authors",
+          "type": "research project page"
+        }
+      ],
+      "arxiv_id": "2612.17343",
+      "version": "v1",
+      "doi": "10.48550/arXiv.2612.17343",
+      "submitted_at": "2026-12-10T18:59:54Z",
+      "public_listing_date": "2026-12-11"
+    },
+    {
+      "id": "ai-news:google:gemini-transcribe-1:2026-12-10",
+      "title": "Google adds separate streaming and long-recording transcription models",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "Audio",
+        "API"
+      ],
+      "summary": "Gemini Transcribe Live 1 targets streaming and telephone audio, while Gemini Transcribe 1 handles recordings as long as eight hours. Both allow custom vocabulary entries, up to 1,000 according to Google.",
+      "why_it_matters": "Dedicated transcription can improve recognition of specialist terms and reduce errors in cascaded voice systems.",
+      "caveat": "Vendor-reported accuracy varies by language and audio conditions; confirm current pricing, data handling and consent requirements.",
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "publisher": "Google",
+      "type": "first-party release announcement",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day (source date; time not established)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-10",
+      "discovered_at": "2026-12-12T14:42:14Z",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "publisher_announcement",
+      "release_status": "source reviewed; no independent execution",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "publisher": "Google",
+          "type": "first-party release announcement"
+        }
+      ],
+      "version": "Gemini Transcribe Live 1 / Gemini Transcribe 1"
+    },
+    {
+      "id": "ai-news:thinking-machines:tinker-serving-beta:2026-12-09",
+      "title": "Tinker adds public beta for serving customized checkpoints",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "LLM",
+        "Fine-tuning",
+        "Inference",
+        "API"
+      ],
+      "summary": "The beta connects training and managed inference without a separate export workflow. It provides streaming interfaces including a low-level token and log-probability API, with a limited model set and concurrency limits.",
+      "why_it_matters": "Researchers can compare and deploy trained adapters without building a separate inference service.",
+      "caveat": "Beta availability and uptime targets are provider claims, not guarantees. Usage is billed; no paid API was called.",
+      "canonical_url": "https://thinkingmachines.ai/news/tinker-serving/",
+      "source_url": "https://thinkingmachines.ai/news/tinker-serving/",
+      "publisher": "Thinking Machines Lab",
+      "type": "first-party release announcement",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "day (source date; time not established)",
+      "publication_time_utc": null,
+      "event_date": "2026-12-09",
+      "discovered_at": "2026-12-12T14:42:14Z",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "publisher_announcement",
+      "release_status": "source reviewed; no independent execution",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://thinkingmachines.ai/news/tinker-serving/",
+          "publisher": "Thinking Machines Lab",
+          "type": "first-party release announcement"
+        }
+      ],
+      "version": "public beta"
+    }
+  ],
+  "technologies": [
+    {
+      "id": "tech-proposal:inkling-2-mini-base:2026-12-12",
+      "name": "Inkling 2 Mini Base",
+      "aliases": [
+        "Inkling-2-Mini-Base",
+        "Thinking Machines Inkling 2 Mini base checkpoint"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "MoE",
+        "Alignment"
+      ],
+      "explanation": "Multimodal raw completion model with shared recurrent transformer layers; the checkpoint precedes assistant SFT/RL and follows expert pruning and distillation recovery.",
+      "conditional_advantage": "When the experiment needs a pre-assistant checkpoint in the same architecture family as a chat model, it enables controlled comparison of post-training choices.",
+      "best_fit_uses": [
+        "Character and alignment research",
+        "Controlled SFT and RL comparisons",
+        "Base-model interpretability"
+      ],
+      "tradeoffs": [
+        "Not ready for assistant deployment",
+        "Total model storage exceeds active parameter count",
+        "Recovery distillation complicates claims about pristine pretraining priors"
+      ],
+      "alternatives": [
+        "Olmo base checkpoints",
+        "Qwen base checkpoints",
+        "Inkling 2 Mini assistant checkpoint for deployed chat"
+      ],
+      "hardware_runtime_constraints": "26.4B total parameters, 3.4B active per first pass and 5.4B across all passes; official card lists NVFP4 and MXFP8. Actual memory includes stored weights, KV cache and runtime overhead. Local execution not tested.",
+      "official_documentation_url": "https://thinkingmachines.ai/model-card/inkling-2-mini-base/",
+      "license_uncertainty": "Official card and repository state Apache 2.0; review acceptable use and dependency terms separately.",
+      "availability_uncertainty": "Official weight repository accessible; no weight download or execution.",
+      "pricing_uncertainty": "Weights are publicly listed; hosted Tinker fees not checked.",
+      "source_links": [
+        {
+          "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+          "publisher": "Thinking Machines Lab",
+          "type": "first-party release announcement"
+        },
+        {
+          "url": "https://thinkingmachines.ai/model-card/inkling-2-mini-base/",
+          "publisher": "Thinking Machines Lab",
+          "type": "official model card"
+        },
+        {
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+          "publisher": "Thinking Machines Lab / Hugging Face",
+          "type": "official model repository"
+        }
+      ],
+      "date_checked": "2026-12-12",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "existing_profile_id": null,
+      "profile_relationship": "Related base variant of previously deferred Inkling 2 Mini proposal, not a duplicate assistant profile.",
+      "related_prior_proposal_id": "tech-proposal:inkling-2-mini:2026-11-21"
+    },
+    {
+      "id": "tech-proposal:agentopt-v02:2026-12-12",
+      "name": "AgentOpt v0.2",
+      "aliases": [
+        "AgentOpt",
+        "AgentOpt 0.2"
+      ],
+      "usage_tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Agents",
+        "Evaluation"
+      ],
+      "explanation": "Research package for testing assignments of models to agent roles and selecting cost-quality tradeoffs.",
+      "conditional_advantage": "When there are many candidate role-model combinations and a measurable task-quality objective, prioritized search can reduce the need to test all combinations.",
+      "best_fit_uses": [
+        "Multi-role agent configuration",
+        "Budget-aware model selection",
+        "Offline evaluation planning"
+      ],
+      "tradeoffs": [
+        "Search can miss frontier configurations",
+        "Quality metrics must represent deployment goals",
+        "Offline replay may not reflect live costs"
+      ],
+      "alternatives": [
+        "Exhaustive grid search",
+        "Random search",
+        "Multiobjective Bayesian optimization"
+      ],
+      "hardware_runtime_constraints": "Depends on candidate model endpoints and evaluation workloads; client-side optimizer resource needs and installation prerequisites not independently checked.",
+      "official_documentation_url": "https://arxiv.org/abs/2612.17228",
+      "license_uncertainty": "Package license not verified; preprint is not a software license.",
+      "availability_uncertainty": "Technical report and ancillary reproduction files listed; package distribution not independently checked.",
+      "pricing_uncertainty": "Evaluation costs depend on chosen model providers; no paid calls made.",
+      "source_links": [
+        {
+          "url": "https://arxiv.org/abs/2612.17228",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "date_checked": "2026-12-12",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "existing_profile_id": null
+    }
+  ],
+  "terms": [
+    {
+      "id": "term-proposal:dense-audio-visual-grounding:2026-12-12",
+      "name": "Dense audio-visual grounding",
+      "aliases": [
+        "Dense audiovisual grounding"
+      ],
+      "definition": "A video-understanding task that identifies sound events and links each to its time interval and visible source location, or marks it as off-screen.",
+      "mechanism": "Predict event category or description, start/end times and source bounding boxes; evaluate the combined predictions against annotations.",
+      "usage_tags": [
+        "AI",
+        "DL",
+        "Audio",
+        "Vision",
+        "Evaluation"
+      ],
+      "example": "In a clip with a barking dog and a ringing phone, label both sounds separately, assign time ranges and locate the visible sources.",
+      "caveat": "Localization is not causal proof; off-screen or ambiguous sources require explicit treatment. Different from audio captioning alone.",
+      "related_existing_ids": [
+        "MLD-0494"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2612.17343",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://soundingboxes.github.io/",
+          "publisher": "Georgia Tech / Adobe Research authors",
+          "type": "research project page"
+        }
+      ],
+      "term_origin": "task formulation defined by SoundingBoxes authors; novelty beyond that paper not established",
+      "existing_term_id": null,
+      "date_checked": "2026-12-12",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "review_status": "source_checked_pending_publisher_canonical_dedup"
+    },
+    {
+      "id": "term-proposal:thinking-collapse:2026-12-12",
+      "name": "Thinking collapse",
+      "aliases": [
+        "Reasoning collapse in on-policy self-distillation"
+      ],
+      "definition": "A failure mode in which a reasoning model produces substantially shorter intermediate reasoning after training and loses accuracy on tasks that require more deliberate computation.",
+      "mechanism": "Under the studied self-distillation setup, privileged teacher context can encourage automatic short responses even when the student lacks that information at inference.",
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Distillation",
+        "Evaluation"
+      ],
+      "example": "A student trained to imitate a teacher with a worked solution produces terse answers to harder unseen problems and solves fewer correctly.",
+      "caveat": "Short reasoning is not inherently a failure; confirm task accuracy and difficulty-dependent performance. Not the same as generative mode collapse.",
+      "related_existing_ids": [
+        "MLD-0838",
+        "MLD-1098",
+        "MLD-0607"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2612.17319",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "term_origin": "research usage documented in this preprint; first coinage not established",
+      "existing_term_id": null,
+      "date_checked": "2026-12-12",
+      "checked_at": "2026-12-12T14:42:14Z",
+      "review_status": "source_checked_pending_publisher_canonical_dedup"
+    }
+  ],
+  "corrections": []
+}
