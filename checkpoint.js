@@ -167,6 +167,7 @@ async function start() {
   document.documentElement.classList.add('atlas-research-ready');
   $('export').disabled = false;
  } catch (error) {
+  document.documentElement.classList.add('atlas-research-failed');
   manifest = undefined;
   $('export').disabled = true;
   $('results').textContent = '';
@@ -189,6 +190,11 @@ window.addEventListener('hashchange', route);
 // search and focuses its input after navigation. Do not attach a second Research
 // handler that races the shared route by focusing this page's local filter.
 // The visible Research filter remains fully functional via input and reset.
+// Before verification, the shared chrome can still select a real hash route.
+// Only expose those tabs when both scripts are available; on failure the
+// static catalog and explicit recovery controls take over.
+if (typeof window.atlasSyncResearchNavigation === 'function')
+ document.documentElement.classList.add('atlas-research-pending-nav');
 document.documentElement.classList.add('atlas-research-reader-started');
 start();
 })();

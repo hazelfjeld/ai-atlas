@@ -49,9 +49,9 @@ class SEOPublication(unittest.TestCase):
         from site_seo import replace_head
         html = (ROOT / 'research.html').read_text(encoding='utf-8')
         metadata = html.split('<!-- seo:start -->\n', 1)[1].split('\n<!-- seo:end -->', 1)[0]
-        self.assertIn('html:not(.atlas-research-ready) .research-local-nav', html)
+        self.assertIn('html:not(.atlas-research-ready):not(.atlas-research-pending-nav) .research-local-nav', html)
         self.assertEqual(replace_head(html, metadata), html)
-        self.assertLess(html.index('html:not(.atlas-research-ready) .research-local-nav'),
+        self.assertLess(html.index('html:not(.atlas-research-ready):not(.atlas-research-pending-nav) .research-local-nav'),
                         html.index('<!-- seo:start -->'))
 
     def test_scriptfree_daily_preview_generator_executes_and_is_reproducible(self):

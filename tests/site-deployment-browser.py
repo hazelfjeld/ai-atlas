@@ -2871,6 +2871,35 @@ with sync_playwright() as p:
             if width in (390, 1280):
                 early_research.screenshot(path=str(out / f'research-early-{width}-{scheme}.png'))
     early_research.close()
+    # A working pending hash route is not the same as a missing or failed reader.
+    # Preserve the original pending-click tests above; test both failure modes
+    # with real browser visibility rather than hiding the failure in fixtures.
+    for failure in ('missing-reader', 'catalog-unavailable'):
+        unavailable_research = browser.new_page(viewport={'width':390, 'height':844}, reduced_motion='reduce')
+        blocked_path = '**/checkpoint.js' if failure == 'missing-reader' else '**/publication.json'
+        unavailable_research.route(blocked_path, lambda route: route.abort())
+        unavailable_research.goto(base + 'research.html#alerts', wait_until='load')
+        if failure == 'catalog-unavailable':
+            unavailable_research.wait_for_function("document.documentElement.classList.contains('atlas-research-failed')")
+        for width in (320, 390, 768, 1280):
+            unavailable_research.set_viewport_size({'width':width, 'height':844})
+            for scheme in ('light', 'dark'):
+                unavailable_research.emulate_media(color_scheme=scheme)
+                check(f'Research {failure} {width}px {scheme}: static records without dead tabs',
+                      unavailable_research.locator('#scriptfree-research-catalog').is_visible()
+                      and not unavailable_research.locator('.research-local-nav').is_visible()
+                      and not unavailable_research.locator('.notice a[href="#coverage"]').is_visible()
+                      and not unavailable_research.locator('#collection').is_visible()
+                      and unavailable_research.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
+                check(f'Research {failure} {width}px {scheme}: honest loading or recovery state',
+                      unavailable_research.locator('#loading-status').is_visible() == (failure == 'catalog-unavailable'))
+                if failure == 'catalog-unavailable':
+                    check(f'Research failed catalog {width}px {scheme}: retry and raw records remain available',
+                          unavailable_research.get_by_role('button', name='Retry loading').is_visible()
+                          and unavailable_research.locator('#loading-status a[href="data/papers-01.json"]').is_visible())
+                if width in (390, 1280):
+                    unavailable_research.screenshot(path=str(out / f'research-{failure}-{width}-{scheme}.png'))
+        unavailable_research.close()
     mobile_research = browser.new_page(viewport={'width':320, 'height':720}, reduced_motion='reduce')
     mobile_research.goto(base + 'research.html')
 

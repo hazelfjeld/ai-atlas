@@ -36,7 +36,7 @@ for (const [file,statusId,searchId,filterId,resetId,exportId,resultsId,recoveryH
     const rootClasses = new Set();
     const context = {
       document: {documentElement:{classList:{add:name=>rootClasses.add(name)}},getElementById:get, createElement:tag=>new Element(tag), createTextNode:text=>({textContent:text}), body:new Element('body')},
-      window:{addEventListener(){}}, location:{hash:'',reload(){reloads++;}},
+      window:{addEventListener(){}, atlasSyncResearchNavigation(){}}, location:{hash:'',reload(){reloads++;}},
       fetch:()=>pending, crypto:{subtle:{}}, AbortController, setTimeout, clearTimeout, TextDecoder,
       URL:{createObjectURL(){exports++;return 'blob:test';},revokeObjectURL(){}}, Blob
     };
@@ -51,7 +51,9 @@ for (const [file,statusId,searchId,filterId,resetId,exportId,resultsId,recoveryH
     exercise();
     if (file === 'checkpoint.js') {
       assert.ok(rootClasses.has('atlas-research-reader-started'));
-      assert.ok(!rootClasses.has('atlas-research-ready'), 'Pending verification must not reveal local navigation');
+      assert.ok(rootClasses.has('atlas-research-pending-nav'), 'Working hash navigation remains available while loading');
+      assert.ok(!rootClasses.has('atlas-research-ready'), 'Pending verification must not expose unverified records');
+      assert.ok(!rootClasses.has('atlas-research-failed'));
     }
     assert.equal(status.textContent,'Loading and verifying catalog…');
     if (fallbackId) assert.equal(get(fallbackId).hidden,false,'Pending catalog retains native links');
@@ -65,7 +67,10 @@ for (const [file,statusId,searchId,filterId,resetId,exportId,resultsId,recoveryH
     assert.match(failure,/No (?:incomplete catalog|partial data|unverified partial data)/);
     exercise();
     assert.equal(status.textContent,failure);
-    if (file === 'checkpoint.js') assert.ok(!rootClasses.has('atlas-research-ready'), 'Failed verification must not reveal local navigation');
+    if (file === 'checkpoint.js') {
+      assert.ok(!rootClasses.has('atlas-research-ready'), 'Failed verification must not expose unverified records');
+      assert.ok(rootClasses.has('atlas-research-failed'), 'Failed verification hides pending view tabs while leaving recovery available');
+    }
     if (fallbackId) assert.equal(get(fallbackId).hidden,false,'Failed verification retains native links');
     assert.equal(get(resultsId).children.length,0);
     assert.equal(exports,0);
