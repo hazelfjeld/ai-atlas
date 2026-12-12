@@ -189,5 +189,6 @@ window.addEventListener('hashchange', route);
 // search and focuses its input after navigation. Do not attach a second Research
 // handler that races the shared route by focusing this page's local filter.
 // The visible Research filter remains fully functional via input and reset.
+document.documentElement.classList.add('atlas-research-reader-started');
 start();
 })();
