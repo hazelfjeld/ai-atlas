@@ -340,6 +340,7 @@ function populateArchive(selected){
 }
 async function start(){
  if(!C){status('Daily reader failed to initialize.');return;}
+ document.documentElement.classList.add('atlas-daily-reader-started');
  const today=C.chicagoDate();$('date-display').textContent=humanDate(today);
  const filters=C.viewFilters(window.location.search);
  const refinements=$('edition-refine');

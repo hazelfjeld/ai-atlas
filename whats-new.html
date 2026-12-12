@@ -163,6 +163,9 @@ html:root[data-theme=dark] .summary{background:var(--soft)}
 @media(max-width:780px){.archive-picker select{font-size:16px;min-height:44px}}
 @media(max-width:560px){.archive-picker label{width:100%}.edition-filter-disclosure>summary span{display:block;margin-left:0}}
 
+/* Match the standalone catalog readers: appearance alone is not reader readiness. */
+html:not(.atlas-daily-reader-started) :is(main > header .aside,#edition-status,main > .panel,#edition-content,.edition-footnotes){display:none!important}
+
 </style>
 <script defer src="daily-core.js"></script>
 <script defer src="whats-new.js"></script>
