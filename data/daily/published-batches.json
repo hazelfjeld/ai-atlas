@@ -3553,6 +3553,73 @@
       "production_workflow_run_id": 48802624602,
       "githack_workflow_run_id": 48802624465,
       "verification_scope": "Exact main b8c3cfb3defec14700dd94bad1b55bae05920074 passed Cloudflare workflow 48802624602 attempt 1: 530 exact HTTP assets per hostname on three hosts, 66 immutable editions and 38 receipts; 8,618 hosted browser PASS assertions including the newest immutable archive permalink, responsive navigation, Games and offline checks. Catalog/GitHack workflow 48802624465 passed 688 Node tests and GitHack byte checks. Workflow completed 2026-12-11T15:05:51Z. Direct independent public retrieval unavailable (DNS failure); verification based on actual hosted HTTP/browser logs and independently recomputed edition and staging SHA-256. Edition SHA-256 71ea1ba464233d1036affa93c527a93c9a8be864874c6be0a4206d0b7ea21c03, 27736 UTF-8 bytes."
+    },
+    {
+      "batch_id": "atlas-daily-20261212-144214z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "878fbb92d6bc757e23aaad792c23201d78eb7404",
+      "source_batch_path": "daily-queue/batches/2026-12-12-atlas-daily-20261212-144214z-source-review-a.json",
+      "source_batch_sha256": "9de927fdda6f18ab4b56b12fd602f4421b0511a75c0e672e48215ef8a8b7e162",
+      "source_batch_bytes": 39462,
+      "edition_date": "2026-12-12",
+      "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_archive_source_dedup_primary_source_review",
+      "status": "partially_published_11_news_4_catalog_deferred",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-12-v1",
+      "accepted_news_ids": [
+        "ai-news-thinking-machines-inkling-2-mini-base-2026-12-11",
+        "ai-news-arxiv-2612-17319",
+        "ai-news-arxiv-2612-17260",
+        "ai-news-arxiv-2612-17256",
+        "ai-news-arxiv-2612-17228",
+        "ai-news-arxiv-2612-17223",
+        "ai-news-arxiv-2612-17347",
+        "ai-news-arxiv-2612-17344",
+        "ai-news-arxiv-2612-17343",
+        "ai-news-google-gemini-transcribe-1-2026-12-10",
+        "ai-news-thinking-machines-tinker-serving-beta-2026-12-09"
+      ],
+      "source_news_ids": [
+        "ai-news:thinking-machines:inkling-2-mini-base:2026-12-11",
+        "ai-news:arxiv:2612.17319",
+        "ai-news:arxiv:2612.17260",
+        "ai-news:arxiv:2612.17256",
+        "ai-news:arxiv:2612.17228",
+        "ai-news:arxiv:2612.17223",
+        "ai-news:arxiv:2612.17347",
+        "ai-news:arxiv:2612.17344",
+        "ai-news:arxiv:2612.17343",
+        "ai-news:google:gemini-transcribe-1:2026-12-10",
+        "ai-news:thinking-machines:tinker-serving-beta:2026-12-09"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:inkling-2-mini-base:2026-12-12",
+        "tech-proposal:agentopt-v02:2026-12-12",
+        "term-proposal:dense-audio-visual-grounding:2026-12-12",
+        "term-proposal:thinking-collapse:2026-12-12"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 11,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 4,
+        "technology_updated": 0
+      },
+      "review_notes": "38 prior queue receipts matched IDs, paths and hashes. Independently checked all 66 immutable archive hashes, 1816 deployment assets, 47 catalog chunks and 654 archived news instances for candidate source URL or ID overlap; canonical name/term/alias scan found no exact matches. Four proposals need coordinated generator and relationship review (Inkling base/assistant family, AgentOpt package licensing/availability, two specialized task/failure terms). All eleven primary sources independently opened; no runtime tests or benchmark replication. Production verification pending.",
+      "publication_history": [
+        {
+          "edition": "2026-12-12-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-12T15:24:02Z",
+          "note": "SHA-256 5aa7a42a521ba986296529c418113ea89ca1e9d4326431b2efd308305833f1a1, 26394 UTF-8 bytes. Hosted CI and public view required; verified clock unchanged."
+        }
+      ]
     }
   ]
 }
