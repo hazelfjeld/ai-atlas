@@ -70,7 +70,7 @@ with sync_playwright() as p:
                 expect(forced_current).to_be_visible()
                 forced_inactive = forced_page.locator(
                     forced_menu + (' a[href$="whats-new.html"]' if forced_route == 'index.html'
-                                   else ' a[href$="#/overview"]:not(.site-mobile-chrome__brand):not(.brand)'))
+                                   else ' a[href$="#/overview"]:not(.site-mobile-chrome__brand):not(.site-chrome__brand):not(.brand)'))
                 expect(forced_inactive).to_be_visible()
                 check(f'Forced colors current section {forced_route} {forced_scheme} {forced_width}',
                       forced_current.evaluate('el => getComputedStyle(el).textDecorationLine') == 'underline'
