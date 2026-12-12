@@ -19,8 +19,9 @@ test('reference section width is shared and excludes wide-content sections and i
   for (const file of ['about.html', 'technology/TECH-0216-pytorch.html']) {
     assert.match(read(file), /<section class="profile-section">/);
   }
-  assert.match(read('hardware-review.html'), /class="evidence-table"/);
-  assert.match(read('catalog-review.html'), /class="matrix-wrap"/);
+  // Wide editorial tables retain their page-specific wrappers and reuse shared scrolling.
+  assert.equal((read('hardware-review.html').match(/<div class="evidence-table compare-scroll" role="region" aria-label="[^"]+" tabindex="0"><table\b/g) || []).length, 1);
+  assert.equal((read('catalog-review.html').match(/<div class="matrix-wrap compare-scroll" role="region" aria-label="[^"]+" tabindex="0"><table\b/g) || []).length, 2);
 });
 
 test('the shared reference desk includes article headers and notices but not directory headers', () => {
