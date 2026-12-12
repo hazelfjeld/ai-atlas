@@ -3564,7 +3564,7 @@
       "edition_date": "2026-12-12",
       "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_archive_source_dedup_primary_source_review",
       "status": "partially_published_11_news_4_catalog_deferred",
-      "publication_outcome": "pending_production_verification",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-12-v1",
       "accepted_news_ids": [
         "ai-news-thinking-machines-inkling-2-mini-base-2026-12-11",
@@ -3618,8 +3618,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-12T15:24:02Z",
           "note": "SHA-256 5aa7a42a521ba986296529c418113ea89ca1e9d4326431b2efd308305833f1a1, 26394 UTF-8 bytes. Hosted CI and public view required; verified clock unchanged."
+        },
+        {
+          "edition": "2026-12-12-v1",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main a1d575a95aa89210140bcc24f1b4c276d81bb55f passed Cloudflare workflow 48991281425: 531 exact HTTP assets per hostname on three hosts, 67 immutable editions and 39 receipts; 8,658 hosted browser PASS assertions including the newest immutable archive permalink, responsive navigation, Games and offline checks. Catalog workflow 48991281461 passed 696 Node tests and reproducible generated pages/offline fallback. GitHack verification initially cancelled; successful retry job 150705512141 reported 218 exact file checks including this edition and receipt, completing 2026-12-12T16:24:36Z. Direct independent public retrieval unavailable (DNS failure); verification based on hosted HTTP/browser logs and independently recomputed edition and staging SHA-256. Edition SHA-256 5aa7a42a521ba986296529c418113ea89ca1e9d4326431b2efd308305833f1a1, 26394 UTF-8 bytes.",
+          "verified_at": "2026-12-12T16:24:36Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-12T16:24:36Z",
+      "production_verified_revision": 1,
+      "last_verified_at": "2026-12-12T16:24:36Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-12&revision=1",
+      "production_commit": "a1d575a95aa89210140bcc24f1b4c276d81bb55f",
+      "production_workflow_run_id": 48991281425,
+      "githack_workflow_run_id": 48991281461,
+      "verification_scope": "Exact main a1d575a95aa89210140bcc24f1b4c276d81bb55f passed Cloudflare workflow 48991281425: 531 exact HTTP assets per hostname on three hosts, 67 immutable editions and 39 receipts; 8,658 hosted browser PASS assertions including the newest immutable archive permalink, responsive navigation, Games and offline checks. Catalog workflow 48991281461 passed 696 Node tests and reproducible generated pages/offline fallback. GitHack verification initially cancelled; successful retry job 150705512141 reported 218 exact file checks including this edition and receipt, completing 2026-12-12T16:24:36Z. Direct independent public retrieval unavailable (DNS failure); verification based on hosted HTTP/browser logs and independently recomputed edition and staging SHA-256. Edition SHA-256 5aa7a42a521ba986296529c418113ea89ca1e9d4326431b2efd308305833f1a1, 26394 UTF-8 bytes."
     }
   ]
 }
