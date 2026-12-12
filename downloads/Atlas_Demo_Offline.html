@@ -2201,6 +2201,7 @@ html:has(.nojs-primary-routes > .notice[id="/compare"]:target) #navigation a.nav
 html:has(.nojs-primary-routes > .notice[id="/saved"]:target) #navigation a.nav-link[data-view="saved"],
 html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-primary-routes > .notice[id="/coverage"]:target)) #navigation a.nav-link[data-view="sources"]{
   color:#f5f7ef!important;background:#374b3c!important;
+  --atlas-forced-current:underline;
 }
 html:is(:has(.nojs-primary-routes > .notice[id="/dictionary"]:target),:has(.nojs-primary-routes > .notice[id="/terms"]:target)) #navigation a.nav-link[data-view="dictionary"] svg,
 html:has(.nojs-primary-routes > .notice[id="/technologies"]:target) #navigation a.nav-link[data-view="technologies"] svg,
@@ -2221,6 +2222,7 @@ html:has(.nojs-primary-routes > .notice[id="/compare"]:target) .discover-mobile-
 html:has(.nojs-primary-routes > .notice[id="/saved"]:target) .discover-mobile-chrome .site-mobile-chrome__menu a[href="#/saved"],
 html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-primary-routes > .notice[id="/coverage"]:target)) .discover-mobile-chrome .site-mobile-chrome__menu a[href="#/sources"]{
   color:var(--green,#28664f);background:var(--soft,#eaf1ea);
+  --atlas-forced-current:underline;
 }
 html:is(:has(.nojs-primary-routes > .notice[id="/safety"]:target),:has(.nojs-primary-routes > .notice[id="/alerts"]:target)) #additional-navigation > summary,
 html:has(.nojs-primary-routes > .notice[id="/papers"]:target) #additional-navigation > summary,
@@ -2228,6 +2230,7 @@ html:has(.nojs-primary-routes > .notice[id="/compare"]:target) #additional-navig
 html:has(.nojs-primary-routes > .notice[id="/saved"]:target) #additional-navigation > summary,
 html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-primary-routes > .notice[id="/coverage"]:target)) #additional-navigation > summary{
   color:#fff;background:#ffffff13;box-shadow:inset 3px 0 0 #edba87;
+  --atlas-forced-current:underline;
 }
 html:is(:has(.nojs-primary-routes > .notice[id="/safety"]:target),:has(.nojs-primary-routes > .notice[id="/alerts"]:target)) .discover-mobile-chrome .site-mobile-chrome__more > summary,
 html:has(.nojs-primary-routes > .notice[id="/papers"]:target) .discover-mobile-chrome .site-mobile-chrome__more > summary,
@@ -2236,6 +2239,7 @@ html:has(.nojs-primary-routes > .notice[id="/saved"]:target) .discover-mobile-ch
 html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-primary-routes > .notice[id="/coverage"]:target)) .discover-mobile-chrome .site-mobile-chrome__more > summary{
   color:var(--green,#28664f);background:var(--soft,#eaf1ea);
   box-shadow:inset 3px 0 0 var(--orange,#b77833);
+  --atlas-forced-current:underline;
 }
 }
 /* atlas-scriptless-current-visual:end */
@@ -3069,6 +3073,27 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
   background:var(--accent-soft);
 }
 /* atlas-shared-comparison-reading:end */
+
+/* atlas-forced-current-navigation:begin */
+/* System high-contrast palettes can remove both selected fills and shadows.
+   Retain a non-color current-section cue without reusing the focus outline. */
+@media (forced-colors:active){
+  :is(#navigation a.nav-link,.site-chrome__links a,.site-chrome__more-links a,
+      .site-mobile-chrome__menu a)[aria-current],
+  html:not(:has(.nojs-primary-routes > .notice:target)) #navigation a.nav-link.active,
+  html:not(.atlas-enhanced):not(:has(.nojs-primary-routes > .notice:target)) .discover-mobile-chrome #discover-mobile-nav:not([data-atlas-selection-recovered]) .site-mobile-chrome__menu > a[href="#/overview"]:not(.site-mobile-chrome__brand),
+  :is(#navigation > details.nav-more,nav.site-chrome > details.site-chrome__more,.site-mobile-chrome__more):has(a[aria-current]) > summary{
+    --atlas-forced-current:underline;
+  }
+  :is(#navigation a.nav-link,.site-chrome__links a,.site-chrome__more-links a,
+      .site-mobile-chrome__menu a,#navigation > details.nav-more > summary,
+      nav.site-chrome > details.site-chrome__more > summary,.site-mobile-chrome__more > summary){
+    text-decoration-line:var(--atlas-forced-current,none)!important;
+    text-decoration-thickness:2px;
+    text-underline-offset:.2em;
+  }
+}
+/* atlas-forced-current-navigation:end */
 </style><script>/* Enhance the native dropdown only when scripts can make its drawer modal.
    Without JavaScript, keep the accessible, nonmodal <details> fallback. */
 document.documentElement.classList?.add('atlas-enhanced');

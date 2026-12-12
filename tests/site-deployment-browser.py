@@ -42,6 +42,46 @@ def desktop_shared_navigation(page):
 
 with sync_playwright() as p:
     browser = p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH'), headless=True)
+    # Forced-color palettes remove the selected fill, so selection must remain
+    # distinct from keyboard focus and from the inactive Discover link.
+    for forced_scheme in ('light', 'dark'):
+        forced_context = browser.new_context(java_script_enabled=False,
+                                             color_scheme=forced_scheme,
+                                             forced_colors='active',
+                                             reduced_motion='reduce')
+        forced_page = forced_context.new_page()
+        for forced_width in (320, 390, 768, 1280):
+            forced_page.set_viewport_size({'width': forced_width, 'height': 850})
+            for forced_route in ('index.html', 'index.html#/dictionary',
+                                 'whats-new.html', 'research.html'):
+                forced_page.goto(base + forced_route, wait_until='load')
+                forced_page.locator('nav details, .site-mobile-chrome details, #navigation details').evaluate_all(
+                    'elements => elements.forEach(el => el.open = true)')
+                forced_menu = ('.site-mobile-chrome__menu' if forced_width < 651
+                               else '#navigation' if forced_route.startswith('index.html')
+                               else 'nav.site-chrome')
+                if forced_route.startswith('index.html'):
+                    forced_view = 'dictionary' if '#/dictionary' in forced_route else 'overview'
+                    forced_selector = (f'a[href="#/{forced_view}"]:not(.site-mobile-chrome__brand)'
+                                       if forced_width < 651 else f'a[data-view="{forced_view}"]')
+                else:
+                    forced_selector = 'a[aria-current]'
+                forced_current = forced_page.locator(forced_menu + ' ' + forced_selector)
+                expect(forced_current).to_be_visible()
+                forced_inactive = forced_page.locator(
+                    forced_menu + (' a[href$="whats-new.html"]' if forced_route == 'index.html'
+                                   else ' a[href$="#/overview"]:not(.site-mobile-chrome__brand):not(.brand)'))
+                expect(forced_inactive).to_be_visible()
+                check(f'Forced colors current section {forced_route} {forced_scheme} {forced_width}',
+                      forced_current.evaluate('el => getComputedStyle(el).textDecorationLine') == 'underline'
+                      and forced_inactive.evaluate('el => getComputedStyle(el).textDecorationLine') == 'none')
+                forced_page.keyboard.press('Tab')
+                forced_current.focus()
+                check(f'Forced colors independent focus {forced_route} {forced_scheme} {forced_width}',
+                      forced_current.evaluate('el => el.matches(":focus-visible") && getComputedStyle(el).outlineStyle !== "none" && getComputedStyle(el).outlineWidth !== "0px"')
+                      and forced_page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
+        forced_context.close()
+
     page = browser.new_page(viewport={'width':1440, 'height':1000}, reduced_motion='reduce')
     page.on('pageerror', lambda e: errors.append(str(e)))
     # Discover's parser-loaded live search requires JavaScript. With scripts
