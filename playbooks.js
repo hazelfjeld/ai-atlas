@@ -121,5 +121,7 @@ function navigateRecordHash() {
 }
 window.addEventListener('hashchange',navigateRecordHash);
 window.addEventListener('popstate', () => { if (catalogReady) { restoreCollectionFilters(); render(); navigateRecordHash(); } });
+// Reveal interactive controls only after this reader has installed its handlers.
+$('playbook-reader').hidden = false;
 load();
 })();
