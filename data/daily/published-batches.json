@@ -3645,7 +3645,7 @@
       "edition_date": "2026-12-13",
       "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_archive_source_dedup_primary_source_review",
       "status": "partially_published_8_news_2_catalog_deferred",
-      "publication_outcome": "pending_production_verification",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-13-v1",
       "accepted_news_ids": [
         "ai-news-openai-gpt-6-3-astra-2026-12-11",
@@ -3691,8 +3691,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-13T15:25:00Z",
           "note": "SHA-256 cb6cc5851db80a51794339c0f073c47a1ca679fa538fe9d673eb1c8f835e86b0, 27163 UTF-8 bytes. Hosted CI and public view required; verified clock unchanged."
+        },
+        {
+          "edition": "2026-12-13-v1",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main ef39262c28d8f999b5384d81b77cde10b59de4e3 passed Cloudflare workflow 49127683888: 532 exact HTTP assets per hostname on three hosts, 68 immutable editions and 40 receipts; 8,822 hosted browser PASS assertions including the newest immutable archive permalink, responsive navigation, Games and offline checks. Catalog workflow 49127683754 passed 697 Node tests and reproducible generated pages/offline fallback; GitHack job 151123303347 verified 219 exact files including this edition. Direct public retrieval unavailable (DNS and web retrieval failure); verification based on actual hosted HTTP/browser logs and independently recomputed edition and staging SHA-256. Edition SHA-256 cb6cc5851db80a51794339c0f073c47a1ca679fa538fe9d673eb1c8f835e86b0, 27163 UTF-8 bytes.",
+          "verified_at": "2026-12-13T15:51:13Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-13T15:51:13Z",
+      "production_verified_revision": 1,
+      "last_verified_at": "2026-12-13T15:51:13Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-13&revision=1",
+      "production_commit": "ef39262c28d8f999b5384d81b77cde10b59de4e3",
+      "production_workflow_run_id": 49127683888,
+      "githack_workflow_run_id": 49127683754,
+      "verification_scope": "Exact main ef39262c28d8f999b5384d81b77cde10b59de4e3 passed Cloudflare workflow 49127683888: 532 exact HTTP assets per hostname on three hosts, 68 immutable editions and 40 receipts; 8,822 hosted browser PASS assertions including the newest immutable archive permalink, responsive navigation, Games and offline checks. Catalog workflow 49127683754 passed 697 Node tests and reproducible generated pages/offline fallback; GitHack job 151123303347 verified 219 exact files including this edition. Direct public retrieval unavailable (DNS and web retrieval failure); verification based on actual hosted HTTP/browser logs and independently recomputed edition and staging SHA-256. Edition SHA-256 cb6cc5851db80a51794339c0f073c47a1ca679fa538fe9d673eb1c8f835e86b0, 27163 UTF-8 bytes."
     }
   ]
 }
