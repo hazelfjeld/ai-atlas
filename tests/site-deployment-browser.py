@@ -4437,6 +4437,41 @@ with sync_playwright() as p:
                                full_page=False)
     first_paint.close()
 
+    # A working standalone reader must not hide its own verified catalog or
+    # its retry controls merely because shared navigation enhancement failed.
+    for reader_route, preview, controls, status in (
+        ('research.html', '#scriptfree-research-catalog', '.research-local-nav', '#loading-status'),
+        ('playbooks.html', '#scriptfree-playbook-catalog', '#playbook-reader', '#status'),
+        ('technologies.html', '#scriptfree-technology-catalog', '#tech-reader', '#tech-status'),
+        ('games.html', '#scriptfree-games-catalog', '#games', '#load-status'),
+    ):
+        for missing_catalog in (False, True):
+            reader = browser.new_page(viewport={'width':390, 'height':844}, reduced_motion='reduce')
+            reader.route('**/site-theme.js', lambda route: route.abort())
+            if missing_catalog:
+                reader.route('**/publication.json', lambda route: route.abort())
+            reader.goto(base + reader_route, wait_until='load')
+            if missing_catalog:
+                expect(reader.locator(status + ' button')).to_be_visible(timeout=45000)
+            else:
+                expect(reader.locator(preview)).to_be_hidden(timeout=45000)
+            for scheme in ('light', 'dark'):
+                reader.emulate_media(color_scheme=scheme)
+                for width in (320, 390, 768, 1280):
+                    reader.set_viewport_size({'width':width, 'height':844})
+                    check(f'Independent reader {reader_route} {missing_catalog} {scheme} {width}',
+                          not reader.evaluate("document.documentElement.classList.contains('atlas-enhanced')")
+                          and reader.locator(preview).is_visible() == missing_catalog
+                          and reader.locator(status).is_visible()
+                          and reader.locator(controls).is_visible() ==
+                              (not missing_catalog or reader_route in ('playbooks.html', 'technologies.html'))
+                          and reader.locator('a.site-mobile-chrome__search').is_visible()
+                          and reader.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
+            if not missing_catalog and reader_route == 'research.html':
+                reader.locator('.research-local-nav a[data-nav="alerts"]').click()
+                expect(reader.locator('#view-title')).to_have_text('Signals, with context.')
+            reader.close()
+
     # Unlike a JavaScript-disabled context, a dropped shared script leaves the
     # independent app/catalog scripts available. Follow real native navigation
     # into Discover and require its existing search form to remain functional.

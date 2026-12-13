@@ -210,6 +210,8 @@
   window.addEventListener('pagehide', clearTimers);
   window.addEventListener('pageshow', event => { if (event.persisted && mode === 'match') { game.locked = false; $('play').querySelectorAll('.mismatch').forEach(b => b.classList.remove('mismatch')); clock = setInterval(() => { if (mode === 'match') $('match-time').textContent = seconds(G.matchTime(game, performance.now())); }, 100); } });
   document.documentElement.classList.add('atlas-games-reader-started');
+// This reader owns its controls once its handlers are installed, even if shared chrome failed.
+document.querySelectorAll('.site-js-only').forEach(node => node.classList.remove('site-js-only'));
   try {
     const data = await window.ATLAS_READY;
     if (!Array.isArray(data?.terms)) throw new Error('The dictionary is unavailable.');
