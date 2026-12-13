@@ -37,7 +37,12 @@ test('only empty results adopt the panel; real result and reset handlers remain'
 test('archive filter emptiness shares the result panel without relabeling editorial zeros or failures', () => {
   const source = read('whats-new.js');
   assert.match(source, /if\(!visible&&\([^\n]+\)\)content\.append\(typeof sharedCollectionEmpty === 'function' \? sharedCollectionEmpty\('Try a broader topic or search\. This is not a claim that no AI news occurred\.', 'reset-filters'\)/);
-  assert.equal(source.split('collection-empty').length, 2);
+  // Only the filtered-result fallback and the index-failure recovery may use
+  // the shared panel; genuine editorial zero sections retain their own copy.
+  assert.equal(source.split('collection-empty').length, 3);
+  assert.match(source, /const recovery=element\('div',undefined,'empty collection-empty'\);/);
+  assert.match(source, /recovery\.append\(element\('h3','Daily archive unavailable'\),element\('p','No unverified headlines are shown when the edition index cannot be validated\.'\),retry\);/);
+  assert.match(source, /\$\('edition-content'\)\.replaceChildren\(recovery\);/);
   assert.match(source, /s\.append\(element\('p',emptySectionCopy\[kind\],'empty'\)\)/);
   assert.match(source, /\$\('reset-filters'\)\.addEventListener\('click'/);
 });
