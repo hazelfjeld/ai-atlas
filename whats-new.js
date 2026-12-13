@@ -403,7 +403,13 @@ async function start(){
  }catch(err){
   status('Daily archive unavailable: '+err.message+'. Previously verified Atlas reference material remains accessible.');
   $('edition-content').setAttribute('aria-busy','false');
-  $('edition-content').replaceChildren(element('div','No unverified headlines are shown when the edition index cannot be validated.','empty'));
+  // Reuse the shared collection recovery panel and the catalog's full reload.
+  // A fresh load revalidates the index and every selected edition, including its hash.
+  const recovery=element('div',undefined,'empty collection-empty');
+  const retry=element('button','Retry loading','btn');
+  retry.type='button';retry.onclick=()=>window.location.reload();
+  recovery.append(element('h3','Daily archive unavailable'),element('p','No unverified headlines are shown when the edition index cannot be validated.'),retry);
+  $('edition-content').replaceChildren(recovery);
  }
 }
 $('edition-select').addEventListener('change',()=>{
