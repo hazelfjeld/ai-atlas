@@ -3915,6 +3915,20 @@ with sync_playwright() as p:
                   && ['section-filter','topic-filter','publication-filter','evidence-filter','source-filter']
                      .every(id => document.getElementById(id).value === 'all')
                   && document.querySelectorAll('#edition-content article.item').length > 0"""))
+        page.locator('#edition-search').fill('unlikely-no-match-qa-query-zzzz')
+        empty_panel = page.locator('#edition-content > .collection-empty')
+        expect(empty_panel.locator('h3')).to_have_text('No matches in this collection.')
+        expect(empty_panel).to_contain_text('This is not a claim that no AI news occurred.')
+        inline_reset = empty_panel.get_by_role('button', name='Clear filters')
+        check('320px archive inline recovery uses a shared 44px control',
+              inline_reset.evaluate('el => el.getBoundingClientRect().height >= 44'))
+        inline_reset.press('Enter')
+        expect(page.locator('#reset-filters')).to_be_focused()
+        expect(page.locator('#edition-search')).to_have_value('')
+        expect(page.locator('#edition-content article.item').first).to_be_visible()
+        check('320px archive inline recovery resets real filters and preserves focus',
+              page.evaluate("""() => ['section-filter','topic-filter','publication-filter','evidence-filter','source-filter']
+                     .every(id => document.getElementById(id).value === 'all')"""))
     page.screenshot(path=str(out / 'daily-mobile-320.png'), full_page=True)
     # Reference documents have no JS theme switcher. Dark OS settings must
     # therefore yield readable article surfaces, not pale boxes with light text.
@@ -6071,6 +6085,18 @@ with sync_playwright() as p:
             expect(native_query).to_have_value('')
             expect(paging_page.locator('#tech-results > article')).to_have_count(40)
             check(f'Native directory reset focus {scheme} {width}',
+                  paging_page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+            native_query.fill('zzzzzz-no-atlas-match')
+            native_empty = paging_page.locator('#tech-results > .collection-empty')
+            expect(native_empty.locator('h3')).to_have_text('No matches in this collection.')
+            inline_reset = native_empty.get_by_role('button', name='Clear filters')
+            check(f'Native directory inline reset target size {scheme} {width}',
+                  inline_reset.evaluate('el => el.getBoundingClientRect().height >= 44'))
+            inline_reset.press('Enter')
+            expect(native_reset).to_be_focused()
+            expect(native_query).to_have_value('')
+            expect(paging_page.locator('#tech-results > article')).to_have_count(40)
+            check(f'Native directory inline reset focus {scheme} {width}',
                   paging_page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
             native_toggle = paging_page.locator('#tech-results .card-actions > button').first
             native_toggle.press('Enter')

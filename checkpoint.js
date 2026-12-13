@@ -98,7 +98,7 @@ function render() {
  current.sort((a, b) => b.published_at.localeCompare(a.published_at) || a.title.localeCompare(b.title));
  $('result-count').textContent = `${current.length} of ${rows[view].length} ${view === 'papers' ? 'papers' : 'report records'} · newest publication first`;
  $('results').replaceChildren(...current.map(card));
- if (!current.length) $('results').append(element('p', 'No matches. Try a broader search or reset the filters.', 'empty'));
+ if (!current.length) $('results').append(typeof sharedCollectionEmpty === 'function' ? sharedCollectionEmpty('Try a broader search or reset the filters.', 'reset') : element('p', 'No matches. Try a broader search or reset the filters.', 'empty'));
 }
 function coverage() {
  const box = $('coverage'); box.replaceChildren(element('h2', 'A checkpoint you can inspect.'));

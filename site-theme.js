@@ -1124,3 +1124,26 @@ function syncCanonicalResearchEntry() {
   });
 }
 /* atlas-canonical-research-entry:end */
+
+/* Reuse the Discover empty-result structure on the native collections.
+   Reset uses the real existing control, preserving filters, URL and focus. */
+function sharedCollectionEmpty(message, resetId) {
+  const panel = document.createElement('div');
+  panel.className = 'empty collection-empty';
+  const heading = document.createElement('h3');
+  heading.textContent = 'No matches in this collection.';
+  const description = document.createElement('p');
+  description.textContent = message;
+  const reset = document.createElement('button');
+  reset.type = 'button';
+  reset.className = 'btn';
+  reset.textContent = 'Clear filters';
+  reset.addEventListener('click', () => {
+    const control = document.getElementById(resetId);
+    if (!control || control.disabled) return;
+    control.focus();
+    control.click();
+  });
+  panel.append(heading, description, reset);
+  return panel;
+}

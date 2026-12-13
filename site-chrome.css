@@ -2257,12 +2257,34 @@ body:has(.site-chrome) #edition-content > .collection-empty{
 }
 .app-shell .empty p,
 body:has(.site-chrome) :is(#tech-results,#results,#playbook-results) > p.empty,
-body:has(.site-chrome) #edition-content > p.collection-empty{
+body:has(.site-chrome) #edition-content > p.collection-empty,
+body:has(.site-chrome) .collection-empty > p{
   color:var(--atlas-control-muted);
   font-size:13px;
   line-height:1.6;
 }
 .app-shell .empty p:last-child{margin-bottom:0}
+body:has(.site-chrome) .collection-empty > h3,
+.app-shell .empty > h3{
+  margin:0 0 9px;
+  color:var(--atlas-control-ink);
+  font:650 17px/1.3 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  letter-spacing:-.015em;
+  text-transform:none;
+}
+body:has(.site-chrome) .collection-empty > p{max-width:560px;margin:0 auto}
+body:has(.site-chrome) .collection-empty > .btn,
+.app-shell .empty > :is([data-action="reset"],[data-action="clear-search"]){
+  display:inline-flex;align-items:center;justify-content:center;
+  box-sizing:border-box;min-height:44px;max-width:100%;
+  margin:12px 0 0;padding:9px 13px;
+  border:1px solid var(--atlas-control-line);border-radius:7px;
+  background:var(--atlas-control-surface);color:var(--atlas-control-ink);
+  font:600 13px/1.35 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  white-space:normal;cursor:pointer;
+}
+body:has(.site-chrome) .collection-empty > .btn:focus-visible,
+.app-shell .empty > :is([data-action="reset"],[data-action="clear-search"]):focus-visible{outline:3px solid var(--atlas-control-focus,#bd7944);outline-offset:3px}
 /* atlas-shared-empty-state:end */
 
 /* atlas-shared-catalog-recovery:begin */

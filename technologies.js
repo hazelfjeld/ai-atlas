@@ -92,7 +92,7 @@ function anchor() {
 function draw() {
  if (!catalogReady) return;
  $('tech-results').replaceChildren(...matches.slice(0,visible).map(card));
- if (!matches.length) $('tech-results').append(el('p','No matching technologies. Try broader terms or reset the filters.','empty'));
+ if (!matches.length) $('tech-results').append(typeof sharedCollectionEmpty === 'function' ? sharedCollectionEmpty('Try broader terms or reset the filters.', 'tech-reset') : el('p','No matching technologies. Try broader terms or reset the filters.','empty'));
  $('show-more').hidden = matches.length <= visible;
  $('tech-status').textContent = matches.length + ' matching of ' + records.length + ' published profiles · ' + prepared + ' prepared · snapshot ' + snapshot;
  $('compare-button').textContent = 'Compare selected (' + selected.size + ')';
