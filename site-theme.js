@@ -85,6 +85,52 @@ function ensureSharedWorkspaceTitle(chrome, label) {
 // The main workspace consumes this one-shot intent after catalog hydration.
 // Use the same handoff for the slash shortcut and the visible search link.
 
+/* atlas-discover-script-recovery:begin */
+// A failed deferred app script is different from slow catalog hydration.
+// Capture its resource error before DOMContentLoaded; do not use a timeout.
+let discoverAppScriptFailed = false;
+window.addEventListener('error', event => {
+  const source = event.target;
+  if (source?.tagName === 'SCRIPT' && source.getAttribute('src') === 'app.js')
+    discoverAppScriptFailed = true;
+}, true);
+
+function showDiscoverScriptRecovery() {
+  const status = document.getElementById('catalog-loading');
+  const form = document.getElementById('global-search');
+  if (!status || !form || !discoverAppScriptFailed) return;
+  // Keep the real static destination, not an input that cannot return results.
+  const browse = document.createElement('a');
+  browse.className = 'global-search nojs-catalog-link atlas-script-recovery-link';
+  browse.href = 'terms/index.html';
+  browse.textContent = 'Browse concepts ↗';
+  browse.setAttribute('aria-label', 'Browse concept encyclopedia; interactive search unavailable');
+  const hadFocus = form.contains(document.activeElement);
+  form.replaceWith(browse);
+  if (hadFocus) browse.focus({preventScroll:true});
+  status.classList.add('catalog-recovery');
+  status.textContent = 'Interactive workspace could not start. Browse the published directories or retry loading. ';
+  const retry = document.createElement('button');
+  retry.type = 'button';
+  retry.textContent = 'Retry loading';
+  retry.addEventListener('click', () => window.location.reload());
+  status.append(retry);
+  const links = document.createElement('div');
+  links.className = 'link-cluster';
+  for (const [href, label] of [
+    ['terms/index.html', 'Concept encyclopedia'], ['technology/index.html', 'Technology profiles'],
+    ['research.html', 'Research library'], ['playbooks.html', 'Playbooks'],
+    ['games.html', 'Games'], ['whats-new.html', 'Daily archive']
+  ]) {
+    const link = document.createElement('a');
+    link.href = href;
+    link.textContent = label;
+    links.append(link);
+  }
+  status.append(links);
+}
+/* atlas-discover-script-recovery:end */
+
 /* atlas-prehydration-section-state:begin */
 
 // A native page may become the canonical destination for an existing hash
@@ -162,6 +208,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const rail = document.getElementById('navigation');
   const mobileNav = document.getElementById('discover-mobile-nav');
   if (!rail || !mobileNav) return;
+  const originalDiscover = discoverAppScriptFailed ? document.getElementById('page')?.cloneNode(true) : null;
   const syncWhileLoading = () => {
     // A visitor can change hashes before the async catalog binds its own
     // router. Keep both rails and the workspace title correct until hydration.
@@ -182,7 +229,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Search is an existing functional workspace, but has no primary rail link.
   // Use the real search field's accessible name; never invent a second route list.
   const searchLabel = route === 'search'
-    ? document.getElementById('global-query')?.getAttribute('aria-label')?.trim()
+    ? (document.getElementById('global-query')?.getAttribute('aria-label')?.trim() || 'Search AI Updates')
     : '';
   // Review queue is also a real workspace without a primary navigation tab.
   // Give it the same early mobile/desktop title and clear the stale Discover
@@ -223,8 +270,11 @@ document.addEventListener('DOMContentLoaded', () => {
   const page = document.getElementById('page');
     if (current?.dataset.view !== 'overview' && page?.querySelector('.discover-heading'))
       page.replaceChildren();
+    else if (discoverAppScriptFailed && current?.dataset.view === 'overview' && page && !page.hasChildNodes() && originalDiscover)
+      page.replaceChildren(...originalDiscover.cloneNode(true).childNodes);
   };
   syncWhileLoading();
+  showDiscoverScriptRecovery();
   window.addEventListener('hashchange', syncWhileLoading);
 });
 /* atlas-prehydration-section-state:end */
@@ -520,6 +570,12 @@ document.addEventListener('keydown', (event) => {
   // link has already been enhanced into that form. Preserve Discover's
   // '/' shortcut by following that same real search destination instead
   // of silently doing nothing on Research, News, Games and directories.
+  const recoveryLink = document.querySelector('a.atlas-script-recovery-link');
+  if (recoveryLink?.getClientRects().length) {
+    event.preventDefault();
+    recoveryLink.focus({preventScroll:true});
+    return;
+  }
   const hiddenSearchRoute = document.querySelector('form.site-mobile-chrome__search-form')?.dataset.searchRoute;
   if (hiddenSearchRoute) {
     event.preventDefault();

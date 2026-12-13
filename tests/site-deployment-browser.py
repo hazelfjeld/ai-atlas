@@ -4472,6 +4472,35 @@ with sync_playwright() as p:
                 expect(reader.locator('#view-title')).to_have_text('Signals, with context.')
             reader.close()
 
+    # Discover must not advertise a search input or remain in an indefinite
+    # loading state if the independent application resource is unavailable.
+    for scheme in ('light', 'dark'):
+        for width in (320, 390, 768, 1280):
+            failure = browser.new_page(viewport={'width':width, 'height':844},
+                                       color_scheme=scheme, reduced_motion='reduce')
+            failure.route('**/app.js', lambda route: route.abort())
+            failure.goto(base + 'index.html#/search', wait_until='load')
+            browse = failure.locator('a.atlas-script-recovery-link')
+            expect(browse).to_be_visible(timeout=15000)
+            check(f'Failed app script exposes honest static recovery {scheme} {width}',
+                  failure.locator('#global-search').count() == 0
+                  and failure.locator('#catalog-loading.catalog-recovery button').is_visible()
+                  and browse.get_attribute('href') == 'terms/index.html'
+                  and failure.locator('#catalog-loading a').count() == 6
+                  and failure.locator('#breadcrumb').inner_text() == 'Search AI Updates'
+                  and failure.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
+            failure.keyboard.press('/')
+            check(f'Failed app script keeps browse action keyboard reachable {scheme} {width}',
+                  browse.evaluate('(el) => document.activeElement === el'))
+            failure.screenshot(path=str(out / f'app-script-recovery-{scheme}-{width}.png'))
+            browse.click()
+            failure.wait_for_url('**/terms/index.html')
+            failure.go_back(wait_until='load')
+            expect(failure.locator('a.atlas-script-recovery-link')).to_be_visible()
+            failure.evaluate("location.hash = '#/overview'")
+            expect(failure.locator('.discover-heading')).to_be_visible()
+            failure.close()
+
     # Unlike a JavaScript-disabled context, a dropped shared script leaves the
     # independent app/catalog scripts available. Follow real native navigation
     # into Discover and require its existing search form to remain functional.

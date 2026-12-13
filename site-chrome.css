@@ -2269,6 +2269,7 @@ body:has(.site-chrome) #edition-content > p.collection-empty{
 /* Pending and failed verification reuse the same status panel. Native export
    controls remain disabled until verified data loads; Retry distinguishes failure.
    Discover's existing first-paint visibility and script-free previews stay intact. */
+html.atlas-enhanced #main > #catalog-loading.catalog-recovery:has(> button),
 .app-shell #page.catalog-recovery:has(> button),
 body:has(.site-chrome) :is(#loading-status,#tech-status,#status.playbook-status):has(> button),
 html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading,
@@ -2289,6 +2290,7 @@ html.atlas-enhanced body:has(.site-chrome):has(#tech-export:disabled) #tech-stat
   font:500 13px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
   overflow-wrap:anywhere;
 }
+#catalog-loading.catalog-recovery > button,
 .app-shell #page.catalog-recovery > button,
 body:has(.site-chrome) :is(#loading-status,#tech-status,#status.playbook-status) > button{
   box-sizing:border-box;
@@ -2305,6 +2307,7 @@ body:has(.site-chrome) :is(#loading-status,#tech-status,#status.playbook-status)
   white-space:normal;
   cursor:pointer;
 }
+#catalog-loading.catalog-recovery > button:focus-visible,
 .app-shell #page.catalog-recovery > button:focus-visible,
 body:has(.site-chrome) :is(#loading-status,#tech-status,#status.playbook-status) > button:focus-visible{
   outline:3px solid #b76d32;
@@ -2314,6 +2317,11 @@ body:has(.site-chrome) :is(#loading-status,#tech-status,#status.playbook-status)
   white-space:normal;
   overflow-wrap:anywhere;
 }
+html.atlas-enhanced #main > #catalog-loading.catalog-recovery:has(> button){
+  position:static;height:auto;clip:auto;clip-path:none;white-space:normal;
+  overflow:visible;
+}
+#catalog-loading.catalog-recovery .link-cluster{margin-top:8px}
 /* atlas-shared-catalog-recovery:end */
 
 /* atlas-responsive-heading-actions:begin */
@@ -2361,12 +2369,15 @@ html:not(.atlas-enhanced) :is(.sidebar-actions,.games-header__inner) > #theme-to
 /* A browse link is a navigation action, not an interactive search field.
    Match Discover's existing readable, centered fallback. The icon remains
    in the source for the enhanced form, where it represents real search. */
-:is(.app-shell .topbar > noscript > a.nojs-catalog-link,
+:is(.app-shell .topbar > a.atlas-script-recovery-link,
+    .app-shell .topbar > noscript > a.nojs-catalog-link,
     a.site-mobile-chrome__search[data-search-route]){
   font-size:13px;line-height:1.4;color:var(--ink);text-align:center;
   justify-content:center;white-space:normal;
 }
 a.site-mobile-chrome__search[data-search-route] > .site-mobile-chrome__search-icon{display:none}
+.app-shell .topbar > a.atlas-script-recovery-link{min-height:44px}
+.app-shell .topbar > a.atlas-script-recovery-link:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 /* atlas-shared-scriptfree-browse:end */
 
 /* atlas-midwidth-discover-reading:begin */
