@@ -3209,7 +3209,7 @@ function ensureSharedWorkspaceTitle(chrome, label) {
 // A failed deferred app script is different from slow catalog hydration.
 // Capture its resource error before DOMContentLoaded; do not use a timeout.
 let discoverAppScriptFailed = false;
-window.addEventListener('error', event => {
+document.addEventListener('error', event => {
   const source = event.target;
   if (source?.tagName === 'SCRIPT' && source.getAttribute('src') === 'app.js')
     discoverAppScriptFailed = true;
