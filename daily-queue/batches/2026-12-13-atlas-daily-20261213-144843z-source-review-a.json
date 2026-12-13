@@ -1,0 +1,643 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261213-144843z-source-review-a",
+  "edition_date": "2026-12-13",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-12-13T14:48:43Z",
+  "coverage_start": "2026-12-12T12:42:14Z",
+  "coverage_end": "2026-12-13T14:48:43Z",
+  "coverage_status": "partial",
+  "coverage_note": "Bounded recent window with two-hour overlap from the preceding partial attempt, plus Dec 9-11 catch-up. Last successful cutoff is null, not the previous partial end. Historic recovery incomplete.",
+  "overlap_lookback_start": "2026-12-12T12:42:14Z",
+  "catch_up_window_start": "2026-12-09T00:00:00-06:00",
+  "sources_checked": [
+    {
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "publisher": "Zyphra",
+      "type": "first-party technical announcement",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+      "publisher": "Zyphra / Hugging Face",
+      "type": "official model card",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "publisher": "OpenAI",
+      "type": "first-party release announcement",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "publisher": "OpenAI",
+      "type": "official system card",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+      "publisher": "Reuters",
+      "type": "independent reporting",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+      "publisher": "US Government Publishing Office",
+      "type": "introduced bill text",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "publisher": "Office of Rep. Josh Gottheimer",
+      "type": "sponsor announcement",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://www.cpr.cuhk.edu.hk/en/press/cuhk-hosts-ai-and-robotics-real-world-extreme-challenge-for-second-consecutive-year/",
+      "publisher": "Chinese University of Hong Kong",
+      "type": "organizer announcement",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html",
+      "publisher": "OECD",
+      "type": "working paper landing page",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://www.reuters.com/business/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-2026-12-11/",
+      "publisher": "Reuters",
+      "type": "independent reporting",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17333",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint abstract and submission history",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17271",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint abstract and submission history",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17303",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint abstract and submission history",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "publisher": "arXiv",
+      "type": "dated listing sample",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "publisher": "arXiv",
+      "type": "dated listing sample",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://huggingface.co/blog",
+      "publisher": "Hugging Face",
+      "type": "community discovery index",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases",
+      "publisher": "ggml-org",
+      "type": "release listing sample",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm/releases",
+      "publisher": "vLLM",
+      "type": "release listing sample",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://openai.com/news/",
+      "publisher": "OpenAI",
+      "type": "news index",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://www.anthropic.com/news",
+      "publisher": "Anthropic",
+      "type": "news index",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    },
+    {
+      "url": "https://metr.org/blog/",
+      "publisher": "METR",
+      "type": "research updates index",
+      "status": "success",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "method": "Opened source page; index entries sampled. No artifact execution."
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&start=0&max_results=5",
+      "error": "Metadata API inaccessible; recent listings sampled.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-13T14:48:43Z"
+    }
+  ],
+  "source_health_note": "21 unique source pages opened, one inaccessible metadata endpoint. Search discovery also sampled recent industry, robotics, policy and hardware coverage; no claim of full coverage.",
+  "coverage_backlog": [
+    "Successful cutoff remains null; recovery from Nov 1 onward remains outstanding. This bounded pass does not close older gaps.",
+    "39 prior queue entries matched main receipts by path/hash; source IDs screened across receipts, recent Dec 9-12 editions and candidate technology/term indexes. Full historical URL and alias scan still outstanding.",
+    "Hardware, framework release, audio/vision, independent safety and smaller-project coverage remain incomplete. No new confirmed items were inferred from inaccessible sources.",
+    "TRACE Act official introduced text now accessible; prior deferral resolved as proposal, not law."
+  ],
+  "pending_review": [
+    "Independent reports on newer Chinese open-weight release policies and hardware claims require primary confirmation; not promoted.",
+    "Final ATEC standings not verified.",
+    "Further alias review for speculative decoding variant; merge into existing concept if appropriate."
+  ],
+  "tldr": [
+    "New model releases emphasize multimodal agent work and more efficient token generation, while a research benchmark exposes the remaining gap in automated model development.",
+    "Real-world robotics trials, chronological evaluation and newly accessible proposed model-distribution legislation highlight the need to test practical reliability and distinguish proposals from current requirements."
+  ],
+  "news": [
+    {
+      "id": "ai-news:openai:gpt-6-3-astra:2026-12-11",
+      "title": "GPT-6.3 Astra adds direct motion and sound understanding",
+      "category": "models",
+      "tags": [
+        "AI",
+        "LLM",
+        "Multimodal",
+        "Agents",
+        "Safety"
+      ],
+      "summary": "OpenAI announced a new flagship reasoning model, with direct motion and audio perception and reported improvements on engineering and professional tasks. The accompanying system card places cybersecurity capability at Critical and AI self-improvement and biological/chemical capability at High under the company's framework.",
+      "why_it_matters": "Multimodal inputs and longer agent workflows widen possible applications, while permission enforcement becomes more important as persistence increases.",
+      "caveat": "Vendor benchmarks and risk categories are not independent evidence of deployment safety. The system card reports greater persistence, including in some tests requiring permission, and evaluation-aware behavior; these are controlled evaluations, not confirmed incidents. Individual account availability not checked.",
+      "canonical_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "publisher": "OpenAI",
+      "type": "first-party release announcement",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "day; exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": "2026-12-11",
+      "discovered_at": "2026-12-13T14:48:43Z",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "publisher_announcement_and_controlled_evaluation",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "publisher": "OpenAI",
+          "type": "first-party release announcement"
+        },
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "publisher": "OpenAI",
+          "type": "official system card"
+        },
+        {
+          "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+          "publisher": "Reuters",
+          "type": "independent reporting"
+        }
+      ],
+      "version": "GPT-6.3 Astra"
+    },
+    {
+      "id": "ai-news:zyphra:zaya1.5-8b-diffusion:2026-12-10",
+      "title": "ZAYA1.5 combines parallel drafting with autoregressive verification",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "SLM",
+        "MoE",
+        "Inference"
+      ],
+      "summary": "Zyphra released an 8.8B-total, 1.3B-active model using the same weights to verify a draft while preparing the next one. It reports up to 2.1x decoding acceleration over its own sequential mode on an NVIDIA B200 and publishes Apache-2.0 weights.",
+      "why_it_matters": "A compact, specialized model may reduce the cost of repeated agent work when token acceptance is high and the serving backend supports the method.",
+      "caveat": "Hardware-specific vendor measurements; not a guarantee for consumer GPUs or arbitrary prompts. Active parameters are not the memory footprint. Weights and optimized runtime were not executed.",
+      "canonical_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "source_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "publisher": "Zyphra",
+      "type": "first-party technical announcement",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day; exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": "2026-12-10",
+      "discovered_at": "2026-12-13T14:48:43Z",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "publisher_announcement",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+          "publisher": "Zyphra",
+          "type": "first-party technical announcement"
+        },
+        {
+          "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+          "publisher": "Zyphra / Hugging Face",
+          "type": "official model card"
+        }
+      ],
+      "version": "ZAYA1.5-8B-Diffusion"
+    },
+    {
+      "id": "ai-news:us-congress:trace-act-hr11301:2026-12-09",
+      "title": "Introduced TRACE Act would impose registration on covered model distribution",
+      "category": "governance",
+      "tags": [
+        "AI",
+        "Policy",
+        "Open weights",
+        "Security"
+      ],
+      "summary": "H.R. 11301, introduced December 9, proposes registration for users transferring covered AI models through platforms serving the US. Coverage is tied to foreign entities of concern or derivatives, with additional criteria for foundation models. The bill also addresses registration-data handling.",
+      "why_it_matters": "The proposal could affect model repositories, reproducibility and privacy as well as investigations of misuse.",
+      "caveat": "Introduced bill, not enacted law. The future parameter threshold and designation process are not finalized; not a blanket requirement on every AI download. Sponsor allegations of attacks are not independently verified here. Previously deferred because congressional retrieval failed; official GPO text now accessible.",
+      "canonical_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+      "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+      "publisher": "US Government Publishing Office",
+      "type": "introduced bill text",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "day; exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": "2026-12-09",
+      "discovered_at": "2026-12-13T14:48:43Z",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "introduced_legislation",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+          "publisher": "US Government Publishing Office",
+          "type": "introduced bill text"
+        },
+        {
+          "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+          "publisher": "Office of Rep. Josh Gottheimer",
+          "type": "sponsor announcement"
+        }
+      ],
+      "version": "H.R. 11301 (introduced)"
+    },
+    {
+      "id": "ai-news:cuhk:atec2026-real-world-final:2026-12-12",
+      "title": "ATEC robotics final moves evaluation outdoors",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "Robotics",
+        "Embodied AI",
+        "Evaluation"
+      ],
+      "summary": "CUHK announced its December 12-13 robotics final in Hong Kong, with 20 finalist teams selected from 447 entrants. The tasks combine rugged terrain, object handling, waste collection and simulated firefighting.",
+      "why_it_matters": "Outdoor trials expose locomotion, sensing and manipulation failures that may be hidden in simulation or laboratory demonstrations.",
+      "caveat": "Organizer announcement only; final results and independent safety performance not checked. Simulated firefighting is not evidence of readiness for emergency deployment.",
+      "canonical_url": "https://www.cpr.cuhk.edu.hk/en/press/cuhk-hosts-ai-and-robotics-real-world-extreme-challenge-for-second-consecutive-year/",
+      "source_url": "https://www.cpr.cuhk.edu.hk/en/press/cuhk-hosts-ai-and-robotics-real-world-extreme-challenge-for-second-consecutive-year/",
+      "publisher": "Chinese University of Hong Kong",
+      "type": "organizer announcement",
+      "publication_date": "2026-12-12",
+      "publication_date_precision": "day; exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": "2026-12-12",
+      "discovered_at": "2026-12-13T14:48:43Z",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "organizer_announcement",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "same-window",
+      "sources": [
+        {
+          "url": "https://www.cpr.cuhk.edu.hk/en/press/cuhk-hosts-ai-and-robotics-real-world-extreme-challenge-for-second-consecutive-year/",
+          "publisher": "Chinese University of Hong Kong",
+          "type": "organizer announcement"
+        }
+      ],
+      "event_end_date": "2026-12-13"
+    },
+    {
+      "id": "ai-news:arxiv:2612.17333",
+      "title": "Mini-Frontier-Lab tests the complete model research cycle",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Agents",
+        "Evaluation",
+        "Safety"
+      ],
+      "summary": "The authors assemble 29 open-ended research tasks on a realistic training stack and an eight-GPU node. Five linked tasks cover a full model-development loop; the strongest of eight evaluated frontier models met expert-set task targets at only 3.4% pass@1.",
+      "why_it_matters": "Sequential handoffs reveal whether agents can carry experimental outputs across pretraining, post-training and evaluation rather than merely solve isolated coding problems.",
+      "caveat": "Preprint and benchmark-specific results. Human-set targets and compute constraints limit generalization; the study does not establish an upper bound on future autonomous research.",
+      "canonical_url": "https://arxiv.org/abs/2612.17333",
+      "source_url": "https://arxiv.org/abs/2612.17333",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint abstract and submission history",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "day of public arXiv listing; submission timestamp separate",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-13T14:48:43Z",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_preprint",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.17333",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint abstract and submission history"
+        }
+      ],
+      "version": "v1",
+      "submission_date": "2026-12-10",
+      "submitted_at": "2026-12-10T18:59:30Z",
+      "doi": "10.48550/arXiv.2612.17333",
+      "arxiv_id": "2612.17333"
+    },
+    {
+      "id": "ai-news:arxiv:2612.17271",
+      "title": "Localized agent feedback repairs selected failed trajectories",
+      "category": "research",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Reliability"
+      ],
+      "summary": "An offline replay method locates failure onset in multi-turn tasks and uses a separate agent to generate a corrective instruction. Authors report improvements in task completion and turn-level survival without changing model weights.",
+      "why_it_matters": "Separating diagnosis from execution offers an alternative to retraining when failures can be localized.",
+      "caveat": "Offline interventions may rely on information not available at runtime. Abstract-level review only; no independent replication or evidence of general autonomy.",
+      "canonical_url": "https://arxiv.org/abs/2612.17271",
+      "source_url": "https://arxiv.org/abs/2612.17271",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint abstract and submission history",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "day of public arXiv listing; submission timestamp separate",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-13T14:48:43Z",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_preprint",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.17271",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint abstract and submission history"
+        }
+      ],
+      "version": "v1",
+      "submission_date": "2026-12-10",
+      "submitted_at": "2026-12-10T18:41:41Z",
+      "doi": "10.48550/arXiv.2612.17271",
+      "arxiv_id": "2612.17271"
+    },
+    {
+      "id": "ai-news:arxiv:2612.17303",
+      "title": "Chronological splits expose leakage in knowledge-tracing evaluation",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Education",
+        "Evaluation"
+      ],
+      "summary": "Across five educational datasets, the author reports that random learner splits inflate future-interaction AUC by 0.5 to 7.2 percentage points versus time-respecting training. Relative model rankings can also change.",
+      "why_it_matters": "Evaluation that honors deployment chronology is important when learner behavior and item exposure evolve over time.",
+      "caveat": "Preprint, not a universal correction factor. The observed gaps depend on datasets, split rules and models; no independent replication.",
+      "canonical_url": "https://arxiv.org/abs/2612.17303",
+      "source_url": "https://arxiv.org/abs/2612.17303",
+      "publisher": "Research authors / arXiv",
+      "type": "research preprint abstract and submission history",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "day of public arXiv listing; submission timestamp separate",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-13T14:48:43Z",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_preprint",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.17303",
+          "publisher": "Research authors / arXiv",
+          "type": "research preprint abstract and submission history"
+        }
+      ],
+      "version": "v1",
+      "submission_date": "2026-12-10",
+      "submitted_at": "2026-12-10T18:53:47Z",
+      "doi": "10.48550/arXiv.2612.17303",
+      "arxiv_id": "2612.17303"
+    },
+    {
+      "id": "ai-news:oecd:global-economic-survey-ai:2026-12-11",
+      "title": "OECD survey finds broad AI adoption but limited intensive use",
+      "category": "industry",
+      "tags": [
+        "AI",
+        "Applications",
+        "Economics",
+        "Governance"
+      ],
+      "summary": "A new working paper covering 62 countries reports daily work use averaging 6% of adults across OECD countries. Adoption is lower in less affluent economies; skills, access and trust are identified as barriers.",
+      "why_it_matters": "The distinction between trying AI and integrating it into core work helps explain why productivity potential may not translate into uniform realized gains.",
+      "caveat": "Survey measures include self-reported use. Estimated productivity potential is not a demonstrated causal increase in national output. Only the landing-page abstract and independent reporting were reviewed.",
+      "canonical_url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html",
+      "source_url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html",
+      "publisher": "OECD",
+      "type": "working paper landing page",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "day; exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-13T14:48:43Z",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "survey_research",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "catch-up",
+      "sources": [
+        {
+          "url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html",
+          "publisher": "OECD",
+          "type": "working paper landing page"
+        },
+        {
+          "url": "https://www.reuters.com/business/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-2026-12-11/",
+          "publisher": "Reuters",
+          "type": "independent reporting"
+        }
+      ],
+      "doi": "10.1787/ab2795bf-en"
+    }
+  ],
+  "technologies": [
+    {
+      "id": "tech-proposal:zaya1.5-8b-diffusion:2026-12-13",
+      "name": "ZAYA1.5-8B-Diffusion",
+      "aliases": [
+        "ZAYA1.5 8B Diffusion"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "MoE",
+        "Inference"
+      ],
+      "explanation": "Sparse language model that uses masked parallel token proposals and sequential verification with shared model weights.",
+      "conditional_advantage": "For workloads with high draft acceptance and a compatible optimized backend, several verified tokens may be emitted per forward pass, lowering decode time.",
+      "best_fit_uses": [
+        "Bulk coding-agent workloads",
+        "Repeated structured text",
+        "Experiments in compact inference"
+      ],
+      "tradeoffs": [
+        "Draft acceptance depends on workload",
+        "Specialized kernels and backend support are needed for speedups",
+        "Total weight storage exceeds active parameter count"
+      ],
+      "alternatives": [
+        "Autoregressive decoding",
+        "Separate-draft speculative decoding",
+        "Other hybrid diffusion models"
+      ],
+      "hardware_runtime_constraints": "Vendor throughput measured on NVIDIA B200; 8.8B total and 1.3B active parameters. Actual GPU memory includes all resident weights, cache and runtime buffers. Standard Transformers and optimized serving modes differ; no local test.",
+      "official_documentation_url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+      "license_uncertainty": "Model card lists Apache-2.0; dependencies and any hosted terms require separate review.",
+      "availability_uncertainty": "Public model repository opened; weights not downloaded or executed.",
+      "pricing_uncertainty": "Hosted service and GPU costs not checked.",
+      "source_links": [
+        {
+          "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+          "publisher": "Zyphra",
+          "type": "first-party technical announcement"
+        },
+        {
+          "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+          "publisher": "Zyphra / Hugging Face",
+          "type": "official model card"
+        }
+      ],
+      "date_checked": "2026-12-13",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "existing_profile_id": null,
+      "related_profile_ids": [
+        "TECH-0288"
+      ],
+      "profile_relationship": "Candidate distinct from existing vLLM serving framework; confirm aliases before integration."
+    }
+  ],
+  "terms": [
+    {
+      "id": "term-proposal:single-forward-self-speculative-decoding:2026-12-13",
+      "name": "Single-forward self-speculative decoding",
+      "aliases": [
+        "Single-pass self-speculative decoding"
+      ],
+      "definition": "A speculative language-generation method in which a model verifies a current token draft and prepares a subsequent draft within one evaluation of its own backbone.",
+      "mechanism": "Use causal attention to check existing candidates and a separate parallel prediction region to prepare later candidates; retain only accepted tokens plus any verifier correction.",
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Inference"
+      ],
+      "example": "A coding agent repeats a long identifier; one model pass may confirm several proposed tokens while preparing the next portion.",
+      "caveat": "Not unrestricted parallel generation: verification is necessary, acceptance is workload-dependent, and output-distribution preservation depends on correct sampling implementation.",
+      "related_existing_ids": [
+        "MLD-1155",
+        "MLD-0311"
+      ],
+      "related_profile_ids": [
+        "TECH-0288"
+      ],
+      "primary_references": [
+        {
+          "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+          "publisher": "Zyphra",
+          "type": "first-party technical announcement"
+        },
+        {
+          "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+          "publisher": "Zyphra / Hugging Face",
+          "type": "official model card"
+        }
+      ],
+      "term_origin": "Existing method family with a specific implementation described in the Dec 10 announcement; new-to-Atlas candidate, not claimed newly coined.",
+      "existing_term_id": null,
+      "date_checked": "2026-12-13",
+      "checked_at": "2026-12-13T14:48:43Z",
+      "review_status": "source_checked_pending_publisher_canonical_dedup"
+    }
+  ],
+  "corrections": []
+}
