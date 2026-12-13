@@ -3634,6 +3634,65 @@
       "production_workflow_run_id": 48991281425,
       "githack_workflow_run_id": 48991281461,
       "verification_scope": "Exact main a1d575a95aa89210140bcc24f1b4c276d81bb55f passed Cloudflare workflow 48991281425: 531 exact HTTP assets per hostname on three hosts, 67 immutable editions and 39 receipts; 8,658 hosted browser PASS assertions including the newest immutable archive permalink, responsive navigation, Games and offline checks. Catalog workflow 48991281461 passed 696 Node tests and reproducible generated pages/offline fallback. GitHack verification initially cancelled; successful retry job 150705512141 reported 218 exact file checks including this edition and receipt, completing 2026-12-12T16:24:36Z. Direct independent public retrieval unavailable (DNS failure); verification based on hosted HTTP/browser logs and independently recomputed edition and staging SHA-256. Edition SHA-256 5aa7a42a521ba986296529c418113ea89ca1e9d4326431b2efd308305833f1a1, 26394 UTF-8 bytes."
+    },
+    {
+      "batch_id": "atlas-daily-20261213-144843z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "9da98383bd77b0b7485ad3f44c5ce0ff938f09ad",
+      "source_batch_path": "daily-queue/batches/2026-12-13-atlas-daily-20261213-144843z-source-review-a.json",
+      "source_batch_sha256": "cb3f18ef1cc468058fdefd64941adbca25046aa60e91fb8b7b8a4f60605c0292",
+      "source_batch_bytes": 31607,
+      "edition_date": "2026-12-13",
+      "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_archive_source_dedup_primary_source_review",
+      "status": "partially_published_8_news_2_catalog_deferred",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-13-v1",
+      "accepted_news_ids": [
+        "ai-news-openai-gpt-6-3-astra-2026-12-11",
+        "ai-news-zyphra-zaya1-5-8b-diffusion-2026-12-10",
+        "ai-news-us-congress-trace-act-hr11301-2026-12-09",
+        "ai-news-cuhk-atec2026-real-world-final-2026-12-12",
+        "ai-news-arxiv-2612-17333",
+        "ai-news-arxiv-2612-17271",
+        "ai-news-arxiv-2612-17303",
+        "ai-news-oecd-global-economic-survey-ai-2026-12-11"
+      ],
+      "source_news_ids": [
+        "ai-news:openai:gpt-6-3-astra:2026-12-11",
+        "ai-news:zyphra:zaya1.5-8b-diffusion:2026-12-10",
+        "ai-news:us-congress:trace-act-hr11301:2026-12-09",
+        "ai-news:cuhk:atec2026-real-world-final:2026-12-12",
+        "ai-news:arxiv:2612.17333",
+        "ai-news:arxiv:2612.17271",
+        "ai-news:arxiv:2612.17303",
+        "ai-news:oecd:global-economic-survey-ai:2026-12-11"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:zaya1.5-8b-diffusion:2026-12-13",
+        "term-proposal:single-forward-self-speculative-decoding:2026-12-13"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 8,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 2,
+        "technology_updated": 0
+      },
+      "review_notes": "39 prior queue receipts reconciled by ID/path/hash. Publisher checked 1817 deployment files, 67 immutable edition hashes and 665 archived news instances for candidate ID/URL/title overlap; no match. Scanned canonical term/technology names and aliases in the 47-chunk artifact; ZAYA is a candidate distinct profile, while MLD-1155 Speculative decoding and MLD-0311 Diffusion model already cover the proposed method family, related TECH-0288 vLLM exists. Both proposals remain deferred until coordinated canonical review and reproducible generation; no catalog additions claimed. All eight primary sources opened, plus supporting model card, system card and dated listings. No runtime/benchmark replication. Previous TRACE Act primary text failure resolved as introduced proposal, not law. Public verification pending.",
+      "publication_history": [
+        {
+          "edition": "2026-12-13-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-13T15:25:00Z",
+          "note": "SHA-256 cb6cc5851db80a51794339c0f073c47a1ca679fa538fe9d673eb1c8f835e86b0, 27163 UTF-8 bytes. Hosted CI and public view required; verified clock unchanged."
+        }
+      ]
     }
   ]
 }
