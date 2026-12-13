@@ -12,13 +12,14 @@ function fixture(core, fetch) {
   const document = {
     documentElement: {classList: {add: name => classes.add(name)}},
     getElementById(id) {
-      if (!nodes.has(id)) nodes.set(id, {addEventListener() {}, setAttribute(name, value) {this[name] = value;}, replaceChildren() {}});
+      if (!nodes.has(id)) nodes.set(id, {addEventListener() {}, setAttribute(name, value) {this[name] = value;}, replaceChildren(...children) {this.children = children;}});
       return nodes.get(id);
     },
-    createElement() { return {}; }
+    createElement(tag) { return {tag, append(...children) {this.children = children;}}; }
   };
-  const window = {AtlasDailyCore: core, location: {search: ''}};
-  return {classes, nodes, run: () => vm.runInNewContext(script, {window, document, fetch, AbortController, setTimeout, clearTimeout})};
+  let reloads = 0;
+  const window = {AtlasDailyCore: core, location: {search: '', reload() {reloads++;}}};
+  return {classes, nodes, reloads: () => reloads, run: () => vm.runInNewContext(script, {window, document, fetch, AbortController, setTimeout, clearTimeout})};
 }
 test('daily archive chrome does not imply the reader started', () => {
   const html = read('whats-new.html');
@@ -40,5 +41,13 @@ test('actual archive work exposes progress and preserves recovery on request fai
   await new Promise(resolve => setImmediate(resolve));
   assert.match(f.nodes.get('edition-status').textContent, /Daily archive unavailable: interrupted/);
   assert.equal(f.nodes.get('edition-content')['aria-busy'], 'false');
+  const panel = f.nodes.get('edition-content').children[0];
+  assert.equal(panel.className, 'empty collection-empty');
+  assert.equal(panel.children[0].textContent, 'Daily archive unavailable');
+  const retry = panel.children[2];
+  assert.equal(retry.tag, 'button');
+  assert.equal(retry.textContent, 'Retry loading');
+  retry.onclick();
+  assert.equal(f.reloads(), 1);
   assert.equal(f.classes.has('atlas-daily-ready'), false);
 });
