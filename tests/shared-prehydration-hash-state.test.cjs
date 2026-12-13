@@ -8,6 +8,10 @@ const read = p => fs.readFileSync(path.join(__dirname, '..', p), 'utf8');
 const source = read('site-theme.js');
 const block = source.split('/* atlas-prehydration-section-state:begin */')[1]
   ?.split('/* atlas-prehydration-section-state:end */')[0];
+// Prehydration now depends on the actual parser-loaded resource-error handler.
+// Execute both production blocks in their original order, not a stubbed flag.
+const recovery = source.split('/* atlas-discover-script-recovery:begin */')[1]
+  ?.split('/* atlas-discover-script-recovery:end */')[0];
 function makeLink(key, label, secondary = false) {
   const attrs = new Map([['href', '#/' + key]]);
   const classes = new Set();
@@ -24,7 +28,7 @@ function makeLink(key, label, secondary = false) {
     querySelector(name) { return name === 'span:not(.nav-count)' ? {textContent: label} : null; },
   };
 }
-function exercise(hash) {
+function exercise(hash, failedResource) {
   const labels = [['overview','Discover'],['dictionary','Concept dictionary'],
     ['technologies','Technology profiles'],['games','Games'],
     ['papers','Research library'],['safety','Safety observatory'],
@@ -65,22 +69,29 @@ function exercise(hash) {
   const nodes = {'navigation':nav,'discover-mobile-nav':drawer,
     'additional-navigation':mainMore,'breadcrumb':title,'page':page,
     'catalog-loading':{}, 'global-query':{getAttribute(name){return name==='aria-label'?'Search AI Updates':null;}}};
-  let callback, earlyClick, hashchange;
+  let callback, earlyClick, hashchange, resourceError;
   const location = {hash};
   const window = {location, addEventListener(event, fn) {
     assert.equal(event, 'hashchange');
     hashchange = fn;
   }};
   const document = {
-    addEventListener(event,fn){
-      if(event==='DOMContentLoaded') callback=fn;
+    addEventListener(event,fn,capture){
+      if(event==='error') {
+        assert.equal(capture,true,'resource errors must be captured before DOMContentLoaded');
+        resourceError=fn;
+      }
+      else if(event==='DOMContentLoaded') callback=fn;
       else if(event==='click') earlyClick=fn;
       else assert.fail('unexpected event listener: '+event);
     },
     getElementById(id){return nodes[id]||null;},
     querySelector(selector){return selector==='.discover-mobile-chrome'?header:null;},
   };
-  vm.runInNewContext(block,{window,document,URLSearchParams});
+  assert.ok(recovery,'locate actual Discover script recovery block');
+  vm.runInNewContext(recovery+'\n'+block,{window,document,URLSearchParams});
+  assert.equal(typeof resourceError,'function');
+  if (failedResource) resourceError({target:failedResource});
   assert.equal(typeof callback,'function');
   callback();
   return {links,mobile,mainMore,mobileMore,title,header,toggleAttrs,cleared,earlyClick,document,
@@ -114,6 +125,19 @@ test('deep-link prehydration uses the canonical primary or secondary rail and re
   assert.equal(unknown.links[0].attrs.get('aria-current'),'page');
   assert.equal(unknown.cleared,0);
 });
+test('an unrelated resource error does not disrupt early navigation or search', () => {
+  for (const [tagName, src] of [['SCRIPT','catalog-loader.js'],['IMG','app.js']]) {
+    const state=exercise('#/search?q=agent', {tagName,getAttribute(name) {
+      assert.equal(name,'src'); return src;
+    }});
+    assert.equal(state.searchField.value,'agent');
+    assert.equal(state.title.textContent,'Search AI Updates');
+    state.navigate('#/papers');
+    assert.equal(state.title.textContent,'Research library');
+    assert.equal(state.mobile.find(link=>link.dataset.view==='papers').attrs.get('aria-current'),'page');
+  }
+});
+
 test('native Research entry remains current when its canonical mobile href differs from the hash rail', () => {
   const state=exercise('#/papers');
   const research=state.mobile.find(link=>link.textContent==='Research library');
@@ -225,6 +249,8 @@ test('first-paint hash fix is exactly shared in the offline demo and does not du
   const offline=read('downloads/Atlas_Demo_Offline.html');
   assert.ok(offline.includes('/* atlas-prehydration-section-state:begin */'+block+
     '/* atlas-prehydration-section-state:end */'));
+  assert.ok(offline.includes('/* atlas-discover-script-recovery:begin */'+recovery+
+    '/* atlas-discover-script-recovery:end */'));
   assert.equal(source.split('/* atlas-prehydration-section-state:begin */').length-1,1);
   assert.equal((read('index.html').match(/id="navigation"/g)||[]).length,1);
   assert.equal((read('index.html').match(/id="discover-mobile-nav"/g)||[]).length,1);
