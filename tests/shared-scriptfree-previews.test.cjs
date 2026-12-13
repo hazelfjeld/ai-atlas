@@ -9,6 +9,23 @@ const entry=manifest.editions.find(x=>x.path==='data/daily/editions/'+publishedE
 const raw=fs.readFileSync(entry.path),edition=JSON.parse(raw.toString('utf8'));
 const papers=JSON.parse(fs.readFileSync('data/papers-01.json','utf8'));
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+// Match the generator's narrowly qualified introduced-bill exception, not
+// arbitrary publisher_checked_* labels. Preserve the official source and caveat.
+const previewReviewed=row=>row.review_status.startsWith('publisher_reviewed_')||
+ (row.review_status==='publisher_checked_introduced_bill_not_law'&&
+  row.source_url.startsWith('https://www.govinfo.gov/content/pkg/BILLS-')&&
+  row.caveat.toLowerCase().includes('not enacted law'));
+test('native preview accepts only source-qualified legislative exceptions',()=>{
+ const bill={review_status:'publisher_checked_introduced_bill_not_law',
+  source_url:'https://www.govinfo.gov/content/pkg/BILLS-example/html/example.htm',
+  caveat:'Introduced bill, not enacted law.'};
+ assert.ok(previewReviewed(bill));
+ assert.ok(previewReviewed({review_status:'publisher_reviewed_primary_source'}));
+ assert.equal(previewReviewed({...bill,source_url:'https://example.com/bill'}),false);
+ assert.equal(previewReviewed({...bill,caveat:'Proposed requirements'}),false);
+ assert.equal(previewReviewed({...bill,review_status:'publisher_checked_unresolved'}),false);
+ assert.equal(previewReviewed({...bill,review_status:'pending'}),false);
+});
 test('script-free news headlines come from a verified immutable edition',()=>{
  assert.equal(raw.length,entry.bytes);assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),entry.sha256);
  const html=h.slice(h.indexOf('<section class="site-static-fallback" id="scriptfree-daily-archive"'),h.indexOf('<p class="status" id="edition-status"'));
@@ -21,7 +38,7 @@ test('script-free news headlines come from a verified immutable edition',()=>{
  assert.equal(cards.length,rows.length);
  for(const [i,row] of rows.entries()){
   const card=cards[i];
-  assert.ok(row.review_status.startsWith('publisher_reviewed_'));
+  assert.ok(previewReviewed(row),'Native preview must preserve qualified review evidence: '+row.id);
   assert.ok(card.includes('<a href="'+esc(row.source_url)+'" rel="noopener noreferrer">'+esc(row.title)+'</a>'));
   assert.ok(card.includes('<p>'+esc(row.summary)+'</p>'));
   const sourceDate=row.publication_date===null?'unreported':row.publication_date;
