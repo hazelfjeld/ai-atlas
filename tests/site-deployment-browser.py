@@ -1461,8 +1461,8 @@ with sync_playwright() as p:
             check('Research caution uses shared theme-aware amber surface ' + compact_scheme + ' ' + str(compact_width),
                   research_caution_bg == expected_caution_bg)
             research_frame = compact_page.locator('#detail').evaluate(dialog_frame_style)
-            check('Research record frame has sticky header, usable close and no overflow ' + compact_scheme + ' ' + str(compact_width),
-                  research_frame[-4:] == [True, True, True, True])
+            check('Research record frame uses viewport-appropriate header, usable close and no overflow ' + compact_scheme + ' ' + str(compact_width),
+                  research_frame[-4:] == [compact_width > 360, True, True, True])
             compact_page.screenshot(path=str(out / f'research-evidence-{compact_scheme}-{compact_width}.png'))
             compact_page.locator('#close-detail').click()
             compact_page.goto(base + 'catalog-review.html')
@@ -1510,6 +1510,39 @@ with sync_playwright() as p:
             discover_dialog.wait_for(state='hidden')
             check('Discover record frame preserves Escape dismissal ' + compact_scheme + ' ' + str(compact_width),
                   not discover_dialog.evaluate('el => el.open'))
+
+            # The actual long-title paper previously obscured keyboard focus at
+            # 320x568. Exercise both directions of native tab navigation, not
+            # merely the computed header position. Keep the short landscape
+            # reading rule and verify the normal viewport after restoration.
+            if compact_width == 320:
+                for narrow_width, narrow_height in ((320, 568), (667, 320)):
+                    compact_page.set_viewport_size({'width': narrow_width, 'height': narrow_height})
+                    compact_page.goto(base + 'index.html#/papers?record=PAPER-2610.39802')
+                    long_dialog = compact_page.locator('#record-dialog[open]')
+                    long_dialog.wait_for(state='visible', timeout=45000)
+                    long_dialog.locator('[data-action="close-record"]').focus()
+                    long_dialog.evaluate('el => el.scrollTop = 0')
+                    tab_count = long_dialog.locator('a[href],button,textarea,input,select,[tabindex="0"]').count() - 1
+                    visible_focus = """el => {
+                        const a = document.activeElement, head = el.querySelector('.dialog-head');
+                        if (!el.contains(a)) return false;
+                        const r = a.getBoundingClientRect(), d = el.getBoundingClientRect(),
+                              h = head.getBoundingClientRect();
+                        return r.bottom > d.top && r.top < d.bottom &&
+                            (head.contains(a) || getComputedStyle(head).position !== 'sticky' || r.bottom > h.bottom);
+                    }"""
+                    focus_checks = []
+                    for key in ('Tab', 'Shift+Tab'):
+                        for _ in range(tab_count):
+                            compact_page.keyboard.press(key)
+                            focus_checks.append(long_dialog.evaluate(visible_focus))
+                    check('Long paper preserves visible forward/reverse keyboard focus ' + compact_scheme + ' ' + str(narrow_width),
+                          tab_count >= 3 and all(focus_checks)
+                          and long_dialog.locator('.dialog-head').evaluate("el => getComputedStyle(el).position !== 'sticky'"))
+                    compact_page.keyboard.press('Escape')
+                    long_dialog.wait_for(state='hidden')
+                compact_page.set_viewport_size({'width': compact_width, 'height': 900})
 
             # The native comparison keeps its table, but uses the same frame
             # and a keyboard-scrollable, named region rather than page overflow.

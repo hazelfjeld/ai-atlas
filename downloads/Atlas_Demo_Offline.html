@@ -3035,8 +3035,9 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
   @media(max-width:850px){
     :is(#record-dialog #record-title,#detail #detail-title,#compare-dialog #compare-heading){font-size:24px}
   }
-  /* A long paper title must not consume the whole scrollport in landscape. */
-  @media(max-height:500px){
+  /* Long titles must not consume the reading area or cover keyboard focus
+     in short landscape and narrow portrait viewports. */
+  @media(max-height:500px), (max-width:360px){
     :is(#record-dialog .dialog-head,#detail .modal-head,#compare-dialog .compare-head){position:relative}
   }
   @media(max-width:650px){
