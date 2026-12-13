@@ -66,6 +66,20 @@ class SEOPublication(unittest.TestCase):
         stale = html[:start] + '<p>Stale preview</p>' + html[end:]
         self.assertEqual(sync_scriptfree_daily_archive(stale), html)
 
+    def test_scriptfree_preview_requires_reviewed_evidence_for_introduced_bills(self):
+        from build_seo import scriptfree_story_reviewed
+        bill = {
+            'review_status': 'publisher_checked_introduced_bill_not_law',
+            'source_url': 'https://www.govinfo.gov/content/pkg/BILLS-example/html/example.htm',
+            'caveat': 'Introduced bill, not enacted law.',
+        }
+        self.assertTrue(scriptfree_story_reviewed(bill))
+        self.assertTrue(scriptfree_story_reviewed({'review_status': 'publisher_reviewed_primary_source'}))
+        self.assertFalse(scriptfree_story_reviewed(dict(bill, caveat='Proposed requirements')))
+        self.assertFalse(scriptfree_story_reviewed(dict(bill, source_url='https://example.com/bill')))
+        self.assertFalse(scriptfree_story_reviewed(dict(bill, review_status='publisher_checked_unresolved')))
+        self.assertFalse(scriptfree_story_reviewed(dict(bill, review_status='pending')))
+
     def test_community_discussion_invite_is_crawlable_and_generator_owned(self):
         invite = 'https://discord.gg/mvRJjgdM4R'
         html = (ROOT/'about.html').read_text(encoding='utf-8')

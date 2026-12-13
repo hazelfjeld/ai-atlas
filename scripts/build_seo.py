@@ -29,6 +29,17 @@ PAGES = {
 
 
 
+def scriptfree_story_reviewed(row):
+    """Retain primary-source review, narrowly allowing verified introduced bills."""
+    if row.get('review_status', '').startswith('publisher_reviewed_'):
+        return True
+    return (
+        row.get('review_status') == 'publisher_checked_introduced_bill_not_law'
+        and row.get('source_url', '').startswith('https://www.govinfo.gov/content/pkg/BILLS-')
+        and 'not enacted law' in (row.get('caveat') or '').lower()
+    )
+
+
 def sync_scriptfree_daily_archive(html):
     """Link the three newest *production-verified* immutable daily editions.
 
@@ -72,7 +83,7 @@ def sync_scriptfree_daily_archive(html):
         display_date = f"{parsed_day.strftime('%B')} {parsed_day.day}, {parsed_day.year}"
         stories = []
         for row in edition['news'][:3]:
-            assert row['review_status'].startswith('publisher_reviewed_')
+            assert scriptfree_story_reviewed(row)
             assert row['source_url'].startswith('https://')
             source_date = row.get('publication_date') or 'unreported'
             caveat = row.get('caveat') or 'Primary report reviewed; independent replication not established'
