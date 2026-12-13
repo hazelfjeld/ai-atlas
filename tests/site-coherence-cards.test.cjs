@@ -1100,7 +1100,18 @@ test('script-free native catalogs offer source links instead of inert search and
       assert.ok(ready>=0 && render>ready && handoff>render && failure>handoff,
         route+' may hide native links only after verified rendering, before the failure handler');
     }
-    assert.ok(html.includes('class="site-js-only"'),route+' must hide controls when scripts are absent');
+    // The reader, not shared chrome, must own its first-paint visibility.
+    assert.doesNotMatch(html, /\bsite-js-only\b/, route+' must not require shared enhancement to reveal working controls');
+    if (route === 'research.html') {
+      assert.match(html, /html:not\(\.atlas-research-ready\):not\(\.atlas-research-pending-nav\) \.research-local-nav/, 'Research tabs require their own readiness state');
+      assert.match(html, /html:not\(\.atlas-research-reader-started\) #loading-status\{display:none!important\}/, 'Research status is hidden until its reader starts');
+      for (const id of ['collection','coverage']) assert.ok(html.includes('id="'+id+'" hidden'), id+' must start hidden');
+    } else {
+      const reader = route === 'playbooks.html' ? 'playbook-reader' : 'tech-reader';
+      assert.ok(html.includes('<div id="'+reader+'" hidden>'), route+' controls must start hidden');
+      const runtime=fs.readFileSync(path.join(__dirname,'..',route.replace('.html','.js')),'utf8');
+      assert.ok(runtime.includes("$('"+reader+"').hidden = false;"), route+' must reveal controls only through its own reader');
+    }
     assert.ok(fallback,route+' must expose published source links');
     for(const href of required){
       assert.ok(fallback[0].includes('href="'+href+'"'),route+' missing '+href);
