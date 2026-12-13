@@ -9,6 +9,7 @@ const read = name => fs.readFileSync(path.join(root, name), 'utf8');
 test('Research does not expose unavailable local routes or an endless loading message', () => {
   const html = read('research.html');
   const js = read('checkpoint.js');
+  assert.doesNotMatch(html, /\bsite-js-only\b/, 'Research readiness must be independent of shared appearance');
   assert.match(html, /html:not\(\.atlas-research-ready\):not\(\.atlas-research-pending-nav\) \.research-local-nav,html\.atlas-research-failed \.research-local-nav,html:not\(\.atlas-research-ready\) \.notice a\[href="#coverage"\],html:not\(\.atlas-research-reader-started\) #loading-status\{display:none!important\}/);
   assert.match(js, /if \(typeof window\.atlasSyncResearchNavigation === 'function'\)\s*document\.documentElement\.classList\.add\('atlas-research-pending-nav'\)/);
   assert.match(js, /catch \(error\) \{\s*document\.documentElement\.classList\.add\('atlas-research-failed'\)/);

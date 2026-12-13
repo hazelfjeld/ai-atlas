@@ -71,18 +71,17 @@ def build_tab():
     # The standalone Games page provides a native no-JavaScript path to the
     # encyclopedia. The embedded Games *app* only mounts after JavaScript
     # hydration and has its own source-backed fallback. Do not duplicate the
-    # standalone-only progressive fallback or its loader-hiding classes in the native
+    # standalone-only progressive fallback in the native
     # template; doing so breaks reproducible games-tab.js and offline builds.
     body, fallback_count = re.subn(
         r'<section class="site-static-fallback" id="scriptfree-games-catalog"[^>]*>.*?</section>\n?',
         '', body, count=1, flags=re.S,
     )
     assert fallback_count == 1, 'Standalone Games script-free fallback missing or changed'
-    assert 'class="catalog-badge site-js-only"' in body
-    assert 'id="load-status" class="notice site-info-callout site-js-only"' in body
-    body = body.replace('class="catalog-badge site-js-only"', 'class="catalog-badge"', 1)
-    body = body.replace('id="load-status" class="notice site-info-callout site-js-only"',
-                        'id="load-status" class="notice site-info-callout"', 1)
+    # Standalone readiness is owned by games.css and games.js, not shared chrome.
+    assert 'class="catalog-badge"' in body
+    assert 'id="load-status" class="notice site-info-callout"' in body
+    assert 'site-js-only' not in body
     body = body.replace('Scores and missed concepts stay in this tab’s memory.', 'Leaving Games ends the current round. Best times stay in this browser tab’s memory.')
     # The standalone page needs its own script-free policy link; the native
     # workspace already has the canonical app-shell policy footer. Avoid duplicates

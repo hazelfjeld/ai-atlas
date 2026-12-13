@@ -13,7 +13,8 @@ for (const [page, reader, query, reset] of [
 ]) {
   test(page + ': collection controls require their own reader, not just theme enhancement', () => {
     const html = read(page + '.html');
-    assert.ok(html.includes('<div class="site-js-only" id="' + reader + '" hidden>'));
+    assert.ok(html.includes('<div id="' + reader + '" hidden>'));
+    assert.doesNotMatch(html, /\bsite-js-only\b/, 'Reader readiness must not depend on shared appearance initialization');
     const preview = html.indexOf('id="scriptfree-' + (page === 'technologies' ? 'technology' : 'playbook') + '-catalog"');
     assert.ok(preview > html.indexOf('id="' + reader + '"'));
     assert.ok(html.slice(0, preview).trimEnd().endsWith('<section class="site-static-fallback"'));

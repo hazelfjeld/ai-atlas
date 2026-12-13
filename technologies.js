@@ -223,7 +223,5 @@ window.addEventListener('hashchange',navigateRecordHash);
 window.addEventListener('popstate', () => { if (catalogReady) { restoreCollectionFilters(); render(); navigateRecordHash(); } });
 // Reveal interactive controls only after this reader has installed its handlers.
 $('tech-reader').hidden = false;
-// This reader owns its controls once its handlers are installed, even if shared chrome failed.
-document.querySelectorAll('.site-js-only').forEach(node => node.classList.remove('site-js-only'));
 start();
 })();

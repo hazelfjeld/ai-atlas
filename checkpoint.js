@@ -196,7 +196,5 @@ window.addEventListener('hashchange', route);
 if (typeof window.atlasSyncResearchNavigation === 'function')
  document.documentElement.classList.add('atlas-research-pending-nav');
 document.documentElement.classList.add('atlas-research-reader-started');
-// This reader owns its controls once its handlers are installed, even if shared chrome failed.
-document.querySelectorAll('.site-js-only').forEach(node => node.classList.remove('site-js-only'));
 start();
 })();

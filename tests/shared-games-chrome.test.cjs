@@ -125,7 +125,7 @@ test('standalone Games reuses the shared in-main script-free fallback, never an 
   const main = html.indexOf('<main id="main" tabindex="-1">');
   const end = html.indexOf('</main>', main);
   const fallback = html.indexOf('<section class="site-static-fallback" id="scriptfree-games-catalog"', main);
-  const loader = html.indexOf('<div id="load-status" class="notice site-info-callout site-js-only"', main);
+  const loader = html.indexOf('<div id="load-status" class="notice site-info-callout"', main);
   assert.ok(main >= 0 && fallback > main && loader > fallback && end > loader,
     'Games must render its native reference fallback before the JS-only loading state inside main');
   const section = html.slice(fallback, html.indexOf('</section>', fallback));
@@ -144,8 +144,10 @@ test('standalone Games reuses the shared in-main script-free fallback, never an 
     assert.ok(section.includes('href="' + href + '"'), 'Fallback must retain ' + href);
     assert.ok(fs.existsSync(path.join(__dirname, '..', href)), 'Fallback target missing ' + href);
   }
-  assert.ok(html.includes('class="catalog-badge site-js-only"'),
+  assert.ok(html.includes('class="catalog-badge"'));
+  assert.match(read('games.css'), /:root:not\(\.atlas-games-reader-started\) :is\(\.catalog-badge,#load-status\)\{display:none!important\}/,
     'Script-free visitors should not see a permanently checking concept count');
+  assert.doesNotMatch(html, /\bsite-js-only\b/, 'Games readiness must be independent of shared appearance');
   assert.ok(!html.slice(end).includes('<noscript>'),
     'The fallback belongs in the main content landmark, not after it');
 });
@@ -184,9 +186,7 @@ test('native Games generation strips only the standalone script-free fallback', 
     .replace('Scores and missed concepts stay in this tab’s memory.',
       'Leaving Games ends the current round. Best times stay in this browser tab’s memory.')
     .replace(' · <a href="about.html">Editorial policy & coverage</a>', '')
-    .replace(fallback, '')
-    .replace('class="catalog-badge site-js-only"', 'class="catalog-badge"')
-    .replace('id="load-status" class="notice site-info-callout site-js-only"', 'id="load-status" class="notice site-info-callout"');
+    .replace(fallback, '');
   const embedded = native.match(/html: \(\) => ("(?:\\.|[^"\\])*"),\s*mount/);
   assert.ok(embedded, 'native Games exposes an embedded deterministic template');
   assert.equal(JSON.parse(embedded[1]), '<div class="atlas-games">' + body + '</div>',
@@ -203,7 +203,7 @@ test('Games status reuses the shared evidence callout in standalone, embedded an
   const html = read('games.html');
   const native = read('games-tab.js');
   const offline = read('downloads/Atlas_Demo_Offline.html');
-  assert.match(html, /<div id="load-status" class="notice site-info-callout site-js-only" role="status">/);
+  assert.match(html, /<div id="load-status" class="notice site-info-callout" role="status">/);
   const embedded = native.match(/html: \(\) => ("(?:\\.|[^"\\])*"),\s*mount/);
   assert.ok(embedded);
   assert.match(JSON.parse(embedded[1]), /<div id="load-status" class="notice site-info-callout" role="status">/);
