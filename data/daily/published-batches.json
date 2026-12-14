@@ -3719,8 +3719,8 @@
       "source_batch_bytes": 34931,
       "edition_date": "2026-12-14",
       "validation_result": "deferred_catalog_proposal_primary_sources_and_canonical_review",
-      "status": "catalog_only_one_term_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "catalog_only_one_term_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-14-v1",
       "accepted_news_ids": [],
       "source_news_ids": [],
@@ -3751,8 +3751,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-14T09:28:07Z",
           "note": "SHA-256 3feb35dc38822e9916273f601c7ecc85cf9f4cc8b92e6ca054ef5ac6d2c667be, 2930 UTF-8 bytes."
+        },
+        {
+          "edition": "2026-12-14-v1",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 69ee110fe67f8c1a106ff32916cee75003d55ce3 passed Cloudflare workflow 49264582183: 534 exact HTTP assets per hostname on three hosts; 8,885 hosted browser PASS assertions, including cross-page navigation at 320/390/768/1280 in both themes, catalog-only empty-news disclosure and terminology filter. Catalog workflow 49264582149 passed 709 Node tests and reproducible generated pages/offline fallback; GitHack job 151567116748 verified the new concept and edition. Independent public web retrieval unavailable; verification based on hosted HTTP/browser logs and independently recomputed edition and staging SHA-256. Edition SHA-256 3feb35dc38822e9916273f601c7ecc85cf9f4cc8b92e6ca054ef5ac6d2c667be, 2930 UTF-8 bytes. No December 14 news collection performed.",
+          "verified_at": "2026-12-14T10:54:38Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-14T10:54:38Z",
+      "production_verified_revision": 1,
+      "last_verified_at": "2026-12-14T10:54:38Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-14&revision=1",
+      "production_commit": "69ee110fe67f8c1a106ff32916cee75003d55ce3",
+      "production_workflow_run_id": 49264582183,
+      "githack_workflow_run_id": 49264582149,
+      "verification_scope": "Exact main 69ee110fe67f8c1a106ff32916cee75003d55ce3 passed Cloudflare workflow 49264582183: 534 exact HTTP assets per hostname on three hosts; 8,885 hosted browser PASS assertions, including cross-page navigation at 320/390/768/1280 in both themes, catalog-only empty-news disclosure and terminology filter. Catalog workflow 49264582149 passed 709 Node tests and reproducible generated pages/offline fallback; GitHack job 151567116748 verified the new concept and edition. Independent public web retrieval unavailable; verification based on hosted HTTP/browser logs and independently recomputed edition and staging SHA-256. Edition SHA-256 3feb35dc38822e9916273f601c7ecc85cf9f4cc8b92e6ca054ef5ac6d2c667be, 2930 UTF-8 bytes. No December 14 news collection performed."
     }
   ]
 }

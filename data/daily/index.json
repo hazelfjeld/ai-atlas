@@ -555,7 +555,7 @@
       "published_at": "2026-12-14T09:28:07Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-13T15:51:13Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-14 v1 catalog-only edition pending production verification. One previously deferred term, no news collection. December 13 remains the last certified news edition."
+  "last_successful_publish_at": "2026-12-14T10:54:38Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-14 v1 production-verified: one established term added to Atlas from the deferred queue, zero news collected; partial catalog-only coverage. Exact Cloudflare HTTP/browser and GitHack checks completed."
 }
