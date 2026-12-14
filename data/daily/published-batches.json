@@ -3861,8 +3861,8 @@
       "source_batch_bytes": 55310,
       "edition_date": "2026-12-14",
       "validation_result": "deferred_catalog_proposal_primary_sources_and_canonical_review",
-      "status": "two_terms_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "two_terms_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-14-v3",
       "accepted_news_ids": [],
       "source_news_ids": [],
@@ -3895,8 +3895,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-14T15:30:05Z",
           "note": "Candidate SHA-256 ee26e70d6c6a51028af9054eecc3b9ba5e22240c047732f5c62814ac4884d745, 35507 UTF-8 bytes. Production verification not yet performed."
+        },
+        {
+          "edition": "2026-12-14-v3",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 1be07ea9075249ae64d62dc00f8288be28483db1 passed Cloudflare workflow 49349934003 (validate and production): 539 verified HTTP files on each of three hosts, 8,882 PASS log lines covering hosted browser checks, navigation, games and offline. Catalog/GitHack workflow 49349934008 passed reproducible generated pages and offline fallback; GitHack job 151868347004 verified revision 3 and both new concept detail pages. Edition SHA-256 ee26e70d6c6a51028af9054eecc3b9ba5e22240c047732f5c62814ac4884d745, 35507 UTF-8 bytes. Independent direct retrieval unavailable; verification based on hosted production logs. No fresh news collection.",
+          "verified_at": "2026-12-14T18:18:44Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-14T18:18:44Z",
+      "production_verified_revision": 3,
+      "last_verified_at": "2026-12-14T18:18:44Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-14&revision=3",
+      "production_commit": "1be07ea9075249ae64d62dc00f8288be28483db1",
+      "production_workflow_run_id": 49349934003,
+      "githack_workflow_run_id": 49349934008,
+      "verification_scope": "Exact main 1be07ea9075249ae64d62dc00f8288be28483db1 passed Cloudflare workflow 49349934003 (validate and production): 539 verified HTTP files on each of three hosts, 8,882 PASS log lines covering hosted browser checks, navigation, games and offline. Catalog/GitHack workflow 49349934008 passed reproducible generated pages and offline fallback; GitHack job 151868347004 verified revision 3 and both new concept detail pages. Edition SHA-256 ee26e70d6c6a51028af9054eecc3b9ba5e22240c047732f5c62814ac4884d745, 35507 UTF-8 bytes. Independent direct retrieval unavailable; verification based on hosted production logs. No fresh news collection."
     }
   ]
 }

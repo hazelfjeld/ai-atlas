@@ -571,7 +571,7 @@
       "published_at": "2026-12-14T15:30:05Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-14T16:02:14Z",
-  "status": "edition_revision_3_pending_production_verification",
-  "coverage_note": "December 14 revision 3 candidate retains 11 reviewed news reports, f-DP and integrates two deferred techniques; no fresh news collection. Prior verified clock unchanged."
+  "last_successful_publish_at": "2026-12-14T18:18:44Z",
+  "status": "edition_revision_3_production_verified",
+  "coverage_note": "December 14 revision 3 production verified: 11 retained reviewed news reports, previously published f-DP and two newly published techniques; no fresh news collection. Exact Cloudflare and GitHack verification completed."
 }
