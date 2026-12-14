@@ -37,6 +37,15 @@ jobs:
           python3 scripts/build_seo.py
           python3 scripts/build_offline.py
           git diff --exit-code -- terms publication.json downloads/Atlas_Demo_Offline.html
+      - name: Archive exact tracked sources for reproducible local QA
+        run: git archive --format=tar.gz --output="${RUNNER_TEMP}/atlas-source.tar.gz" "${GITHUB_SHA}"
+      - name: Preserve exact source snapshot
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: atlas-source-${{ github.sha }}
+          path: ${{ runner.temp }}/atlas-source.tar.gz
+          if-no-files-found: error
+          retention-days: 1
   githack:
     needs: catalog
     runs-on: ubuntu-latest
