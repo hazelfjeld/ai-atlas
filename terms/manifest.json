@@ -1546,7 +1546,7 @@
   },
   "MLD-0310": {
     "path": "terms/MLD-0310-differential-privacy.html",
-    "sha256": "3777df95df49d8121ec5b8aa7c8b55e951cc23dc334f45a7b904c2128b80b00f",
+    "sha256": "c06aa39fff4b192e58b95096fb2dc6d59f390488cb33fdc4afe354c63af60a24",
     "expanded": false
   },
   "MLD-0311": {
@@ -2056,7 +2056,7 @@
   },
   "MLD-0412": {
     "path": "terms/MLD-0412-false-negative-rate.html",
-    "sha256": "693a9397877d34013574515dba5b68869240aca47719b9feef157f7c2a0c6ca2",
+    "sha256": "f76edbcb4c6aba6c096f9b003a8d1b9d3372d927bddd42de5813b874452269d2",
     "expanded": false
   },
   "MLD-0413": {
@@ -2066,7 +2066,7 @@
   },
   "MLD-0414": {
     "path": "terms/MLD-0414-false-positive-rate.html",
-    "sha256": "965b25441364531e54842dbcfe3326578c0e9d17524a61ed7bbbd6f8e434db1b",
+    "sha256": "7d320b906b630c2207996f8fcb6d0295dde71cac25575fe73b20c90501e66aa0",
     "expanded": false
   },
   "MLD-0415": {
@@ -4711,7 +4711,7 @@
   },
   "MLD-0943": {
     "path": "terms/MLD-0943-privacy-accounting.html",
-    "sha256": "e53a8e356ec71369675f4ef95a3dbbc920e51af44442a5ce4ee0e01d7a45d324",
+    "sha256": "e1b1f3e7ad99b2a956579a7414700a20743a977ddbcc6c9349a9d0d92af3b4bf",
     "expanded": false
   },
   "MLD-0944": {
@@ -6723,5 +6723,10 @@
     "path": "terms/MLD-1345-zero-shot-prompting.html",
     "sha256": "ae5d76fdd34eabe4c7df23826954e5720c4690f9f72b295abb5f8c1b8953993d",
     "expanded": false
+  },
+  "MLD-1346": {
+    "path": "terms/MLD-1346-f-differential-privacy.html",
+    "sha256": "5712184e1d50f1ce741b2db437cd4d22a691b098cbdd1fd10f838df662ae70ae",
+    "expanded": true
   }
 }

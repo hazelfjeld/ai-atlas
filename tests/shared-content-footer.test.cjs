@@ -127,10 +127,10 @@ test('reference-depth concepts expose the same native global footer as expanded 
   }
 });
 
-test('all 57 expanded guides use the same global footer as technology profiles without JavaScript', () => {
+test('all expanded guides use the same global footer as technology profiles without JavaScript', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'terms/manifest.json'), 'utf8'));
   const guides = Object.values(manifest).filter(entry => entry.expanded);
-  assert.equal(guides.length, 57, 'all existing expanded guides migrated together');
+  assert.equal(guides.length, JSON.parse(fs.readFileSync(path.join(root, 'publication.json'), 'utf8')).encyclopedia.detailed_page_count, 'all existing expanded guides migrated together');
   for (const entry of guides) {
     const html = fs.readFileSync(path.join(root, entry.path), 'utf8');
     const main = html.indexOf('<main class="term-shell">');
@@ -193,7 +193,7 @@ test('all concept details expose native global footers and retain non-duplicatin
   assert.ok(offline.includes(css),
     'the single-file offline fallback embeds the exact shared styling');
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'terms/manifest.json'), 'utf8'));
-  assert.equal(Object.keys(manifest).length, 1345, 'retain every stable concept URL');
+  assert.equal(Object.keys(manifest).length, JSON.parse(fs.readFileSync(path.join(root, 'publication.json'), 'utf8')).published_counts.terms, 'retain every stable concept URL');
   for (const route of ['terms/MLD-0001-a-b-test.html']) {
     const html = fs.readFileSync(path.join(root, route), 'utf8');
     assert.equal((html.match(/<footer\b/g) || []).length, 1, route + ': one existing footer');

@@ -545,9 +545,17 @@
       "sha256": "cb6cc5851db80a51794339c0f073c47a1ca679fa538fe9d673eb1c8f835e86b0",
       "bytes": 27163,
       "published_at": "2026-12-13T15:25:00Z"
+    },
+    {
+      "date": "2026-12-14",
+      "revision": 1,
+      "path": "data/daily/editions/2026-12-14-v1.json",
+      "sha256": "3feb35dc38822e9916273f601c7ecc85cf9f4cc8b92e6ca054ef5ac6d2c667be",
+      "bytes": 2930,
+      "published_at": "2026-12-14T09:28:07Z"
     }
   ],
   "last_successful_publish_at": "2026-12-13T15:51:13Z",
-  "status": "edition_revision_1_production_verified",
-  "coverage_note": "2026-12-13 v1 production-verified: 8 independently source-reviewed catch-up reports, 2 deferred catalog proposals, partial coverage. Exact Cloudflare HTTP/browser and GitHack checks completed."
+  "status": "edition_revision_1_pending_production_verification",
+  "coverage_note": "2026-12-14 v1 catalog-only edition pending production verification. One previously deferred term, no news collection. December 13 remains the last certified news edition."
 }

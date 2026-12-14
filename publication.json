@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 303,
-    "terms": 1345,
+    "terms": 1346,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -355,6 +355,13 @@
         "count": 45,
         "bytes": 27743,
         "sha256": "eb7a21d43604bb60aa4edabc94f67930886816f9acd8fe138c70ec0be1a2ffe2"
+      },
+      {
+        "path": "data/terms-28.json",
+        "kind": "terms",
+        "count": 1,
+        "bytes": 1584,
+        "sha256": "5bb007311820be51aa93d027e8adda0415046858b4c1c20a08035697d3974b89"
       }
     ]
   },
@@ -366,8 +373,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 16326,
-      "sha256": "8c669672b343d747b8555bf4cfcc320b17d3d8a7c3670e7bee851d4870d525d9"
+      "bytes": 16824,
+      "sha256": "b024b244770dd1ccf17082ddcf35b73f0506030786009f89508cdd98cde6e0ad"
     },
     {
       "path": "data/technology-sources.json",
@@ -422,11 +429,11 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1345,
-    "linked_term_count": 1345,
-    "detailed_page_count": 57,
-    "editorially_reviewed_guide_count": 57,
-    "reviewed_on": "2026-11-03",
+    "imported_term_count": 1346,
+    "linked_term_count": 1346,
+    "detailed_page_count": 58,
+    "editorially_reviewed_guide_count": 58,
+    "reviewed_on": "2026-12-14",
     "page_manifest": "terms/manifest.json"
   },
   "legacy_imports": [
@@ -463,6 +470,15 @@
         "date_added": "2026-11-03",
         "source_checked_on": "2026-11-03",
         "review_scope": "First-party Tohoku University and AISIN November 2 research announcements, A-SSCC paper metadata and reported demonstration denominators checked; no public chip/SDK or independent hardware replication"
+      }
+    ],
+    "terms": [
+      {
+        "id": "MLD-1346",
+        "source_proposal_id": "term-proposal:f-differential-privacy:2026-12-11",
+        "date_added": "2026-12-14",
+        "source_checked_on": "2026-12-14",
+        "review_scope": "Original f-DP paper and recent auditing preprint primary abstracts independently checked; no independent replication. Pending production verification."
       }
     ]
   }

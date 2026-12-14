@@ -125,7 +125,8 @@ test('daily reader leads with verified briefing and stories before supplemental 
  assert.match(html,/\.edition-footnotes\{/);
  assert.match(js,/element\('p',undefined,'why'\)/);
  const freeze=JSON.parse(fs.readFileSync('publication.json','utf8'));
- assert.equal(freeze.published_counts.terms,1345);
+ assert.equal(freeze.prepared_counts.terms,1345);
+ assert.equal(freeze.published_counts.terms,1345+(freeze.catalog_additions.terms||[]).length);
 });
 
 test('daily archive loading text is neutral until the index proves a dated edition exists',()=>{
@@ -1938,8 +1939,8 @@ test('November 18 reviewed queue preserves immutable partial coverage, deferred 
 test('script-free news preview always uses the most recent production-verified edition and source links',()=>{
  const index=JSON.parse(fs.readFileSync('data/daily/index.json','utf8'));
  const ledger=JSON.parse(fs.readFileSync('data/daily/published-batches.json','utf8'));
- const latest=[...ledger.receipts].reverse().find(r=>r.production_verified_at);
- assert.ok(latest,'At least one edition must be independently production-certified');
+ const latest=[...ledger.receipts].reverse().find(r=>r.production_verified_at&&JSON.parse(fs.readFileSync('data/daily/editions/'+r.publication_edition+'.json','utf8')).news.length);
+ assert.ok(latest,'At least one news-bearing edition must be independently production-certified');
  const editionRef=index.editions.find(e=>e.path==='data/daily/editions/'+latest.publication_edition+'.json');
  assert.ok(editionRef,'Certified edition must remain permanently indexed');
  const edition=JSON.parse(fs.readFileSync(editionRef.path,'utf8'));
@@ -1956,7 +1957,7 @@ test('script-free news preview always uses the most recent production-verified e
   const note=item.caveat||'Primary report reviewed; independent replication not established';
   assert.ok(fallback.includes('Source published '+escapePreview(item.publication_date||'unreported')+' · '+escapePreview(note)+'</small>'),'Fallback must preserve the specific source caveat: '+item.id);
  }
- assert.equal(index.last_successful_publish_at,latest.production_verified_at,'Certified clock matches last deployment');
+ assert.equal(index.last_successful_publish_at,verifiedPublicationClock(),'Certified clock matches last deployment, including catalog-only updates');
 });
 
 test('reference metadata labels reuse the Discover workspace label rule',()=>{

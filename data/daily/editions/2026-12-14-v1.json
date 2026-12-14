@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-14",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-14T09:28:07Z",
+  "coverage": {
+    "start": "2026-12-14T09:28:07Z",
+    "end": "2026-12-14T09:28:07Z",
+    "status": "partial",
+    "note": "Catalog-only editorial publication from the December 11 deferred queue. No December 14 news collection was performed; the separately scheduled collector remains responsible for that coverage. No news is not evidence of no developments.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/1905.02383",
+        "publisher": "Research authors / arXiv",
+        "type": "primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-14T09:28:07Z",
+        "method": "Abstract and publication metadata independently opened; no independent replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.15603",
+        "publisher": "Research authors / arXiv",
+        "type": "primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-14T09:28:07Z",
+        "method": "Abstract and publication metadata independently opened; no independent replication."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds an established privacy concept, f-differential privacy, with a worked example and linked guide.",
+    "This catalog-only update is not a daily news collection; the December 14 news report is still pending."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1346",
+      "title": "f-differential privacy (f-DP)",
+      "summary": "A formulation of differential privacy that bounds the ability of statistical tests to distinguish mechanism outputs on neighboring datasets using a hypothesis-testing trade-off function. Established in 2019; newly added to Atlas, not newly invented in December 2026.",
+      "category": "privacy",
+      "tags": [
+        "Atlas",
+        "ML",
+        "DL",
+        "Privacy",
+        "Evaluation",
+        "Security"
+      ],
+      "why_it_matters": "Makes testing trade-offs and privacy accounting explicit; connects the original formulation to a recent empirical auditing method.",
+      "caveat": "An empirical audit may reveal a privacy violation, but failure to find a stronger attack does not prove the universal guarantee. Adjacency, sampling and confidence assumptions matter.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/1905.02383",
+      "publication_date": "2019-05-07",
+      "discovered_at": "2026-12-11T14:06:06.468Z",
+      "added_to_atlas_at": "2026-12-14T09:28:07Z",
+      "catalog_path": "terms/MLD-1346-f-differential-privacy.html",
+      "source_record_id": "term-proposal:f-differential-privacy:2026-12-11"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

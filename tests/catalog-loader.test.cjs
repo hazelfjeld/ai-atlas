@@ -16,10 +16,16 @@ async function load(transform = (p, b) => b) {
   vm.runInNewContext(loader, context);
   return {promise: window.ATLAS_READY, window};
 }
-test('the real manifest loads 1705 original records plus three source-reviewed additions', async () => {
+const published = JSON.parse(fs.readFileSync(path.join(root, 'publication.json'), 'utf8'));
+test('the real manifest loads all original records and every tracked addition', async () => {
   const {promise} = await load();
   const d = await promise;
-  assert.equal(d.terms.length, 1345); assert.equal(d.technologies.length, 303); assert.equal(d.technologies.at(-1).id, 'TECH-0303');
+  assert.equal(d.terms.length, published.published_counts.terms); assert.equal(d.technologies.length, published.published_counts.technologies); assert.ok(d.technologies.some(r=>r.id==='TECH-0303'));
+  for(const [kind,prefix] of [['terms','MLD'],['technologies','TECH']]) {
+    const ids=new Set(d[kind].map(r=>r.id));
+    for(let n=1;n<=published.prepared_counts[kind];n++) assert.ok(ids.has(`${prefix}-${String(n).padStart(4,'0')}`));
+    for(const r of published.catalog_additions[kind]||[]) assert.ok(ids.has(r.id));
+  }
   assert.equal(d.papers.length, 30); assert.equal(d.alerts.length, 10); assert.equal(d.playbooks.length, 20);
   assert.equal(d.sources.length, 19); assert.equal(d.meta.automatic_refresh_active, false);
 });
@@ -44,7 +50,7 @@ test('a transient fetch failure is retried without publishing a partial catalog'
     if (p === 'data/terms-01.json' && !failed) { failed = true; throw new TypeError('Failed to fetch'); }
     return b;
   });
-  assert.equal((await promise).terms.length, 1345);
+  assert.equal((await promise).terms.length, published.published_counts.terms);
   assert.equal(failed, true);
 });
 test('a stalled term shard does not block other catalog families or exceed four fetches', async () => {
@@ -71,8 +77,8 @@ test('a stalled term shard does not block other catalog families or exceed four 
   const data = await window.ATLAS_READY;
   assert.equal(beganWhileBlocked, true, 'a slow concept shard must not starve technology requests');
   assert.ok(peak <= 4, 'global request concurrency must stay bounded at four');
-  assert.equal(data.terms.length, 1345);
-  assert.equal(data.technologies.length, 303);
+  assert.equal(data.terms.length, published.published_counts.terms);
+  assert.equal(data.technologies.length, published.published_counts.technologies);
 });
 
 test('all browser-generated term URLs exactly match generated static pages', () => {
@@ -93,7 +99,7 @@ test('offline fallback embeds all records and valid JavaScript without external 
   assert.ok(script, 'Offline workspace must preserve the complete verified dataset');
   const value = script.split('window.ATLAS_READY=Promise.resolve(')[1].split(');\n')[0];
   const d = JSON.parse(value);
-  assert.equal(['papers','alerts','playbooks','terms','technologies'].reduce((n,k) => n+d[k].length, 0), 1708);
+  assert.equal(['papers','alerts','playbooks','terms','technologies'].reduce((n,k) => n+d[k].length, 0), Object.values(published.published_counts).reduce((a,b)=>a+b,0));
   for (const kind of ['papers','alerts','playbooks','terms','technologies']) {
     const m = d.publication;
     const files = kind === 'papers' || kind === 'alerts' ? m.files.filter(f => f.kind === kind) : m.extensions[kind];

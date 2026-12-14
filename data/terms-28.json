@@ -1,0 +1,46 @@
+[
+  {
+    "id": "MLD-1346",
+    "term": "f-differential privacy",
+    "definition": "A formulation of differential privacy that bounds the ability of statistical tests to distinguish mechanism outputs on neighboring datasets using a hypothesis-testing trade-off function.",
+    "topic": "Security, privacy, and fairness",
+    "level": "Advanced",
+    "example": "At a false-positive budget of 0.1, suppose a claimed guarantee requires false-negative probability of at least 0.7. A valid test achieving 0.3 under those conditions contradicts the claimed bound. These are illustrative numbers.",
+    "caveat": "An empirical audit may reveal a privacy violation, but failure to find a stronger attack does not prove the universal guarantee. Adjacency, sampling and confidence assumptions matter.",
+    "reference_url": "https://arxiv.org/abs/1905.02383",
+    "notes": "Established in 2019; newly cataloged in Atlas, not a new technique from December 2026. Gaussian differential privacy is a particular family within f-DP.",
+    "aliases": [
+      "f-DP",
+      "fDP"
+    ],
+    "tags": [
+      "ML",
+      "DL",
+      "Security",
+      "Privacy",
+      "Evaluation"
+    ],
+    "stages": [
+      "Theory",
+      "Training",
+      "Evaluation",
+      "Governance"
+    ],
+    "related": [
+      "Differential privacy",
+      "Privacy accounting",
+      "False negative rate",
+      "False positive rate"
+    ],
+    "source_ids": [
+      "FDP-DONG-2019",
+      "FDP-KOSKELA-2026"
+    ],
+    "related_ids": [
+      "MLD-0310",
+      "MLD-0943",
+      "MLD-0412",
+      "MLD-0414"
+    ]
+  }
+]

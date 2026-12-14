@@ -3205,5 +3205,46 @@
         "https://discuss.huggingface.co/t/ifparse-2-0-release/191309"
       ]
     ]
+  },
+  "MLD-1346": {
+    "reviewed_on": "2026-12-14",
+    "prerequisites": [
+      "MLD-0310",
+      "MLD-0943",
+      "MLD-0412",
+      "MLD-0414"
+    ],
+    "sections": [
+      [
+        "What the trade-off function means",
+        "Instead of reporting one scalar, describe the best achievable false-negative rate for every allowed false-positive rate when testing which neighboring dataset produced an observed output. A mechanism satisfies f-DP when the achievable trade-off for every adjacent pair lies on or above the specified lower-bound curve."
+      ],
+      [
+        "Define the neighboring datasets",
+        "Choose the protected unit, such as one individual or one training record, and define which datasets count as neighbors. The mechanism induces an output distribution for each dataset. The guarantee concerns tests on those output distributions, not simply whether the model returns identical predictions."
+      ],
+      [
+        "When the framework is useful",
+        "The hypothesis-testing formulation provides a way to reason about privacy guarantees under composition of randomized mechanisms. Gaussian differential privacy is a particular family within this framework; it is not another name for every f-DP guarantee. A privacy accountant still needs a valid mechanism analysis and the intended adjacency definition."
+      ],
+      [
+        "Worked miniature example",
+        "Suppose a claimed curve requires false-negative probability of at least 0.7 at a false-positive budget of 0.1. A valid test achieving false-negative probability 0.3 at that same budget would contradict the claim. These synthetic values illustrate the direction of the bound and are not empirical privacy measurements."
+      ],
+      [
+        "Auditing is not a proof",
+        "An empirical audit can demonstrate that a tested attack distinguishes outputs more effectively than a claimed privacy bound permits. It cannot establish a universal guarantee merely because its chosen attack fails. The December 2026 auditing preprint examines limitations of threshold sweeps and proposes high-confidence trade-off bounds without assuming a parametric curve. Its results have not been independently replicated here."
+      ]
+    ],
+    "citations": [
+      [
+        "Dong, Roth and Su — Gaussian Differential Privacy (2019 preprint)",
+        "https://arxiv.org/abs/1905.02383"
+      ],
+      [
+        "Koskela — f-Differential Privacy Auditing without Distributional Assumptions (2026 preprint)",
+        "https://arxiv.org/abs/2612.15603"
+      ]
+    ]
   }
 }

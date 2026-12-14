@@ -11,7 +11,7 @@ test('all generated reference details reuse the native parent breadcrumb with th
   const concepts = Object.values(JSON.parse(read('terms/manifest.json')));
   const technologies = fs.readdirSync(path.join(root,'technology'))
     .filter(name => /^TECH-\d+-.+\.html$/.test(name)).map(name => ({path:'technology/'+name}));
-  assert.equal(concepts.length,1345);
+  assert.equal(concepts.length,JSON.parse(fs.readFileSync(path.join(root, 'publication.json'), 'utf8')).published_counts.terms);
   assert.equal(technologies.length,303);
   for (const item of [...concepts,...technologies]) {
     const html = read(item.path);

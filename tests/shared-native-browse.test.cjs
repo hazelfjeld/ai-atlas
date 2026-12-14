@@ -11,7 +11,8 @@ const pages = ['whats-new.html','research.html','playbooks.html','games.html','a
 test('every native page has one actual script-free browse route and a separate enhanced search route',()=>{
  const native = [...pages];
  for(const dir of ['terms','technology']) for(const f of fs.readdirSync(path.join(root,dir))) if(f.endsWith('.html')) native.push(dir+'/'+f);
- assert.equal(native.length,1659);
+ const p=JSON.parse(read('publication.json')).published_counts;
+ assert.equal(native.length,pages.length+p.terms+p.technologies+2);
  for(const page of native){
   const prefix=page.includes('/')?'../':'';
   const links=[...read(page).matchAll(/<a class="[^"]*site-mobile-chrome__search[^"]*"[^>]*>[\s\S]*?<\/a>/g)];

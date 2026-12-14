@@ -172,12 +172,12 @@ test('first 465 canonical concept references have the shared lower rail at first
   }
 });
 
-test('all 57 authored concept guides share first-paint navigation with technology articles', () => {
+test('all authored concept guides share first-paint navigation with technology articles', () => {
   const { createHash } = require('node:crypto');
   const manifest = JSON.parse(read('terms/manifest.json'));
   const guides = Object.values(manifest).filter(entry => entry.expanded);
-  assert.equal(Object.keys(manifest).length, 1345, 'preserve all original term IDs and URLs');
-  assert.equal(guides.length, 57, 'existing expanded guide family');
+  assert.equal(Object.keys(manifest).length, JSON.parse(read('publication.json')).published_counts.terms, 'preserve all original term IDs and URLs');
+  assert.equal(guides.length, JSON.parse(read('publication.json')).encyclopedia.detailed_page_count, 'existing expanded guide family');
   for (const entry of guides) {
     const html = read(entry.path);
     const nav = html.match(/<nav class="site-chrome term-nav" aria-label="AI Updates primary navigation">([\s\S]*?)<\/nav>/)?.[1];

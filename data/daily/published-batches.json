@@ -3707,6 +3707,52 @@
       "production_workflow_run_id": 49127683888,
       "githack_workflow_run_id": 49127683754,
       "verification_scope": "Exact main ef39262c28d8f999b5384d81b77cde10b59de4e3 passed Cloudflare workflow 49127683888: 532 exact HTTP assets per hostname on three hosts, 68 immutable editions and 40 receipts; 8,822 hosted browser PASS assertions including the newest immutable archive permalink, responsive navigation, Games and offline checks. Catalog workflow 49127683754 passed 697 Node tests and reproducible generated pages/offline fallback; GitHack job 151123303347 verified 219 exact files including this edition. Direct public retrieval unavailable (DNS and web retrieval failure); verification based on actual hosted HTTP/browser logs and independently recomputed edition and staging SHA-256. Edition SHA-256 cb6cc5851db80a51794339c0f073c47a1ca679fa538fe9d673eb1c8f835e86b0, 27163 UTF-8 bytes."
+    },
+    {
+      "batch_id": "catalog-publication-20261214-f-differential-privacy",
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261211-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "c2c69fe112bb82e91f40a7799cbab185466804c3",
+      "source_batch_path": "daily-queue/batches/2026-12-11-atlas-daily-20261211-source-review-a.json",
+      "source_batch_sha256": "2be7f5c5236ed75acf806d99cbce686ac5625f1b890a0707849c01be39897909",
+      "source_batch_bytes": 34931,
+      "edition_date": "2026-12-14",
+      "validation_result": "deferred_catalog_proposal_primary_sources_and_canonical_review",
+      "status": "catalog_only_one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-14-v1",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:f-differential-privacy:2026-12-11"
+      ],
+      "accepted_term_ids": [
+        "MLD-1346"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Resolves one previously deferred December 11 proposal without re-consuming its batch or changing its historical receipt. Source abstracts and canonical aliases reviewed. No new news collection or benchmark replication. Pending exact production verification.",
+      "publication_history": [
+        {
+          "edition": "2026-12-14-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-14T09:28:07Z",
+          "note": "SHA-256 3feb35dc38822e9916273f601c7ecc85cf9f4cc8b92e6ca054ef5ac6d2c667be, 2930 UTF-8 bytes."
+        }
+      ]
     }
   ]
 }

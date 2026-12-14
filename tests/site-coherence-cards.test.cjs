@@ -1390,7 +1390,7 @@ test('MLD-0915–1345 use the deterministic shared first-paint rail', () => {
     assert.equal((desktopNav.match(/aria-current="page">Concept dictionary/g) || []).length, 1,
       id + ' must have one desktop active section');
   }
-  assert.equal(Object.keys(manifest).length, 1345,
+  assert.equal(Object.keys(manifest).length, JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'publication.json'), 'utf8')).published_counts.terms,
     'completion of shared rail coverage must not drop any concept records');
 });
 

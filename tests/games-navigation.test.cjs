@@ -716,7 +716,7 @@ test('all published concept details share the same script-free primary and secon
     .replaceAll('href="../index.html#/dictionary">Concept dictionary',
                 'href="../index.html#/dictionary" aria-current="page">Concept dictionary');
   const guides = JSON.parse(read('content/term-guides.json'));
-  assert.equal(Object.keys(guides).length, 57);
+  assert.equal(Object.keys(guides).length, JSON.parse(read('publication.json')).encyclopedia.detailed_page_count);
   const manifest = JSON.parse(read('terms/manifest.json'));
   assert.equal(Object.keys(manifest).length, JSON.parse(read('publication.json')).published_counts.terms);
   for (let n = 1; n <= 1345; n++) {
@@ -2109,7 +2109,7 @@ test('Guided demo uses Discover editorial chrome and native article skipping whi
   assert.equal((html.match(/\bid="main"/g) || []).length, 1);
   assert.equal((html.match(/<h1\b/g) || []).length, 1);
   assert.match(html, /id="quick-tour" class="grid"/);
-  assert.match(html, /Explore 1,345 concepts, 303 technology profiles/);
+  assert.ok(html.includes(`Explore ${JSON.parse(read('publication.json')).published_counts.terms.toLocaleString('en-US')} concepts, 303 technology profiles`));
   assert.match(html, /class="site-mobile-chrome__search" href="terms\/index\.html" data-search-route="index.html#\/search"/);
   assert.match(html, /href="index.html#\/games"/);
 });

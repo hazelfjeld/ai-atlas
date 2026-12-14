@@ -8,10 +8,11 @@ const root = path.join(__dirname, '..');
 const title = /<header class="hero"[^>]*>[\s\S]*?<h1>([^<]+)<\/h1>/;
 
 test('all generated concept and technology profiles expose their article title without scripts', () => {
+  const published = JSON.parse(fs.readFileSync(path.join(root, 'publication.json'), 'utf8')).published_counts;
   let count = 0;
   for (const [folder, prefix, expectedCount] of [
-    ['terms', 'MLD-', 1345],
-    ['technology', 'TECH-', 303],
+    ['terms', 'MLD-', published.terms],
+    ['technology', 'TECH-', published.technologies],
   ]) {
     const files = fs.readdirSync(path.join(root, folder))
       .filter(file => file.startsWith(prefix) && file.endsWith('.html'));
@@ -42,7 +43,7 @@ test('all generated concept and technology profiles expose their article title w
       count++;
     }
   }
-  assert.equal(count, 1648);
+  assert.equal(count, published.terms+published.technologies);
 });
 
 test('generated directories retain their parent section titles', () => {

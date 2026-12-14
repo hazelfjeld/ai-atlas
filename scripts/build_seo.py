@@ -70,9 +70,18 @@ def sync_scriptfree_daily_archive(html):
     # The same release receipt also owns the script-free headline preview.
     # This prevents an older dated headline appearing alongside an already
     # certified newer edition when JavaScript is unavailable.
-    if latest:
-        newest_day = sorted(latest, reverse=True)[0]
-        newest_entry = latest[newest_day]
+    news_entries = []
+    for entry in sorted(index['editions'], key=lambda row: (row['date'], row['revision']), reverse=True):
+        if f'{entry["date"]}-v{entry["revision"]}' not in verified:
+            continue
+        raw = (ROOT / entry['path']).read_bytes()
+        assert len(raw) == entry['bytes'] and sha256(raw).hexdigest() == entry['sha256']
+        if json.loads(raw)['news']:
+            news_entries.append(entry)
+            break
+    if news_entries:
+        newest_entry = news_entries[0]
+        newest_day = newest_entry['date']
         edition_bytes = (ROOT / newest_entry['path']).read_bytes()
         assert len(edition_bytes) == newest_entry['bytes']
         assert sha256(edition_bytes).hexdigest() == newest_entry['sha256']
@@ -188,7 +197,8 @@ def main():
         theme_path.write_text(synced_theme, encoding='utf-8')
     new_count = len(techs) - 300
     assert new_count >= 0
-    PAGES['index.html'] = (PAGES['index.html'][0], PAGES['index.html'][1].replace('300 technology profiles', f'{len(techs)} technology profiles'))
+    PAGES['index.html'] = (PAGES['index.html'][0], PAGES['index.html'][1].replace('300 technology profiles', f'{len(techs)} technology profiles').replace('1,345 concepts', f'{len(terms):,} concepts'))
+    PAGES['games.html'] = (PAGES['games.html'][0], PAGES['games.html'][1].replace('1,345 machine learning', f'{len(terms):,} machine learning'))
     PAGES['technologies.html'] = (PAGES['technologies.html'][0], PAGES['technologies.html'][1].replace('300 AI technology profiles', f'{len(techs)} AI technology profiles'))
     by_term = {r['id']: r for r in terms}
     by_tech = {r['id']: r for r in techs}
@@ -237,7 +247,11 @@ def main():
     demo_text = demo.read_text(encoding='utf-8')
     demo_text = re.sub(r'only \d+ guides are expanded', 'only ' + str(guide_count) + ' guides are expanded', demo_text)
     demo_text = re.sub(r'\d+ now have expanded explanations', str(guide_count) + ' now have expanded explanations', demo_text)
+    demo_text = re.sub(r'[\d,]+ concepts(?=, \d+ technology profiles| have stable pages| have reference pages)', f'{len(terms):,} concepts', demo_text)
     demo.write_bytes(demo_text.encode())
+    research = ROOT / 'research.html'
+    research_text = research.read_text(encoding='utf-8')
+    research.write_bytes(re.sub(r'includes all \d+ technologies and [\d,]+ concepts', f'includes all {len(techs)} technologies and {len(terms):,} concepts', research_text).encode())
     (ROOT / 'about.html').write_bytes(ensure_skip_destination_focusable(shell(*PAGES['about.html'], 'about.html', about), 'about.html').encode())
     # Normalize existing page headers from the shared site-chrome component.
     for route in STANDALONE_NAVS:
@@ -249,6 +263,7 @@ def main():
     # Same view code on the server and in the browser: no crawler-only alternative.
     rendered = subprocess.check_output(['node', str(ROOT / 'scripts/render_discovery.cjs')], cwd=ROOT).decode('utf-8')
     index = normalize_discover_sidebar((ROOT / 'index.html').read_text(encoding='utf-8'), len(terms), len(techs))
+    index = re.sub(r'Explore all [\d,]+ existing concepts', f'Explore all {len(terms):,} existing concepts', index)
     index, count = re.subn(r'<!-- discovery:start -->.*?<!-- discovery:end -->', lambda _: '<!-- discovery:start -->' + rendered + '<!-- discovery:end -->', index, flags=re.S)
     assert count == 1
     (ROOT / 'index.html').write_bytes(index.encode())

@@ -32,5 +32,6 @@ test('Curated techniques are distinct canonical dictionary records spanning subj
   for(const id of ['MLD-0001','MLD-0549','MLD-1236'])
     assert.ok(!idSet.has(id),'An unrelated concept was mislabeled as a method: '+id);
   assert.ok(new Set(ids.map(id=>byId.get(id).topic)).size>=10);
-  assert.equal(terms.length,1345,'Baseline dictionary records must remain intact');
+  assert.equal(terms.length,JSON.parse(fs.readFileSync(path.join(root, 'publication.json'), 'utf8')).published_counts.terms);
+  for(let n=1;n<=1345;n++) assert.ok(byId.has('MLD-'+String(n).padStart(4,'0')),'Baseline dictionary record '+n+' must remain intact');
 });

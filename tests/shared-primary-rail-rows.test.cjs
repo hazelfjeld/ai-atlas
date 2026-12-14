@@ -19,7 +19,7 @@ test('Discover and native primary rail rows use the same desktop type and dimens
   assert.ok(rules[1].includes('font-size:12px!important'));
   assert.ok(rules[2].includes('padding-inline:8px!important'));
   assert.match(frame, /a\.nav-link > \.nav-count\{\s*flex:none;padding:2px 3px;/);
-  assert.match(read('index.html'), /<span class="nav-count">1,345<\/span>/);
+  assert.ok(read('index.html').includes(`<span class="nav-count">${JSON.parse(read('publication.json')).published_counts.terms.toLocaleString('en-US')}</span>`));
   assert.match(read('index.html'), /<span class="nav-count">303<\/span>/);
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css));
 });
