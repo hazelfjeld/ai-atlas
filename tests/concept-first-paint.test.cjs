@@ -26,6 +26,7 @@ test('first 420 concept pages keep native, contextual navigation with JavaScript
 });
 test('concept first-paint labels come from the shared generator',()=>{
   const builder=fs.readFileSync(path.join(root,'scripts/build_term_pages.py'),'utf8');
-  assert.match(builder,/first_paint_reference and int\(path\[10:14\]\) <= 420/);
+  assert.match(builder,/first_paint_reference = path\.startswith\('terms\/MLD-'\)/);
+  assert.match(builder,/contextual_reference = \(first_paint_reference and\s+not 420 < int\(path\[10:14\]\) <= 1345\)/);
   assert.match(builder,/expanded_concept or/);
 });

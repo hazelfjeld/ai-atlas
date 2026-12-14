@@ -689,7 +689,7 @@ test('all generated technology profiles use shared directory chrome with native 
 });
 
 
-test('all 1345 concept details share the same script-free primary and secondary mobile routes', () => {
+test('all published concept details share the same script-free primary and secondary mobile routes', () => {
   // Every concept detail page targets its article natively, like technology profiles.
   const dictionaryNav = landingNav(read('terms/index.html'));
   assert.equal((dictionaryNav.match(/class="site-mobile-chrome__brand"/g)||[]).length,1);
@@ -718,16 +718,13 @@ test('all 1345 concept details share the same script-free primary and secondary 
   const guides = JSON.parse(read('content/term-guides.json'));
   assert.equal(Object.keys(guides).length, 57);
   const manifest = JSON.parse(read('terms/manifest.json'));
-  assert.equal(Object.keys(manifest).length, 1345);
+  assert.equal(Object.keys(manifest).length, JSON.parse(read('publication.json')).published_counts.terms);
+  for (let n = 1; n <= 1345; n++) {
+    assert.ok(manifest['MLD-' + String(n).padStart(4, '0')], 'original concept route ' + n);
+  }
   const generator = read('scripts/build_term_pages.py');
-  const referenceBoundary = generator.match(/int\(path\[10:14\]\) <= (\d+)/);
-  assert.ok(referenceBoundary, 'first-paint reference rollout is explicit in the generator');
-  const firstPaintLimit = Number(referenceBoundary[1]);
-  assert.ok(Number.isInteger(firstPaintLimit) && firstPaintLimit >= 0 && firstPaintLimit <= 1345);
-  const contextualBoundary = generator.match(/first_paint_reference and int\(path\[10:14\]\) <= (\d+)/);
-  assert.ok(contextualBoundary, 'contextual first-paint migration must be explicitly bounded by the builder');
-  const contextualLimit = Number(contextualBoundary[1]);
-  assert.ok(Number.isInteger(contextualLimit) && contextualLimit >= 0 && contextualLimit <= firstPaintLimit);
+  assert.match(generator, /first_paint_reference = path\.startswith\('terms\/MLD-'\)/);
+  assert.match(generator, /contextual_reference = \(first_paint_reference and\s+not 420 < int\(path\[10:14\]\) <= 1345\)/);
   const names = ['Discover', 'What’s New Today', 'Concept dictionary', 'Technology profiles', 'Games', 'Playbooks', 'About'];
   for (const [id, info] of Object.entries(manifest)) {
     const html = read(info.path);
@@ -740,8 +737,10 @@ test('all 1345 concept details share the same script-free primary and secondary 
     assert.ok(nativeNavStart > 0 && nativeNavStart < nativeMainStart, id + ' has native sibling navigation');
     const heading = html.match(/<header class="hero" id="main" tabindex="-1">[\s\S]*?<h1>([^<]+)<\/h1>/)?.[1];
     assert.ok(heading, id + ' must retain a named native article heading');
-    const firstPaintRail = info.expanded || Number(id.slice(4)) <= firstPaintLimit;
-    const labeledDetailNav = (info.expanded || Number(id.slice(4)) <= contextualLimit)
+    assert.match(id, /^MLD-\d{4}$/);
+    const firstPaintRail = true;
+    const n = Number(id.slice(4));
+    const labeledDetailNav = (info.expanded || n <= 420 || n > 1345)
       ? detailNav.replace('aria-label="Toggle navigation"', 'aria-label="Toggle navigation · __PROFILE_TITLE__"')
       : detailNav;
     const expectedNav = firstPaintRail
@@ -764,7 +763,7 @@ test('all 1345 concept details share the same script-free primary and secondary 
     assert.deepEqual([...links.matchAll(/<a [^>]+>([^<]+)<\/a>/g)].map(x => x[1]), names, id);
     assert.equal((links.match(/aria-current="page"/g) || []).length, 1, id);
   }
-  assert.ok(generator.includes("directory_nav = render_directory_nav('../', (None if path == 'terms/index.html' else 'Concept dictionary'), canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, secondary_current=('encyclopedia' if path == 'terms/index.html' else None), page_label=('Concept encyclopedia' if path == 'terms/index.html' else title), topbar_title=('Concept encyclopedia' if path == 'terms/index.html' else title), rail_bottom=(path == 'terms/index.html' or expanded_concept or first_paint_reference), first_paint_context=(path == 'terms/index.html' or expanded_concept or\n                                      (first_paint_reference and int(path[10:14]) <= 420)))"));
+  assert.ok(generator.includes("directory_nav = render_directory_nav('../', (None if path == 'terms/index.html' else 'Concept dictionary'), canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, secondary_current=('encyclopedia' if path == 'terms/index.html' else None), page_label=('Concept encyclopedia' if path == 'terms/index.html' else title), topbar_title=('Concept encyclopedia' if path == 'terms/index.html' else title), rail_bottom=(path == 'terms/index.html' or expanded_concept or first_paint_reference), first_paint_context=(path == 'terms/index.html' or expanded_concept or\n                                      contextual_reference))"));
   assert.ok(generator.includes('directory_css = DIRECTORY_MOBILE_CSS'));
 });
 
@@ -923,7 +922,7 @@ test('both generated catalog directories share Discover navigation and the nativ
     assert.ok(html.includes('THE FRONTIER, IN CONTEXT'), route);
   }
   const termGenerator=read('scripts/build_term_pages.py'), techGenerator=read('scripts/build_seo.py');
-  assert.ok(termGenerator.includes("render_directory_nav('../', (None if path == 'terms/index.html' else 'Concept dictionary'), canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, secondary_current=('encyclopedia' if path == 'terms/index.html' else None), page_label=('Concept encyclopedia' if path == 'terms/index.html' else title), topbar_title=('Concept encyclopedia' if path == 'terms/index.html' else title), rail_bottom=(path == 'terms/index.html' or expanded_concept or first_paint_reference), first_paint_context=(path == 'terms/index.html' or expanded_concept or\n                                      (first_paint_reference and int(path[10:14]) <= 420)))"));
+  assert.ok(termGenerator.includes("render_directory_nav('../', (None if path == 'terms/index.html' else 'Concept dictionary'), canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, secondary_current=('encyclopedia' if path == 'terms/index.html' else None), page_label=('Concept encyclopedia' if path == 'terms/index.html' else title), topbar_title=('Concept encyclopedia' if path == 'terms/index.html' else title), rail_bottom=(path == 'terms/index.html' or expanded_concept or first_paint_reference), first_paint_context=(path == 'terms/index.html' or expanded_concept or\n                                      contextual_reference))"));
   assert.ok(techGenerator.includes("render_directory_nav(prefix, 'Technology profiles', canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, page_label=('Technology profiles' if path == 'technology/index.html' else article_title), topbar_title=('Technology profiles' if path == 'technology/index.html' else article_title), rail_bottom=True, first_paint_context=True)"));
   assert.ok(read('scripts/site_chrome.py').includes('DIRECTORY_MOBILE_CSS'));
   assert.match(read('site-chrome.css'), /\.site-mobile-chrome__menu a\{[^}]*min-height:44px/);
