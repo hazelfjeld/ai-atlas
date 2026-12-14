@@ -2296,6 +2296,7 @@ html.atlas-enhanced #main > #catalog-loading.catalog-recovery:has(> button),
 body:has(.site-chrome) :is(#loading-status,#tech-status,#status.playbook-status):has(> button),
 html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading,
 html.atlas-enhanced body:has(.site-chrome):has(#export:disabled) :is(#loading-status,#status.playbook-status):not(:has(> button)),
+html.atlas-daily-reader-started body:has(.site-chrome) #edition-content[aria-busy="true"] > .collection-loading,
 html.atlas-enhanced body:has(.site-chrome):has(#tech-export:disabled) #tech-status:not(:has(> button)){
   box-sizing:border-box;
   display:block;
