@@ -1750,7 +1750,7 @@ test('November 10 edition checks collector hashes, review scope, and newest scri
  assert.equal(receipt.deferred_catalog_proposal_ids.length,6);
  assertNoScriptArchiveDiscovery(archive,entry.path);
  const last=ledger.receipts.at(-1), isVerified=!!last.production_verified_at;
- assert.equal(archive.status,'edition_revision_1_'+(isVerified?'production_verified':'pending_production_verification'));
+ assert.equal(archive.status,'edition_revision_'+archive.editions.at(-1).revision+'_'+(isVerified?'production_verified':'pending_production_verification'));
  assert.equal(archive.last_successful_publish_at,verifiedPublicationClock());
 });
 
@@ -1876,7 +1876,7 @@ test('November 16 source-reviewed batch preserves dated evidence, deferred catal
  assert.equal(idx.last_successful_publish_at,verifiedPublicationClock(),'Only verified releases advance the certified publication clock');
  const last=ledger.receipts.at(-1);
  assert.equal(last.publication_edition,idx.editions.at(-1).date+'-v'+idx.editions.at(-1).revision,'Historical Nov 16 receipt remains valid after later editions');
- assert.equal(idx.status,'edition_revision_1_'+(last.production_verified_at?'production_verified':'pending_production_verification'));
+ assert.equal(idx.status,'edition_revision_'+idx.editions.at(-1).revision+'_'+(last.production_verified_at?'production_verified':'pending_production_verification'));
 });
 
 
@@ -1903,7 +1903,7 @@ test('November 17 editorial queue publishes only independently checked news and 
  assert.equal(edition.coverage.status,'partial');
  assert.equal(edition.coverage.sources_failed.length,1);
  assertNoScriptArchiveDiscovery(idx,ref.path);
- assert.equal(idx.status,'edition_revision_1_'+(ledger.receipts.at(-1).production_verified_at?'production_verified':'pending_production_verification'), 'Archive status reflects newest receipt, not an older verified edition');
+ assert.equal(idx.status,'edition_revision_'+idx.editions.at(-1).revision+'_'+(ledger.receipts.at(-1).production_verified_at?'production_verified':'pending_production_verification'), 'Archive status reflects newest receipt, not an older verified edition');
  assert.equal(idx.last_successful_publish_at,verifiedPublicationClock());
 });
 

@@ -3767,6 +3767,75 @@
       "production_workflow_run_id": 49264582183,
       "githack_workflow_run_id": 49264582149,
       "verification_scope": "Exact main 69ee110fe67f8c1a106ff32916cee75003d55ce3 passed Cloudflare workflow 49264582183: 534 exact HTTP assets per hostname on three hosts; 8,885 hosted browser PASS assertions, including cross-page navigation at 320/390/768/1280 in both themes, catalog-only empty-news disclosure and terminology filter. Catalog workflow 49264582149 passed 709 Node tests and reproducible generated pages/offline fallback; GitHack job 151567116748 verified the new concept and edition. Independent public web retrieval unavailable; verification based on hosted HTTP/browser logs and independently recomputed edition and staging SHA-256. Edition SHA-256 3feb35dc38822e9916273f601c7ecc85cf9f4cc8b92e6ca054ef5ac6d2c667be, 2930 UTF-8 bytes. No December 14 news collection performed."
+    },
+    {
+      "batch_id": "atlas-daily-20261214-140931z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "f691cb64a924c1ce5afecb41e665bd7e72076c50",
+      "source_batch_path": "daily-queue/batches/2026-12-14-atlas-daily-20261214-140931z-source-review-a.json",
+      "source_batch_sha256": "849467dd41969e888b85c78f399ff94e436aea6259b3ae0e68d1fdff65169102",
+      "source_batch_bytes": 44948,
+      "edition_date": "2026-12-14",
+      "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_archive_source_dedup_primary_source_review",
+      "status": "partially_published_11_news_5_catalog_deferred_pending_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-14-v2",
+      "accepted_news_ids": [
+        "ai-news-aleph-alpha-bienenelfe-mini-2026-12-12",
+        "ai-news-arxiv-2612-18878",
+        "ai-news-arxiv-2612-18963",
+        "ai-news-arxiv-2612-18954",
+        "ai-news-arxiv-2612-18909",
+        "ai-news-arxiv-2612-18774",
+        "ai-news-arxiv-2612-18709",
+        "ai-news-arxiv-2612-19034",
+        "ai-news-arxiv-2612-19037",
+        "ai-news-cnil-paname-1-2026-12-09",
+        "ai-news-amd-robotec-acquisition-2026-12-07"
+      ],
+      "source_news_ids": [
+        "ai-news:aleph-alpha:bienenelfe-mini:2026-12-12",
+        "ai-news:arxiv:2612.18878",
+        "ai-news:arxiv:2612.18963",
+        "ai-news:arxiv:2612.18954",
+        "ai-news:arxiv:2612.18909",
+        "ai-news:arxiv:2612.18774",
+        "ai-news:arxiv:2612.18709",
+        "ai-news:arxiv:2612.19034",
+        "ai-news:arxiv:2612.19037",
+        "ai-news:cnil:paname-1:2026-12-09",
+        "ai-news:amd:robotec-acquisition:2026-12-07"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:bienenelfe-mini:2026-12-14",
+        "tech-proposal:r3trace:2026-12-14",
+        "term-proposal:coreset",
+        "term-proposal:batch-bayesian-optimization",
+        "term-proposal:cotangent-caching:2026-12-10"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 11,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 5,
+        "technology_updated": 0
+      },
+      "review_notes": "All 40 original receipts matched staging batch IDs, paths and hashes. Exact source batch checksum and counts verified. Publisher reviewed all 11 primary source pages, the model card and dated arXiv listing; checked archive for candidate canonical source overlap on exact main source snapshot. Existing f-DP entry retained unchanged in this revision. Five proposals deferred pending coordinated integration and alias checks; cotangent caching repeats a prior deferred ID and must not become a second canonical entry. No independent execution or replication. Local structural preflight used a representative fixture with the same revision, news count, retained term and receipt state; 710 Node tests passed after three historical assertions were generalized to the newest revision. Exact hosted verification pending.",
+      "publication_history": [
+        {
+          "edition": "2026-12-14-v2",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-14T14:26:10Z",
+          "note": "SHA-256 2a0c6ffaaac022b968c3809c331d742f1de9e7114c78709f4905e193eeed9910, 31664 UTF-8 bytes. Prior verified clock unchanged until hosted checks pass."
+        }
+      ],
+      "production_verified_at": null
     }
   ]
 }

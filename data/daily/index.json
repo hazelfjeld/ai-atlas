@@ -553,9 +553,17 @@
       "sha256": "3feb35dc38822e9916273f601c7ecc85cf9f4cc8b92e6ca054ef5ac6d2c667be",
       "bytes": 2930,
       "published_at": "2026-12-14T09:28:07Z"
+    },
+    {
+      "date": "2026-12-14",
+      "revision": 2,
+      "path": "data/daily/editions/2026-12-14-v2.json",
+      "sha256": "2a0c6ffaaac022b968c3809c331d742f1de9e7114c78709f4905e193eeed9910",
+      "bytes": 31664,
+      "published_at": "2026-12-14T14:26:10Z"
     }
   ],
   "last_successful_publish_at": "2026-12-14T10:54:38Z",
-  "status": "edition_revision_1_production_verified",
-  "coverage_note": "2026-12-14 v1 production-verified: one established term added to Atlas from the deferred queue, zero news collected; partial catalog-only coverage. Exact Cloudflare HTTP/browser and GitHack checks completed."
+  "status": "edition_revision_2_pending_production_verification",
+  "coverage_note": "2026-12-14 v2 pending production verification: 11 source-reviewed reports (8 same-day listings, 3 catch-up), one previously verified f-DP concept retained, five catalog proposals deferred; partial coverage."
 }
