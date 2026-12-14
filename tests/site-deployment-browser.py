@@ -3373,10 +3373,54 @@ with sync_playwright() as p:
               page.locator('#edition-select').is_enabled()
               and page.locator('#edition-permalink-wrap').is_visible()
               and page.locator('#edition-content article.item').count() >= 1)
+        # A catalog-only edition can contain just one term and two links.
+        # Verify every expected link for the selected immutable edition instead
+        # of imposing a news-volume requirement on the default archive view.
+        archive_kinds = ('news', 'technologies', 'terms', 'site_changes', 'corrections')
+
+        def check_archive_record_links(data, label):
+            expected = [
+                {'title': item['title'], 'links': [
+                    {'href': item[key], 'name': name, 'external': key == 'source_url'}
+                    for key, name in (
+                        ('source_url', 'Original source for ' + item['title'] + ' (opens in new tab)'),
+                        ('catalog_path', 'Explore ' + item['title'] + ' in AI Updates'),
+                    ) if item.get(key)
+                ]}
+                for kind in archive_kinds for item in data[kind]
+            ]
+            check(label, page.evaluate("""expected => {
+                const cards = [...document.querySelectorAll('#edition-content article.item')];
+                return cards.length === expected.length && cards.every((card, i) => {
+                    const item = expected[i];
+                    const links = [...card.querySelectorAll('.links a')];
+                    return card.querySelector('h3')?.textContent === item.title
+                        && links.length === item.links.length
+                        && links.every((a, j) => {
+                            const dest = item.links[j];
+                            return a.href === new URL(dest.href, location.href).href
+                                && a.getAttribute('aria-label') === dest.name
+                                && (a.target === '_blank') === dest.external;
+                        });
+                });
+            }""", expected))
+
+        selected_path = page.locator('#edition-select').input_value()
+        selected_data = json.loads((ROOT / selected_path).read_bytes())
+        check_archive_record_links(selected_data,
+            'default archive has exact destination-specific accessible names for every record link')
+
+        # Retain the original multi-story accessibility and visual assertions
+        # on a real news-bearing edition, regardless of today's collection size.
+        rich_entry = next(entry for entry in reversed(index['editions'])
+            if len(json.loads((ROOT / entry['path']).read_bytes())['news']) >= 3)
+        rich_data = json.loads((ROOT / rich_entry['path']).read_bytes())
+        page.goto(base + f"whats-new.html?date={rich_entry['date']}&revision={rich_entry['revision']}")
+        page.wait_for_function("""() => !document.getElementById('edition-select').disabled
+            && document.getElementById('edition-content').getAttribute('aria-busy') === 'false'""",
+                               timeout=45000)
         check('news stories visually distinguish Why it matters from the summary',
               page.locator('#edition-content article.item .why').count() >= 1)
-        # Generic repeated "Original source" links were indistinguishable in
-        # screen-reader link navigation. Accessible names must identify each card.
         check('archive record links have meaningful, destination-specific accessible names',
               page.evaluate("""() => {
                   const links = [...document.querySelectorAll('#edition-content article.item .links a')];
@@ -3387,6 +3431,8 @@ with sync_playwright() as p:
                           && (a.target !== '_blank' || name.includes('opens in new tab'));
                   });
               }"""))
+        check_archive_record_links(rich_data,
+            'multi-story archive exposes exact accessible link names and destinations')
         # The revision diff previously repeated 'Source' and 'Catalog record'
         # for every changed entry; link-list navigation could not distinguish them.
         newest = index['editions'][-1]
@@ -3409,6 +3455,17 @@ with sync_playwright() as p:
                   "(el) => new URL(el.href).searchParams.get('date')") == newest['date']
               and page.locator('#edition-permalink').evaluate(
                   "(el) => new URL(el.href).searchParams.get('revision')") == str(newest['revision']))
+        check_archive_record_links(latest_data,
+            'newest immutable edition exposes exact accessible link names and destinations')
+        if not latest_data['news'] and latest_data['terms']:
+            check('catalog-only edition explicitly discloses the absence of reviewed news',
+                  'No reviewed news item was published in this edition. This does not mean no AI news occurred.'
+                  in page.locator('#edition-content').inner_text())
+            page.locator('#section-filter').select_option('terms')
+            check('catalog-only terms filter displays all newly integrated concepts',
+                  page.locator('#edition-content article.item h3').all_text_contents()
+                  == [item['title'] for item in latest_data['terms']])
+            page.locator('#reset-filters').click()
         if not any(e['date'] == newest['date'] and e['revision'] < newest['revision']
                    for e in index['editions']):
             check('a first dated revision cannot fabricate previous revision links',
