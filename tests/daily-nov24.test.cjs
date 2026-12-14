@@ -13,7 +13,18 @@ test('November 24 source-reviewed queue preserves immutable bytes, source dates,
  assert.equal(e.coverage.status,'partial');assert.ok(e.coverage.sources_failed.length>=6);
  assert.ok(r.deferred_news_ids.some(x=>x.includes('ling-32-air'))&&r.deferred_news_ids.some(x=>x.includes('atomic-engine')));
  const html=fs.readFileSync('whats-new.html','utf8'),lastVerified=ledger.receipts.filter(x=>x.production_verified_at).at(-1);
- assert.equal(index.last_successful_publish_at,lastVerified.production_verified_at);assert.ok(html.includes('data-edition-date="'+lastVerified.edition_date+'"'));
+ assert.equal(index.last_successful_publish_at,lastVerified.production_verified_at);
+ const verifiedNews=ledger.receipts.filter(x=>x.production_verified_at&&x.publication_outcome?.endsWith('_verified'))
+ .map(x=>index.editions.find(e=>e.date+'-v'+e.revision===x.publication_edition))
+ .filter(Boolean).sort((a,b)=>b.date.localeCompare(a.date)||b.revision-a.revision)
+ .find(e=>{const bytes=fs.readFileSync(e.path);assert.equal(bytes.length,e.bytes);assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),e.sha256);return Core.validateEdition(JSON.parse(bytes),e).news.length>0;});
+ assert.ok(verifiedNews,'A production-certified news-bearing edition must exist');
+ const native=html.match(/<section class="site-static-fallback" id="scriptfree-daily-archive"[\s\S]*?<\/section>/)?.[0];
+ assert.ok(native,'Native archive must be available');
+ assert.ok(native.includes('data-edition-date="'+verifiedNews.date+'"'),'Script-free headlines must use a certified news-bearing edition');
+ const latestCertifiedEntry=index.editions.find(e=>e.date+'-v'+e.revision===lastVerified.publication_edition);
+ assert.ok(latestCertifiedEntry);
+ assert.ok(native.includes('href="'+latestCertifiedEntry.path+'"'),'Newest certified edition remains reachable, including catalog-only editions');
  if(!r.production_verified_at)assert.ok(!html.includes('data-edition-date="2026-11-24"'));
  const latest=index.editions.at(-1),latestReceipt=ledger.receipts.find(x=>x.publication_edition===latest.date+'-v'+latest.revision);assert.ok(latestReceipt);
  assert.equal(index.status,'edition_revision_'+latest.revision+'_'+(latestReceipt.production_verified_at?'production_verified':'pending_production_verification'));
