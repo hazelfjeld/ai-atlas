@@ -202,8 +202,9 @@ test('Archive recovery retains verified content after a failed manual selection 
  const js=fs.readFileSync('whats-new.js','utf8');
  assert.match(js,/if\(edition&&active\)/);
  assert.match(js,/Keeping the previously verified/);
- assert.match(js,/for\(const entry of candidates\.slice\(0,32\)\)/);
- assert.match(js,/if\(await switchEdition\(entry\)\)/);
+ assert.match(js,/const attempts=candidates\.slice\(0,32\);/);
+ assert.match(js,/for\(const \[i,entry\] of attempts\.entries\(\)\)/);
+ assert.match(js,/if\(await switchEdition\(entry,i<attempts\.length-1\)\)/);
  assert.match(js,/No unverified news is shown/);
  assert.match(js,/select\.disabled=true/);
 });
@@ -1618,7 +1619,7 @@ test('Verified v6 preserves collector provenance and records actual production p
 test('filtering an older verified edition cannot end a pending revision loading state',()=>{
  const js=fs.readFileSync('whats-new.js','utf8');
  const render=js.slice(js.indexOf('function render(){'),js.indexOf('async function request(path){'));
- const switching=js.slice(js.indexOf('async function switchEdition(entry){'),js.indexOf('function populateArchive(selected){'));
+ const switching=js.slice(js.indexOf('async function switchEdition(entry,deferInitialFailure=false){'),js.indexOf('function populateArchive(selected){'));
  assert.ok(render.includes('syncVerifiedUrl()'));
  assert.doesNotMatch(render,/setAttribute\('aria-busy','false'\)/,'Filtering verified older content must not announce that pending revision verification is complete');
  assert.match(switching,/\$\('edition-select'\)\.value=entry\.path;\s*\$\('edition-content'\)\.setAttribute\('aria-busy','false'\);/,'Only the successfully verified revision should clear the busy state');

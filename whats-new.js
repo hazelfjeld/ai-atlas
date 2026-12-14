@@ -281,7 +281,7 @@ async function readEdition(entry,quiet=false){
  if(await sha256(bytes)!==entry.sha256)throw new Error('Edition checksum mismatch. No partially updated content is shown.');
  return C.validateEdition(decode(bytes),entry);
 }
-async function switchEdition(entry){
+async function switchEdition(entry,deferInitialFailure=false){
  if(!entry)return;
  const requestEpoch=++switchEpoch;
  selectionFeedback(); // Remove the prior inline error when trying another revision.
@@ -311,6 +311,8 @@ async function switchEdition(entry){
   return true;
  }catch(err){
   if(requestEpoch!==switchEpoch)return false;
+  // Intermediate automatic recovery is still loading, not a terminal error.
+  if(deferInitialFailure&&!edition&&!active)return false;
   $('edition-content').setAttribute('aria-busy','false');
   if(edition&&active){
    // Never erase an earlier integrity-verified edition after a failed archive selection.
@@ -382,8 +384,9 @@ async function start(){
   let failures=0;
   // The archive already has more than four versions. Recover across up to thirty-two
   // immutable editions before requiring an explicit older selection.
-  for(const entry of candidates.slice(0,32)){
-   if(await switchEdition(entry)){
+  const attempts=candidates.slice(0,32);
+  for(const [i,entry] of attempts.entries()){
+   if(await switchEdition(entry,i<attempts.length-1)){
     let notice='';
     if(requested.specified){
      if(requested.entry&&entry.path===requested.entry.path)notice='Opened requested dated archive revision. ';
