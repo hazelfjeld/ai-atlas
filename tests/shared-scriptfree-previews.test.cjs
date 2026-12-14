@@ -4,8 +4,18 @@ const h=fs.readFileSync('whats-new.html','utf8'),r=fs.readFileSync('research.htm
 const manifest=JSON.parse(fs.readFileSync('data/daily/index.json','utf8'));
 const receipts=JSON.parse(fs.readFileSync('data/daily/published-batches.json','utf8')).receipts;
 const certified=receipts.filter(r=>r.production_verified_at&&r.publication_outcome.endsWith('_verified'));
-const publishedEdition=certified.at(-1).publication_edition;
-const entry=manifest.editions.find(x=>x.path==='data/daily/editions/'+publishedEdition+'.json');
+// Catalog-only editions belong in the dated shortcuts, but cannot replace
+// the last verified news-bearing edition as the native headline source.
+const certifiedPaths=new Set(certified.map(r=>'data/daily/editions/'+r.publication_edition+'.json'));
+const ordered=manifest.editions.filter(x=>certifiedPaths.has(x.path))
+ .sort((a,b)=>b.date.localeCompare(a.date)||b.revision-a.revision);
+const entry=ordered.find(x=>{
+ const bytes=fs.readFileSync(x.path);
+ assert.equal(bytes.length,x.bytes);
+ assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),x.sha256);
+ return JSON.parse(bytes).news.length>0;
+});
+assert.ok(entry,'A certified news-bearing edition must be available');
 const raw=fs.readFileSync(entry.path),edition=JSON.parse(raw.toString('utf8'));
 const papers=JSON.parse(fs.readFileSync('data/papers-01.json','utf8'));
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
@@ -56,6 +66,16 @@ test('script-free news headlines come from a verified immutable edition',()=>{
  assert.equal(expected.length,3,'Three certified native archive links remain available');
  assert.ok(html.includes('href="data/daily/index.json"'));
  assert.match(h,/html\.atlas-daily-ready #scriptfree-daily-archive\{display:none!important\}/);
+});
+test('catalog-only certified editions keep native news and archive shortcuts independent',()=>{
+ const newest=ordered[0];
+ const data=JSON.parse(fs.readFileSync(newest.path,'utf8'));
+ if(data.news.length===0){
+  assert.notEqual(entry.path,newest.path);
+  assert.ok(edition.news.length>0);
+  assert.ok(h.includes('href="'+newest.path+'"'));
+  assert.ok(!h.includes('data-edition-date="'+newest.date+'"'));
+ }
 });
 test('research shares native cards and preserves script-free source/archive links',()=>{
  const start=r.indexOf('<section class="site-static-fallback" id="scriptfree-research-catalog"');
