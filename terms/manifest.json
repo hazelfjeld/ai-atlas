@@ -1096,7 +1096,7 @@
   },
   "MLD-0220": {
     "path": "terms/MLD-0220-contrastive-learning.html",
-    "sha256": "e3c991099b492803302f577455c3045737ba5ececd3b86beadf2d9391b4850ce",
+    "sha256": "0385cbb3d7db2242e0bbc8cae940392d92e05dce4313528b2c115bb0acf9ff86",
     "expanded": false
   },
   "MLD-0221": {
@@ -2926,7 +2926,7 @@
   },
   "MLD-0586": {
     "path": "terms/MLD-0586-jacobian.html",
-    "sha256": "bdfab38c7ddb2735791b71580c4a551e7ca78d312f4b939d967dcbc630d778d1",
+    "sha256": "c693bf6451fabe580cc8f86643ca44a89e997b8a9a0798d855ffc7c5106abc5a",
     "expanded": false
   },
   "MLD-0587": {
@@ -3031,7 +3031,7 @@
   },
   "MLD-0607": {
     "path": "terms/MLD-0607-knowledge-distillation.html",
-    "sha256": "11859160e0fa63f3c85ddb0a94b0656c2788b758e6c94e4176e57c1618d2a9fc",
+    "sha256": "47c1c4eee1f390b021629c53ec3336b320e4706307036b45e2074ec379b36f63",
     "expanded": false
   },
   "MLD-0608": {
@@ -4186,7 +4186,7 @@
   },
   "MLD-0838": {
     "path": "terms/MLD-0838-on-policy-distillation.html",
-    "sha256": "603664c506a558861b4c4229f84ac270c8e691f82cc9db0d1458c4d3d042ad0f",
+    "sha256": "eb58a19137810570f744f961dbd90f45d38aa35935ce3ff146a1c3cdf7394afc",
     "expanded": false
   },
   "MLD-0839": {
@@ -5056,7 +5056,7 @@
   },
   "MLD-1012": {
     "path": "terms/MLD-1012-reinforcement-learning.html",
-    "sha256": "894b144a2e31c13026b5836fb0081cf4968532f4f6b299069a9fd1ac8ec637f8",
+    "sha256": "4b0e55df2f9ab4d6817ba0de8b11e011e64b229ba42a44ce674061ddd22c3c5f",
     "expanded": false
   },
   "MLD-1013": {
@@ -5176,7 +5176,7 @@
   },
   "MLD-1036": {
     "path": "terms/MLD-1036-reverse-mode-autodiff.html",
-    "sha256": "51f896296327e51bbee0dcc9457a23cbba26828b7fdeea46ab8c84146395637d",
+    "sha256": "0b451e0c189efe3b396c82c26a40064ae2bd451e6304a8d3f8df9986e8748634",
     "expanded": false
   },
   "MLD-1037": {
@@ -6531,7 +6531,7 @@
   },
   "MLD-1307": {
     "path": "terms/MLD-1307-vector-jacobian-product.html",
-    "sha256": "4e7b2d72adec9c7782b8c7ce8d2cddcba9e925bbd51a19b3d17826b901d9943c",
+    "sha256": "e03ff4ef9eae2e58b0b367a1427b6f2aff51c58062424fa994a3198205613001",
     "expanded": false
   },
   "MLD-1308": {
@@ -6727,6 +6727,16 @@
   "MLD-1346": {
     "path": "terms/MLD-1346-f-differential-privacy.html",
     "sha256": "5712184e1d50f1ce741b2db437cd4d22a691b098cbdd1fd10f838df662ae70ae",
+    "expanded": true
+  },
+  "MLD-1347": {
+    "path": "terms/MLD-1347-cotangent-caching.html",
+    "sha256": "c2916a3b1286f20bbc5bbd4afa2c9e85cd5f0d2304f8c9273ef306d07308643d",
+    "expanded": true
+  },
+  "MLD-1348": {
+    "path": "terms/MLD-1348-contrastive-distillation.html",
+    "sha256": "e6e858e0b634f9697af46a50c6aa4a3830732428f40b0b7c1a706cf5fca0f86f",
     "expanded": true
   }
 }

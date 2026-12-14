@@ -3849,6 +3849,54 @@
       "production_workflow_run_id": 49309032417,
       "githack_workflow_run_id": 49309032358,
       "verification_scope": "Exact main a14d3390d67741b16b828c73a9ccd9a5d404169f: Cloudflare workflow 49309032417 attempt 2 passed both validate and production jobs, including exact deployed assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 49309032358 passed reproducible generated pages and offline fallback plus GitHack served bytes. Edition SHA-256 2a0c6ffaaac022b968c3809c331d742f1de9e7114c78709f4905e193eeed9910, 31664 UTF-8 bytes. Independent direct retrieval unavailable."
+    },
+    {
+      "batch_id": "catalog-publication-20261214-cotangent-contrastive",
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261210-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "de76fef95b1af9958cccb3378ef046b4495c0ddf",
+      "source_batch_path": "daily-queue/batches/2026-12-10-atlas-daily-20261210-source-review-a.json",
+      "source_batch_sha256": "bbb714c74c5083ec73502506ae61b0935ba6d9d90251fd880e2956279e583eeb",
+      "source_batch_bytes": 55310,
+      "edition_date": "2026-12-14",
+      "validation_result": "deferred_catalog_proposal_primary_sources_and_canonical_review",
+      "status": "two_terms_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-14-v3",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:cotangent-caching:2026-12-10",
+        "term-proposal:contrastive-distillation:2026-12-10"
+      ],
+      "accepted_term_ids": [
+        "MLD-1347",
+        "MLD-1348"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 2,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Candidate only; primary abstracts and canonical names checked. Existing source receipt and prior editions preserved. No new news collection or independent replication. Rebased onto December 14 revision 2 without changing existing news, historical receipts or archives. Cotangent caching resolves the identical proposal ID in both December 10 and December 14 receipts.",
+      "publication_history": [
+        {
+          "edition": "2026-12-14-v3",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-14T15:30:05Z",
+          "note": "Candidate SHA-256 ee26e70d6c6a51028af9054eecc3b9ba5e22240c047732f5c62814ac4884d745, 35507 UTF-8 bytes. Production verification not yet performed."
+        }
+      ]
     }
   ]
 }

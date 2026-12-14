@@ -561,9 +561,17 @@
       "sha256": "2a0c6ffaaac022b968c3809c331d742f1de9e7114c78709f4905e193eeed9910",
       "bytes": 31664,
       "published_at": "2026-12-14T14:26:10Z"
+    },
+    {
+      "date": "2026-12-14",
+      "revision": 3,
+      "path": "data/daily/editions/2026-12-14-v3.json",
+      "sha256": "ee26e70d6c6a51028af9054eecc3b9ba5e22240c047732f5c62814ac4884d745",
+      "bytes": 35507,
+      "published_at": "2026-12-14T15:30:05Z"
     }
   ],
   "last_successful_publish_at": "2026-12-14T16:02:14Z",
-  "status": "edition_revision_2_production_verified",
-  "coverage_note": "2026-12-14 v2 production verified: 11 reviewed reports, 1 previously published concept; partial source coverage, 5 catalog proposals deferred. Exact Cloudflare and GitHack verification completed."
+  "status": "edition_revision_3_pending_production_verification",
+  "coverage_note": "December 14 revision 3 candidate retains 11 reviewed news reports, f-DP and integrates two deferred techniques; no fresh news collection. Prior verified clock unchanged."
 }

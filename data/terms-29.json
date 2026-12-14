@@ -1,0 +1,76 @@
+[
+  {
+    "id": "MLD-1347",
+    "term": "Cotangent caching",
+    "definition": "A technique for reusing pullback operators at a fixed forward execution to evaluate many vector-Jacobian products without repeatedly reconstructing the backward computation.",
+    "topic": "Neural-network building blocks",
+    "level": "Advanced",
+    "example": "For a fixed input, an interpretability experiment can cache a recurrent layer’s pullback and apply it to many output directions, rather than replaying the layer for each direction.",
+    "caveat": "The cache is specific to the forward trajectory and parameters. Setup cost and memory can outweigh savings for few directions or different recurrent structures.",
+    "reference_url": "https://arxiv.org/abs/2612.15311",
+    "notes": "CotCache is a named research implementation, not a universal autodiff optimization. Author-reported speedups are workload-dependent and have not been independently replicated here.",
+    "aliases": [
+      "CotCache"
+    ],
+    "tags": [
+      "ML",
+      "DL",
+      "LLM",
+      "Interpretability"
+    ],
+    "stages": [
+      "Evaluation",
+      "Theory"
+    ],
+    "related_ids": [
+      "MLD-0586",
+      "MLD-1036",
+      "MLD-1307"
+    ],
+    "source_ids": [
+      "COTCACHE-WANG-2026"
+    ],
+    "related": [
+      "Jacobian",
+      "Reverse-mode autodiff",
+      "Vector-Jacobian product"
+    ]
+  },
+  {
+    "id": "MLD-1348",
+    "term": "Contrastive distillation",
+    "definition": "A family of student-policy training methods that uses the difference between two teacher policies’ log likelihoods as a relative reward for student-generated outputs.",
+    "topic": "Distillation and model compression",
+    "level": "Advanced",
+    "example": "A strong reasoning teacher assigns a solution log probability of −2 and a comparison teacher −5, giving a relative score of +3 before any regularization. This is an illustrative score, not a correctness label.",
+    "caveat": "A high contrastive reward does not guarantee correctness; both teachers can share errors or reward artifacts. The objective and regularization matter, and the term is not synonymous with contrastive representation learning.",
+    "reference_url": "https://arxiv.org/abs/2612.15491",
+    "notes": "The December 9 preprint studies a strong teacher contrasted with a negatively steered version of itself. This is one formulation of contrastive distillation, not a claim that the paper invented all such methods.",
+    "aliases": [],
+    "tags": [
+      "ML",
+      "DL",
+      "SLM",
+      "LLM"
+    ],
+    "stages": [
+      "Training",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0607",
+      "MLD-0220",
+      "MLD-1012",
+      "MLD-0838"
+    ],
+    "source_ids": [
+      "CD-WON-2026"
+    ],
+    "related": [
+      "Knowledge distillation",
+      "Contrastive learning",
+      "Reinforcement learning",
+      "On-policy distillation"
+    ]
+  }
+]

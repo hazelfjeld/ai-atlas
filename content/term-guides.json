@@ -3246,5 +3246,78 @@
         "https://arxiv.org/abs/2612.15603"
       ]
     ]
+  },
+  "MLD-1347": {
+    "reviewed_on": "2026-12-14",
+    "prerequisites": [
+      "MLD-0586",
+      "MLD-1036",
+      "MLD-1307"
+    ],
+    "sections": [
+      [
+        "Fixed-primal differentiation",
+        "For a differentiable function y=f(x), fix x and the intermediate forward values. The pullback maps an output cotangent v to J(x)ᵀv. Repeated requests with different v use the same linear operator, even though their gradients differ."
+      ],
+      [
+        "How caching changes execution",
+        "Instead of rebuilding the same recurrent backward machinery for every request, materialize an operator at the fixed forward trajectory. CotCache targets structured recurrent layers and batches cotangents through matrix multiplications; it is not simply caching output gradients."
+      ],
+      [
+        "When it helps",
+        "Many-direction analysis, such as estimating a Jacobian-derived interpretability readout, may reuse enough work to amortize setup. For a single gradient, an ordinary backward pass may be cheaper."
+      ],
+      [
+        "Worked miniature example",
+        "If a fixed local Jacobian is [[2,1],[0,3]], the output cotangents (1,0) and (0,1) yield pullbacks (2,1) and (0,3). The matrix is unchanged while the requested directions differ. This example illustrates linear reuse, not an implementation benchmark."
+      ],
+      [
+        "Evidence and limits",
+        "The December 9 research abstract reports faster many-cotangent extraction on a recurrent language model using an H200 and checks preservation of a particular estimator. The improvement is not guaranteed for other architectures, hardware, inputs, precision or estimators. Changing the primal trajectory requires a new cache."
+      ]
+    ],
+    "citations": [
+      [
+        "Wang and Miller — Cotangent Caching (2026 preprint)",
+        "https://arxiv.org/abs/2612.15311"
+      ]
+    ]
+  },
+  "MLD-1348": {
+    "reviewed_on": "2026-12-14",
+    "prerequisites": [
+      "MLD-0607",
+      "MLD-0220",
+      "MLD-1012",
+      "MLD-0838"
+    ],
+    "sections": [
+      [
+        "What makes the reward contrastive",
+        "For the same generated output y and input x, compare log p₊(y|x) with log p₋(y|x). Their difference is a relative preference signal; it is not a probability or a correctness score. A student can sample outputs and update its policy using this reward."
+      ],
+      [
+        "How teacher steering changes the signal",
+        "A comparison teacher need not be a separately trained model. The December 9 preprint contrasts a strong teacher with a version prompted to exhibit undesirable reasoning, reducing the need to train a task-specific comparison policy."
+      ],
+      [
+        "Worked miniature example",
+        "A candidate solution with log likelihood −2 under the strong teacher and −5 under its comparison teacher receives +3. A second solution with likelihoods −3 and −2 receives −1. These invented numbers illustrate relative ranking; neither score establishes mathematical correctness."
+      ],
+      [
+        "When to consider it",
+        "Contrastive distillation can help when there is a meaningful comparison policy and student-generated outputs can be scored reliably. Compare it with ordinary knowledge distillation and on-policy distillation, using a held-out evaluation and a matched training budget."
+      ],
+      [
+        "Evidence and limitations",
+        "The authors report gains from negative teacher steering on mathematical reasoning tasks and propose a measure of steering reliability. This work is a preprint, not independent replication. Teacher bias, reward exploitation, sensitivity to wording and student distribution shift remain possible."
+      ]
+    ],
+    "citations": [
+      [
+        "Won et al. — Let’s Fail Step by Step (2026 preprint)",
+        "https://arxiv.org/abs/2612.15491"
+      ]
+    ]
   }
 }

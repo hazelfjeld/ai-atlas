@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 303,
-    "terms": 1346,
+    "terms": 1348,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -362,6 +362,13 @@
         "count": 1,
         "bytes": 1584,
         "sha256": "5bb007311820be51aa93d027e8adda0415046858b4c1c20a08035697d3974b89"
+      },
+      {
+        "path": "data/terms-29.json",
+        "bytes": 2926,
+        "sha256": "1f73b63151494bdf1fe48a6ace06f47509722cd1ac49fa266f560841623d148c",
+        "kind": "terms",
+        "count": 2
       }
     ]
   },
@@ -373,8 +380,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 16824,
-      "sha256": "b024b244770dd1ccf17082ddcf35b73f0506030786009f89508cdd98cde6e0ad"
+      "bytes": 17273,
+      "sha256": "e7ad9a47bdcd122fdac805b6558edd7f0a5355aab8d18862c174cf19f05ea234"
     },
     {
       "path": "data/technology-sources.json",
@@ -429,10 +436,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1346,
-    "linked_term_count": 1346,
-    "detailed_page_count": 58,
-    "editorially_reviewed_guide_count": 58,
+    "imported_term_count": 1348,
+    "linked_term_count": 1348,
+    "detailed_page_count": 60,
+    "editorially_reviewed_guide_count": 60,
     "reviewed_on": "2026-12-14",
     "page_manifest": "terms/manifest.json"
   },
@@ -479,6 +486,20 @@
         "date_added": "2026-12-14",
         "source_checked_on": "2026-12-14",
         "review_scope": "Original f-DP paper and recent auditing preprint primary abstracts independently checked; no independent replication. Pending production verification."
+      },
+      {
+        "id": "MLD-1347",
+        "source_proposal_id": "term-proposal:cotangent-caching:2026-12-10",
+        "date_added": "2026-12-14",
+        "source_checked_on": "2026-12-14",
+        "review_scope": "Primary preprint abstract reviewed; no independent replication. Pending production verification."
+      },
+      {
+        "id": "MLD-1348",
+        "source_proposal_id": "term-proposal:contrastive-distillation:2026-12-10",
+        "date_added": "2026-12-14",
+        "source_checked_on": "2026-12-14",
+        "review_scope": "Primary preprint abstract reviewed; no independent replication. Pending production verification."
       }
     ]
   }
