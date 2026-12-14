@@ -119,6 +119,25 @@ def validate_daily_publication() -> dict:
     return {'archive_editions': len(index['editions']), 'published_batch_receipts': len(receipts)}
 
 
+def validate_catalog_additions(manifest, catalogs, counts):
+    """Account for append-only additions without changing the legacy export."""
+    additions = {}
+    for kind, prefix in (('technologies', 'TECH'), ('terms', 'MLD')):
+        entries = manifest.get('catalog_additions', {}).get(kind, [])
+        added_ids = {entry['id'] for entry in entries}
+        assert len(added_ids) == len(entries), f'Duplicate {kind} additions'
+        original_count = manifest['prepared_counts'][kind]
+        actual_ids = {row['id'] for row in catalogs[kind]}
+        originals = {f'{prefix}-{n:04d}' for n in range(1, original_count + 1)}
+        assert originals <= actual_ids, f'Original {kind} baseline lost'
+        assert counts[kind] == len(actual_ids), f'Wrong {kind} count'
+        assert actual_ids - originals == added_ids, f'Untracked or baseline {kind} additions'
+        assert all(entry.get('source_proposal_id') and entry.get('source_checked_on') for entry in entries), f'Missing {kind} provenance'
+        assert len({entry['source_proposal_id'] for entry in entries}) == len(entries), f'Duplicate {kind} proposals'
+        additions[kind] = added_ids
+    return additions
+
+
 def validate() -> dict:
     manifest = json.loads((ROOT / 'publication.json').read_text(encoding='utf-8'))
     assert manifest['schema'] == 1, 'Unsupported schema'
@@ -155,13 +174,7 @@ def validate() -> dict:
         assert len(expanded) == item['expanded_bytes'] and hashlib.sha256(expanded).hexdigest() == item['expanded_sha256']
         originals = {r['id']: r for r in catalogs['technologies']}
         assert all(originals[r['id']] == r for r in json.loads(expanded)), 'Concurrent import differs from original catalog'
-    added_entries = manifest.get('catalog_additions', {}).get('technologies', [])
-    added_ids = {x['id'] for x in added_entries}
-    assert len(added_ids) == len(added_entries), 'Duplicate technology additions'
-    original_count = manifest['prepared_counts']['technologies']
-    assert counts['technologies'] - len(added_ids) == original_count, 'Original baseline lost'
-    assert {r['id'] for r in catalogs['technologies'] if int(r['id'].split('-')[1]) > original_count} == added_ids, 'Untracked additions'
-    assert all(x.get('source_proposal_id') and x.get('source_checked_on') for x in added_entries)
+    added_ids = validate_catalog_additions(manifest, catalogs, counts)
     if counts['terms']:
         term_ids = {r['id'] for r in catalogs['terms']}
         tech_ids = {r['id'] for r in catalogs['technologies']}
@@ -175,10 +188,10 @@ def validate() -> dict:
         with sqlite3.connect('file:' + (ROOT / 'downloads/atlas_catalog.sqlite').as_posix() + '?mode=ro', uri=True) as db:
             assert db.execute('PRAGMA integrity_check').fetchone()[0] == 'ok'
             assert not db.execute('PRAGMA foreign_key_check').fetchall()
-            assert db.execute('SELECT count(*) FROM records').fetchone()[0] == sum(counts.values()) - len(added_ids), 'Original SQLite export must remain intact'
+            assert db.execute('SELECT count(*) FROM records').fetchone()[0] == sum(counts.values()) - sum(len(ids) for ids in added_ids.values()), 'Original SQLite export must remain intact'
             for kind, rows in catalogs.items():
                 for r in rows:
-                    if kind == 'technologies' and r['id'] in added_ids:
+                    if r['id'] in added_ids[kind]:
                         continue  # New records use separate checksummed chunks; legacy SQLite stays unchanged.
                     assert json.loads(db.execute('SELECT record_json FROM records WHERE id=?', (r['id'],)).fetchone()[0]) == r, r['id']
     overlay_blob = (ROOT / 'content/technology-release-updates.json').read_bytes()
