@@ -3911,6 +3911,54 @@
       "production_workflow_run_id": 49349934003,
       "githack_workflow_run_id": 49349934008,
       "verification_scope": "Exact main 1be07ea9075249ae64d62dc00f8288be28483db1 passed Cloudflare workflow 49349934003 (validate and production): 539 verified HTTP files on each of three hosts, 8,882 PASS log lines covering hosted browser checks, navigation, games and offline. Catalog/GitHack workflow 49349934008 passed reproducible generated pages and offline fallback; GitHack job 151868347004 verified revision 3 and both new concept detail pages. Edition SHA-256 ee26e70d6c6a51028af9054eecc3b9ba5e22240c047732f5c62814ac4884d745, 35507 UTF-8 bytes. Independent direct retrieval unavailable; verification based on hosted production logs. No fresh news collection."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "f691cb64a924c1ce5afecb41e665bd7e72076c50",
+      "source_batch_path": "daily-queue/batches/2026-12-14-atlas-daily-20261214-140931z-source-review-a.json",
+      "source_batch_sha256": "849467dd41969e888b85c78f399ff94e436aea6259b3ae0e68d1fdff65169102",
+      "source_batch_bytes": 44948,
+      "edition_date": "2026-12-14",
+      "batch_id": "catalog-publication-20261214-coreset-batch-bo",
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261214-140931z-source-review-a",
+      "validation_result": "deferred_catalog_proposal_primary_sources_and_canonical_review",
+      "status": "two_terms_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-14-v4",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:coreset",
+        "term-proposal:batch-bayesian-optimization"
+      ],
+      "accepted_term_ids": [
+        "MLD-1349",
+        "MLD-1350"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 2,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Original December 14 staging SHA-256 verified on exact source bytes; primary abstracts checked. Existing term and alias names deduplicated against all canonical rows. Existing source receipt and immutable editions preserved. No new news collection or independent replication.",
+      "publication_history": [
+        {
+          "edition": "2026-12-14-v4",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-14T19:26:46Z",
+          "note": "Candidate SHA-256 4112f0590a3ca55f3127efeed9b102097fc67c22e38560b9041b5d2223bca68b, 38196 UTF-8 bytes. Production verification not yet performed."
+        }
+      ]
     }
   ]
 }

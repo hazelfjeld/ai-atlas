@@ -1,0 +1,75 @@
+[
+  {
+    "id": "MLD-1349",
+    "term": "Coreset",
+    "definition": "A compact, sometimes weighted representation of a dataset designed to approximate a specified learning or optimization objective on the full dataset.",
+    "topic": "Data and feature engineering",
+    "level": "Intermediate",
+    "example": "To estimate a squared-error objective over the scalar observations 0, 0, 2, 2, keep 0 and 2 with weight 2 each. The weighted objective is exactly the original objective for every scalar center.",
+    "caveat": "Coresets depend on the target objective, assumptions and approximation criterion; arbitrary downsampling does not give a guarantee. Rare groups and distribution shift can cause failures.",
+    "reference_url": "https://arxiv.org/abs/1708.00489",
+    "notes": "Sener and Savarese study a core-set approach to image active learning; that particular geometric construction is not a universal coreset algorithm.",
+    "aliases": [
+      "Core-set",
+      "Coreset selection"
+    ],
+    "tags": [
+      "ML",
+      "DL"
+    ],
+    "stages": [
+      "Data",
+      "Training",
+      "Theory"
+    ],
+    "related_ids": [
+      "MLD-0018",
+      "MLD-1072",
+      "MLD-1284"
+    ],
+    "source_ids": [
+      "CORESET-SENER-2017"
+    ],
+    "related": [
+      "Active learning",
+      "Sampling",
+      "Uncertainty sampling"
+    ]
+  },
+  {
+    "id": "MLD-1350",
+    "term": "Batch Bayesian optimization",
+    "definition": "Bayesian optimization that selects multiple costly evaluations before receiving their results, using a probabilistic surrogate and a batch acquisition rule.",
+    "topic": "Optimization and training dynamics",
+    "level": "Advanced",
+    "example": "Choose four learning-rate and regularization settings for concurrent training jobs, then update the surrogate using all four validation scores.",
+    "caveat": "Parallel execution can shorten elapsed time without improving sample efficiency. Correlated candidates, stale feedback, expensive acquisition and miscalibrated uncertainty can erase gains.",
+    "reference_url": "https://proceedings.neurips.cc/paper_files/paper/2010/hash/e702e51da2c0f5be4dd354bb3e295d37-Abstract.html",
+    "notes": "The established technique predates the December 2026 Bayesian Optimization Layer preprint, which proposes a particular weight-space batch strategy.",
+    "aliases": [
+      "Parallel Bayesian optimization",
+      "Batch-sequential Bayesian optimization"
+    ],
+    "tags": [
+      "ML"
+    ],
+    "stages": [
+      "Training",
+      "Research",
+      "Theory"
+    ],
+    "related_ids": [
+      "MLD-0104",
+      "MLD-0008",
+      "MLD-0454"
+    ],
+    "source_ids": [
+      "BATCHBO-AZIMI-2010"
+    ],
+    "related": [
+      "Bayesian optimization",
+      "Acquisition function",
+      "Gaussian process"
+    ]
+  }
+]

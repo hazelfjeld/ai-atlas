@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 303,
-    "terms": 1348,
+    "terms": 1350,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -369,6 +369,13 @@
         "sha256": "1f73b63151494bdf1fe48a6ace06f47509722cd1ac49fa266f560841623d148c",
         "kind": "terms",
         "count": 2
+      },
+      {
+        "path": "data/terms-30.json",
+        "bytes": 2802,
+        "sha256": "97b0604a07abf61af26aef156329bf6f94b9593f34f9c3d57e4f335cf75025aa",
+        "kind": "terms",
+        "count": 2
       }
     ]
   },
@@ -380,8 +387,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 17273,
-      "sha256": "e7ad9a47bdcd122fdac805b6558edd7f0a5355aab8d18862c174cf19f05ea234"
+      "bytes": 20275,
+      "sha256": "8bbd1eff9a9bc66fb5128e8c511aef22e3b6097cecb273f7074eed3f25fbd766"
     },
     {
       "path": "data/technology-sources.json",
@@ -436,10 +443,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1348,
-    "linked_term_count": 1348,
-    "detailed_page_count": 60,
-    "editorially_reviewed_guide_count": 60,
+    "imported_term_count": 1350,
+    "linked_term_count": 1350,
+    "detailed_page_count": 62,
+    "editorially_reviewed_guide_count": 62,
     "reviewed_on": "2026-12-14",
     "page_manifest": "terms/manifest.json"
   },
@@ -500,6 +507,20 @@
         "date_added": "2026-12-14",
         "source_checked_on": "2026-12-14",
         "review_scope": "Primary preprint abstract reviewed; no independent replication. Pending production verification."
+      },
+      {
+        "id": "MLD-1349",
+        "source_proposal_id": "term-proposal:coreset",
+        "date_added": "2026-12-14",
+        "source_checked_on": "2026-12-14",
+        "review_scope": "Primary abstracts reviewed; no independent replication. Pending production verification."
+      },
+      {
+        "id": "MLD-1350",
+        "source_proposal_id": "term-proposal:batch-bayesian-optimization",
+        "date_added": "2026-12-14",
+        "source_checked_on": "2026-12-14",
+        "review_scope": "Primary abstracts reviewed; no independent replication. Pending production verification."
       }
     ]
   }

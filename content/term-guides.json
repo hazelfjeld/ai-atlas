@@ -3319,5 +3319,85 @@
         "https://arxiv.org/abs/2612.15491"
       ]
     ]
+  },
+  "MLD-1349": {
+    "reviewed_on": "2026-12-14",
+    "prerequisites": [
+      "MLD-0018",
+      "MLD-1072",
+      "MLD-1284"
+    ],
+    "sections": [
+      [
+        "What makes a subset a coreset",
+        "A coreset is designed for a particular objective or representation. A common formal target is to approximate a full-data cost F(θ) by a weighted sum over a smaller set, within a stated error for all candidate θ in a specified domain. Not all methods use this exact guarantee."
+      ],
+      [
+        "How it is constructed",
+        "Some methods sample points with importance weights; others select points to cover the geometry of the dataset. The construction must match the problem. In active learning, geometric coverage can help decide which unlabeled examples are worth labeling."
+      ],
+      [
+        "Worked miniature example",
+        "For data [0, 0, 2, 2] and squared distance to a scalar center c, the original objective is 2c² + 2(2−c)². The weighted set {0 with weight 2, 2 with weight 2} yields exactly the same objective for every c. This toy example is exact because the points repeat; real coresets usually approximate rather than exactly preserve a cost."
+      ],
+      [
+        "When to use it",
+        "Consider coresets when a large dataset makes repeated optimization expensive, or when labeling is the bottleneck. Compare against stratified sampling and uncertainty sampling, and measure held-out quality, construction time and performance on minority groups."
+      ],
+      [
+        "Evidence and limitations",
+        "Sener and Savarese formulate image active learning as core-set selection and analyze geometric coverage. Their reported image experiments do not establish a guarantee for arbitrary datasets or learning objectives. A subset optimized for one objective may be poor for another."
+      ]
+    ],
+    "citations": [
+      [
+        "Sener and Savarese — Active Learning for Convolutional Neural Networks: A Core-Set Approach (2017 preprint; ICLR 2018)",
+        "https://arxiv.org/abs/1708.00489"
+      ]
+    ]
+  },
+  "MLD-1350": {
+    "reviewed_on": "2026-12-14",
+    "prerequisites": [
+      "MLD-0104",
+      "MLD-0008",
+      "MLD-0454"
+    ],
+    "sections": [
+      [
+        "Why select a batch",
+        "Sequential Bayesian optimization updates a probabilistic surrogate after each evaluation. Batch optimization chooses q candidates before their outcomes arrive, trading immediate feedback for parallel throughput."
+      ],
+      [
+        "How a batch is scored",
+        "For maximization, one joint acquisition is q-expected improvement: E[max(0, max_j f(x_j) − f_best)] under the joint surrogate posterior. It accounts for correlations among candidate outcomes. Other methods use approximate acquisitions or simulate the missing feedback."
+      ],
+      [
+        "Worked miniature example",
+        "Suppose the best observed score is 0.80. Two candidates have possible scores (0.85, 0.81) or (0.79, 0.90), each scenario with probability 1/2. Their joint expected improvement is 0.5 × 0.05 + 0.5 × 0.10 = 0.075. This invented joint distribution illustrates the calculation, not a benchmark."
+      ],
+      [
+        "When to use it",
+        "Use a batch when multiple workers can evaluate expensive candidates in parallel, such as model tuning or laboratory experiments. Compare wall-clock time and number of evaluations against sequential Bayesian optimization and random search under a matched resource budget."
+      ],
+      [
+        "Evidence and limitations",
+        "Azimi and colleagues (2010) select batches by simulating sequential decisions. Marmin and colleagues (2016) study multipoint expected improvement. Wang and Li’s December 2026 preprint proposes a weight-space decision layer to reduce batch-construction cost; its author-reported results are not independently replicated here."
+      ]
+    ],
+    "citations": [
+      [
+        "Azimi, Fern and Fern — Batch Bayesian Optimization via Simulation Matching (NeurIPS 2010)",
+        "https://proceedings.neurips.cc/paper_files/paper/2010/hash/e702e51da2c0f5be4dd354bb3e295d37-Abstract.html"
+      ],
+      [
+        "Marmin, Chevalier and Ginsbourger — Efficient batch-sequential Bayesian optimization (2016)",
+        "https://arxiv.org/abs/1609.02700"
+      ],
+      [
+        "Wang and Li — Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design (2026 preprint)",
+        "https://arxiv.org/abs/2612.18909"
+      ]
+    ]
   }
 }

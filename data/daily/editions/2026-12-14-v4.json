@@ -1,0 +1,766 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-14",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-14T19:26:46Z",
+  "coverage": {
+    "start": "2026-12-13T12:48:43Z",
+    "end": "2026-12-14T14:09:31Z",
+    "status": "partial",
+    "note": "Bounded December 14 collector coverage with overlap and older catch-up; 27 collector source checks and three failed or incomplete checks. Publisher independently opened the 11 primary story sources and the Bienenelfe-Mini model card. arXiv listing dates are distinct from December 11 submissions; eight reports have December 14 listing dates and three are catch-up. No independent model execution or replication. Five catalog proposals remain deferred; f-DP from revision 1 is retained, not a new addition in revision 2. Revision 3 candidate retains every original report, its collection window and source limitations; two previously deferred December 10 techniques are integrated locally. No additional news collection or independent replication. Revision 4 retains all 11 news reports and prior catalog additions and adds two established concepts after primary abstract review: coreset and batch Bayesian optimization. No additional news collection or independent replication.",
+    "sources_checked": [
+      {
+        "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+        "publisher": "Aleph Alpha",
+        "type": "first-party release announcement",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+        "publisher": "Aleph Alpha / Hugging Face",
+        "type": "official model card",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.18878",
+        "publisher": "arXiv / research authors",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.18963",
+        "publisher": "arXiv / research authors",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.18954",
+        "publisher": "arXiv / research authors",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.18909",
+        "publisher": "arXiv / research authors",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.18774",
+        "publisher": "arXiv / research authors",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.18709",
+        "publisher": "arXiv / research authors",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://r3trace.cs.washington.edu/",
+        "publisher": "R3Trace research team",
+        "type": "official project documentation",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.19034",
+        "publisher": "arXiv / research authors",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.19037",
+        "publisher": "arXiv / research authors",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://www.cnil.fr/en/paname",
+        "publisher": "CNIL",
+        "type": "official regulator announcement",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://github.com/paname-lib",
+        "publisher": "PANAME project",
+        "type": "official project organization",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+        "publisher": "AMD",
+        "type": "first-party acquisition announcement",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/1708.00489",
+        "publisher": "arXiv / research authors",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2010/hash/e702e51da2c0f5be4dd354bb3e295d37-Abstract.html",
+        "publisher": "NeurIPS / research authors",
+        "type": "conference paper",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/1609.02700",
+        "publisher": "arXiv / research authors",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.15311",
+        "publisher": "arXiv / research authors",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/html/2612.15311v1",
+        "publisher": "arXiv / research authors",
+        "type": "full technical paper and appendices",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "publisher": "arXiv",
+        "type": "dated subject listing",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/recent",
+        "publisher": "arXiv",
+        "type": "dated subject listing",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.RO/recent",
+        "publisher": "arXiv",
+        "type": "dated subject listing",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CV/recent",
+        "publisher": "arXiv",
+        "type": "dated subject listing",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases",
+        "publisher": "llama.cpp maintainers",
+        "type": "release listing",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/1502.00956",
+        "publisher": "arXiv / research authors",
+        "type": "historical paper; covisibility re-review",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://worldlabs.ai/blog/atlas-paper",
+        "publisher": "World Labs",
+        "type": "technical report; covisibility re-review",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://aclanthology.org/2021.acl-long.243/",
+        "publisher": "ACL Anthology",
+        "type": "historical tokenizer research",
+        "status": "success",
+        "checked_at": "2026-12-14T14:09:31Z",
+        "method": "Opened source page; sampled listings/abstracts or documentation, not artifact execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/1905.02383",
+        "publisher": "Research authors / arXiv",
+        "type": "primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-14T09:28:07Z",
+        "method": "Abstract and publication metadata independently opened; no independent replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.15603",
+        "publisher": "Research authors / arXiv",
+        "type": "primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-14T09:28:07Z",
+        "method": "Abstract and publication metadata independently opened; no independent replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.15491",
+        "publisher": "Research authors / arXiv",
+        "type": "primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-14T13:29:00Z",
+        "method": "Primary abstract and metadata opened; no independent replication."
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&start=0&max_results=5",
+        "error": "Metadata endpoint inaccessible; dated listings sampled instead.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-14T14:09:31Z"
+      },
+      {
+        "url": "https://huggingface.co/shengshu-ai/Vidu-S3",
+        "error": "Candidate model page could not be retrieved; no release claim staged.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-14T14:09:31Z"
+      },
+      {
+        "url": "https://arxiv.org/html/1502.00956",
+        "error": "Historical full-text HTML unavailable; covisibility proposal remains deferred for further review.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-14T14:09:31Z"
+      }
+    ]
+  },
+  "tldr": [
+    "A research-oriented sparse MoE release and eight research reports cover residual-stream interpretation, dialogue revision, privacy auditing, optimization, inference costs, evidence attribution, robotics and circuit understanding.",
+    "PANAME and AMD’s Robotec.ai acquisition remain older catch-up reports. This catalog revision retains f-DP, cotangent caching and contrastive distillation and adds coreset and batch Bayesian optimization; neither is a new news story."
+  ],
+  "news": [
+    {
+      "id": "ai-news-aleph-alpha-bienenelfe-mini-2026-12-12",
+      "title": "Aleph Alpha releases a small-active-parameter MoE for research",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "MoE",
+        "Post-training"
+      ],
+      "summary": "Bienenelfe-Mini is a bilingual English-German model with 11.9B total and 0.65B active parameters. The release includes base, SFT and RL checkpoints for comparing training stages.",
+      "why_it_matters": "Researchers can probe expert routing and post-training with a smaller proxy of the larger model family.",
+      "caveat": "Weights alone require about 12.2 GB in FP8 or 23.8 GB in BF16 according to the card; runtime buffers and context add memory. Developer intends research use, not production deployment. No local execution.",
+      "release_status": "source reviewed; no independent execution or replication",
+      "source_url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+      "publication_date": "2026-12-12",
+      "event_date": "2026-12-12",
+      "discovered_at": "2026-12-14T14:09:31Z",
+      "publication_date_precision": "day; exact public posting time unknown",
+      "sources": [
+        {
+          "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+          "publisher": "Aleph Alpha",
+          "type": "first-party release announcement"
+        },
+        {
+          "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+          "publisher": "Aleph Alpha / Hugging Face",
+          "type": "official model card"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-14T14:26:10Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:aleph-alpha:bienenelfe-mini:2026-12-12"
+    },
+    {
+      "id": "ai-news-arxiv-2612-18878",
+      "title": "Low-gated residual streams can still carry essential model information",
+      "category": "research",
+      "tags": [
+        "DL",
+        "LLM",
+        "Mechanistic interpretability",
+        "Architecture"
+      ],
+      "summary": "The authors find a counterexample to interpreting small learned read gates as evidence of irrelevance: in Qwen3.8-Flash-Next, removing a stream's token-mean component raises loss by 4.09 nats while replacing the stream by a constant vector costs 0.08 nats.",
+      "why_it_matters": "Gate magnitude may be a misleading pruning or interpretability proxy when other network components read a stream directly.",
+      "caveat": "Specific architectures and author interventions; not a general compression rule or independently replicated causal finding.",
+      "release_status": "preprint; independent replication not checked",
+      "source_url": "https://arxiv.org/abs/2612.18878",
+      "publication_date": "2026-12-14",
+      "event_date": null,
+      "discovered_at": "2026-12-14T14:09:31Z",
+      "publication_date_precision": "day of public arXiv listing; submission occurred December 11; public posting time unknown",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.18878",
+          "publisher": "arXiv / research authors",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_preprint",
+      "added_to_atlas_at": "2026-12-14T14:26:10Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.18878",
+      "submission_time_utc": "2026-12-11T17:27:32Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-18963",
+      "title": "Explicit dependency tracking improves dialogue state revision",
+      "category": "research",
+      "tags": [
+        "LLM",
+        "Agents",
+        "Evaluation",
+        "Neuro-symbolic AI"
+      ],
+      "summary": "A symbolic ledger keeps track of which dialogue values depend on earlier values and revises dependent slots when a user changes an instruction. Authors introduce 1,065 revision cases and report gains in selected open-model settings.",
+      "why_it_matters": "Separating dependency bookkeeping from generation may reduce stale agent state and unnecessary text generation.",
+      "caveat": "Results with known dependency links are much stronger than automatically inferred links. Dataset and code release promised; not checked.",
+      "release_status": "preprint; independent replication not checked",
+      "source_url": "https://arxiv.org/abs/2612.18963",
+      "publication_date": "2026-12-14",
+      "event_date": null,
+      "discovered_at": "2026-12-14T14:09:31Z",
+      "publication_date_precision": "day of public arXiv listing; submission occurred December 11; public posting time unknown",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.18963",
+          "publisher": "arXiv / research authors",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_preprint",
+      "added_to_atlas_at": "2026-12-14T14:26:10Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.18963",
+      "submission_time_utc": "2026-12-11T18:27:19Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-18954",
+      "title": "Research examines benchmark contamination after reinforcement learning",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "RL",
+        "Privacy",
+        "Evaluation"
+      ],
+      "summary": "The authors report that conventional loss-based membership auditing is less suited to reinforcement-trained reasoning models and evaluate an alternative using model behavior. Their strongest evaluated aggregate reaches mean ROC-AUC 0.764 versus 0.673 for the best individual baseline.",
+      "why_it_matters": "Post-training prompt exposure can distort evaluation; independent contamination checks matter.",
+      "caveat": "Controlled research on selected model-dataset pairs, not an observed data leak. A probabilistic audit cannot establish membership in every case or prove privacy.",
+      "release_status": "preprint; independent replication not checked",
+      "source_url": "https://arxiv.org/abs/2612.18954",
+      "publication_date": "2026-12-14",
+      "event_date": null,
+      "discovered_at": "2026-12-14T14:09:31Z",
+      "publication_date_precision": "day of public arXiv listing; submission occurred December 11; public posting time unknown",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.18954",
+          "publisher": "arXiv / research authors",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_preprint",
+      "added_to_atlas_at": "2026-12-14T14:26:10Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.18954",
+      "submission_time_utc": "2026-12-11T18:20:30Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-18909",
+      "title": "Parallel Bayesian optimization reduces experimental selection overhead",
+      "category": "research",
+      "tags": [
+        "ML",
+        "Optimization",
+        "Experimental design"
+      ],
+      "summary": "A Bayesian optimization layer adjusts decision uncertainty across a batch so candidates can be generated independently while retaining the same fitted posterior. Authors report competitive outcomes with up to three orders of magnitude lower selection compute in their experiments.",
+      "why_it_matters": "Can help when candidate selection itself is expensive and many experiments can run in parallel.",
+      "caveat": "Author-reported benchmark results; not a general training speedup, and benefits depend on surrogate calibration and workload.",
+      "release_status": "preprint; independent replication not checked",
+      "source_url": "https://arxiv.org/abs/2612.18909",
+      "publication_date": "2026-12-14",
+      "event_date": null,
+      "discovered_at": "2026-12-14T14:09:31Z",
+      "publication_date_precision": "day of public arXiv listing; submission occurred December 11; public posting time unknown",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.18909",
+          "publisher": "arXiv / research authors",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_preprint",
+      "added_to_atlas_at": "2026-12-14T14:26:10Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.18909",
+      "submission_time_utc": "2026-12-11T17:45:23Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-18774",
+      "title": "Multilingual inference costs depend strongly on token counts",
+      "category": "research",
+      "tags": [
+        "LLM",
+        "Tokenization",
+        "Inference",
+        "Efficiency",
+        "Evaluation"
+      ],
+      "summary": "Across the authors' multilingual measurements, input and output token counts explain most within-model energy variation for short prompts; different tokenizers allocate unequal context budgets to comparable content.",
+      "why_it_matters": "Benchmarking and pricing by tokens can conceal unequal costs for users of different languages.",
+      "caveat": "Results depend on the model, hardware, language sample and task. Do not extrapolate short-prompt energy coefficients to every serving system.",
+      "release_status": "preprint; independent replication not checked",
+      "source_url": "https://arxiv.org/abs/2612.18774",
+      "publication_date": "2026-12-14",
+      "event_date": null,
+      "discovered_at": "2026-12-14T14:09:31Z",
+      "publication_date_precision": "day of public arXiv listing; submission occurred December 11; public posting time unknown",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.18774",
+          "publisher": "arXiv / research authors",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_preprint",
+      "added_to_atlas_at": "2026-12-14T14:26:10Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.18774",
+      "submission_time_utc": "2026-12-11T16:22:05Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-18709",
+      "title": "R3Trace links long-context answers to supporting passages",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "LLM",
+        "RAG",
+        "Evidence attribution",
+        "Evaluation"
+      ],
+      "summary": "The project separates attribution into per-document tasks and provides a visual evidence workspace. On one large news-document QA benchmark, the authors report improved answer accuracy and evidence recall across four Gemma-4 variants.",
+      "why_it_matters": "Document-level inspection makes errors in evidence retrieval easier to identify than relying on answers alone.",
+      "caveat": "Evidence attribution does not guarantee truthful reasoning; benchmark-specific author claims. App and code linked by the project, not executed.",
+      "release_status": "preprint; independent replication not checked",
+      "source_url": "https://arxiv.org/abs/2612.18709",
+      "publication_date": "2026-12-14",
+      "event_date": null,
+      "discovered_at": "2026-12-14T14:09:31Z",
+      "publication_date_precision": "day of public arXiv listing; submission occurred December 11; public posting time unknown",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.18709",
+          "publisher": "arXiv / research authors",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://r3trace.cs.washington.edu/",
+          "publisher": "R3Trace research team",
+          "type": "official project documentation"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_preprint",
+      "added_to_atlas_at": "2026-12-14T14:26:10Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.18709",
+      "submission_time_utc": "2026-12-11T15:41:54Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-19034",
+      "title": "PLAMI combines learned robot skills with selective agent intervention",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "DL",
+        "Robotics",
+        "VLA",
+        "Agents"
+      ],
+      "summary": "A high-level agent delegates actions to a frozen vision-language-action policy, examines structured feedback, and intervenes on failures. In RoboCasa365, the authors report a 16.7-point success gain and 3.6-fold lower inference cost relative to their basic-tool agent baseline.",
+      "why_it_matters": "Selective intervention can preserve the efficiency of motor policies while allowing recovery from some long-horizon failures.",
+      "caveat": "Simulations and a real UR5 test are controlled experiments, not proof of safe autonomous deployment; cost and success results are baseline-specific.",
+      "release_status": "preprint; independent replication not checked",
+      "source_url": "https://arxiv.org/abs/2612.19034",
+      "publication_date": "2026-12-14",
+      "event_date": null,
+      "discovered_at": "2026-12-14T14:09:31Z",
+      "publication_date_precision": "day of public arXiv listing; submission occurred December 11; public posting time unknown",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.19034",
+          "publisher": "arXiv / research authors",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_preprint",
+      "added_to_atlas_at": "2026-12-14T14:26:10Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.19034",
+      "submission_time_utc": "2026-12-11T18:59:41Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-19037",
+      "title": "Circuit schematic benchmark exposes multimodal reconstruction errors",
+      "category": "research",
+      "tags": [
+        "AI",
+        "VLM",
+        "Vision",
+        "Engineering",
+        "Evaluation"
+      ],
+      "summary": "SCHetch evaluates 13 vision-language models on 2,171 real-design examples, measuring whether reconstructed schematics preserve component and net connectivity. Even the strongest tested model achieved only 51.9% mean netlist Jaccard in the specified retrieval setting.",
+      "why_it_matters": "Electrical connectivity is a more useful correctness check than visual resemblance for schematic generation.",
+      "caveat": "Benchmark-specific preprint findings; generated designs require independent electrical review, simulation and testing.",
+      "release_status": "preprint; independent replication not checked",
+      "source_url": "https://arxiv.org/abs/2612.19037",
+      "publication_date": "2026-12-14",
+      "event_date": null,
+      "discovered_at": "2026-12-14T14:09:31Z",
+      "publication_date_precision": "day of public arXiv listing; submission occurred December 11; public posting time unknown",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.19037",
+          "publisher": "arXiv / research authors",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_preprint",
+      "added_to_atlas_at": "2026-12-14T14:26:10Z",
+      "collection_classification": "same-day",
+      "source_record_id": "ai-news:arxiv:2612.19037",
+      "submission_time_utc": "2026-12-11T18:59:57Z"
+    },
+    {
+      "id": "ai-news-cnil-paname-1-2026-12-09",
+      "title": "French public institutions release a standardized AI privacy audit library",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "ML",
+        "Privacy",
+        "Security",
+        "Evaluation"
+      ],
+      "summary": "CNIL, Inria, PEReN and ANSSI announced PANAME, a modular library for evaluating model memorization and data extraction risks. It supports locally hosted and API-accessible model wrappers.",
+      "why_it_matters": "A common audit workflow can help compare privacy tests and document their limitations.",
+      "caveat": "Announced at the December 7 evaluation event, with CNIL article dated December 9. Negative audit results do not prove absence of leakage or legal compliance; no independent tool execution.",
+      "release_status": "source reviewed; no independent execution or replication",
+      "source_url": "https://www.cnil.fr/en/paname",
+      "publication_date": "2026-12-09",
+      "event_date": "2026-12-07",
+      "discovered_at": "2026-12-14T14:09:31Z",
+      "publication_date_precision": "day; exact public posting time unknown",
+      "sources": [
+        {
+          "url": "https://www.cnil.fr/en/paname",
+          "publisher": "CNIL",
+          "type": "official regulator announcement"
+        },
+        {
+          "url": "https://github.com/paname-lib",
+          "publisher": "PANAME project",
+          "type": "official project organization"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-14T14:26:10Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:cnil:paname-1:2026-12-09"
+    },
+    {
+      "id": "ai-news-amd-robotec-acquisition-2026-12-07",
+      "title": "AMD acquires robotics simulation specialist Robotec.ai",
+      "category": "industry",
+      "tags": [
+        "AI",
+        "Robotics",
+        "Infrastructure",
+        "Simulation"
+      ],
+      "summary": "AMD announced the acquisition of Robotec.ai, whose simulation stack includes digital twins, physics simulation and hardware-in-the-loop testing.",
+      "why_it_matters": "Simulation can help robotics developers evaluate response time and power tradeoffs before choosing physical hardware.",
+      "caveat": "Catch-up from December 7, not a new December 14 acquisition. Integration timetable, financial terms and measured performance improvements are not established.",
+      "release_status": "source reviewed; no independent execution or replication",
+      "source_url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+      "publication_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "discovered_at": "2026-12-14T14:09:31Z",
+      "publication_date_precision": "day; exact public posting time unknown",
+      "sources": [
+        {
+          "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+          "publisher": "AMD",
+          "type": "first-party acquisition announcement"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-14T14:26:10Z",
+      "collection_classification": "catch-up",
+      "source_record_id": "ai-news:amd:robotec-acquisition:2026-12-07"
+    }
+  ],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1346",
+      "title": "f-differential privacy (f-DP)",
+      "summary": "A formulation of differential privacy that bounds the ability of statistical tests to distinguish mechanism outputs on neighboring datasets using a hypothesis-testing trade-off function. Established in 2019; newly added to Atlas, not newly invented in December 2026.",
+      "category": "privacy",
+      "tags": [
+        "Atlas",
+        "ML",
+        "DL",
+        "Privacy",
+        "Evaluation",
+        "Security"
+      ],
+      "why_it_matters": "Makes testing trade-offs and privacy accounting explicit; connects the original formulation to a recent empirical auditing method.",
+      "caveat": "An empirical audit may reveal a privacy violation, but failure to find a stronger attack does not prove the universal guarantee. Adjacency, sampling and confidence assumptions matter.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/1905.02383",
+      "publication_date": "2019-05-07",
+      "discovered_at": "2026-12-11T14:06:06.468Z",
+      "added_to_atlas_at": "2026-12-14T09:28:07Z",
+      "catalog_path": "terms/MLD-1346-f-differential-privacy.html",
+      "source_record_id": "term-proposal:f-differential-privacy:2026-12-11"
+    },
+    {
+      "id": "MLD-1347",
+      "title": "Cotangent caching",
+      "summary": "A technique for reusing pullback operators at a fixed forward execution to evaluate many vector-Jacobian products without repeatedly reconstructing the backward computation.",
+      "category": "research methods",
+      "tags": [
+        "Atlas",
+        "ML",
+        "DL",
+        "LLM",
+        "Interpretability"
+      ],
+      "why_it_matters": "For a fixed input, an interpretability experiment can cache a recurrent layer’s pullback and apply it to many output directions, rather than replaying the layer for each direction.",
+      "caveat": "The cache is specific to the forward trajectory and parameters. Setup cost and memory can outweigh savings for few directions or different recurrent structures.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2612.15311",
+      "publication_date": "2026-12-09",
+      "discovered_at": "2026-12-10T14:24:30Z",
+      "added_to_atlas_at": "2026-12-14T15:30:05Z",
+      "catalog_path": "terms/MLD-1347-cotangent-caching.html",
+      "source_record_id": "term-proposal:cotangent-caching:2026-12-10"
+    },
+    {
+      "id": "MLD-1348",
+      "title": "Contrastive distillation",
+      "summary": "A family of student-policy training methods that uses the difference between two teacher policies’ log likelihoods as a relative reward for student-generated outputs.",
+      "category": "research methods",
+      "tags": [
+        "Atlas",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM"
+      ],
+      "why_it_matters": "A strong reasoning teacher assigns a solution log probability of −2 and a comparison teacher −5, giving a relative score of +3 before any regularization. This is an illustrative score, not a correctness label.",
+      "caveat": "A high contrastive reward does not guarantee correctness; both teachers can share errors or reward artifacts. The objective and regularization matter, and the term is not synonymous with contrastive representation learning.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2612.15491",
+      "publication_date": "2026-12-09",
+      "discovered_at": "2026-12-10T14:24:30Z",
+      "added_to_atlas_at": "2026-12-14T15:30:05Z",
+      "catalog_path": "terms/MLD-1348-contrastive-distillation.html",
+      "source_record_id": "term-proposal:contrastive-distillation:2026-12-10"
+    },
+    {
+      "id": "MLD-1349",
+      "title": "Coreset",
+      "summary": "A compact, sometimes weighted representation of a dataset designed to approximate a specified learning or optimization objective on the full dataset.",
+      "category": "research methods",
+      "tags": [
+        "Atlas",
+        "ML",
+        "DL"
+      ],
+      "why_it_matters": "To estimate a squared-error objective over the scalar observations 0, 0, 2, 2, keep 0 and 2 with weight 2 each. The weighted objective is exactly the original objective for every scalar center.",
+      "caveat": "Coresets depend on the target objective, assumptions and approximation criterion; arbitrary downsampling does not give a guarantee. Rare groups and distribution shift can cause failures.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/1708.00489",
+      "discovered_at": "2026-12-14T14:09:31Z",
+      "added_to_atlas_at": "2026-12-14T19:26:46Z",
+      "catalog_path": "terms/MLD-1349-coreset.html",
+      "source_record_id": "term-proposal:coreset",
+      "publication_date": "2017-08-01"
+    },
+    {
+      "id": "MLD-1350",
+      "title": "Batch Bayesian optimization",
+      "summary": "Bayesian optimization that selects multiple costly evaluations before receiving their results, using a probabilistic surrogate and a batch acquisition rule.",
+      "category": "research methods",
+      "tags": [
+        "Atlas",
+        "ML"
+      ],
+      "why_it_matters": "Choose four learning-rate and regularization settings for concurrent training jobs, then update the surrogate using all four validation scores.",
+      "caveat": "Parallel execution can shorten elapsed time without improving sample efficiency. Correlated candidates, stale feedback, expensive acquisition and miscalibrated uncertainty can erase gains.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2010/hash/e702e51da2c0f5be4dd354bb3e295d37-Abstract.html",
+      "discovered_at": "2026-12-14T14:09:31Z",
+      "added_to_atlas_at": "2026-12-14T19:26:46Z",
+      "catalog_path": "terms/MLD-1350-batch-bayesian-optimization.html",
+      "source_record_id": "term-proposal:batch-bayesian-optimization"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

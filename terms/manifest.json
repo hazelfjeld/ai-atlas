@@ -36,7 +36,7 @@
   },
   "MLD-0008": {
     "path": "terms/MLD-0008-acquisition-function.html",
-    "sha256": "a1eb4531fc25f035dabc43dc9feb0314d1e23117c657fa994503421e59b5ecc5",
+    "sha256": "b5524a04194ceb5901d145c794aa9136aac800a1b4aa5f9ee26a4e8984d89c1f",
     "expanded": false
   },
   "MLD-0009": {
@@ -86,7 +86,7 @@
   },
   "MLD-0018": {
     "path": "terms/MLD-0018-active-learning.html",
-    "sha256": "f5c258f5409a19c3f5e378a42c34fd366682e5dec66300e2db9ae34c0b3457d8",
+    "sha256": "b84104484a884b290fe8faa256e1c93d3aa53cf3e35951b662a81f794dfc1a16",
     "expanded": false
   },
   "MLD-0019": {
@@ -516,7 +516,7 @@
   },
   "MLD-0104": {
     "path": "terms/MLD-0104-bayesian-optimization.html",
-    "sha256": "66f32f85dc3476efd8a9343c2ae46e96c1ad6b13fa7c8c7bb0bb01ca4ef42cdd",
+    "sha256": "e0d23e77c18131c5754ec2e410c11357334aa8a7ac1c61036548892862535f2f",
     "expanded": false
   },
   "MLD-0105": {
@@ -2266,7 +2266,7 @@
   },
   "MLD-0454": {
     "path": "terms/MLD-0454-gaussian-process.html",
-    "sha256": "486f763d89c5ab1af4b8f06338f22668fa6bd944d00975704f6fe33cdb620502",
+    "sha256": "edc4cea65e670e1600aed1316ce4821f8bfb648381c4d948533b1c7df7955cd0",
     "expanded": false
   },
   "MLD-0455": {
@@ -5356,7 +5356,7 @@
   },
   "MLD-1072": {
     "path": "terms/MLD-1072-sampling.html",
-    "sha256": "aada8dcaeea7f7b6b25357d723cab2421b0ccc26ba9698b2c62627e0fcf922a4",
+    "sha256": "4a45f6120d1fd871a07f80bc20c39d1741cff9a0333476d4a8a7f92642f17b91",
     "expanded": false
   },
   "MLD-1073": {
@@ -6416,7 +6416,7 @@
   },
   "MLD-1284": {
     "path": "terms/MLD-1284-uncertainty-sampling.html",
-    "sha256": "de6a6b9627ede7407472b804b5aba7c367801a8eeb756ec83712d33f14b7db9b",
+    "sha256": "15320a4e7862727f47fa6a67e54e8b969fd31ee6968a130844a6ed257f00bb7b",
     "expanded": false
   },
   "MLD-1285": {
@@ -6737,6 +6737,16 @@
   "MLD-1348": {
     "path": "terms/MLD-1348-contrastive-distillation.html",
     "sha256": "e6e858e0b634f9697af46a50c6aa4a3830732428f40b0b7c1a706cf5fca0f86f",
+    "expanded": true
+  },
+  "MLD-1349": {
+    "path": "terms/MLD-1349-coreset.html",
+    "sha256": "f090fde9939d495b59b614a071f46220a3cbd2e5ef960b4490dd3bf9f99c1aae",
+    "expanded": true
+  },
+  "MLD-1350": {
+    "path": "terms/MLD-1350-batch-bayesian-optimization.html",
+    "sha256": "4a4e290ed1063bc7abe59b4e8a47546a3a3008d0b4c5506f0463bdd0f24f9683",
     "expanded": true
   }
 }
