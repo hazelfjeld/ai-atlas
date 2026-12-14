@@ -3777,8 +3777,8 @@
       "source_batch_bytes": 44948,
       "edition_date": "2026-12-14",
       "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_archive_source_dedup_primary_source_review",
-      "status": "partially_published_11_news_5_catalog_deferred_pending_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "partially_published_11_news_5_catalog_deferred_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-14-v2",
       "accepted_news_ids": [
         "ai-news-aleph-alpha-bienenelfe-mini-2026-12-12",
@@ -3833,9 +3833,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-14T14:26:10Z",
           "note": "SHA-256 2a0c6ffaaac022b968c3809c331d742f1de9e7114c78709f4905e193eeed9910, 31664 UTF-8 bytes. Prior verified clock unchanged until hosted checks pass."
+        },
+        {
+          "edition": "2026-12-14-v2",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main a14d3390d67741b16b828c73a9ccd9a5d404169f: Cloudflare workflow 49309032417 attempt 2 passed both validate and production jobs, including exact deployed assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 49309032358 passed reproducible generated pages and offline fallback plus GitHack served bytes. Edition SHA-256 2a0c6ffaaac022b968c3809c331d742f1de9e7114c78709f4905e193eeed9910, 31664 UTF-8 bytes. Independent direct retrieval unavailable.",
+          "verified_at": "2026-12-14T16:02:14Z"
         }
       ],
-      "production_verified_at": null
+      "production_verified_at": "2026-12-14T16:02:14Z",
+      "production_verified_revision": 2,
+      "last_verified_at": "2026-12-14T16:02:14Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-14&revision=2",
+      "production_commit": "a14d3390d67741b16b828c73a9ccd9a5d404169f",
+      "production_workflow_run_id": 49309032417,
+      "githack_workflow_run_id": 49309032358,
+      "verification_scope": "Exact main a14d3390d67741b16b828c73a9ccd9a5d404169f: Cloudflare workflow 49309032417 attempt 2 passed both validate and production jobs, including exact deployed assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 49309032358 passed reproducible generated pages and offline fallback plus GitHack served bytes. Edition SHA-256 2a0c6ffaaac022b968c3809c331d742f1de9e7114c78709f4905e193eeed9910, 31664 UTF-8 bytes. Independent direct retrieval unavailable."
     }
   ]
 }

@@ -563,7 +563,7 @@
       "published_at": "2026-12-14T14:26:10Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-14T10:54:38Z",
-  "status": "edition_revision_2_pending_production_verification",
-  "coverage_note": "2026-12-14 v2 pending production verification: 11 source-reviewed reports (8 same-day listings, 3 catch-up), one previously verified f-DP concept retained, five catalog proposals deferred; partial coverage."
+  "last_successful_publish_at": "2026-12-14T16:02:14Z",
+  "status": "edition_revision_2_production_verified",
+  "coverage_note": "2026-12-14 v2 production verified: 11 reviewed reports, 1 previously published concept; partial source coverage, 5 catalog proposals deferred. Exact Cloudflare and GitHack verification completed."
 }
