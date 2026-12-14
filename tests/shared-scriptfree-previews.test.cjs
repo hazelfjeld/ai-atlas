@@ -74,7 +74,9 @@ test('catalog-only certified editions keep native news and archive shortcuts ind
   assert.notEqual(entry.path,newest.path);
   assert.ok(edition.news.length>0);
   assert.ok(h.includes('href="'+newest.path+'"'));
-  assert.ok(!h.includes('data-edition-date="'+newest.date+'"'));
+  // A catalog-only revision may share a calendar date with an earlier news revision.
+  assert.ok(h.includes('data-edition-date="'+edition.edition_date+'"'));
+  if(newest.date!==edition.edition_date)assert.ok(!h.includes('data-edition-date="'+newest.date+'"'));
  }
 });
 test('research shares native cards and preserves script-free source/archive links',()=>{
