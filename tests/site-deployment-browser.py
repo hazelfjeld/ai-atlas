@@ -1890,6 +1890,22 @@ with sync_playwright() as p:
                 native_page.wait_for_url('**/index.html#/overview')
                 check('new concept mobile menu navigates to Discover without scripts ' + scheme,
                       native_page.locator('main h1').first.inner_text() == 'Discover')
+            if width in (768, 1280):
+                # The shared rail footer must not inherit the local editorial
+                # nav row padding, which wraps its coverage link at desktop sizes.
+                for route in ('index.html#/overview', 'research.html', 'technologies.html',
+                              'playbooks.html', 'about.html', 'hardware-review.html',
+                              'terms/index.html', 'technology/index.html',
+                              'terms/MLD-1339-worst-group-accuracy.html',
+                              'technology/TECH-0216-pytorch.html'):
+                    native_page.goto(base + route)
+                    coverage = native_page.locator('.sidebar-bottom > a')
+                    check('shared rail coverage link geometry ' + route + ' ' + scheme + ' ' + str(width),
+                          coverage.count() == 1 and coverage.evaluate("""el => {
+                              const css = getComputedStyle(el);
+                              return css.padding === '0px' && css.justifyContent === 'flex-start'
+                                  && Math.abs(el.getBoundingClientRect().height - 44) < 1;
+                          }"""))
         native_ctx.close()
     page.set_viewport_size({'width':1440, 'height':1000})
     page.goto(base + 'index.html#/overview')

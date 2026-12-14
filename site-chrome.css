@@ -1470,6 +1470,9 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
 .sidebar-bottom .snapshot small{display:block;font-size:10px;color:#9baa9d;margin-top:3px}
 .sidebar-bottom p{font:15px/1.6 Georgia,serif;color:#a7b4a8;margin:12px 0 8px}
 .sidebar-bottom>a{display:flex;align-items:center;min-height:44px;font-size:11px;line-height:1.4;color:#bdcbbc}
+/* The shared rail footer is not a local page navigation row. Reset inherited
+   editorial nav padding and justification on both workspace rail variants. */
+:is(.app-shell > .sidebar,nav.site-chrome) .sidebar-bottom>a{padding:0;justify-content:flex-start}
 .sidebar-actions{display:flex;justify-content:space-between;align-items:center;margin-top:12px;color:#859888;font-size:10px}
 .sidebar-actions .icon-button{border-color:#435446;color:#d2dfd3;background:none}
 @media(min-width:651px){
