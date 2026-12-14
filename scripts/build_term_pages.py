@@ -39,15 +39,14 @@ def shell(title, body, path, description, structured=None, *, native_concept_art
     # All concept detail pages now ship the same eight mobile secondary links
     # as the A-Z directory and technology profiles, even without JavaScript.
     # Read the article h1 into the shared, script-free workspace title before any JavaScript enhancement.
-    # All 1,345 existing concept references use the shared first-paint rail.
-    # Keep the threshold pinned to the preserved catalog for repeatable builds.
-    # The first 420 preserved concept IDs now have contextual script-free mobile
-    # toggles. Migrate the remaining reference IDs only with their matching
-    # generated HTML and manifest checksums, never via a JS-only override.
-    first_paint_reference = (path.startswith('terms/MLD-') and
-                             int(path[10:14]) <= 1345)
+    # Every newly generated concept gets the shared rail from its first build.
+    # Preserve the historical mobile-label cohort byte-for-byte; new IDs
+    # receive contextual mobile labels rather than inheriting the legacy gap.
+    first_paint_reference = path.startswith('terms/MLD-')
+    contextual_reference = (first_paint_reference and
+                            not 420 < int(path[10:14]) <= 1345)
     directory_nav = render_directory_nav('../', (None if path == 'terms/index.html' else 'Concept dictionary'), canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, secondary_current=('encyclopedia' if path == 'terms/index.html' else None), page_label=('Concept encyclopedia' if path == 'terms/index.html' else title), topbar_title=('Concept encyclopedia' if path == 'terms/index.html' else title), rail_bottom=(path == 'terms/index.html' or expanded_concept or first_paint_reference), first_paint_context=(path == 'terms/index.html' or expanded_concept or
-                                      (first_paint_reference and int(path[10:14]) <= 420)))
+                                      contextual_reference))
     if expanded_concept or first_paint_reference:
         assert directory_nav.count('class="sidebar-bottom site-chrome__bottom"') == 1, path
     elif path.startswith('terms/MLD-'):
@@ -133,7 +132,8 @@ def main():
     intro = render_directory_hero('CONCEPT ENCYCLOPEDIA', 'Follow the connections.', f'{len(terms):,} permanent reference pages · {len(guides)} expanded guides. Every reference page preserves its original definition, example, caveat, context and sources. The remaining detailed expansions are visibly pending.')
     intro += section('Start with an expanded guide', links(list(guides)))
     intro += section('All concepts, A–Z', links([t['id'] for t in sorted(terms, key=lambda r: r['term'].casefold())]))
-    (out / 'index.html').write_bytes(shell('AI Concept Dictionary: 1,345 Terms', intro, 'terms/index.html', 'Explore 1,345 AI, machine learning and language-model concepts with definitions, examples, caveats, sources and connected technology profiles.', {'@context':'https://schema.org','@type':'DefinedTermSet','name':'AI Updates Concept Dictionary','url':absolute('terms/index.html'),'description':f'{len(terms):,} preserved concept references and {len(guides)} expanded educational guides.'}).encode())
+    term_count = f'{len(terms):,}'
+    (out / 'index.html').write_bytes(shell(f'AI Concept Dictionary: {term_count} Terms', intro, 'terms/index.html', f'Explore {term_count} AI, machine learning and language-model concepts with definitions, examples, caveats, sources and connected technology profiles.', {'@context':'https://schema.org','@type':'DefinedTermSet','name':'AI Updates Concept Dictionary','url':absolute('terms/index.html'),'description':f'{len(terms):,} preserved concept references and {len(guides)} expanded educational guides.'}).encode())
     p = ROOT / 'publication.json'
     publication = json.loads(p.read_bytes())
     publication['encyclopedia'] = {'imported_term_count': len(terms), 'linked_term_count': len(terms), 'detailed_page_count': len(guides), 'editorially_reviewed_guide_count': len(guides), 'reviewed_on': max((g['reviewed_on'] for g in guides.values()), default=publication['snapshot_date']), 'page_manifest': 'terms/manifest.json'}

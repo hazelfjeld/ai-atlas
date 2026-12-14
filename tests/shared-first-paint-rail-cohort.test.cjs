@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
+const { execFileSync } = require('node:child_process');
 const root = path.join(__dirname, '..');
 const read = p => fs.readFileSync(path.join(root, p), 'utf8');
 const manifest = JSON.parse(read('terms/manifest.json'));
@@ -14,8 +15,7 @@ const links = html => {
 };
 
 test('concept references through MLD-1345 share Discover first-paint rail without scripts', () => {
-  assert.match(read('scripts/build_term_pages.py'), /int\(path\[10:14\]\) <= 1345/,
-    'deterministic reference builder must preserve the migrated cohort');
+  // Verify the actual original generated pages, not a hard-coded upper bound in the builder.
   const technology = read('technology/TECH-0216-pytorch.html');
   assert.ok(read('index.html').includes('class="sidebar-bottom"'),
     'Discover exposes reference sidebar bottom');
@@ -39,6 +39,32 @@ test('concept references through MLD-1345 share Discover first-paint rail withou
     assert.ok(html.includes('<a class="skip" href="#main">'), id);
     assert.ok(html.includes('href="../terms/index.html" data-search-route="../index.html#/search"'), id);
   }
-  assert.equal(Object.keys(manifest).length, 1345,
-    'all original stable concept IDs remain present after completing the migration');
+  for (let i = 1; i <= 1345; i++) {
+    assert.ok(manifest['MLD-' + String(i).padStart(4, '0')], 'preserved original concept ' + i);
+  }
+  assert.equal(Object.keys(manifest).length, JSON.parse(read('publication.json')).published_counts.terms,
+    'manifest covers every published concept, including future additions');
+});
+
+test('new concept references use the shared native rail and contextual mobile toggle at generation time', () => {
+  const script = [
+    'import sys',
+    'sys.path.insert(0, "scripts")',
+    'from build_term_pages import shell, render_reference_breadcrumb',
+    'title = "Future test concept"',
+    'body = render_reference_breadcrumb("Concept encyclopedia", title) + \'<header class="hero"><h1>Future test concept</h1></header>\'',
+    'html = shell(title, body, "terms/MLD-1346-future-test-concept.html", "Synthetic generator regression fixture", native_concept_article=True)',
+    'assert html.count(\'class="sidebar-bottom site-chrome__bottom"\') == 1',
+    'assert html.count(\'aria-label="Toggle navigation · Future test concept"\') == 1',
+    'assert html.count(\'<main class="term-shell">\') == 1',
+    'assert html.count(\'<footer class="site-chrome__footer">\') == 1',
+  ].join('\n');
+  execFileSync('python3', ['-c', script], {cwd:root, stdio:'pipe'});
+});
+
+test('dictionary metadata reflects the published catalog count', () => {
+  const count = Object.keys(manifest).length.toLocaleString('en-US');
+  assert.ok(read('terms/index.html').includes('AI Concept Dictionary: ' + count + ' Terms'));
+  assert.ok(read('terms/index.html').includes('Explore ' + count + ' AI, machine learning'));
+  assert.match(read('scripts/build_term_pages.py'), /term_count = f'\{len\(terms\):,\}'/);
 });
