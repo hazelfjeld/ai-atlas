@@ -33,3 +33,24 @@ test('shared hydration identifies reference parent sections, not article pages',
   assert.deepEqual(simulate({desktopHref:''}), ['page','page']);
   assert.ok(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8').includes(helper));
 });
+
+// The article breadcrumb is the actual current page. Both independent
+// navigation landmarks point to the parent workspace from first paint.
+test('every generated detail article identifies its parent workspace before scripts load',()=>{
+  const path=require('node:path');
+  for(const [dir,re,parent] of [['terms',/^MLD-.*\.html$/,'dictionary'],['technology',/^TECH-.*\.html$/,'technologies']]){
+    const files=fs.readdirSync(dir).filter(name=>re.test(name));
+    assert.ok(files.length>0);
+    for(const file of files){
+      const html=fs.readFileSync(path.join(dir,file),'utf8');
+      for(const selector of ['<nav class="site-mobile-chrome__menu"','<nav class="site-chrome term-nav"']){
+        const start=html.indexOf(selector);assert.ok(start>=0,file);
+        const nav=html.slice(start,html.indexOf('</nav>',start));
+        assert.equal((nav.match(/aria-current=/g)||[]).length,1,file);
+        assert.ok(nav.includes('href="../index.html#/'+parent+'" aria-current="location"'),file);
+        assert.ok(!nav.includes('aria-current="page"'),file);
+      }
+      assert.match(html,/<p class="breadcrumb-links">[^<]*(?:<[^>]+>[^<]*<\/a>[^<]*)*<span aria-current="page">[^<]+<\/span><\/p>/,file);
+    }
+  }
+});

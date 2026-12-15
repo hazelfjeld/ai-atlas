@@ -1381,13 +1381,13 @@ test('MLD-0915–1345 use the deterministic shared first-paint rail', () => {
     assert.equal(crypto.createHash('sha256').update(html).digest('hex'), entry.sha256, id);
     assert.equal((html.match(/sidebar-bottom site-chrome__bottom/g) || []).length, 1, id);
     const actualLinks = '<div class="site-chrome__links">' + html.split('<div class="site-chrome__links">')[1]?.split('</div>')[0] + '</div>';
-    const withoutActive = markup => markup.replaceAll(' aria-current="page"', '');
+    const withoutActive = markup => markup.replaceAll(' aria-current="location"', '');
     assert.equal(withoutActive(actualLinks), withoutActive(links),
       id + ' must retain canonical primary routes and labels');
     assert.ok(html.includes('Coverage & collection status'), id + ' needs live sources link');
     assert.ok(html.indexOf('<nav class="site-chrome term-nav"') < html.indexOf('<main class="term-shell">'));
     const desktopNav = html.split('<nav class="site-chrome term-nav"')[1]?.split('</nav>')[0];
-    assert.equal((desktopNav.match(/aria-current="page">Concept dictionary/g) || []).length, 1,
+    assert.equal((desktopNav.match(/aria-current="location">Concept dictionary/g) || []).length, 1,
       id + ' must have one desktop active section');
   }
   assert.equal(Object.keys(manifest).length, JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'publication.json'), 'utf8')).published_counts.terms,

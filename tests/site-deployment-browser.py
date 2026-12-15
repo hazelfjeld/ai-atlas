@@ -1865,7 +1865,7 @@ with sync_playwright() as p:
                   scheme + ' ' + str(width),
                   native_nav.count() == 1
                   and native_nav.locator('.site-chrome__links a').all_text_contents() == shared_labels
-                  and native_nav.locator('.site-chrome__links a[aria-current="page"]').inner_text() == 'Concept dictionary'
+                  and native_nav.locator('.site-chrome__links a[aria-current="location"]').inner_text() == 'Concept dictionary'
                   and lower.count() == 1
                   and lower.locator('a[href="../index.html#/sources"]').count() == 1
                   and native_page.locator('body > main.term-shell').count() == 1
@@ -1883,7 +1883,7 @@ with sync_playwright() as p:
                           route + ' ' + scheme + ' ' + str(width),
                           final_nav.count() == 1
                           and final_nav.locator('.site-chrome__links a').all_text_contents() == shared_labels
-                          and final_nav.locator('.site-chrome__links a[aria-current="page"]').inner_text() == 'Concept dictionary'
+                          and final_nav.locator('.site-chrome__links a[aria-current="location"]').inner_text() == 'Concept dictionary'
                           and final_bottom.count() == 1
                           and final_bottom.locator('a[href="../index.html#/sources"]').count() == 1
                           and native_page.locator('body > main.term-shell').count() == 1

@@ -670,7 +670,8 @@ test('all generated technology profiles use shared directory chrome with native 
       .replace(' data-page-label="Technology profiles"', ' data-page-label="' + heading + '"')
       .replace('<span class="site-mobile-chrome__title">Technology profiles</span>',
         '<span class="site-mobile-chrome__title">' + heading + '</span>')
-      .replace('aria-label="Toggle navigation · Technology profiles"', 'aria-label="Toggle navigation · ' + heading + '"');
+      .replace('aria-label="Toggle navigation · Technology profiles"', 'aria-label="Toggle navigation · ' + heading + '"')
+      .replaceAll('aria-current="page">Technology profiles', 'aria-current="location">Technology profiles');
     assert.equal(landingNav(html), detailFrame, file);
     assert.equal((html.match(/class="sidebar-bottom site-chrome__bottom"/g)||[]).length, 1,
       file + ' renders the same script-free lower rail as the directory');
@@ -683,7 +684,7 @@ test('all generated technology profiles use shared directory chrome with native 
     assert.equal((html.match(/class="site-chrome__more"/g) || []).length, 1, file);
   }
   const generator = read('scripts/build_seo.py');
-  assert.ok(generator.includes("render_directory_nav(prefix, 'Technology profiles', canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, page_label=('Technology profiles' if path == 'technology/index.html' else article_title), topbar_title=('Technology profiles' if path == 'technology/index.html' else article_title), rail_bottom=True, first_paint_context=True) if path.startswith('technology/')"));
+  assert.ok(generator.includes("render_directory_nav(prefix, 'Technology profiles', canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, page_label=('Technology profiles' if path == 'technology/index.html' else article_title), topbar_title=('Technology profiles' if path == 'technology/index.html' else article_title), rail_bottom=True, first_paint_context=True, current_kind=('page' if path == 'technology/index.html' else 'location')) if path.startswith('technology/')"));
   assert.ok(generator.includes("DIRECTORY_MOBILE_CSS if path.startswith('technology/')"));
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes('/* Native, script-free reference pages: readable two-column touch navigation on phones.'));
 });
@@ -714,7 +715,7 @@ test('all published concept details share the same script-free primary and secon
                 'href="../terms/index.html">Concept encyclopedia')
     // Detail pages remain members of the parent dictionary workspace.
     .replaceAll('href="../index.html#/dictionary">Concept dictionary',
-                'href="../index.html#/dictionary" aria-current="page">Concept dictionary');
+                'href="../index.html#/dictionary" aria-current="location">Concept dictionary');
   const guides = JSON.parse(read('content/term-guides.json'));
   assert.equal(Object.keys(guides).length, JSON.parse(read('publication.json')).encyclopedia.detailed_page_count);
   const manifest = JSON.parse(read('terms/manifest.json'));
@@ -758,9 +759,10 @@ test('all published concept details share the same script-free primary and secon
     const links = html.match(/<div class="site-chrome__links">([\s\S]*?)<\/div>/)?.[1];
     assert.ok(links, id);
     assert.deepEqual([...links.matchAll(/<a [^>]+>([^<]+)<\/a>/g)].map(x => x[1]), names, id);
-    assert.equal((links.match(/aria-current="page"/g) || []).length, 1, id);
+    assert.equal((links.match(/aria-current="location"/g) || []).length, 1, id);
+    assert.equal((links.match(/aria-current="page"/g) || []).length, 0, id);
   }
-  assert.ok(generator.includes("directory_nav = render_directory_nav('../', (None if path == 'terms/index.html' else 'Concept dictionary'), canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, secondary_current=('encyclopedia' if path == 'terms/index.html' else None), page_label=('Concept encyclopedia' if path == 'terms/index.html' else title), topbar_title=('Concept encyclopedia' if path == 'terms/index.html' else title), rail_bottom=(path == 'terms/index.html' or expanded_concept or first_paint_reference), first_paint_context=True)"));
+  assert.ok(generator.includes("directory_nav = render_directory_nav('../', (None if path == 'terms/index.html' else 'Concept dictionary'), canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, secondary_current=('encyclopedia' if path == 'terms/index.html' else None), page_label=('Concept encyclopedia' if path == 'terms/index.html' else title), topbar_title=('Concept encyclopedia' if path == 'terms/index.html' else title), rail_bottom=(path == 'terms/index.html' or expanded_concept or first_paint_reference), first_paint_context=True, current_kind=(\"location\" if first_paint_reference else \"page\"))"));
   assert.ok(generator.includes('directory_css = DIRECTORY_MOBILE_CSS'));
 });
 
@@ -919,8 +921,8 @@ test('both generated catalog directories share Discover navigation and the nativ
     assert.ok(html.includes('THE FRONTIER, IN CONTEXT'), route);
   }
   const termGenerator=read('scripts/build_term_pages.py'), techGenerator=read('scripts/build_seo.py');
-  assert.ok(termGenerator.includes("render_directory_nav('../', (None if path == 'terms/index.html' else 'Concept dictionary'), canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, secondary_current=('encyclopedia' if path == 'terms/index.html' else None), page_label=('Concept encyclopedia' if path == 'terms/index.html' else title), topbar_title=('Concept encyclopedia' if path == 'terms/index.html' else title), rail_bottom=(path == 'terms/index.html' or expanded_concept or first_paint_reference), first_paint_context=True)"));
-  assert.ok(techGenerator.includes("render_directory_nav(prefix, 'Technology profiles', canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, page_label=('Technology profiles' if path == 'technology/index.html' else article_title), topbar_title=('Technology profiles' if path == 'technology/index.html' else article_title), rail_bottom=True, first_paint_context=True)"));
+  assert.ok(termGenerator.includes("render_directory_nav('../', (None if path == 'terms/index.html' else 'Concept dictionary'), canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, secondary_current=('encyclopedia' if path == 'terms/index.html' else None), page_label=('Concept encyclopedia' if path == 'terms/index.html' else title), topbar_title=('Concept encyclopedia' if path == 'terms/index.html' else title), rail_bottom=(path == 'terms/index.html' or expanded_concept or first_paint_reference), first_paint_context=True, current_kind=(\"location\" if first_paint_reference else \"page\"))"));
+  assert.ok(techGenerator.includes("render_directory_nav(prefix, 'Technology profiles', canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, page_label=('Technology profiles' if path == 'technology/index.html' else article_title), topbar_title=('Technology profiles' if path == 'technology/index.html' else article_title), rail_bottom=True, first_paint_context=True, current_kind=('page' if path == 'technology/index.html' else 'location'))"));
   assert.ok(read('scripts/site_chrome.py').includes('DIRECTORY_MOBILE_CSS'));
   assert.match(read('site-chrome.css'), /\.site-mobile-chrome__menu a\{[^}]*min-height:44px/);
 });
@@ -1349,7 +1351,8 @@ test('generated reference workspace labels use the selected canonical rail on fi
         assert.equal((html.match(/href="\.\.\/terms\/index\.html" aria-current="location"/g) || []).length, 2,
           'Both native navigation landmarks must identify the encyclopedia only');
       } else {
-        assert.ok(html.includes('href="../index.html#/' + view + '" aria-current="page">' + label + '</a>'), route);
+        const current = route.endsWith('/index.html') ? 'page' : 'location';
+        assert.ok(html.includes('href="../index.html#/' + view + '" aria-current="' + current + '">' + label + '</a>'), route);
       }
       assert.equal((html.match(/class="site-chrome__links"/g) || []).length, 1, route);
     }

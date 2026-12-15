@@ -33,7 +33,8 @@ test('concept references through MLD-1345 share Discover first-paint rail withou
     assert.equal((rail.match(/sidebar-bottom site-chrome__bottom/g) || []).length, 1, id);
     assert.ok(rail.includes('href="../index.html#/sources"'), id);
     assert.deepEqual(links(html), expectedLabels, id + ' has canonical Discover link order');
-    assert.ok(rail.includes('aria-current="page"'), id);
+    assert.ok(rail.includes('aria-current="location">Concept dictionary'), id);
+    assert.ok(!rail.includes('aria-current="page"'), id + ' parent is not the article URL');
     assert.equal((html.match(/<main\b/g) || []).length, 1, id);
     assert.equal((html.match(/<footer\b/g) || []).length, 1, id);
     assert.ok(html.includes('<a class="skip" href="#main">'), id);
