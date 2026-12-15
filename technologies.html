@@ -61,7 +61,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 </style>
 <link rel="stylesheet" href="brand.css">
 <link rel="stylesheet" href="site-chrome.css">
-<script src="site-theme.js"></script>
+<script src="site-theme.js"></script><script data-atlas-theme-fallback>(function(){
+  var root=document.documentElement;
+  if(root.classList.contains('atlas-enhanced'))return;
+  if(location.hostname==='raw.githack.com'||location.hostname==='rawcdn.githack.com')return;
+  try{var theme=localStorage.getItem('atlas.theme');
+    if(theme==='dark'||theme==='light')root.dataset.theme=theme;
+  }catch(_){/* Keep the existing system appearance fallback. */}
+})();</script>
 <!-- seo:start -->
 <title>Search AI Tools &amp; Technologies | AI Updates</title>
 <meta name="description" content="Search and compare 303 AI technology profiles by workload, strengths, runtime and tradeoffs. Explore linked concepts and original sources.">

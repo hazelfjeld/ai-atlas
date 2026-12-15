@@ -657,6 +657,26 @@ def sync_discover_hash_context(html):
     return html
 
 
+def render_shared_theme_bootstrap(prefix=""):
+    """Keep the saved appearance if the parser-blocking shared script fails.
+
+    Generate one tiny fallback for the root workspaces. It deliberately
+    does not advertise enhanced navigation; the real script owns that state.
+    """
+    return f'<script src="{prefix}site-theme.js"></script>' + "<script data-atlas-theme-fallback>(function(){\n  var root=document.documentElement;\n  if(root.classList.contains('atlas-enhanced'))return;\n  if(location.hostname==='raw.githack.com'||location.hostname==='rawcdn.githack.com')return;\n  try{var theme=localStorage.getItem('atlas.theme');\n    if(theme==='dark'||theme==='light')root.dataset.theme=theme;\n  }catch(_){/* Keep the existing system appearance fallback. */}\n})();</script>"
+
+
+def ensure_shared_theme_bootstrap(html, prefix=""):
+    original = f'<script src="{prefix}site-theme.js"></script>'
+    complete = render_shared_theme_bootstrap(prefix)
+    assert html.count(original) == 1, "Missing or duplicated shared theme script"
+    if complete in html:
+        assert html.count('data-atlas-theme-fallback') == 1
+        return html
+    assert 'data-atlas-theme-fallback' not in html, "Unexpected theme fallback"
+    return html.replace(original, complete, 1)
+
+
 def normalize_discover_sidebar(html, term_count, tech_count):
     """Normalize the shared semantic desktop rail and canonical Discover links.
 
@@ -738,7 +758,7 @@ def normalize_discover_sidebar(html, term_count, tech_count):
         r'<footer class="main-footer site-chrome__footer">[\s\S]*?</footer>',
         lambda match: group_editorial_footer(match.group(0)), normalized)
     assert count == 1, 'Discover global footer missing or duplicated'
-    return sync_discover_hash_context(normalized)
+    return ensure_shared_theme_bootstrap(sync_discover_hash_context(normalized))
 
 
 
@@ -967,4 +987,4 @@ def normalize_standalone_chrome(html, path):
         assert normalized.count(charset) == 1, path
         normalized = normalized.replace(charset, charset + '\n' + dual_scheme, 1)
     assert normalized.count(dual_scheme) == 1, path
-    return ensure_skip_destination_focusable(migrate_legacy_article_landmark(normalized, path), path)
+    return ensure_shared_theme_bootstrap(ensure_skip_destination_focusable(migrate_legacy_article_landmark(normalized, path), path))

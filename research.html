@@ -17,7 +17,14 @@
 @media print{.research-mobile-topbar,.research-local-nav{display:none}}
 </style><link rel="stylesheet" href="site-chrome.css">
 <style>html.atlas-research-ready #scriptfree-research-catalog{display:none!important}</style>
-<script src="site-theme.js"></script>
+<script src="site-theme.js"></script><script data-atlas-theme-fallback>(function(){
+  var root=document.documentElement;
+  if(root.classList.contains('atlas-enhanced'))return;
+  if(location.hostname==='raw.githack.com'||location.hostname==='rawcdn.githack.com')return;
+  try{var theme=localStorage.getItem('atlas.theme');
+    if(theme==='dark'||theme==='light')root.dataset.theme=theme;
+  }catch(_){/* Keep the existing system appearance fallback. */}
+})();</script>
 
 <style>html:not(.atlas-research-ready):not(.atlas-research-pending-nav) .research-local-nav,html.atlas-research-failed .research-local-nav,html:not(.atlas-research-ready) .notice a[href="#coverage"],html:not(.atlas-research-reader-started) #loading-status{display:none!important}</style>
 <!-- seo:start -->

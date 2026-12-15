@@ -74,6 +74,27 @@ def has_visible_workspace_title(header, expected):
 
 with sync_playwright() as p:
     browser=p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH'),headless=True)
+    # A transport failure must not erase a saved appearance. Test the actual
+    # root pages with only the external shared script deliberately blocked;
+    # the regular hosted navigation assertions below remain unchanged.
+    if 'raw.githack.com' not in base and 'rawcdn.githack.com' not in base:
+        fallback_context = browser.new_context(color_scheme='light')
+        fallback_context.route('**/site-theme.js', lambda route: route.abort())
+        fallback_context.add_init_script("try { localStorage.setItem('atlas.theme', 'dark'); } catch (_) {}")
+        fallback_page = fallback_context.new_page()
+        fallback_page.set_viewport_size({'width':390,'height':844})
+        for route in ('research.html', 'whats-new.html', 'games.html'):
+            fallback_page.goto(base + route)
+            check(route + ' saved dark theme survives shared-script failure',
+                  fallback_page.evaluate("document.documentElement.dataset.theme === 'dark'"))
+            check(route + ' failed script does not claim navigation enhancement',
+                  not fallback_page.evaluate("document.documentElement.classList.contains('atlas-enhanced')"))
+            drawer = fallback_page.locator('details.site-mobile-chrome__nav')
+            check(route + ' failed-script native drawer remains unique', drawer.count() == 1)
+            drawer.locator(':scope > summary').press('Enter')
+            check(route + ' failed-script native drawer remains keyboard accessible',
+                  drawer.evaluate('el => el.open'))
+        fallback_context.close()
     static=browser.new_context(java_script_enabled=False)
     page=static.new_page()
     page.goto(base)

@@ -9,7 +9,14 @@
 @media(min-width:651px){.playbook-shell>main>.playbook-hero{margin-top:8px}}
 </style><link rel="stylesheet" href="brand.css">
 <link rel="stylesheet" href="site-chrome.css">
-<script src="site-theme.js"></script>
+<script src="site-theme.js"></script><script data-atlas-theme-fallback>(function(){
+  var root=document.documentElement;
+  if(root.classList.contains('atlas-enhanced'))return;
+  if(location.hostname==='raw.githack.com'||location.hostname==='rawcdn.githack.com')return;
+  try{var theme=localStorage.getItem('atlas.theme');
+    if(theme==='dark'||theme==='light')root.dataset.theme=theme;
+  }catch(_){/* Keep the existing system appearance fallback. */}
+})();</script>
 <!-- seo:start -->
 <title>AI Project Playbooks | AI Updates</title>
 <meta name="description" content="Explore 20 practical AI project playbooks with suggested technologies, first experiments, validation steps, caveats and linked source material.">

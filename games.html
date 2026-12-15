@@ -4,7 +4,14 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark">
 
 
-<script src="site-theme.js"></script>
+<script src="site-theme.js"></script><script data-atlas-theme-fallback>(function(){
+  var root=document.documentElement;
+  if(root.classList.contains('atlas-enhanced'))return;
+  if(location.hostname==='raw.githack.com'||location.hostname==='rawcdn.githack.com')return;
+  try{var theme=localStorage.getItem('atlas.theme');
+    if(theme==='dark'||theme==='light')root.dataset.theme=theme;
+  }catch(_){/* Keep the existing system appearance fallback. */}
+})();</script>
 <link rel="stylesheet" href="games.css">
 <script defer src="catalog-loader.js"></script><script defer src="core.js"></script><script defer src="games-core.js"></script><script defer src="games.js"></script>
 <link rel="stylesheet" href="brand.css">

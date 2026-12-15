@@ -12,7 +12,14 @@
 </style>
 <link rel="stylesheet" href="brand.css">
 <link rel="stylesheet" href="site-chrome.css">
-<script src="site-theme.js"></script>
+<script src="site-theme.js"></script><script data-atlas-theme-fallback>(function(){
+  var root=document.documentElement;
+  if(root.classList.contains('atlas-enhanced'))return;
+  if(location.hostname==='raw.githack.com'||location.hostname==='rawcdn.githack.com')return;
+  try{var theme=localStorage.getItem('atlas.theme');
+    if(theme==='dark'||theme==='light')root.dataset.theme=theme;
+  }catch(_){/* Keep the existing system appearance fallback. */}
+})();</script>
 <!-- seo:start -->
 <title>A Guided Tour of AI Updates</title>
 <meta name="description" content="Take a guided tour of AI Updates: concept guides, technology comparisons, safety evidence, Quiz and Match, and the reviewed daily edition archive.">

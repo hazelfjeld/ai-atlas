@@ -173,7 +173,14 @@ html:not(.atlas-daily-reader-started) :is(main > header .aside,#edition-status,m
 <!-- Match the shared scriptless-page enhancement contract: native edition
      links stay in ordinary HTML until an edition passes SHA-256, schema validation and rendering. Theme enhancement alone must not hide the recovery links. -->
 <style>html.atlas-daily-ready #scriptfree-daily-archive{display:none!important}</style>
-<script src="site-theme.js"></script>
+<script src="site-theme.js"></script><script data-atlas-theme-fallback>(function(){
+  var root=document.documentElement;
+  if(root.classList.contains('atlas-enhanced'))return;
+  if(location.hostname==='raw.githack.com'||location.hostname==='rawcdn.githack.com')return;
+  try{var theme=localStorage.getItem('atlas.theme');
+    if(theme==='dark'||theme==='light')root.dataset.theme=theme;
+  }catch(_){/* Keep the existing system appearance fallback. */}
+})();</script>
 
 <noscript><style>main > header .aside,#edition-status,main > .panel,#edition-content,.edition-footnotes{display:none!important}main > header#main{display:block}</style></noscript>
 <!-- seo:start -->

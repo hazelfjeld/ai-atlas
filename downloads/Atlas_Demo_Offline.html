@@ -4294,7 +4294,14 @@ function sharedCollectionEmpty(message, resetId) {
   panel.append(heading, description, reset);
   return panel;
 }
-</script>
+</script><script data-atlas-theme-fallback>(function(){
+  var root=document.documentElement;
+  if(root.classList.contains('atlas-enhanced'))return;
+  if(location.hostname==='raw.githack.com'||location.hostname==='rawcdn.githack.com')return;
+  try{var theme=localStorage.getItem('atlas.theme');
+    if(theme==='dark'||theme==='light')root.dataset.theme=theme;
+  }catch(_){/* Keep the existing system appearance fallback. */}
+})();</script>
 <noscript><style>.topbar > form.global-search{display:none!important}#catalog-loading{display:none!important}.topbar > noscript{display:flex;flex:1;min-width:0}.topbar > noscript > a.nojs-catalog-link{min-height:44px;max-width:365px}.topbar > noscript > a.nojs-catalog-link:focus-visible{outline:3px solid var(--focus);outline-offset:3px}.nojs-primary-routes{display:grid;gap:14px;margin:24px 0}.nojs-primary-routes>.notice{scroll-margin-top:76px}.nojs-primary-routes>.notice:not(:target){display:none!important}.nojs-primary-routes:not(:has(> .notice:target)){display:none!important}.nojs-primary-routes>.notice:target{outline:2px solid var(--focus);outline-offset:3px}.nojs-primary-routes>.notice [aria-level="1"]{font:400 clamp(28px,3vw,40px)/1.12 Georgia,'Times New Roman',serif;color:var(--ink);margin:0 0 .5em}body:has(.nojs-primary-routes>.notice:target) #page{display:none!important}</style></noscript>
 <!-- atlas-native-hash-context:begin -->
 <style>

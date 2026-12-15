@@ -13,7 +13,7 @@ import subprocess
 from xml.etree.ElementTree import Element, SubElement, tostring
 from site_seo import absolute, metadata, breadcrumbs, replace_head, technology_path, ORIGIN
 from build_term_pages import rows, term_path, external
-from site_chrome import render_directory_nav, DIRECTORY_MOBILE_CSS, STANDALONE_NAVS, normalize_standalone_chrome, ensure_footer_resources, normalize_discover_sidebar, sync_desktop_rail_icons_css, sync_app_primary_labels_js, ensure_skip_destination_focusable, native_directory_article_skip, render_directory_hero, sync_secondary_navigation_script, sync_native_catalog_counts_script, sync_native_catalog_counts_css, REFERENCE_LANDING_PATHS, REFERENCE_LANDING_HERO_CSS, wrap_reference_shell, render_reference_breadcrumb
+from site_chrome import render_shared_theme_bootstrap, render_directory_nav, DIRECTORY_MOBILE_CSS, STANDALONE_NAVS, normalize_standalone_chrome, ensure_footer_resources, normalize_discover_sidebar, sync_desktop_rail_icons_css, sync_app_primary_labels_js, ensure_skip_destination_focusable, native_directory_article_skip, render_directory_hero, sync_secondary_navigation_script, sync_native_catalog_counts_script, sync_native_catalog_counts_css, REFERENCE_LANDING_PATHS, REFERENCE_LANDING_HERO_CSS, wrap_reference_shell, render_reference_breadcrumb
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = {
@@ -153,7 +153,8 @@ def shell(title, description, path, body, structured=None, *, article_title=None
     # Detail pages supply their canonical h1 in the shared script-free workspace title.
     desktop_nav = render_directory_nav(prefix, 'Technology profiles', canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, page_label=('Technology profiles' if path == 'technology/index.html' else article_title), topbar_title=('Technology profiles' if path == 'technology/index.html' else article_title), rail_bottom=True, first_paint_context=True) if path.startswith('technology/') else (render_directory_nav(prefix, 'About', canonical_research=True, mobile_brand=True, page_label='About', topbar_title='About', native_secondary=True, mobile_secondary=True, rail_bottom=True, first_paint_context=True) if path == 'about.html' else nav(prefix))
     chrome_css = f'<link rel="stylesheet" href="{prefix}site-chrome.css">\n' if path == 'about.html' or path.startswith('technology/') else ''
-    theme_script = f'<script src="{prefix}site-theme.js"></script>' if path == 'about.html' or path.startswith('technology/') else ''
+    theme_script = (render_shared_theme_bootstrap(prefix) if path == 'about.html' else
+                    f'<script src="{prefix}site-theme.js"></script>' if path.startswith('technology/') else '')
     # About reuses the same Discover hero component. Keep legacy detail-page
     # typography unchanged for the 303 existing technology profiles.
     heading_rule = '' if path in ('about.html', 'technology/index.html') else '.term-shell h1{font:400 clamp(34px,6vw,58px)/1.12 Georgia,serif;letter-spacing:-.04em}'
