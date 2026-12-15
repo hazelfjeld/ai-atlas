@@ -386,7 +386,7 @@
   },
   "MLD-0078": {
     "path": "terms/MLD-0078-automatic-speech-recognition.html",
-    "sha256": "8c395c28fd48cf08cf07939d41cbcf221e1d9bea4611521601a2be13115e1da9",
+    "sha256": "adf319c590f9388bbde4d237b2128ee4bcfb4e45103fc3226caa3a73fc370905",
     "expanded": false
   },
   "MLD-0079": {
@@ -1551,7 +1551,7 @@
   },
   "MLD-0311": {
     "path": "terms/MLD-0311-diffusion-model.html",
-    "sha256": "31eab55b62511b2fe5fb12dcef899958182e3202ba0fa4f089d801980457da21",
+    "sha256": "f811b13a20d766c762eaff09fc5097ba27bd78884187fb8a88b7d979f9e251c8",
     "expanded": false
   },
   "MLD-0312": {
@@ -3136,7 +3136,7 @@
   },
   "MLD-0628": {
     "path": "terms/MLD-0628-latency.html",
-    "sha256": "14c38ca2a63fb535ee15f168238af953be8db1122115f3506a5a15e5cf0c0a90",
+    "sha256": "0ed69b31119a84d76a0a3ce64690b34bafe02054ea423825d8b027fd2d8f3f1f",
     "expanded": false
   },
   "MLD-0629": {
@@ -6141,7 +6141,7 @@
   },
   "MLD-1229": {
     "path": "terms/MLD-1229-text-to-speech.html",
-    "sha256": "f2e8fdad1c585ca030bf0dcd8112a69207d610ae78a87710827ce2014890a4f5",
+    "sha256": "fe5f903d9745e706e4683fe381a24fb7373c94d50987a19519b5abed8e2c384d",
     "expanded": false
   },
   "MLD-1230": {
@@ -6686,7 +6686,7 @@
   },
   "MLD-1338": {
     "path": "terms/MLD-1338-world-model.html",
-    "sha256": "6d31dab8f3bc4e51fd0b40cfe2f6a8dc77582cb44666e3aefe3e2f3eb3402752",
+    "sha256": "9f2a6e540030b3907863e7c9954b8f60470114d275b63f112ba6ce8cdae37daa",
     "expanded": false
   },
   "MLD-1339": {
@@ -6747,6 +6747,16 @@
   "MLD-1350": {
     "path": "terms/MLD-1350-batch-bayesian-optimization.html",
     "sha256": "4a4e290ed1063bc7abe59b4e8a47546a3a3008d0b4c5506f0463bdd0f24f9683",
+    "expanded": true
+  },
+  "MLD-1351": {
+    "path": "terms/MLD-1351-full-duplex-voice-interaction.html",
+    "sha256": "86f2173ebe1b9a5b306cce1511013b637ad705decbdf0d54537fb5fd0adbc4a3",
+    "expanded": true
+  },
+  "MLD-1352": {
+    "path": "terms/MLD-1352-covisibility-view-synthesis.html",
+    "sha256": "35e0d360f2547d7abf6064d7c31d34eb6529ea76d8379f77216f91c2178550f0",
     "expanded": true
   }
 }

@@ -577,9 +577,17 @@
       "bytes": 38196,
       "sha256": "4112f0590a3ca55f3127efeed9b102097fc67c22e38560b9041b5d2223bca68b",
       "published_at": "2026-12-14T19:26:46Z"
+    },
+    {
+      "date": "2026-12-14",
+      "revision": 5,
+      "path": "data/daily/editions/2026-12-14-v5.json",
+      "bytes": 40672,
+      "sha256": "4a9d90b50825601eece14f298fbd85e83cca5bd39bf831b4e2b5e39f23638b9b",
+      "published_at": "2026-12-15T01:02:43Z"
     }
   ],
   "last_successful_publish_at": "2026-12-15T01:25:08Z",
-  "status": "edition_revision_4_production_verified",
-  "coverage_note": "2026-12-14 v4 production verified by exact Cloudflare HTTP/browser and GitHack checks: 11 retained news reports and two additional established concepts; no fresh news collection."
+  "status": "edition_revision_5_pending_production_verification",
+  "coverage_note": "2026-12-14 v5 pending exact Cloudflare/GitHack/browser checks: 11 retained news reports and two additional established concepts; no fresh news collection."
 }

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "MLD-1351",
+    "term": "Full-duplex voice interaction",
+    "definition": "A voice system that receives and processes incoming speech while producing outgoing speech rather than enforcing strictly alternating turns.",
+    "topic": "Computer vision and multimodal learning",
+    "level": "Intermediate",
+    "example": "A spoken assistant hears a correction while speaking and can stop, revise, or acknowledge it before finishing the original response.",
+    "caveat": "Concurrent audio alone does not guarantee accurate turn detection, echo cancellation, natural interruption, or low response latency.",
+    "reference_url": "https://arxiv.org/abs/2612.13684",
+    "notes": "AmphionLive is one reported implementation, with concurrent listening, talking and asynchronous task delegation. Its benchmark results are author-reported.",
+    "aliases": [
+      "Full-duplex speech interaction",
+      "Full-duplex voice agent"
+    ],
+    "tags": [
+      "AI",
+      "DL",
+      "SLM",
+      "LLM",
+      "Audio"
+    ],
+    "stages": [
+      "Inference",
+      "Deployment"
+    ],
+    "related_ids": [
+      "MLD-0078",
+      "MLD-1229",
+      "MLD-0628"
+    ],
+    "source_ids": [
+      "FULLDUPLEX-LI-2026"
+    ],
+    "related": [
+      "Automatic speech recognition",
+      "Text-to-speech",
+      "Latency"
+    ]
+  },
+  {
+    "id": "MLD-1352",
+    "term": "Covisibility (view synthesis)",
+    "definition": "The portion of a target camera view depicting scene surfaces also visible from one or more input views.",
+    "topic": "Computer vision and multimodal learning",
+    "level": "Intermediate",
+    "example": "A frontal photo provides evidence for the front of a building when synthesizing a nearby camera view, but not for its occluded back.",
+    "caveat": "Covisibility depends on geometry, camera calibration, occlusion and the set of input views. High overlap does not guarantee accurate appearance or geometry; unobserved regions may be hallucinated.",
+    "reference_url": "https://arxiv.org/abs/2612.12474",
+    "notes": "World Labs uses covisibility to characterize the reconstruction-to-generation spectrum in novel view synthesis.",
+    "aliases": [
+      "Co-visibility",
+      "Covisibility with input views",
+      "Covisibility"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "Vision",
+      "World models"
+    ],
+    "stages": [
+      "Inference",
+      "Research",
+      "Theory"
+    ],
+    "related_ids": [
+      "MLD-1338",
+      "MLD-0311"
+    ],
+    "source_ids": [
+      "COVISIBILITY-ATLAS-2026"
+    ],
+    "related": [
+      "World model",
+      "Diffusion model"
+    ]
+  }
+]

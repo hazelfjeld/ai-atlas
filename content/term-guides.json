@@ -3399,5 +3399,84 @@
         "https://arxiv.org/abs/2612.18909"
       ]
     ]
+  },
+  "MLD-1351": {
+    "reviewed_on": "2026-12-14",
+    "prerequisites": [
+      "MLD-0078",
+      "MLD-1229",
+      "MLD-0628"
+    ],
+    "sections": [
+      [
+        "What changes from alternating turns",
+        "A half-duplex interface commonly waits for the speaker to finish before generating a reply. Full-duplex interaction retains an active input channel while synthesizing output, permitting overlapping speech, acknowledgments and interruptions."
+      ],
+      [
+        "How it works",
+        "Audio frames can be processed concurrently in input and output streams. Echo handling limits confusion between the assistant’s own output and user speech; a turn policy decides whether to keep talking, stop, or yield. A separate task runner can continue tool work asynchronously."
+      ],
+      [
+        "Worked miniature example",
+        "In an illustrative timeline, an assistant starts talking at t=0. The user begins a correction at t=1.0 s, and the system detects it at t=1.12 s and stops output at t=1.20 s. Interruption-to-silence latency is 0.20 s. These invented times are not a measured system result."
+      ],
+      [
+        "When to use it",
+        "Use full-duplex interaction for tutoring, hands-free assistance and collaborative tasks where natural turn-taking matters. Measure false interruption, missed interruption, end-to-end latency and recovery quality, not simply whether both streams are open."
+      ],
+      [
+        "Evidence and limitations",
+        "AmphionLive describes an always-listening spoken frontend with asynchronous LLM delegation and turn-taking decisions. The paper and project are primary evidence for that implementation, not proof that every duplex system is reliable. Background noise, speaker overlap, echo and uncertainty can cause unwanted cancellation or delayed responses."
+      ]
+    ],
+    "citations": [
+      [
+        "Li et al. — AmphionLive (2026 preprint)",
+        "https://arxiv.org/abs/2612.13684"
+      ],
+      [
+        "AmphionLive official project documentation",
+        "https://github.com/AmphionTeam/AmphionLive"
+      ]
+    ]
+  },
+  "MLD-1352": {
+    "reviewed_on": "2026-12-14",
+    "prerequisites": [
+      "MLD-1338",
+      "MLD-0311"
+    ],
+    "sections": [
+      [
+        "What is jointly observed",
+        "A target view may include surfaces already seen in one or more input cameras and surfaces that were hidden or outside their fields of view. Covisibility expresses that overlap rather than image similarity alone."
+      ],
+      [
+        "How it works",
+        "With known geometry and camera poses, map target pixels to surface points, project each point into the input cameras and test whether it lies inside their image bounds and is not occluded. Count a point once if any input camera can see it."
+      ],
+      [
+        "Worked miniature example",
+        "Suppose a target contains 100 valid pixels. Camera A observes 50 corresponding surface points, camera B observes 40, and 20 are visible in both. The union contains 50 + 40 − 20 = 70 points, giving 70% covisibility under this illustrative pixel-count definition. The remaining 30 lack direct visual evidence."
+      ],
+      [
+        "When to use it",
+        "Stratify novel-view reconstruction or generation tests by input overlap, or choose extra camera viewpoints to reduce unseen regions. Compare reconstruction error and perceptual quality separately across overlap ranges."
+      ],
+      [
+        "Evidence and limitations",
+        "The World Labs Atlas technical report treats generation and reconstruction as a spectrum determined by how strongly inputs constrain a novel view. Covisibility is a geometry-dependent measure, not a guarantee of correct lighting, depth, texture or novel objects. No benchmark replication is claimed."
+      ]
+    ],
+    "citations": [
+      [
+        "Atlas Team — Atlas (2026 preprint)",
+        "https://arxiv.org/abs/2612.12474"
+      ],
+      [
+        "World Labs — technical report",
+        "https://worldlabs.ai/blog/atlas-paper"
+      ]
+    ]
   }
 }

@@ -642,5 +642,19 @@
     "url": "https://proceedings.neurips.cc/paper_files/paper/2010/hash/e702e51da2c0f5be4dd354bb3e295d37-Abstract.html",
     "kind": "Research paper",
     "review_status": "Primary abstract reviewed 2026-12-14"
+  },
+  {
+    "id": "FULLDUPLEX-LI-2026",
+    "title": "Li et al. — AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent (2026 preprint)",
+    "url": "https://arxiv.org/abs/2612.13684",
+    "kind": "Research paper",
+    "review_status": "Primary abstract reviewed 2026-12-14"
+  },
+  {
+    "id": "COVISIBILITY-ATLAS-2026",
+    "title": "Atlas Team — Atlas: Autoregressive View Synthesis from Reconstruction to Generation (2026 preprint)",
+    "url": "https://arxiv.org/abs/2612.12474",
+    "kind": "Research paper",
+    "review_status": "Primary abstract and technical report reviewed 2026-12-14"
   }
 ]

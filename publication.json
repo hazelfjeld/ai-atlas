@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 303,
-    "terms": 1350,
+    "terms": 1352,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -376,6 +376,13 @@
         "sha256": "97b0604a07abf61af26aef156329bf6f94b9593f34f9c3d57e4f335cf75025aa",
         "kind": "terms",
         "count": 2
+      },
+      {
+        "path": "data/terms-31.json",
+        "bytes": 2636,
+        "sha256": "e39be1f60b5a882b720109c7a2aba748836f08b675679f3fed80673b0bad42e8",
+        "kind": "terms",
+        "count": 2
       }
     ]
   },
@@ -387,8 +394,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 20275,
-      "sha256": "8bbd1eff9a9bc66fb5128e8c511aef22e3b6097cecb273f7074eed3f25fbd766"
+      "bytes": 20885,
+      "sha256": "b24aa3343bb2daa8693cd2bc0da38ac5c6116cf35c628d437b48fde8f14ef98e"
     },
     {
       "path": "data/technology-sources.json",
@@ -443,10 +450,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1350,
-    "linked_term_count": 1350,
-    "detailed_page_count": 62,
-    "editorially_reviewed_guide_count": 62,
+    "imported_term_count": 1352,
+    "linked_term_count": 1352,
+    "detailed_page_count": 64,
+    "editorially_reviewed_guide_count": 64,
     "reviewed_on": "2026-12-14",
     "page_manifest": "terms/manifest.json"
   },
@@ -521,6 +528,20 @@
         "date_added": "2026-12-14",
         "source_checked_on": "2026-12-14",
         "review_scope": "Primary abstracts reviewed; no independent replication. Pending production verification."
+      },
+      {
+        "id": "MLD-1351",
+        "source_proposal_id": "term-proposal:full-duplex-voice-interaction:2026-12-09",
+        "date_added": "2026-12-14",
+        "source_checked_on": "2026-12-14",
+        "review_scope": "Primary sources reviewed; no independent replication. Pending production verification."
+      },
+      {
+        "id": "MLD-1352",
+        "source_proposal_id": "term-proposal:covisibility:2026-12-09",
+        "date_added": "2026-12-14",
+        "source_checked_on": "2026-12-14",
+        "review_scope": "Primary sources reviewed; no independent replication. Pending production verification."
       }
     ]
   }
