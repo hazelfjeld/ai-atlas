@@ -587,7 +587,7 @@
       "published_at": "2026-12-15T01:02:43Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-15T01:25:08Z",
-  "status": "edition_revision_5_pending_production_verification",
-  "coverage_note": "2026-12-14 v5 pending exact Cloudflare/GitHack/browser checks: 11 retained news reports and two additional established concepts; no fresh news collection."
+  "last_successful_publish_at": "2026-12-15T04:30:45Z",
+  "status": "edition_revision_5_production_verified",
+  "coverage_note": "2026-12-14 v5 (revision 5) production verified: 11 retained news reports and two additional established concepts; no fresh news collection."
 }
