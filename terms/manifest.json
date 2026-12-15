@@ -886,7 +886,7 @@
   },
   "MLD-0178": {
     "path": "terms/MLD-0178-clip.html",
-    "sha256": "b65f6666ce902e15cc156253f36192711a4bd45af755cb000139af4d30391ef0",
+    "sha256": "687b70ec80618b97e669ea5c1db36e1422263f9495dc5fa81de882772fffc02a",
     "expanded": false
   },
   "MLD-0179": {
@@ -996,7 +996,7 @@
   },
   "MLD-0200": {
     "path": "terms/MLD-0200-confusion-matrix.html",
-    "sha256": "0f82e16be1c45aa74aed254129380dd8bb5d5a1889b1fb12901f7a7cf848a7ab",
+    "sha256": "3a7e2803360357c2260ddbb70f9ae7e7d518d36c175f681d5bd43b11d512f498",
     "expanded": false
   },
   "MLD-0201": {
@@ -1721,7 +1721,7 @@
   },
   "MLD-0345": {
     "path": "terms/MLD-0345-early-stopping.html",
-    "sha256": "e3fa00031437481e49a0cf34f86fd88272a9f0ab98d217772879752ddc2648a2",
+    "sha256": "532f09e2759e08fcc1f18c18bdab925ff578a1738d47c62845557bbb04905743",
     "expanded": false
   },
   "MLD-0346": {
@@ -3181,7 +3181,7 @@
   },
   "MLD-0637": {
     "path": "terms/MLD-0637-learning-curve.html",
-    "sha256": "78736dd21cc75a2d33633a1fcde72c0d8d7fd04c8b3ca91347be2b11896ba234",
+    "sha256": "aa32b022bbdf11360a945c3178ff1a3e3c4082ffbdf400eff469b3edf7aa88e7",
     "expanded": false
   },
   "MLD-0638": {
@@ -6777,6 +6777,11 @@
   "MLD-1356": {
     "path": "terms/MLD-1356-severity-aware-factuality-evaluation.html",
     "sha256": "510eb72653e2a9a9126a90221e8efd42d888bb9bf1b8f203b76515106dedc002",
+    "expanded": true
+  },
+  "MLD-1357": {
+    "path": "terms/MLD-1357-function-space-endpoint-forecasting.html",
+    "sha256": "36bd9b9cbeac4f39c06bf7c0de9b1274cf1d90a5dda6aa185a48cf622b0ddc94",
     "expanded": true
   }
 }
