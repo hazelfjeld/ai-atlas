@@ -101,7 +101,7 @@
   },
   "MLD-0021": {
     "path": "terms/MLD-0021-actor-critic.html",
-    "sha256": "bf069ae58b14cd465e3838c3b27c59dc5433454a39feb3a5526422d302e87d87",
+    "sha256": "97c256b3e815aa19bf229d06983fe5c059148a3535acd4e0938da52c9a8eb6fe",
     "expanded": false
   },
   "MLD-0022": {
@@ -136,7 +136,7 @@
   },
   "MLD-0028": {
     "path": "terms/MLD-0028-adapter-tuning.html",
-    "sha256": "d53f13cb5cb63d443f9838fe5d4282984c129a45c00b917820480218f1b9f539",
+    "sha256": "8aefa43b0c63d64a930a5f6c7a78d29b5312a513468e05af3be178b84e2b7412",
     "expanded": false
   },
   "MLD-0029": {
@@ -731,7 +731,7 @@
   },
   "MLD-0147": {
     "path": "terms/MLD-0147-catastrophic-forgetting.html",
-    "sha256": "13b49c4c9eb59f97f0ada9d6240f64203856eae5307cd209a22c34323cfcf5fb",
+    "sha256": "93273729d19e140e2beb8fdb44b70c84bb9a70b81a067c0232812c8026ba1453",
     "expanded": false
   },
   "MLD-0148": {
@@ -1011,7 +1011,7 @@
   },
   "MLD-0203": {
     "path": "terms/MLD-0203-constrained-decoding.html",
-    "sha256": "59307add8166fe37550b043ed3bc921f457a4c5f9bc48b1d98a9ad7a6c4ec2de",
+    "sha256": "2fd872d2ce5018b69b5063b396a125f9b066f364957b2b2519cfa7a85d624159",
     "expanded": false
   },
   "MLD-0204": {
@@ -2706,7 +2706,7 @@
   },
   "MLD-0542": {
     "path": "terms/MLD-0542-importance-sampling.html",
-    "sha256": "27125626c02a1cdba971fe90b248d64f60f8d23547fc6aba166acdf7d1cb4739",
+    "sha256": "68e84bdb75efedab885a6d635b7a8d5adc5644057d98a0e9e74a4d88a5c08cfa",
     "expanded": false
   },
   "MLD-0543": {
@@ -3371,7 +3371,7 @@
   },
   "MLD-0675": {
     "path": "terms/MLD-0675-logit-distillation.html",
-    "sha256": "920f5f6384db766b2549e5b1029074a10e329a5c1d7e081f1d65373b471f50ad",
+    "sha256": "d35d9e4b286b8181619ea5089d2f645053446672fec3496a35b3c01a6dcc092b",
     "expanded": false
   },
   "MLD-0676": {
@@ -3846,7 +3846,7 @@
   },
   "MLD-0770": {
     "path": "terms/MLD-0770-monte-carlo-estimation.html",
-    "sha256": "e78140547f53d9fb8e2cdc9c532d7d1cb1598f6ec536690737d8a764029d6317",
+    "sha256": "503cbc4619a74e6237d27bae97bbb898b27f99a19761c5f34074112c284fec50",
     "expanded": false
   },
   "MLD-0771": {
@@ -4371,7 +4371,7 @@
   },
   "MLD-0875": {
     "path": "terms/MLD-0875-parameter-efficient-fine-tuning.html",
-    "sha256": "b1a50395983fa36a0dbe4e3379714bb4124a68e1e5093c0126b79db36c994bd7",
+    "sha256": "a5dc4f7c9a405bada01d8bf923183edf3dae00a1fda4c085099673378fff329e",
     "expanded": false
   },
   "MLD-0876": {
@@ -4496,7 +4496,7 @@
   },
   "MLD-0900": {
     "path": "terms/MLD-0900-policy-gradient.html",
-    "sha256": "b382ce23494788934c10f9d221a00e695d4dedd16b59827a9fe1efe4c8a623f5",
+    "sha256": "1385c8a925628c18ce983a21609fc8d3c584c1cdd76621dc49395eac6bd07beb",
     "expanded": false
   },
   "MLD-0901": {
@@ -5891,7 +5891,7 @@
   },
   "MLD-1179": {
     "path": "terms/MLD-1179-structured-output.html",
-    "sha256": "c7e122e5a63b9a0c7e40fd96588baaae8bab94f0894dab3c0453164802b949bc",
+    "sha256": "eab85ea4d5493102d475beb9fd408353664e6c89a7d99f3c3acf3226954f7de8",
     "expanded": true
   },
   "MLD-1180": {
@@ -6126,12 +6126,12 @@
   },
   "MLD-1226": {
     "path": "terms/MLD-1226-test-time-compute.html",
-    "sha256": "129d6b258bd6639e8db52466deefa757e9043aee0eb4aa655012911cdaf39661",
+    "sha256": "c86f52cb0ddad0d04cb6286dfb69280c39330227aba599afaaa0748c4cc00d01",
     "expanded": false
   },
   "MLD-1227": {
     "path": "terms/MLD-1227-test-time-scaling.html",
-    "sha256": "1856f7a23637a6ff14733be7d68b396aa8434149d1dacef96f6ef9957ef68943",
+    "sha256": "45385e683b0c3d27323acc95b7487f7b9626eb133421347e2019305ab070357c",
     "expanded": false
   },
   "MLD-1228": {
@@ -6782,6 +6782,21 @@
   "MLD-1357": {
     "path": "terms/MLD-1357-function-space-endpoint-forecasting.html",
     "sha256": "9a30f0450abe4cacda25bb558132a6d6aea946f96637721a875d7fb7a998ff69",
+    "expanded": true
+  },
+  "MLD-1358": {
+    "path": "terms/MLD-1358-control-variate.html",
+    "sha256": "d0ee04f004640ccd58ddb440476214cc3a8241fa371074e5735bd0e7994c0901",
+    "expanded": true
+  },
+  "MLD-1359": {
+    "path": "terms/MLD-1359-programmatic-inference.html",
+    "sha256": "464d9aef1d04ae33ba57ceab617a0e827ed59bfc2286017ee25fe48561b59f4a",
+    "expanded": true
+  },
+  "MLD-1360": {
+    "path": "terms/MLD-1360-shared-drift-in-shared-private-peft.html",
+    "sha256": "d048624404da754a47b4c6d7ee3dbb72d786fe4e8b989a6c2be1ee62b4dea95d",
     "expanded": true
   }
 }
