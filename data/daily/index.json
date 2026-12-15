@@ -611,7 +611,7 @@
       "published_at": "2026-12-15T08:27:46Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-15T08:24:02Z",
-  "status": "edition_revision_2_pending_production_verification",
-  "coverage_note": "2026-12-15 v2 (revision 2) catalog-only candidate pending production verification: two retained/source-reviewed terms; no fresh news collection. Last verified news-bearing edition remains December 14 revision 6."
+  "last_successful_publish_at": "2026-12-15T10:27:40Z",
+  "status": "edition_revision_2_production_verified",
+  "coverage_note": "2026-12-15 v2 (revision 2) production verified: two retained/source-reviewed terms, catalog-only; no fresh news collection. Last verified news-bearing edition remains December 14 revision 6."
 }
