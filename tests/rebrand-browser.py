@@ -270,7 +270,11 @@ with sync_playwright() as p:
     check('technology profile works without JavaScript', page.locator('h1').inner_text()=='PyTorch' and page.get_by_role('heading',name='Tradeoffs & cautions',exact=True).is_visible())
     check('profile uses shared accessible navigation without JavaScript',
           page.locator('.site-chrome__links a').count() == 7
-          and page.locator('.site-chrome__links a[aria-current="page"]').inner_text() == 'Technology profiles')
+          and page.locator('.site-chrome__links a[aria-current]').count() == 1
+          and page.locator('.site-chrome__links a[aria-current="location"]').count() == 1
+          and page.locator('.site-chrome__links a[aria-current="location"]').inner_text() == 'Technology profiles'
+          and page.locator('.breadcrumb-links [aria-current="page"]').count() == 1
+          and page.locator('.breadcrumb-links [aria-current="page"]').inner_text() == 'PyTorch')
     # Wait for the actual destination and its fully parsed directory. A bare
     # locator count immediately after a click can run on the previous document
     # during a slow production navigation; never accept an incomplete grid.
@@ -474,8 +478,21 @@ with sync_playwright() as p:
                 # Directories and both kinds of generated detail profiles now
                 # share the same script-free sibling navigation landmarks.
                 header = page.locator('body > .site-mobile-chrome')
-                active = page.locator('body > .site-chrome .site-chrome__more a[aria-current="location"]') if route == 'terms/index.html' else page.locator(
-                    'body > .site-chrome .site-chrome__links a[aria-current="page"]')
+                is_detail = not route.endswith('/index.html')
+                if route == 'terms/index.html':
+                    active = page.locator('body > .site-chrome .site-chrome__more a[aria-current="location"]')
+                elif is_detail:
+                    active = page.locator('body > .site-chrome .site-chrome__links a[aria-current="location"]')
+                else:
+                    active = page.locator('body > .site-chrome .site-chrome__links a[aria-current="page"]')
+                if is_detail:
+                    mobile_active = header.locator('.site-mobile-chrome__menu a[aria-current="location"]')
+                    breadcrumb = page.locator('.breadcrumb-links [aria-current="page"]')
+                    check(f'{route} {width}px {theme} distinguishes current article from both parent navigation links',
+                          page.locator('body > .site-chrome a[aria-current]').count() == 1
+                          and header.locator('.site-mobile-chrome__menu a[aria-current]').count() == 1
+                          and mobile_active.count() == 1 and mobile_active.text_content() == active_label
+                          and breadcrumb.count() == 1 and breadcrumb.inner_text() == title)
                 check(f'{route} retains separate nav and main without JavaScript',
                       page.locator('main.term-shell > .site-chrome').count() == 0
                       and page.locator('main.term-shell > .site-mobile-chrome').count() == 0
