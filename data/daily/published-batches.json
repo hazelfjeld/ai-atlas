@@ -4109,8 +4109,8 @@
       "source_batch_id": "atlas-daily-20261213-144843z-source-review-a",
       "edition_date": "2026-12-15",
       "validation_result": "deferred_catalog_proposal_primary_sources_and_canonical_review",
-      "status": "one_term_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "one_term_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-15-v1",
       "accepted_news_ids": [],
       "source_news_ids": [],
@@ -4141,8 +4141,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-15T07:34:32Z",
           "note": "Candidate SHA-256 6c638a6cad22e5558c762628cec312ae8e6afdaed6a252ecd05e7ee6ab5bf1c0, 3130 bytes. Public verification pending."
+        },
+        {
+          "edition": "2026-12-15-v1",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main a5df6b3bc2f3c977f394920ea27976b5db192a88 passed Cloudflare workflow 49490193479: 554 exact HTTP files per hostname on three hosts and 8,897 PASS log lines. Catalog/GitHack workflow 49490193781 passed; GitHack job 152354900863 checked the edition and MLD-1355. Edition SHA-256 6c638a6cad22e5558c762628cec312ae8e6afdaed6a252ecd05e7ee6ab5bf1c0, 3130 UTF-8 bytes; original staging SHA-256 independently recomputed. Direct public retrieval unavailable; certification relies on hosted HTTP and browser logs. No fresh news collection.",
+          "verified_at": "2026-12-15T08:24:02Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-15T08:24:02Z",
+      "production_verified_revision": 1,
+      "last_verified_at": "2026-12-15T08:24:02Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-15&revision=1",
+      "production_commit": "a5df6b3bc2f3c977f394920ea27976b5db192a88",
+      "production_workflow_run_id": 49490193479,
+      "githack_workflow_run_id": 49490193781,
+      "verification_scope": "Exact main a5df6b3bc2f3c977f394920ea27976b5db192a88 passed Cloudflare workflow 49490193479: 554 exact HTTP files per hostname on three hosts and 8,897 PASS log lines. Catalog/GitHack workflow 49490193781 passed; GitHack job 152354900863 checked the edition and MLD-1355. Edition SHA-256 6c638a6cad22e5558c762628cec312ae8e6afdaed6a252ecd05e7ee6ab5bf1c0, 3130 UTF-8 bytes; original staging SHA-256 independently recomputed. Direct public retrieval unavailable; certification relies on hosted HTTP and browser logs. No fresh news collection."
     }
   ]
 }

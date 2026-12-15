@@ -603,7 +603,7 @@
       "published_at": "2026-12-15T07:34:32Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-15T06:04:12Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-15 v1 (revision 1) catalog-only candidate pending production verification: one source-reviewed term; no fresh news collection. Last verified news-bearing edition remains December 14 revision 6."
+  "last_successful_publish_at": "2026-12-15T08:24:02Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-15 v1 (revision 1) production verified: one source-reviewed term, catalog-only; no fresh news collection. Last verified news-bearing edition remains December 14 revision 6."
 }
