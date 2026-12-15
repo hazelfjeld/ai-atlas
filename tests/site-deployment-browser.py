@@ -4743,12 +4743,24 @@ with sync_playwright() as p:
     script_free.screenshot(path=str(out / 'no-script-about-branded-mobile.png'), full_page=False)
     script_free.goto(base + 'technology/TECH-0216-pytorch.html')
     script_free.locator('#directory-mobile-nav > summary').click()
-    check('technology detail uses the shared mobile menu without JavaScript',
-          script_free.locator('.site-mobile-chrome__menu > a:not(.site-mobile-chrome__brand)').count() == 7
-          and script_free.locator('.site-mobile-chrome__menu > a:not(.site-mobile-chrome__brand)[aria-current="page"]').inner_text() == 'Technology profiles')
+    def check_script_free_detail_location(label, parent_label, parent_route):
+        menu = script_free.locator('.site-mobile-chrome__menu')
+        links = menu.locator(':scope > a:not(.site-mobile-chrome__brand)')
+        current = menu.locator(':scope > a:not(.site-mobile-chrome__brand)[aria-current="location"]')
+        crumb = script_free.locator('main .breadcrumb-links > span[aria-current="page"]')
+        check(label + ' preserves seven shared mobile destinations and distinguishes parent from page without JavaScript',
+              links.count() == 7
+              and current.count() == 1
+              and current.first.inner_text() == parent_label
+              and current.first.get_attribute('href') == parent_route
+              and menu.locator('[aria-current="page"]').count() == 0
+              and crumb.count() == 1
+              and crumb.inner_text() == script_free.locator('main h1').inner_text())
+    check_script_free_detail_location('Technology profile', 'Technology profiles', '../index.html#/technologies')
     check_no_script_brand('Technology profile', real_link=True)
     script_free.goto(base + 'terms/MLD-0002-ablation-study.html')
     script_free.locator('#directory-mobile-nav > summary').click()
+    check_script_free_detail_location('Concept detail', 'Concept dictionary', '../index.html#/dictionary')
     check_no_script_brand('Concept detail', real_link=True)
     script_free.close()
 
