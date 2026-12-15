@@ -3632,5 +3632,41 @@
         "https://huggingface.co/datasets/srampras/hallucination-severity-annotations"
       ]
     ]
+  },
+  "MLD-1357": {
+    "reviewed_on": "2026-12-15",
+    "prerequisites": [
+      "MLD-0637",
+      "MLD-0200",
+      "MLD-0345"
+    ],
+    "sections": [
+      [
+        "Why predict distributions instead of a scalar?",
+        "A learning curve tracks aggregate loss or accuracy. Different models can achieve the same accuracy while making different mistakes. Endpoint forecasting estimates the final per-example probability distributions, enabling estimates of class-specific errors and confusion matrices before training ends."
+      ],
+      [
+        "How analog forecasting works",
+        "Record probability vectors at matched training fractions on a fixed evaluation set for a library of completed runs. Find comparable early trajectories for the unfinished target run, then transfer their observed changes toward the endpoint in function space. Use the resulting probability distributions to estimate endpoint decisions. Keep the reference library separate from held-out target runs."
+      ],
+      [
+        "Worked example",
+        "Suppose an unfinished binary classifier assigns an example probabilities 0.55 and 0.45. A comparable completed run changes from 0.60 and 0.40 to 0.80 and 0.20. An illustrative probability-space transfer adds 0.20 to the first probability and subtracts 0.20 from the second, giving 0.75 and 0.25. This simplified arithmetic illustrates transferred changes, not the paper’s exact estimator. Repeat across examples to estimate a confusion matrix."
+      ],
+      [
+        "When to use it",
+        "Use when running many comparable training configurations and when class-level behavior matters. Benchmark against the latest observed checkpoint and ordinary learning-curve extrapolation on held-out runs. Measure distribution divergence and error in aggregate and class-specific metrics; include the cost of generating the reference trajectories."
+      ],
+      [
+        "Limitations and evidence",
+        "The authors studied 1,061 CLIP vision encoder runs. In matched-architecture experiments using the first fifth of training, endpoint forecasts had roughly 0.5–0.7 nats of KL divergence versus roughly 1.8–2.1 for the latest observed checkpoint. These are study-specific author-reported values. The method requires comparable reference trajectories and a fixed evaluation set; changed data, architecture, or objectives may invalidate the analog. It does not identify final weights, guarantee performance elsewhere, or demonstrate transfer to LLM training."
+      ]
+    ],
+    "citations": [
+      [
+        "Stoica et al. — function-space endpoint forecasting (arXiv preprint)",
+        "https://arxiv.org/abs/2612.07984"
+      ]
+    ]
   }
 }

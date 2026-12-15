@@ -1,0 +1,41 @@
+[
+  {
+    "id": "MLD-1357",
+    "term": "Function-space endpoint forecasting",
+    "definition": "Estimating a model’s final predictions from its partially observed training trajectory using comparable completed runs in prediction space.",
+    "topic": "Optimization and training dynamics",
+    "level": "Advanced",
+    "example": "Use early class-probability vectors from a vision encoder to forecast its final confusion matrix from similar completed training runs.",
+    "caveat": "Forecasts concern a fixed evaluation set and depend on reference runs; they do not recover final weights or establish generalization to new domains.",
+    "reference_url": "https://arxiv.org/abs/2612.07984",
+    "notes": "Stoica et al. (December 4, 2026 preprint) study 1,061 CLIP vision encoder runs; the results are author-reported and do not establish performance for language models.",
+    "aliases": [
+      "Function-space endpoint prediction"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL"
+    ],
+    "stages": [
+      "Training",
+      "Evaluation",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0637",
+      "MLD-0200",
+      "MLD-0345",
+      "MLD-0178"
+    ],
+    "source_ids": [
+      "FORECAST-STOICA-2026"
+    ],
+    "related": [
+      "Learning curve",
+      "Confusion matrix",
+      "Early stopping",
+      "CLIP"
+    ]
+  }
+]

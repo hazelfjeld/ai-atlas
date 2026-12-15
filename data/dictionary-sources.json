@@ -684,5 +684,12 @@
     "url": "https://arxiv.org/abs/2612.11636",
     "kind": "Research paper",
     "review_status": "Primary paper and dataset card reviewed 2026-12-15"
+  },
+  {
+    "id": "FORECAST-STOICA-2026",
+    "title": "Stoica et al. — Function-space endpoint forecasting (2026 preprint)",
+    "url": "https://arxiv.org/abs/2612.07984",
+    "kind": "Research paper",
+    "review_status": "Primary preprint reviewed 2026-12-15"
   }
 ]
