@@ -677,5 +677,12 @@
     "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
     "kind": "Technical documentation",
     "review_status": "Primary technical documentation reviewed 2026-12-15"
+  },
+  {
+    "id": "SEVERITY-RAMPRASAD-2026",
+    "title": "Ramprasad et al. — Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity (2026 preprint)",
+    "url": "https://arxiv.org/abs/2612.11636",
+    "kind": "Research paper",
+    "review_status": "Primary paper and dataset card reviewed 2026-12-15"
   }
 ]

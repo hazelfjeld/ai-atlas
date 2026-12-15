@@ -3592,5 +3592,45 @@
         "https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion"
       ]
     ]
+  },
+  "MLD-1356": {
+    "reviewed_on": "2026-12-15",
+    "prerequisites": [
+      "MLD-0503",
+      "MLD-0408",
+      "MLD-0526"
+    ],
+    "sections": [
+      [
+        "Why a binary error count is insufficient",
+        "A factuality score that counts every unsupported statement equally can conceal which model produces the most damaging mistakes. Severity-aware evaluation preserves a factual-support judgment but supplements it with dimensions that distinguish plausible inference from consequential distortion."
+      ],
+      [
+        "How the two axes work",
+        "First mark unsupported or contradictory spans relative to the source. Rate whether each span is a reasonable inference and separately how much harm or misunderstanding could follow if a reader believed it. Keep these ratings separate so a reasonable-sounding claim with serious downstream consequences is not mistaken for a minor error."
+      ],
+      [
+        "Worked example",
+        "Imagine model A makes three inconsequential unsupported details and model B makes one unsupported deadline that could cause a missed submission. Binary counts rank B ahead of A. If an illustrative policy assigns weight 1 to each low-impact error and 5 to each high-impact error, A scores 3 and B scores 5, reversing that ranking. These weights are an example, not the authors’ scoring formula."
+      ],
+      [
+        "When and how to use it",
+        "For source-grounded summarization or high-consequence retrieval answers, collect paired human span annotations with evidence, impact definitions and agreement checks. Report unsupported-span frequency and the separate severity distribution; if using a weighted aggregate, disclose the weights in advance and report sensitivity to alternative weights. Evaluate judge recall on plausible high-impact errors."
+      ],
+      [
+        "Limitations and evidence",
+        "Severity can vary by reader, domain and downstream action, and human labels may disagree. The December 2026 preprint reports that automated judges detect unsupported spans poorly and that their severity ratings have only moderate agreement with humans. The authors provide an annotation dataset; it is not a substitute for independent replication or human review of consequential facts."
+      ]
+    ],
+    "citations": [
+      [
+        "Ramprasad et al. — Evaluating Hallucination Severity (arXiv preprint)",
+        "https://arxiv.org/abs/2612.11636"
+      ],
+      [
+        "Ramprasad et al. — original hallucination severity annotation dataset",
+        "https://huggingface.co/datasets/srampras/hallucination-severity-annotations"
+      ]
+    ]
   }
 }

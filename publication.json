@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 303,
-    "terms": 1355,
+    "terms": 1356,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -397,6 +397,13 @@
         "sha256": "c3aa17778160ba914d17b1d3ddf9c0fd921d1f1f6b705644cd5a88f381932496",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-34.json",
+        "bytes": 1381,
+        "sha256": "26aafee93464bf6d62c1dddcfa6fcb741040c17d00b3cb1a9bbb486cb94997ac",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -408,8 +415,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 21733,
-      "sha256": "14eb8b3d8906b7fb50bf9dd8d780c6316a55a9c024368524249be782fa888974"
+      "bytes": 22071,
+      "sha256": "ee4439c739c3277934863b05f269ab5e2cfe8ef7acb982ec2cbb43dca334ecf6"
     },
     {
       "path": "data/technology-sources.json",
@@ -464,10 +471,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1355,
-    "linked_term_count": 1355,
-    "detailed_page_count": 67,
-    "editorially_reviewed_guide_count": 67,
+    "imported_term_count": 1356,
+    "linked_term_count": 1356,
+    "detailed_page_count": 68,
+    "editorially_reviewed_guide_count": 68,
     "reviewed_on": "2026-12-15",
     "page_manifest": "terms/manifest.json"
   },
@@ -577,6 +584,13 @@
         "date_added": "2026-12-15",
         "source_checked_on": "2026-12-15",
         "review_scope": "First-party technical announcement, model card and vLLM implementation reviewed; no independent performance replication. Pending production verification."
+      },
+      {
+        "id": "MLD-1356",
+        "source_proposal_id": "term-proposal:severity-aware-factuality-evaluation:2026-12-08",
+        "date_added": "2026-12-15",
+        "source_checked_on": "2026-12-15",
+        "review_scope": "Primary December 7 preprint and authors\u2019 annotation dataset card reviewed; no independent replication. Pending production verification."
       }
     ]
   }

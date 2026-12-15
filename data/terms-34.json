@@ -1,0 +1,40 @@
+[
+  {
+    "id": "MLD-1356",
+    "term": "Severity-aware factuality evaluation",
+    "definition": "Evaluation of generated factual errors that distinguishes how plausible an unsupported statement is from the consequences of accepting it as true.",
+    "topic": "AI safety and alignment",
+    "level": "Advanced",
+    "example": "A summary that invents a meeting-room color and one that invents a submission deadline both contain unsupported details, but the deadline may have a much greater downstream cost.",
+    "caveat": "Impact depends on context and the intended audience. A plausible claim can still be false and consequential; an LLM judge may miss such errors.",
+    "reference_url": "https://arxiv.org/abs/2612.11636",
+    "notes": "The December 7, 2026 preprint by Ramprasad et al. applies a two-axis framework to summarization; this is not an independently replicated universal evaluation metric.",
+    "aliases": [
+      "Hallucination severity evaluation"
+    ],
+    "tags": [
+      "AI",
+      "LLM",
+      "Safety"
+    ],
+    "stages": [
+      "Evaluation",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0503",
+      "MLD-0408",
+      "MLD-0526",
+      "MLD-1065"
+    ],
+    "source_ids": [
+      "SEVERITY-RAMPRASAD-2026"
+    ],
+    "related": [
+      "Hallucination",
+      "Faithfulness",
+      "Human evaluation",
+      "Safety evaluation"
+    ]
+  }
+]
