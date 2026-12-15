@@ -21,7 +21,7 @@
   },
   "MLD-0005": {
     "path": "terms/MLD-0005-acceptance-rate.html",
-    "sha256": "65d02071083c631d50303a8439ec9234854742b0bf2a8b7cd745ce1aaa5c01bb",
+    "sha256": "698b0fdccd345447ac1aa304f7625fd21cb41a4dbc1ee2033cf9db99bf457211",
     "expanded": false
   },
   "MLD-0006": {
@@ -1551,7 +1551,7 @@
   },
   "MLD-0311": {
     "path": "terms/MLD-0311-diffusion-model.html",
-    "sha256": "1542604e511d4f9a221875b10ea3ce1292734415c2ea2360c765e1a8889f092c",
+    "sha256": "f56ba1ec659c2d9f5151f148a15342828bb53ba3531d410b2e0284b99e88fd22",
     "expanded": false
   },
   "MLD-0312": {
@@ -5771,7 +5771,7 @@
   },
   "MLD-1155": {
     "path": "terms/MLD-1155-speculative-decoding.html",
-    "sha256": "e56e83ae112aa4260c1fdc0e4e8174cc370d8d0146341c5dc4dd97d0736d968f",
+    "sha256": "2a63ceed68a56c83036bc9c75274de7525d4f06c0f004ed584a2de26a3970fe2",
     "expanded": false
   },
   "MLD-1156": {
@@ -6767,6 +6767,11 @@
   "MLD-1354": {
     "path": "terms/MLD-1354-thinking-collapse.html",
     "sha256": "45b66a6d3012bb304c645bdbd8517f4e7a6b014f4c87745148f504564bd9b928",
+    "expanded": true
+  },
+  "MLD-1355": {
+    "path": "terms/MLD-1355-single-forward-self-speculative-decoding.html",
+    "sha256": "dd41ded6d484555afa5828a835600a31dbf8488974599b6ffbe89a3e3fc73658",
     "expanded": true
   }
 }
