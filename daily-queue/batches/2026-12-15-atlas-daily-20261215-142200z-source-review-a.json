@@ -1,0 +1,766 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261215-142200z-source-review-a",
+  "edition_date": "2026-12-15",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-12-15T14:22:00Z",
+  "coverage_start": "2026-12-14T12:09:31Z",
+  "coverage_end": "2026-12-15T14:22:00Z",
+  "coverage_status": "partial",
+  "coverage_note": "Bounded recent interval with two-hour overlap from previous attempted cutoff; no successful cutoff exists. Older recovery outstanding since November 1. arXiv submission dates distinct from December 15 public listing.",
+  "overlap_lookback_start": "2026-12-14T12:09:31Z",
+  "catch_up_window_start": "2026-12-14T12:09:31Z",
+  "sources_checked": [
+    {
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "publisher": "arXiv",
+      "type": "recent listing",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/recent",
+      "publisher": "arXiv",
+      "type": "recent listing",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    },
+    {
+      "url": "https://huggingface.co/blog",
+      "publisher": "Hugging Face",
+      "type": "announcement index",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "publisher": "IBM Research",
+      "type": "first-party technical announcement",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    },
+    {
+      "url": "https://huggingface.co/blog/TMK-AI/introducing-slm4all-v1-a-135m-parameter-open-weigh",
+      "publisher": "SLM4ALL / Xa-AI",
+      "type": "author announcement",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    },
+    {
+      "url": "https://huggingface.co/slm4all/SLM4ALL-v1",
+      "publisher": "SLM4ALL",
+      "type": "model card",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    },
+    {
+      "url": "https://fish.audio/realtime1-mini/",
+      "publisher": "Fish Audio",
+      "type": "first-party product documentation",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    },
+    {
+      "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+      "publisher": "Fish Audio",
+      "type": "model card",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    },
+    {
+      "url": "https://emergent.fm/models/releases/fishaudio",
+      "publisher": "Emergent.FM",
+      "type": "third-party dated release listing",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    },
+    {
+      "url": "https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers",
+      "publisher": "Hugging Face",
+      "type": "first-party integration guide",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22920",
+      "publisher": "arXiv / research authors",
+      "type": "preprint abstract and submission metadata",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22953",
+      "publisher": "arXiv / research authors",
+      "type": "preprint abstract and submission metadata",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22921",
+      "publisher": "arXiv / research authors",
+      "type": "preprint abstract and submission metadata",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22962",
+      "publisher": "arXiv / research authors",
+      "type": "preprint abstract and submission metadata",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    },
+    {
+      "url": "https://jmlr.csail.mit.edu/papers/v5/greensmith04a",
+      "publisher": "JMLR / Greensmith et al.",
+      "type": "research paper",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    },
+    {
+      "url": "https://proceedings.mlr.press/v216/sun23a.html",
+      "publisher": "PMLR / Sun et al.",
+      "type": "conference research paper",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    },
+    {
+      "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+      "publisher": "Reuters",
+      "type": "independent reporting",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases",
+      "publisher": "ggml-org",
+      "type": "release listing",
+      "status": "success",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "method": "Opened page; reviewed selected documentation, abstract or listing; no execution."
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&start=0&max_results=5",
+      "error": "Metadata API inaccessible; recent listings sampled instead.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-15T14:22:00Z"
+    }
+  ],
+  "source_health_note": "18 opened source pages, one failed metadata endpoint. Searches included news, hardware, governance, multimodal and smaller projects; not exhaustive.",
+  "coverage_backlog": [
+    "41 prior staging batches matched original publication receipts by ID and SHA-256; last successful cutoff null. Older intervals remain outstanding.",
+    "Current main manifest has 1357 term pages and 303 technology profiles. All eight current technology chunks screened for named candidates. Full term alias and historical URL scan incomplete; term proposals remain provisional.",
+    "Reviewed deferred ledger and resolved IDs: MLD-1355 and MLD-1356 production verified in December 15 revisions 1 and 2; MLD-1357 present in main pending production verification at read time. No duplicate proposals for these or covisibility.",
+    "Revisit earlier deferred technology proposals; primary-source and alias gaps not materially resolved this run. Broaden independent hardware, governance, API and smaller project coverage; primary OpenAI Beal conjecture source not located."
+  ],
+  "pending_review": [
+    {
+      "title": "Reported Nvidia China chip shipment pause",
+      "source_url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+      "publication_date": "2026-12-15",
+      "review_status": "unconfirmed_independent_reporting_pending_primary_confirmation",
+      "note": "Reuters cites anonymous sources; Nvidia had not immediately responded. Do not promote as confirmed or conflate with earlier Hopper shipment coverage."
+    },
+    {
+      "title": "Reported OpenAI Beal conjecture proof",
+      "review_status": "deferred_primary_source_not_located",
+      "source_url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
+      "note": "Secondary search result only, no primary confirmation; not a published item."
+    }
+  ],
+  "tldr": [
+    "New small-model and voice-agent releases expand local experimentation, while IBM's program-based inference and a weather-model integration illustrate how model tooling can improve practical workflows.",
+    "Continual-learning and robotics research highlights the difference between freezing parameters, preserving behavior and establishing safety under bounded experimental conditions."
+  ],
+  "news": [
+    {
+      "id": "ai-news:ibm:programmatic-inference:2026-12-14",
+      "title": "IBM tests generated programs that check and repair model outputs",
+      "category": "research",
+      "tags": [
+        "AI",
+        "LLM",
+        "SLM",
+        "Inference",
+        "Agents",
+        "Evaluation"
+      ],
+      "summary": "ProgInf uses a model to construct executable workflows with explicit checks and targeted retries. Across ten benchmarks, IBM reports an average of 47.2 for Granite 4.1 3B with ProgInf versus 42.8 direct and 48.4 for direct 8B.",
+      "why_it_matters": "Small models can gain on tasks with machine-checkable requirements without changing their weights.",
+      "caveat": "Extra calls and execution cost matter. Some judge-based scores fell; generated checks can omit requirements. Execute generated code only in a constrained runtime.",
+      "canonical_url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source_url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "publisher": "IBM Research",
+      "type": "first-party technical announcement",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "day; exact posting time unknown",
+      "publication_time_utc": null,
+      "submission_time_utc": null,
+      "event_date": "2026-12-14",
+      "discovered_at": "2026-12-15T14:22:00Z",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "recent",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+          "publisher": "IBM Research",
+          "type": "first-party technical announcement"
+        }
+      ],
+      "version": "ProgInf"
+    },
+    {
+      "id": "ai-news:slm4all:v1:2026-12-14",
+      "title": "SLM4ALL publishes details of a 135M edge language model",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Edge"
+      ],
+      "summary": "The authors describe a standard Llama-style 134.5M model with an 8192-token context and roughly 257 MB of weight storage, and publish an Apache-2.0 model card.",
+      "why_it_matters": "A very small checkpoint is a useful candidate for routing or narrow local tasks.",
+      "caveat": "The article says weights were released earlier in December; exact initial release day is unverified. Weight storage excludes runtime and cache; quality and speed were not independently tested.",
+      "canonical_url": "https://huggingface.co/blog/TMK-AI/introducing-slm4all-v1-a-135m-parameter-open-weigh",
+      "source_url": "https://huggingface.co/blog/TMK-AI/introducing-slm4all-v1-a-135m-parameter-open-weigh",
+      "publisher": "SLM4ALL / Xa-AI",
+      "type": "author announcement",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "day; exact posting time unknown",
+      "publication_time_utc": null,
+      "submission_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-15T14:22:00Z",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "recent",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/TMK-AI/introducing-slm4all-v1-a-135m-parameter-open-weigh",
+          "publisher": "SLM4ALL / Xa-AI",
+          "type": "author announcement"
+        },
+        {
+          "url": "https://huggingface.co/slm4all/SLM4ALL-v1",
+          "publisher": "SLM4ALL",
+          "type": "model card"
+        }
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "ai-news:fish-audio:realtime1-mini:2026-12-14",
+      "title": "Fish Audio documents an open-weight live voice-agent system",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Audio",
+        "Agents"
+      ],
+      "summary": "Realtime1-Mini processes spoken input directly; its released reasoning checkpoint produces text and tool calls and needs separate turn detection and speech synthesis for full-duplex operation. The vendor lists a hosted conversation price of $1.20 per hour.",
+      "why_it_matters": "Speech cues can inform tool-using agents without requiring a transcript-only interface.",
+      "caveat": "The production endpoint benchmark is not a benchmark of the thinker checkpoint alone. Custom serving code and a restricted community license apply. Release date is from a secondary listing; no local deployment tested.",
+      "canonical_url": "https://fish.audio/realtime1-mini/",
+      "source_url": "https://fish.audio/realtime1-mini/",
+      "publisher": "Fish Audio",
+      "type": "first-party product documentation",
+      "publication_date": null,
+      "publication_date_precision": "unknown on primary page; secondary release listing dated 2026-12-14",
+      "publication_time_utc": null,
+      "submission_time_utc": null,
+      "event_date": "2026-12-14",
+      "discovered_at": "2026-12-15T14:22:00Z",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "recent",
+      "sources": [
+        {
+          "url": "https://fish.audio/realtime1-mini/",
+          "publisher": "Fish Audio",
+          "type": "first-party product documentation"
+        },
+        {
+          "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+          "publisher": "Fish Audio",
+          "type": "model card"
+        },
+        {
+          "url": "https://emergent.fm/models/releases/fishaudio",
+          "publisher": "Emergent.FM",
+          "type": "third-party dated release listing"
+        }
+      ],
+      "version": "Realtime1-Mini"
+    },
+    {
+      "id": "ai-news:huggingface:weathernext2-transformers:2026-12-14",
+      "title": "WeatherNext 2 gains a Transformers integration",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Forecasting",
+        "Fine-tuning"
+      ],
+      "summary": "Hugging Face documents community-converted PyTorch checkpoints and ensemble forecasting through Transformers, including a lower-resolution mini configuration and PEFT fine-tuning.",
+      "why_it_matters": "Researchers can experiment with probabilistic weather prediction using familiar model tooling.",
+      "caveat": "This is an integration of an existing model, not its original launch. The 1-degree mini checkpoint is not equivalent to the full 0.25-degree model. Forecasts need domain validation and are not official warnings.",
+      "canonical_url": "https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers",
+      "source_url": "https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers",
+      "publisher": "Hugging Face",
+      "type": "first-party integration guide",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "day; exact posting time unknown",
+      "publication_time_utc": null,
+      "submission_time_utc": null,
+      "event_date": "2026-12-14",
+      "discovered_at": "2026-12-15T14:22:00Z",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "recent",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers",
+          "publisher": "Hugging Face",
+          "type": "first-party integration guide"
+        }
+      ],
+      "version": "Transformers >=5.26.0"
+    },
+    {
+      "id": "ai-news:arxiv:2612.22920",
+      "title": "Frozen private adapters can still lose prior capabilities",
+      "category": "research",
+      "tags": [
+        "ML",
+        "DL",
+        "LLM",
+        "PEFT",
+        "Continual learning"
+      ],
+      "summary": "A study finds that updating shared LoRA parameters can alter predictions of tasks whose private adapters remain frozen. The authors restore earlier behavior by distilling stored logits into the private adapter while holding shared state fixed.",
+      "why_it_matters": "Parameter freezing is not a guarantee of functional stability in shared architectures.",
+      "caveat": "Author-reported results on selected classification tasks; requires retained examples and reference outputs, and hard-routing assumptions for isolation. Not proof of universal repair.",
+      "canonical_url": "https://arxiv.org/abs/2612.22920",
+      "source_url": "https://arxiv.org/abs/2612.22920",
+      "publisher": "arXiv / research authors",
+      "type": "preprint abstract and submission metadata",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "arXiv v1 submission date; first public listing 2026-12-15; posting time not established",
+      "publication_time_utc": null,
+      "submission_time_utc": "2026-12-14T18:54:04Z",
+      "event_date": null,
+      "discovered_at": "2026-12-15T14:22:00Z",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_finding",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "recent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.22920",
+          "publisher": "arXiv / research authors",
+          "type": "preprint abstract and submission metadata"
+        }
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "ai-news:arxiv:2612.22953",
+      "title": "DreamPrint studies provenance signals for world-model-trained agents",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "RL",
+        "Safety",
+        "Provenance"
+      ],
+      "summary": "The authors investigate whether training environments can impart a detectable provenance signature to an agent, reporting detection across five world-model settings without large task-performance loss.",
+      "why_it_matters": "Could help evaluate claims about the origin of trained policies.",
+      "caveat": "Controlled research, not evidence of real-world misuse or a universal ownership test. Robustness to further training, adversarial removal and independent replication remain unresolved.",
+      "canonical_url": "https://arxiv.org/abs/2612.22953",
+      "source_url": "https://arxiv.org/abs/2612.22953",
+      "publisher": "arXiv / research authors",
+      "type": "preprint abstract and submission metadata",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "arXiv v1 submission date; first public listing 2026-12-15; posting time not established",
+      "publication_time_utc": null,
+      "submission_time_utc": "2026-12-14T18:59:16Z",
+      "event_date": null,
+      "discovered_at": "2026-12-15T14:22:00Z",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_finding",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "recent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.22953",
+          "publisher": "arXiv / research authors",
+          "type": "preprint abstract and submission metadata"
+        }
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "ai-news:arxiv:2612.22921",
+      "title": "Continual RL study finds different failure patterns in actors and critics",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "RL",
+        "Continual learning"
+      ],
+      "summary": "The authors observe that value-estimation errors can precede policy drift, but protecting actor behavior more effectively retains task performance in their experiments. COMPASS allocates protection by component rather than equally across all weights.",
+      "why_it_matters": "Separates an early indicator of forgetting from the most effective intervention target.",
+      "caveat": "Author-reported results on particular task sequences and architectures; no universal causal ordering or independent replication established.",
+      "canonical_url": "https://arxiv.org/abs/2612.22921",
+      "source_url": "https://arxiv.org/abs/2612.22921",
+      "publisher": "arXiv / research authors",
+      "type": "preprint abstract and submission metadata",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "arXiv v1 submission date; first public listing 2026-12-15; posting time not established",
+      "publication_time_utc": null,
+      "submission_time_utc": "2026-12-14T18:54:06Z",
+      "event_date": null,
+      "discovered_at": "2026-12-15T14:22:00Z",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_finding",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "recent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.22921",
+          "publisher": "arXiv / research authors",
+          "type": "preprint abstract and submission metadata"
+        }
+      ],
+      "version": "v1"
+    },
+    {
+      "id": "ai-news:arxiv:2612.22962",
+      "title": "SuperSafe studies constrained whole-body humanoid control",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "RL",
+        "Robotics",
+        "Safety"
+      ],
+      "summary": "The proposed training framework balances motion tracking with a candidate invariant set, using a learned dynamics model and nested optimization. Authors report physical robot demonstrations.",
+      "why_it_matters": "Explicit safety constraints offer a way to study tradeoffs between agility and safe operation.",
+      "caveat": "Author-reported controlled demonstration, not a certified guarantee for arbitrary environments or deployment. Learned dynamics errors and untested disturbances remain relevant.",
+      "canonical_url": "https://arxiv.org/abs/2612.22962",
+      "source_url": "https://arxiv.org/abs/2612.22962",
+      "publisher": "arXiv / research authors",
+      "type": "preprint abstract and submission metadata",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "arXiv v1 submission date; first public listing 2026-12-15; posting time not established",
+      "publication_time_utc": null,
+      "submission_time_utc": "2026-12-14T18:59:51Z",
+      "event_date": null,
+      "discovered_at": "2026-12-15T14:22:00Z",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "controlled_research_demo",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "recent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.22962",
+          "publisher": "arXiv / research authors",
+          "type": "preprint abstract and submission metadata"
+        }
+      ],
+      "version": "v1"
+    }
+  ],
+  "technologies": [
+    {
+      "date_checked": "2026-12-15",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "existing_profile_id": null,
+      "related_profile_ids": [],
+      "profile_relationship": "No exact product match in eight current technology chunks; publisher to confirm alias and legacy shard overlap.",
+      "id": "tech-proposal:fishaudio-realtime1-mini:2026-12-15",
+      "name": "Fish Audio Realtime1-Mini",
+      "aliases": [
+        "Realtime1-mini-Thinker",
+        "Fish Realtime-1 Mini"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Audio",
+        "Agents"
+      ],
+      "explanation": "A voice-agent composition built around an audio-input reasoning model, turn detector and separate streaming speech generator.",
+      "conditional_advantage": "Where conversational timing and acoustic cues matter, direct audio input preserves signals lost by transcript-only pipelines.",
+      "best_fit_uses": [
+        "Tool-using voice agents",
+        "Speech understanding experiments"
+      ],
+      "tradeoffs": [
+        "Separate synthesis and turn detection needed",
+        "Custom runtime",
+        "Commercial restrictions",
+        "Tool authorization and consent controls needed"
+      ],
+      "alternatives": [
+        "Separate ASR/LLM/TTS cascade",
+        "AmphionLive",
+        "Other native audio systems"
+      ],
+      "hardware_runtime_constraints": "Model card requires custom FishOmniModel or serving code; B200 measurements refer to an earlier checkpoint. Full stack memory and consumer GPU feasibility not established.",
+      "official_documentation_url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+      "license_uncertainty": "Fish Audio Community License 1.1; hosted services and revenue above the stated threshold require a separate license. Check each companion component separately.",
+      "availability_uncertainty": "Public thinker card and product documentation checked; no weight download or runtime test.",
+      "pricing_uncertainty": "Vendor lists $1.20 per conversation hour; self-hosting and tool charges not evaluated.",
+      "source_links": [
+        {
+          "url": "https://fish.audio/realtime1-mini/",
+          "publisher": "Fish Audio",
+          "type": "first-party product documentation"
+        },
+        {
+          "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+          "publisher": "Fish Audio",
+          "type": "model card"
+        }
+      ]
+    },
+    {
+      "date_checked": "2026-12-15",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "existing_profile_id": null,
+      "related_profile_ids": [],
+      "profile_relationship": "No exact product match in eight current technology chunks; publisher to confirm alias and legacy shard overlap.",
+      "id": "tech-proposal:slm4all-v1:2026-12-15",
+      "name": "SLM4ALL-v1",
+      "aliases": [
+        "slm4all/SLM4ALL-v1"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Edge"
+      ],
+      "explanation": "134.5M parameter instruction model using standard Llama decoder code and grouped-query attention.",
+      "conditional_advantage": "For narrow local routing or formatting where task-specific tests demonstrate adequacy, the tiny checkpoint reduces weight memory relative to billion-parameter models.",
+      "best_fit_uses": [
+        "Intent routing",
+        "Local short-text tasks",
+        "Small-model fine-tuning experiments"
+      ],
+      "tradeoffs": [
+        "Limited general reasoning expected",
+        "Long prompts consume KV cache",
+        "Not independently benchmarked"
+      ],
+      "alternatives": [
+        "Small classifiers",
+        "SmolLM2",
+        "Larger quantized models"
+      ],
+      "hardware_runtime_constraints": "About 257 MB weights, 8192-token context; standard Transformers and vLLM documented, runtime memory additional. No measured performance verified.",
+      "official_documentation_url": "https://huggingface.co/slm4all/SLM4ALL-v1",
+      "license_uncertainty": "Card lists Apache-2.0; training-data and dependency licensing not audited.",
+      "availability_uncertainty": "Public card opened; exact initial release day and downloaded weights not verified.",
+      "pricing_uncertainty": "No serving cost checked.",
+      "source_links": [
+        {
+          "url": "https://huggingface.co/blog/TMK-AI/introducing-slm4all-v1-a-135m-parameter-open-weigh",
+          "publisher": "SLM4ALL / Xa-AI",
+          "type": "author announcement"
+        },
+        {
+          "url": "https://huggingface.co/slm4all/SLM4ALL-v1",
+          "publisher": "SLM4ALL",
+          "type": "model card"
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "existing_term_id": null,
+      "date_checked": "2026-12-15",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "review_status": "source_checked_pending_publisher_canonical_dedup",
+      "related_profile_ids": [],
+      "id": "term-proposal:control-variate",
+      "name": "Control variate",
+      "aliases": [
+        "Control variates",
+        "Additive control variate"
+      ],
+      "definition": "A variance-reduction method using a correlated auxiliary random variable with a known expectation to improve a Monte Carlo estimate.",
+      "mechanism": "Estimate E[X] using the sample average of X - b(Y - E[Y]). With fixed b and known E[Y], the expectation stays the same; an appropriate coefficient reduces variance when X and Y are correlated.",
+      "usage_tags": [
+        "ML",
+        "DL",
+        "Statistics",
+        "Optimization",
+        "RL"
+      ],
+      "example": "For a policy gradient, subtract an action-independent state baseline from returns before multiplying by the score function; under the usual policy-gradient assumptions the baseline term has zero expectation.",
+      "caveat": "A weakly correlated auxiliary variable or poorly chosen coefficient may fail to reduce variance. Learning coefficients on the same samples can introduce bias; action-dependent baselines require additional care.",
+      "alternatives": [
+        "Importance sampling",
+        "Antithetic sampling",
+        "More independent trajectories"
+      ],
+      "related_existing_ids": [
+        "MLD-0770",
+        "MLD-0900",
+        "MLD-0542",
+        "MLD-0021"
+      ],
+      "primary_references": [
+        {
+          "url": "https://jmlr.csail.mit.edu/papers/v5/greensmith04a",
+          "publisher": "JMLR / Greensmith et al.",
+          "type": "research paper"
+        },
+        {
+          "url": "https://proceedings.mlr.press/v216/sun23a.html",
+          "publisher": "PMLR / Sun et al.",
+          "type": "conference research paper"
+        }
+      ],
+      "term_origin": "Established statistical technique; canonical-name gap in current manifest, complete alias scan pending."
+    },
+    {
+      "existing_term_id": null,
+      "date_checked": "2026-12-15",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "review_status": "source_checked_pending_publisher_canonical_dedup",
+      "related_profile_ids": [],
+      "id": "term-proposal:programmatic-inference",
+      "name": "Programmatic inference",
+      "aliases": [
+        "ProgInf (IBM method)",
+        "Programmatic Inference (IBM)"
+      ],
+      "definition": "In IBM's documented approach, an inference-time method that generates a program to organize model calls, executable operations, checks and repairs for a request.",
+      "mechanism": "A program generator converts requirements into control flow and validators. The executor runs model calls, tests outputs against the generated checks and retries local failures within a budget.",
+      "usage_tags": [
+        "AI",
+        "LLM",
+        "SLM",
+        "Inference",
+        "Evaluation",
+        "Agents"
+      ],
+      "example": "Generate a table with three rows, use a deterministic row-count validator and retry a malformed row rather than regenerating all text.",
+      "caveat": "Checks may be incomplete or wrong; a passing program is not proof of factual correctness. Code execution needs isolation and least privilege. Extra inference costs may outweigh gains.",
+      "alternatives": [
+        "Handwritten validators",
+        "Constrained decoding",
+        "Best-of-N sampling",
+        "Direct inference"
+      ],
+      "related_existing_ids": [
+        "MLD-1226",
+        "MLD-1227",
+        "MLD-1293"
+      ],
+      "primary_references": [
+        {
+          "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+          "publisher": "IBM Research",
+          "type": "first-party technical announcement"
+        }
+      ],
+      "term_origin": "Newly documented named IBM technique, not a claim that program-based inference was invented in December 2026."
+    },
+    {
+      "existing_term_id": null,
+      "date_checked": "2026-12-15",
+      "checked_at": "2026-12-15T14:22:00Z",
+      "review_status": "source_checked_pending_publisher_canonical_dedup",
+      "related_profile_ids": [],
+      "id": "term-proposal:shared-drift-peft",
+      "name": "Shared drift in shared-private PEFT",
+      "aliases": [
+        "Shared drift (PEFT)"
+      ],
+      "definition": "A change in an earlier task's predictive behavior caused by updating parameters shared across tasks even while the earlier task's private parameters remain fixed.",
+      "mechanism": "A private adapter receives representations modified by the shared adapter; updating the latter can therefore alter the composite function without changing private weights.",
+      "usage_tags": [
+        "ML",
+        "DL",
+        "LLM",
+        "PEFT",
+        "Continual learning"
+      ],
+      "example": "A sentiment classifier's task adapter stays frozen while a shared LoRA adapter learns a second task, changing the first classifier's probabilities.",
+      "caveat": "Not all shared updates harm prior tasks. The term is used in a particular preprint and overlaps functional forgetting; distinguish it from input distribution shift.",
+      "alternatives": [
+        "Freeze shared state",
+        "Replay earlier tasks",
+        "Functional distillation",
+        "Separate adapters"
+      ],
+      "related_existing_ids": [
+        "MLD-0875",
+        "MLD-0028",
+        "MLD-0147",
+        "MLD-0607"
+      ],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2612.22920",
+          "publisher": "arXiv / research authors",
+          "type": "preprint abstract and submission metadata"
+        }
+      ],
+      "term_origin": "Named research phenomenon in December 14 submission; historical first coinage and alias scope unverified."
+    }
+  ],
+  "corrections": []
+}
