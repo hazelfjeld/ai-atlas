@@ -8,7 +8,7 @@ import re
 import unicodedata
 from urllib.parse import quote, urlsplit
 from site_seo import metadata, breadcrumbs, absolute, technology_path
-from site_chrome import render_directory_nav, render_directory_hero, DIRECTORY_MOBILE_CSS, native_directory_article_skip, REFERENCE_LANDING_PATHS, REFERENCE_LANDING_HERO_CSS, wrap_reference_shell, render_reference_breadcrumb
+from site_chrome import render_directory_nav, render_directory_hero, DIRECTORY_MOBILE_CSS, native_directory_article_skip, REFERENCE_LANDING_PATHS, REFERENCE_LANDING_HERO_CSS, wrap_reference_shell, render_reference_breadcrumb, render_shared_theme_bootstrap
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -55,7 +55,7 @@ def shell(title, body, path, description, structured=None, *, native_concept_art
     assert directory_nav.count('class="site-mobile-chrome__more"') == 1, path
     assert directory_nav.count('class="site-mobile-chrome__more-links"') == 1, path
     directory_css = DIRECTORY_MOBILE_CSS
-    directory_assets = '<link rel="stylesheet" href="../site-chrome.css"><script src="../site-theme.js"></script>'
+    directory_assets = '<link rel="stylesheet" href="../site-chrome.css">' + render_shared_theme_bootstrap("../")
     heading_css = '' if path == 'terms/index.html' else '.term-shell h1{font-size:clamp(32px,6vw,58px)}'
     body, main_id = native_directory_article_skip(body, path, native_concept_article=native_concept_article)
     landing_css = REFERENCE_LANDING_HERO_CSS if path in REFERENCE_LANDING_PATHS else ''
