@@ -627,7 +627,7 @@
       "published_at": "2026-12-15T14:34:10Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-15T14:24:12Z",
-  "status": "edition_revision_4_pending_production_verification",
-  "coverage_note": "December 15 revision 4 candidate: eight source-reviewed reports and three newly integrated concepts, pending production verification. Prior certified publication clock unchanged."
+  "last_successful_publish_at": "2026-12-15T21:04:04Z",
+  "status": "edition_revision_4_production_verified",
+  "coverage_note": "2026-12-15 v4 production verified: eight source-reviewed reports and three newly integrated concepts. Two technology proposals remain deferred. Collection coverage partial."
 }

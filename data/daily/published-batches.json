@@ -4287,8 +4287,8 @@
       "source_batch_bytes": 35890,
       "edition_date": "2026-12-15",
       "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_archive_source_dedup_primary_source_review",
-      "status": "partially_published_8_news_3_terms_2_catalog_deferred_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "partially_published_8_news_3_terms_2_catalog_deferred_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-15-v4",
       "accepted_news_ids": [
         "ai-news-ibm-programmatic-inference-2026-12-14",
@@ -4344,8 +4344,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-15T14:34:10Z",
           "note": "Candidate SHA-256 78908e61808bccb452f5dedacf654dea5f99ca006daf63bac3f27693525080db, 29904 UTF-8 bytes. Prior verification clock retained."
+        },
+        {
+          "edition": "2026-12-15-v4",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 2a502f566449cb648f65d3decac167753f4570b3 passed Cloudflare workflow 49640342207, including production HTTP on three hostnames and 8,911 PASS log lines. Catalog/GitHack workflow 49640342195 passed; GitHack job 152885568375 checked revision 4 and MLD-1358 through MLD-1360. Edition SHA-256 78908e61808bccb452f5dedacf654dea5f99ca006daf63bac3f27693525080db, 29904 UTF-8 bytes. Direct public retrieval unavailable; certification relies on hosted HTTP and browser logs.",
+          "verified_at": "2026-12-15T21:04:04Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-15T21:04:04Z",
+      "production_verified_revision": 4,
+      "last_verified_at": "2026-12-15T21:04:04Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-15&revision=4",
+      "production_commit": "2a502f566449cb648f65d3decac167753f4570b3",
+      "production_workflow_run_id": 49640342207,
+      "githack_workflow_run_id": 49640342195,
+      "verification_scope": "Exact main 2a502f566449cb648f65d3decac167753f4570b3 passed Cloudflare workflow 49640342207, including production HTTP on three hostnames and 8,911 PASS log lines. Catalog/GitHack workflow 49640342195 passed; GitHack job 152885568375 checked revision 4 and MLD-1358 through MLD-1360. Edition SHA-256 78908e61808bccb452f5dedacf654dea5f99ca006daf63bac3f27693525080db, 29904 UTF-8 bytes. Direct public retrieval unavailable; certification relies on hosted HTTP and browser logs."
     }
   ]
 }
