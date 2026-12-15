@@ -36,3 +36,18 @@ test('missing, invalid or inaccessible storage retains the normal CSS fallback',
   for(const saved of ['sepia','',null,undefined])assert.deepEqual(run({saved}),{theme:undefined,reads:1,enhanced:false});
   assert.deepEqual(run({throwStorage:true}),{theme:undefined,reads:1,enhanced:false});
 });
+
+ test('all generated reference pages use the same fallback and relative script exactly once',()=>{
+  for(const dir of ['terms','technology']){
+    const files=fs.readdirSync(path.join(__dirname,'..',dir)).filter(f=>f.endsWith('.html'));
+    assert.ok(files.includes('index.html'));
+    for(const file of files){
+      const html=read(dir+'/'+file);
+      const matches=[...html.matchAll(/<script data-atlas-theme-fallback>([\s\S]*?)<\/script>/g)];
+      assert.equal(matches.length,1,file);
+      assert.equal(matches[0][1],fallback,file);
+      assert.equal(html.split('<script src="../site-theme.js"></script>'+marker).length,2,file);
+      assert.ok(html.indexOf(marker)<html.indexOf('</head>'),file);
+    }
+  }
+});

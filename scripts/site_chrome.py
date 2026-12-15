@@ -660,7 +660,7 @@ def sync_discover_hash_context(html):
 def render_shared_theme_bootstrap(prefix=""):
     """Keep the saved appearance if the parser-blocking shared script fails.
 
-    Generate one tiny fallback for the root workspaces. It deliberately
+    Generate one tiny fallback for workspaces and generated reference pages. It deliberately
     does not advertise enhanced navigation; the real script owns that state.
     """
     return f'<script src="{prefix}site-theme.js"></script>' + "<script data-atlas-theme-fallback>(function(){\n  var root=document.documentElement;\n  if(root.classList.contains('atlas-enhanced'))return;\n  if(location.hostname==='raw.githack.com'||location.hostname==='rawcdn.githack.com')return;\n  try{var theme=localStorage.getItem('atlas.theme');\n    if(theme==='dark'||theme==='light')root.dataset.theme=theme;\n  }catch(_){/* Keep the existing system appearance fallback. */}\n})();</script>"
