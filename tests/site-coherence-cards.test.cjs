@@ -1370,7 +1370,7 @@ test('MLD-0915–1345 use the deterministic shared first-paint rail', () => {
   const crypto = require('node:crypto');
   const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'terms/manifest.json'), 'utf8'));
   const builder = fs.readFileSync(path.join(__dirname, '..', 'scripts/build_term_pages.py'), 'utf8');
-  assert.match(builder, /int\(path\[10:14\]\) <= 1345/);
+  assert.ok(!builder.includes('contextual_reference'), 'Legacy references must not retain generic menu labels');
   const reference = fs.readFileSync(path.join(__dirname, '..', 'technology/TECH-0216-pytorch.html'), 'utf8');
   const links = reference.match(/<div class="site-chrome__links">[\s\S]*?<\/div>/)?.[0];
   assert.ok(links, 'Missing canonical technology links');

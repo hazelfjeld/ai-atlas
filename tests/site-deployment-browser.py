@@ -1852,6 +1852,12 @@ with sync_playwright() as p:
             native_page.goto(base + 'index.html#/overview')
             native_page.goto(base + 'technology/TECH-0216-pytorch.html')
             shared_labels = native_page.locator('nav.site-chrome .site-chrome__links a').all_text_contents()
+            native_page.goto(base + 'terms/MLD-0421-feature-scaling.html')
+            check('legacy concept shares contextual native menu identity ' + scheme + ' ' + str(width),
+                  native_page.locator('.site-mobile-chrome__nav > summary').get_attribute('aria-label') ==
+                  'Toggle navigation · ' + native_page.locator('main h1').inner_text()
+                  and native_page.locator('.site-mobile-chrome').get_attribute('data-page-label') ==
+                  native_page.locator('main h1').inner_text())
             native_page.goto(base + 'terms/MLD-1339-worst-group-accuracy.html')
             native_nav = native_page.locator('nav.site-chrome')
             lower = native_nav.locator('.sidebar-bottom.site-chrome__bottom')

@@ -6,9 +6,9 @@ const crypto=require('node:crypto');
 const root=path.resolve(__dirname,'..');
 const manifest=JSON.parse(fs.readFileSync(path.join(root,'terms/manifest.json'),'utf8'));
 
-test('first 420 concept pages keep native, contextual navigation with JavaScript disabled',()=>{
-  for(let num=1;num<=420;num++){
-    const id='MLD-'+String(num).padStart(4,'0');
+test('every concept page keeps native, contextual navigation with JavaScript disabled',()=>{
+  assert.ok(Object.keys(manifest).length>=1345, 'original routes are preserved');
+  for(const id of Object.keys(manifest)){
     const record=manifest[id];
     assert.ok(record,id+' permanent route remains');
     const bytes=fs.readFileSync(path.join(root,record.path));
@@ -27,6 +27,7 @@ test('first 420 concept pages keep native, contextual navigation with JavaScript
 test('concept first-paint labels come from the shared generator',()=>{
   const builder=fs.readFileSync(path.join(root,'scripts/build_term_pages.py'),'utf8');
   assert.match(builder,/first_paint_reference = path\.startswith\('terms\/MLD-'\)/);
-  assert.match(builder,/contextual_reference = \(first_paint_reference and\s+not 420 < int\(path\[10:14\]\) <= 1345\)/);
+  assert.ok(!builder.includes('contextual_reference'), 'No legacy generic label exceptions');
+  assert.match(builder,/first_paint_context=True/);
   assert.match(builder,/expanded_concept or/);
 });
