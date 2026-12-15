@@ -4035,6 +4035,54 @@
       "production_workflow_run_id": 49455899506,
       "githack_workflow_run_id": 49455899454,
       "verification_scope": "Exact main f4599a3343973fae7a5da2f2bb914b42c6c82960 passed Cloudflare workflow 49455899506: 547 exact HTTP files per hostname on three hosts and 8,894 PASS log lines. Catalog/GitHack workflow 49455899454 passed after retry of the transient GitHack timeout; GitHack job 152266318834 checked revision 5 and both concept detail pages. Edition SHA-256 4a9d90b50825601eece14f298fbd85e83cca5bd39bf831b4e2b5e39f23638b9b, 40672 bytes. Direct public retrieval unavailable; certification relies on hosted HTTP and browser logs. No new news collection."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "878fbb92d6bc757e23aaad792c23201d78eb7404",
+      "source_batch_path": "daily-queue/batches/2026-12-12-atlas-daily-20261212-144214z-source-review-a.json",
+      "source_batch_sha256": "9de927fdda6f18ab4b56b12fd602f4421b0511a75c0e672e48215ef8a8b7e162",
+      "source_batch_bytes": 39462,
+      "batch_id": "catalog-publication-20261214-grounding-thinking-collapse",
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261212-144214z-source-review-a",
+      "edition_date": "2026-12-14",
+      "validation_result": "deferred_catalog_proposal_primary_sources_and_canonical_review",
+      "status": "two_terms_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-14-v6",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:dense-audio-visual-grounding:2026-12-12",
+        "term-proposal:thinking-collapse:2026-12-12"
+      ],
+      "accepted_term_ids": [
+        "MLD-1353",
+        "MLD-1354"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 2,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "December 12 queue exact UTF-8 SHA-256 independently matched. Both primary preprint abstracts checked; project page retrieval failed and is not relied upon. Existing canonical terms and aliases checked; no fresh news collection or independent replication.",
+      "publication_history": [
+        {
+          "edition": "2026-12-14-v6",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-15T05:32:31Z",
+          "note": "Candidate SHA-256 77bc14c96ea13b5744832ca9d6cce7b8ed39537ed555e12750e3b91eb7a50bf6, 43431 bytes; public verification pending."
+        }
+      ]
     }
   ]
 }

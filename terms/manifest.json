@@ -2466,7 +2466,7 @@
   },
   "MLD-0494": {
     "path": "terms/MLD-0494-grounding.html",
-    "sha256": "d0d8d427516542814a04059fdf14acc002c2747ec3726c9e300ba7be0b521332",
+    "sha256": "541cca8d739279d0ec9db4825ba1efd27fbbf551e62ef82b152ca3de7c6d8844",
     "expanded": false
   },
   "MLD-0495": {
@@ -3031,7 +3031,7 @@
   },
   "MLD-0607": {
     "path": "terms/MLD-0607-knowledge-distillation.html",
-    "sha256": "47c1c4eee1f390b021629c53ec3336b320e4706307036b45e2074ec379b36f63",
+    "sha256": "fc379d7d2511486cdb7a8a1e485b75650c23b57b1fa654ee59a8dff5e2cc468a",
     "expanded": false
   },
   "MLD-0608": {
@@ -4186,7 +4186,7 @@
   },
   "MLD-0838": {
     "path": "terms/MLD-0838-on-policy-distillation.html",
-    "sha256": "eb58a19137810570f744f961dbd90f45d38aa35935ce3ff146a1c3cdf7394afc",
+    "sha256": "5b79e9c8327b5364f5c3ee8598c7a8fc3f6580a0dbff19b6a87bf9b6583431c7",
     "expanded": false
   },
   "MLD-0839": {
@@ -5486,7 +5486,7 @@
   },
   "MLD-1098": {
     "path": "terms/MLD-1098-self-distillation.html",
-    "sha256": "5a8a00064a456bb5b3c411ca370b05f4d0eecd67732816ed721d804401f997cb",
+    "sha256": "3b9ec391174046f50c94fd0b467d1d48f4fc404341a891a32d5262dd27e63c41",
     "expanded": false
   },
   "MLD-1099": {
@@ -6751,12 +6751,22 @@
   },
   "MLD-1351": {
     "path": "terms/MLD-1351-full-duplex-voice-interaction.html",
-    "sha256": "86f2173ebe1b9a5b306cce1511013b637ad705decbdf0d54537fb5fd0adbc4a3",
+    "sha256": "7611571977069c2c1b255d4b64d4d3edf05effd1cc5167c11c1084b949e744e5",
     "expanded": true
   },
   "MLD-1352": {
     "path": "terms/MLD-1352-covisibility-view-synthesis.html",
     "sha256": "35e0d360f2547d7abf6064d7c31d34eb6529ea76d8379f77216f91c2178550f0",
+    "expanded": true
+  },
+  "MLD-1353": {
+    "path": "terms/MLD-1353-dense-audio-visual-grounding.html",
+    "sha256": "5e3fb79b794507676ddea7a74c876dbe5b78260b42f8b5fe551741b383fd603e",
+    "expanded": true
+  },
+  "MLD-1354": {
+    "path": "terms/MLD-1354-thinking-collapse.html",
+    "sha256": "fe6d0951ee8e6d36c8a2afbfdedcf20a667887198525e747f29d655c16cb27bb",
     "expanded": true
   }
 }

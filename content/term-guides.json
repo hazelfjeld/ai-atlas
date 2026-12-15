@@ -3478,5 +3478,75 @@
         "https://worldlabs.ai/blog/atlas-paper"
       ]
     ]
+  },
+  "MLD-1353": {
+    "reviewed_on": "2026-12-14",
+    "prerequisites": [
+      "MLD-0494"
+    ],
+    "sections": [
+      [
+        "What it combines",
+        "A unified event record connects what was heard with when it happened and where the visible sound source appeared, rather than treating these as independent outputs."
+      ],
+      [
+        "How it works",
+        "A model processes video and audio together and predicts an event description, time interval and spatial location when observable. Speech may additionally be transcribed. Predictions can be matched to event-level annotations."
+      ],
+      [
+        "Worked miniature example",
+        "For two separately audible events, predict a bark from 1 to 3 seconds with a dog box, and a ring from 5 to 8 seconds with a phone box. If the phone is outside the frame, label it off-screen instead of inventing a location."
+      ],
+      [
+        "When to use it",
+        "Use event-level grounding when a video assistant must retrieve an audible occurrence, associate speech with a visible speaker, or explain where an event took place. Assess temporal and spatial accuracy jointly."
+      ],
+      [
+        "Tradeoffs and evidence",
+        "A visually salient object may not be the actual acoustic source. Multiple sounds can overlap, and annotation pipelines may propagate upstream errors. The December 10 SoundingBoxes preprint reports a unified approach; its comparative results have not been independently replicated here."
+      ]
+    ],
+    "citations": [
+      [
+        "Yang et al. — SoundingBoxes (2026 preprint)",
+        "https://arxiv.org/abs/2612.17343"
+      ]
+    ]
+  },
+  "MLD-1354": {
+    "reviewed_on": "2026-12-14",
+    "prerequisites": [
+      "MLD-0838",
+      "MLD-1098",
+      "MLD-0607"
+    ],
+    "sections": [
+      [
+        "What distinguishes collapse",
+        "Efficient reasoning uses less computation while retaining accuracy. Thinking collapse describes a harmful loss of useful reasoning, so token counts alone are insufficient evidence."
+      ],
+      [
+        "How it can arise",
+        "An on-policy self-distillation teacher can see privileged information unavailable to its student at inference. Imitating its outputs may teach short, practiced responses even when hard problems would benefit from longer reasoning. This is the proposed interpretation in the cited study."
+      ],
+      [
+        "Worked miniature example",
+        "Compare two matched model checkpoints on a held-out difficulty-stratified set. If median reasoning length falls from 500 to 100 tokens and hard-set accuracy falls from 70% to 50%, while easy accuracy is unchanged, that is illustrative evidence of a harmful efficiency tradeoff."
+      ],
+      [
+        "When to measure it",
+        "When evaluating self-distillation, compare correctness, reasoning length, and difficulty-sensitive performance under controlled inference settings. Use matched prompts, budgets and multiple seeds where feasible."
+      ],
+      [
+        "Tradeoffs and evidence",
+        "The December 10 preprint connects the failure to the type of teacher context. Automatic reasoning is not always undesirable, and the paper does not establish that all self-distillation methods collapse. No independent replication is claimed."
+      ]
+    ],
+    "citations": [
+      [
+        "Green et al. — On-Policy Self Distillation As Automatisation (2026 preprint)",
+        "https://arxiv.org/abs/2612.17319"
+      ]
+    ]
   }
 }

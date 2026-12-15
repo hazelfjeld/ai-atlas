@@ -656,5 +656,19 @@
     "url": "https://arxiv.org/abs/2612.12474",
     "kind": "Research paper",
     "review_status": "Primary abstract and technical report reviewed 2026-12-14"
+  },
+  {
+    "id": "SOUNDINGBOXES-YANG-2026",
+    "title": "Yang et al. — SoundingBoxes (2026 preprint)",
+    "url": "https://arxiv.org/abs/2612.17343",
+    "kind": "Research paper",
+    "review_status": "Primary abstract reviewed 2026-12-14"
+  },
+  {
+    "id": "THINKING-COLLAPSE-GREEN-2026",
+    "title": "Green et al. — On-Policy Self Distillation As Automatisation (2026 preprint)",
+    "url": "https://arxiv.org/abs/2612.17319",
+    "kind": "Research paper",
+    "review_status": "Primary abstract reviewed 2026-12-14"
   }
 ]

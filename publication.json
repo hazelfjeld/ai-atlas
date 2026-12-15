@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 303,
-    "terms": 1352,
+    "terms": 1354,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -383,6 +383,13 @@
         "sha256": "e39be1f60b5a882b720109c7a2aba748836f08b675679f3fed80673b0bad42e8",
         "kind": "terms",
         "count": 2
+      },
+      {
+        "path": "data/terms-32.json",
+        "bytes": 2927,
+        "sha256": "b6a604cd368fec5e41fc12d233cb3456ba430277bdcce99f9ab7b11142bfa522",
+        "kind": "terms",
+        "count": 2
       }
     ]
   },
@@ -394,8 +401,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 20885,
-      "sha256": "b24aa3343bb2daa8693cd2bc0da38ac5c6116cf35c628d437b48fde8f14ef98e"
+      "bytes": 21413,
+      "sha256": "c2e58cf25d9d1ccc1151de28ac6c46787726b1ab2db92a093b03c8245dbd305f"
     },
     {
       "path": "data/technology-sources.json",
@@ -450,10 +457,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1352,
-    "linked_term_count": 1352,
-    "detailed_page_count": 64,
-    "editorially_reviewed_guide_count": 64,
+    "imported_term_count": 1354,
+    "linked_term_count": 1354,
+    "detailed_page_count": 66,
+    "editorially_reviewed_guide_count": 66,
     "reviewed_on": "2026-12-14",
     "page_manifest": "terms/manifest.json"
   },
@@ -542,6 +549,20 @@
         "date_added": "2026-12-14",
         "source_checked_on": "2026-12-14",
         "review_scope": "Primary sources reviewed; no independent replication. Pending production verification."
+      },
+      {
+        "id": "MLD-1353",
+        "source_proposal_id": "term-proposal:dense-audio-visual-grounding:2026-12-12",
+        "date_added": "2026-12-14",
+        "source_checked_on": "2026-12-14",
+        "review_scope": "Primary preprint abstract reviewed; no independent replication. Pending production verification."
+      },
+      {
+        "id": "MLD-1354",
+        "source_proposal_id": "term-proposal:thinking-collapse:2026-12-12",
+        "date_added": "2026-12-14",
+        "source_checked_on": "2026-12-14",
+        "review_scope": "Primary preprint abstract reviewed; no independent replication. Pending production verification."
       }
     ]
   }

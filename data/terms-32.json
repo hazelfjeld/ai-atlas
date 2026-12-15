@@ -1,0 +1,75 @@
+[
+  {
+    "id": "MLD-1353",
+    "term": "Dense audio-visual grounding",
+    "definition": "A video-understanding task that jointly describes individual sound events, locates their time intervals, and identifies visible sources or indicates that a source is off-screen.",
+    "topic": "Computer vision and multimodal learning",
+    "level": "Advanced",
+    "example": "In a ten-second clip, identify a dog barking at seconds 1–3 and a phone ringing at seconds 5–8, with separate bounding boxes when the sources are visible.",
+    "caveat": "Temporal coincidence and a predicted box are not proof of causation. Overlapping events, occlusion and off-screen sources can be ambiguous; evaluation depends on annotation quality and matching tolerances.",
+    "reference_url": "https://arxiv.org/abs/2612.17343",
+    "notes": "The SoundingBoxes preprint defines this unified task; it combines previously separate sound localization, captioning and timestamping tasks. No independent benchmark replication.",
+    "aliases": [
+      "Dense audiovisual grounding"
+    ],
+    "tags": [
+      "AI",
+      "DL",
+      "Audio",
+      "Vision",
+      "Evaluation"
+    ],
+    "stages": [
+      "Evaluation",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0494",
+      "MLD-1351"
+    ],
+    "source_ids": [
+      "SOUNDINGBOXES-YANG-2026"
+    ],
+    "related": [
+      "Grounding",
+      "Full-duplex voice interaction"
+    ]
+  },
+  {
+    "id": "MLD-1354",
+    "term": "Thinking collapse",
+    "definition": "A reasoning-model failure mode in which post-training sharply shortens intermediate reasoning and reduces accuracy on problems that need more deliberate computation.",
+    "topic": "Distillation and model compression",
+    "level": "Advanced",
+    "example": "An illustrative student uses 100 instead of 500 reasoning tokens after self-distillation, while accuracy on harder held-out problems falls from 70% to 50%; shorter outputs alone would not establish collapse.",
+    "caveat": "Shorter reasoning can be beneficial when accuracy is retained. The proposed mechanism is specific to the studied on-policy self-distillation settings; visible tokens need not capture every internal computation.",
+    "reference_url": "https://arxiv.org/abs/2612.17319",
+    "notes": "Green et al. investigate how privileged teacher context changes reasoning effort during on-policy self-distillation. This is not a synonym for generative mode collapse.",
+    "aliases": [
+      "Reasoning collapse in on-policy self-distillation"
+    ],
+    "tags": [
+      "AI",
+      "DL",
+      "LLM",
+      "Evaluation"
+    ],
+    "stages": [
+      "Training",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0838",
+      "MLD-1098",
+      "MLD-0607"
+    ],
+    "source_ids": [
+      "THINKING-COLLAPSE-GREEN-2026"
+    ],
+    "related": [
+      "On-policy distillation",
+      "Self-distillation",
+      "Knowledge distillation"
+    ]
+  }
+]
