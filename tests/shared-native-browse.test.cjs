@@ -63,6 +63,7 @@ test('offline shares exact enhanced behavior and fallback style',()=>{
  const rule=css.split('/* atlas-shared-scriptfree-browse:begin */')[1].split('/* atlas-shared-scriptfree-browse:end */')[0];
  assert.match(rule,/\.app-shell \.topbar > noscript > a\.nojs-catalog-link,\s*a\.site-mobile-chrome__search\[data-search-route\]/);
  assert.match(rule,/text-align:center;\s*justify-content:center/);
+ assert.match(rule,/font-size:13px;font-weight:400;line-height:1\.4/);
  assert.match(rule,/a\.site-mobile-chrome__search\[data-search-route\] > \.site-mobile-chrome__search-icon\{display:none\}/);
  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css));
 });

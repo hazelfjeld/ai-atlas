@@ -1588,7 +1588,7 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
     content:attr(data-atlas-catalog-count);
   }
   /* atlas-native-count-content:begin */
-  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/dictionary'],[href='../index.html#/dictionary'])::after{content:"1,354" / "";}
+  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/dictionary'],[href='../index.html#/dictionary'])::after{content:"1,355" / "";}
   :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/technologies'],[href='../index.html#/technologies'])::after{content:"303" / "";}
   :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/safety'],[href='../index.html#/safety'])::after{content:"10" / "";}
   :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/papers'],[href='../index.html#/papers'])::after{content:"30" / "";}
@@ -2398,7 +2398,7 @@ html:not(.atlas-enhanced) :is(.sidebar-actions,.games-header__inner) > #theme-to
 :is(.app-shell .topbar > a.atlas-script-recovery-link,
     .app-shell .topbar > noscript > a.nojs-catalog-link,
     a.site-mobile-chrome__search[data-search-route]){
-  font-size:13px;line-height:1.4;color:var(--ink);text-align:center;
+  font-size:13px;font-weight:400;line-height:1.4;color:var(--ink);text-align:center;
   justify-content:center;white-space:normal;
 }
 a.site-mobile-chrome__search[data-search-route] > .site-mobile-chrome__search-icon{display:none}

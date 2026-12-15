@@ -670,5 +670,12 @@
     "url": "https://arxiv.org/abs/2612.17319",
     "kind": "Research paper",
     "review_status": "Primary abstract reviewed 2026-12-14"
+  },
+  {
+    "id": "ZAYA-SINGLE-FORWARD-2026",
+    "title": "Zyphra — ZAYA1.5-8B-Diffusion: Fast Agentic Diffusion (December 10, 2026)",
+    "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+    "kind": "Technical documentation",
+    "review_status": "Primary technical documentation reviewed 2026-12-15"
   }
 ]

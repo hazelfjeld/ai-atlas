@@ -593,9 +593,17 @@
       "bytes": 43431,
       "sha256": "77bc14c96ea13b5744832ca9d6cce7b8ed39537ed555e12750e3b91eb7a50bf6",
       "published_at": "2026-12-15T05:32:31Z"
+    },
+    {
+      "date": "2026-12-15",
+      "revision": 1,
+      "path": "data/daily/editions/2026-12-15-v1.json",
+      "bytes": 3130,
+      "sha256": "6c638a6cad22e5558c762628cec312ae8e6afdaed6a252ecd05e7ee6ab5bf1c0",
+      "published_at": "2026-12-15T07:34:32Z"
     }
   ],
   "last_successful_publish_at": "2026-12-15T06:04:12Z",
-  "status": "edition_revision_6_production_verified",
-  "coverage_note": "2026-12-14 v6 (revision 6) production verified: 11 retained news reports and two additional source-reviewed concepts; no fresh news collection."
+  "status": "edition_revision_1_pending_production_verification",
+  "coverage_note": "2026-12-15 v1 (revision 1) catalog-only candidate pending production verification: one source-reviewed term; no fresh news collection. Last verified news-bearing edition remains December 14 revision 6."
 }

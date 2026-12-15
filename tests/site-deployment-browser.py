@@ -148,6 +148,7 @@ with sync_playwright() as p:
                       and brand.evaluate('el => getComputedStyle(el).backgroundColor') == 'rgba(0, 0, 0, 0)')
                 drawer.locator(':scope > summary').click()
             discover_search_frame = fallback.bounding_box()
+            discover_browse_weight = fallback.evaluate('el => getComputedStyle(el).fontWeight')
             fallback.click()
             scriptless_page.wait_for_url(base + 'terms/index.html', wait_until='load', timeout=15000)
             if scriptless_width >= 651:
@@ -173,6 +174,7 @@ with sync_playwright() as p:
                 browse = scriptless_page.locator('a.site-mobile-chrome__search')
                 check('Native script-free browse contract ' + native_route + ' ' + scriptless_scheme + ' ' + str(scriptless_width),
                       browse.count() == 1 and browse.is_visible()
+                      and browse.evaluate('el => getComputedStyle(el).fontWeight') == discover_browse_weight
                       and browse.get_attribute('href') == prefix + 'terms/index.html'
                       and browse.get_attribute('data-search-route') == prefix + 'index.html#/search'
                       and browse.inner_text().strip().endswith('Browse concepts ↗'))

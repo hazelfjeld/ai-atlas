@@ -1,0 +1,40 @@
+[
+  {
+    "id": "MLD-1355",
+    "term": "Single-forward self-speculative decoding",
+    "definition": "A speculative language-generation technique in which the same model verifies a pending token draft and prepares candidates for the next draft in a single backbone evaluation.",
+    "topic": "Decoding and inference behavior",
+    "level": "Advanced",
+    "example": "When a coding assistant emits a repeated identifier, one model pass can verify several proposed tokens and prepare candidates for the next group.",
+    "caveat": "A shared pass does not guarantee higher throughput. Acceptance rate, mask-region overhead, hardware, and correct sampling and correction rules determine the benefit and distributional equivalence.",
+    "reference_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+    "notes": "A distinct subtype of speculative decoding. Zyphra describes a shared mask canvas and a small Markov draft head in its December 10 ZAYA1.5 release; reported speedups are implementation- and workload-specific.",
+    "aliases": [
+      "Single-pass self-speculative decoding"
+    ],
+    "tags": [
+      "AI",
+      "DL",
+      "LLM",
+      "Inference"
+    ],
+    "stages": [
+      "Inference",
+      "Deployment",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-1155",
+      "MLD-0311",
+      "MLD-0005"
+    ],
+    "source_ids": [
+      "ZAYA-SINGLE-FORWARD-2026"
+    ],
+    "related": [
+      "Speculative decoding",
+      "Diffusion model",
+      "Acceptance rate"
+    ]
+  }
+]

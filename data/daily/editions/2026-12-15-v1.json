@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-15",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-15T07:34:32Z",
+  "coverage": {
+    "start": "2026-12-15T07:34:32Z",
+    "end": "2026-12-15T07:34:32Z",
+    "status": "partial",
+    "note": "Atlas-only review of a deferred December 13 proposal; no new news collection was performed and the collector cutoff is unchanged. Primary technical documentation was checked; no independent runtime benchmark was performed.",
+    "sources_checked": [
+      {
+        "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+        "publisher": "Zyphra",
+        "type": "primary technical documentation",
+        "status": "success",
+        "checked_at": "2026-12-15T07:34:32Z",
+        "method": "Technical explanation reviewed; no independent runtime replication."
+      },
+      {
+        "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+        "publisher": "Zyphra",
+        "type": "primary technical documentation",
+        "status": "success",
+        "checked_at": "2026-12-15T07:34:32Z",
+        "method": "Technical explanation reviewed; no independent runtime replication."
+      },
+      {
+        "url": "https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion",
+        "publisher": "vLLM",
+        "type": "primary technical documentation",
+        "status": "success",
+        "checked_at": "2026-12-15T07:34:32Z",
+        "method": "Technical explanation reviewed; no independent runtime replication."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds a source-reviewed guide to single-forward self-speculative decoding.",
+    "No new external news collection was performed in this catalog-only edition. The previous news-bearing edition remains available."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1355",
+      "title": "Single-forward self-speculative decoding",
+      "summary": "A speculative language-generation technique in which the same model verifies a pending token draft and prepares candidates for the next draft in a single backbone evaluation.",
+      "category": "inference",
+      "tags": [
+        "Atlas",
+        "AI",
+        "LLM"
+      ],
+      "why_it_matters": "When a coding assistant emits a repeated identifier, one model pass can verify several proposed tokens and prepare candidates for the next group.",
+      "caveat": "A shared pass does not guarantee higher throughput. Acceptance rate, mask-region overhead, hardware, and correct sampling and correction rules determine the benefit and distributional equivalence.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "discovered_at": "2026-12-13T14:48:43Z",
+      "added_to_atlas_at": "2026-12-15T07:34:32Z",
+      "catalog_path": "terms/MLD-1355-single-forward-self-speculative-decoding.html",
+      "source_record_id": "term-proposal:single-forward-self-speculative-decoding:2026-12-13"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

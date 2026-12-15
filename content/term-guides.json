@@ -3548,5 +3548,49 @@
         "https://arxiv.org/abs/2612.17319"
       ]
     ]
+  },
+  "MLD-1355": {
+    "reviewed_on": "2026-12-15",
+    "prerequisites": [
+      "MLD-1155",
+      "MLD-0311",
+      "MLD-0005"
+    ],
+    "sections": [
+      [
+        "What is shared",
+        "Conventional speculative decoding often separates a draft step from target-model verification. A single-forward self-speculative design uses the same backbone evaluation for both roles; unlike ordinary parallel generation, the committed sequence is still governed by the verifier."
+      ],
+      [
+        "How the pass works",
+        "The model uses causal positions to assess candidates from the preceding step, while a parallel prediction region proposes candidates for the following step. Rejected candidates are not committed. Zyphra describes a shared mask canvas that can serve different acceptance lengths, together with a small Markov head to adjust proposals."
+      ],
+      [
+        "Worked miniature example",
+        "Suppose a toy decoder proposes four tokens for an identifier and the verifier accepts the first three before correcting the fourth. That evaluation commits the accepted prefix and a correction, and can also prepare subsequent candidates conditioned on the accepted continuation. Four committed tokens per backbone evaluation in this illustrative step is not a claim of fourfold wall-clock speed."
+      ],
+      [
+        "When to use it",
+        "Consider this method for workloads with predictable continuations and a compatible model and serving runtime, such as repetitive coding text. Compare plain autoregressive, separate-draft and single-forward modes on the same weights and hardware; record accepted tokens per pass, time to first token, decode throughput, and latency percentiles."
+      ],
+      [
+        "Tradeoffs and evidence",
+        "Extra mask positions and draft-head computation consume resources even if few tokens are accepted. Correct rejection and correction sampling are essential if the intended distribution is to be preserved. The December 10 Zyphra announcement and vLLM implementation document one specific implementation, not independent replication or universal speedup."
+      ]
+    ],
+    "citations": [
+      [
+        "Zyphra — ZAYA1.5 technical announcement",
+        "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
+      ],
+      [
+        "Zyphra — official model card",
+        "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion"
+      ],
+      [
+        "vLLM — Drafting and verifying in one forward pass",
+        "https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion"
+      ]
+    ]
   }
 }
