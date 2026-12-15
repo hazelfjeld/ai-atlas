@@ -3923,8 +3923,8 @@
       "receipt_type": "catalog_publication",
       "source_batch_id": "atlas-daily-20261214-140931z-source-review-a",
       "validation_result": "deferred_catalog_proposal_primary_sources_and_canonical_review",
-      "status": "two_terms_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "two_terms_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-14-v4",
       "accepted_news_ids": [],
       "source_news_ids": [],
@@ -3957,8 +3957,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-14T19:26:46Z",
           "note": "Candidate SHA-256 4112f0590a3ca55f3127efeed9b102097fc67c22e38560b9041b5d2223bca68b, 38196 UTF-8 bytes. Production verification not yet performed."
+        },
+        {
+          "edition": "2026-12-14-v4",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 672ebe61e7f569cbdbd7a2f8040949a6a3d08eb4 passed Cloudflare workflow 49432946441: validate and production jobs succeeded, 543 exact HTTP files per hostname across three hosts and 8,894 PASS log lines. Catalog/GitHack workflow 49432946495 passed reproducible generated pages and offline fallback; GitHack job 152162635202 verified revision 4 and both concept detail pages. Edition SHA-256 4112f0590a3ca55f3127efeed9b102097fc67c22e38560b9041b5d2223bca68b, 38196 UTF-8 bytes; original staging checksum independently recomputed. Direct public web retrieval unavailable; verification based on hosted HTTP/browser logs. No fresh news collection.",
+          "verified_at": "2026-12-15T01:25:08Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-15T01:25:08Z",
+      "production_verified_revision": 4,
+      "last_verified_at": "2026-12-15T01:25:08Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-14&revision=4",
+      "production_commit": "672ebe61e7f569cbdbd7a2f8040949a6a3d08eb4",
+      "production_workflow_run_id": 49432946441,
+      "githack_workflow_run_id": 49432946495,
+      "verification_scope": "Exact main 672ebe61e7f569cbdbd7a2f8040949a6a3d08eb4 passed Cloudflare workflow 49432946441: validate and production jobs succeeded, 543 exact HTTP files per hostname across three hosts and 8,894 PASS log lines. Catalog/GitHack workflow 49432946495 passed reproducible generated pages and offline fallback; GitHack job 152162635202 verified revision 4 and both concept detail pages. Edition SHA-256 4112f0590a3ca55f3127efeed9b102097fc67c22e38560b9041b5d2223bca68b, 38196 UTF-8 bytes; original staging checksum independently recomputed. Direct public web retrieval unavailable; verification based on hosted HTTP/browser logs. No fresh news collection."
     }
   ]
 }
