@@ -36,7 +36,22 @@ test('native appearance controls, BFCache and cross-tab synchronization share th
   assert.match(script,/if \(themePersistenceAllowed\) \{\s*try \{ localStorage\.setItem\('atlas\.theme', chosen\)/);
   const games = read('games.html');
   assert.match(games,/<script src="site-theme\.js"><\/script>/);
-  assert.doesNotMatch(games,/localStorage\.(getItem|setItem)\('atlas\.theme'/,'Games delegates storage to the guarded script');
+  // Games has no independent storage path. Its only inline read is the
+  // identical shared generator fallback, which must preserve the preview
+  // boundary even when the normal external bootstrap cannot load.
+  const fallback = [...games.matchAll(/<script data-atlas-theme-fallback>([\s\S]*?)<\/script>/g)];
+  assert.equal(fallback.length,1,'exactly one shared read-only failure fallback');
+  assert.doesNotMatch(games.replace(fallback[0][0],''),/localStorage\.(getItem|setItem)\('atlas\.theme'/,'Games delegates normal storage to the guarded script');
+  assert.ok(read('index.html').includes(fallback[0][0]),'Games and Discover share the identical fallback');
+  assert.doesNotMatch(fallback[0][1],/localStorage\.(setItem|removeItem|clear)\s*\(/,'failure recovery never changes stored preferences');
+  for(const host of ['aiupdates.app','www.aiupdates.app','raw.githack.com','rawcdn.githack.com']) {
+    let reads=0;
+    const document={documentElement:{classList:{contains:()=>false},dataset:{}}};
+    vm.runInNewContext(fallback[0][1],{document,location:{hostname:host},localStorage:{getItem(key){assert.equal(key,'atlas.theme');reads++;return 'dark'},setItem(){assert.fail('fallback must not write storage')}}});
+    const allowed=!['raw.githack.com','rawcdn.githack.com'].includes(host);
+    assert.equal(reads,allowed?1:0,host);
+    assert.equal(document.documentElement.dataset.theme,allowed?'dark':undefined,host);
+  }
   const app = read('app.js');
   assert.match(app,/SHARED_HOST=/);
   assert.doesNotMatch(app,/localStorage\.(getItem|setItem)\('atlas\.theme'/,'Discover delegates appearance storage to the guarded shared action');

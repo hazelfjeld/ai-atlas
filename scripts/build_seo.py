@@ -153,8 +153,9 @@ def shell(title, description, path, body, structured=None, *, article_title=None
     # Detail pages supply their canonical h1 in the shared script-free workspace title.
     desktop_nav = render_directory_nav(prefix, 'Technology profiles', canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, page_label=('Technology profiles' if path == 'technology/index.html' else article_title), topbar_title=('Technology profiles' if path == 'technology/index.html' else article_title), rail_bottom=True, first_paint_context=True) if path.startswith('technology/') else (render_directory_nav(prefix, 'About', canonical_research=True, mobile_brand=True, page_label='About', topbar_title='About', native_secondary=True, mobile_secondary=True, rail_bottom=True, first_paint_context=True) if path == 'about.html' else nav(prefix))
     chrome_css = f'<link rel="stylesheet" href="{prefix}site-chrome.css">\n' if path == 'about.html' or path.startswith('technology/') else ''
-    theme_script = (render_shared_theme_bootstrap(prefix) if path == 'about.html' else
-                    f'<script src="{prefix}site-theme.js"></script>' if path.startswith('technology/') else '')
+    theme_script = f'<script src="{prefix}site-theme.js"></script>' if path == 'about.html' or path.startswith('technology/') else ''
+    if path == 'about.html':
+        theme_script = render_shared_theme_bootstrap(prefix)
     # About reuses the same Discover hero component. Keep legacy detail-page
     # typography unchanged for the 303 existing technology profiles.
     heading_rule = '' if path in ('about.html', 'technology/index.html') else '.term-shell h1{font:400 clamp(34px,6vw,58px)/1.12 Georgia,serif;letter-spacing:-.04em}'

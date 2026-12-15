@@ -758,7 +758,8 @@ def normalize_discover_sidebar(html, term_count, tech_count):
         r'<footer class="main-footer site-chrome__footer">[\s\S]*?</footer>',
         lambda match: group_editorial_footer(match.group(0)), normalized)
     assert count == 1, 'Discover global footer missing or duplicated'
-    return ensure_shared_theme_bootstrap(sync_discover_hash_context(normalized))
+    normalized = ensure_shared_theme_bootstrap(normalized)
+    return sync_discover_hash_context(normalized)
 
 
 
@@ -987,4 +988,5 @@ def normalize_standalone_chrome(html, path):
         assert normalized.count(charset) == 1, path
         normalized = normalized.replace(charset, charset + '\n' + dual_scheme, 1)
     assert normalized.count(dual_scheme) == 1, path
-    return ensure_shared_theme_bootstrap(ensure_skip_destination_focusable(migrate_legacy_article_landmark(normalized, path), path))
+    normalized = ensure_shared_theme_bootstrap(normalized)
+    return ensure_skip_destination_focusable(migrate_legacy_article_landmark(normalized, path), path)
