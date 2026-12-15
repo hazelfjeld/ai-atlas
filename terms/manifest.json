@@ -2036,7 +2036,7 @@
   },
   "MLD-0408": {
     "path": "terms/MLD-0408-faithfulness.html",
-    "sha256": "ad151d3bea4a53022524972c5a6f43fae04e9edbfa6ea6675db17bdd21e0836e",
+    "sha256": "69f6da6938d0143b55bf445fb882954226e9f204f2376f3a198ea04ab2903716",
     "expanded": false
   },
   "MLD-0409": {
@@ -2511,7 +2511,7 @@
   },
   "MLD-0503": {
     "path": "terms/MLD-0503-hallucination.html",
-    "sha256": "9b901dd739c50f37fa9b30fa8b51b0be8e5030c5dbcf70b7b2d55405e8201a7e",
+    "sha256": "adc5924978b3a897b863ec08af1329439996af08d5ad95a63a85436047f7a76a",
     "expanded": false
   },
   "MLD-0504": {
@@ -2626,7 +2626,7 @@
   },
   "MLD-0526": {
     "path": "terms/MLD-0526-human-evaluation.html",
-    "sha256": "ab57a161367d6f15d28ff105748f6cfe1c920e63e1b2085fb2fdad6f771d8f40",
+    "sha256": "f447d824c6af81a7da25d6acd16bd83666bec708a48a9c252d6e8e2c1c899e78",
     "expanded": false
   },
   "MLD-0527": {
@@ -5321,7 +5321,7 @@
   },
   "MLD-1065": {
     "path": "terms/MLD-1065-safety-evaluation.html",
-    "sha256": "9fd43c6bef9dd0b65933df7aeffed5ed00bc27b7f0d61f1daa7a8d91a9ae7b76",
+    "sha256": "d943f6b97bc7f6c4a416cd4ed973b0284c97d176cda0d03fe6b3d91f0f049134",
     "expanded": false
   },
   "MLD-1066": {
@@ -6772,6 +6772,11 @@
   "MLD-1355": {
     "path": "terms/MLD-1355-single-forward-self-speculative-decoding.html",
     "sha256": "dd41ded6d484555afa5828a835600a31dbf8488974599b6ffbe89a3e3fc73658",
+    "expanded": true
+  },
+  "MLD-1356": {
+    "path": "terms/MLD-1356-severity-aware-factuality-evaluation.html",
+    "sha256": "510eb72653e2a9a9126a90221e8efd42d888bb9bf1b8f203b76515106dedc002",
     "expanded": true
   }
 }
