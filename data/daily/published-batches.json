@@ -4277,6 +4277,75 @@
       "production_workflow_run_id": 49551792237,
       "githack_workflow_run_id": 49551792136,
       "verification_scope": "Exact main 82769a2311ff7d7d89c9eee6333f1d3d2270d3ab passed Cloudflare workflow 49551792237: 560 exact HTTP files per hostname on three hosts and 8,904 PASS log lines. Catalog/GitHack workflow 49551792136 passed (729 Node tests); GitHack job 152567949610 checked the edition and MLD-1357. Edition SHA-256 b908ca5d23eb58a6858b921e137a113b9d81c23f8812ca80a334685ca106c385, 6460 UTF-8 bytes. Direct public retrieval unavailable; certification relies on hosted HTTP and browser logs. No fresh news collection."
+    },
+    {
+      "batch_id": "atlas-daily-20261215-142200z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "6c021f470f66e666187336fbb4a6b4ec45f916a3",
+      "source_batch_path": "daily-queue/batches/2026-12-15-atlas-daily-20261215-142200z-source-review-a.json",
+      "source_batch_sha256": "209e044b6819c8d5f6be588649872057c767aa6d9e704aec54655436666a066b",
+      "source_batch_bytes": 35890,
+      "edition_date": "2026-12-15",
+      "validation_result": "independent_sha256_counts_unique_ids_receipt_reconciliation_archive_source_dedup_primary_source_review",
+      "status": "partially_published_8_news_3_terms_2_catalog_deferred_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-15-v4",
+      "accepted_news_ids": [
+        "ai-news-ibm-programmatic-inference-2026-12-14",
+        "ai-news-slm4all-v1-2026-12-14",
+        "ai-news-fish-audio-realtime1-mini-2026-12-14",
+        "ai-news-huggingface-weathernext2-transformers-2026-12-14",
+        "ai-news-arxiv-2612-22920",
+        "ai-news-arxiv-2612-22953",
+        "ai-news-arxiv-2612-22921",
+        "ai-news-arxiv-2612-22962"
+      ],
+      "source_news_ids": [
+        "ai-news:ibm:programmatic-inference:2026-12-14",
+        "ai-news:slm4all:v1:2026-12-14",
+        "ai-news:fish-audio:realtime1-mini:2026-12-14",
+        "ai-news:huggingface:weathernext2-transformers:2026-12-14",
+        "ai-news:arxiv:2612.22920",
+        "ai-news:arxiv:2612.22953",
+        "ai-news:arxiv:2612.22921",
+        "ai-news:arxiv:2612.22962"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:fishaudio-realtime1-mini:2026-12-15",
+        "tech-proposal:slm4all-v1:2026-12-15"
+      ],
+      "accepted_term_ids": [
+        "MLD-1358",
+        "MLD-1359",
+        "MLD-1360"
+      ],
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:control-variate",
+        "term-proposal:programmatic-inference",
+        "term-proposal:shared-drift-peft"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 8,
+        "technology_added": 0,
+        "term_added": 3,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 2,
+        "technology_updated": 0
+      },
+      "review_notes": "All 41 earlier batch paths and hashes reconciled; exact new batch hash and 13 unique IDs verified. No overlap of eight canonical source URLs with 77 archived editions. Checked primary sources and canonical names/aliases; two technology profiles deferred for full runtime/license and legacy catalog review. No independent execution. Candidate pending production verification.",
+      "publication_history": [
+        {
+          "edition": "2026-12-15-v4",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-15T14:34:10Z",
+          "note": "Candidate SHA-256 78908e61808bccb452f5dedacf654dea5f99ca006daf63bac3f27693525080db, 29904 UTF-8 bytes. Prior verification clock retained."
+        }
+      ]
     }
   ]
 }

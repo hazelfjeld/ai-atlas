@@ -691,5 +691,33 @@
     "url": "https://arxiv.org/abs/2612.07984",
     "kind": "Research paper",
     "review_status": "Primary preprint reviewed 2026-12-15"
+  },
+  {
+    "id": "CV-GREENSMITH-2004",
+    "title": "Greensmith, Bartlett and Baxter — Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning",
+    "url": "https://jmlr.csail.mit.edu/papers/v5/greensmith04a",
+    "kind": "Research paper",
+    "review_status": "Primary source reviewed 2026-12-15"
+  },
+  {
+    "id": "CV-SUN-2023",
+    "title": "Sun, Oates and Briol — Meta-learning Control Variates: Variance Reduction with Limited Data",
+    "url": "https://proceedings.mlr.press/v216/sun23a.html",
+    "kind": "Research paper",
+    "review_status": "Primary source reviewed 2026-12-15"
+  },
+  {
+    "id": "PROGINF-IBM-2026",
+    "title": "IBM Research — Programmatic Inference",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "kind": "Technical documentation",
+    "review_status": "Primary source reviewed 2026-12-15"
+  },
+  {
+    "id": "SHAREDDRIFT-2026",
+    "title": "Dou et al. — Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+    "url": "https://arxiv.org/abs/2612.22920",
+    "kind": "Research paper",
+    "review_status": "Primary source reviewed 2026-12-15"
   }
 ]

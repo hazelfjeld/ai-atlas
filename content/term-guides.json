@@ -3668,5 +3668,105 @@
         "https://arxiv.org/abs/2612.07984"
       ]
     ]
+  },
+  "MLD-1358": {
+    "reviewed_on": "2026-12-15",
+    "prerequisites": [
+      "MLD-0770",
+      "MLD-0900",
+      "MLD-0542"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "To estimate E[X], average X − b(Y − E[Y]), where the auxiliary Y has a known mean and b is fixed. The subtracted correction has zero expectation. The residual variance is Var(X) + b²Var(Y) − 2b Cov(X,Y). When Var(Y) is positive, the optimum scalar coefficient is Cov(X,Y)/Var(Y)."
+      ],
+      [
+        "Worked example",
+        "Suppose Var(X)=16, Var(Y)=4 and Cov(X,Y)=6. Then b=1.5 and residual variance is 16 + 9 − 18 = 7, a 56.25% reduction. For 100 independent samples, the standard error falls from 0.4 to about 0.265. This is illustrative arithmetic, not a benchmark."
+      ],
+      [
+        "When to use it",
+        "Use when a cheap, correlated control has a known expectation or an analytically zero-mean correction. Compare variance and wall-clock cost against plain Monte Carlo or importance sampling. In policy gradient estimation, a state baseline independent of the sampled action is a familiar application."
+      ],
+      [
+        "Tradeoffs",
+        "Correlation alone is insufficient if the coefficient is poorly estimated. Use separate pilot data or an estimator with a justified unbiasedness property when fitting coefficients. Do not assume that subtracting an arbitrary learned quantity preserves expectation."
+      ]
+    ],
+    "citations": [
+      [
+        "Greensmith, Bartlett and Baxter — Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning",
+        "https://jmlr.csail.mit.edu/papers/v5/greensmith04a"
+      ],
+      [
+        "Sun, Oates and Briol — Meta-learning Control Variates: Variance Reduction with Limited Data",
+        "https://proceedings.mlr.press/v216/sun23a.html"
+      ]
+    ]
+  },
+  "MLD-1359": {
+    "reviewed_on": "2026-12-15",
+    "prerequisites": [
+      "MLD-1226",
+      "MLD-1227",
+      "MLD-1179"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "A program generator turns task requirements into control flow, model calls and validators. An executor runs this plan, checks intermediate or final outputs and retries localized failures rather than regenerating everything. Use explicit budget and termination constraints."
+      ],
+      [
+        "Worked example",
+        "For a three-row table with a schema, validate each row and total count. If the second row lacks a required column, regenerate just that row and rerun checks. The resulting table can satisfy the schema while still containing incorrect facts; semantic verification is separate."
+      ],
+      [
+        "When to use it",
+        "Suitable for tasks with executable checks, deterministic transformations or separable substeps. Compare with direct inference, handwritten validation, constrained decoding and best-of-N at equal cost. IBM reports averages of 47.2 for Granite 4.1 3B with ProgInf, 42.8 for direct 3B and 48.4 for direct 8B across ten benchmarks; these are author-reported aggregate scores."
+      ],
+      [
+        "Limitations",
+        "Generated programs may encode a mistaken requirement, and judge-based scores can worsen. Limit retries, isolate execution, grant least privilege and count model calls and runtime costs. Structural correctness is not factual correctness."
+      ]
+    ],
+    "citations": [
+      [
+        "IBM Research — Programmatic Inference",
+        "https://huggingface.co/blog/ibm-research/programmatic-inference"
+      ]
+    ]
+  },
+  "MLD-1360": {
+    "reviewed_on": "2026-12-15",
+    "prerequisites": [
+      "MLD-0875",
+      "MLD-0028",
+      "MLD-0147"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "A private adapter operates on a composite representation that includes shared parameters. Freezing the private adapter preserves its weights but not the function it implements with the shared component. Updating shared weights can therefore change earlier predictions."
+      ],
+      [
+        "Worked example",
+        "Consider an illustrative classifier whose shared scalar contribution is 1.2 and private contribution is 0.2. Its sigmoid output is about 0.80. Updating the shared contribution to 0.2 changes the output to about 0.60 even though the private contribution remains 0.2. This toy example demonstrates function drift, not the paper’s exact experiment."
+      ],
+      [
+        "How to test and repair",
+        "Measure earlier-task accuracy and output divergence before and after updating shared parameters while keeping the private adapter fixed. The authors explore using stored earlier logits as distillation targets to update the affected private adapter while freezing shared state. Compare with replay, freezing shared state and independent adapters."
+      ],
+      [
+        "Limitations",
+        "The study uses selected classification tasks and assumptions about task routing and shared-private modules. Repair requires retained inputs or suitable references and storage. It does not prove that all shared updates harm earlier tasks or that repair generalizes to arbitrary architectures."
+      ]
+    ],
+    "citations": [
+      [
+        "Dou et al. — Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+        "https://arxiv.org/abs/2612.22920"
+      ]
+    ]
   }
 }

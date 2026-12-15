@@ -1,0 +1,122 @@
+[
+  {
+    "id": "MLD-1358",
+    "term": "Control variate",
+    "definition": "A variance-reduction method that uses a correlated auxiliary variable with known expectation to improve a Monte Carlo estimate.",
+    "topic": "Mathematics and probability",
+    "level": "Advanced",
+    "example": "For policy gradients, an action-independent state baseline can reduce estimator variance without changing its expectation under the usual assumptions.",
+    "caveat": "A weakly correlated control may not help; estimating the coefficient on the same samples can introduce bias. Action-dependent baselines require additional care.",
+    "reference_url": "https://jmlr.csail.mit.edu/papers/v5/greensmith04a",
+    "notes": "Established statistical method; not a newly invented December technique.",
+    "aliases": [
+      "Control variates",
+      "Additive control variate"
+    ],
+    "tags": [
+      "ML",
+      "DL",
+      "RL"
+    ],
+    "stages": [
+      "Theory",
+      "Training",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0770",
+      "MLD-0900",
+      "MLD-0542",
+      "MLD-0021"
+    ],
+    "source_ids": [
+      "CV-GREENSMITH-2004",
+      "CV-SUN-2023"
+    ],
+    "related": [
+      "Monte Carlo estimation",
+      "Policy gradient",
+      "Importance sampling",
+      "Actor-critic"
+    ]
+  },
+  {
+    "id": "MLD-1359",
+    "term": "Programmatic inference",
+    "definition": "An inference-time approach documented by IBM in which a generated program organizes model calls, executable operations, checks and targeted repairs.",
+    "topic": "Decoding and inference behavior",
+    "level": "Advanced",
+    "example": "Generate a three-row table, check its row count and retry only an invalid row within a fixed budget.",
+    "caveat": "Generated checks may omit requirements or be wrong; a passing program does not establish factual correctness. Extra execution costs and isolation matter.",
+    "reference_url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "notes": "IBM reported author-run comparisons across ten benchmarks; no independent reproduction.",
+    "aliases": [
+      "ProgInf (IBM method)",
+      "Programmatic Inference (IBM)"
+    ],
+    "tags": [
+      "LLM",
+      "SLM",
+      "NLP"
+    ],
+    "stages": [
+      "Inference",
+      "Evaluation",
+      "Deployment"
+    ],
+    "related_ids": [
+      "MLD-1226",
+      "MLD-1227",
+      "MLD-1179",
+      "MLD-0203"
+    ],
+    "source_ids": [
+      "PROGINF-IBM-2026"
+    ],
+    "related": [
+      "Test-time compute",
+      "Test-time scaling",
+      "Structured output",
+      "Constrained decoding"
+    ]
+  },
+  {
+    "id": "MLD-1360",
+    "term": "Shared drift in shared-private PEFT",
+    "definition": "A change in an earlier task’s predictive behavior caused by updating parameters shared across tasks even though that task’s private parameters remain fixed.",
+    "topic": "Language-model training and adaptation",
+    "level": "Advanced",
+    "example": "A sentiment classifier’s frozen task adapter can produce different probabilities after a shared LoRA adapter is trained for another task.",
+    "caveat": "Not every shared update causes harm; the phenomenon overlaps functional forgetting and is not input-distribution drift.",
+    "reference_url": "https://arxiv.org/abs/2612.22920",
+    "notes": "December 14 preprint studies selected classification tasks; repair uses retained examples and stored logits under shared-private architecture assumptions.",
+    "aliases": [
+      "Shared drift (PEFT)"
+    ],
+    "tags": [
+      "LLM",
+      "SLM",
+      "DL"
+    ],
+    "stages": [
+      "Training",
+      "Adaptation",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0875",
+      "MLD-0028",
+      "MLD-0147",
+      "MLD-0675"
+    ],
+    "source_ids": [
+      "SHAREDDRIFT-2026"
+    ],
+    "related": [
+      "Parameter-efficient fine-tuning",
+      "Adapter tuning",
+      "Catastrophic forgetting",
+      "Logit distillation"
+    ]
+  }
+]
