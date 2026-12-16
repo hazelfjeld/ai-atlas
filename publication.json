@@ -8,7 +8,7 @@
   "published_counts": {
     "papers": 30,
     "alerts": 10,
-    "technologies": 305,
+    "technologies": 307,
     "terms": 1365,
     "playbooks": 20
   },
@@ -171,6 +171,13 @@
         "count": 2,
         "bytes": 9503,
         "sha256": "4dd60c3f078dcfaff8c06ecc92cff45b6ceeb12b9706a94de11b25296ff66082"
+      },
+      {
+        "path": "data/technologies-10.json",
+        "kind": "technologies",
+        "count": 2,
+        "bytes": 9146,
+        "sha256": "eb090ac04c0d691a6203d607c1f0c5502f0d72fd89b0d840ba45e0ac8687afb7"
       }
     ],
     "terms": [
@@ -575,6 +582,20 @@
         "date_added": "2026-12-15",
         "source_checked_on": "2026-12-15",
         "review_scope": "First-party model card, repository listing and product documentation reviewed December 15; no independent execution or latency replication."
+      },
+      {
+        "id": "TECH-0306",
+        "source_proposal_id": "tech-proposal:nemotron-3.5-decision-8b:2026-12-16",
+        "date_added": "2026-12-16",
+        "source_checked_on": "2026-12-16",
+        "review_scope": "NVIDIA BF16 model card reviewed 2026-12-16; no independent execution."
+      },
+      {
+        "id": "TECH-0307",
+        "source_proposal_id": "tech-proposal:kumo-labs-tlp:2026-12-16",
+        "date_added": "2026-12-16",
+        "source_checked_on": "2026-12-16",
+        "review_scope": "NVIDIA model card, December 15 technical announcement and implementation repository reviewed 2026-12-16; no independent execution."
       }
     ],
     "terms": [

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-16",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-16T16:28:39Z",
+  "coverage": {
+    "start": "2026-12-16T16:28:39Z",
+    "end": "2026-12-16T16:28:39Z",
+    "status": "partial",
+    "note": "Atlas-only review of two previously deferred technology proposals. No fresh news collection; eight reviewed reports remain in December 16 revision 3. Collector cutoff unchanged; no independent execution.",
+    "sources_checked": [
+      {
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+        "publisher": "NVIDIA",
+        "type": "first-party documentation",
+        "status": "success",
+        "checked_at": "2026-12-16T16:28:39Z",
+        "method": "Model card, technical announcement or implementation documentation reviewed; no execution."
+      },
+      {
+        "url": "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor",
+        "publisher": "NVIDIA",
+        "type": "first-party documentation",
+        "status": "success",
+        "checked_at": "2026-12-16T16:28:39Z",
+        "method": "Model card, technical announcement or implementation documentation reviewed; no execution."
+      },
+      {
+        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "publisher": "NVIDIA",
+        "type": "first-party documentation",
+        "status": "success",
+        "checked_at": "2026-12-16T16:28:39Z",
+        "method": "Model card, technical announcement or implementation documentation reviewed; no execution."
+      },
+      {
+        "url": "https://github.com/NVIDIA/structured-data-models",
+        "publisher": "NVIDIA",
+        "type": "first-party documentation",
+        "status": "success",
+        "checked_at": "2026-12-16T16:28:39Z",
+        "method": "Model card, technical announcement or implementation documentation reviewed; no execution."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds two source-reviewed technology profiles: Nemotron Decision and Kumo-Labs Tabular Language Predictor.",
+    "This catalog-only revision does not add news; December 16 revision 3 retains the eight reviewed reports."
+  ],
+  "news": [],
+  "technologies": [
+    {
+      "id": "TECH-0306",
+      "title": "NVIDIA Nemotron 3.5 Decision 8B",
+      "summary": "A dense 8.49B-parameter transformer derived from a diffusion-language-model checkpoint, adapted to score explicit options or Boolean questions. It uses bidirectional attention and a readout position rather than autoregressive answer generation or iterative diffusion sampling. Each question normally has its own forward pass.",
+      "category": "technology",
+      "tags": [
+        "DL",
+        "LLM",
+        "Agents",
+        "Systems"
+      ],
+      "why_it_matters": "For finite-choice tasks, a direct score interface avoids parsing free-form answers. The documented shared-state layout can process several questions together, but its restricted attention changes the model computation and may change predictions.",
+      "caveat": "Scores are not guaranteed calibrated or safe. The model does not provide an explanatory chain of reasoning. Options, application rules, authorization, rejection thresholds and escalation must be enforced externally. The 128K advertised input limit is not a consumer-hardware throughput guarantee.",
+      "review_status": "atlas_canonical_technology_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_technology",
+      "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "publication_date": "2026-12-15",
+      "event_date": null,
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "added_to_atlas_at": "2026-12-16T16:28:39Z",
+      "catalog_path": "technology/TECH-0306-nvidia-nemotron-3-5-decision-8b.html",
+      "source_record_id": "tech-proposal:nemotron-3.5-decision-8b:2026-12-16"
+    },
+    {
+      "id": "TECH-0307",
+      "title": "NVIDIA Kumo-Labs Tabular Language Predictor",
+      "summary": "A research classifier that combines a tabular foundation encoder, projector and language-model components. A request provides labeled example rows, unlabeled query rows, and descriptions of the table and columns; the model estimates class probabilities rather than producing a free-form answer.",
+      "category": "technology",
+      "tags": [
+        "ML",
+        "DL",
+        "LLM",
+        "Tabular",
+        "Multimodal"
+      ],
+      "why_it_matters": "Learned tabular representations preserve structure without serializing every cell as text. Semantic descriptions may help classification when labeled examples are scarce and relevant domain information is available.",
+      "caveat": "Synthetic pretraining and limited publisher evaluations do not establish general superiority. Descriptions can leak the target or be misleading. Evaluate rare classes, distribution shift, calibration and operational cost. Classification is not a general-purpose database query or regression guarantee.",
+      "review_status": "atlas_canonical_technology_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_technology",
+      "source_url": "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor",
+      "publication_date": null,
+      "event_date": null,
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "added_to_atlas_at": "2026-12-16T16:28:39Z",
+      "catalog_path": "technology/TECH-0307-nvidia-kumo-labs-tabular-language-predictor.html",
+      "source_record_id": "tech-proposal:kumo-labs-tlp:2026-12-16"
+    }
+  ],
+  "terms": [],
+  "site_changes": [],
+  "corrections": []
+}

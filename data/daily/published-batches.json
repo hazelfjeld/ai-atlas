@@ -4687,6 +4687,55 @@
       "production_workflow_run_id": 49823967196,
       "githack_workflow_run_id": 49823967264,
       "verification_scope": "Exact main e6cc91a29a3487ba0603aaff90de087b5173b135 passed Cloudflare workflow 49823967196 (production job 153522670031): 582 exact HTTP assets per hostname on three hosts and 8,911 PASS log lines. Catalog/GitHack workflow 49823967264 passed; GitHack job 153514018493 checked both MLD-1364 and MLD-1365 and the v3 edition. Edition SHA-256 866b8e6f9f44d6dd210d5ce9e55e6d5cb9df0215158ba496681c004ebf5adea6, 30954 UTF-8 bytes; independently recomputed along with the original staged batch hash. Direct public retrieval unavailable; certification relies on hosted HTTP and browser logs. Two technology proposals remain deferred; partial coverage."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "a44942c5b07a9246ceb1c0b77f9bd6008e57d1d6",
+      "source_batch_path": "daily-queue/batches/2026-12-16-atlas-daily-20261216-141919z-source-review-a.json",
+      "source_batch_sha256": "0e1b68995b33b7195219b7c5ec761ed87696af56de22ff3d647fbdcfb8112ac0",
+      "source_batch_bytes": 37759,
+      "receipt_type": "catalog_publication",
+      "batch_id": "catalog-publication-20261216-nemotron-kumo",
+      "source_batch_id": "atlas-daily-20261216-141919z-source-review-a",
+      "edition_date": "2026-12-16",
+      "validation_result": "independent_source_sha256_canonical_alias_dedup_primary_source_review",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-16-v4",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "resolved_catalog_proposal_ids": [
+        "tech-proposal:nemotron-3.5-decision-8b:2026-12-16",
+        "tech-proposal:kumo-labs-tlp:2026-12-16"
+      ],
+      "accepted_technology_ids": [
+        "TECH-0306",
+        "TECH-0307"
+      ],
+      "accepted_term_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 2,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Original staged SHA-256 independently verified. Reviewed first-party model cards, announcement and implementation documentation; separate license terms preserved; canonical aliases checked. No execution or news collection.",
+      "publication_history": [
+        {
+          "edition": "2026-12-16-v4",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-16T16:28:39Z",
+          "note": "Candidate SHA-256 a4799b8b29a6a5d63fbff8762ad1e9167379480945ecc5b928b80f73f49a11cc; previous verification clock retained."
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,176 @@
+[
+  {
+    "id": "TECH-0306",
+    "name": "NVIDIA Nemotron 3.5 Decision 8B",
+    "section": "09 · Inference and model serving",
+    "kind": "Bounded-option decision model",
+    "tags": [
+      "DL",
+      "LLM",
+      "Agents",
+      "Systems"
+    ],
+    "stages": [
+      "Inference",
+      "Evaluate"
+    ],
+    "what": "A dense 8.49B-parameter transformer derived from a diffusion-language-model checkpoint, adapted to score explicit options or Boolean questions. It uses bidirectional attention and a readout position rather than autoregressive answer generation or iterative diffusion sampling. Each question normally has its own forward pass.",
+    "edge": "For finite-choice tasks, a direct score interface avoids parsing free-form answers. The documented shared-state layout can process several questions together, but its restricted attention changes the model computation and may change predictions.",
+    "best_for": "Routing tickets or selecting a tool from a fixed list; for example, score eligible handlers and escalate ambiguous cases rather than asking a generative model to invent a destination.",
+    "watch_out": "Scores are not guaranteed calibrated or safe. The model does not provide an explanatory chain of reasoning. Options, application rules, authorization, rejection thresholds and escalation must be enforced externally. The 128K advertised input limit is not a consumer-hardware throughput guarantee.",
+    "alternatives": [
+      "Task-specific supervised classifier",
+      "Constrained instruction-model decoding",
+      "Rule-based routing"
+    ],
+    "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+    "keywords": [
+      "decision model",
+      "candidate scoring",
+      "bidirectional attention",
+      "classification",
+      "tool routing"
+    ],
+    "aliases": [
+      "NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "Nemotron Decision"
+    ],
+    "access": "Model card lists OpenMDW-1.1. Review exact license and dependent software terms; no hosted price or service access tested.",
+    "runtime": "8.49B BF16 weights imply about 16.98 GB decimal (15.81 GiB) before activations, buffers and runtime overhead. Vendor documents Linux, supported NVIDIA Ampere-or-newer GPUs, Transformers with custom model code, SGLang and vLLM. Confirm versions and inspect pinned remote code before execution. No independent GPU benchmark.",
+    "concept_ids": [
+      "MLD-0176",
+      "MLD-0142",
+      "MLD-1179",
+      "MLD-1246",
+      "MLD-1264"
+    ],
+    "alternative_ids": [],
+    "initial_release_date": "2026-12-15",
+    "source_revision": "NVIDIA BF16 model card reviewed 2026-12-16",
+    "notes": "Default mode reads shared state separately for each question; throughput mode restricts state attention and can alter results. No performance ranking claimed.",
+    "lifecycle": "Public model card and vendor-reported API catalog release on December 15, 2026; weights and API not independently exercised.",
+    "comparison_basis": "First-party architecture and usage documentation; no matched quality, cost or latency test.",
+    "complexity": "Advanced",
+    "execution": "Self-hosted model with a compatible runtime, or separately documented hosted API",
+    "test_before_choice": "Compare against a classifier and constrained generation using the same labeled decisions and options. Measure calibration, abstention, error by class, adversarial inputs, peak memory and end-to-end latency; test authorization independently of model scores.",
+    "primary_sources": [
+      {
+        "title": "NVIDIA Decision 8B BF16 model card",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+      }
+    ],
+    "evidence_status": "First-party model documentation reviewed December 16; no independent execution or benchmark replication.",
+    "reviewed_on": "2026-12-16",
+    "catalog_added_on": "2026-12-16",
+    "concepts": [
+      "Classification",
+      "Calibration",
+      "Structured output",
+      "Tool use",
+      "Transformer"
+    ],
+    "linked_concepts": [
+      "Classification",
+      "Calibration",
+      "Structured output",
+      "Tool use",
+      "Transformer"
+    ]
+  },
+  {
+    "id": "TECH-0307",
+    "name": "NVIDIA Kumo-Labs Tabular Language Predictor",
+    "section": "03 · Classical ML and AutoML",
+    "kind": "Tabular-language foundation model for classification",
+    "tags": [
+      "ML",
+      "DL",
+      "LLM",
+      "Tabular",
+      "Multimodal"
+    ],
+    "stages": [
+      "Inference",
+      "Evaluate"
+    ],
+    "what": "A research classifier that combines a tabular foundation encoder, projector and language-model components. A request provides labeled example rows, unlabeled query rows, and descriptions of the table and columns; the model estimates class probabilities rather than producing a free-form answer.",
+    "edge": "Learned tabular representations preserve structure without serializing every cell as text. Semantic descriptions may help classification when labeled examples are scarce and relevant domain information is available.",
+    "best_for": "Few-shot tabular classification experiments. For example, provide several labeled iris measurements and column descriptions, then predict held-out rows without including their labels or target-derived descriptions.",
+    "watch_out": "Synthetic pretraining and limited publisher evaluations do not establish general superiority. Descriptions can leak the target or be misleading. Evaluate rare classes, distribution shift, calibration and operational cost. Classification is not a general-purpose database query or regression guarantee.",
+    "alternatives": [
+      "Gradient-boosted trees",
+      "Logistic regression",
+      "Other tabular foundation models"
+    ],
+    "source_url": "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor",
+    "keywords": [
+      "tabular in-context learning",
+      "semantic column descriptions",
+      "tabular foundation encoder",
+      "few-shot classification"
+    ],
+    "aliases": [
+      "Kumo-Labs TLP",
+      "Kumo-Labs-Tabular-Language-Predictor"
+    ],
+    "access": "Model card states OpenMDW 1.1 for encoder/projector/prompt weights; Nemotron-derived language model and tokenizer follow the separate NVIDIA Nemotron Open Model License. Implementation repository lists Apache-2.0. Review all terms before use; hosted pricing not verified.",
+    "runtime": "Model listing reports about 4B parameters and mixed F32/BF16 tensors; actual peak memory cannot be inferred from parameter count alone. Uses the structured-data-models library and TableTensor preprocessing. CPU/CUDA selection is illustrated in the model card; no verified device performance or minimum memory.",
+    "concept_ids": [
+      "MLD-0176",
+      "MLD-0428",
+      "MLD-0545",
+      "MLD-0263",
+      "MLD-0443",
+      "MLD-0363",
+      "MLD-0476"
+    ],
+    "alternative_ids": [
+      "TECH-0298",
+      "TECH-0237",
+      "TECH-0141"
+    ],
+    "initial_release_date": null,
+    "source_revision": "NVIDIA model card, December 15 technical announcement and implementation repository reviewed 2026-12-16",
+    "notes": "Published example uses descriptions with labeled context rows and separate query rows. Publication of the December 15 announcement is confirmed; earliest weight release date is not independently established.",
+    "lifecycle": "Public research model card and implementation; no download, execution or deployment test.",
+    "comparison_basis": "First-party model card and technical announcement; no independent replication or universal performance ranking.",
+    "complexity": "Advanced",
+    "execution": "Local structured-data-models library and model weights",
+    "test_before_choice": "Split by entity or time before preprocessing when appropriate. Compare identical held-out examples with and without descriptions, logistic regression and boosted trees; report AUROC or log loss, calibration, class-specific errors, memory and latency. Prevent leakage through the descriptions.",
+    "primary_sources": [
+      {
+        "title": "NVIDIA Kumo-Labs TLP model card",
+        "url": "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+      },
+      {
+        "title": "NVIDIA December 15 technical announcement",
+        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+      },
+      {
+        "title": "Structured-data-models implementation",
+        "url": "https://github.com/NVIDIA/structured-data-models"
+      }
+    ],
+    "evidence_status": "First-party model documentation reviewed December 16; no independent execution or benchmark replication.",
+    "reviewed_on": "2026-12-16",
+    "catalog_added_on": "2026-12-16",
+    "concepts": [
+      "Classification",
+      "Few-shot learning",
+      "In-context learning",
+      "Data leakage",
+      "Foundation model",
+      "Encoder",
+      "Gradient boosting"
+    ],
+    "linked_concepts": [
+      "Classification",
+      "Few-shot learning",
+      "In-context learning",
+      "Data leakage",
+      "Foundation model",
+      "Encoder",
+      "Gradient boosting"
+    ]
+  }
+]

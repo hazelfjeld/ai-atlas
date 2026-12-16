@@ -706,7 +706,7 @@
   },
   "MLD-0142": {
     "path": "terms/MLD-0142-calibration.html",
-    "sha256": "f0c621d118c7c2fd4df897fcdd06cc471889ac4cf4ab617f9610b7a851645b30",
+    "sha256": "1bbd4fd35b284503b06e57672e26b2f3221b8cb5fc15294540ab184d3029fd51",
     "expanded": true
   },
   "MLD-0143": {
@@ -876,7 +876,7 @@
   },
   "MLD-0176": {
     "path": "terms/MLD-0176-classification.html",
-    "sha256": "083b46e4820145e50aaf1a0904491d0ab3a85d2e5cca1fc78edb960f8f00fe6f",
+    "sha256": "04347d8d88262cb7e822268a3d1dff0ba285eb0a2fcc955370121a4401a915ac",
     "expanded": false
   },
   "MLD-0177": {
@@ -1311,7 +1311,7 @@
   },
   "MLD-0263": {
     "path": "terms/MLD-0263-data-leakage.html",
-    "sha256": "6203b0a3558a4b2e8970030f98ac869697f344861f1931331d003d187b95cd86",
+    "sha256": "42b8d1410e15a264d80e9e18e2dd4c84d042f98aa54b356f3e38405f78755bb5",
     "expanded": true
   },
   "MLD-0264": {
@@ -1811,7 +1811,7 @@
   },
   "MLD-0363": {
     "path": "terms/MLD-0363-encoder.html",
-    "sha256": "7cce3ddefb2e520d35f5bf222c60485f3aaf318230bb492661c56746954f1ef8",
+    "sha256": "7ac990ad81cd4814eb9b1f27934536c73347cc920ac465c21d8f64fb755483fe",
     "expanded": false
   },
   "MLD-0364": {
@@ -2136,7 +2136,7 @@
   },
   "MLD-0428": {
     "path": "terms/MLD-0428-few-shot-learning.html",
-    "sha256": "546c322f134c1379a457b2ddc557c53f297320a7ffb80bca79fa75d4bb6a9de2",
+    "sha256": "a240b192ab0489b4319256bb9c7586b4b7fad57829459780eb7751e6967aecf5",
     "expanded": false
   },
   "MLD-0429": {
@@ -2211,7 +2211,7 @@
   },
   "MLD-0443": {
     "path": "terms/MLD-0443-foundation-model.html",
-    "sha256": "01ef6745dea422c465f3138bd0a0371da2dc069defada55da840f3348278d995",
+    "sha256": "3e6d70e593f8eef075c9ad02fae067ddb919d7e47a3e4513a9cc4b7381e02e82",
     "expanded": false
   },
   "MLD-0444": {
@@ -2376,7 +2376,7 @@
   },
   "MLD-0476": {
     "path": "terms/MLD-0476-gradient-boosting.html",
-    "sha256": "877ca6642dfea574f3295a03fb76ffb70c1b547e7bb1b75588c48248b9eff780",
+    "sha256": "20a31657b882ce3f0b02583632b3dbd6e6395fb7ad56382a741ac61b51045c2b",
     "expanded": false
   },
   "MLD-0477": {
@@ -2721,7 +2721,7 @@
   },
   "MLD-0545": {
     "path": "terms/MLD-0545-in-context-learning.html",
-    "sha256": "9fbd59f6390cab895cef67b40c32911296da94e3985f69cdf0f3c51e1dd6d42c",
+    "sha256": "8a00310f96897fcb269a1ebc7e43ad972866f67ab003ae1ef759dda18a1ad1c4",
     "expanded": false
   },
   "MLD-0546": {
@@ -5891,7 +5891,7 @@
   },
   "MLD-1179": {
     "path": "terms/MLD-1179-structured-output.html",
-    "sha256": "eab85ea4d5493102d475beb9fd408353664e6c89a7d99f3c3acf3226954f7de8",
+    "sha256": "aaa51af3d3774cc0e9048c8c6cae20d27d965190242778307a90839633d166f1",
     "expanded": true
   },
   "MLD-1180": {
@@ -6226,7 +6226,7 @@
   },
   "MLD-1246": {
     "path": "terms/MLD-1246-tool-use.html",
-    "sha256": "0391fd10db30122a2a759a07b9c9de0a7c91070018a99ce85965d63d8ff05d69",
+    "sha256": "f8e091fe7cfecfb63bfdc24af217b5127f175e1422bb48dc8b67da12a5c0b4fe",
     "expanded": false
   },
   "MLD-1247": {
@@ -6316,7 +6316,7 @@
   },
   "MLD-1264": {
     "path": "terms/MLD-1264-transformer.html",
-    "sha256": "efbfc4e13095de479e27b52226630274784f651c8023329d588fe89bb9c99819",
+    "sha256": "ff2fb15876425fdd7fc08b659c77b7e0d04d4850d35a82af910186ebe6c545a4",
     "expanded": true
   },
   "MLD-1265": {
