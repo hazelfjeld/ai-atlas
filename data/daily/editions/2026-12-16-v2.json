@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-16",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-16T10:32:02Z",
+  "coverage": {
+    "start": "2026-12-16T09:58:47Z",
+    "end": "2026-12-16T10:32:02Z",
+    "status": "partial",
+    "note": "Atlas-only review of two previously deferred concepts from November 13 and November 16. No fresh news collection or independent experiment; collector cutoff unchanged.",
+    "sources_checked": [
+      {
+        "url": "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
+        "publisher": "EUROPA consortium — Training a 1T-Parameter MoE with PyTorch and TorchTitan (November 12, 2026)",
+        "type": "primary technical reference",
+        "status": "success",
+        "checked_at": "2026-12-16T09:58:47Z",
+        "method": "Implementation details reviewed"
+      },
+      {
+        "url": "https://github.com/meta-pytorch/torchtune/blob/main/torchtune/training/_activation_offloading.py",
+        "publisher": "TorchTune — activation offloading implementation",
+        "type": "primary technical reference",
+        "status": "success",
+        "checked_at": "2026-12-16T09:58:47Z",
+        "method": "Implementation details reviewed"
+      },
+      {
+        "url": "https://docs.nvidia.com/deeplearning/transformer-engine/features/other_optimizations/cpu_offloading/cpu_offloading.html",
+        "publisher": "NVIDIA Transformer Engine — CPU Offloading",
+        "type": "primary technical reference",
+        "status": "success",
+        "checked_at": "2026-12-16T09:58:47Z",
+        "method": "Implementation details reviewed"
+      },
+      {
+        "url": "https://doi.org/10.1093/biomet/39.3-4.324",
+        "publisher": "Bradley and Terry — The Method of Paired Comparisons (1952)",
+        "type": "primary research reference",
+        "status": "success",
+        "checked_at": "2026-12-16T10:32:02Z",
+        "method": "Original publication metadata verified; full text access unavailable"
+      },
+      {
+        "url": "https://doi.org/10.1214/aos/1079120141",
+        "publisher": "Hunter — MM algorithms for generalized Bradley–Terry models (2004)",
+        "type": "primary research reference",
+        "status": "success",
+        "checked_at": "2026-12-16T10:32:02Z",
+        "method": "Primary paper introduction and equation 1 reviewed from indexed excerpt"
+      },
+      {
+        "url": "https://arxiv.org/abs/2305.18290",
+        "publisher": "Rafailov et al. — Direct Preference Optimization (2023), section 3",
+        "type": "primary research reference",
+        "status": "success",
+        "checked_at": "2026-12-16T10:32:02Z",
+        "method": "Primary paper equations 1–2 and preference objective reviewed"
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://doi.org/10.1093/biomet/39.3-4.324",
+        "publisher": "Biometrika",
+        "reason": "Full original paper unavailable; bibliographic record verified and later primary mathematical sources consulted."
+      }
+    ]
+  },
+  "tldr": [
+    "Atlas adds a guide to the Bradley-Terry model for pairwise preference data and retains the activation offloading guide.",
+    "These are established concepts newly cataloged in Atlas. No fresh news was collected."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1362",
+      "title": "Activation offloading",
+      "summary": "Moving saved intermediate neural-network activation tensors from accelerator memory into host memory and retrieving them when backpropagation needs them.",
+      "category": "training",
+      "tags": [
+        "Atlas",
+        "DL",
+        "ML",
+        "Systems"
+      ],
+      "why_it_matters": "For a long-sequence Transformer, copy retained layer-boundary activations into CPU RAM after forward computation, then prefetch them before each layer’s backward computation.",
+      "caveat": "Offloading exchanges accelerator memory for host RAM, transfer bandwidth and scheduling complexity. It is not activation checkpointing, which instead saves memory by recomputing intermediates.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
+      "publication_date": "2026-11-12",
+      "event_date": null,
+      "discovered_at": "2026-11-13T14:21:29.588Z",
+      "added_to_atlas_at": "2026-12-16T09:58:47Z",
+      "catalog_path": "terms/MLD-1362-activation-offloading.html",
+      "source_record_id": "term-proposal:activation-offloading:2026-11-13"
+    },
+    {
+      "id": "MLD-1363",
+      "title": "Bradley-Terry preference model",
+      "summary": "A statistical model that estimates relative latent scores from pairwise wins or preferences, with the probability of one item beating another given by a logistic function of their score difference.",
+      "category": "evaluation",
+      "tags": [
+        "Atlas",
+        "ML",
+        "Evaluation",
+        "LLM"
+      ],
+      "why_it_matters": "If video A is preferred over video B in 75 of 100 comparisons, a two-item unregularized fit assigns a log-score difference of ln(3), implying a 75% predicted preference probability for A in the same evaluation setting.",
+      "caveat": "Scores are relative, not absolute quality measurements. Disconnected or separated comparison data, inconsistent raters, ties and sampling or position bias can undermine the simple model.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2305.18290",
+      "publication_date": "2023-05-29",
+      "event_date": null,
+      "discovered_at": "2026-11-16T14:17:06.808Z",
+      "added_to_atlas_at": "2026-12-16T10:32:02Z",
+      "catalog_path": "terms/MLD-1363-bradley-terry-preference-model.html",
+      "source_record_id": "term-proposal:bradley-terry-preference-model:2026-11-16"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

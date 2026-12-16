@@ -1,0 +1,47 @@
+[
+  {
+    "id": "MLD-1363",
+    "term": "Bradley-Terry preference model",
+    "definition": "A statistical model that estimates relative latent scores from pairwise wins or preferences, with the probability of one item beating another given by a logistic function of their score difference.",
+    "topic": "Linear and probabilistic models",
+    "level": "Intermediate",
+    "example": "If video A is preferred over video B in 75 of 100 comparisons, a two-item unregularized fit assigns a log-score difference of ln(3), implying a 75% predicted preference probability for A in the same evaluation setting.",
+    "caveat": "Scores are relative, not absolute quality measurements. Disconnected or separated comparison data, inconsistent raters, ties and sampling or position bias can undermine the simple model.",
+    "reference_url": "https://arxiv.org/abs/2305.18290",
+    "notes": "Established statistical model described by Bradley and Terry (1952); earlier paired-comparison formulations exist. Newly cataloged in Atlas, not a new AI method. The original 1952 bibliographic record was checked, but its full text was not accessible.",
+    "aliases": [
+      "Bradley–Terry preference model",
+      "Bradley-Terry model",
+      "Bradley–Terry model"
+    ],
+    "tags": [
+      "ML",
+      "LLM",
+      "AI"
+    ],
+    "stages": [
+      "Evaluation",
+      "Training",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0673",
+      "MLD-0871",
+      "MLD-0932",
+      "MLD-0933",
+      "MLD-1040"
+    ],
+    "source_ids": [
+      "BT-1952",
+      "BT-HUNTER-2004",
+      "BT-DPO-2023"
+    ],
+    "related": [
+      "Logistic regression",
+      "Pairwise ranking loss",
+      "Preference dataset",
+      "Preference optimization",
+      "Reward model"
+    ]
+  }
+]

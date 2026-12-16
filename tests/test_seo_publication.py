@@ -220,6 +220,22 @@ class SEOPublication(unittest.TestCase):
                 self.assertIn('data-static="daily" href="whats-new.html"', links)
                 self.assertNotIn('aria-current=', links)
 
+    def test_desktop_rail_assembly_preserves_both_navigation_variants(self):
+        from site_chrome import render_desktop_rail, render_primary_links
+        for prefix in ("", "../"):
+            links = render_primary_links(prefix, None)
+            rail = render_desktop_rail(prefix, links, "")
+            self.assertEqual(rail.count('aria-label="AI Updates primary navigation"'), 1)
+            self.assertIn('<div class="site-chrome__links">' + links + '</div>', rail)
+            self.assertIn('href="' + prefix + 'index.html#/overview"', rail)
+            self.assertNotIn('id="navigation"', rail)
+        rail = render_desktop_rail("", render_discover_primary(1363, 305), "", discover=True)
+        self.assertIn('id="sidebar"', rail)
+        self.assertIn('id="navigation"', rail)
+        self.assertIn('id="theme-toggle"', rail)
+        self.assertEqual(rail.count('aria-label="AI Updates primary navigation"'), 1)
+        self.assertIn('href="#/overview"', rail)
+
     def test_rail_bottom_is_one_generated_component_with_preserved_route_hooks(self):
         import re
         from site_chrome import render_rail_bottom, render_static_rail_bottom

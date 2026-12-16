@@ -4545,6 +4545,53 @@
       "production_workflow_run_id": 49771059935,
       "githack_workflow_run_id": 49771059856,
       "verification_scope": "Exact main 46bab5848e52c27f26c3641b39e7d8d66fb9765b passed Cloudflare workflow 49771059935, production job 153337169912: exact deployed assets and 8,914 browser PASS log lines. Catalog/GitHack workflow 49771059856 passed. Edition SHA-256 4c8bf24ab795b81df3a0bf5aa357bc5a22f483243e748eb338f35b89bda459ae, 3330 UTF-8 bytes; independently recomputed from main. Direct public retrieval unavailable; certification relies on hosted checks. No fresh news collection."
+    },
+    {
+      "receipt_type": "catalog_publication",
+      "batch_id": "catalog-publication-20261216-bradley-terry",
+      "source_batch_id": "atlas-daily-20261116-bounded-0814ct-primary-source-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "18f63c52ef6923d00bcd6d7913de36089b89382c",
+      "source_batch_path": "daily-queue/batches/2026-11-16-atlas-daily-20261116-bounded-0814ct-primary-source-a.json",
+      "source_batch_sha256": "7fcd9e6bb0987c8f3c8ac2b49ccc4168c177d3fe3da1d3bd564f7631dbc22558",
+      "source_batch_bytes": 23518,
+      "edition_date": "2026-12-16",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_mathematical_review",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-16-v2",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:bradley-terry-preference-model:2026-11-16"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1363"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact staged SHA-256 recomputed; original 1952 metadata, later primary paper equations and full DPO section 3 reviewed. Historical edition bytes preserved; no news collection. Generic pairwise preference model is not used as an exact alias.",
+      "publication_history": [
+        {
+          "edition": "2026-12-16-v2",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-16T10:32:02Z",
+          "note": "Candidate dad96f2c16eebd12192d70a8ba2b727e2f93c58bc63b702afad28010ee937d7c; previous verified publication clock retained."
+        }
+      ]
     }
   ]
 }

@@ -747,5 +747,26 @@
     "url": "https://docs.nvidia.com/deeplearning/transformer-engine/features/other_optimizations/cpu_offloading/cpu_offloading.html",
     "kind": "Technical documentation",
     "review_status": "Primary implementation material reviewed 2026-12-16"
+  },
+  {
+    "id": "BT-1952",
+    "title": "Bradley and Terry — The Method of Paired Comparisons (1952)",
+    "url": "https://doi.org/10.1093/biomet/39.3-4.324",
+    "kind": "Research paper",
+    "review_status": "Original publication metadata verified; full text access unavailable on 2026-12-16"
+  },
+  {
+    "id": "BT-HUNTER-2004",
+    "title": "Hunter — MM algorithms for generalized Bradley–Terry models (2004)",
+    "url": "https://doi.org/10.1214/aos/1079120141",
+    "kind": "Research paper",
+    "review_status": "Primary paper introduction and equation 1 reviewed from indexed excerpt on 2026-12-16"
+  },
+  {
+    "id": "BT-DPO-2023",
+    "title": "Rafailov et al. — Direct Preference Optimization (2023), section 3",
+    "url": "https://arxiv.org/abs/2305.18290",
+    "kind": "Research paper",
+    "review_status": "Primary paper equations 1–2 and preference objective reviewed on 2026-12-16"
   }
 ]

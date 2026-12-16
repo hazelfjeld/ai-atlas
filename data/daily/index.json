@@ -649,9 +649,17 @@
       "bytes": 3330,
       "sha256": "4c8bf24ab795b81df3a0bf5aa357bc5a22f483243e748eb338f35b89bda459ae",
       "published_at": "2026-12-16T09:58:47Z"
+    },
+    {
+      "date": "2026-12-16",
+      "revision": 2,
+      "path": "data/daily/editions/2026-12-16-v2.json",
+      "bytes": 6152,
+      "sha256": "dad96f2c16eebd12192d70a8ba2b727e2f93c58bc63b702afad28010ee937d7c",
+      "published_at": "2026-12-16T10:32:02Z"
     }
   ],
   "last_successful_publish_at": "2026-12-16T10:34:04Z",
-  "status": "edition_revision_1_production_verified",
-  "coverage_note": "2026-12-16 v1 production verified: one Atlas-only concept addition; December 15 revision 4 remains the latest certified news-bearing edition. No fresh collection."
+  "status": "edition_revision_2_pending_production_verification",
+  "coverage_note": "2026-12-16 v2 is pending production verification with two Atlas-only concept additions; December 15 revision 4 remains the latest certified news-bearing edition. No fresh collection."
 }

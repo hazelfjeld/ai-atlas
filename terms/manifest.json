@@ -3361,7 +3361,7 @@
   },
   "MLD-0673": {
     "path": "terms/MLD-0673-logistic-regression.html",
-    "sha256": "1a0f8734d9f939d339230c57480581f16bee1b39ac653de886e41e1920369a9b",
+    "sha256": "088769569d0e00644bdb6925693754dce98c080083f5668b91295c72733ef01b",
     "expanded": false
   },
   "MLD-0674": {
@@ -4351,7 +4351,7 @@
   },
   "MLD-0871": {
     "path": "terms/MLD-0871-pairwise-ranking-loss.html",
-    "sha256": "3bbf8eaa335cb9f1aca72600e1300a79fbc89b9b0212e480635c51a82621b8a7",
+    "sha256": "a57ad3248dea6a915308bc34f9e2bf3983f7bb5b0824fa2defaf7828f364d2e9",
     "expanded": false
   },
   "MLD-0872": {
@@ -4656,12 +4656,12 @@
   },
   "MLD-0932": {
     "path": "terms/MLD-0932-preference-dataset.html",
-    "sha256": "f4cd7a9d07f8bb48bd0f4715057568fdbab9225be82afb16e8d95238374fc141",
+    "sha256": "5d79dcab1006caa33c9f9e5cfdd0bc04786ed48a6e81f11128dd78d86c8647cb",
     "expanded": false
   },
   "MLD-0933": {
     "path": "terms/MLD-0933-preference-optimization.html",
-    "sha256": "6ef13bf60671081b7cbf11f3df93de126f8f496799d078c093dfecbb6f942ccb",
+    "sha256": "3454da601a8b61cca46677f88e0a20b6db88594b1a48a2c9367eda573f6ea647",
     "expanded": false
   },
   "MLD-0934": {
@@ -5196,7 +5196,7 @@
   },
   "MLD-1040": {
     "path": "terms/MLD-1040-reward-model.html",
-    "sha256": "614cb95266f4ad563ed5dd013897bc3991c5dcf200f626e217e2db6ae775fd1b",
+    "sha256": "70d629c456d310cc0d3b04116c2d6b755a40c3c53fdee6b4a4dfa2c76d419988",
     "expanded": true
   },
   "MLD-1041": {
@@ -6807,6 +6807,11 @@
   "MLD-1362": {
     "path": "terms/MLD-1362-activation-offloading.html",
     "sha256": "68cfe1dfaeebf67778012fa3636dd01639b204fda8d97314c7f624f42906ce96",
+    "expanded": true
+  },
+  "MLD-1363": {
+    "path": "terms/MLD-1363-bradley-terry-preference-model.html",
+    "sha256": "0147661e7f055ccfee9c7c3d1c9d3780d71e599175e807e0feab0df95fc135a1",
     "expanded": true
   }
 }

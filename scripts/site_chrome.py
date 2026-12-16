@@ -355,6 +355,22 @@ def render_discover_brand():
     )
 
 
+def render_desktop_rail(prefix, links, secondary, *, desktop_classes="site-chrome term-nav",
+                        rail_bottom=True, discover=False):
+    """Assemble the common desktop navigation landmark; retain SPA hooks."""
+    assert prefix in ("", "../")
+    assert not discover or (prefix == "" and rail_bottom)
+    classes = "sidebar" if discover else desktop_classes
+    attrs = ' id="sidebar"' if discover else ''
+    brand = render_discover_brand() if discover else render_brand(prefix)
+    context = '<div class="nav-label">EXPLORE</div><div id="navigation">' if discover else ''
+    primary = '<div class="site-chrome__links">' + links + '</div>'
+    bottom = (render_rail_bottom(discover=True) if discover else
+              render_static_rail_bottom(prefix) if rail_bottom else '')
+    return ('<nav class="' + classes + '"' + attrs + ' aria-label="AI Updates primary navigation">'
+            + brand + context + primary + secondary + ('</div>' if discover else '') + bottom + '</nav>')
+
+
 def render_directory_nav(prefix, selected, *, mobile_classes="directory-mobile-topbar site-mobile-chrome",
                          details_classes="site-mobile-chrome__nav", details_id="directory-mobile-nav",
                          toggle_classes="site-mobile-chrome__toggle", menu_classes="site-mobile-chrome__menu",
@@ -391,11 +407,10 @@ def render_directory_nav(prefix, selected, *, mobile_classes="directory-mobile-t
         (render_mobile_secondary_nav(prefix, secondary_current, canonical_research=canonical_research) if mobile_secondary else '') + '</nav></details>' + title +
         mobile_search + '</div>'
     )
-    desktop = (
-        '<nav class="' + desktop_classes + '" aria-label="AI Updates primary navigation">'
-        + brand + '<div class="site-chrome__links">' + links + '</div>' +
-        (render_secondary_nav(prefix, secondary_current, canonical_research=canonical_research) if native_secondary else '') +
-        (render_static_rail_bottom(prefix) if rail_bottom else '') + '</nav>'
+    desktop = render_desktop_rail(
+        prefix, links,
+        render_secondary_nav(prefix, secondary_current, canonical_research=canonical_research) if native_secondary else "",
+        desktop_classes=desktop_classes, rail_bottom=rail_bottom,
     )
     return mobile if mobile_only else mobile + desktop
 
@@ -738,10 +753,11 @@ def normalize_discover_sidebar(html, term_count, tech_count):
     assert old_bottom.endswith('</div></div>') and old_bottom.count('class="sidebar-actions"') == 1, (
         'Unexpected Discover rail bottom'
     )
-    normalized = (before + marker + primary_wrapper +
-                  render_discover_primary(term_count, tech_count) +
-                  '</div>' + secondary + '</div>' + render_rail_bottom(discover=True) +
-                  rail_bottom_end + workspace)
+    rail_start = '<nav class="sidebar" id="sidebar" aria-label="AI Updates primary navigation">'
+    before_rail = before.split(rail_start, 1)[0]
+    normalized = (before_rail + render_desktop_rail(
+        "", render_discover_primary(term_count, tech_count), secondary, discover=True
+    ) + '<div class="workspace">' + workspace)
     mobile = render_discover_mobile()
     old_button = '<button id="menu-toggle" class="icon-button mobile-only" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false">☰</button>'
     native_pattern = r'<div class="site-mobile-chrome discover-mobile-chrome"[^>]*>.*?</nav></details></div>'

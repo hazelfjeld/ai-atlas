@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 305,
-    "terms": 1362,
+    "terms": 1363,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -439,6 +439,13 @@
         "sha256": "53e8631f3dd97d07f869acf2e2bf5b5370697f8ce92272242b4e947d0c2b5f64",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-39.json",
+        "bytes": 1772,
+        "sha256": "e6e8fd7f176b3b6f99dddd2493dc46973e020b3bfc4301d0b44551fde010ad1b",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -450,8 +457,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 24899,
-      "sha256": "f76fe6167eeda1fd4dad3b91e5398ba26a925ba4aad75934bcd5a39fed79d972"
+      "bytes": 25812,
+      "sha256": "69723e5af9a1717eb4d83d435608f812e51b902354ebbbb72f6879fe1f5903ac"
     },
     {
       "path": "data/technology-sources.json",
@@ -506,10 +513,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1362,
-    "linked_term_count": 1362,
-    "detailed_page_count": 74,
-    "editorially_reviewed_guide_count": 74,
+    "imported_term_count": 1363,
+    "linked_term_count": 1363,
+    "detailed_page_count": 75,
+    "editorially_reviewed_guide_count": 75,
     "reviewed_on": "2026-12-16",
     "page_manifest": "terms/manifest.json"
   },
@@ -682,6 +689,13 @@
         "date_added": "2026-12-16",
         "source_checked_on": "2026-12-16",
         "review_scope": "Original queued implementation report and two primary implementation references reviewed; canonical name and aliases checked. Pending production verification."
+      },
+      {
+        "id": "MLD-1363",
+        "source_proposal_id": "term-proposal:bradley-terry-preference-model:2026-11-16",
+        "date_added": "2026-12-16",
+        "source_checked_on": "2026-12-16",
+        "review_scope": "Original 1952 publication metadata, Hunter equation 1 indexed primary excerpt and DPO primary paper section 3 reviewed; canonical name and aliases checked. No independent experiment. Pending production verification."
       }
     ]
   }
