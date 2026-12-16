@@ -3768,5 +3768,40 @@
         "https://arxiv.org/abs/2612.22920"
       ]
     ]
+  },
+  "MLD-1361": {
+    "reviewed_on": "2026-12-15",
+    "prerequisites": [
+      "MLD-0110",
+      "MLD-0320"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "For N navigation episodes, SPL = (1/N) × Σ_i [S_i × L_i / max(P_i, L_i)], where S_i is 1 for a successful episode and 0 otherwise, L_i is the shortest traversable start-to-goal distance and P_i is traveled length. The denominator caps a successful contribution at one. Under the original protocol the agent must explicitly signal completion and meet the goal criterion."
+      ],
+      [
+        "When to use it",
+        "Use SPL to compare navigation agents in a shared environment with a defined goal tolerance, distance calculation and prior exploration protocol. It rewards both reaching the goal and avoiding unnecessary detours. It is an evaluation measure, not a navigation policy or a training algorithm."
+      ],
+      [
+        "Worked example",
+        "Suppose two episodes both have a 10 m shortest path. In one, the robot succeeds after traveling 20 m, contributing 10/20 = 0.5. In the other it fails, contributing 0. The mean is 0.25. This is an illustrative calculation, not an experimental result."
+      ],
+      [
+        "Interpreting the result",
+        "An agent succeeding in half its trials via optimal routes and one succeeding in every trial via routes twice as long can both score 0.5. Report the success rate and route efficiency separately to distinguish these failure modes."
+      ],
+      [
+        "Limitations",
+        "Goal tolerance, accessible geometry, route length and prior exploration matter. SPL does not penalize collisions, time or energy directly and cannot establish physical safety. Report auxiliary measurements and compare results only when protocols are aligned. For degenerate zero-length paths, follow the benchmark’s documented convention."
+      ]
+    ],
+    "citations": [
+      [
+        "Anderson et al. — On Evaluation of Embodied Navigation Agents (2018)",
+        "https://arxiv.org/abs/1807.06757"
+      ]
+    ]
   }
 }

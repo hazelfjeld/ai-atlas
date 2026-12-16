@@ -719,5 +719,12 @@
     "url": "https://arxiv.org/abs/2612.22920",
     "kind": "Research paper",
     "review_status": "Primary source reviewed 2026-12-15"
+  },
+  {
+    "id": "SPL-ANDERSON-2018",
+    "title": "Anderson et al. — On Evaluation of Embodied Navigation Agents (2018)",
+    "url": "https://arxiv.org/abs/1807.06757",
+    "kind": "Research paper",
+    "review_status": "Primary research report, section 4 and equation 1 reviewed 2026-12-15"
   }
 ]

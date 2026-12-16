@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-15",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-16T05:29:55Z",
+  "coverage": {
+    "start": "2026-12-16T05:29:55Z",
+    "end": "2026-12-16T05:29:55Z",
+    "status": "partial",
+    "note": "Atlas-only source review of one previously deferred November 29 term. No fresh collection or independent experiment; collector cutoff unchanged.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/1807.06757",
+        "publisher": "Anderson et al.",
+        "type": "original research report",
+        "status": "success",
+        "checked_at": "2026-12-16T05:29:55Z",
+        "method": "Original July 18, 2018 report, section 4 and equation 1 reviewed."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds a source-reviewed guide to Success weighted by Path Length (SPL), an established embodied navigation evaluation metric.",
+    "No new news was collected; earlier reviewed editions and their original dates remain available."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1361",
+      "title": "Success weighted by Path Length",
+      "summary": "An embodied navigation evaluation score combining whether an agent reaches its goal with how efficiently it travels there. Failed episodes contribute zero; successful episodes contribute the shortest feasible route length divided by the greater of that length and actual travel distance.",
+      "category": "evaluation",
+      "tags": [
+        "Atlas",
+        "AI",
+        "Robotics",
+        "ML"
+      ],
+      "why_it_matters": "If a successful robot travels 20 m to reach a goal whose shortest feasible route is 10 m, its episode contribution is 0.5. A failed second episode contributes zero, making the two-episode SPL 0.25.",
+      "caveat": "SPL does not separately measure success, collision risk, time, energy or safety. Scores depend on the goal criterion, shortest-path calculation, prior exposure and episode design. Compare only under a common protocol.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/1807.06757",
+      "publication_date": "2018-07-18",
+      "event_date": null,
+      "discovered_at": "2026-11-29T14:47:51.556Z",
+      "added_to_atlas_at": "2026-12-16T05:29:55Z",
+      "catalog_path": "terms/MLD-1361-success-weighted-by-path-length.html",
+      "source_record_id": "term-proposal:success-weighted-path-length:2026-11-29"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

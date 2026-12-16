@@ -4423,6 +4423,53 @@
       "production_workflow_run_id": 49685418667,
       "githack_workflow_run_id": 49685418544,
       "verification_scope": "Exact main ca43085a24641a311a1e6f4a3be5e9604fa0593c passed Cloudflare workflow 49685418667 (attempt 3, job 153098717403): 569 exact HTTP assets per hostname on three hosts and 8,911 PASS log lines, including actual navigation and Games. Catalog/GitHack workflow 49685418544 passed; GitHack job 153045502040 included revision 5. Edition SHA-256 56d742c6c5180df6f4322f1e9ec39e91dd523d595b545d89dc44c8c5b3e8eb3d, 6290 UTF-8 bytes; independently rehashed local candidate and matched its Git blob to main. Direct public retrieval unavailable; certification relies on hosted HTTP and browser logs. No fresh news collection."
+    },
+    {
+      "receipt_type": "catalog_publication",
+      "batch_id": "catalog-publication-20261215-spl",
+      "source_batch_id": "atlas-daily-20261129-144751z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "35db639024b09a72216acb9912b4cc76d45cda2a",
+      "source_batch_path": "daily-queue/batches/2026-11-29-atlas-daily-20261129-144751z-source-review-a.json",
+      "source_batch_sha256": "02a6b1b910c40a785cf103716279450448c8178d3cb2f7f94c8569cb0d3992b9",
+      "source_batch_bytes": 40737,
+      "edition_date": "2026-12-15",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_original_equation_review",
+      "status": "catalog_only_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-15-v6",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:success-weighted-path-length:2026-11-29"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1361"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Source batch SHA-256 independently recomputed from exact staging bytes; all 1360 canonical term names and aliases checked; original 2018 report section 4 equation 1 verified. No new collection or independent experiment.",
+      "publication_history": [
+        {
+          "edition": "2026-12-15-v6",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-16T05:29:55Z",
+          "note": "Candidate SHA-256 3b21e44b0f44ed75be83c0e73ad7fac47fb4acd519633db129b81f13766f0c64, 2614 UTF-8 bytes. Prior verified clock retained."
+        }
+      ]
     }
   ]
 }

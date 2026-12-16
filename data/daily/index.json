@@ -633,9 +633,17 @@
       "bytes": 6290,
       "sha256": "56d742c6c5180df6f4322f1e9ec39e91dd523d595b545d89dc44c8c5b3e8eb3d",
       "published_at": "2026-12-15T23:30:24Z"
+    },
+    {
+      "date": "2026-12-15",
+      "revision": 6,
+      "path": "data/daily/editions/2026-12-15-v6.json",
+      "bytes": 2614,
+      "sha256": "3b21e44b0f44ed75be83c0e73ad7fac47fb4acd519633db129b81f13766f0c64",
+      "published_at": "2026-12-16T05:29:55Z"
     }
   ],
   "last_successful_publish_at": "2026-12-16T02:40:26Z",
-  "status": "edition_revision_5_production_verified",
-  "coverage_note": "2026-12-15 v5 production verified: two previously deferred technology profiles added in a catalog-only edition. Revision 4 remains the latest verified news-bearing edition. No new news collection."
+  "status": "edition_revision_6_pending_production_verification",
+  "coverage_note": "December 15 revision 6 is a catalog-only candidate awaiting production verification; revision 5 remains certified and revision 4 remains the latest certified news-bearing edition. No fresh collection."
 }

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "MLD-1361",
+    "term": "Success weighted by Path Length",
+    "definition": "An embodied navigation evaluation score combining whether an agent reaches its goal with how efficiently it travels there. Failed episodes contribute zero; successful episodes contribute the shortest feasible route length divided by the greater of that length and actual travel distance.",
+    "topic": "Evaluation metrics and uncertainty",
+    "level": "Intermediate",
+    "example": "If a successful robot travels 20 m to reach a goal whose shortest feasible route is 10 m, its episode contribution is 0.5. A failed second episode contributes zero, making the two-episode SPL 0.25.",
+    "caveat": "SPL does not separately measure success, collision risk, time, energy or safety. Scores depend on the goal criterion, shortest-path calculation, prior exposure and episode design. Compare only under a common protocol.",
+    "reference_url": "https://arxiv.org/abs/1807.06757",
+    "notes": "Introduced in Anderson et al. (2018), section 4, equation 1. Established metric newly added to Atlas, not a December 2026 invention.",
+    "aliases": [
+      "SPL",
+      "Success weighted by normalized inverse Path Length",
+      "Success weighted by (normalized inverse) Path Length"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "RL",
+      "Robotics"
+    ],
+    "stages": [
+      "Evaluation",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0110",
+      "MLD-0320",
+      "MLD-1012"
+    ],
+    "source_ids": [
+      "SPL-ANDERSON-2018"
+    ],
+    "related": [
+      "Benchmark",
+      "Distance metric",
+      "Reinforcement learning"
+    ]
+  }
+]

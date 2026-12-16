@@ -546,7 +546,7 @@
   },
   "MLD-0110": {
     "path": "terms/MLD-0110-benchmark.html",
-    "sha256": "ea2df6ea7438fe3c4db57bee0cab78bd7d7c52cc304b004ae107e4866134d90e",
+    "sha256": "70cf9281a9c6c7ebdf088e0fdbd33f122cced793f0600545899a58275f18c68a",
     "expanded": true
   },
   "MLD-0111": {
@@ -1596,7 +1596,7 @@
   },
   "MLD-0320": {
     "path": "terms/MLD-0320-distance-metric.html",
-    "sha256": "25912bf25392bd960c0e2b23839594cb49587b8542eeff4b4ee4ffc22d8b3530",
+    "sha256": "b2ffdaddf9aa1dcea61dc2fdc27de9286c3b82779d588eaec1690735e7508a4b",
     "expanded": false
   },
   "MLD-0321": {
@@ -5056,7 +5056,7 @@
   },
   "MLD-1012": {
     "path": "terms/MLD-1012-reinforcement-learning.html",
-    "sha256": "998266c15bea864874b7fa3052c619c19a09e6e5dd32497038f5bef5dd903eb3",
+    "sha256": "56dc7ddb3a8944080e3c5df0f26c77110b186eeefb8523d20230f5dddb73682a",
     "expanded": false
   },
   "MLD-1013": {
@@ -6797,6 +6797,11 @@
   "MLD-1360": {
     "path": "terms/MLD-1360-shared-drift-in-shared-private-peft.html",
     "sha256": "d048624404da754a47b4c6d7ee3dbb72d786fe4e8b989a6c2be1ee62b4dea95d",
+    "expanded": true
+  },
+  "MLD-1361": {
+    "path": "terms/MLD-1361-success-weighted-by-path-length.html",
+    "sha256": "810a5471de526777ca3ed847ae4f10bbcf56b3f95a538c7e0d4902eff1764d5b",
     "expanded": true
   }
 }

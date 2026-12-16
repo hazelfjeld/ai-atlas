@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 305,
-    "terms": 1360,
+    "terms": 1361,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -425,6 +425,13 @@
         "sha256": "b7414c3a353725c1fd476b6915239dd33e8b263f2168a3c5cf6f81c580d47d27",
         "kind": "terms",
         "count": 3
+      },
+      {
+        "path": "data/terms-37.json",
+        "bytes": 1651,
+        "sha256": "800a23b8e0d6efee5b5ec4fefdf69653fe3700fec7798fe0b9961b300844bbd4",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -436,8 +443,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 23527,
-      "sha256": "24b2e76499ff87f013da502f46835aa109703ec278c5fbb1074ef775c7114443"
+      "bytes": 23824,
+      "sha256": "38dd70155ca72c099aadafba2b12cd2cfced5eed312d9d3addcd72019619ecb9"
     },
     {
       "path": "data/technology-sources.json",
@@ -492,10 +499,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1360,
-    "linked_term_count": 1360,
-    "detailed_page_count": 72,
-    "editorially_reviewed_guide_count": 72,
+    "imported_term_count": 1361,
+    "linked_term_count": 1361,
+    "detailed_page_count": 73,
+    "editorially_reviewed_guide_count": 73,
     "reviewed_on": "2026-12-15",
     "page_manifest": "terms/manifest.json"
   },
@@ -654,6 +661,13 @@
         "date_added": "2026-12-15",
         "source_checked_on": "2026-12-15",
         "review_scope": "Primary sources reviewed; no independent replication. Pending production verification."
+      },
+      {
+        "id": "MLD-1361",
+        "source_proposal_id": "term-proposal:success-weighted-path-length:2026-11-29",
+        "date_added": "2026-12-15",
+        "source_checked_on": "2026-12-15",
+        "review_scope": "Original 2018 report, section 4 and equation 1 reviewed; canonical term and alias audit complete. Pending production verification."
       }
     ]
   }
