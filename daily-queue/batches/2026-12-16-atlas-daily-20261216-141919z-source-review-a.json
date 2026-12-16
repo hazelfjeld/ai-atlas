@@ -1,0 +1,783 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261216-141919z-source-review-a",
+  "edition_date": "2026-12-16",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-12-16T14:19:19Z",
+  "coverage_start": "2026-12-15T12:22:00Z",
+  "coverage_end": "2026-12-16T14:19:19Z",
+  "coverage_status": "partial",
+  "coverage_note": "Bounded December 15-16 collection with two-hour overlap from previous attempted end; no successful historical cutoff exists. December 8 Theta release is labeled catch-up; December 16 preprint listing is separate from submission date. Not an exhaustive collection.",
+  "overlap_lookback_start": "2026-12-15T12:22:00Z",
+  "catch_up_window_start": "2026-12-08T00:00:00-06:00",
+  "sources_checked": [
+    {
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "publisher": "arXiv",
+      "type": "recent listing",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CL/recent",
+      "publisher": "arXiv",
+      "type": "recent listing",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/recent",
+      "publisher": "arXiv",
+      "type": "recent listing",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25075",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://weightspacelabs.ai/theta/",
+      "publisher": "Weight Space Labs",
+      "type": "first-party release announcement",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25092",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25014",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25122",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25039",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25144",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "publisher": "NVIDIA",
+      "type": "model card",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "publisher": "NVIDIA",
+      "type": "first-party technical announcement",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor",
+      "publisher": "NVIDIA",
+      "type": "model card",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://github.com/NVIDIA/structured-data-models",
+      "publisher": "NVIDIA",
+      "type": "implementation repository",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://research.ibm.com/publications/randomized-algorithms-for-estimating-the-trace-of-an-implicit-symmetric-positive-semi-definite-matrix",
+      "publisher": "IBM Research / Avron and Toledo",
+      "type": "research paper abstract",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2010.09649",
+      "publisher": "Meyer et al. / arXiv",
+      "type": "research paper",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.09997",
+      "publisher": "Schurholt et al. / arXiv",
+      "type": "research paper",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.22055",
+      "publisher": "arXiv / Ok and Lee",
+      "type": "prior deferred research preprint",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25095",
+      "publisher": "arXiv / Shipitsin",
+      "type": "catch-up screening; date ambiguous",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://www.anthropic.com/responsible-scaling-policy/roadmap",
+      "publisher": "Anthropic",
+      "type": "first-party policy roadmap",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    },
+    {
+      "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+      "publisher": "Reuters",
+      "type": "independent reporting; primary confirmation outstanding",
+      "status": "success",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "method": "Opened primary abstract, documentation, listing or independent report; no execution."
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&start=0&max_results=5",
+      "error": "Metadata endpoint inaccessible; sampled three recent listings instead.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-16T14:19:19Z"
+    },
+    {
+      "url": "https://labs.baseten.co/articles/nibbling-open-source-post-training",
+      "error": "First-party report inaccessible; release date not established from accessible evidence; deferred.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-16T14:19:19Z"
+    }
+  ],
+  "source_health_note": "42 earlier indexed staging batches reconciled with matching main receipts. Main publication catalog has 1363 terms and 75 expanded guides; nine technology chunks screened by canonical name; term manifest and three selected term shards reviewed. Current primary abstracts checked, no independent experiments. Public receipt for Dec 16 revision 2 verified via ledger, not direct browser.",
+  "coverage_backlog": [
+    "Recover older uncollected intervals in bounded batches without changing null successful cutoff.",
+    "Complete archive canonical-URL and full catalog alias comparison; legacy compressed technology shard remains.",
+    "Broader hardware, governance, framework/API, audio/video and specialist project release coverage remains incomplete.",
+    "Check primary evidence for NVIDIA China shipments and Microsoft/Anthropic policy updates; no unconfirmed alert.",
+    "Resolve earlier deferred weight-space programming proposal independently; prior primary abstract revisited and distinction from broader weight-space learning established, but full alias audit remains."
+  ],
+  "pending_review": [
+    {
+      "title": "NVIDIA China chip shipments",
+      "source_url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+      "status": "independent report accessed; anonymous sourcing and primary confirmation outstanding; do not promote"
+    },
+    {
+      "title": "Nibbling",
+      "source_url": "https://labs.baseten.co/articles/nibbling-open-source-post-training",
+      "status": "first-party report inaccessible; defer"
+    },
+    {
+      "title": "Anthropic roadmap December 15 changes",
+      "source_url": "https://www.anthropic.com/responsible-scaling-policy/roadmap",
+      "status": "primary roadmap accessed; reconcile with prior risk and cryptography story IDs before attaching material update"
+    },
+    {
+      "title": "Concession aversion",
+      "source_url": "https://arxiv.org/abs/2612.25095",
+      "status": "submission date December 8; review historical overlap and version before adding"
+    }
+  ],
+  "tldr": [
+    "Model-weight representations, structured decision models and tabular in-context learning point to alternatives to simply increasing text-generation compute.",
+    "New studies of robot skill transfer, optimizer measurement, ablation responses and agent memory emphasize testing behavior rather than relying on a single proxy; findings remain source-reported."
+  ],
+  "news": [
+    {
+      "id": "ai-news:arxiv:2612.25075",
+      "title": "Theta learns representations of neural-network parameters",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Model design",
+        "Compression"
+      ],
+      "summary": "The authors describe 200M, 1B and 3B transformer autoencoders trained on 50,000 open-weight networks. They report a latent representation that uses half as many weight tokens and supports reconstruction and optimization of model parameters.",
+      "why_it_matters": "Learning across previously trained networks may supply reusable representations for model analysis or adaptation.",
+      "caveat": "The December 8 release preceded this December 16 listing; this is a newly indexed technical report, not a new launch. A smaller latent representation is not proof of equivalent functional accuracy or efficient deployment. No independent execution.",
+      "canonical_url": "https://arxiv.org/abs/2612.25075",
+      "source_url": "https://arxiv.org/abs/2612.25075",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "day of public arXiv listing (December 16); submission date December 15",
+      "publication_time_utc": null,
+      "submission_time_utc": "2026-12-15T18:37:40Z",
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_preprint",
+      "release_status": "author-reported research; abstract reviewed; not independently replicated",
+      "collection_classification": "catch_up_release_new_preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.25075",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://weightspacelabs.ai/theta/",
+          "publisher": "Weight Space Labs",
+          "type": "first-party release announcement"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.25075",
+      "doi": "10.48550/arXiv.2612.25075"
+    },
+    {
+      "id": "ai-news:arxiv:2612.25092",
+      "title": "Tokenizer choice changes measured gaps between AdamW and SGD",
+      "category": "research",
+      "tags": [
+        "ML",
+        "DL",
+        "SLM",
+        "Optimization",
+        "Tokenization"
+      ],
+      "summary": "Small GPT-2 experiments on two corpora found that tokenizer variants changed the optimizer loss gap on infrequent targets. The authors report that smaller rare-target gaps did not consistently correspond to smaller overall gaps.",
+      "why_it_matters": "Optimizer comparisons should control for how text is segmented and how losses are normalized.",
+      "caveat": "Two corpora, small models and limited training horizons; tokenizers change the prediction task. The results do not show that SGD is generally superior.",
+      "canonical_url": "https://arxiv.org/abs/2612.25092",
+      "source_url": "https://arxiv.org/abs/2612.25092",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "day of public arXiv listing (December 16); submission date December 15",
+      "publication_time_utc": null,
+      "submission_time_utc": "2026-12-15T18:43:33Z",
+      "event_date": null,
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_preprint",
+      "release_status": "author-reported research; abstract reviewed; not independently replicated",
+      "collection_classification": "recent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.25092",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.25092",
+      "doi": "10.48550/arXiv.2612.25092"
+    },
+    {
+      "id": "ai-news:arxiv:2612.25014",
+      "title": "Ablation can trigger both compensating and amplifying downstream responses",
+      "category": "research",
+      "tags": [
+        "DL",
+        "LLM",
+        "Mechanistic interpretability",
+        "Evaluation"
+      ],
+      "summary": "Experiments in small networks and Pythia examine how later components respond to an intervention on an earlier component. The author distinguishes responses that oppose a perturbation from those that actually reduce total displacement and reports failed predictions alongside successes.",
+      "why_it_matters": "Causal interpretability should quantify net effects instead of treating any opposing activation as successful repair.",
+      "caveat": "Several experiments are narrow or exploratory; the paper reports 16 failed predictions out of 42. No claim of universal compensation.",
+      "canonical_url": "https://arxiv.org/abs/2612.25014",
+      "source_url": "https://arxiv.org/abs/2612.25014",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "day of public arXiv listing (December 16); submission date December 15",
+      "publication_time_utc": null,
+      "submission_time_utc": "2026-12-15T18:10:01Z",
+      "event_date": null,
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_preprint",
+      "release_status": "author-reported research; abstract reviewed; not independently replicated",
+      "collection_classification": "recent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.25014",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.25014",
+      "doi": "10.48550/arXiv.2612.25014"
+    },
+    {
+      "id": "ai-news:arxiv:2612.25122",
+      "title": "RoboRSIBench separates repeated practice from transferable robot skills",
+      "category": "research",
+      "tags": [
+        "AI",
+        "Agents",
+        "Robotics",
+        "Evaluation",
+        "Safety"
+      ],
+      "summary": "The authors organize 30 simulated manipulation tasks into a dependency graph, allow a bounded practice phase and then assess frozen agent updates on isolated evaluation attempts.",
+      "why_it_matters": "Skill-transfer evaluation can distinguish reusable improvements from memorized solutions to a repeated task.",
+      "caveat": "Continuous simulation and two evaluated agent systems; benchmark construction does not establish open-ended recursive capability growth or real-world safety.",
+      "canonical_url": "https://arxiv.org/abs/2612.25122",
+      "source_url": "https://arxiv.org/abs/2612.25122",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "day of public arXiv listing (December 16); submission date December 15",
+      "publication_time_utc": null,
+      "submission_time_utc": "2026-12-15T18:54:04Z",
+      "event_date": null,
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_preprint",
+      "release_status": "author-reported research; abstract reviewed; not independently replicated",
+      "collection_classification": "recent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.25122",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.25122",
+      "doi": "10.48550/arXiv.2612.25122"
+    },
+    {
+      "id": "ai-news:arxiv:2612.25039",
+      "title": "Agent memory audit distinguishes transcript retention from retrieval scores",
+      "category": "research",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Memory",
+        "Evaluation"
+      ],
+      "summary": "An audit of LCM-X compares stored message occurrences with the host transcript and examines replays and retries. The author reports a reproduced historical loss case and ambiguous duplicate records, and explains why retrieval leaderboard results do not verify ingestion integrity.",
+      "why_it_matters": "An agent memory system needs storage and replay tests in addition to question-answering evaluations.",
+      "caveat": "Author audit of a specific plugin and version range; some occurrence cases remain unresolved. Not an independent certification or a general guarantee of losslessness.",
+      "canonical_url": "https://arxiv.org/abs/2612.25039",
+      "source_url": "https://arxiv.org/abs/2612.25039",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "day of public arXiv listing (December 16); submission date December 15",
+      "publication_time_utc": null,
+      "submission_time_utc": "2026-12-15T18:20:59Z",
+      "event_date": null,
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_preprint",
+      "release_status": "author-reported research; abstract reviewed; not independently replicated",
+      "collection_classification": "recent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.25039",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        }
+      ],
+      "version": "LCM-X v0.30.4 / preprint v1",
+      "arxiv_id": "2612.25039",
+      "doi": "10.48550/arXiv.2612.25039"
+    },
+    {
+      "id": "ai-news:arxiv:2612.25144",
+      "title": "PokeBot estimates interaction physics for robot simulation from measured pushes",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "Vision",
+        "Robotics",
+        "Simulation"
+      ],
+      "summary": "A LiDAR-capable phone and an inexpensive force probe provide geometry, motion and interaction measurements. The authors report reduced motion-prediction error relative to vision-language-model guesses and demonstrate transfer to physical robot experiments.",
+      "why_it_matters": "Measured interaction data can help create more useful simulator assets when images alone do not identify friction or mass properties.",
+      "caveat": "Research prototype; needs compatible depth capture and force measurement. Earlier version presented at CoRL; exact original presentation date not established. Reported transfer does not certify safe deployment.",
+      "canonical_url": "https://arxiv.org/abs/2612.25144",
+      "source_url": "https://arxiv.org/abs/2612.25144",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "December 16 public listing; submitted December 15; exact submission time not recorded",
+      "publication_time_utc": null,
+      "submission_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_preprint",
+      "release_status": "author-reported research; abstract reviewed; not independently replicated",
+      "collection_classification": "recent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.25144",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.25144",
+      "doi": "10.48550/arXiv.2612.25144"
+    },
+    {
+      "id": "ai-news:nvidia:nemotron-3.5-decision-8b:2026-12-15",
+      "title": "Nemotron Decision returns structured probabilities rather than generated prose",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Agents",
+        "Inference",
+        "Evaluation"
+      ],
+      "summary": "NVIDIA's 8.49B-parameter decision model supports categorical selections, Boolean estimates and ordered scores through a structured interface without generating explanatory text.",
+      "why_it_matters": "A dedicated decision model may suit routing or triage when callers need a predictable output format and can validate thresholds separately.",
+      "caveat": "Confidence is not necessarily calibrated; the model is not a replacement for independent authorization or safety checks. GPU performance and task calibration were not independently tested.",
+      "canonical_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "publisher": "NVIDIA",
+      "type": "model card",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "day; exact public posting time unknown",
+      "publication_time_utc": null,
+      "submission_time_utc": null,
+      "event_date": "2026-12-15",
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "recent",
+      "sources": [
+        {
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+          "publisher": "NVIDIA",
+          "type": "model card"
+        }
+      ],
+      "version": "3.5 Decision 8B BF16"
+    },
+    {
+      "id": "ai-news:nvidia:kumo-labs-tlp:2026-12-15",
+      "title": "Kumo-Labs TLP combines tabular examples with natural-language column descriptions",
+      "category": "models",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Tabular data",
+        "In-context learning"
+      ],
+      "summary": "NVIDIA introduced a research model that encodes labeled table examples and incorporates textual descriptions of the prediction task and columns. Its synthetic-data training and reported few-shot evaluations explore whether context can reduce the labeled rows needed for classification.",
+      "why_it_matters": "Useful to test on small labeled tables where semantic column knowledge may supplement numeric patterns.",
+      "caveat": "Developer results only; evaluate against conventional tabular classifiers and guard against target leakage. Generalization, operational cost and runtime compatibility are not independently established.",
+      "canonical_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "publisher": "NVIDIA",
+      "type": "first-party technical announcement",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "day; exact public posting time unknown",
+      "publication_time_utc": null,
+      "submission_time_utc": null,
+      "event_date": "2026-12-15",
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "source reviewed; no independent execution or replication",
+      "collection_classification": "recent",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "publisher": "NVIDIA",
+          "type": "first-party technical announcement"
+        },
+        {
+          "url": "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor",
+          "publisher": "NVIDIA",
+          "type": "model card"
+        },
+        {
+          "url": "https://github.com/NVIDIA/structured-data-models",
+          "publisher": "NVIDIA",
+          "type": "implementation repository"
+        }
+      ],
+      "version": "Kumo-Labs TLP"
+    }
+  ],
+  "technologies": [
+    {
+      "date_checked": "2026-12-16",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "existing_profile_id": null,
+      "related_profile_ids": [],
+      "profile_relationship": "No exact canonical-name hit in nine current technology JSON chunks; complete alias and legacy shard verification pending.",
+      "id": "tech-proposal:nemotron-3.5-decision-8b:2026-12-16",
+      "name": "NVIDIA Nemotron 3.5 Decision 8B",
+      "aliases": [
+        "NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+        "Nemotron Decision"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Agents",
+        "Inference"
+      ],
+      "explanation": "A transformer adapted to output structured decision scores over caller-provided options or Boolean questions without a text-generation loop.",
+      "conditional_advantage": "When the task is bounded by known options, direct score outputs may simplify parsing and avoid unnecessary generated tokens.",
+      "best_fit_uses": [
+        "Tool routing",
+        "Ticket triage",
+        "Human-review escalation with independent controls"
+      ],
+      "tradeoffs": [
+        "Does not explain its reasoning in prose",
+        "Confidence is not guaranteed calibrated",
+        "Requires application-side authorization and validation"
+      ],
+      "alternatives": [
+        "Small supervised classifier",
+        "Constrained decoding with an instruction model",
+        "Rule-based routing"
+      ],
+      "hardware_runtime_constraints": "BF16 weights alone are about 17 GB decimal at 8.49B parameters; runtime memory adds overhead. Model card documents Linux, Ampere or newer NVIDIA GPUs, Transformers 5.23+ with custom code, SGLang and vLLM. No device benchmark.",
+      "official_documentation_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "license_uncertainty": "Model card lists OpenMDW-1.1; review exact terms and dependencies before deployment.",
+      "availability_uncertainty": "Public model card and vendor-reported API catalog availability on December 15; no download or API test.",
+      "pricing_uncertainty": "No verified hosted pricing or self-hosting cost.",
+      "source_links": [
+        {
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+          "publisher": "NVIDIA",
+          "type": "model card"
+        }
+      ]
+    },
+    {
+      "date_checked": "2026-12-16",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "existing_profile_id": null,
+      "related_profile_ids": [],
+      "profile_relationship": "No exact canonical-name hit in nine current technology JSON chunks; complete alias and legacy shard verification pending.",
+      "id": "tech-proposal:kumo-labs-tlp:2026-12-16",
+      "name": "NVIDIA Kumo-Labs Tabular Language Predictor",
+      "aliases": [
+        "Kumo-Labs TLP",
+        "Kumo-Labs-Tabular-Language-Predictor"
+      ],
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Tabular data"
+      ],
+      "explanation": "A research model combining a tabular foundation encoder with a language model to predict classes for unlabeled rows using labeled examples plus semantic descriptions.",
+      "conditional_advantage": "Natural-language descriptions may improve few-shot classification when labeled rows are scarce and column semantics are informative.",
+      "best_fit_uses": [
+        "Small tabular classification experiments",
+        "Comparisons with conventional tabular models"
+      ],
+      "tradeoffs": [
+        "Synthetic pretraining may not cover unusual real data",
+        "Descriptions may introduce leakage or misleading cues",
+        "Research maturity and operational costs unverified"
+      ],
+      "alternatives": [
+        "Gradient-boosted trees",
+        "Logistic regression",
+        "TabPFN or other tabular foundation models"
+      ],
+      "hardware_runtime_constraints": "Approximately 4B parameters per model listing; developer documents GPU-native structured-data-models library and TableTensor preprocessing. Exact memory, supported GPUs and throughput not independently tested.",
+      "official_documentation_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "license_uncertainty": "Developer reports OpenMDW-1.1 for commercial use; verify artifact and dependency terms.",
+      "availability_uncertainty": "Public model card and implementation repository checked; no download or execution.",
+      "pricing_uncertainty": "No hosted pricing verified.",
+      "source_links": [
+        {
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "publisher": "NVIDIA",
+          "type": "first-party technical announcement"
+        },
+        {
+          "url": "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor",
+          "publisher": "NVIDIA",
+          "type": "model card"
+        },
+        {
+          "url": "https://github.com/NVIDIA/structured-data-models",
+          "publisher": "NVIDIA",
+          "type": "implementation repository"
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "existing_term_id": null,
+      "date_checked": "2026-12-16",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "review_status": "source_checked_pending_publisher_canonical_dedup",
+      "related_profile_ids": [],
+      "id": "term-proposal:hutchinson-trace-estimator",
+      "name": "Hutchinson trace estimator",
+      "aliases": [
+        "Hutchinson's estimator",
+        "Hutchinson stochastic trace estimator"
+      ],
+      "definition": "A randomized method for approximating the trace (sum of diagonal entries) of a square matrix using matrix-vector products rather than constructing the full matrix.",
+      "mechanism": "Draw independent vectors z with independent entries equal to +1 or -1 with equal probability. Average z^T A z over the draws. Since E[zz^T] is the identity, the expectation is tr(A). In deep learning A can be a Hessian accessed through Hessian-vector products.",
+      "usage_tags": [
+        "ML",
+        "DL",
+        "Statistics",
+        "Optimization",
+        "Numerical linear algebra"
+      ],
+      "example": "For a Hessian [[3,1],[1,2]], probes (1,1) and (1,-1) return 7 and 3; their average is 5, the exact trace for this example. A real estimator uses random probes and reports uncertainty.",
+      "caveat": "Individual probes can have high variance; unbiasedness is not a guarantee of a precise finite-sample estimate. Relative error is problematic near zero, especially for indefinite matrices. PSD-specific bounds cannot be transferred indiscriminately.",
+      "alternatives": [
+        "Exact diagonal summation",
+        "Gaussian-probe trace estimation",
+        "Hutch++ with a low-rank approximation"
+      ],
+      "related_existing_ids": [
+        "MLD-1253",
+        "MLD-0512",
+        "MLD-0770",
+        "MLD-1358"
+      ],
+      "primary_references": [
+        {
+          "url": "https://research.ibm.com/publications/randomized-algorithms-for-estimating-the-trace-of-an-implicit-symmetric-positive-semi-definite-matrix",
+          "publisher": "IBM Research / Avron and Toledo",
+          "type": "research paper abstract"
+        },
+        {
+          "url": "https://arxiv.org/abs/2010.09649",
+          "publisher": "Meyer et al. / arXiv",
+          "type": "research paper"
+        }
+      ],
+      "term_origin": "Established numerical technique (1989 origin noted in 2011 research); new-to-Atlas candidate, manifest and selected alias chunks checked; full alias audit pending."
+    },
+    {
+      "existing_term_id": null,
+      "date_checked": "2026-12-16",
+      "checked_at": "2026-12-16T14:19:19Z",
+      "review_status": "source_checked_pending_publisher_canonical_dedup",
+      "related_profile_ids": [],
+      "id": "term-proposal:weight-space-learning",
+      "name": "Weight-space learning",
+      "aliases": [
+        "Learning representations of neural-network weights",
+        "Weight representation learning"
+      ],
+      "definition": "Learning a model that treats the parameters of other neural networks as its input data, for example to encode, compare or generate model weights.",
+      "mechanism": "Collect trained checkpoints and encode parameter tensors or sequences of weight blocks into representations. Train on reconstruction, performance prediction or another objective, then evaluate reconstructed or generated networks by their actual behavior.",
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM",
+        "Model design"
+      ],
+      "example": "Train an autoencoder over checkpoints from a collection of classifiers, then use latent representations to suggest an initialization and test its accuracy on held-out tasks.",
+      "caveat": "Neuron permutations and scaling can preserve function while changing raw weights; representations must account for these symmetries and architecture differences. Reconstruction loss alone does not guarantee functional equivalence. Not synonymous with LLM-directed weight-space programming.",
+      "alternatives": [
+        "Knowledge distillation",
+        "Model merging",
+        "Training from scratch",
+        "Behavior-based model embeddings"
+      ],
+      "related_existing_ids": [
+        "MLD-1324",
+        "MLD-0076",
+        "MLD-0631",
+        "MLD-0759",
+        "MLD-0607"
+      ],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2406.09997",
+          "publisher": "Schurholt et al. / arXiv",
+          "type": "research paper"
+        },
+        {
+          "url": "https://weightspacelabs.ai/theta/",
+          "publisher": "Weight Space Labs",
+          "type": "first-party release announcement"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.25075",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        }
+      ],
+      "term_origin": "Established research direction documented at ICML 2024; new-to-Atlas candidate. Distinct from earlier deferred weight-space programming proposal; publisher must check aliases and possible broader/narrower relationship."
+    }
+  ],
+  "corrections": []
+}
