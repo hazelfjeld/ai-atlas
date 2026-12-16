@@ -79,3 +79,17 @@ test('native first-paint rail shares the same count values and badge slot as hyd
   assert.match(read('scripts/build_seo.py'), /sync_native_catalog_counts_css\(synced_css, \*catalog_counts\)/);
   assert.match(read('scripts/site_chrome.py'), /counts = native_catalog_counts\(term_count, tech_count, alert_count, paper_count\)/);
 });
+
+
+test('native catalog destination counts agree with the manifest before JavaScript, including offline', () => {
+  for (const file of ['index.html', 'downloads/Atlas_Demo_Offline.html']) {
+    const html = read(file);
+    const native = html.split('<!-- atlas-nojs-primary-hash-routes:begin -->')[1].split('<!-- atlas-nojs-primary-hash-routes:end -->')[0];
+    const technology = native.match(/<section class="notice" id="\/technologies">.*?<p>Browse ([\d,]+) existing profiles and their linked references without JavaScript\.<\/p>/);
+    assert.equal(technology?.[1], counts.technologies.toLocaleString('en-US'), file);
+    for (const route of ['dictionary', 'terms']) {
+      const section = native.split('id="/' + route + '"')[1].split('</section>')[0];
+      assert.ok(section.includes('Explore all ' + counts.terms.toLocaleString('en-US') + ' existing concepts'), file + ': ' + route);
+    }
+  }
+});

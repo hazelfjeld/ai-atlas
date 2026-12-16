@@ -286,6 +286,8 @@ def main():
     rendered = subprocess.check_output(['node', str(ROOT / 'scripts/render_discovery.cjs')], cwd=ROOT).decode('utf-8')
     index = normalize_discover_sidebar((ROOT / 'index.html').read_text(encoding='utf-8'), len(terms), len(techs))
     index = re.sub(r'Explore all [\d,]+ existing concepts', f'Explore all {len(terms):,} existing concepts', index)
+    index, tech_notice_count = re.subn(r'Browse [\d,]+ existing profiles and their linked references without JavaScript', f'Browse {len(techs):,} existing profiles and their linked references without JavaScript', index)
+    assert tech_notice_count == 1, 'Missing or duplicate native technology count notice'
     index, count = re.subn(r'<!-- discovery:start -->.*?<!-- discovery:end -->', lambda _: '<!-- discovery:start -->' + rendered + '<!-- discovery:end -->', index, flags=re.S)
     assert count == 1
     (ROOT / 'index.html').write_bytes(index.encode())
