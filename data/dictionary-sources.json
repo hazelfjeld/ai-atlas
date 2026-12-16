@@ -726,5 +726,26 @@
     "url": "https://arxiv.org/abs/1807.06757",
     "kind": "Research paper",
     "review_status": "Primary research report, section 4 and equation 1 reviewed 2026-12-15"
+  },
+  {
+    "id": "ACT-OFFLOAD-EUROPA",
+    "title": "EUROPA consortium — Training a 1T-Parameter MoE with PyTorch and TorchTitan (November 12, 2026)",
+    "url": "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
+    "kind": "Technical documentation",
+    "review_status": "Primary implementation material reviewed 2026-12-16"
+  },
+  {
+    "id": "ACT-OFFLOAD-TORCHTUNE",
+    "title": "TorchTune — activation offloading implementation",
+    "url": "https://github.com/meta-pytorch/torchtune/blob/main/torchtune/training/_activation_offloading.py",
+    "kind": "Technical documentation",
+    "review_status": "Primary implementation material reviewed 2026-12-16"
+  },
+  {
+    "id": "ACT-OFFLOAD-TE",
+    "title": "NVIDIA Transformer Engine — CPU Offloading",
+    "url": "https://docs.nvidia.com/deeplearning/transformer-engine/features/other_optimizations/cpu_offloading/cpu_offloading.html",
+    "kind": "Technical documentation",
+    "review_status": "Primary implementation material reviewed 2026-12-16"
   }
 ]

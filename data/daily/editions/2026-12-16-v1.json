@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-16",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-16T09:58:47Z",
+  "coverage": {
+    "start": "2026-12-16T09:58:47Z",
+    "end": "2026-12-16T09:58:47Z",
+    "status": "partial",
+    "note": "Atlas-only source review of one deferred November 13 term. No fresh news collection or independent experiment; collector cutoff unchanged.",
+    "sources_checked": [
+      {
+        "url": "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
+        "publisher": "EUROPA consortium — Training a 1T-Parameter MoE with PyTorch and TorchTitan (November 12, 2026)",
+        "type": "primary technical reference",
+        "status": "success",
+        "checked_at": "2026-12-16T09:58:47Z",
+        "method": "Implementation details reviewed"
+      },
+      {
+        "url": "https://github.com/meta-pytorch/torchtune/blob/main/torchtune/training/_activation_offloading.py",
+        "publisher": "TorchTune — activation offloading implementation",
+        "type": "primary technical reference",
+        "status": "success",
+        "checked_at": "2026-12-16T09:58:47Z",
+        "method": "Implementation details reviewed"
+      },
+      {
+        "url": "https://docs.nvidia.com/deeplearning/transformer-engine/features/other_optimizations/cpu_offloading/cpu_offloading.html",
+        "publisher": "NVIDIA Transformer Engine — CPU Offloading",
+        "type": "primary technical reference",
+        "status": "success",
+        "checked_at": "2026-12-16T09:58:47Z",
+        "method": "Implementation details reviewed"
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds an educational guide to activation offloading, an established training-memory technique.",
+    "No fresh news was collected; earlier editions retain their original dates."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1362",
+      "title": "Activation offloading",
+      "summary": "Moving saved intermediate neural-network activation tensors from accelerator memory into host memory and retrieving them when backpropagation needs them.",
+      "category": "training",
+      "tags": [
+        "Atlas",
+        "DL",
+        "ML",
+        "Systems"
+      ],
+      "why_it_matters": "For a long-sequence Transformer, copy retained layer-boundary activations into CPU RAM after forward computation, then prefetch them before each layer’s backward computation.",
+      "caveat": "Offloading exchanges accelerator memory for host RAM, transfer bandwidth and scheduling complexity. It is not activation checkpointing, which instead saves memory by recomputing intermediates.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
+      "publication_date": "2026-11-12",
+      "event_date": null,
+      "discovered_at": "2026-11-13T14:21:29.588Z",
+      "added_to_atlas_at": "2026-12-16T09:58:47Z",
+      "catalog_path": "terms/MLD-1362-activation-offloading.html",
+      "source_record_id": "term-proposal:activation-offloading:2026-11-13"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

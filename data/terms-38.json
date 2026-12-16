@@ -1,0 +1,43 @@
+[
+  {
+    "id": "MLD-1362",
+    "term": "Activation offloading",
+    "definition": "Moving saved intermediate neural-network activation tensors from accelerator memory into host memory and retrieving them when backpropagation needs them.",
+    "topic": "Systems and efficient execution",
+    "level": "Advanced",
+    "example": "For a long-sequence Transformer, copy retained layer-boundary activations into CPU RAM after forward computation, then prefetch them before each layer’s backward computation.",
+    "caveat": "Offloading exchanges accelerator memory for host RAM, transfer bandwidth and scheduling complexity. It is not activation checkpointing, which instead saves memory by recomputing intermediates.",
+    "reference_url": "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
+    "notes": "Established training-memory technique, newly added to Atlas. The EUROPA report is an implementation example, not the invention of activation offloading.",
+    "aliases": [
+      "Activation tensor offload",
+      "Host-memory activation offloading"
+    ],
+    "tags": [
+      "DL",
+      "ML",
+      "LLM",
+      "Systems"
+    ],
+    "stages": [
+      "Training"
+    ],
+    "related_ids": [
+      "MLD-0012",
+      "MLD-0238",
+      "MLD-0086",
+      "MLD-0394"
+    ],
+    "source_ids": [
+      "ACT-OFFLOAD-EUROPA",
+      "ACT-OFFLOAD-TORCHTUNE",
+      "ACT-OFFLOAD-TE"
+    ],
+    "related": [
+      "Activation checkpointing",
+      "CPU offloading",
+      "Backpropagation",
+      "Expert parallelism"
+    ]
+  }
+]

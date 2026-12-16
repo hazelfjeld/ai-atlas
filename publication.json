@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 305,
-    "terms": 1361,
+    "terms": 1362,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -432,6 +432,13 @@
         "sha256": "800a23b8e0d6efee5b5ec4fefdf69653fe3700fec7798fe0b9961b300844bbd4",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-38.json",
+        "bytes": 1583,
+        "sha256": "53e8631f3dd97d07f869acf2e2bf5b5370697f8ce92272242b4e947d0c2b5f64",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -443,8 +450,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 23824,
-      "sha256": "38dd70155ca72c099aadafba2b12cd2cfced5eed312d9d3addcd72019619ecb9"
+      "bytes": 24899,
+      "sha256": "f76fe6167eeda1fd4dad3b91e5398ba26a925ba4aad75934bcd5a39fed79d972"
     },
     {
       "path": "data/technology-sources.json",
@@ -499,11 +506,11 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1361,
-    "linked_term_count": 1361,
-    "detailed_page_count": 73,
-    "editorially_reviewed_guide_count": 73,
-    "reviewed_on": "2026-12-15",
+    "imported_term_count": 1362,
+    "linked_term_count": 1362,
+    "detailed_page_count": 74,
+    "editorially_reviewed_guide_count": 74,
+    "reviewed_on": "2026-12-16",
     "page_manifest": "terms/manifest.json"
   },
   "legacy_imports": [
@@ -668,6 +675,13 @@
         "date_added": "2026-12-15",
         "source_checked_on": "2026-12-15",
         "review_scope": "Original 2018 report, section 4 and equation 1 reviewed; canonical term and alias audit complete. Pending production verification."
+      },
+      {
+        "id": "MLD-1362",
+        "source_proposal_id": "term-proposal:activation-offloading:2026-11-13",
+        "date_added": "2026-12-16",
+        "source_checked_on": "2026-12-16",
+        "review_scope": "Original queued implementation report and two primary implementation references reviewed; canonical name and aliases checked. Pending production verification."
       }
     ]
   }

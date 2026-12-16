@@ -56,7 +56,7 @@
   },
   "MLD-0012": {
     "path": "terms/MLD-0012-activation-checkpointing.html",
-    "sha256": "6928b09fdd5e1701a0542a3a7613dc3f09df1023b62dfc5ab18119a7cc426545",
+    "sha256": "1a0e1c3d8d49cf3f3689b70ceb6ae510cbcef7cee53dc2395a74241df192711e",
     "expanded": false
   },
   "MLD-0013": {
@@ -426,7 +426,7 @@
   },
   "MLD-0086": {
     "path": "terms/MLD-0086-backpropagation.html",
-    "sha256": "9e38c85d10c8ec63e7b36f077fbe8f3e76e88c3c4356fee2647ebc240f8f0fec",
+    "sha256": "31da990d938f2c5d89069099741e791bd1b24b94723d91f4d83c18fa309d5349",
     "expanded": false
   },
   "MLD-0087": {
@@ -1186,7 +1186,7 @@
   },
   "MLD-0238": {
     "path": "terms/MLD-0238-cpu-offloading.html",
-    "sha256": "17fbb79307c347cfa86b8ee528c7791c3ffa04918ff9fe151c29a238b0c21901",
+    "sha256": "ed3056b6c4d5b0754e8c4569cec743b8835515ac69d1dd8561bf47a2378e7a3f",
     "expanded": false
   },
   "MLD-0239": {
@@ -1966,7 +1966,7 @@
   },
   "MLD-0394": {
     "path": "terms/MLD-0394-expert-parallelism.html",
-    "sha256": "37089245b4c7e4ab5bf7b727ee8c75177dbe6ae02e313240e6ec603fc4f06f9d",
+    "sha256": "18c759341a695c0207fe2844ba06f46bfce5215632316c4e3f4ae0309f0db2b1",
     "expanded": false
   },
   "MLD-0395": {
@@ -6802,6 +6802,11 @@
   "MLD-1361": {
     "path": "terms/MLD-1361-success-weighted-by-path-length.html",
     "sha256": "810a5471de526777ca3ed847ae4f10bbcf56b3f95a538c7e0d4902eff1764d5b",
+    "expanded": true
+  },
+  "MLD-1362": {
+    "path": "terms/MLD-1362-activation-offloading.html",
+    "sha256": "68cfe1dfaeebf67778012fa3636dd01639b204fda8d97314c7f624f42906ce96",
     "expanded": true
   }
 }
