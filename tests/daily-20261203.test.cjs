@@ -38,7 +38,16 @@ test('December 3 immutable edition preserves source dates and pending catalog re
   if(!old||item.revision>old.revision)newestByDate.set(item.date,item);
  }
  const expected=[...newestByDate.values()].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3).map(item=>item.path);
- assert.deepEqual(paths,expected,'Native fallback keeps the three newest certified dates');
+ const newsEdition=[...index.editions].filter(item=>verified.has(item.path))
+  .sort((a,b)=>b.date.localeCompare(a.date)||b.revision-a.revision)
+  .find(item=>JSON.parse(fs.readFileSync(item.path,'utf8')).news.length);
+ const recovery=newsEdition&&!expected.includes(newsEdition.path)?[newsEdition.path]:[];
+ const shortcuts=block[0].match(/<div class="site-static-fallback__links">([\s\S]*?)<\/div>/);
+ assert.ok(shortcuts,'Native date shortcuts remain present');
+ assert.deepEqual([...shortcuts[1].matchAll(/<a href="(data\/daily\/editions\/[^"]+)"/g)].map(m=>m[1]),expected,
+  'Native fallback keeps the three newest certified dates');
+ assert.deepEqual(paths,[...recovery,...expected],
+  'Only a separate certified news-bearing edition may precede the date shortcuts');
  if(!r.production_verified_at)assert.ok(!paths.includes(entry.path),'Pending edition must not displace certified links');
  if(r.production_verified_at&&index.editions.at(-1).path===entry.path){
   assert.equal(r.production_verified_revision,entry.revision);

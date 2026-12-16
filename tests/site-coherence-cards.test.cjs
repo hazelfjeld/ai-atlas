@@ -202,7 +202,21 @@ test('daily archive shares script-free collection fallback instead of trapping r
     .sort((a,b) => b.date.localeCompare(a.date)).slice(0, 3).map(e => e.path);
   const links = [...block.matchAll(/<a href="(data\/daily\/editions\/[^"]+)"[^>]*>/g)]
     .map(match => match[1]);
-  assert.deepEqual(links, expected, 'No-JS links must be the latest three published dates');
+  const newsEdition = [...published.editions].filter(e=>verifiedPaths.has(e.path))
+    .sort((a,b)=>b.date.localeCompare(a.date)||b.revision-a.revision)
+    .find(e=>JSON.parse(fs.readFileSync(path.join(__dirname, '..', e.path),'utf8')).news.length);
+  const recovery = newsEdition&&!expected.includes(newsEdition.path)?[newsEdition.path]:[];
+  const shortcuts = block.match(/<div class="site-static-fallback__links">([\s\S]*?)<\/div>/);
+  assert.ok(shortcuts, 'Native date shortcuts remain present');
+  assert.deepEqual([...shortcuts[1].matchAll(/<a href="(data\/daily\/editions\/[^"]+)"[^>]*>/g)].map(m=>m[1]),
+    expected, 'No-JS date shortcuts must be the latest three published dates');
+  assert.deepEqual(links, [...recovery,...expected],
+    'Only a separate certified news-bearing edition may precede the date shortcuts');
+  if (recovery.length) {
+    const edition = JSON.parse(fs.readFileSync(path.join(__dirname, '..', newsEdition.path),'utf8'));
+    assert.ok(block.includes(`href="${newsEdition.path}">Read all ${edition.news.length} reviewed reports (revision ${newsEdition.revision}, JSON)</a>`),
+      'The additional recovery link describes the exact reviewed report count and revision');
+  }
   for (const item of expected) {
     assert.ok(fs.existsSync(path.join(__dirname, '..', item)),
       'Script-free edition cannot point at a missing immutable file: ' + item);
