@@ -12,7 +12,7 @@ test('all generated reference details reuse the native parent breadcrumb with th
   const technologies = fs.readdirSync(path.join(root,'technology'))
     .filter(name => /^TECH-\d+-.+\.html$/.test(name)).map(name => ({path:'technology/'+name}));
   assert.equal(concepts.length,JSON.parse(fs.readFileSync(path.join(root, 'publication.json'), 'utf8')).published_counts.terms);
-  assert.equal(technologies.length,303);
+  assert.equal(technologies.length,JSON.parse(read('publication.json')).published_counts.technologies);
   for (const item of [...concepts,...technologies]) {
     const html = read(item.path);
     if(item.sha256) assert.equal(crypto.createHash('sha256').update(html).digest('hex'),item.sha256,item.path);

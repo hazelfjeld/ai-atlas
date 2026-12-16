@@ -659,7 +659,7 @@ test('all generated technology profiles use shared directory chrome with native 
   assert.deepEqual([...links.matchAll(/<a [^>]+>([^<]+)<\/a>/g)].map(x => x[1]), labels);
   assert.equal((links.match(/aria-current="page"/g) || []).length, 1);
   const profiles = fs.readdirSync(path.join(__dirname, '..', 'technology')).filter(name => /^TECH-\d{4}-.*\.html$/.test(name));
-  assert.equal(profiles.length, 303);
+  assert.equal(profiles.length, JSON.parse(read('publication.json')).published_counts.technologies);
   for (const file of profiles) {
     const html = read('technology/' + file);
     assert.ok(html.includes('<link rel="stylesheet" href="../site-chrome.css">'), file);
@@ -1941,7 +1941,7 @@ test('generated dictionary and technology skip links target article content afte
     'Unexpanded references natively skip the shared rail to the article heading');
   const technologyPages = fs.readdirSync(path.join(__dirname, '..', 'technology'))
     .filter(name => /^TECH-\d{4}-[^/]+\.html$/.test(name));
-  assert.equal(technologyPages.length, 303, 'All published technology URLs must remain stable');
+  assert.equal(technologyPages.length, JSON.parse(read('publication.json')).published_counts.technologies, 'All published technology URLs must remain stable');
   for (const name of technologyPages) {
     const route = 'technology/' + name, html = read(route);
     assert.ok(html.includes('<a class="skip" href="#main">'), route+' retains native skip');
@@ -2109,7 +2109,7 @@ test('Guided demo uses Discover editorial chrome and native article skipping whi
   assert.equal((html.match(/\bid="main"/g) || []).length, 1);
   assert.equal((html.match(/<h1\b/g) || []).length, 1);
   assert.match(html, /id="quick-tour" class="grid"/);
-  assert.ok(html.includes(`Explore ${JSON.parse(read('publication.json')).published_counts.terms.toLocaleString('en-US')} concepts, 303 technology profiles`));
+  assert.ok(html.includes(`Explore ${JSON.parse(read('publication.json')).published_counts.terms.toLocaleString('en-US')} concepts, ${JSON.parse(read('publication.json')).published_counts.technologies} technology profiles`));
   assert.match(html, /class="site-mobile-chrome__search" href="terms\/index\.html" data-search-route="index.html#\/search"/);
   assert.match(html, /href="index.html#\/games"/);
 });

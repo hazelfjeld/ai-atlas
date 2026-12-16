@@ -80,12 +80,12 @@ test('all migrated footers share one responsive light/dark reading-column treatm
   assert.ok(css.includes('@media print{.site-chrome__footer'));
 });
 
-test('all 303 generated technology profiles use the shared global footer landmark', () => {
+test('all published generated technology profiles use the shared global footer landmark', () => {
   const generator = fs.readFileSync(path.join(root, 'scripts/site_chrome.py'), 'utf8');
   assert.match(generator, /if path in REFERENCE_LANDING_PATHS or is_tech_detail or is_concept_detail:/);
   const directory = path.join(root, 'technology');
   const files = fs.readdirSync(directory).filter(name => /^TECH-\d+-.+\.html$/.test(name));
-  assert.equal(files.length, 303, 'canonical published technology profile count');
+  assert.equal(files.length, JSON.parse(fs.readFileSync(path.join(root, 'publication.json'), 'utf8')).published_counts.technologies, 'canonical published technology profile count');
   for (const file of files) {
     const route = 'technology/' + file;
     const html = fs.readFileSync(path.join(directory, file), 'utf8');

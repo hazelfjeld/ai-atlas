@@ -10,7 +10,7 @@ const profiles = fs.readdirSync(technologyDir)
   .filter(name => /^TECH-\d{4}-.*\.html$/.test(name));
 
 test('every technology detail page has contextual script-free shared mobile navigation', () => {
-  assert.equal(profiles.length, 303, 'All existing stable technology detail URLs are covered');
+  assert.equal(profiles.length, JSON.parse(fs.readFileSync(path.join(root, 'publication.json'), 'utf8')).published_counts.technologies, 'All existing stable technology detail URLs are covered');
   for (const name of profiles) {
     const html = fs.readFileSync(path.join(technologyDir, name), 'utf8');
     const header = html.match(/<div class="directory-mobile-topbar site-mobile-chrome"[^>]*data-page-label="([^"]+)"/);

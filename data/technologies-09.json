@@ -1,0 +1,176 @@
+[
+  {
+    "id": "TECH-0304",
+    "name": "SLM4ALL-v1",
+    "section": "10 · Local and edge AI",
+    "kind": "Instruction-tuned language model",
+    "tags": [
+      "DL",
+      "SLM",
+      "LLM",
+      "Edge"
+    ],
+    "stages": [
+      "Deploy",
+      "Inference"
+    ],
+    "what": "A roughly 134.5 million parameter instruction-tuned causal language model using the Llama architecture, with 30 decoder layers, 576 hidden dimensions, nine query heads and three key-value heads. The author documents an 8,192-token context window.",
+    "edge": "A small weight footprint may make local text processing practical when quality requirements are narrow. Grouped-query attention shares keys and values across query heads. The BF16 checkpoint is approximately 269 MB (257 MiB); this excludes inference working memory and the KV cache.",
+    "best_for": "Evaluate on constrained intent routing, short text classification or extraction tasks on memory-limited devices. For example, compare routing accuracy and latency against a small task-specific classifier before replacing it.",
+    "watch_out": "A small parameter count is not evidence of reliable instruction following, reasoning or safety. Long contexts increase KV-cache memory; actual runtime overhead, throughput and task performance depend on hardware and serving software. No independent benchmarks or runtime tests were performed.",
+    "alternatives": [
+      "Small task-specific classifier",
+      "Larger instruction-tuned small language model",
+      "Larger quantized language model"
+    ],
+    "source_url": "https://huggingface.co/slm4all/SLM4ALL-v1",
+    "keywords": [
+      "slm4all/SLM4ALL-v1",
+      "135M",
+      "small language model",
+      "grouped-query attention",
+      "local inference",
+      "BF16"
+    ],
+    "access": "Public model card and downloadable checkpoint; publisher declares Apache-2.0. Training-data rights and dependency licenses have not been independently audited.",
+    "runtime": "Standard LlamaForCausalLM architecture, documented Transformers and vLLM paths. Approximately 269 MB BF16 checkpoint, 8,192-token stated context; actual RAM/VRAM is larger. No verified device-specific latency or compatibility result.",
+    "concept_ids": [
+      "MLD-1131",
+      "MLD-0498",
+      "MLD-0605",
+      "MLD-0346",
+      "MLD-0973"
+    ],
+    "alternative_ids": [],
+    "evidence_status": "First-party model card, configuration, file listing and December 14 author announcement reviewed; no independent execution.",
+    "reviewed_on": "2026-12-15",
+    "catalog_added_on": "2026-12-15",
+    "initial_release_date": null,
+    "source_revision": "Public model card and author announcement, reviewed 2026-12-15",
+    "notes": "The announcement dates to December 14; the exact first availability date was not independently verified. The parameter count is rounded by the author. 269 decimal MB is approximately 257 binary MiB.",
+    "lifecycle": "Public checkpoint; independent deployment maturity unverified",
+    "comparison_basis": "Architecture and checkpoint size, not an independent quality or speed benchmark.",
+    "complexity": "Intermediate",
+    "execution": "Local or self-hosted; Transformers/vLLM documented",
+    "test_before_choice": "Use held-out real routing or extraction examples, exact-match and abstention rates, peak memory, time to first token and throughput at the same context lengths. Compare with a classifier and larger quantized model. Validate license and actual target-device support.",
+    "primary_sources": [
+      {
+        "title": "SLM4ALL-v1 model card, configuration and files",
+        "url": "https://huggingface.co/slm4all/SLM4ALL-v1"
+      },
+      {
+        "title": "SLM4ALL-v1 author announcement, December 14",
+        "url": "https://huggingface.co/blog/litert-community/introducing-slm4all-v1-a-135m-parameter-open-weigh"
+      }
+    ],
+    "concepts": [
+      "Small language model",
+      "Grouped-query attention",
+      "Key-value cache",
+      "Edge AI",
+      "Quantization"
+    ],
+    "linked_concepts": [
+      "Small language model",
+      "Grouped-query attention",
+      "Key-value cache",
+      "Edge AI",
+      "Quantization"
+    ],
+    "aliases": [
+      "slm4all/SLM4ALL-v1"
+    ]
+  },
+  {
+    "id": "TECH-0305",
+    "name": "Fish Audio Realtime1-Mini",
+    "section": "26 · Speech and audio software",
+    "kind": "Audio-input reasoning and voice-agent system",
+    "tags": [
+      "DL",
+      "Speech",
+      "Multimodal",
+      "LLM",
+      "Agents"
+    ],
+    "stages": [
+      "Build",
+      "Inference",
+      "Evaluate"
+    ],
+    "what": "A conversational voice-agent system combining an audio-input thinker, turn detection and a separate streaming speech generator. The published thinker card describes a 35B-parameter language-model backbone with 3B active parameters, 40 hybrid layers (30 Gated DeltaNet, 10 full-attention) and a streaming causal audio encoder. The thinker itself has no audio decoder.",
+    "edge": "Direct acoustic input can preserve cues such as timing and prosody that text-only transcripts may discard. The modular system separates reasoning, turn-taking and speech generation; it is not a single downloadable end-to-end voice stack.",
+    "best_for": "Research into spoken tool-using agents and acoustic-context reasoning. For example, compare a voice agent handling interruptions and ambiguous spoken requests with an ASR–LLM–TTS pipeline on the same conversations.",
+    "watch_out": "The downloadable thinker requires compatible separate turn detection and synthesis for spoken output. Active parameters are not total loaded weights; the repository contains about 72.4 GB of files. The card’s B200 measurements relate to an earlier checkpoint, not a verified consumer-GPU result. Test tool permissions, consent, privacy, latency and hallucinations; hosted service and local model licenses differ.",
+    "alternatives": [
+      "Separate ASR, text LLM and TTS cascade",
+      "Other native audio-input conversational models",
+      "Hosted speech-agent APIs"
+    ],
+    "source_url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+    "keywords": [
+      "Realtime1-mini-Thinker",
+      "Fish Realtime-1 Mini",
+      "fishaudio/realtime1-mini-thinker",
+      "streaming audio",
+      "voice agent",
+      "turn detection",
+      "Gated DeltaNet",
+      "mixture of experts"
+    ],
+    "access": "Fish Audio Community License 1.1, not an OSI open-source license. Publisher states free research/noncommercial and limited commercial use below $500,000 annual revenue; hosted services and commercial use at or above that threshold require a separate written license. Publisher also requires attribution. Full legal text and companion licenses were not independently audited; verify before use.",
+    "runtime": "Custom FishOmniModel or documented serving code; standard auto-loading not established. Card states BF16, context length 262,144, 35B backbone/3B active. Repository file size is not measured runtime memory. Separate ATD and TTS components required for the described voice stack; no consumer-GPU feasibility established.",
+    "concept_ids": [
+      "MLD-0742",
+      "MLD-0078",
+      "MLD-1229",
+      "MLD-1246",
+      "MLD-1351"
+    ],
+    "alternative_ids": [],
+    "evidence_status": "First-party model card, repository listing and product documentation reviewed December 15; no independent execution or latency replication.",
+    "reviewed_on": "2026-12-15",
+    "catalog_added_on": "2026-12-15",
+    "initial_release_date": null,
+    "source_revision": "Public Realtime1-mini-thinker model card and product documentation, reviewed 2026-12-15",
+    "notes": "Do not equate the hosted voice product with the downloadable thinker or treat a 3B active parameter figure as storage size. The earlier checkpoint performance figures are not current-model measurements.",
+    "lifecycle": "Public thinker model and documented hosted product; full self-hosted stack not verified",
+    "comparison_basis": "First-party architecture description; no matched end-to-end latency, quality or cost benchmark.",
+    "complexity": "Advanced",
+    "execution": "Custom self-hosted model plus separate components, or distinct hosted API",
+    "test_before_choice": "Measure interruption handling, acoustic ambiguity, task success, hallucination, time to first audio, turn latency, peak memory and sustained throughput against a matched cascade. Use consented recordings, explicit tool approvals, and confirm licenses for every component.",
+    "primary_sources": [
+      {
+        "title": "Fish Audio Realtime1-mini-thinker model card",
+        "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker"
+      },
+      {
+        "title": "Fish Audio Realtime1-Mini product documentation",
+        "url": "https://fish.audio/realtime1-mini/"
+      },
+      {
+        "title": "Fish Audio Realtime self-hosted versus hosted architecture",
+        "url": "https://github.com/fishaudio/fish-realtime"
+      }
+    ],
+    "concepts": [
+      "Mixture of experts",
+      "Automatic speech recognition",
+      "Text-to-speech",
+      "Tool use",
+      "Full-duplex voice interaction"
+    ],
+    "linked_concepts": [
+      "Mixture of experts",
+      "Automatic speech recognition",
+      "Text-to-speech",
+      "Tool use",
+      "Full-duplex voice interaction"
+    ],
+    "aliases": [
+      "Realtime1-mini-Thinker",
+      "Fish Realtime-1 Mini",
+      "fishaudio/realtime1-mini-thinker"
+    ]
+  }
+]

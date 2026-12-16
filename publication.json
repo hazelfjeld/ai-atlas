@@ -8,7 +8,7 @@
   "published_counts": {
     "papers": 30,
     "alerts": 10,
-    "technologies": 303,
+    "technologies": 305,
     "terms": 1360,
     "playbooks": 20
   },
@@ -164,6 +164,13 @@
         "count": 1,
         "bytes": 4791,
         "sha256": "32e0479cf5e47b541251436e9452099f11c4a050ddad84c189d082d361362bbe"
+      },
+      {
+        "path": "data/technologies-09.json",
+        "kind": "technologies",
+        "count": 2,
+        "bytes": 9503,
+        "sha256": "4dd60c3f078dcfaff8c06ecc92cff45b6ceeb12b9706a94de11b25296ff66082"
       }
     ],
     "terms": [
@@ -526,6 +533,20 @@
         "date_added": "2026-11-03",
         "source_checked_on": "2026-11-03",
         "review_scope": "First-party Tohoku University and AISIN November 2 research announcements, A-SSCC paper metadata and reported demonstration denominators checked; no public chip/SDK or independent hardware replication"
+      },
+      {
+        "id": "TECH-0304",
+        "source_proposal_id": "tech-proposal:slm4all-v1:2026-12-15",
+        "date_added": "2026-12-15",
+        "source_checked_on": "2026-12-15",
+        "review_scope": "First-party model card, configuration, file listing and December 14 author announcement reviewed; no independent execution."
+      },
+      {
+        "id": "TECH-0305",
+        "source_proposal_id": "tech-proposal:fishaudio-realtime1-mini:2026-12-15",
+        "date_added": "2026-12-15",
+        "source_checked_on": "2026-12-15",
+        "review_scope": "First-party model card, repository listing and product documentation reviewed December 15; no independent execution or latency replication."
       }
     ],
     "terms": [

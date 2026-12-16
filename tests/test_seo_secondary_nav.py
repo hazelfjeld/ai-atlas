@@ -1,5 +1,6 @@
 """Shared secondary navigation must remain idempotent and fail on drift."""
 import sys
+import json
 import unittest
 from pathlib import Path
 
@@ -75,7 +76,7 @@ class SecondaryNavigationTests(unittest.TestCase):
         expected = render_secondary_nav("../", canonical_research=True)
         self.assertEqual(expected.count("<a "), len(SECONDARY_DESTINATIONS))
         pages = sorted((ROOT / "technology").glob("TECH-*.html"))
-        self.assertEqual(len(pages), 303)
+        self.assertEqual(len(pages), json.loads((ROOT / "publication.json").read_text())["published_counts"]["technologies"])
         for page in pages:
             source = page.read_text(encoding="utf-8")
             with self.subTest(path=page.name):

@@ -1154,7 +1154,8 @@ test('NVIDIA Auto Ontology is a checksum-pinned Atlas addition, not an invented 
  const manifest=JSON.parse(fs.readFileSync(path.join(root,'publication.json')));
  const file=manifest.extensions.technologies.find(x=>x.path==='data/technologies-07.json');
  assert.equal(manifest.prepared_counts.technologies,300);
- assert.equal(manifest.published_counts.technologies,303);
+ assert.equal(manifest.published_counts.technologies,manifest.prepared_counts.technologies+manifest.catalog_additions.technologies.length);
+ assert.ok(manifest.published_counts.technologies>=303);
  assert.equal(file.path,'data/technologies-07.json');
  assert.equal(file.count,2);
  assert.equal(file.bytes,buf.byteLength);

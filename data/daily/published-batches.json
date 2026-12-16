@@ -4360,6 +4360,55 @@
       "production_workflow_run_id": 49640342207,
       "githack_workflow_run_id": 49640342195,
       "verification_scope": "Exact main 2a502f566449cb648f65d3decac167753f4570b3 passed Cloudflare workflow 49640342207, including production HTTP on three hostnames and 8,911 PASS log lines. Catalog/GitHack workflow 49640342195 passed; GitHack job 152885568375 checked revision 4 and MLD-1358 through MLD-1360. Edition SHA-256 78908e61808bccb452f5dedacf654dea5f99ca006daf63bac3f27693525080db, 29904 UTF-8 bytes. Direct public retrieval unavailable; certification relies on hosted HTTP and browser logs."
+    },
+    {
+      "receipt_type": "catalog_publication",
+      "batch_id": "catalog-publication-20261215-slm4all-fish-realtime",
+      "source_batch_id": "atlas-daily-20261215-142200z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "6c021f470f66e666187336fbb4a6b4ec45f916a3",
+      "source_batch_path": "daily-queue/batches/2026-12-15-atlas-daily-20261215-142200z-source-review-a.json",
+      "source_batch_sha256": "209e044b6819c8d5f6be588649872057c767aa6d9e704aec54655436666a066b",
+      "source_batch_bytes": 35890,
+      "edition_date": "2026-12-15",
+      "validation_result": "independent_source_sha256_canonical_legacy_alias_dedup_primary_source_review",
+      "status": "catalog_only_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-15-v5",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "resolved_catalog_proposal_ids": [
+        "tech-proposal:slm4all-v1:2026-12-15",
+        "tech-proposal:fishaudio-realtime1-mini:2026-12-15"
+      ],
+      "accepted_technology_ids": [
+        "TECH-0304",
+        "TECH-0305"
+      ],
+      "accepted_term_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 2,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Source batch SHA-256 independently recomputed; reviewed model cards, author and vendor documentation; canonical and legacy aliases and IDs checked. Full Fish license text unavailable; publisher licensing summary and limitations retained. No independent execution or new news collection.",
+      "publication_history": [
+        {
+          "edition": "2026-12-15-v5",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-15T23:30:24Z",
+          "note": "Candidate SHA-256 56d742c6c5180df6f4322f1e9ec39e91dd523d595b545d89dc44c8c5b3e8eb3d, 6290 UTF-8 bytes. Prior verified clock retained."
+        }
+      ]
     }
   ]
 }

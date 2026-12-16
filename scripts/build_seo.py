@@ -228,7 +228,19 @@ def main():
             body += '<section class="profile-section"><h2>Reviewed release update · ' + e(update['version']) + '</h2><p>' + e(update['summary']) + '</p><p><strong>Compatibility:</strong> ' + e(update['compatibility']) + '</p><p><strong>Publication status:</strong> ' + e(update['status_note']) + '</p><p><strong>Evidence limitation:</strong> ' + e(update['caveat']) + '</p><p><strong>Source published:</strong> ' + e(update['published_at']) + ' · <strong>Reviewed:</strong> ' + e(update['reviewed_on']) + '</p><p>' + external(update['source_url'], 'First-party release notes') + '</p></section>'
         body += '<section class="profile-section"><h2>Connected concepts</h2><ul>' + ''.join(f'<li><a href="../{term_path(by_term[i])}">{e(by_term[i]["term"])}</a></li>' for i in r['concept_ids']) + '</ul></section>'
         body += '<section class="profile-section"><h2>Alternatives to investigate</h2><p>' + e(' · '.join(r['alternatives']) or 'None recorded') + '</p><ul>' + ''.join(f'<li><a href="{Path(technology_path(by_tech[i])).name}">{e(by_tech[i]["name"])}</a></li>' for i in r['alternative_ids']) + '</ul></section>'
-        body += '<section class="profile-section"><h2>Original source</h2><p>' + external(r['source_url'], r['name'] + ' — original reference') + '</p></section>'
+        # Preserve the original reference and expose the other reviewed primary sources.
+        # The same source-first pattern is already used by expanded concept guides.
+        source_links = [(r['source_url'], r['name'] + ' — original reference')]
+        seen_source_urls = {r['source_url']}
+        for source in r.get('primary_sources', []):
+            url = source['url']
+            if url not in seen_source_urls:
+                source_links.append((url, source['title']))
+                seen_source_urls.add(url)
+        body += '<section class="profile-section"><h2>Original source</h2><p>' + external(*source_links[0]) + '</p>'
+        if len(source_links) > 1:
+            body += '<ul>' + ''.join('<li>' + external(url, title) + '</li>' for url, title in source_links[1:]) + '</ul>'
+        body += '</section>'
         body += f'<p><a href="../index.html#/technologies?record={r["id"]}">Compare, save or annotate this profile in the workspace →</a></p>'
         data = [{'@context': 'https://schema.org', '@type': 'WebPage', 'name': r['name'] + ' technology profile', 'description': r['what'], 'url': absolute(path), 'isPartOf': {'@type': 'WebSite', 'name': 'AI Updates', 'url': ORIGIN + '/'}, 'about': {'@type': 'Thing', 'name': r['name']}}, breadcrumbs([('AI Updates','index.html'), ('Technologies','technology/index.html'), (r['name'],path)])]
         description = (r['name'] + ': ' + r['what'] + ' Explore uses, tradeoffs and linked concepts.')[:170]
@@ -250,6 +262,7 @@ def main():
     demo_text = re.sub(r'only \d+ guides are expanded', 'only ' + str(guide_count) + ' guides are expanded', demo_text)
     demo_text = re.sub(r'\d+ now have expanded explanations', str(guide_count) + ' now have expanded explanations', demo_text)
     demo_text = re.sub(r'[\d,]+ concepts(?=, \d+ technology profiles| have stable pages| have reference pages)', f'{len(terms):,} concepts', demo_text)
+    demo_text = re.sub(r'(?<=concepts, )\d+(?= technology profiles,)', str(len(techs)), demo_text)
     demo.write_bytes(demo_text.encode())
     research = ROOT / 'research.html'
     research_text = research.read_text(encoding='utf-8')

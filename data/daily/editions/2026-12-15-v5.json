@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-15",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-15T23:30:24Z",
+  "coverage": {
+    "start": "2026-12-15T23:30:24Z",
+    "end": "2026-12-15T23:30:24Z",
+    "status": "partial",
+    "note": "Atlas-only review of two previously deferred December 15 technology proposals. No new news collection was performed; collector cutoff unchanged. No independent runtime or benchmark replication.",
+    "sources_checked": [
+      {
+        "url": "https://huggingface.co/slm4all/SLM4ALL-v1",
+        "publisher": "SLM4ALL",
+        "type": "first-party documentation",
+        "status": "success",
+        "checked_at": "2026-12-15T23:30:24Z",
+        "method": "Model card and publisher documentation reviewed; no independent execution."
+      },
+      {
+        "url": "https://huggingface.co/blog/litert-community/introducing-slm4all-v1-a-135m-parameter-open-weigh",
+        "publisher": "SLM4ALL",
+        "type": "first-party documentation",
+        "status": "success",
+        "checked_at": "2026-12-15T23:30:24Z",
+        "method": "Model card and publisher documentation reviewed; no independent execution."
+      },
+      {
+        "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+        "publisher": "Fish Audio",
+        "type": "first-party documentation",
+        "status": "success",
+        "checked_at": "2026-12-15T23:30:24Z",
+        "method": "Model card and publisher documentation reviewed; no independent execution."
+      },
+      {
+        "url": "https://fish.audio/realtime1-mini/",
+        "publisher": "Fish Audio",
+        "type": "first-party documentation",
+        "status": "success",
+        "checked_at": "2026-12-15T23:30:24Z",
+        "method": "Model card and publisher documentation reviewed; no independent execution."
+      },
+      {
+        "url": "https://github.com/fishaudio/fish-realtime",
+        "publisher": "Fish Audio",
+        "type": "first-party documentation",
+        "status": "success",
+        "checked_at": "2026-12-15T23:30:24Z",
+        "method": "Model card and publisher documentation reviewed; no independent execution."
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker/blob/main/LICENSE",
+        "publisher": "Fish Audio",
+        "type": "license text",
+        "status": "failed",
+        "checked_at": "2026-12-15T23:30:24Z",
+        "reason": "Full license text could not be retrieved; model card and vendor licensing summary reviewed instead."
+      }
+    ]
+  },
+  "tldr": [
+    "Atlas adds two source-reviewed technology profiles: SLM4ALL-v1 and Fish Audio Realtime1-Mini.",
+    "No new news was collected in this catalog-only revision; the earlier news-bearing edition is retained."
+  ],
+  "news": [],
+  "technologies": [
+    {
+      "id": "TECH-0304",
+      "title": "SLM4ALL-v1",
+      "summary": "A roughly 134.5 million parameter instruction-tuned causal language model using the Llama architecture, with 30 decoder layers, 576 hidden dimensions, nine query heads and three key-value heads. The author documents an 8,192-token context window.",
+      "category": "technology",
+      "tags": [
+        "DL",
+        "SLM",
+        "LLM",
+        "Edge"
+      ],
+      "why_it_matters": "A small weight footprint may make local text processing practical when quality requirements are narrow. Grouped-query attention shares keys and values across query heads. The BF16 checkpoint is approximately 269 MB (257 MiB); this excludes inference working memory and the KV cache.",
+      "caveat": "A small parameter count is not evidence of reliable instruction following, reasoning or safety. Long contexts increase KV-cache memory; actual runtime overhead, throughput and task performance depend on hardware and serving software. No independent benchmarks or runtime tests were performed.",
+      "review_status": "atlas_canonical_technology_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_technology",
+      "source_url": "https://huggingface.co/slm4all/SLM4ALL-v1",
+      "publication_date": null,
+      "event_date": null,
+      "discovered_at": "2026-12-15T14:22:00Z",
+      "added_to_atlas_at": "2026-12-15T23:30:24Z",
+      "catalog_path": "technology/TECH-0304-slm4all-v1.html",
+      "source_record_id": "tech-proposal:slm4all-v1:2026-12-15"
+    },
+    {
+      "id": "TECH-0305",
+      "title": "Fish Audio Realtime1-Mini",
+      "summary": "A conversational voice-agent system combining an audio-input thinker, turn detection and a separate streaming speech generator. The published thinker card describes a 35B-parameter language-model backbone with 3B active parameters, 40 hybrid layers (30 Gated DeltaNet, 10 full-attention) and a streaming causal audio encoder. The thinker itself has no audio decoder.",
+      "category": "technology",
+      "tags": [
+        "DL",
+        "Speech",
+        "Multimodal",
+        "LLM",
+        "Agents"
+      ],
+      "why_it_matters": "Direct acoustic input can preserve cues such as timing and prosody that text-only transcripts may discard. The modular system separates reasoning, turn-taking and speech generation; it is not a single downloadable end-to-end voice stack.",
+      "caveat": "The downloadable thinker requires compatible separate turn detection and synthesis for spoken output. Active parameters are not total loaded weights; the repository contains about 72.4 GB of files. The card’s B200 measurements relate to an earlier checkpoint, not a verified consumer-GPU result. Test tool permissions, consent, privacy, latency and hallucinations; hosted service and local model licenses differ.",
+      "review_status": "atlas_canonical_technology_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_technology",
+      "source_url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+      "publication_date": null,
+      "event_date": null,
+      "discovered_at": "2026-12-15T14:22:00Z",
+      "added_to_atlas_at": "2026-12-15T23:30:24Z",
+      "catalog_path": "technology/TECH-0305-fish-audio-realtime1-mini.html",
+      "source_record_id": "tech-proposal:fishaudio-realtime1-mini:2026-12-15"
+    }
+  ],
+  "terms": [],
+  "site_changes": [],
+  "corrections": []
+}

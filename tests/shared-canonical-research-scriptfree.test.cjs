@@ -54,7 +54,7 @@ test('shared generator, legacy details and bundled offline research routes remai
 test('every published technology detail uses the canonical script-free Research destination', () => {
   const pages = fs.readdirSync(path.join(__dirname, '..', 'technology'))
     .filter(file => /^TECH-\d{4}-.*\.html$/.test(file));
-  assert.equal(pages.length, 303, 'all existing technology profiles are covered');
+  assert.equal(pages.length, JSON.parse(read('publication.json')).published_counts.technologies, 'all existing technology profiles are covered');
   for (const file of pages) {
     const html = read('technology/' + file);
     assert.equal((html.match(/href="\.\.\/research\.html">Research library<\/a>/g) || []).length, 2,
