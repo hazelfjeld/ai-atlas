@@ -386,7 +386,7 @@
   },
   "MLD-0078": {
     "path": "terms/MLD-0078-automatic-speech-recognition.html",
-    "sha256": "18793ca287a196af2f65fb79570bc501c42cfb74e823efc889be2ae0aefd5130",
+    "sha256": "0bc3482cf2078f656370418f245cbbade04cfa088caeea5f67ebdbc1e1b3fd63",
     "expanded": false
   },
   "MLD-0079": {
@@ -1726,7 +1726,7 @@
   },
   "MLD-0346": {
     "path": "terms/MLD-0346-edge-ai.html",
-    "sha256": "5bb37440cd035631f0a4da40b30987890f66a3acff9d36648363c0db417101cc",
+    "sha256": "e8c76fa3b5194ccf9057b28d54d13d363aedde630b3c87fe132e74b09ec4f9e2",
     "expanded": false
   },
   "MLD-0347": {
@@ -2486,7 +2486,7 @@
   },
   "MLD-0498": {
     "path": "terms/MLD-0498-grouped-query-attention.html",
-    "sha256": "4caa7fb0756ebe77f5a02cf14fc1c74bb916f0558f57b781f5553580e7ac3568",
+    "sha256": "8b2456ded0599b95246f91fc2b3b2c05950fd73c629013333c7cb5be9182a690",
     "expanded": false
   },
   "MLD-0499": {
@@ -3021,7 +3021,7 @@
   },
   "MLD-0605": {
     "path": "terms/MLD-0605-key-value-cache.html",
-    "sha256": "949ce1b8cb48d1a5d11e3e47eae6fdb3e3f4b374c36c56fb9dbe0a63904bb5e4",
+    "sha256": "9a89bce35f72d8eaddf55b6cd0165a628b5ef87b15d1d9c55da750f6798041d8",
     "expanded": false
   },
   "MLD-0606": {
@@ -3706,7 +3706,7 @@
   },
   "MLD-0742": {
     "path": "terms/MLD-0742-mixture-of-experts.html",
-    "sha256": "40ad0c4b3dfcc80b4d48e7152a9e9834d7f356015a920cc2a2ca84e06a6460f2",
+    "sha256": "98ebbdfe2bc4c83ee6af834970fc87008a047abab41640eca21007e1c0081bc4",
     "expanded": false
   },
   "MLD-0743": {
@@ -4861,7 +4861,7 @@
   },
   "MLD-0973": {
     "path": "terms/MLD-0973-quantization.html",
-    "sha256": "3d57f477dff575985260289d547c3bd1745ead076eead8a3a247b0d627f3c356",
+    "sha256": "84cd206bd1b66b82c8fc63b525acb40d27f94199562317b9ef97be51c30ec9f6",
     "expanded": false
   },
   "MLD-0974": {
@@ -5651,7 +5651,7 @@
   },
   "MLD-1131": {
     "path": "terms/MLD-1131-small-language-model.html",
-    "sha256": "1ff9015bc36885998f268aaa54f70acb62dd691a15c031630bc0caab8dcea119",
+    "sha256": "c04d92f5315e640847b71c1e8147874dc72258d7c28c1d10a1c5fe3adb2a75b3",
     "expanded": true
   },
   "MLD-1132": {
@@ -6141,7 +6141,7 @@
   },
   "MLD-1229": {
     "path": "terms/MLD-1229-text-to-speech.html",
-    "sha256": "8746d66f4d8c1540cfd4123233fe27cb23667fec9e28d5460857f4ee6f5855a8",
+    "sha256": "2c8be90ed3863a073fa50533dd832ae8f4247c520e5b3f0360b5a8a42f7342eb",
     "expanded": false
   },
   "MLD-1230": {
@@ -6226,7 +6226,7 @@
   },
   "MLD-1246": {
     "path": "terms/MLD-1246-tool-use.html",
-    "sha256": "e55b6feb0b38cb226ae73b131d9d1a29e415f168e5c25aee9447c6a941b784ba",
+    "sha256": "0391fd10db30122a2a759a07b9c9de0a7c91070018a99ce85965d63d8ff05d69",
     "expanded": false
   },
   "MLD-1247": {
@@ -6751,7 +6751,7 @@
   },
   "MLD-1351": {
     "path": "terms/MLD-1351-full-duplex-voice-interaction.html",
-    "sha256": "b5e17e8ad7814aa9118f6dfc953f49870ae7f2e081ffa44275998e3535120df7",
+    "sha256": "ca179cdd241914f9ce2c2bd6866fd8d427becc6fbf91abc4084faf971b0406ca",
     "expanded": true
   },
   "MLD-1352": {
