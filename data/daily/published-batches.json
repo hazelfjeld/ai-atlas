@@ -4496,8 +4496,8 @@
       "source_batch_bytes": 41239,
       "edition_date": "2026-12-16",
       "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_implementation_review",
-      "status": "pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "one_term_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-16-v1",
       "accepted_news_ids": [],
       "source_news_ids": [],
@@ -4529,8 +4529,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-16T09:58:47Z",
           "note": "Candidate 4c8bf24ab795b81df3a0bf5aa357bc5a22f483243e748eb338f35b89bda459ae; previous verified publication clock retained."
+        },
+        {
+          "edition": "2026-12-16-v1",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 46bab5848e52c27f26c3641b39e7d8d66fb9765b passed Cloudflare workflow 49771059935, production job 153337169912: exact deployed assets and 8,914 browser PASS log lines. Catalog/GitHack workflow 49771059856 passed. Edition SHA-256 4c8bf24ab795b81df3a0bf5aa357bc5a22f483243e748eb338f35b89bda459ae, 3330 UTF-8 bytes; independently recomputed from main. Direct public retrieval unavailable; certification relies on hosted checks. No fresh news collection.",
+          "verified_at": "2026-12-16T10:34:04Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-16T10:34:04Z",
+      "production_verified_revision": 1,
+      "last_verified_at": "2026-12-16T10:34:04Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-16&revision=1",
+      "production_commit": "46bab5848e52c27f26c3641b39e7d8d66fb9765b",
+      "production_workflow_run_id": 49771059935,
+      "githack_workflow_run_id": 49771059856,
+      "verification_scope": "Exact main 46bab5848e52c27f26c3641b39e7d8d66fb9765b passed Cloudflare workflow 49771059935, production job 153337169912: exact deployed assets and 8,914 browser PASS log lines. Catalog/GitHack workflow 49771059856 passed. Edition SHA-256 4c8bf24ab795b81df3a0bf5aa357bc5a22f483243e748eb338f35b89bda459ae, 3330 UTF-8 bytes; independently recomputed from main. Direct public retrieval unavailable; certification relies on hosted checks. No fresh news collection."
     }
   ]
 }
