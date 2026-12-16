@@ -635,7 +635,7 @@
       "published_at": "2026-12-15T23:30:24Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-15T21:04:04Z",
-  "status": "edition_revision_5_pending_production_verification",
-  "coverage_note": "December 15 revision 5 is a catalog-only candidate awaiting production certification; revision 4 remains the latest verified news-bearing edition. No new collection."
+  "last_successful_publish_at": "2026-12-16T02:40:26Z",
+  "status": "edition_revision_5_production_verified",
+  "coverage_note": "2026-12-15 v5 production verified: two previously deferred technology profiles added in a catalog-only edition. Revision 4 remains the latest verified news-bearing edition. No new news collection."
 }
