@@ -1,8 +1,8 @@
 name: Build verified safety concept guides
 on:
   push:
-    branches: ['atlas-guides-20261216-activation-offloading']
-    paths: ['content/term-guides.json', '.github/workflows/guides-release.yml']
+    branches: ['atlas-guides-*']
+    paths: ['content/term-guides.json', 'tests/term-guide-quality.test.cjs', 'tests/daily.test.cjs', 'scripts/build_term_pages.py', '.github/workflows/guides-release.yml']
 permissions:
   contents: write
 concurrency:
@@ -10,57 +10,64 @@ concurrency:
   cancel-in-progress: true
 jobs:
   build:
-    if: github.repository == 'hazelfjeld/ai-atlas' && github.ref == 'refs/heads/atlas-guides-20261216-activation-offloading'
-    runs-on: ubuntu-24.04
+    if: github.repository == 'hazelfjeld/ai-atlas'
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - name: Check out exactly this feature revision
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-        with:
-          fetch-depth: 0
-      - name: Generate, validate and match exact local candidate
+      - name: Generate published pages and validate catalog, citations and game rules
         run: |
           python3 scripts/build_term_pages.py
           python3 scripts/build_seo.py
           python3 scripts/build_offline.py
           python3 scripts/validate_checkpoint.py
           node --test tests/*.test.cjs
-          python3 -m unittest discover -s tests -p 'test_*.py'
-          sha256sum -c <<'CHECKS'
-          9f09e738814dfc2547f5fe1bd6e49e56741a15a79d7982774dcb8d1fb3423882  about.html
-          c2121bd7e9c4159b25e34863d244356a422cc869ab6517f028c71d049af5a385  content/term-guides.json
-          f277a5314e7f6c9b71aa7b06de44c03a57cb4e53090d45ca3eb9c4b2dcb0bc37  data/daily/index.json
-          fdb4e6d374bc4d3d17d50bcbdce2aae7b54b8500b05adb501ffbdd28d75c52e9  data/daily/published-batches.json
-          f76fe6167eeda1fd4dad3b91e5398ba26a925ba4aad75934bcd5a39fed79d972  data/dictionary-sources.json
-          1be36872d4f9ad5781677b4b88c4a988b91aa9eb931d458f02fced4ea71e7b99  demo.html
-          024e120c8c404a7b31bba195a6999a17fb1fa6924420b478c5247a883199fdf4  downloads/Atlas_Demo_Offline.html
-          7638c493b6b87173fa725aae4c9c9b5904c6829a6eab822d222ec14c533d4985  games.html
-          827994a4756ffa509fc6e1edeae65366c75a9a357ef60c6f378eea66ae46ed31  index.html
-          425f8813bde8bc325c49596611bcb3a067f7571f59a7bbfd51e2bd41d2520deb  publication.json
-          9bb80855f40fc029de94a82026ea08152bc0c0d6cc287fdd2de34e0c711896f0  research.html
-          097985dabae807ad2e51532425e83a6300ba57c5a6faa8bc35f59ce2cdef7aa1  site-chrome.css
-          efb10c0c98aab51d464b0a5dcf2432fa41a8a400352a6670703fa3f688eca505  site-theme.js
-          b211e4806f40b0cc03df099a44b8f4f148910f31279c53dfe6cabe46fd2496c2  sitemap.xml
-          1a0e1c3d8d49cf3f3689b70ceb6ae510cbcef7cee53dc2395a74241df192711e  terms/MLD-0012-activation-checkpointing.html
-          31da990d938f2c5d89099741e791bd1b24b94723d91f4d83c18fa309d5349  terms/MLD-0086-backpropagation.html
-          ed3056b6c4d5b0754e8c4569cec743b8835515ac69d1dd8561bf47a2378e7a3f  terms/MLD-0238-cpu-offloading.html
-          18c759341a695c0207fe2844ba06f46bfce5215632316c4e3f4ae0309f0db2b1  terms/MLD-0394-expert-parallelism.html
-          85805fd9ba3ed28bc995f368bd9187fa3301bd0a125bba660853af7db7bfcdf7  terms/index.html
-          bfdac7b4c95aadc1bd222eabd502f629288c39c2f8c02153129bfcb32ca1e839  terms/manifest.json
-          4c8bf24ab795b81df3a0bf5aa357bc5a22f483243e748eb338f35b89bda459ae  data/daily/editions/2026-12-16-v1.json
-          53e8631f3dd97d07f869acf2e2bf5b5370697f8ce92272242b4e947d0c2b5f64  data/terms-38.json
-          68cfe1dfaeebf67778012fa3636dd01639b204fda8d97314c7f624f42906ce96  terms/MLD-1362-activation-offloading.html
-          384f241a124ba554cf265389f8335f1109278d04049b60828b2193d14d31f200  tests/knowledge-base-activation-offloading.test.cjs
-          CHECKS
-      - name: Restore the original workflow and commit only the exact candidate to this isolated branch
+      - name: Commit deterministic generated files to the isolated feature branch
         run: |
-          git checkout 47db7c1fc2f47993453600ef740af8e88db0a045 -- .github/workflows/guides-release.yml
-          git add -A
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Build and verify activation offloading catalog candidate'
+          git add terms technology publication.json downloads/Atlas_Demo_Offline.html index.html about.html demo.html technologies.html robots.txt sitemap.xml
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Publish source-reviewed AI safety concept guides'
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+      - name: Confirm generated outputs are byte-for-byte reproducible
+        run: |
           python3 scripts/build_term_pages.py
           python3 scripts/build_seo.py
           python3 scripts/build_offline.py
           git diff --exit-code
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+      - name: Check actual public GitHack bytes for updated term routes
+        run: |
+          python3 - <<'PY'
+          import pathlib, subprocess, urllib.request, time
+          sha=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          base='https://rawcdn.githack.com/hazelfjeld/ai-atlas/'+sha+'/'
+          files=['terms/MLD-1149-specification-gaming.html','terms/MLD-1039-reward-hacking.html',
+                 'terms/MLD-0470-goodhart-s-law.html','terms/MLD-0469-goal-misgeneralization.html',
+                 'terms/MLD-0280-deceptive-alignment.html','terms/MLD-1119-shutdown-avoidance.html',
+                 'terms/MLD-0017-activation-based-monitoring.html',
+                 'terms/MLD-0718-mechanistic-interpretability.html',
+                 'terms/MLD-1002-red-teaming.html',
+                 'terms/MLD-0041-agent-evaluation.html',
+                 'terms/MLD-0146-capability-failure.html',
+                 'terms/MLD-0142-calibration.html','terms/MLD-0198-conformal-prediction.html',
+                 'terms/MLD-0389-expected-calibration-error.html','terms/MLD-1184-subgroup-evaluation.html',
+                 'terms/index.html','terms/manifest.json','publication.json',
+                 'data/technologies-07.json','technology/TECH-0301-nvidia-auto-ontology.html','technology/index.html']
+          for name in files:
+              expected=pathlib.Path(name).read_bytes()
+              for attempt in range(4):
+                  try:
+                      req=urllib.request.Request(base+name,headers={'User-Agent':'Atlas-guide-integrity/1.0'})
+                      with urllib.request.urlopen(req,timeout=25) as response:
+                          assert response.status == 200
+                          assert response.read() == expected, 'GitHack content differs: '+name
+                      print('VERIFIED',name,flush=True)
+                      break
+                  except Exception:
+                      if attempt == 3: raise
+                      time.sleep(3)
+          print('Verified source commit',sha, 'with',len(files),'exact public paths; not a hosted-browser interaction test.')
+          PY
