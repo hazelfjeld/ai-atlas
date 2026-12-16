@@ -85,6 +85,31 @@ function ensureSharedWorkspaceTitle(chrome, label) {
 // The main workspace consumes this one-shot intent after catalog hydration.
 // Use the same handoff for the slash shortcut and the visible search link.
 
+/* atlas-workspace-collection-context:begin */
+// Discover's desktop header already links to the collection's evidence and
+// coverage. Reuse that same context slot on native workspaces, obtaining its
+// real destination from the existing canonical desktop rail. Do not duplicate
+// the link on mobile, and leave the script-free rail/coverage route intact.
+function ensureWorkspaceCollectionLink(header, source) {
+  if (!header || !source || header.querySelector(':scope > .topbar-status')) return;
+  const href = source.getAttribute('href');
+  if (!/^(?:\.\.\/)*index\.html#\/sources$/.test(href || '')) return;
+  const search = header.querySelector(':scope > .site-mobile-chrome__search');
+  if (!search) return;
+  const link = document.createElement('a');
+  link.className = 'topbar-status';
+  link.setAttribute('href', href);
+  const dot = document.createElement('span');
+  dot.setAttribute('aria-hidden', 'true');
+  link.append(dot, 'Curated collection');
+  search.before(link);
+}
+document.addEventListener('DOMContentLoaded', () => {
+  const coverage = document.querySelector('.site-chrome a[href$="#/sources"]');
+  document.querySelectorAll('.site-mobile-chrome').forEach(header => ensureWorkspaceCollectionLink(header, coverage));
+});
+/* atlas-workspace-collection-context:end */
+
 /* atlas-discover-script-recovery:begin */
 // A failed deferred app script is different from slow catalog hydration.
 // Capture its resource error before DOMContentLoaded; do not use a timeout.
@@ -918,7 +943,7 @@ if (typeof window !== 'undefined' && window.addEventListener) {
 function syncSharedNativeCatalogCounts(primary) {
   if (!primary || typeof primary.querySelectorAll !== 'function') return;
   /* atlas-native-catalog-counts:begin */
-  const counts = {"index.html#/dictionary":1363,"index.html#/technologies":305,"index.html#/safety":10,"index.html#/papers":30,"research.html":30};
+  const counts = {"index.html#/dictionary":1365,"index.html#/technologies":305,"index.html#/safety":10,"index.html#/papers":30,"research.html":30};
   /* atlas-native-catalog-counts:end */
   for (const link of primary.querySelectorAll('a[href]')) {
     const route = link.getAttribute('href').replace(/^\.\.\//, '');

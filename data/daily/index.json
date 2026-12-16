@@ -657,9 +657,17 @@
       "bytes": 6152,
       "sha256": "dad96f2c16eebd12192d70a8ba2b727e2f93c58bc63b702afad28010ee937d7c",
       "published_at": "2026-12-16T10:32:02Z"
+    },
+    {
+      "date": "2026-12-16",
+      "revision": 3,
+      "path": "data/daily/editions/2026-12-16-v3.json",
+      "bytes": 30954,
+      "sha256": "866b8e6f9f44d6dd210d5ce9e55e6d5cb9df0215158ba496681c004ebf5adea6",
+      "published_at": "2026-12-16T14:29:51Z"
     }
   ],
   "last_successful_publish_at": "2026-12-16T13:08:48Z",
-  "status": "edition_revision_2_production_verified",
-  "coverage_note": "2026-12-16 v2 production verified: two Atlas-only concept additions; December 15 revision 4 remains the latest certified news-bearing edition. No fresh collection."
+  "status": "edition_revision_3_pending_production_verification",
+  "coverage_note": "2026-12-16 v3 pending production verification: eight reviewed reports and four Atlas-only concept additions (two retained from verified v2); two technology profiles deferred. Partial source coverage."
 }

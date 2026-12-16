@@ -1,0 +1,88 @@
+[
+  {
+    "id": "MLD-1364",
+    "term": "Hutchinson trace estimator",
+    "definition": "A randomized method for approximating the sum of diagonal entries of a square matrix using matrix-vector products without constructing the full matrix.",
+    "topic": "Mathematics and probability",
+    "level": "Advanced",
+    "example": "For a Hessian [[3,1],[1,2]], probes (1,1) and (1,−1) return quadratic forms 7 and 3. Their average is 5, the exact trace in this illustrative case.",
+    "caveat": "Unbiasedness does not guarantee a precise finite-sample estimate. Variance can be large, and relative error near zero is particularly misleading for indefinite matrices. PSD-specific error bounds require their stated assumptions.",
+    "reference_url": "https://research.ibm.com/publications/randomized-algorithms-for-estimating-the-trace-of-an-implicit-symmetric-positive-semi-definite-matrix",
+    "notes": "An established numerical method dating to 1989, newly cataloged in Atlas. Distinct from an execution trace, which logs system events.",
+    "aliases": [
+      "Hutchinson's estimator",
+      "Hutchinson stochastic trace estimator"
+    ],
+    "tags": [
+      "ML",
+      "DL",
+      "AI"
+    ],
+    "stages": [
+      "Research",
+      "Evaluation",
+      "Training"
+    ],
+    "related_ids": [
+      "MLD-0512",
+      "MLD-0703",
+      "MLD-0770",
+      "MLD-1358"
+    ],
+    "source_ids": [
+      "HT-AVRON-2011",
+      "HT-HUTCHPLUS-2020"
+    ],
+    "related": [
+      "Hessian",
+      "Matrix",
+      "Monte Carlo estimation",
+      "Control variate"
+    ]
+  },
+  {
+    "id": "MLD-1365",
+    "term": "Weight-space learning",
+    "definition": "Learning representations or predictive or generative models whose input data are the parameters of trained neural networks.",
+    "topic": "Generative models",
+    "level": "Advanced",
+    "example": "Train an autoencoder on classifier checkpoints, then decode a latent representation into a proposed initialization and measure accuracy on held-out tasks.",
+    "caveat": "Neuron permutations and some rescalings preserve a network function while changing raw weights. Architecture, checkpoint provenance and data leakage complicate comparisons; weight reconstruction alone does not prove functional equivalence.",
+    "reference_url": "https://arxiv.org/abs/2406.09997",
+    "notes": "Established research direction; SANE was reported at ICML 2024. Theta is a later example released December 8, 2026. Not synonymous with directly programming or editing weights using a language model.",
+    "aliases": [
+      "Learning representations of neural-network weights",
+      "Weight representation learning"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "LLM"
+    ],
+    "stages": [
+      "Research",
+      "Training",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-1324",
+      "MLD-0076",
+      "MLD-0631",
+      "MLD-0759",
+      "MLD-0607"
+    ],
+    "source_ids": [
+      "WS-SANE-2024",
+      "WS-THETA-2026",
+      "WS-THETA-RELEASE"
+    ],
+    "related": [
+      "Weight",
+      "Autoencoder",
+      "Latent space",
+      "Model merging",
+      "Knowledge distillation"
+    ]
+  }
+]

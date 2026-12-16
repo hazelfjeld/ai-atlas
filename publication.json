@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 305,
-    "terms": 1363,
+    "terms": 1365,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -446,6 +446,13 @@
         "sha256": "e6e8fd7f176b3b6f99dddd2493dc46973e020b3bfc4301d0b44551fde010ad1b",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-40.json",
+        "bytes": 3165,
+        "sha256": "a597a6b8fad4a2469cc8887042aaee411130c16ad316e098ff8844be2667092f",
+        "kind": "terms",
+        "count": 2
       }
     ]
   },
@@ -457,8 +464,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 25812,
-      "sha256": "69723e5af9a1717eb4d83d435608f812e51b902354ebbbb72f6879fe1f5903ac"
+      "bytes": 27643,
+      "sha256": "7933d3bc5ef7bfd7ac240726554dd639d105fd1ef05124d62fd6114ab0f77894"
     },
     {
       "path": "data/technology-sources.json",
@@ -513,10 +520,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1363,
-    "linked_term_count": 1363,
-    "detailed_page_count": 75,
-    "editorially_reviewed_guide_count": 75,
+    "imported_term_count": 1365,
+    "linked_term_count": 1365,
+    "detailed_page_count": 77,
+    "editorially_reviewed_guide_count": 77,
     "reviewed_on": "2026-12-16",
     "page_manifest": "terms/manifest.json"
   },
@@ -696,6 +703,20 @@
         "date_added": "2026-12-16",
         "source_checked_on": "2026-12-16",
         "review_scope": "Original 1952 publication metadata, Hunter equation 1 indexed primary excerpt and DPO primary paper section 3 reviewed; canonical name and aliases checked. No independent experiment. Pending production verification."
+      },
+      {
+        "id": "MLD-1364",
+        "source_proposal_id": "term-proposal:hutchinson-trace-estimator",
+        "date_added": "2026-12-16",
+        "source_checked_on": "2026-12-16",
+        "review_scope": "Primary references and canonical names/aliases independently checked. No independent experiments. Pending production verification."
+      },
+      {
+        "id": "MLD-1365",
+        "source_proposal_id": "term-proposal:weight-space-learning",
+        "date_added": "2026-12-16",
+        "source_checked_on": "2026-12-16",
+        "review_scope": "Primary references and canonical names/aliases independently checked. No independent experiments. Pending production verification."
       }
     ]
   }

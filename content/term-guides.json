@@ -3890,5 +3890,88 @@
         "https://arxiv.org/abs/2305.18290"
       ]
     ]
+  },
+  "MLD-1364": {
+    "reviewed_on": "2026-12-16",
+    "prerequisites": [
+      "MLD-0703",
+      "MLD-0770"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "For independent Rademacher probes z (each entry equally likely +1 or −1), compute zᵀAz using one matrix-vector product. Because E[zzᵀ] = I, E[zᵀAz] = tr(A). Average m independent quadratic forms. The expected estimate equals the trace even when A is not positive semidefinite."
+      ],
+      [
+        "When to use it",
+        "Use the estimator when a matrix is too large to store but its product with a vector is cheap. In deep learning, Hessian-vector products can estimate the sum of curvature eigenvalues without forming the full Hessian. The matrix must represent the same model and evaluation point for all probes."
+      ],
+      [
+        "Worked example",
+        "For A = [[3,1],[1,2]], z = (1,1) gives 7 and z = (1,−1) gives 3. Their average is 5; the trace is 3+2 = 5. This exact two-probe average is illustrative, not a guarantee that two random probes are sufficient."
+      ],
+      [
+        "Variance and alternatives",
+        "For a symmetric matrix, the Rademacher-probe variance is 2 times the sum of squared off-diagonal entries (counting both symmetric positions); averaging m independent probes divides the variance by m. Hutch++ first approximates a low-rank part and estimates the residual trace, reducing the query complexity for positive semidefinite matrices under the stated assumptions."
+      ],
+      [
+        "Limitations and validation",
+        "Report probe count, seeds, uncertainty and the cost of matrix-vector products. Validate on a small explicit matrix. Cancellation in indefinite matrices can make relative error meaningless, and the trace alone cannot distinguish positive from negative curvature directions. Do not confuse the matrix trace with a recorded execution trace."
+      ]
+    ],
+    "citations": [
+      [
+        "Avron and Toledo — Randomized algorithms for estimating the trace of an implicit symmetric positive semi-definite matrix (2011)",
+        "https://research.ibm.com/publications/randomized-algorithms-for-estimating-the-trace-of-an-implicit-symmetric-positive-semi-definite-matrix"
+      ],
+      [
+        "Meyer et al. — Hutch++: Optimal Stochastic Trace Estimation (2020 preprint; 2021 proceedings)",
+        "https://arxiv.org/abs/2010.09649"
+      ]
+    ]
+  },
+  "MLD-1365": {
+    "reviewed_on": "2026-12-16",
+    "prerequisites": [
+      "MLD-1324",
+      "MLD-0076",
+      "MLD-0631"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "Treat trained checkpoints as a dataset rather than as fixed computation. Encode weight blocks or tensors into a shared representation, then train a predictor or decoder on tasks such as reconstructing parameters, predicting properties or proposing weights. Weight-space learning is the broader research direction, not a single algorithm."
+      ],
+      [
+        "When to use it",
+        "Investigate whether information learned from collections of trained networks can help analyze models, predict properties, generate candidate initializations or support adaptation. The 2024 SANE paper encodes sequences of weight subsets; Theta later studies transformer autoencoders trained on checkpoint collections."
+      ],
+      [
+        "Worked example",
+        "Collect checkpoints from classifiers with known training and architecture metadata. Train an autoencoder on one group, hold out whole training runs or model families, decode candidate weights and compare their downstream accuracy with conventional initialization. A low reconstruction error is only one diagnostic."
+      ],
+      [
+        "Distinct methods",
+        "Distillation transfers behavior through training targets rather than requiring a learned representation of model parameters. Model merging directly combines weights. A learned weight-space representation can support some similar use cases but has a different input and learning objective. Weight-space programming is a narrower proposed workflow for modifying parameters to implement behavior."
+      ],
+      [
+        "Limitations and validation",
+        "The same function may be represented by different weight arrangements due to hidden-unit permutations and rescaling. Test across architecture families, held-out training runs and independent tasks. Large checkpoint datasets may share ancestry or training data. Measure actual model behavior, memory and adaptation cost; a compressed latent does not imply smaller deployed weights or functional equivalence."
+      ]
+    ],
+    "citations": [
+      [
+        "Schürholt et al. — Towards Scalable and Versatile Weight Space Learning (ICML 2024)",
+        "https://arxiv.org/abs/2406.09997"
+      ],
+      [
+        "Knyazev et al. — Theta: A Foundation Model of Neural Networks (December 2026 preprint)",
+        "https://arxiv.org/abs/2612.25075"
+      ],
+      [
+        "Weight Space Labs — Introducing Theta (December 8, 2026)",
+        "https://weightspacelabs.ai/theta/"
+      ]
+    ]
   }
 }

@@ -1,0 +1,630 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-16",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-16T14:29:51Z",
+  "coverage": {
+    "start": "2026-12-15T12:22:00Z",
+    "end": "2026-12-16T14:19:19Z",
+    "status": "partial",
+    "note": "Bounded editorial collection; no successful historical collector cutoff. Six December 16 arXiv listings were submitted December 15; Theta was originally released December 8. Carries two verified Atlas-only concepts from revision 2 and adds two established concepts. Source-reported results, no independent experiments. Two technology profiles remain pending full integration.",
+    "sources_checked": [
+      {
+        "url": "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
+        "publisher": "EUROPA consortium — Training a 1T-Parameter MoE with PyTorch and TorchTitan (November 12, 2026)",
+        "type": "primary technical reference",
+        "status": "success",
+        "checked_at": "2026-12-16T09:58:47Z",
+        "method": "Implementation details reviewed"
+      },
+      {
+        "url": "https://github.com/meta-pytorch/torchtune/blob/main/torchtune/training/_activation_offloading.py",
+        "publisher": "TorchTune — activation offloading implementation",
+        "type": "primary technical reference",
+        "status": "success",
+        "checked_at": "2026-12-16T09:58:47Z",
+        "method": "Implementation details reviewed"
+      },
+      {
+        "url": "https://docs.nvidia.com/deeplearning/transformer-engine/features/other_optimizations/cpu_offloading/cpu_offloading.html",
+        "publisher": "NVIDIA Transformer Engine — CPU Offloading",
+        "type": "primary technical reference",
+        "status": "success",
+        "checked_at": "2026-12-16T09:58:47Z",
+        "method": "Implementation details reviewed"
+      },
+      {
+        "url": "https://doi.org/10.1093/biomet/39.3-4.324",
+        "publisher": "Bradley and Terry — The Method of Paired Comparisons (1952)",
+        "type": "primary research reference",
+        "status": "success",
+        "checked_at": "2026-12-16T10:32:02Z",
+        "method": "Original publication metadata verified; full text access unavailable"
+      },
+      {
+        "url": "https://doi.org/10.1214/aos/1079120141",
+        "publisher": "Hunter — MM algorithms for generalized Bradley–Terry models (2004)",
+        "type": "primary research reference",
+        "status": "success",
+        "checked_at": "2026-12-16T10:32:02Z",
+        "method": "Primary paper introduction and equation 1 reviewed from indexed excerpt"
+      },
+      {
+        "url": "https://arxiv.org/abs/2305.18290",
+        "publisher": "Rafailov et al. — Direct Preference Optimization (2023), section 3",
+        "type": "primary research reference",
+        "status": "success",
+        "checked_at": "2026-12-16T10:32:02Z",
+        "method": "Primary paper equations 1–2 and preference objective reviewed"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.25075",
+        "publisher": "arXiv / paper authors",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-16T14:29:51Z",
+        "method": "Publisher opened primary abstract or first-party announcement/model card; no execution."
+      },
+      {
+        "publisher": "Weight Space Labs",
+        "type": "first-party release announcement",
+        "url": "https://weightspacelabs.ai/theta/",
+        "status": "success",
+        "checked_at": "2026-12-16T14:29:51Z",
+        "method": "Publisher opened primary abstract or first-party announcement/model card; no execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.25092",
+        "publisher": "arXiv / paper authors",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-16T14:29:51Z",
+        "method": "Publisher opened primary abstract or first-party announcement/model card; no execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.25014",
+        "publisher": "arXiv / paper authors",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-16T14:29:51Z",
+        "method": "Publisher opened primary abstract or first-party announcement/model card; no execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.25122",
+        "publisher": "arXiv / paper authors",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-16T14:29:51Z",
+        "method": "Publisher opened primary abstract or first-party announcement/model card; no execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.25039",
+        "publisher": "arXiv / paper authors",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-16T14:29:51Z",
+        "method": "Publisher opened primary abstract or first-party announcement/model card; no execution."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.25144",
+        "publisher": "arXiv / paper authors",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-16T14:29:51Z",
+        "method": "Publisher opened primary abstract or first-party announcement/model card; no execution."
+      },
+      {
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+        "publisher": "NVIDIA",
+        "type": "model card",
+        "status": "success",
+        "checked_at": "2026-12-16T14:29:51Z",
+        "method": "Publisher opened primary abstract or first-party announcement/model card; no execution."
+      },
+      {
+        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "publisher": "NVIDIA",
+        "type": "first-party technical announcement",
+        "status": "success",
+        "checked_at": "2026-12-16T14:29:51Z",
+        "method": "Publisher opened primary abstract or first-party announcement/model card; no execution."
+      },
+      {
+        "url": "https://research.ibm.com/publications/randomized-algorithms-for-estimating-the-trace-of-an-implicit-symmetric-positive-semi-definite-matrix",
+        "publisher": "Avron and Toledo — Randomized algorithms for estimating the trace of an implicit symmetric positive semi-definite matrix (2011)",
+        "type": "primary research reference",
+        "status": "success",
+        "checked_at": "2026-12-16T14:29:51Z",
+        "method": "Publisher primary abstract or first-party report reviewed."
+      },
+      {
+        "url": "https://arxiv.org/abs/2010.09649",
+        "publisher": "Meyer et al. — Hutch++: Optimal Stochastic Trace Estimation (2020 preprint; 2021 proceedings)",
+        "type": "primary research reference",
+        "status": "success",
+        "checked_at": "2026-12-16T14:29:51Z",
+        "method": "Publisher primary abstract or first-party report reviewed."
+      },
+      {
+        "url": "https://arxiv.org/abs/2406.09997",
+        "publisher": "Schürholt et al. — Towards Scalable and Versatile Weight Space Learning (ICML 2024)",
+        "type": "primary research reference",
+        "status": "success",
+        "checked_at": "2026-12-16T14:29:51Z",
+        "method": "Publisher primary abstract or first-party report reviewed."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "publisher": "arXiv",
+        "type": "recent listing",
+        "status": "success",
+        "checked_at": "2026-12-16T14:19:19Z",
+        "method": "Collector opened source; this status does not imply publisher claim acceptance."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/recent",
+        "publisher": "arXiv",
+        "type": "recent listing",
+        "status": "success",
+        "checked_at": "2026-12-16T14:19:19Z",
+        "method": "Collector opened source; this status does not imply publisher claim acceptance."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.RO/recent",
+        "publisher": "arXiv",
+        "type": "recent listing",
+        "status": "success",
+        "checked_at": "2026-12-16T14:19:19Z",
+        "method": "Collector opened source; this status does not imply publisher claim acceptance."
+      },
+      {
+        "url": "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor",
+        "publisher": "NVIDIA",
+        "type": "model card",
+        "status": "success",
+        "checked_at": "2026-12-16T14:19:19Z",
+        "method": "Collector opened source; this status does not imply publisher claim acceptance."
+      },
+      {
+        "url": "https://github.com/NVIDIA/structured-data-models",
+        "publisher": "NVIDIA",
+        "type": "implementation repository",
+        "status": "success",
+        "checked_at": "2026-12-16T14:19:19Z",
+        "method": "Collector opened source; this status does not imply publisher claim acceptance."
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.22055",
+        "publisher": "arXiv / Ok and Lee",
+        "type": "prior deferred research preprint",
+        "status": "success",
+        "checked_at": "2026-12-16T14:19:19Z",
+        "method": "Collector opened source; this status does not imply publisher claim acceptance."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.25095",
+        "publisher": "arXiv / Shipitsin",
+        "type": "catch-up screening; date ambiguous",
+        "status": "success",
+        "checked_at": "2026-12-16T14:19:19Z",
+        "method": "Collector opened source; this status does not imply publisher claim acceptance."
+      },
+      {
+        "url": "https://www.anthropic.com/responsible-scaling-policy/roadmap",
+        "publisher": "Anthropic",
+        "type": "first-party policy roadmap",
+        "status": "success",
+        "checked_at": "2026-12-16T14:19:19Z",
+        "method": "Collector opened source; this status does not imply publisher claim acceptance."
+      },
+      {
+        "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+        "publisher": "Reuters",
+        "type": "independent reporting; primary confirmation outstanding",
+        "status": "success",
+        "checked_at": "2026-12-16T14:19:19Z",
+        "method": "Collector opened source; this status does not imply publisher claim acceptance."
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://doi.org/10.1093/biomet/39.3-4.324",
+        "publisher": "Biometrika",
+        "reason": "Full original paper unavailable; bibliographic record verified and later primary mathematical sources consulted."
+      },
+      {
+        "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&start=0&max_results=5",
+        "error": "Metadata endpoint inaccessible to collector; sampled recent listings instead.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-16T14:19:19Z"
+      },
+      {
+        "url": "https://labs.baseten.co/articles/nibbling-open-source-post-training",
+        "error": "Collector could not access first-party report; release date not established; deferred.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-16T14:19:19Z"
+      }
+    ]
+  },
+  "tldr": [
+    "Model-weight representations and structured decision models offer alternatives to simply increasing text-generation compute. New evaluations study robot skill transfer, tokenizer effects, ablation responses and memory integrity.",
+    "Atlas adds Hutchinson trace estimation and weight-space learning, two established research concepts, retaining today’s earlier verified guides. Results are source-reported; coverage is partial."
+  ],
+  "news": [
+    {
+      "id": "ai-news-arxiv-2612-25075",
+      "title": "Theta learns representations of neural-network parameters",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Model design",
+        "Compression"
+      ],
+      "summary": "The authors describe transformer autoencoders of 200M, 1B and 3B parameters trained on 50,000 open-weight networks. The reported latent encoding halves the number of weight tokens and supports reconstruction and latent optimization.",
+      "why_it_matters": "Representations learned across checkpoints could support model analysis or adaptation.",
+      "caveat": "The original release was December 8; this is a newly listed technical report, submitted December 15, not a new launch. Latent compression does not prove equivalent functional accuracy or a smaller deployed model.",
+      "release_status": "author-reported research; primary abstract reviewed; not independently replicated",
+      "source_url": "https://arxiv.org/abs/2612.25075",
+      "publication_date": "2026-12-16",
+      "event_date": "2026-12-08",
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "publication_date_precision": "Public arXiv listing December 16; submission December 15 UTC",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.25075",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        },
+        {
+          "publisher": "Weight Space Labs",
+          "type": "first-party release announcement",
+          "url": "https://weightspacelabs.ai/theta/"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-16T14:29:51Z",
+      "collection_classification": "catch_up_release_new_preprint",
+      "source_record_id": "ai-news:arxiv:2612.25075"
+    },
+    {
+      "id": "ai-news-arxiv-2612-25092",
+      "title": "Tokenizer choice changes measured gaps between AdamW and SGD",
+      "category": "research",
+      "tags": [
+        "ML",
+        "DL",
+        "SLM",
+        "Optimization",
+        "Tokenization"
+      ],
+      "summary": "Experiments with small GPT-2 models on TinyStories and WikiText-103 report that tokenizer variants changed the optimizer loss gap on infrequent targets. Smaller rare-target gaps did not consistently imply smaller overall gaps.",
+      "why_it_matters": "Optimizer comparisons should control for text segmentation and loss normalization.",
+      "caveat": "Two corpora, small models and limited training horizons. Tokenizers change prediction units; this does not establish that SGD is generally superior.",
+      "release_status": "author-reported research; primary abstract reviewed; not independently replicated",
+      "source_url": "https://arxiv.org/abs/2612.25092",
+      "publication_date": "2026-12-16",
+      "event_date": null,
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "publication_date_precision": "Public arXiv listing December 16; submission December 15 UTC",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.25092",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-16T14:29:51Z",
+      "collection_classification": "recent",
+      "source_record_id": "ai-news:arxiv:2612.25092"
+    },
+    {
+      "id": "ai-news-arxiv-2612-25014",
+      "title": "Ablation can trigger compensating and amplifying downstream responses",
+      "category": "research",
+      "tags": [
+        "DL",
+        "LLM",
+        "Mechanistic interpretability",
+        "Evaluation"
+      ],
+      "summary": "Experiments in small networks and Pythia examine downstream responses to ablation. The author distinguishes responses that oppose an intervention from those that actually reduce total squared displacement.",
+      "why_it_matters": "Causal interpretability should measure net effects rather than assume opposing activations are successful repair.",
+      "caveat": "The paper includes 16 failed predictions out of 42; several experiments are exploratory. It does not establish universal compensation.",
+      "release_status": "author-reported research; primary abstract reviewed; not independently replicated",
+      "source_url": "https://arxiv.org/abs/2612.25014",
+      "publication_date": "2026-12-16",
+      "event_date": null,
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "publication_date_precision": "Public arXiv listing December 16; submission December 15 UTC",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.25014",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-16T14:29:51Z",
+      "collection_classification": "recent",
+      "source_record_id": "ai-news:arxiv:2612.25014"
+    },
+    {
+      "id": "ai-news-arxiv-2612-25122",
+      "title": "RoboRSIBench separates repeated practice from transferable robot skills",
+      "category": "research",
+      "tags": [
+        "AI",
+        "Agents",
+        "Robotics",
+        "Evaluation",
+        "Safety"
+      ],
+      "summary": "The authors arrange 30 simulated manipulation tasks in a skill-dependency graph, provide a bounded practice phase and evaluate frozen agent updates on isolated attempts.",
+      "why_it_matters": "Skill-transfer tests can separate reusable improvements from memorized trajectories.",
+      "caveat": "Continuous simulation and two evaluated agent systems. Benchmark construction does not demonstrate open-ended recursive capability growth or real-world safety.",
+      "release_status": "author-reported research; primary abstract reviewed; not independently replicated",
+      "source_url": "https://arxiv.org/abs/2612.25122",
+      "publication_date": "2026-12-16",
+      "event_date": null,
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "publication_date_precision": "Public arXiv listing December 16; submission December 15 UTC",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.25122",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-16T14:29:51Z",
+      "collection_classification": "recent",
+      "source_record_id": "ai-news:arxiv:2612.25122"
+    },
+    {
+      "id": "ai-news-arxiv-2612-25039",
+      "title": "Agent memory audit distinguishes transcript retention from retrieval scores",
+      "category": "research",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Memory",
+        "Evaluation"
+      ],
+      "summary": "An LCM-X audit compares stored message occurrences with the host transcript through retries and replays. It reproduces one historical loss case and identifies duplicate-storage ambiguity.",
+      "why_it_matters": "Storage and replay integrity need evaluation independently of retrieval benchmarks.",
+      "caveat": "An author audit of a specific plugin and version range, not independent certification. Some occurrence cases remain open.",
+      "release_status": "author-reported research; primary abstract reviewed; not independently replicated",
+      "source_url": "https://arxiv.org/abs/2612.25039",
+      "publication_date": "2026-12-16",
+      "event_date": null,
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "publication_date_precision": "Public arXiv listing December 16; submission December 15 UTC",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.25039",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-16T14:29:51Z",
+      "collection_classification": "recent",
+      "source_record_id": "ai-news:arxiv:2612.25039"
+    },
+    {
+      "id": "ai-news-arxiv-2612-25144",
+      "title": "PokeBot estimates interaction physics for robot simulation from measured pushes",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "Vision",
+        "Robotics",
+        "Simulation"
+      ],
+      "summary": "A LiDAR-capable phone and inexpensive force probe provide motion and interaction measurements. Authors report lower motion-prediction error than vision-language-model guesses and transfer to physical robot experiments.",
+      "why_it_matters": "Measured interaction data may resolve physical properties that visual reconstruction alone cannot identify.",
+      "caveat": "Research prototype requiring compatible capture and force measurement. An earlier CoRL presentation is noted; its exact date is unverified. Transfer results do not certify safe deployment.",
+      "release_status": "author-reported research; primary abstract reviewed; not independently replicated",
+      "source_url": "https://arxiv.org/abs/2612.25144",
+      "publication_date": "2026-12-16",
+      "event_date": null,
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "publication_date_precision": "Public arXiv listing December 16; submission December 15 UTC",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.25144",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-16T14:29:51Z",
+      "collection_classification": "recent",
+      "source_record_id": "ai-news:arxiv:2612.25144"
+    },
+    {
+      "id": "ai-news-nvidia-nemotron-3-5-decision-8b-2026-12-15",
+      "title": "Nemotron Decision returns structured probabilities rather than generated prose",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Agents",
+        "Inference",
+        "Evaluation"
+      ],
+      "summary": "NVIDIA released an 8.49B-parameter model that reads caller-supplied questions and options and returns decision scores in a structured interface, without a text-generation loop.",
+      "why_it_matters": "A decision model may reduce parsing overhead for routing and triage.",
+      "caveat": "Confidence is not necessarily calibrated and cannot replace independent authorization or safety checks. No independent GPU performance or task evaluation.",
+      "release_status": "primary source reviewed; no independent execution or replication",
+      "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "publication_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "publication_date_precision": "day; exact posting time unknown",
+      "sources": [
+        {
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+          "publisher": "NVIDIA",
+          "type": "model card"
+        },
+        {
+          "publisher": "NVIDIA",
+          "type": "first-party technical announcement",
+          "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-16T14:29:51Z",
+      "collection_classification": "recent",
+      "source_record_id": "ai-news:nvidia:nemotron-3.5-decision-8b:2026-12-15"
+    },
+    {
+      "id": "ai-news-nvidia-kumo-labs-tlp-2026-12-15",
+      "title": "Kumo-Labs TLP combines tabular examples with natural-language column descriptions",
+      "category": "models",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Tabular data",
+        "In-context learning"
+      ],
+      "summary": "NVIDIA introduced a research model combining a tabular encoder with natural-language task and column descriptions. It was trained on synthetic data; authors report that relevant descriptions reduce the examples needed in their few-shot tests.",
+      "why_it_matters": "Test whether semantic column knowledge complements numeric patterns in small labeled tables.",
+      "caveat": "Developer-reported results only. Compare with ordinary tabular classifiers and check for leakage. Generalization, runtime and cost are not independently verified.",
+      "release_status": "primary source reviewed; no independent execution or replication",
+      "source_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "publication_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "publication_date_precision": "day; exact posting time unknown",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "publisher": "NVIDIA",
+          "type": "first-party technical announcement"
+        },
+        {
+          "publisher": "NVIDIA",
+          "type": "model card",
+          "url": "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+        },
+        {
+          "publisher": "NVIDIA",
+          "type": "implementation repository",
+          "url": "https://github.com/NVIDIA/structured-data-models"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-16T14:29:51Z",
+      "collection_classification": "recent",
+      "source_record_id": "ai-news:nvidia:kumo-labs-tlp:2026-12-15"
+    }
+  ],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1362",
+      "title": "Activation offloading",
+      "summary": "Moving saved intermediate neural-network activation tensors from accelerator memory into host memory and retrieving them when backpropagation needs them.",
+      "category": "training",
+      "tags": [
+        "Atlas",
+        "DL",
+        "ML",
+        "Systems"
+      ],
+      "why_it_matters": "For a long-sequence Transformer, copy retained layer-boundary activations into CPU RAM after forward computation, then prefetch them before each layer’s backward computation.",
+      "caveat": "Offloading exchanges accelerator memory for host RAM, transfer bandwidth and scheduling complexity. It is not activation checkpointing, which instead saves memory by recomputing intermediates.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
+      "publication_date": "2026-11-12",
+      "event_date": null,
+      "discovered_at": "2026-11-13T14:21:29.588Z",
+      "added_to_atlas_at": "2026-12-16T09:58:47Z",
+      "catalog_path": "terms/MLD-1362-activation-offloading.html",
+      "source_record_id": "term-proposal:activation-offloading:2026-11-13"
+    },
+    {
+      "id": "MLD-1363",
+      "title": "Bradley-Terry preference model",
+      "summary": "A statistical model that estimates relative latent scores from pairwise wins or preferences, with the probability of one item beating another given by a logistic function of their score difference.",
+      "category": "evaluation",
+      "tags": [
+        "Atlas",
+        "ML",
+        "Evaluation",
+        "LLM"
+      ],
+      "why_it_matters": "If video A is preferred over video B in 75 of 100 comparisons, a two-item unregularized fit assigns a log-score difference of ln(3), implying a 75% predicted preference probability for A in the same evaluation setting.",
+      "caveat": "Scores are relative, not absolute quality measurements. Disconnected or separated comparison data, inconsistent raters, ties and sampling or position bias can undermine the simple model.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2305.18290",
+      "publication_date": "2023-05-29",
+      "event_date": null,
+      "discovered_at": "2026-11-16T14:17:06.808Z",
+      "added_to_atlas_at": "2026-12-16T10:32:02Z",
+      "catalog_path": "terms/MLD-1363-bradley-terry-preference-model.html",
+      "source_record_id": "term-proposal:bradley-terry-preference-model:2026-11-16"
+    },
+    {
+      "id": "MLD-1364",
+      "title": "Hutchinson trace estimator",
+      "summary": "A randomized method for approximating the sum of diagonal entries of a square matrix using matrix-vector products without constructing the full matrix.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "ML",
+        "DL",
+        "AI"
+      ],
+      "why_it_matters": "For a Hessian [[3,1],[1,2]], probes (1,1) and (1,−1) return quadratic forms 7 and 3. Their average is 5, the exact trace in this illustrative case.",
+      "caveat": "Unbiasedness does not guarantee a precise finite-sample estimate. Variance can be large, and relative error near zero is particularly misleading for indefinite matrices. PSD-specific error bounds require their stated assumptions.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://research.ibm.com/publications/randomized-algorithms-for-estimating-the-trace-of-an-implicit-symmetric-positive-semi-definite-matrix",
+      "publication_date": "2011-04-11",
+      "event_date": null,
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "added_to_atlas_at": "2026-12-16T14:29:51Z",
+      "catalog_path": "terms/MLD-1364-hutchinson-trace-estimator.html",
+      "source_record_id": "term-proposal:hutchinson-trace-estimator"
+    },
+    {
+      "id": "MLD-1365",
+      "title": "Weight-space learning",
+      "summary": "Learning representations or predictive or generative models whose input data are the parameters of trained neural networks.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "DL",
+        "LLM"
+      ],
+      "why_it_matters": "Train an autoencoder on classifier checkpoints, then decode a latent representation into a proposed initialization and measure accuracy on held-out tasks.",
+      "caveat": "Neuron permutations and some rescalings preserve a network function while changing raw weights. Architecture, checkpoint provenance and data leakage complicate comparisons; weight reconstruction alone does not prove functional equivalence.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2406.09997",
+      "publication_date": "2024-06-14",
+      "event_date": null,
+      "discovered_at": "2026-12-16T14:19:19Z",
+      "added_to_atlas_at": "2026-12-16T14:29:51Z",
+      "catalog_path": "terms/MLD-1365-weight-space-learning.html",
+      "source_record_id": "term-proposal:weight-space-learning"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

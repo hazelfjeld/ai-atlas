@@ -4606,6 +4606,73 @@
       "production_workflow_run_id": 49796879379,
       "githack_workflow_run_id": 49796879290,
       "verification_scope": "Exact main 734beca7c3b83d27b736b3fc7ae1f9e10159774b passed Cloudflare workflow 49796879379 (production job 153425817053): 578 exact HTTP assets per hostname on three hosts and 8,913 PASS log lines. Catalog/GitHack workflow 49796879290 passed; GitHack job 153418892587 checked MLD-1363. Edition SHA-256 dad96f2c16eebd12192d70a8ba2b727e2f93c58bc63b702afad28010ee937d7c, 6152 UTF-8 bytes; independently recomputed from main and original staged batch hash verified. Direct public retrieval unavailable; certification relies on hosted HTTP and browser logs. No fresh news collection."
+    },
+    {
+      "batch_id": "atlas-daily-20261216-141919z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "a44942c5b07a9246ceb1c0b77f9bd6008e57d1d6",
+      "source_batch_path": "daily-queue/batches/2026-12-16-atlas-daily-20261216-141919z-source-review-a.json",
+      "source_batch_sha256": "0e1b68995b33b7195219b7c5ec761ed87696af56de22ff3d647fbdcfb8112ac0",
+      "source_batch_bytes": 37759,
+      "edition_date": "2026-12-16",
+      "validation_result": "independent_sha256_receipt_reconciliation_full_archive_and_term_alias_review_primary_sources",
+      "status": "partially_published_8_news_2_terms_2_catalog_deferred_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-16-v3",
+      "accepted_news_ids": [
+        "ai-news-arxiv-2612-25075",
+        "ai-news-arxiv-2612-25092",
+        "ai-news-arxiv-2612-25014",
+        "ai-news-arxiv-2612-25122",
+        "ai-news-arxiv-2612-25039",
+        "ai-news-arxiv-2612-25144",
+        "ai-news-nvidia-nemotron-3-5-decision-8b-2026-12-15",
+        "ai-news-nvidia-kumo-labs-tlp-2026-12-15"
+      ],
+      "source_news_ids": [
+        "ai-news:arxiv:2612.25075",
+        "ai-news:arxiv:2612.25092",
+        "ai-news:arxiv:2612.25014",
+        "ai-news:arxiv:2612.25122",
+        "ai-news:arxiv:2612.25039",
+        "ai-news:arxiv:2612.25144",
+        "ai-news:nvidia:nemotron-3.5-decision-8b:2026-12-15",
+        "ai-news:nvidia:kumo-labs-tlp:2026-12-15"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:nemotron-3.5-decision-8b:2026-12-16",
+        "tech-proposal:kumo-labs-tlp:2026-12-16"
+      ],
+      "accepted_term_ids": [
+        "MLD-1364",
+        "MLD-1365"
+      ],
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:hutchinson-trace-estimator",
+        "term-proposal:weight-space-learning"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 8,
+        "technology_added": 0,
+        "term_added": 2,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 2,
+        "technology_updated": 0
+      },
+      "review_notes": "42 earlier staged receipt hashes matched. New batch bytes hashed independently. Checked eight primary reports against all 82 previous editions, all 1363 canonical terms and aliases. Replaced incorrectly suggested execution-trace prerequisite with Matrix; related concept links use real IDs. Weight-space programming remains a distinct pending proposal. Both new technology records deferred for complete profile integration, alias and legacy verification; no performance claims. Prior production clock retained.",
+      "publication_history": [
+        {
+          "edition": "2026-12-16-v3",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-16T14:29:51Z",
+          "note": "Candidate SHA-256 866b8e6f9f44d6dd210d5ce9e55e6d5cb9df0215158ba496681c004ebf5adea6, 30954 UTF-8 bytes; prior verification clock retained."
+        }
+      ]
     }
   ]
 }

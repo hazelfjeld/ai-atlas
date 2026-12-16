@@ -376,7 +376,7 @@
   },
   "MLD-0076": {
     "path": "terms/MLD-0076-autoencoder.html",
-    "sha256": "10571e82d2468504a7f445f991f134dc18f2c3dd2c1798bf934727c10464d1b3",
+    "sha256": "c61bbc7c3e7ab4100c12f455e1ea46cc0ea59aebf18ca1417ed2e5a073b67877",
     "expanded": false
   },
   "MLD-0077": {
@@ -2556,7 +2556,7 @@
   },
   "MLD-0512": {
     "path": "terms/MLD-0512-hessian.html",
-    "sha256": "70e3f126a2588204560d2c2a5c64bc1969f188ceb0975ab0cb6cbe9dea47d7ad",
+    "sha256": "6585146e47c818d2e3d53f2077bf580c34a0b00244fb6f2c11472993df7b523f",
     "expanded": false
   },
   "MLD-0513": {
@@ -3031,7 +3031,7 @@
   },
   "MLD-0607": {
     "path": "terms/MLD-0607-knowledge-distillation.html",
-    "sha256": "77c3919e3156eacb74f67498fd055b2f1cb225f9e7e5003b496243fa77b21510",
+    "sha256": "ced7ca8105ac7dbb3765f626d5a4697ee3397e01cc1b0bce45b517e86d4abe28",
     "expanded": false
   },
   "MLD-0608": {
@@ -3151,7 +3151,7 @@
   },
   "MLD-0631": {
     "path": "terms/MLD-0631-latent-space.html",
-    "sha256": "5417db4f44e3afac3ccc0a56bb91eb7e43b8cadc929f6032396b2efc18dd3e0d",
+    "sha256": "2be2bcfe60ab45b201be0900b889a23ea890308186e93a10f40c8123db8c2756",
     "expanded": false
   },
   "MLD-0632": {
@@ -3511,7 +3511,7 @@
   },
   "MLD-0703": {
     "path": "terms/MLD-0703-matrix.html",
-    "sha256": "a9a78a954c61bca30ac364ec186e5f5d6fe9994533de424a5381dbe33fb39d5f",
+    "sha256": "74706c9f787a896d2903ecf77eed84506d728f5086fd1c7366b48d6c8b9b59d7",
     "expanded": false
   },
   "MLD-0704": {
@@ -3791,7 +3791,7 @@
   },
   "MLD-0759": {
     "path": "terms/MLD-0759-model-merging.html",
-    "sha256": "cd52199209861130812e4426c298185cd6fe5e33475ac0b00dcf89938ce0c1e3",
+    "sha256": "ae5d652dc01a564faa0f1b580df197088a9b6ebd1ac94218cd3461e384a8ce4d",
     "expanded": false
   },
   "MLD-0760": {
@@ -3846,7 +3846,7 @@
   },
   "MLD-0770": {
     "path": "terms/MLD-0770-monte-carlo-estimation.html",
-    "sha256": "503cbc4619a74e6237d27bae97bbb898b27f99a19761c5f34074112c284fec50",
+    "sha256": "8bacb7c2fac894bd7dd9198b80c31fd71b33b7859cb69262801ad824121bdcfe",
     "expanded": false
   },
   "MLD-0771": {
@@ -6616,7 +6616,7 @@
   },
   "MLD-1324": {
     "path": "terms/MLD-1324-weight.html",
-    "sha256": "fc0ce9456e740b7c4bfb0ffc4dee1234ec4d479651d5cd341e9dec5891cbe181",
+    "sha256": "22716a408ba892c02b96435a2ffae408412631caeb61e29e275ecc89f69e4412",
     "expanded": false
   },
   "MLD-1325": {
@@ -6786,7 +6786,7 @@
   },
   "MLD-1358": {
     "path": "terms/MLD-1358-control-variate.html",
-    "sha256": "d0ee04f004640ccd58ddb440476214cc3a8241fa371074e5735bd0e7994c0901",
+    "sha256": "e018ebe5b3439e09844371359b606d0fcc8ba2ffa3489633b0dbf7d98296579c",
     "expanded": true
   },
   "MLD-1359": {
@@ -6812,6 +6812,16 @@
   "MLD-1363": {
     "path": "terms/MLD-1363-bradley-terry-preference-model.html",
     "sha256": "0147661e7f055ccfee9c7c3d1c9d3780d71e599175e807e0feab0df95fc135a1",
+    "expanded": true
+  },
+  "MLD-1364": {
+    "path": "terms/MLD-1364-hutchinson-trace-estimator.html",
+    "sha256": "de9f8c54e0d83d2430ccea52da8357d9a7d005bd6e132aaa3b3e4cde88b0e3f9",
+    "expanded": true
+  },
+  "MLD-1365": {
+    "path": "terms/MLD-1365-weight-space-learning.html",
+    "sha256": "e1ea5f20265330c7d0c7c5130eb71673fd4295bc9330083f90aa41fc876798b8",
     "expanded": true
   }
 }
