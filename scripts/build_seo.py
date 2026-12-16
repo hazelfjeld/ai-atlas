@@ -111,6 +111,13 @@ def sync_scriptfree_daily_archive(html):
             'independently replicated.</p><ol class="site-static-fallback__stories" '
             'data-edition-date="' + newest_day + '">' + ''.join(stories) + '</ol>'
         )
+        # The latest revision for a date can contain only catalog changes.
+        # Preserve the exact news-bearing edition as a separate recovery link
+        # whenever the three date shortcuts would not include it.
+        shortcut_paths = {latest[day]['path'] for day in sorted(latest, reverse=True)[:3]}
+        if newest_entry['path'] not in shortcut_paths:
+            intro += (f'<p><a href="{newest_entry["path"]}">Read all {len(edition["news"])} '
+                      f'reviewed reports (revision {newest_entry["revision"]}, JSON)</a></p>')
         preview_start = html.index('>', html.index(
             '<section class="site-static-fallback" id="scriptfree-daily-archive"')) + 1
         preview_end = html.index(

@@ -22,7 +22,14 @@ function assertNoScriptArchiveDiscovery(index,path){
   if(!previous||edition.revision>previous.revision)newestByDate.set(edition.date,edition);
  }
  const newest=[...newestByDate.values()].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3).map(e=>e.path);
- const links=[...block.matchAll(/<a href="(data\/daily\/editions\/[^"]+)"/g)].map(m=>m[1]);
+ const shortcuts=block.match(/<div class="site-static-fallback__links">([\s\S]*?)<\/div>/);
+ assert.ok(shortcuts,'Dedicated archive shortcuts remain visible');
+ const links=[...shortcuts[1].matchAll(/<a href="(data\/daily\/editions\/[^"]+)"/g)].map(m=>m[1]);
+ const preview=block.slice(0,block.indexOf('<h3 class="site-static-fallback__archive-title">'));
+ const previewLinks=[...preview.matchAll(/<a href="(data\/daily\/editions\/[^"]+)"/g)].map(m=>m[1]);
+ const newsEdition=[...index.editions].filter(e=>certified.has(e.path)).sort((a,b)=>b.date.localeCompare(a.date)||b.revision-a.revision).find(e=>JSON.parse(fs.readFileSync(e.path,'utf8')).news.length);
+ const expectedPreviewLinks=newsEdition&&!newest.includes(newsEdition.path)?[newsEdition.path]:[];
+ assert.deepEqual(previewLinks,expectedPreviewLinks,'A separate full-news link is required exactly when the certified news edition is absent from date shortcuts');
  assert.ok(index.editions.some(e=>e.path===path),'Historical archive path must remain indexed');
  assert.deepEqual(links,newest,'Direct no-script shortcuts must be exactly the three newest certified dates');
  if(!certified.has(path))assert.ok(!links.includes(path),'Pending edition stays discoverable through the register without a certified shortcut');
