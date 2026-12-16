@@ -191,6 +191,18 @@ class Packaging(unittest.TestCase):
         self.assertLess(worker, apex)
         self.assertLess(apex, www)
 
+    def test_validation_budget_preserves_complete_browser_coverage(self):
+        workflow = (ROOT / '.github/workflows/deploy-cloudflare.yml').read_text()
+        validate = workflow.split('\n  validate:\n', 1)[1].split('\n  production:\n', 1)[0]
+        self.assertIn('timeout-minutes: 30', validate)
+        browser = validate.split('name: Exercise the allowlisted site through Cloudflare', 1)[1].split(
+            'name: Preserve the exact tested deployment artifact', 1)[0]
+        for command in ('scripts/verify_cloudflare.py', 'tests/site-deployment-browser.py',
+                        'tests/rebrand-browser.py', 'tests/games-workspace-browser.py',
+                        'tests/games-browser.py'):
+            self.assertIn(command + ' --base http://127.0.0.1:8787/', browser)
+        self.assertIn('needs: validate', workflow.split('\n  production:\n', 1)[1])
+
     def test_production_budget_preserves_complete_browser_coverage(self):
         # The browser matrix exceeded the former 15-minute production job cap
         # after deployment, leaving actual releases uncertified despite passing

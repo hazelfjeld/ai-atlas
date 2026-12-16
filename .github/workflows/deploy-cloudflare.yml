@@ -18,7 +18,9 @@ jobs:
   validate:
     if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    # The complete local browser matrix reached the former 15-minute cap.
+    # Preserve all coverage and artifact gating, as in production.
+    timeout-minutes: 30
     concurrency:
       group: atlas-cloudflare-check-${{ github.ref }}
       cancel-in-progress: true
