@@ -675,7 +675,7 @@
       "published_at": "2026-12-16T16:28:39Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-16T15:25:09Z",
-  "status": "edition_revision_4_pending_production_verification",
-  "coverage_note": "2026-12-16 v4 pending production verification: two Atlas-only technology additions. December 16 revision 3 remains the latest certified news-bearing edition. No fresh collection."
+  "last_successful_publish_at": "2026-12-16T19:05:31Z",
+  "status": "edition_revision_4_production_verified",
+  "coverage_note": "2026-12-16 v4 production verified: two Atlas-only technology additions. December 16 revision 3 remains the latest certified news-bearing edition. No fresh collection."
 }
