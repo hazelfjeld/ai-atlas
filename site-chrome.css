@@ -2865,3 +2865,11 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
   #navigation a.nav-link svg{color:LinkText!important}
 }
 /* atlas-forced-rail-icons:end */
+
+/* atlas-shared-desktop-rail-focus:begin */
+@media (min-width:651px){
+  :is(.app-shell > .sidebar,nav.site-chrome) :is(a,summary):focus-visible{
+    outline:3px solid #d9a16f!important;outline-offset:2px!important;
+  }
+}
+/* atlas-shared-desktop-rail-focus:end */

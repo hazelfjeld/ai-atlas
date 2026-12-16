@@ -3803,5 +3803,49 @@
         "https://arxiv.org/abs/1807.06757"
       ]
     ]
+  },
+  "MLD-1362": {
+    "reviewed_on": "2026-12-16",
+    "prerequisites": [
+      "MLD-0012",
+      "MLD-0086",
+      "MLD-0238"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "Autograd saves tensors during the forward pass for use when computing gradients. An offloader replaces selected saved GPU tensors with host copies; the backward pass retrieves them. Implementations may overlap copies with computation using pinned host buffers, transfer streams and prefetching."
+      ],
+      [
+        "When to use it",
+        "Use it when saved activations are the memory bottleneck and sufficient host RAM and transfer bandwidth exist. It can enable longer sequences or larger microbatches. It does not itself reduce parameter, gradient or optimizer-state memory."
+      ],
+      [
+        "Worked example",
+        "Suppose four retained activation buffers occupy 2 GiB each. Moving three to host memory could free up to 6 GiB of their GPU residency between transfers, while consuming at least 6 GiB of host storage and moving 12 GiB round trip. Actual peak savings depend on lifetimes, staging and overlap."
+      ],
+      [
+        "Combining with checkpointing",
+        "Checkpointing retains selected boundaries and recomputes omitted intermediates. Offloading can move those retained boundaries to host memory. The EUROPA implementation copies boundaries out during forward and prefetches them before recomputation during backward; its reported throughput is specific to its hardware and setup."
+      ],
+      [
+        "Limitations and validation",
+        "Transfers may stall computation on slower links. Some saved tensors have other live GPU references, so copying them does not necessarily release their storage. Measure peak allocated and reserved GPU memory, host RAM, step time and gradient correctness against a non-offloaded baseline; do not assume a memory or speed improvement."
+      ]
+    ],
+    "citations": [
+      [
+        "EUROPA consortium — Training a 1T-Parameter MoE with PyTorch and TorchTitan (November 12, 2026)",
+        "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/"
+      ],
+      [
+        "TorchTune — activation offloading implementation",
+        "https://github.com/meta-pytorch/torchtune/blob/main/torchtune/training/_activation_offloading.py"
+      ],
+      [
+        "NVIDIA Transformer Engine — CPU Offloading",
+        "https://docs.nvidia.com/deeplearning/transformer-engine/features/other_optimizations/cpu_offloading/cpu_offloading.html"
+      ]
+    ]
   }
 }
