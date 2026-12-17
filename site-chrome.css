@@ -1588,7 +1588,7 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
     content:attr(data-atlas-catalog-count);
   }
   /* atlas-native-count-content:begin */
-  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/dictionary'],[href='../index.html#/dictionary'])::after{content:"1,373" / "";}
+  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/dictionary'],[href='../index.html#/dictionary'])::after{content:"1,374" / "";}
   :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/technologies'],[href='../index.html#/technologies'])::after{content:"307" / "";}
   :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/safety'],[href='../index.html#/safety'])::after{content:"10" / "";}
   :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/papers'],[href='../index.html#/papers'])::after{content:"30" / "";}
@@ -1821,7 +1821,7 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
   :is(.app-shell .topbar .global-search,
       body:has(.site-chrome) .site-mobile-chrome__search){
     box-sizing:border-box;
-    min-height:40px;
+    min-height:44px;
     max-width:340px;
     border-radius:9px;
     border-color:var(--atlas-workspace-bar-line);
@@ -1844,7 +1844,7 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
     max-width:none;
   }
   /* Keep the existing functional submit available in both desktop headers.
-     The 36px control fits the same 40px search row on every page family. */
+     The 36px control fits Discover’s 44px search row on every page family. */
   .app-shell .topbar .global-search.atlas-search-recovery,
   :is(html.atlas-enhanced .app-shell .topbar .global-search,
       body:has(.site-chrome) .site-mobile-chrome__search-form){

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "MLD-1374",
+    "term": "Bimanual teleoperation",
+    "definition": "Human remote control of two robotic manipulators in a coordinated task, often using a pair of leader controllers or a motion-tracked interface and feedback from the robot's cameras and sensors.",
+    "topic": "Reinforcement learning",
+    "level": "Intermediate",
+    "example": "One arm stabilizes a box while the other folds a flap; synchronized robot observations and commands are recorded to train an imitation-learning policy.",
+    "caveat": "Operator success does not establish autonomous success. Latency, calibration, action-space differences, missing recovery demonstrations and distribution shift can all reduce transfer to a learned policy.",
+    "reference_url": "https://www.roboticsproceedings.org/rss19/p016.html",
+    "notes": "Established robotics data-collection method; ALOHA (2023) and Mobile ALOHA (2025 proceedings) predate the November 2026 LingYu release. Teleoperation is not an autonomous policy.",
+    "aliases": [
+      "Dual-arm teleoperation"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "RL",
+      "Robotics"
+    ],
+    "stages": [
+      "Training",
+      "Evaluation",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0010",
+      "MLD-0237",
+      "MLD-0371",
+      "MLD-0540"
+    ],
+    "source_ids": [
+      "BIMANUAL-ALOHA-2023",
+      "BIMANUAL-MOBILE-ALOHA-2025",
+      "BIMANUAL-LINGYU-2026"
+    ],
+    "related": [
+      "Action space",
+      "Covariate shift",
+      "Environment",
+      "Imitation learning"
+    ]
+  }
+]
