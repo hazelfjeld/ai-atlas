@@ -713,9 +713,17 @@
       "bytes": 3269,
       "sha256": "f38ac75594230b1d88cd3b251c2899f06c77f836717428309050a869e28a8974",
       "published_at": "2026-12-17T09:29:18Z"
+    },
+    {
+      "date": "2026-12-17",
+      "revision": 2,
+      "path": "data/daily/editions/2026-12-17-v2.json",
+      "bytes": 5993,
+      "sha256": "4b28278e8379203813ec97f987ba130c4de985b5b7a5df78b07aef6bc75f6640",
+      "published_at": "2026-12-17T11:41:22Z"
     }
   ],
   "last_successful_publish_at": "2026-12-17T10:07:31Z",
-  "status": "edition_revision_1_production_verified",
-  "coverage_note": "2026-12-17 v1: Atlas-only STT-MRAM guide; no fresh news collection. Exact Cloudflare HTTP/browser and GitHack checks passed; revision 1 is production-verified."
+  "status": "edition_revision_2_pending_production_verification",
+  "coverage_note": "2026-12-17 v2: Atlas-only Expert co-activation guide, retaining STT-MRAM from v1; no fresh news collection. Pending production verification; previous verified publication clock retained."
 }

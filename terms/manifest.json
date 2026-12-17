@@ -1956,7 +1956,7 @@
   },
   "MLD-0392": {
     "path": "terms/MLD-0392-expert.html",
-    "sha256": "4c45e9417bda592a26824912e1ca91c2b7fc2894241ecea85ba0c7468bbe52a3",
+    "sha256": "05910b4e8b71e30170dc8dbed610a12c15f5017c3d09a2431c6d7d31ee4c64b8",
     "expanded": false
   },
   "MLD-0393": {
@@ -3706,7 +3706,7 @@
   },
   "MLD-0742": {
     "path": "terms/MLD-0742-mixture-of-experts.html",
-    "sha256": "0551a5b478cd0ceae3a8ac056493f6486d10de4f6a714262be7a1cddf06a4475",
+    "sha256": "3020fc597b8fe34c265018696c54cd561dc8b93c1c972909e1d1abbb9caaaf21",
     "expanded": false
   },
   "MLD-0743": {
@@ -4806,7 +4806,7 @@
   },
   "MLD-0962": {
     "path": "terms/MLD-0962-pruning.html",
-    "sha256": "463373bbbd867dc6943a1335e21a331d7ac68a2ad4ef5dac10b6a022838d139e",
+    "sha256": "059f2e53b0667c4e89103a0bbdd304bf24f04c71c281e4e5dc4355a929569412",
     "expanded": false
   },
   "MLD-0963": {
@@ -5306,7 +5306,7 @@
   },
   "MLD-1062": {
     "path": "terms/MLD-1062-router.html",
-    "sha256": "d99b5ef80ab14d700a278160bd4eaa77035669a7082184989d9de8036575c24f",
+    "sha256": "65f5b5fd947ed93a1ae9a4f85edf75ae72aa52074b27a4a3adc9d51b75b028c4",
     "expanded": false
   },
   "MLD-1063": {
@@ -6847,6 +6847,11 @@
   "MLD-1370": {
     "path": "terms/MLD-1370-stt-mram.html",
     "sha256": "789f77c54d82d9c0cdf3523bbe4beffadb69832535326d8b6d8c43c375009163",
+    "expanded": true
+  },
+  "MLD-1371": {
+    "path": "terms/MLD-1371-expert-co-activation.html",
+    "sha256": "0690f93af77fbf6abc5a49292c5003842d6e2f951d7e8842a9b400fd9a59d697",
     "expanded": true
   }
 }

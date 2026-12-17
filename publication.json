@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1370,
+    "terms": 1371,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -495,6 +495,13 @@
         "sha256": "2cf843d1b8343d8e015518b176feb974974bbec91bd609fdcd81bdca28119f58",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-46.json",
+        "bytes": 1789,
+        "sha256": "a41aa8d194855920d6344748a369f3fc9c92213cd8760feb9423250fc7137b63",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -506,8 +513,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 31347,
-      "sha256": "1180a131bd34f8681841c0d5c8bbd754754f2352b87c9d320243a00b719f8ac1"
+      "bytes": 32323,
+      "sha256": "fcdabf31fbac1e4a236ecbd4a8dab62c14d7411edde674b6dd083159b6c1c18f"
     },
     {
       "path": "data/technology-sources.json",
@@ -562,10 +569,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1370,
-    "linked_term_count": 1370,
-    "detailed_page_count": 82,
-    "editorially_reviewed_guide_count": 82,
+    "imported_term_count": 1371,
+    "linked_term_count": 1371,
+    "detailed_page_count": 83,
+    "editorially_reviewed_guide_count": 83,
     "reviewed_on": "2026-12-17",
     "page_manifest": "terms/manifest.json"
   },
@@ -808,6 +815,13 @@
         "date_added": "2026-12-17",
         "source_checked_on": "2026-12-17",
         "review_scope": "Semiconductor research review and joint first-party prototype announcements reviewed. Canonical aliases checked. No independent experiment. Pending production verification."
+      },
+      {
+        "id": "MLD-1371",
+        "source_proposal_id": "term-proposal:expert-coactivation:2026-11-09",
+        "date_added": "2026-12-17",
+        "source_checked_on": "2026-12-17",
+        "review_scope": "Original November 9 author explanation and September preprint reviewed, with additional co-activation placement research. Exact batch digest and canonical aliases checked. No independent experiment. Pending production verification."
       }
     ]
   }

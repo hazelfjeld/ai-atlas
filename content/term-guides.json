@@ -4174,5 +4174,48 @@
         "https://www.aisin.com/jp/news/2026/010739.html"
       ]
     ]
+  },
+  "MLD-1371": {
+    "reviewed_on": "2026-12-17",
+    "prerequisites": [
+      "MLD-0742",
+      "MLD-1062"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "For each token in a fixed sparse MoE layer, record the set of experts the router actually selects. If I_i(t) equals 1 when expert i is selected for token t and 0 otherwise, its marginal frequency is the mean of I_i; the pair frequency is the mean of I_i I_j. A matrix of these counts describes selection, not the directions or magnitudes of expert outputs. Record gate weights and output statistics separately if the intended question concerns contribution rather than routing."
+      ],
+      [
+        "When to use it",
+        "Inspect joint selection before reducing the number of experts or assigning them to devices. Interaction-aware pruning can use weighted terms to estimate the effects of removing several experts; co-activation-aware placement can group frequently selected experts to reduce communication. Both require hardware- and workload-specific evaluation. Raw joint frequency alone should not decide which expert to delete."
+      ],
+      [
+        "Worked example",
+        "On 100 tokens from a single layer, A is selected for 40 and B for 30, with both selected for 20. The empirical joint frequency is 0.20, versus 0.40 × 0.30 = 0.12 under an independence reference. Lift is 0.20 / 0.12 ≈ 1.67. This hypothetical calculation suggests positive association relative to that reference, not causal synergy. With a fixed top-k constraint even randomly selected experts are dependent, so compare with a matched null that respects the router budget and the workload."
+      ],
+      [
+        "Related methods",
+        "HOPE estimates pruning effects using pairwise interactions in a gate-weighted output-norm objective. It is more specific than an unweighted selection count. Expert parallelism and communication-aware placement use the routing pattern for a different goal: reducing transfers while balancing device load. The same selection statistics may motivate several different interventions."
+      ],
+      [
+        "Limitations and validation",
+        "Log representative prompts at a fixed layer, model checkpoint and routing policy. Separate prefill and decoding when relevant, report the sample size and compare multiple calibration datasets. Evaluate single-expert and joint ablations against a matched pruning budget and measure held-out quality and latency. A pair that is frequently selected could be redundant, complementary or simply share inputs; the observed association does not distinguish these explanations. The cited preprints report their own experiments, not independently replicated results."
+      ]
+    ],
+    "citations": [
+      [
+        "Tseng et al. — Higher-order pruning of experts in mixture-of-experts language models (2026)",
+        "https://arxiv.org/abs/2609.18916"
+      ],
+      [
+        "Tseng and Zancato — HOPE implementation explanation (2026)",
+        "https://huggingface.co/blog/amazon/higher-order-pruning-experts"
+      ],
+      [
+        "Shi et al. — Communication-aware placement and pruning for efficient mixture-of-experts inference (2026)",
+        "https://arxiv.org/abs/2607.05116"
+      ]
+    ]
   }
 }

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "MLD-1371",
+    "term": "Expert co-activation",
+    "definition": "The tendency for particular experts in a sparse mixture-of-experts layer to be selected together for the same input tokens. Joint selection frequencies can be compared with individual selection frequencies to describe routing patterns.",
+    "topic": "Sequence architectures and attention",
+    "level": "Advanced",
+    "example": "Across 100 tokens at one layer, expert A is selected 40 times, expert B 30 times and both 20 times. The joint frequency is 0.20 rather than the 0.12 product of their marginal frequencies.",
+    "caveat": "Co-selection is observational, not proof of causal cooperation or redundancy. Fixed top-k routing, shared inputs, workload shifts and small calibration sets affect observed joint frequencies. Validate pruning or placement changes on held-out tasks.",
+    "reference_url": "https://arxiv.org/abs/2609.18916",
+    "notes": "Established descriptive concept, newly cataloged. HOPE is one particular interaction-aware pruning method, not a synonym for expert co-activation. The November 9 author blog explains the September preprint, not an independent replication.",
+    "aliases": [
+      "Expert co-selection",
+      "MoE expert co-activation"
+    ],
+    "tags": [
+      "ML",
+      "DL",
+      "LLM",
+      "MoE",
+      "Interpretability"
+    ],
+    "stages": [
+      "Training",
+      "Inference",
+      "Evaluation",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0392",
+      "MLD-0742",
+      "MLD-0962",
+      "MLD-1062"
+    ],
+    "source_ids": [
+      "EXPERT-COACT-HOPE-2026",
+      "EXPERT-COACT-AMAZON-2026",
+      "EXPERT-COACT-CAP-2026"
+    ],
+    "related": [
+      "Expert",
+      "Mixture of experts",
+      "Pruning",
+      "Router"
+    ]
+  }
+]

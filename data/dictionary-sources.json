@@ -880,5 +880,26 @@
     "url": "https://www.aisin.com/jp/news/2026/010739.html",
     "kind": "First-party research announcement",
     "review_status": "Source reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "EXPERT-COACT-HOPE-2026",
+    "title": "Tseng et al. — Higher-order pruning of experts in mixture-of-experts language models (2026)",
+    "url": "https://arxiv.org/abs/2609.18916",
+    "kind": "Research preprint",
+    "review_status": "Source reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "EXPERT-COACT-AMAZON-2026",
+    "title": "Tseng and Zancato — HOPE implementation explanation (2026)",
+    "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+    "kind": "First-party technical explanation",
+    "review_status": "Source reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "EXPERT-COACT-CAP-2026",
+    "title": "Shi et al. — Communication-aware placement and pruning for efficient mixture-of-experts inference (2026)",
+    "url": "https://arxiv.org/abs/2607.05116",
+    "kind": "Research preprint",
+    "review_status": "Source reviewed on 2026-12-17; no independent experiments"
   }
 ]

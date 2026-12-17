@@ -5055,6 +5055,53 @@
       "production_workflow_run_id": 50022290665,
       "githack_workflow_run_id": 50022291341,
       "verification_scope": "Exact main a10815359a34a0f85170ec6d12525875e80e94a8 passed Cloudflare workflow 50022290665 (production job 154206402831): 601 exact HTTP assets on each of three hosts and 8,914 PASS log lines. Catalog/GitHack workflow 50022291341 passed; GitHack job 154198741619 verified MLD-1370 and December 17 v1. Edition SHA-256 f38ac75594230b1d88cd3b251c2899f06c77f836717428309050a869e28a8974, 3269 bytes; independently recomputed with original staging batch SHA-256. Direct public retrieval unavailable; certification relies on hosted HTTP and browser logs. No fresh news collection."
+    },
+    {
+      "receipt_type": "catalog_publication",
+      "batch_id": "catalog-publication-20261217-expert-coactivation",
+      "source_batch_id": "atlas-daily-20261109-0846ct-source-checked-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "edaedf47d7de865f30206c541a364fae9aeaaff5",
+      "source_batch_path": "daily-queue/batches/2026-11-09-atlas-daily-20261109-0846ct-source-checked-a.json",
+      "source_batch_sha256": "0bd4d50eb8a3d9aafbedaaf81227ef87594f96651cafcc4470818f5b8b273f29",
+      "source_batch_bytes": 36392,
+      "edition_date": "2026-12-17",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-17-v2",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:expert-coactivation:2026-11-09"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1371"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Original staging SHA-256 independently recomputed. Primary preprint abstract, author explanation and communication-aware placement preprint abstract reviewed; no independent experiments. Original receipt, immutable archive and verified publication clock retained.",
+      "publication_history": [
+        {
+          "edition": "2026-12-17-v2",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-17T11:41:22Z",
+          "note": "Candidate SHA-256 4b28278e8379203813ec97f987ba130c4de985b5b7a5df78b07aef6bc75f6640; previous verification clock retained."
+        }
+      ]
     }
   ]
 }
