@@ -4092,5 +4092,44 @@
         "https://papers.nips.cc/paper_files/paper/2025/hash/f4823f831af67a3ef15e41a85434422a-Abstract-Conference.html"
       ]
     ]
+  },
+  "MLD-1369": {
+    "reviewed_on": "2026-12-16",
+    "prerequisites": [
+      "MLD-0724",
+      "MLD-0062"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "Place digital execution logic on the memory stack’s logic layer, near a memory controller, or next to embedded memory in a system-on-chip. The logic performs work locally and sends results rather than repeatedly transferring full input buffers to a distant processor. An embedded memory alone does not imply arithmetic happens inside its cells."
+      ],
+      [
+        "When to use it",
+        "Consider workloads whose time or energy is dominated by memory traffic and whose operations fit the available local compute and storage. Examples include memory-bound inference stages, filtering and reduction, and compact always-on edge models. Compare the actual access pattern and data footprint against a conventional accelerator and caching baseline."
+      ],
+      [
+        "Worked example",
+        "Suppose a toy inference stage reads a 16 MB weight buffer once per request across a 2 GB/s external link. At decimal units, the transfer alone takes at least 8 ms. If the buffer is already resident near the logic and the local path sustains 20 GB/s, the corresponding read lower bound is 0.8 ms. The 7.2 ms difference is an idealized transfer-only estimate: computation, controller overhead, misses, synchronization and result transfer can erase it. The 2026 Tohoku–AISIN 32 MB STT-MRAM prototype is a separate real demonstration of local weight and boot-data storage; its reported measurements are not used in this calculation."
+      ],
+      [
+        "Related methods",
+        "Near-memory computing reduces distance between storage and compute. Processing-using-memory or compute-in-memory uses the memory array or its physical operations to perform computation; processing-in-memory is sometimes used as an umbrella for both. SSD-backed expert streaming instead moves selected weights to existing compute on demand. Caching and quantization reduce data movement without requiring near-memory hardware."
+      ],
+      [
+        "Limitations and validation",
+        "Benefits depend on data locality, memory capacity, bandwidth, supported operations, power and thermal limits, and host-device communication. Some literature uses processing-in-memory as an umbrella including near-memory computing; it is distinct from operations performed inside memory cells or arrays. Compare equal model accuracy, batch size, precision, total memory traffic, end-to-end latency and energy, including communication and startup. The Tohoku prototype supports a small object detector; do not extrapolate its vendor-reported speed and energy results to large language models."
+      ]
+    ],
+    "citations": [
+      [
+        "Mutlu et al. — A Modern Primer on Processing in Memory (2020)",
+        "https://arxiv.org/abs/2012.03112"
+      ],
+      [
+        "Tohoku University — 16 nm near-memory AI SoC with embedded STT-MRAM (2026)",
+        "https://www.tohoku.ac.jp/japanese/2026/11/press20261102-03-emram.html"
+      ]
+    ]
   }
 }

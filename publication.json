@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1368,
+    "terms": 1369,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -481,6 +481,13 @@
         "sha256": "9be1303124c721e086b266175e07eae30e52320dfb84261376fafe5d4ee370f3",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-44.json",
+        "bytes": 1795,
+        "sha256": "a3f7966a7f889759bd22a3a8f932eb40118fc6ed50954d62ada82b3b9b31d56b",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -492,8 +499,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 29742,
-      "sha256": "d2bc8c7b1209831fe83f762b2149206514815c87cc568cc29b7ec56264bbb238"
+      "bytes": 30379,
+      "sha256": "684f96eadb3b7fa9efe57edbd35a86144f9cc10e91b1b0f69e143e8ce0b1e538"
     },
     {
       "path": "data/technology-sources.json",
@@ -548,10 +555,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1368,
-    "linked_term_count": 1368,
-    "detailed_page_count": 80,
-    "editorially_reviewed_guide_count": 80,
+    "imported_term_count": 1369,
+    "linked_term_count": 1369,
+    "detailed_page_count": 81,
+    "editorially_reviewed_guide_count": 81,
     "reviewed_on": "2026-12-16",
     "page_manifest": "terms/manifest.json"
   },
@@ -780,6 +787,13 @@
         "date_added": "2026-12-16",
         "source_checked_on": "2026-12-16",
         "review_scope": "Original primary abstract and NeurIPS conference abstract reviewed; canonical names and aliases checked. No independent experiments. Pending production verification."
+      },
+      {
+        "id": "MLD-1369",
+        "source_proposal_id": "term-proposal:near-memory-computing",
+        "date_added": "2026-12-16",
+        "source_checked_on": "2026-12-16",
+        "review_scope": "Primary research primer and Tohoku University first-party announcement reviewed; canonical aliases checked. No independent experiment. Pending production verification."
       }
     ]
   }

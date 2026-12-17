@@ -306,7 +306,7 @@
   },
   "MLD-0062": {
     "path": "terms/MLD-0062-arithmetic-intensity.html",
-    "sha256": "bb51b0f6c5f4caacfe7878a6fd878404eaf93a905a60b51609e8f64242e83b1e",
+    "sha256": "8a2f5059cb6ee4e9d836b036b8aa25659579713d60a886c20d92ca8cb33d81c0",
     "expanded": true
   },
   "MLD-0063": {
@@ -3616,7 +3616,7 @@
   },
   "MLD-0724": {
     "path": "terms/MLD-0724-memory-bandwidth.html",
-    "sha256": "cf6aa727e1797dc6558e4e6ef76a0bf82f6d570399a4c56e68194a1c0eda0ca5",
+    "sha256": "550f1a6890ac66bf953ce22d9e783daf422e64a0bb4eaf7fd2471aaba126292a",
     "expanded": true
   },
   "MLD-0725": {
@@ -6156,7 +6156,7 @@
   },
   "MLD-1232": {
     "path": "terms/MLD-1232-throughput.html",
-    "sha256": "958af4bcbb2fa483d4cb97ab767038e4403d8cd7b6e427616fb0ad8f659c5f19",
+    "sha256": "aad096ad0eb2658b063463e408292fdea7a7e22a191fb6716c5ce78a3d50913d",
     "expanded": false
   },
   "MLD-1233": {
@@ -6831,12 +6831,17 @@
   },
   "MLD-1367": {
     "path": "terms/MLD-1367-ssd-backed-expert-streaming.html",
-    "sha256": "0e91e83130a21e38d43c7bfd6d1e529691b0ad8a4fde82df515afca04dc5b8fe",
+    "sha256": "363727df939cee655997777049e429f76e84c502893579b564267b066e65ce71",
     "expanded": true
   },
   "MLD-1368": {
     "path": "terms/MLD-1368-self-forcing.html",
     "sha256": "6b193c33a93a42a74ef951a873b9c19f677e6225d8ac1bd41c0b3b32db05671d",
+    "expanded": true
+  },
+  "MLD-1369": {
+    "path": "terms/MLD-1369-near-memory-computing.html",
+    "sha256": "7821dfcc06504b9204bb8b0a41f11eb68c978c5afbb7d29507b275a3b904f02a",
     "expanded": true
   }
 }

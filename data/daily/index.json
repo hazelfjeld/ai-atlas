@@ -697,9 +697,17 @@
       "bytes": 3003,
       "sha256": "f9bb6eb62d1f64f4f1514da1caa60dea25e7faa794365612683774a42855dd30",
       "published_at": "2026-12-17T03:26:00Z"
+    },
+    {
+      "date": "2026-12-16",
+      "revision": 8,
+      "path": "data/daily/editions/2026-12-16-v8.json",
+      "bytes": 2914,
+      "sha256": "b6fa36a308e1c70808df6176c88b5e2aa04799b852d35dd5bc2b508024c6acb3",
+      "published_at": "2026-12-17T05:21:57Z"
     }
   ],
   "last_successful_publish_at": "2026-12-17T04:03:09Z",
-  "status": "edition_revision_7_production_verified",
-  "coverage_note": "2026-12-16 v7 production-verified: one Atlas-only technique. Last certified news-bearing edition is revision 3; last certified catalog-only edition is revision 7. No fresh collection."
+  "status": "edition_revision_8_pending_production_verification",
+  "coverage_note": "2026-12-16 v8: Atlas-only near-memory computing guide; no fresh news collection. Pending exact Cloudflare/GitHack/browser checks; revision 7 remains the last production-verified edition."
 }

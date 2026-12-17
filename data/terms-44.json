@@ -1,0 +1,47 @@
+[
+  {
+    "id": "MLD-1369",
+    "term": "Near-memory computing",
+    "definition": "An architecture that places processing logic near memory so that weights, activations or other data travel shorter distances than in a separated processor–memory system.",
+    "topic": "Systems and efficient execution",
+    "level": "Advanced",
+    "example": "A 32 MB embedded nonvolatile memory can store a small detector’s weights and boot data next to its accelerator, avoiding a cold-start transfer from external storage. The 2026 Tohoku–AISIN research prototype illustrates this design; it is not a general-purpose LLM accelerator.",
+    "caveat": "Benefits depend on data locality, memory capacity, bandwidth, supported operations, power and thermal limits, and host-device communication. Some literature uses processing-in-memory as an umbrella including near-memory computing; it is distinct from operations performed inside memory cells or arrays.",
+    "reference_url": "https://arxiv.org/abs/2012.03112",
+    "notes": "Established architecture family, newly cataloged rather than newly coined. The November 2026 prototype is first-party evidence, not independently replicated.",
+    "aliases": [
+      "Near-memory processing",
+      "Near-memory compute",
+      "Processing-near-memory",
+      "NMC"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "Systems",
+      "Hardware"
+    ],
+    "stages": [
+      "Inference",
+      "Deployment",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0724",
+      "MLD-0062",
+      "MLD-1232",
+      "MLD-1367"
+    ],
+    "source_ids": [
+      "NMC-MUTLU-2020",
+      "NMC-TOHOKU-2026"
+    ],
+    "related": [
+      "Memory bandwidth",
+      "Arithmetic intensity",
+      "Throughput",
+      "SSD-backed expert streaming"
+    ]
+  }
+]

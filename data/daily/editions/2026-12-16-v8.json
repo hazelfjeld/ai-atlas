@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-16",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-17T05:21:57Z",
+  "coverage": {
+    "start": "2026-12-17T05:21:57Z",
+    "end": "2026-12-17T05:21:57Z",
+    "status": "partial",
+    "note": "Atlas-only review of one previously deferred concept; no fresh news collection or independent experiments. December 16 revision 3 retains eight reviewed news reports.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/2012.03112",
+        "publisher": "Mutlu et al. — A Modern Primer on Processing in Memory (2020)",
+        "type": "Research primer",
+        "status": "success",
+        "checked_at": "2026-12-17T05:21:57Z",
+        "method": "Primary source reviewed; no independent experiments."
+      },
+      {
+        "url": "https://www.tohoku.ac.jp/japanese/2026/11/press20261102-03-emram.html",
+        "publisher": "Tohoku University — 16 nm near-memory AI SoC with embedded STT-MRAM (2026)",
+        "type": "First-party research announcement",
+        "status": "success",
+        "checked_at": "2026-12-17T05:21:57Z",
+        "method": "Primary source reviewed; no independent experiments."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds an explanation of near-memory computing, an established architecture family for reducing data movement.",
+    "No new outside-world news was collected; December 16 revision 3 retains the eight reviewed reports."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1369",
+      "title": "Near-memory computing",
+      "summary": "An architecture that places processing logic near memory so that weights, activations or other data travel shorter distances than in a separated processor–memory system.",
+      "category": "hardware",
+      "tags": [
+        "Atlas",
+        "Hardware",
+        "Inference",
+        "Systems"
+      ],
+      "why_it_matters": "Reducing movement of weights and activations may improve latency and energy efficiency in memory-bound workloads.",
+      "caveat": "Benefits depend on data locality, memory capacity, bandwidth, supported operations, power and thermal limits, and host-device communication. Some literature uses processing-in-memory as an umbrella including near-memory computing; it is distinct from operations performed inside memory cells or arrays.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2012.03112",
+      "publication_date": "2020-12-05",
+      "event_date": null,
+      "discovered_at": "2026-11-03T14:24:43.802Z",
+      "added_to_atlas_at": "2026-12-17T05:21:57Z",
+      "catalog_path": "terms/MLD-1369-near-memory-computing.html",
+      "source_record_id": "term-proposal:near-memory-computing"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

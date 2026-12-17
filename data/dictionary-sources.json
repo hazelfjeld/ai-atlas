@@ -845,5 +845,19 @@
     "url": "https://papers.nips.cc/paper_files/paper/2025/hash/f4823f831af67a3ef15e41a85434422a-Abstract-Conference.html",
     "kind": "Conference proceedings",
     "review_status": "Primary research abstract reviewed on 2026-12-16; no independent experiments"
+  },
+  {
+    "id": "NMC-MUTLU-2020",
+    "title": "Mutlu et al. — A Modern Primer on Processing in Memory (2020)",
+    "url": "https://arxiv.org/abs/2012.03112",
+    "kind": "Research primer",
+    "review_status": "Primary source reviewed on 2026-12-16; no independent experiments"
+  },
+  {
+    "id": "NMC-TOHOKU-2026",
+    "title": "Tohoku University — 16 nm near-memory AI SoC with embedded STT-MRAM (2026)",
+    "url": "https://www.tohoku.ac.jp/japanese/2026/11/press20261102-03-emram.html",
+    "kind": "First-party research announcement",
+    "review_status": "Primary source reviewed on 2026-12-16; no independent experiments"
   }
 ]
