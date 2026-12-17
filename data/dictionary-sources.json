@@ -901,5 +901,19 @@
     "url": "https://arxiv.org/abs/2607.05116",
     "kind": "Research preprint",
     "review_status": "Source reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "PPI-ANGELOPOULOS-2023",
+    "title": "Angelopoulos et al. — Prediction-Powered Inference (2023)",
+    "url": "https://arxiv.org/abs/2301.09633",
+    "kind": "Research preprint",
+    "review_status": "Primary research abstract reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "PPI-WANG-2026",
+    "title": "Wang et al. — Prediction-Powered Corpus Mining (2026)",
+    "url": "https://arxiv.org/abs/2612.27149",
+    "kind": "Research preprint",
+    "review_status": "Primary research abstract reviewed on 2026-12-17; no independent experiments"
   }
 ]

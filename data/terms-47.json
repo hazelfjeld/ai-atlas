@@ -1,0 +1,43 @@
+[
+  {
+    "id": "MLD-1372",
+    "term": "Prediction-powered inference",
+    "definition": "A statistical inference framework that uses model predictions on a large unlabeled sample together with a smaller labeled sample to estimate a population quantity and quantify uncertainty while accounting for prediction errors.",
+    "topic": "Statistics and experimental design",
+    "level": "Advanced",
+    "example": "A classifier predicts 20% positive on 10,000 unlabeled reports; a representative labeled sample has mean observed label minus prediction of −0.03. The illustrative corrected prevalence is 0.17, with uncertainty from both samples.",
+    "caveat": "Validity depends on the sampling and estimation assumptions, not simply model accuracy. Nonrepresentative labels, dependent observations, leakage or inappropriate variance estimates can invalidate intervals. Poor predictions may make intervals wider than label-only estimates.",
+    "reference_url": "https://arxiv.org/abs/2301.09633",
+    "notes": "Established 2023 statistical framework, newly cataloged; not a new December 2026 invention. Prediction-powered corpus mining is one application, not a synonym.",
+    "aliases": [
+      "Prediction powered inference",
+      "PPI (statistical inference)"
+    ],
+    "tags": [
+      "ML",
+      "Statistics",
+      "Evaluation",
+      "LLM"
+    ],
+    "stages": [
+      "Evaluation",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0196",
+      "MLD-1073",
+      "MLD-1358",
+      "MLD-1161"
+    ],
+    "source_ids": [
+      "PPI-ANGELOPOULOS-2023",
+      "PPI-WANG-2026"
+    ],
+    "related": [
+      "Confidence interval",
+      "Sampling bias",
+      "Control variate",
+      "Standard error"
+    ]
+  }
+]

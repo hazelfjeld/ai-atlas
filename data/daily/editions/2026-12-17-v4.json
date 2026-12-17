@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-17",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-17T15:33:15Z",
+  "coverage": {
+    "start": "2026-12-17T14:23:17Z",
+    "end": "2026-12-17T15:33:15Z",
+    "status": "partial",
+    "note": "Atlas-only integration of an established statistical method from the December 17 collector queue; no fresh news collection or independent experiments. Revision 3 retains all eight source-reviewed reports and its original coverage.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/2301.09633",
+        "publisher": "Angelopoulos et al. — Prediction-Powered Inference (2023)",
+        "type": "Research preprint",
+        "status": "success",
+        "checked_at": "2026-12-17T15:33:15Z",
+        "method": "Primary research abstract reviewed; no independent experiments."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.27149",
+        "publisher": "Wang et al. — Prediction-Powered Corpus Mining (2026)",
+        "type": "Research preprint",
+        "status": "success",
+        "checked_at": "2026-12-17T15:33:15Z",
+        "method": "Primary research abstract reviewed; no independent experiments."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds Prediction-powered inference, an established statistical framework for estimating population quantities with both model predictions and representative labels.",
+    "No new outside-world news was collected; December 17 revision 3 retains eight reviewed reports."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1370",
+      "title": "STT-MRAM",
+      "summary": "Spin-transfer torque magnetoresistive random-access memory: nonvolatile memory that stores bits in magnetic states and changes the state of a magnetic tunnel junction using spin-polarized electric current.",
+      "category": "hardware",
+      "tags": [
+        "Atlas",
+        "Hardware",
+        "Inference",
+        "Systems"
+      ],
+      "why_it_matters": "Persistent embedded model weights can reduce cold-start data movement in memory-constrained edge workloads.",
+      "caveat": "Write current, switching reliability, endurance, retention, density, read disturbance, fabrication cost and available bandwidth depend on the implementation. STT-MRAM is not automatically a replacement for GPU HBM or DRAM; a persistent local memory does not itself perform matrix multiplication.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://www.nature.com/articles/s44287-024-00111-z",
+      "publication_date": "2024-11-06",
+      "event_date": null,
+      "discovered_at": "2026-11-03T14:24:43.802Z",
+      "added_to_atlas_at": "2026-12-17T09:29:18Z",
+      "catalog_path": "terms/MLD-1370-stt-mram.html",
+      "source_record_id": "term-proposal:stt-mram"
+    },
+    {
+      "id": "MLD-1371",
+      "title": "Expert co-activation",
+      "summary": "The tendency for particular experts in a sparse mixture-of-experts layer to be selected together for the same input tokens. Joint selection frequencies can be compared with individual selection frequencies to describe routing patterns.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "MoE",
+        "Interpretability",
+        "Inference"
+      ],
+      "why_it_matters": "Joint selection patterns can inform hypotheses about expert interactions, compression and device placement; causal tests and held-out benchmarks remain necessary.",
+      "caveat": "Co-selection is observational, not proof of causal cooperation or redundancy. Fixed top-k routing, shared inputs, workload shifts and small calibration sets affect observed joint frequencies. Validate pruning or placement changes on held-out tasks.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2609.18916",
+      "publication_date": "2026-09-16",
+      "event_date": null,
+      "discovered_at": "2026-11-09T14:46:52Z",
+      "added_to_atlas_at": "2026-12-17T11:41:22Z",
+      "catalog_path": "terms/MLD-1371-expert-co-activation.html",
+      "source_record_id": "term-proposal:expert-coactivation:2026-11-09"
+    },
+    {
+      "id": "MLD-1372",
+      "title": "Prediction-powered inference",
+      "summary": "A statistical inference framework that uses model predictions on a large unlabeled sample together with a smaller labeled sample to estimate a population quantity and quantify uncertainty while accounting for prediction errors.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "Statistics",
+        "Evaluation",
+        "ML"
+      ],
+      "why_it_matters": "Model predictions can improve statistical precision when labels are scarce, provided sampling and inference assumptions are satisfied.",
+      "caveat": "Validity depends on the sampling and estimation assumptions, not simply model accuracy. Nonrepresentative labels, dependent observations, leakage or inappropriate variance estimates can invalidate intervals. Poor predictions may make intervals wider than label-only estimates.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2301.09633",
+      "publication_date": "2023-01-23",
+      "event_date": null,
+      "discovered_at": "2026-12-17T14:06:13Z",
+      "added_to_atlas_at": "2026-12-17T15:33:15Z",
+      "catalog_path": "terms/MLD-1372-prediction-powered-inference.html",
+      "source_record_id": "term-proposal:prediction-powered-inference"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

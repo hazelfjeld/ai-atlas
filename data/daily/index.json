@@ -729,9 +729,17 @@
       "bytes": 23466,
       "sha256": "9486c961d36947a360813bcddcc1f74b63652aee5efd65ff42fefabb73010f3c",
       "published_at": "2026-12-17T14:23:17Z"
+    },
+    {
+      "date": "2026-12-17",
+      "revision": 4,
+      "path": "data/daily/editions/2026-12-17-v4.json",
+      "bytes": 5799,
+      "sha256": "27afabe1241d9b405b678c3a46dfc6400d61f504c3fd01722d3ed4601e3433b7",
+      "published_at": "2026-12-17T15:33:15Z"
     }
   ],
   "last_successful_publish_at": "2026-12-17T15:08:37Z",
-  "status": "edition_revision_3_production_verified",
-  "coverage_note": "2026-12-17 v3: eight source-reviewed reports, two retained Atlas-only concepts, one news and five catalog proposals deferred. Production verified by hosted HTTP and browser checks."
+  "status": "edition_revision_4_pending_production_verification",
+  "coverage_note": "2026-12-17 v4: Atlas-only PPI guide; original revision 3 news preserved. Pending production verification; prior verified publication clock retained."
 }

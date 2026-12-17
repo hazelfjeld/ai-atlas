@@ -4217,5 +4217,44 @@
         "https://arxiv.org/abs/2607.05116"
       ]
     ]
+  },
+  "MLD-1372": {
+    "reviewed_on": "2026-12-17",
+    "prerequisites": [
+      "MLD-0196",
+      "MLD-1161"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "For a population mean, use a fixed prediction function f, N unlabeled covariates X̃ and n labeled pairs (X,Y). Estimate the mean by averaging f(X̃) over the unlabeled sample and adding the average residual Y − f(X) on the labeled sample. Under independent representative sampling from the same population, the two expectations add to E[Y] even when f is biased. A confidence interval can use the sum of estimated variances Var(f(X̃))/N + Var(Y−f(X))/n, with an appropriate critical value and sampling assumptions. This is a simple mean estimator, not the entire PPI framework."
+      ],
+      [
+        "When to use it",
+        "Use when population statistics matter, predictions are cheap, labels are costly, and a representative gold-standard sample is feasible. It can help corpus mining, evaluation and scientific measurement. It does not automatically make individual predictions more accurate. The original research also treats quantiles and regression coefficients; these need their own valid estimating equations."
+      ],
+      [
+        "Worked example",
+        "Suppose 10,000 independent unlabeled reports have mean predicted probability 0.20 and sample standard deviation 0.30. For 200 independently representative labeled reports, residuals have mean −0.03 and standard deviation 0.25. The corrected estimate is 0.17. The approximate standard error is sqrt(0.30²/10000 + 0.25²/200) ≈ 0.01793; a normal 95% interval is about [0.135, 0.205]. These are hypothetical summary statistics, not measured paper results. Near-boundary or small-sample inference may require a different interval construction."
+      ],
+      [
+        "Related methods",
+        "A control variate reduces variance using a correlated auxiliary variable whose expectation is known or estimated. PPI uses related correction logic while explicitly accounting for uncertainty in both the prediction and labeled samples. Expert-only inference is an essential baseline; naive classify-and-count discards correction uncertainty. Cross-fitting and sample splitting may be necessary when fitting or calibrating the predictor from the same labels."
+      ],
+      [
+        "Limitations and validation",
+        "Specify the target population, sample design, missingness, clustering, predictor training and any overlap before calculating intervals. Check label representativeness and compare coverage and width against expert-only and uncorrected baselines on known-truth simulations. If sampling assumptions fail, correction can retain bias; if prediction residual variance is large, PPI can lose efficiency. The 2026 corpus-mining authors report an application with scarce expert labels, not a guarantee for arbitrary clinical datasets."
+      ]
+    ],
+    "citations": [
+      [
+        "Angelopoulos et al. — Prediction-Powered Inference (2023)",
+        "https://arxiv.org/abs/2301.09633"
+      ],
+      [
+        "Wang et al. — Prediction-Powered Corpus Mining (2026)",
+        "https://arxiv.org/abs/2612.27149"
+      ]
+    ]
   }
 }

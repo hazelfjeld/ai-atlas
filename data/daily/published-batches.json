@@ -5197,6 +5197,53 @@
       "production_workflow_run_id": 50076983852,
       "githack_workflow_run_id": 50076983889,
       "verification_scope": "Exact main 0eb47976b42da5d24efac53c35bfbd95ecae8fcc passed Cloudflare workflow 50076983852 (production job 154396776226), including actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 50076983889 passed both jobs. Local edition SHA-256 matched the indexed bytes. Direct public retrieval unavailable; certification relies on successful hosted job steps."
+    },
+    {
+      "receipt_type": "catalog_publication",
+      "batch_id": "catalog-publication-20261217-prediction-powered-inference",
+      "source_batch_id": "atlas-daily-20261217-140613z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "3ee088a486829e88b0a01c43ac438d5e68e5062c",
+      "source_batch_path": "daily-queue/batches/2026-12-17-atlas-daily-20261217-140613z-source-review-a.json",
+      "source_batch_sha256": "2c8ac18586d20a5e224cd0ca100d5bdf0e8a4eb65598a476add8bf87374d40e0",
+      "source_batch_bytes": 36420,
+      "edition_date": "2026-12-17",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-17-v4",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:prediction-powered-inference"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1372"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Original staging SHA-256 independently recomputed. 2023 primary abstract and 2026 application preprint abstract reviewed; no independent experiments. Original receipt and immutable archive preserved.",
+      "publication_history": [
+        {
+          "edition": "2026-12-17-v4",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-17T15:33:15Z",
+          "note": "Candidate SHA-256 27afabe1241d9b405b678c3a46dfc6400d61f504c3fd01722d3ed4601e3433b7; previous verified clock retained."
+        }
+      ]
     }
   ]
 }

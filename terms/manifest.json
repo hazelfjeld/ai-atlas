@@ -976,7 +976,7 @@
   },
   "MLD-0196": {
     "path": "terms/MLD-0196-confidence-interval.html",
-    "sha256": "4edd31957cda1eb4aaa4897c5355ee5da2950f82d2a22888e242189e2851c159",
+    "sha256": "c58c7c0f9dc9e05bfac45a12beecd1946e9002c51e20119eab1b25f9c7bec703",
     "expanded": false
   },
   "MLD-0197": {
@@ -5361,7 +5361,7 @@
   },
   "MLD-1073": {
     "path": "terms/MLD-1073-sampling-bias.html",
-    "sha256": "b4d765cac8905cc5224b78941e841a5360b02c25c55e939fc381e379aeec595f",
+    "sha256": "d0f7bad90784965bb529a8576006dddd6107d03d18885641f9c2ef25b96e182b",
     "expanded": false
   },
   "MLD-1074": {
@@ -5801,7 +5801,7 @@
   },
   "MLD-1161": {
     "path": "terms/MLD-1161-standard-error.html",
-    "sha256": "1495608dd9182f52b3d5b055ddee876bc5bf0e1042fdee4b8e60682cf129abd4",
+    "sha256": "668c5834d2f501750cb7b92102dfb8a445d59aa2cbc76e580e63952beec7b85b",
     "expanded": false
   },
   "MLD-1162": {
@@ -6786,7 +6786,7 @@
   },
   "MLD-1358": {
     "path": "terms/MLD-1358-control-variate.html",
-    "sha256": "e018ebe5b3439e09844371359b606d0fcc8ba2ffa3489633b0dbf7d98296579c",
+    "sha256": "6633ab81e3b56f9bc29efacaaa33ded7bbe5b8b9031bb5e05cac0b283b23fada",
     "expanded": true
   },
   "MLD-1359": {
@@ -6852,6 +6852,11 @@
   "MLD-1371": {
     "path": "terms/MLD-1371-expert-co-activation.html",
     "sha256": "0690f93af77fbf6abc5a49292c5003842d6e2f951d7e8842a9b400fd9a59d697",
+    "expanded": true
+  },
+  "MLD-1372": {
+    "path": "terms/MLD-1372-prediction-powered-inference.html",
+    "sha256": "e0d216af3a405b734b3c735eab94eba557b1fb5841e647a815f352b3caa4c634",
     "expanded": true
   }
 }
