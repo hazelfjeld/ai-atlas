@@ -55,8 +55,13 @@ def await_provenance(request, expected, attempts=12, interval=4, pause=time.slee
                          + str(attempts) + ' checks: ' + last)
 
 
-def open_current_revision(request, path, revision, attempts=5, interval=2, pause=time.sleep):
-    """Retry a stale edge revision, but never accept one or skip byte verification."""
+def open_current_revision(request, path, revision, attempts=12, interval=4, pause=time.sleep):
+    """Allow the same bounded edge propagation window as provenance.
+
+    A current deployment manifest can arrive before individual asset revisions.
+    Stale responses are always closed and never accepted; downstream byte and
+    cache assertions remain unchanged.
+    """
     assert attempts >= 1
     observed = None
     for attempt in range(attempts):

@@ -116,6 +116,44 @@ class Packaging(unittest.TestCase):
         self.assertTrue(responses[0].closed)
         self.assertEqual(pauses, [0])
 
+    def test_asset_can_converge_after_old_eight_second_window(self):
+        responses, pauses = [], []
+
+        class EdgeResponse(io.BytesIO):
+            def __init__(self, revision):
+                super().__init__(b'exact-candidate-bytes')
+                self.headers = {'X-Atlas-Revision': revision}
+
+        def request(path, extra=None):
+            self.assertEqual(path, 'brand.css')
+            self.assertEqual(extra, {'Cache-Control': 'no-cache'} if responses else None)
+            response = EdgeResponse('new' if len(responses) == 5 else 'old')
+            responses.append(response)
+            return response
+
+        with verifier.open_current_revision(request, 'brand.css', 'new', pause=pauses.append) as response:
+            self.assertEqual(response.headers['X-Atlas-Revision'], 'new')
+            self.assertEqual(response.read(), b'exact-candidate-bytes')
+        self.assertEqual(pauses, [4] * 5)
+        self.assertTrue(all(response.closed for response in responses))
+
+    def test_default_asset_propagation_budget_is_bounded_and_fails_closed(self):
+        responses, pauses = [], []
+
+        class StaleResponse(io.BytesIO):
+            headers = {'X-Atlas-Revision': 'old'}
+
+        def stale(path, extra=None):
+            response = StaleResponse(b'old')
+            responses.append(response)
+            return response
+
+        with self.assertRaisesRegex(AssertionError, 'Asset revision still stale'):
+            verifier.open_current_revision(stale, 'brand.css', 'new', pause=pauses.append)
+        self.assertEqual(len(responses), 12)
+        self.assertEqual(pauses, [4] * 11)
+        self.assertTrue(all(response.closed for response in responses))
+
     def test_persistent_stale_asset_header_never_passes(self):
         attempts, responses = [], []
 
