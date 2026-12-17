@@ -859,5 +859,26 @@
     "url": "https://www.tohoku.ac.jp/japanese/2026/11/press20261102-03-emram.html",
     "kind": "First-party research announcement",
     "review_status": "Primary source reviewed on 2026-12-16; no independent experiments"
+  },
+  {
+    "id": "STT-MRAM-WORLEDGE-HU-2024",
+    "title": "Worledge and Hu — STT-MRAM technology status and future directions (2024)",
+    "url": "https://www.nature.com/articles/s44287-024-00111-z",
+    "kind": "Research review",
+    "review_status": "Source reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "STT-MRAM-TOHOKU-2026",
+    "title": "Tohoku University — 16 nm AI SoC with embedded STT-MRAM (2026)",
+    "url": "https://www.tohoku.ac.jp/japanese/2026/11/press20261102-03-emram.html",
+    "kind": "First-party research announcement",
+    "review_status": "Source reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "STT-MRAM-AISIN-2026",
+    "title": "AISIN — joint announcement of embedded STT-MRAM AI SoC (2026)",
+    "url": "https://www.aisin.com/jp/news/2026/010739.html",
+    "kind": "First-party research announcement",
+    "review_status": "Source reviewed on 2026-12-17; no independent experiments"
   }
 ]

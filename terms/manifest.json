@@ -1726,7 +1726,7 @@
   },
   "MLD-0346": {
     "path": "terms/MLD-0346-edge-ai.html",
-    "sha256": "e8c76fa3b5194ccf9057b28d54d13d363aedde630b3c87fe132e74b09ec4f9e2",
+    "sha256": "d1ee48dfe2329c98fc60abc007d1e6e23c1aa3a1e22f46b90326308b31f08230",
     "expanded": false
   },
   "MLD-0347": {
@@ -3616,7 +3616,7 @@
   },
   "MLD-0724": {
     "path": "terms/MLD-0724-memory-bandwidth.html",
-    "sha256": "550f1a6890ac66bf953ce22d9e783daf422e64a0bb4eaf7fd2471aaba126292a",
+    "sha256": "18978af947ecb3ffeeac2b1d3c67dfeb12153bf84c4fd33d4bb810ea55cd7fa7",
     "expanded": true
   },
   "MLD-0725": {
@@ -6831,7 +6831,7 @@
   },
   "MLD-1367": {
     "path": "terms/MLD-1367-ssd-backed-expert-streaming.html",
-    "sha256": "363727df939cee655997777049e429f76e84c502893579b564267b066e65ce71",
+    "sha256": "fa0860fda091c101422aeb18b2133dcd2545364820fe2be0e87983247941e755",
     "expanded": true
   },
   "MLD-1368": {
@@ -6841,7 +6841,12 @@
   },
   "MLD-1369": {
     "path": "terms/MLD-1369-near-memory-computing.html",
-    "sha256": "7821dfcc06504b9204bb8b0a41f11eb68c978c5afbb7d29507b275a3b904f02a",
+    "sha256": "9158964187181d44f6e3bfe1d0fd1eb72485d8d1f9ea990b34475eea75e8adc9",
+    "expanded": true
+  },
+  "MLD-1370": {
+    "path": "terms/MLD-1370-stt-mram.html",
+    "sha256": "789f77c54d82d9c0cdf3523bbe4beffadb69832535326d8b6d8c43c375009163",
     "expanded": true
   }
 }

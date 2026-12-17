@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-17",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-17T09:29:18Z",
+  "coverage": {
+    "start": "2026-12-17T09:29:18Z",
+    "end": "2026-12-17T09:29:18Z",
+    "status": "partial",
+    "note": "Atlas-only review of one previously deferred concept; no fresh news collection or independent experiments. December 16 revision 3 retains its eight reviewed news reports.",
+    "sources_checked": [
+      {
+        "url": "https://www.nature.com/articles/s44287-024-00111-z",
+        "publisher": "Worledge and Hu — STT-MRAM technology status and future directions (2024)",
+        "type": "Research review",
+        "status": "success",
+        "checked_at": "2026-12-17T09:29:18Z",
+        "method": "Source reviewed; no independent experiments."
+      },
+      {
+        "url": "https://www.tohoku.ac.jp/japanese/2026/11/press20261102-03-emram.html",
+        "publisher": "Tohoku University — 16 nm AI SoC with embedded STT-MRAM (2026)",
+        "type": "First-party research announcement",
+        "status": "success",
+        "checked_at": "2026-12-17T09:29:18Z",
+        "method": "Source reviewed; no independent experiments."
+      },
+      {
+        "url": "https://www.aisin.com/jp/news/2026/010739.html",
+        "publisher": "AISIN — joint announcement of embedded STT-MRAM AI SoC (2026)",
+        "type": "First-party research announcement",
+        "status": "success",
+        "checked_at": "2026-12-17T09:29:18Z",
+        "method": "Source reviewed; no independent experiments."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds an explanation of STT-MRAM, an established nonvolatile memory technology relevant to edge inference.",
+    "No new outside-world news was collected; the December 16 news edition remains available."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1370",
+      "title": "STT-MRAM",
+      "summary": "Spin-transfer torque magnetoresistive random-access memory: nonvolatile memory that stores bits in magnetic states and changes the state of a magnetic tunnel junction using spin-polarized electric current.",
+      "category": "hardware",
+      "tags": [
+        "Atlas",
+        "Hardware",
+        "Inference",
+        "Systems"
+      ],
+      "why_it_matters": "Persistent embedded model weights can reduce cold-start data movement in memory-constrained edge workloads.",
+      "caveat": "Write current, switching reliability, endurance, retention, density, read disturbance, fabrication cost and available bandwidth depend on the implementation. STT-MRAM is not automatically a replacement for GPU HBM or DRAM; a persistent local memory does not itself perform matrix multiplication.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://www.nature.com/articles/s44287-024-00111-z",
+      "publication_date": "2024-11-06",
+      "event_date": null,
+      "discovered_at": "2026-11-03T14:24:43.802Z",
+      "added_to_atlas_at": "2026-12-17T09:29:18Z",
+      "catalog_path": "terms/MLD-1370-stt-mram.html",
+      "source_record_id": "term-proposal:stt-mram"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

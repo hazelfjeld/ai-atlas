@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1369,
+    "terms": 1370,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -488,6 +488,13 @@
         "sha256": "a3f7966a7f889759bd22a3a8f932eb40118fc6ed50954d62ada82b3b9b31d56b",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-45.json",
+        "bytes": 1877,
+        "sha256": "2cf843d1b8343d8e015518b176feb974974bbec91bd609fdcd81bdca28119f58",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -499,8 +506,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 30379,
-      "sha256": "684f96eadb3b7fa9efe57edbd35a86144f9cc10e91b1b0f69e143e8ce0b1e538"
+      "bytes": 31347,
+      "sha256": "1180a131bd34f8681841c0d5c8bbd754754f2352b87c9d320243a00b719f8ac1"
     },
     {
       "path": "data/technology-sources.json",
@@ -555,11 +562,11 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1369,
-    "linked_term_count": 1369,
-    "detailed_page_count": 81,
-    "editorially_reviewed_guide_count": 81,
-    "reviewed_on": "2026-12-16",
+    "imported_term_count": 1370,
+    "linked_term_count": 1370,
+    "detailed_page_count": 82,
+    "editorially_reviewed_guide_count": 82,
+    "reviewed_on": "2026-12-17",
     "page_manifest": "terms/manifest.json"
   },
   "legacy_imports": [
@@ -794,6 +801,13 @@
         "date_added": "2026-12-16",
         "source_checked_on": "2026-12-16",
         "review_scope": "Primary research primer and Tohoku University first-party announcement reviewed; canonical aliases checked. No independent experiment. Pending production verification."
+      },
+      {
+        "id": "MLD-1370",
+        "source_proposal_id": "term-proposal:stt-mram",
+        "date_added": "2026-12-17",
+        "source_checked_on": "2026-12-17",
+        "review_scope": "Semiconductor research review and joint first-party prototype announcements reviewed. Canonical aliases checked. No independent experiment. Pending production verification."
       }
     ]
   }

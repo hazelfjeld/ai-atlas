@@ -705,9 +705,17 @@
       "bytes": 2914,
       "sha256": "b6fa36a308e1c70808df6176c88b5e2aa04799b852d35dd5bc2b508024c6acb3",
       "published_at": "2026-12-17T05:21:57Z"
+    },
+    {
+      "date": "2026-12-17",
+      "revision": 1,
+      "path": "data/daily/editions/2026-12-17-v1.json",
+      "bytes": 3269,
+      "sha256": "f38ac75594230b1d88cd3b251c2899f06c77f836717428309050a869e28a8974",
+      "published_at": "2026-12-17T09:29:18Z"
     }
   ],
   "last_successful_publish_at": "2026-12-17T06:03:26Z",
-  "status": "edition_revision_8_production_verified",
-  "coverage_note": "2026-12-16 v8: Atlas-only near-memory computing guide; no fresh news collection. Exact Cloudflare HTTP/browser and GitHack checks passed; revision 8 is production-verified."
+  "status": "edition_revision_1_pending_production_verification",
+  "coverage_note": "2026-12-17 v1: Atlas-only STT-MRAM guide; no fresh news collection. Pending exact Cloudflare/GitHack/browser checks; December 16 revision 8 remains the last production-verified edition."
 }

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "MLD-1370",
+    "term": "STT-MRAM",
+    "definition": "Spin-transfer torque magnetoresistive random-access memory: nonvolatile memory that stores bits in magnetic states and changes the state of a magnetic tunnel junction using spin-polarized electric current.",
+    "topic": "Systems and efficient execution",
+    "level": "Advanced",
+    "example": "The November 2026 Tohoku–AISIN research SoC uses 32 MB of embedded STT-MRAM for boot data and a compact object detector’s model weights, removing the need to fetch those data from external memory on startup.",
+    "caveat": "Write current, switching reliability, endurance, retention, density, read disturbance, fabrication cost and available bandwidth depend on the implementation. STT-MRAM is not automatically a replacement for GPU HBM or DRAM; a persistent local memory does not itself perform matrix multiplication.",
+    "reference_url": "https://www.nature.com/articles/s44287-024-00111-z",
+    "notes": "Established semiconductor technology, newly cataloged. The November 2026 prototype is publisher-reported, not independently replicated. The two joint announcements are not independent replications.",
+    "aliases": [
+      "Spin-transfer torque MRAM",
+      "Spin-transfer-torque magnetoresistive RAM",
+      "Spin-transfer torque magnetoresistive random-access memory"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "Systems",
+      "Hardware"
+    ],
+    "stages": [
+      "Inference",
+      "Deployment",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0724",
+      "MLD-1369",
+      "MLD-0346",
+      "MLD-1367"
+    ],
+    "source_ids": [
+      "STT-MRAM-WORLEDGE-HU-2024",
+      "STT-MRAM-TOHOKU-2026",
+      "STT-MRAM-AISIN-2026"
+    ],
+    "related": [
+      "Memory bandwidth",
+      "Near-memory computing",
+      "Edge AI",
+      "SSD-backed expert streaming"
+    ]
+  }
+]

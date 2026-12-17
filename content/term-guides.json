@@ -4131,5 +4131,48 @@
         "https://www.tohoku.ac.jp/japanese/2026/11/press20261102-03-emram.html"
       ]
     ]
+  },
+  "MLD-1370": {
+    "reviewed_on": "2026-12-17",
+    "prerequisites": [
+      "MLD-0724",
+      "MLD-1369"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "A magnetic tunnel junction has a reference magnetic layer and a switchable free layer separated by a thin insulating barrier. The relative alignment changes the junction resistance, so a small read current can distinguish two states. A sufficiently strong spin-polarized write current transfers angular momentum to the free layer and can switch its magnetization. The magnetic state persists when power is removed. Actual cell circuits also need selection and sensing circuitry."
+      ],
+      [
+        "When to use it",
+        "Consider embedded STT-MRAM when retaining firmware, model weights or small persistent working sets can reduce boot-time memory traffic or standby power. Compare a specific device with embedded flash, SRAM and DRAM using the required capacity, read/write mix, retention and latency. A mostly read-only edge model may be a better fit than a rapidly updated, high-capacity training workload."
+      ],
+      [
+        "Worked example",
+        "Suppose a hypothetical detector has 12 MB of quantized weights and 4 MB of persistent boot data. Both fit in a 32 MB local nonvolatile memory, leaving 16 MB for other persistent data before overhead. If a conventional system first copies these 16 MB from storage over a sustained 400 MB/s link, the transfer alone takes at least 40 ms (decimal units). Retaining them locally can avoid that particular transfer, but does not eliminate boot logic, memory reads, activations or computation. This is an illustrative capacity and transfer calculation, not a measured result. The Tohoku–AISIN 16 nm prototype separately demonstrates a 32 MB embedded implementation for object detection."
+      ],
+      [
+        "Related methods",
+        "Near-memory computing is a placement strategy; STT-MRAM is a storage device that may support that strategy. SOT-MRAM uses spin-orbit torque rather than the same STT write path. SSD-backed expert streaming fetches selected weights from a larger external storage tier and trades capacity for movement and caching overhead. These approaches need not be mutually exclusive."
+      ],
+      [
+        "Limitations and validation",
+        "Write current, switching error, read disturbance, retention, endurance, capacity, fabrication and temperature are technology-dependent. Benchmark an end-to-end workload against an equal-accuracy baseline with explicit model footprint, cold/warm state, read/write ratio, memory hierarchy and total energy. The Tohoku and AISIN releases describe the same prototype, not independent replication. Its reported results do not establish comparable gains for large language models."
+      ]
+    ],
+    "citations": [
+      [
+        "Worledge and Hu — STT-MRAM technology status and future directions (2024)",
+        "https://www.nature.com/articles/s44287-024-00111-z"
+      ],
+      [
+        "Tohoku University — 16 nm AI SoC with embedded STT-MRAM (2026)",
+        "https://www.tohoku.ac.jp/japanese/2026/11/press20261102-03-emram.html"
+      ],
+      [
+        "AISIN — joint announcement of embedded STT-MRAM AI SoC (2026)",
+        "https://www.aisin.com/jp/news/2026/010739.html"
+      ]
+    ]
   }
 }
