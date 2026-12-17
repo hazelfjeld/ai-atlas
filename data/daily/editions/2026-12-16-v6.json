@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-16",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-17T01:29:00Z",
+  "coverage": {
+    "start": "2026-12-17T01:29:00Z",
+    "end": "2026-12-17T01:29:00Z",
+    "status": "partial",
+    "note": "Atlas-only review of one previously deferred technique; no fresh news collection or independent experiments. December 16 revision 3 retains the eight reviewed reports.",
+    "sources_checked": [
+      {
+        "url": "https://github.com/AtomicBot-ai/atomic-engine",
+        "publisher": "Atomic Engine — documented memory tiers and SSD-backed expert weights",
+        "type": "First-party repository documentation",
+        "status": "success",
+        "checked_at": "2026-12-17T01:29:00Z",
+        "method": "Primary repository documentation or research abstract reviewed; no independent experiments."
+      },
+      {
+        "url": "https://arxiv.org/abs/2601.17063",
+        "publisher": "Kim et al. — FlashMoE: Reducing SSD I/O Bottlenecks via ML-Based Cache Replacement (January 2026 preprint)",
+        "type": "Research paper",
+        "status": "success",
+        "checked_at": "2026-12-17T01:29:00Z",
+        "method": "Primary repository documentation or research abstract reviewed; no independent experiments."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds a guide to SSD-backed expert streaming, an inference technique for sparse models that exceed available memory.",
+    "No outside-world news was collected; December 16 revision 3 contains the eight reviewed reports."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1367",
+      "title": "SSD-backed expert streaming",
+      "summary": "An inference strategy that keeps some mixture-of-experts weights on persistent storage and loads selected nonresident experts into working memory as needed.",
+      "category": "inference",
+      "tags": [
+        "Atlas",
+        "LLM",
+        "Inference",
+        "Hardware"
+      ],
+      "why_it_matters": "Sparse expert selection can enable memory-constrained local inference when persistent storage provides enough useful bandwidth; the tradeoff is data movement and latency.",
+      "caveat": "Storage capacity is not memory bandwidth. Cold random reads, routing locality, quantization, RAM page-cache pressure, PCIe transfers and context length determine real speed. Streaming does not reduce the model parameter count or guarantee the same speed as resident weights.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2601.17063",
+      "publication_date": "2026-01-22",
+      "event_date": null,
+      "discovered_at": "2026-11-24T14:16:44.729Z",
+      "added_to_atlas_at": "2026-12-17T01:29:00Z",
+      "catalog_path": "terms/MLD-1367-ssd-backed-expert-streaming.html",
+      "source_record_id": "term-proposal:ssd-expert-streaming:2026-11-24"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

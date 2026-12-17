@@ -4012,5 +4012,45 @@
         "https://mistral.ai/news/keyrings-textorca-watermark/"
       ]
     ]
+  },
+  "MLD-1367": {
+    "reviewed_on": "2026-12-16",
+    "prerequisites": [
+      "MLD-0742",
+      "MLD-0392",
+      "MLD-0724"
+    ],
+    "sections": [
+      [
+        "Mechanism and memory tiers",
+        "An MoE router chooses a subset of expert subnetworks per token. A runtime can hold commonly used expert weights in accelerator memory or RAM and store the rest in SSD-backed files. On a miss it obtains the selected weights through a bounded staging buffer or host page cache, then executes on the CPU or accelerator. Cache replacement and prefetching try to reduce repeated reads without changing the intended expert selection."
+      ],
+      [
+        "When to use it",
+        "Consider it when sparse expert weights do not fit into combined usable RAM and accelerator memory, but the active working set is small enough to make storage traffic tolerable. Measure prefill and autoregressive decode separately; evaluate a resident baseline where feasible. Dense model weights lack the same selective expert access pattern, so the technique is not a universal dense-model acceleration method."
+      ],
+      [
+        "Worked bandwidth example",
+        "If misses require 80 MB of expert weights per generated token on average, sustaining 10 tokens per second requires 800 MB/s of useful storage reads, before file-system, transfer and compute overhead. Caching hot experts reduces the average miss traffic. A storage device capable of 4,000 MB/s sustained useful reads would have a storage-only upper bound of 50 tokens/s at 80 MB per token; this idealized arithmetic is not a benchmark and ignores request latency, overlapping reads, host-device transfers and all model compute."
+      ],
+      [
+        "Related methods and distinctions",
+        "CPU offloading moves states into host memory; SSD-backed expert streaming adds a slower persistent-storage tier. Expert parallelism distributes experts and token activations over compute devices. Quantization reduces weight bytes per parameter, while streaming changes residency. KV-cache offloading stores sequence-dependent attention state rather than trained expert parameters. FlashMoE studies adaptive cache replacement; Atomic Engine documents file-backed expert weights and different placement modes."
+      ],
+      [
+        "Limitations and validation",
+        "Storage capacity is not memory bandwidth. Cold random reads, routing locality, quantization, RAM page-cache pressure, PCIe transfers and context length determine real speed. Streaming does not reduce the model parameter count or guarantee the same speed as resident weights. Test cold and warm page caches, fixed hardware and quantization, multiple prompts and context lengths, bytes read per generated token, cache hit rates, prefill latency, decode throughput and tail latency. Confirm unchanged routing and acceptable numerical differences rather than silently skipping experts or claiming equal quality from capacity alone. Report hardware and operating system settings; author-reported results are not independently replicated."
+      ]
+    ],
+    "citations": [
+      [
+        "Atomic Engine — documented memory tiers and SSD-backed expert weights",
+        "https://github.com/AtomicBot-ai/atomic-engine"
+      ],
+      [
+        "Kim et al. — FlashMoE: Reducing SSD I/O Bottlenecks via ML-Based Cache Replacement (January 2026 preprint)",
+        "https://arxiv.org/abs/2601.17063"
+      ]
+    ]
   }
 }

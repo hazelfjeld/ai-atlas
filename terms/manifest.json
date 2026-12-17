@@ -1186,7 +1186,7 @@
   },
   "MLD-0238": {
     "path": "terms/MLD-0238-cpu-offloading.html",
-    "sha256": "ed3056b6c4d5b0754e8c4569cec743b8835515ac69d1dd8561bf47a2378e7a3f",
+    "sha256": "d611a66f7f8fb603af07d33a0fb8c190d23a25c1c86bc855beaaad758f799348",
     "expanded": false
   },
   "MLD-0239": {
@@ -1956,7 +1956,7 @@
   },
   "MLD-0392": {
     "path": "terms/MLD-0392-expert.html",
-    "sha256": "29cdbbe6e4d8237b555f8a5f9814daedad7d73e453bb7ab28333c0e2d945adc5",
+    "sha256": "4c45e9417bda592a26824912e1ca91c2b7fc2894241ecea85ba0c7468bbe52a3",
     "expanded": false
   },
   "MLD-0393": {
@@ -3616,7 +3616,7 @@
   },
   "MLD-0724": {
     "path": "terms/MLD-0724-memory-bandwidth.html",
-    "sha256": "21bd5e9f9babbe0b809731ce0322f7ae475f894e455e90d42efc7e10dae2f045",
+    "sha256": "cf6aa727e1797dc6558e4e6ef76a0bf82f6d570399a4c56e68194a1c0eda0ca5",
     "expanded": true
   },
   "MLD-0725": {
@@ -3706,7 +3706,7 @@
   },
   "MLD-0742": {
     "path": "terms/MLD-0742-mixture-of-experts.html",
-    "sha256": "98ebbdfe2bc4c83ee6af834970fc87008a047abab41640eca21007e1c0081bc4",
+    "sha256": "0551a5b478cd0ceae3a8ac056493f6486d10de4f6a714262be7a1cddf06a4475",
     "expanded": false
   },
   "MLD-0743": {
@@ -6827,6 +6827,11 @@
   "MLD-1366": {
     "path": "terms/MLD-1366-distortion-free-watermarking.html",
     "sha256": "3354a86810b9359d826ce4218e06bde25666300b557d3bd856c2c2ff93f26a51",
+    "expanded": true
+  },
+  "MLD-1367": {
+    "path": "terms/MLD-1367-ssd-backed-expert-streaming.html",
+    "sha256": "0e91e83130a21e38d43c7bfd6d1e529691b0ad8a4fde82df515afca04dc5b8fe",
     "expanded": true
   }
 }

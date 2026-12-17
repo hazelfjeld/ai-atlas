@@ -1,0 +1,44 @@
+[
+  {
+    "id": "MLD-1367",
+    "term": "SSD-backed expert streaming",
+    "definition": "An inference strategy that keeps some mixture-of-experts weights on persistent storage and loads selected nonresident experts into working memory as needed.",
+    "topic": "Decoding and inference behavior",
+    "level": "Advanced",
+    "example": "If misses require 80 MB of expert weights per generated token on average, sustaining 10 tokens per second requires 800 MB/s of useful storage reads, before file-system, transfer and compute overhead. Caching hot experts reduces the average miss traffic.",
+    "caveat": "Storage capacity is not memory bandwidth. Cold random reads, routing locality, quantization, RAM page-cache pressure, PCIe transfers and context length determine real speed. Streaming does not reduce the model parameter count or guarantee the same speed as resident weights.",
+    "reference_url": "https://arxiv.org/abs/2601.17063",
+    "notes": "An established inference-systems technique, illustrated by January 2026 FlashMoE and the Atomic Engine documentation. Newly cataloged, not a December 2026 invention. Distinct from CPU offloading and storage-backed KV cache.",
+    "aliases": [
+      "Storage-backed MoE expert streaming",
+      "SSD expert offloading"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "LLM"
+    ],
+    "stages": [
+      "Inference",
+      "Deployment",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0742",
+      "MLD-0392",
+      "MLD-0238",
+      "MLD-0724"
+    ],
+    "source_ids": [
+      "SSD-ATOMIC-ENGINE",
+      "SSD-FLASHMOE-2026"
+    ],
+    "related": [
+      "Mixture of experts",
+      "Expert",
+      "CPU offloading",
+      "Memory bandwidth"
+    ]
+  }
+]

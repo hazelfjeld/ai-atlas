@@ -817,5 +817,19 @@
     "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
     "kind": "Primary technical report",
     "review_status": "Primary abstract or technical report reviewed on 2026-12-16; no independent experiments"
+  },
+  {
+    "id": "SSD-ATOMIC-ENGINE",
+    "title": "Atomic Engine — documented memory tiers and SSD-backed expert weights",
+    "url": "https://github.com/AtomicBot-ai/atomic-engine",
+    "kind": "First-party repository documentation",
+    "review_status": "Primary repository documentation or research abstract reviewed on 2026-12-16; no independent experiments"
+  },
+  {
+    "id": "SSD-FLASHMOE-2026",
+    "title": "Kim et al. — FlashMoE: Reducing SSD I/O Bottlenecks via ML-Based Cache Replacement (January 2026 preprint)",
+    "url": "https://arxiv.org/abs/2601.17063",
+    "kind": "Research paper",
+    "review_status": "Primary repository documentation or research abstract reviewed on 2026-12-16; no independent experiments"
   }
 ]

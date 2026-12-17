@@ -4811,6 +4811,53 @@
       "production_workflow_run_id": 49942290449,
       "githack_workflow_run_id": 49942289949,
       "verification_scope": "Exact main f80a9d9dea6c287df5b3b28242c597961ece2906 passed Cloudflare workflow 49942290449 (production job 153939975769): 589 exact HTTP assets per hostname on three hosts and 8,913 PASS log lines. Catalog/GitHack workflow 49942289949 passed; GitHack job 153933355502 verified MLD-1366 and v5. Edition SHA-256 04ac53c7f14da1f8d18434ac8eb85c08fb157c449ad5f325df5477793393cbed, 3094 UTF-8 bytes; independently recomputed along with original staged batch hash. Direct public retrieval unavailable; certification relies on hosted HTTP and browser logs. No fresh news collection."
+    },
+    {
+      "receipt_type": "catalog_publication",
+      "batch_id": "catalog-publication-20261216-ssd-expert-streaming",
+      "source_batch_id": "atlas-daily-20261124-20261124t141644729z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "303b9e7a31e364d8d430e53d66affe936abffbc2",
+      "source_batch_path": "daily-queue/batches/2026-11-24-atlas-daily-20261124-20261124t141644729z-source-review-a.json",
+      "source_batch_sha256": "6d62a0c544907829fbde3919bbee80efc59621026f2c2c9f946736b6463d8903",
+      "source_batch_bytes": 43293,
+      "edition_date": "2026-12-16",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-16-v6",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:ssd-expert-streaming:2026-11-24"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1367"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Original staged SHA-256 independently verified. Reviewed first-party Atomic Engine documentation and FlashMoE primary preprint abstract. No canonical name/alias collision. No news collection or independent experiment. Historical editions and certified clock retained.",
+      "publication_history": [
+        {
+          "edition": "2026-12-16-v6",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-17T01:29:00Z",
+          "note": "Candidate SHA-256 2cf921628c8252d17cb786d8f63bcbbb0e1e3ebc87371427348035b4f12e1dde; previous verification clock retained."
+        }
+      ]
     }
   ]
 }
