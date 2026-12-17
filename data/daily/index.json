@@ -707,7 +707,7 @@
       "published_at": "2026-12-17T05:21:57Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-17T04:03:09Z",
-  "status": "edition_revision_8_pending_production_verification",
-  "coverage_note": "2026-12-16 v8: Atlas-only near-memory computing guide; no fresh news collection. Pending exact Cloudflare/GitHack/browser checks; revision 7 remains the last production-verified edition."
+  "last_successful_publish_at": "2026-12-17T06:03:26Z",
+  "status": "edition_revision_8_production_verified",
+  "coverage_note": "2026-12-16 v8: Atlas-only near-memory computing guide; no fresh news collection. Exact Cloudflare HTTP/browser and GitHack checks passed; revision 8 is production-verified."
 }
