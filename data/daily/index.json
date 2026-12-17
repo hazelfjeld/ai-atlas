@@ -721,9 +721,17 @@
       "bytes": 5993,
       "sha256": "4b28278e8379203813ec97f987ba130c4de985b5b7a5df78b07aef6bc75f6640",
       "published_at": "2026-12-17T11:41:22Z"
+    },
+    {
+      "date": "2026-12-17",
+      "revision": 3,
+      "path": "data/daily/editions/2026-12-17-v3.json",
+      "bytes": 23466,
+      "sha256": "9486c961d36947a360813bcddcc1f74b63652aee5efd65ff42fefabb73010f3c",
+      "published_at": "2026-12-17T14:23:17Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-17T10:07:31Z",
-  "status": "edition_revision_2_pending_production_verification",
-  "coverage_note": "2026-12-17 v2: Atlas-only Expert co-activation guide, retaining STT-MRAM from v1; no fresh news collection. Pending production verification; previous verified publication clock retained."
+  "last_successful_publish_at": "2026-12-17T13:50:42Z",
+  "status": "edition_revision_3_pending_production_verification",
+  "coverage_note": "2026-12-17 v3: eight source-reviewed reports, two retained Atlas-only concepts, one news and five catalog proposals deferred. Pending production verification; prior verified publication clock retained."
 }

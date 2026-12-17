@@ -5067,8 +5067,8 @@
       "source_batch_bytes": 36392,
       "edition_date": "2026-12-17",
       "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
-      "status": "one_term_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "one_term_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-17-v2",
       "accepted_news_ids": [],
       "source_news_ids": [],
@@ -5100,6 +5100,87 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-17T11:41:22Z",
           "note": "Candidate SHA-256 4b28278e8379203813ec97f987ba130c4de985b5b7a5df78b07aef6bc75f6640; previous verification clock retained."
+        },
+        {
+          "edition": "2026-12-17-v2",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 849018f96c6041b86a1c25cd2b25ca2cca444610 passed Cloudflare workflow 50053078629 attempt 2 (production job 154344366742), including actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 50053078612 passed both catalog and GitHack jobs. Edition SHA-256 4b28278e8379203813ec97f987ba130c4de985b5b7a5df78b07aef6bc75f6640 and original staged batch SHA-256 independently recomputed. Direct production retrieval unavailable; certification relies on successful hosted job steps.",
+          "verified_at": "2026-12-17T13:50:42Z"
+        }
+      ],
+      "production_verified_at": "2026-12-17T13:50:42Z",
+      "production_verified_revision": 2,
+      "last_verified_at": "2026-12-17T13:50:42Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-17&revision=2",
+      "production_commit": "849018f96c6041b86a1c25cd2b25ca2cca444610",
+      "production_workflow_run_id": 50053078629,
+      "githack_workflow_run_id": 50053078612,
+      "verification_scope": "Exact main 849018f96c6041b86a1c25cd2b25ca2cca444610 passed Cloudflare workflow 50053078629 attempt 2 (production job 154344366742), including actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 50053078612 passed both catalog and GitHack jobs. Edition SHA-256 4b28278e8379203813ec97f987ba130c4de985b5b7a5df78b07aef6bc75f6640 and original staged batch SHA-256 independently recomputed. Direct production retrieval unavailable; certification relies on successful hosted job steps."
+    },
+    {
+      "batch_id": "atlas-daily-20261217-140613z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "3ee088a486829e88b0a01c43ac438d5e68e5062c",
+      "source_batch_path": "daily-queue/batches/2026-12-17-atlas-daily-20261217-140613z-source-review-a.json",
+      "source_batch_sha256": "2c8ac18586d20a5e224cd0ca100d5bdf0e8a4eb65598a476add8bf87374d40e0",
+      "source_batch_bytes": 36420,
+      "edition_date": "2026-12-17",
+      "validation_result": "independent_sha256_receipt_reconciliation_full_archive_dedup_primary_sources",
+      "status": "partially_published_8_news_5_catalog_deferred_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-17-v3",
+      "accepted_news_ids": [
+        "ai-news-arxiv-2612-27227",
+        "ai-news-arxiv-2612-27214",
+        "ai-news-arxiv-2612-27149",
+        "ai-news-arxiv-2612-27211",
+        "ai-news-huggingface-tokenizers-v1-0-0-2026-12-16",
+        "ai-news-ggml-org-llama-cpp-v1-2-0",
+        "ai-news-anthropic-arm-model-hardware-standard-2026-12-16",
+        "ai-news-huggingface-diffusers-js-2026-12-15"
+      ],
+      "source_news_ids": [
+        "ai-news:arxiv:2612.27227",
+        "ai-news:arxiv:2612.27214",
+        "ai-news:arxiv:2612.27149",
+        "ai-news:arxiv:2612.27211",
+        "ai-news:huggingface:tokenizers-v1.0.0:2026-12-16",
+        "ai-news:ggml-org:llama.cpp:v1.2.0",
+        "ai-news:anthropic:arm-model-hardware-standard:2026-12-16",
+        "ai-news:huggingface:diffusers-js:2026-12-15"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [
+        "ai-news:unitree:unifolm-wbt-dataset-v3:2026-12-17"
+      ],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:huggingface-tokenizers:v1.0.0:2026-12-16",
+        "tech-proposal:diffusers-js:2026-12-15",
+        "tech-proposal:llamacpp:v1.2.0:2026-12-16",
+        "term-proposal:prediction-powered-inference",
+        "term-proposal:weight-space-sampling:2026-12-17"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [],
+      "resolved_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 8,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 1,
+        "catalog_deferred": 5,
+        "technology_updated": 0
+      },
+      "review_notes": "43 previous staging receipts reconcile. Original new batch SHA-256 and byte count independently verified. Eight primary sources and four arXiv listing dates reviewed. Full immutable archive scanned for matching URLs and IDs. Unitree collection exists but announcement and aggregate figures could not be verified. PPI and weight-space sampling have no exact canonical name or alias collision; require full guide integration and related-ID review. Tokenizers and llama.cpp require existing-profile release updates; Diffusers.js requires distinct runtime profile integration. No catalog claims promoted prematurely; prior certified clock retained.",
+      "publication_history": [
+        {
+          "edition": "2026-12-17-v3",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-17T14:23:17Z",
+          "note": "Candidate SHA-256 9486c961d36947a360813bcddcc1f74b63652aee5efd65ff42fefabb73010f3c, 23466 UTF-8 bytes; prior verified clock retained."
         }
       ]
     }
