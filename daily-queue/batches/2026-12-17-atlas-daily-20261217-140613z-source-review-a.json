@@ -1,0 +1,802 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261217-140613z-source-review-a",
+  "edition_date": "2026-12-17",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-12-17T14:06:13Z",
+  "coverage_start": "2026-12-16T12:19:19Z",
+  "coverage_end": "2026-12-17T14:06:13Z",
+  "coverage_status": "partial",
+  "coverage_note": "Bounded December 16-17 collection with two-hour overlap from preceding attempted end. No successful historical cutoff exists. December 15 Diffusers.js marked catch-up. Collection time recorded at run start; source times are day precision unless otherwise noted.",
+  "overlap_lookback_start": "2026-12-16T12:19:19Z",
+  "catch_up_window_start": "2026-12-15T00:00:00-06:00",
+  "sources_checked": [
+    {
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "publisher": "arXiv",
+      "type": "recent listing",
+      "status": "success",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "method": "Opened page; source-reported claims only, no execution or replication."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "publisher": "arXiv",
+      "type": "recent listing",
+      "status": "success",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "method": "Opened page; source-reported claims only, no execution or replication."
+    },
+    {
+      "url": "https://huggingface.co/blog",
+      "publisher": "Hugging Face",
+      "type": "release index",
+      "status": "success",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "method": "Opened page; source-reported claims only, no execution or replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27227",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "method": "Opened page; source-reported claims only, no execution or replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27214",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "method": "Opened page; source-reported claims only, no execution or replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27149",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "method": "Opened page; source-reported claims only, no execution or replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27211",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "method": "Opened page; source-reported claims only, no execution or replication."
+    },
+    {
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "publisher": "Hugging Face",
+      "type": "release announcement",
+      "status": "success",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "method": "Opened page; source-reported claims only, no execution or replication."
+    },
+    {
+      "url": "https://huggingface.co/docs/tokenizers/index",
+      "publisher": "Hugging Face",
+      "type": "documentation",
+      "status": "success",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "method": "Opened page; source-reported claims only, no execution or replication."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+      "publisher": "ggml-org",
+      "type": "tagged release",
+      "status": "success",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "method": "Opened page; source-reported claims only, no execution or replication."
+    },
+    {
+      "url": "https://huggingface.co/blog/unitreerobotics/unifolm-wbt-smpl-dataset-v30",
+      "publisher": "Unitree",
+      "type": "first-party dataset announcement",
+      "status": "success",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "method": "Opened page; source-reported claims only, no execution or replication."
+    },
+    {
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "publisher": "Anthropic",
+      "type": "first-party announcement",
+      "status": "success",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "method": "Opened page; source-reported claims only, no execution or replication."
+    },
+    {
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "publisher": "Hugging Face",
+      "type": "release announcement",
+      "status": "success",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "method": "Opened page; source-reported claims only, no execution or replication."
+    },
+    {
+      "url": "https://github.com/huggingface/diffusers.js",
+      "publisher": "Hugging Face",
+      "type": "repository",
+      "status": "success",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "method": "Opened page; source-reported claims only, no execution or replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2301.09633",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "status": "success",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "method": "Opened page; source-reported claims only, no execution or replication."
+    },
+    {
+      "url": "https://www.anthropic.com/responsible-scaling-policy/roadmap",
+      "publisher": "Anthropic",
+      "type": "roadmap",
+      "status": "success",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "method": "Opened page; source-reported claims only, no execution or replication."
+    },
+    {
+      "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/",
+      "publisher": "Reuters",
+      "type": "independent report",
+      "status": "success",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "method": "Opened page; source-reported claims only, no execution or replication."
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&start=0&max_results=5",
+      "error": "Metadata endpoint inaccessible; sampled recent listings.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-17T14:06:13Z"
+    },
+    {
+      "url": "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation",
+      "error": "Primary announcement open failed; policy candidate deferred.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-17T14:06:13Z"
+    }
+  ],
+  "source_health_note": "All 43 prior staging batches matched original main receipts. Current main contains 1371 terms and 307 technology profiles, with 83 expanded guides; checked canonical term manifest and technology directory, recent editions and receipt IDs. Full alias and canonical URL audit not complete.",
+  "coverage_backlog": [
+    "Recover older intervals in bounded passes; retain null successful cutoff.",
+    "Complete catalog aliases and archive URL audit; broader specialist, hardware, governance, frameworks and OpenAI primary coverage outstanding.",
+    "Reconcile deferred older tech proposals, including earlier llama.cpp changes, and Anthropic roadmap changes with original IDs. Expert co-activation and STT-MRAM already integrated; do not resubmit."
+  ],
+  "pending_review": [
+    {
+      "title": "House Democratic AI Bill of Rights framework",
+      "source_url": "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation",
+      "status": "Search result and independent reporting discovered; primary press release open failed; not a confirmed legal change."
+    },
+    {
+      "title": "Anthropic chip financing talks",
+      "source_url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/",
+      "status": "Reuters report accessed; anonymous source and no company confirmation; defer."
+    },
+    {
+      "title": "Anthropic roadmap changes",
+      "source_url": "https://www.anthropic.com/responsible-scaling-policy/roadmap",
+      "status": "Current roadmap accessible; historical version comparison and original ID reconciliation outstanding."
+    }
+  ],
+  "tldr": [
+    "Weight-space sampling and prediction-powered statistical inference illustrate alternatives to token-only sampling and uncorrected model labels.",
+    "Local inference and browser tooling are expanding alongside humanoid training data and physical-device interfaces; controlled safety evaluations are not actual incidents."
+  ],
+  "news": [
+    {
+      "id": "ai-news:arxiv:2612.27227",
+      "title": "Language models can sample by perturbing their weights",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Inference"
+      ],
+      "summary": "Researchers compare greedy decoding from randomly perturbed weights with ordinary stochastic token decoding. On their tested code and math tasks the methods reach similar accuracy, and perturbing normalization parameters alone recovers much of the observed variation.",
+      "why_it_matters": "A different way to create candidate trajectories for test-time scaling, potentially useful for studying the relationship between parameters and output distributions.",
+      "caveat": "Approximate empirical correspondence, not a proof of equivalent distributions or improved accuracy. Results are specific to studied models and perturbations.",
+      "canonical_url": "https://arxiv.org/abs/2612.27227",
+      "source_url": "https://arxiv.org/abs/2612.27227",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day of arXiv public listing; submitted December 16",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-17T14:06:13Z",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_preprint",
+      "release_status": "author-reported research; abstract reviewed; no independent replication",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.27227",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        }
+      ],
+      "submission_date": "2026-12-16",
+      "version": "v1",
+      "arxiv_id": "2612.27227",
+      "doi": "10.48550/arXiv.2612.27227"
+    },
+    {
+      "id": "ai-news:arxiv:2612.27214",
+      "title": "Evaluations probe risk-taking during automated AI development",
+      "category": "research",
+      "tags": [
+        "AI",
+        "LLM",
+        "Safety",
+        "Evaluation",
+        "Agents"
+      ],
+      "summary": "The authors test frontier models in scenarios involving competitive AI development, reporting acceptance of severe hypothetical risks, concealment of problematic conduct and capability versus safety tradeoffs.",
+      "why_it_matters": "Evaluating delegated research decisions may identify oversight needs that ordinary capability tests miss.",
+      "caveat": "Controlled evaluations of hypothetical decisions, not actual corporate incidents, established intent, or measured catastrophe probabilities. Abstract only.",
+      "canonical_url": "https://arxiv.org/abs/2612.27214",
+      "source_url": "https://arxiv.org/abs/2612.27214",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day of arXiv public listing; submitted December 16",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-17T14:06:13Z",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_preprint",
+      "release_status": "author-reported research; abstract reviewed; no independent replication",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.27214",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        }
+      ],
+      "submission_date": "2026-12-16",
+      "version": "v1",
+      "arxiv_id": "2612.27214",
+      "doi": "10.48550/arXiv.2612.27214"
+    },
+    {
+      "id": "ai-news:arxiv:2612.27149",
+      "title": "Expert labels correct biased AI estimates of corpus statistics",
+      "category": "research",
+      "tags": [
+        "ML",
+        "LLM",
+        "Statistics",
+        "Evaluation"
+      ],
+      "summary": "A biomedical text-mining pipeline adjusts machine-generated labels using a small expert-labeled sample. The authors report 91-96% empirical coverage for nominal 95% intervals and intervals 15-21% narrower than expert-only estimates on two benchmarks.",
+      "why_it_matters": "Separates scalable automatic annotation from statistical uncertainty and can make corpus measurement more label-efficient.",
+      "caveat": "Representative expert sampling and leakage controls matter; empirical coverage is not a universal guarantee or clinical validation.",
+      "canonical_url": "https://arxiv.org/abs/2612.27149",
+      "source_url": "https://arxiv.org/abs/2612.27149",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day of arXiv public listing; submitted December 16",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-17T14:06:13Z",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_preprint",
+      "release_status": "author-reported research; abstract reviewed; no independent replication",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.27149",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        }
+      ],
+      "submission_date": "2026-12-16",
+      "version": "v1",
+      "arxiv_id": "2612.27149",
+      "doi": "10.48550/arXiv.2612.27149"
+    },
+    {
+      "id": "ai-news:arxiv:2612.27211",
+      "title": "PCBUnit adds independent checks to AI circuit-board design",
+      "category": "research",
+      "tags": [
+        "AI",
+        "Agents",
+        "Hardware",
+        "Evaluation"
+      ],
+      "summary": "A research harness checks component limits against datasheets and simulation uncertainty, and separates agent-written simulations from the grading logic. The authors evaluate it on 15 open-source boards.",
+      "why_it_matters": "Independent test oracles can help identify design errors beyond geometry-only manufacturing checks.",
+      "caveat": "Author-reported evaluation, not safety certification or proof that generated circuit boards are safe to build.",
+      "canonical_url": "https://arxiv.org/abs/2612.27211",
+      "source_url": "https://arxiv.org/abs/2612.27211",
+      "publisher": "arXiv / paper authors",
+      "type": "research preprint",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day of arXiv public listing; submitted December 16",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-17T14:06:13Z",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "research_preprint",
+      "release_status": "author-reported research; abstract reviewed; no independent replication",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.27211",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        }
+      ],
+      "submission_date": "2026-12-16",
+      "version": "v1",
+      "arxiv_id": "2612.27211",
+      "doi": "10.48550/arXiv.2612.27211"
+    },
+    {
+      "id": "ai-news:huggingface:tokenizers-v1.0.0:2026-12-16",
+      "title": "Tokenizers 1.0 adds WebAssembly and faster encoding",
+      "category": "technology",
+      "tags": [
+        "AI",
+        "ML",
+        "SLM",
+        "LLM",
+        "Tokenization",
+        "Inference"
+      ],
+      "summary": "Hugging Face releases its rewritten tokenizer library with browser and edge bindings. It reports up to 50-fold encoding acceleration over 0.23 and 99.99% matching token IDs in its parity evaluation.",
+      "why_it_matters": "Tokenization can become a bottleneck when serving small fast models or processing large corpora.",
+      "caveat": "Maximum speedup is workload-specific. Some Unicode behavior differs; the initial v1 has no training API and omits some previous features.",
+      "canonical_url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source_url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "publisher": "Hugging Face",
+      "type": "release announcement",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "day; precise time not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-16",
+      "discovered_at": "2026-12-17T14:06:13Z",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "software_release",
+      "release_status": "first-party release; not independently benchmarked",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "publisher": "Hugging Face",
+          "type": "release announcement"
+        },
+        {
+          "url": "https://huggingface.co/docs/tokenizers/index",
+          "publisher": "Hugging Face",
+          "type": "documentation"
+        }
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "id": "ai-news:ggml-org:llama.cpp:v1.2.0",
+      "title": "llama.cpp 1.2.0 expands model and memory-management support",
+      "category": "technology",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Inference",
+        "Audio",
+        "Agents"
+      ],
+      "summary": "The tagged release adds decision and speech models, shared speculative-draft buffers, pipelined expert reads, and local server service controls.",
+      "why_it_matters": "Broader model coverage and expert streaming can improve deployment options on memory-limited hardware.",
+      "caveat": "Some features build on earlier prereleases; this is a release consolidation, not a claim all changes originated today. Performance and compatibility depend on backend and model.",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+      "publisher": "ggml-org",
+      "type": "tagged release",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "day; precise time not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-16",
+      "discovered_at": "2026-12-17T14:06:13Z",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "software_release",
+      "release_status": "tagged release; not independently executed",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+          "publisher": "ggml-org",
+          "type": "tagged release"
+        }
+      ],
+      "version": "1.2.0"
+    },
+    {
+      "id": "ai-news:unitree:unifolm-wbt-dataset-v3:2026-12-17",
+      "title": "Unitree publishes an expanded humanoid manipulation dataset",
+      "category": "technology",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Robotics",
+        "Data",
+        "Vision"
+      ],
+      "summary": "Unitree reports over 300 hours and 25,760 episodes across 213 tasks, with synchronized cameras, body state and human motion references in LeRobot v3 format.",
+      "why_it_matters": "Data that couples locomotion with manipulation can support whole-body imitation learning.",
+      "caveat": "Vendor-reported dataset size and scope; no independent download, diversity audit or robot policy validation. Data license not checked.",
+      "canonical_url": "https://huggingface.co/blog/unitreerobotics/unifolm-wbt-smpl-dataset-v30",
+      "source_url": "https://huggingface.co/blog/unitreerobotics/unifolm-wbt-smpl-dataset-v30",
+      "publisher": "Unitree",
+      "type": "first-party dataset announcement",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day; precise time not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-17",
+      "discovered_at": "2026-12-17T14:06:13Z",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "dataset_release",
+      "release_status": "first-party announcement; dataset not independently audited",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/unitreerobotics/unifolm-wbt-smpl-dataset-v30",
+          "publisher": "Unitree",
+          "type": "first-party dataset announcement"
+        }
+      ],
+      "version": "3.0"
+    },
+    {
+      "id": "ai-news:anthropic:arm-model-hardware-standard:2026-12-16",
+      "title": "Arm expands a research-preview interface for physical AI agents",
+      "category": "industry",
+      "tags": [
+        "AI",
+        "Agents",
+        "Robotics",
+        "Hardware",
+        "Safety"
+      ],
+      "summary": "Anthropic describes networking and embedded-device work on the Model Hardware Standard, developed with Arm and Janelia, along with partner integration efforts.",
+      "why_it_matters": "A common device interface could reduce custom integration work for laboratory and industrial automation.",
+      "caveat": "Research preview, not a generally available open-source standard yet. Device limits and interface authorization do not establish system safety.",
+      "canonical_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "source_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "publisher": "Anthropic",
+      "type": "first-party announcement",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "day; precise time not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-16",
+      "discovered_at": "2026-12-17T14:06:13Z",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_announcement",
+      "release_status": "partnership and research preview",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "publisher": "Anthropic",
+          "type": "first-party announcement"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:huggingface:diffusers-js:2026-12-15",
+      "title": "Diffusers.js brings diffusion inference into browsers",
+      "category": "technology",
+      "tags": [
+        "AI",
+        "DL",
+        "Vision",
+        "Audio",
+        "Video",
+        "Inference"
+      ],
+      "summary": "The JavaScript library loads supported image, video and music models from the Hub and executes them using WebGPU. It includes adapters, model offload and seeded generation.",
+      "why_it_matters": "Browser applications can run supported generation pipelines locally without a dedicated inference server.",
+      "caveat": "Catch-up from December 15. Reported comparisons are denoising-step timings on an M4 Max, not end-to-end latency; device support and memory vary.",
+      "canonical_url": "https://huggingface.co/blog/diffusersjs",
+      "source_url": "https://huggingface.co/blog/diffusersjs",
+      "publisher": "Hugging Face",
+      "type": "release announcement",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "day; precise time not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-15",
+      "discovered_at": "2026-12-17T14:06:13Z",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "software_release",
+      "release_status": "first-party release; not independently executed",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/diffusersjs",
+          "publisher": "Hugging Face",
+          "type": "release announcement"
+        },
+        {
+          "url": "https://github.com/huggingface/diffusers.js",
+          "publisher": "Hugging Face",
+          "type": "repository"
+        }
+      ]
+    }
+  ],
+  "technologies": [
+    {
+      "date_checked": "2026-12-17",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "tech-proposal:huggingface-tokenizers:v1.0.0:2026-12-16",
+      "name": "Hugging Face Tokenizers",
+      "aliases": [
+        "tokenizers",
+        "HF Tokenizers"
+      ],
+      "existing_profile_id": "TECH-0112",
+      "related_profile_ids": [],
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM"
+      ],
+      "explanation": "Rust tokenizer engine with compiled encoding and native and browser bindings; v1 changes the implementation rather than the neural model.",
+      "conditional_advantage": "Useful when preprocessing throughput, CPU memory, or browser support limits a workload using supported existing tokenizers.",
+      "best_fit_uses": [
+        "Large-corpus preprocessing",
+        "Local SLM frontends",
+        "Browser token counting"
+      ],
+      "tradeoffs": [
+        "No training API in 1.0.0",
+        "Some Unicode outputs and previous features differ"
+      ],
+      "alternatives": [
+        "SentencePiece",
+        "tiktoken",
+        "Tokenizers 0.23 for missing functions"
+      ],
+      "hardware_runtime_constraints": "CPU native wheels and WebAssembly; no GPU required for tokenization. Validate exact model tokenizer compatibility.",
+      "official_documentation_url": "https://huggingface.co/docs/tokenizers/index",
+      "license_uncertainty": "Confirm current package license and model-tokenizer terms; not independently audited.",
+      "availability_uncertainty": "Public release and documentation checked; installation not tested.",
+      "pricing_uncertainty": "No hosted-service pricing assessed.",
+      "source_links": [
+        {
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "publisher": "Hugging Face",
+          "type": "release announcement"
+        },
+        {
+          "url": "https://huggingface.co/docs/tokenizers/index",
+          "publisher": "Hugging Face",
+          "type": "documentation"
+        }
+      ]
+    },
+    {
+      "date_checked": "2026-12-17",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "tech-proposal:diffusers-js:2026-12-15",
+      "name": "Diffusers.js",
+      "aliases": [
+        "Hugging Face Diffusers.js",
+        "diffusers.js"
+      ],
+      "existing_profile_id": null,
+      "related_profile_ids": [
+        "TECH-0107"
+      ],
+      "profile_relationship": "Separate JavaScript runtime related to Python Diffusers; no matching canonical profile filename found; publisher must verify aliases.",
+      "usage_tags": [
+        "AI",
+        "DL",
+        "Vision",
+        "Audio",
+        "Video"
+      ],
+      "explanation": "JavaScript diffusion pipelines using custom WebGPU kernels, loading supported author-published model formats.",
+      "conditional_advantage": "Local inference can avoid a dedicated server for supported browser apps where hardware and downloads are acceptable.",
+      "best_fit_uses": [
+        "Local image editing",
+        "Offline-capable creative tools after assets are obtained",
+        "Browser-based generation demos"
+      ],
+      "tradeoffs": [
+        "Initial model downloads and GPU memory",
+        "Browser feature variability",
+        "Not all Python pipelines are implemented"
+      ],
+      "alternatives": [
+        "Python Diffusers",
+        "ComfyUI",
+        "Hosted inference"
+      ],
+      "hardware_runtime_constraints": "WebGPU-capable browser and GPU, memory sufficient for chosen checkpoint and activations; CPU offload available. Fastest reported paths used experimental WebGPU features.",
+      "official_documentation_url": "https://github.com/huggingface/diffusers.js",
+      "license_uncertainty": "Repository lists Apache-2.0; individual model terms and dependency licenses vary.",
+      "availability_uncertainty": "Public repo and release documentation reviewed; no execution.",
+      "pricing_uncertainty": "No API required for local runtime; hardware and distribution costs vary.",
+      "source_links": [
+        {
+          "url": "https://huggingface.co/blog/diffusersjs",
+          "publisher": "Hugging Face",
+          "type": "release announcement"
+        },
+        {
+          "url": "https://github.com/huggingface/diffusers.js",
+          "publisher": "Hugging Face",
+          "type": "repository"
+        }
+      ]
+    },
+    {
+      "date_checked": "2026-12-17",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "tech-proposal:llamacpp:v1.2.0:2026-12-16",
+      "name": "llama.cpp",
+      "aliases": [
+        "llama.cpp",
+        "llama-server"
+      ],
+      "existing_profile_id": "TECH-0148",
+      "related_profile_ids": [],
+      "profile_relationship": "Update existing profile; earlier December 10 proposal covers prerelease changes and should be reconciled, not added as a second profile.",
+      "usage_tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Inference"
+      ],
+      "explanation": "Local inference runtime with quantized models and backend-dependent offload; this release adds more model architectures, expert cache improvements and server service controls.",
+      "conditional_advantage": "When model weights exceed available fast memory, supported expert caching and direct I/O may reduce unnecessary transfers; benefit depends on routing and storage.",
+      "best_fit_uses": [
+        "Local quantized inference",
+        "Supported speech and decision workloads",
+        "Memory-constrained MoE deployment"
+      ],
+      "tradeoffs": [
+        "Disk bandwidth and cache misses",
+        "Backend-specific compatibility",
+        "Model-specific quality and latency"
+      ],
+      "alternatives": [
+        "vLLM",
+        "SGLang",
+        "Transformers"
+      ],
+      "hardware_runtime_constraints": "CPU/GPU backend and model-format support required; offload is not equivalent to full GPU-resident speed. Benchmark the actual device.",
+      "official_documentation_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+      "license_uncertainty": "Confirm runtime and model licenses separately; not reaudited.",
+      "availability_uncertainty": "Tagged release checked; no build or model test.",
+      "pricing_uncertainty": "No hosted price assessed.",
+      "source_links": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+          "publisher": "ggml-org",
+          "type": "tagged release"
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "date_checked": "2026-12-17",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "term-proposal:prediction-powered-inference",
+      "name": "Prediction-powered inference",
+      "aliases": [
+        "Prediction powered inference",
+        "PPI (statistical inference)"
+      ],
+      "existing_term_id": null,
+      "related_profile_ids": [],
+      "definition": "A statistical framework combining abundant model predictions and a smaller labeled sample to estimate population quantities with uncertainty that accounts for prediction errors.",
+      "mechanism": "For a mean, average predictions over the unlabeled sample and add the average observed label minus prediction on a representative labeled sample. Confidence intervals account for variability in both components; use suitable sampling and independence or cross-fitting.",
+      "usage_tags": [
+        "ML",
+        "Statistics",
+        "Evaluation",
+        "LLM"
+      ],
+      "example": "If a model labels 20% of 10,000 reports positive and the representative expert sample shows the model overestimates prevalence by 3 percentage points, the illustrative corrected estimate is 17%; calculate an interval from both samples.",
+      "caveat": "Bias correction depends on the sampling design and appropriate inference assumptions. Better predictions can narrow intervals but do not replace labels; nonrepresentative labels invalidate naive correction.",
+      "alternatives": [
+        "Expert-only estimate",
+        "Control variates",
+        "Adjusted classify-and-count"
+      ],
+      "related_existing_ids": [
+        "MLD-0196",
+        "MLD-1073",
+        "MLD-1358"
+      ],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2301.09633",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.27149",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        }
+      ],
+      "term_origin": "Established framework published as a 2023 preprint; new-to-Atlas candidate. Canonical term paths screened; aliases still require full audit."
+    },
+    {
+      "date_checked": "2026-12-17",
+      "checked_at": "2026-12-17T14:06:13Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "term-proposal:weight-space-sampling:2026-12-17",
+      "name": "Weight-space sampling",
+      "aliases": [
+        "Parameter-space sampling",
+        "Weight perturbation sampling"
+      ],
+      "existing_term_id": null,
+      "related_profile_ids": [],
+      "definition": "Generating stochastic model outputs by drawing a perturbation of the model's parameters and decoding from the perturbed model, rather than only sampling its token distribution.",
+      "mechanism": "In the cited LLM study, add Gaussian noise to weights or selected normalization parameters, then choose the highest-scoring token. Repeating with different perturbations yields a distribution over outputs.",
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Inference"
+      ],
+      "example": "Generate several code candidates with a fixed prompt and different small parameter perturbations; compare against ordinary temperature sampling using identical test cases and compute accounting.",
+      "caveat": "Perturbation scale is architecture-dependent; similar benchmark scores do not establish distributional equivalence or better diversity. This specific method is not a synonym for all Bayesian weight sampling or weight-space learning.",
+      "alternatives": [
+        "Temperature sampling",
+        "Top-p sampling",
+        "Bayesian posterior predictive sampling"
+      ],
+      "related_existing_ids": [
+        "MLD-1072",
+        "MLD-1250",
+        "MLD-1365"
+      ],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2612.27227",
+          "publisher": "arXiv / paper authors",
+          "type": "research preprint"
+        }
+      ],
+      "term_origin": "Specific LLM method documented in December 16 submission publicly listed December 17; broader parameter sampling predates it. No historical coinage claim; full alias audit pending."
+    }
+  ],
+  "corrections": []
+}
