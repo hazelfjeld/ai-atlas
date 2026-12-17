@@ -59,7 +59,7 @@ test('desktop search shares width with the working script-free fallback and keep
     const html = fs.readFileSync(path.join(root, file), 'utf8');
     const header = html.split('<header class="topbar">')[1]?.split('</header>')[0];
     assert.ok(header, file);
-    assert.ok(header.includes('<a class="topbar-status" href="#/sources"><span></span>Curated collection</a><form class="global-search"'), 'collection link remains reachable before search in DOM order');
+    assert.ok(header.includes('<a class="topbar-status" href="#/sources"><span aria-hidden="true"></span>Curated collection</a><form class="global-search"'), 'collection link remains reachable before search in DOM order');
     assert.equal((header.match(/class="topbar-status"/g) || []).length, 1);
     assert.equal((header.match(/id="global-search"/g) || []).length, 1);
     assert.equal((header.match(/class="global-search nojs-catalog-link"/g) || []).length, 1);

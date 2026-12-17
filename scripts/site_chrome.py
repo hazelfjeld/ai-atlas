@@ -371,13 +371,21 @@ def render_desktop_rail(prefix, links, secondary, *, desktop_classes="site-chrom
             + brand + context + primary + secondary + ('</div>' if discover else '') + bottom + '</nav>')
 
 
+def render_workspace_collection_link(prefix, *, discover=False):
+    """Render the native coverage shortcut before search, using the shared route."""
+    assert prefix in ("", "../")
+    assert not discover or prefix == ""
+    href = '#/sources' if discover else prefix + 'index.html#/sources'
+    return '<a class="topbar-status" href="' + href + '"><span aria-hidden="true"></span>Curated collection</a>'
+
+
 def render_directory_nav(prefix, selected, *, mobile_classes="directory-mobile-topbar site-mobile-chrome",
                          details_classes="site-mobile-chrome__nav", details_id="directory-mobile-nav",
                          toggle_classes="site-mobile-chrome__toggle", menu_classes="site-mobile-chrome__menu",
                          search_classes="site-mobile-chrome__search", icon_classes="site-mobile-chrome__search-icon",
                          search_label_classes="site-mobile-chrome__search-placeholder",
                          desktop_classes="site-chrome term-nav", labeled=True, current_kind="page", page_label=None, mobile_brand=False, native_secondary=False, mobile_secondary=False, secondary_current=None, topbar_title=None, rail_bottom=False, first_paint_context=False,
-                         include_search=True, mobile_only=False, canonical_research=False):
+                         include_search=True, mobile_only=False, canonical_research=False, native_collection=False):
     """One script-free site header, with only page-specific shell classes configurable."""
     assert prefix in ("", "../")
     assert selected is None or selected in {name for _, name in DESTINATIONS}
@@ -405,7 +413,7 @@ def render_directory_nav(prefix, selected, *, mobile_classes="directory-mobile-t
         '"><span aria-hidden="true">☰</span></summary>'
         '<nav class="' + menu_classes + '" aria-label="AI Updates sections">' + mobile_wordmark + links +
         (render_mobile_secondary_nav(prefix, secondary_current, canonical_research=canonical_research) if mobile_secondary else '') + '</nav></details>' + title +
-        mobile_search + '</div>'
+        (render_workspace_collection_link(prefix) if include_search and native_collection else '') + mobile_search + '</div>'
     )
     desktop = render_desktop_rail(
         prefix, links,
@@ -497,7 +505,7 @@ def render_standalone_nav(path):
         page_label=page_title, topbar_title=page_title,
         mobile_brand=True, native_secondary=True, mobile_secondary=True,
         secondary_current=secondary_current, rail_bottom=True,
-        canonical_research=True, first_paint_context=True,
+        canonical_research=True, first_paint_context=True, native_collection=True,
     )
     # All native and reference rails now use the same first-paint component
     # boundary. Keep each page's article landmark outside this navigation.
@@ -774,6 +782,9 @@ def normalize_discover_sidebar(html, term_count, tech_count):
         r'<footer class="main-footer site-chrome__footer">[\s\S]*?</footer>',
         lambda match: group_editorial_footer(match.group(0)), normalized)
     assert count == 1, 'Discover global footer missing or duplicated'
+    normalized, count = re.subn(r'<a class="topbar-status" href="#/sources">.*?</a>',
+        lambda _: render_workspace_collection_link("", discover=True), normalized, flags=re.S)
+    assert count == 1, 'Missing or duplicated Discover coverage shortcut'
     normalized = ensure_shared_theme_bootstrap(normalized)
     return sync_discover_hash_context(normalized)
 

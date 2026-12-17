@@ -14,3 +14,17 @@ test('native workspace context reuses the existing safe coverage destination onc
 test('one header context style preserves narrow layout and embeds in offline',()=>{
  const style=css.split('/* atlas-workspace-collection-context:begin */')[1].split('/* atlas-workspace-collection-context:end */')[0];assert.match(style,/:is\(\.app-shell \.topbar,\.site-mobile-chrome\) > \.topbar-status\{\s*display:none/);assert.match(style,/@media \(min-width:1201px\)/);assert.match(style,/focus-visible/);const offline=fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8');assert.ok(offline.includes(css));assert.ok(offline.includes(js));
 });
+
+test('top-level native workspaces have one coverage shortcut before search at first paint',()=>{
+ const routes=['whats-new.html','research.html','playbooks.html','games.html','catalog-review.html','hardware-review.html','technologies.html','demo.html'];
+ const link='<a class="topbar-status" href="index.html#/sources"><span aria-hidden="true"></span>Curated collection</a>';
+ for(const route of routes){
+  const page=fs.readFileSync(route,'utf8'),start=page.indexOf('class="site-mobile-chrome__title"'),end=page.indexOf('</div>',start),header=page.slice(start,end);
+  assert.equal((header.match(/class="topbar-status"/g)||[]).length,1,route);
+  assert.ok(header.includes(link)&&header.indexOf(link)<header.indexOf('data-search-route'),route);
+ }
+ const discover=fs.readFileSync('index.html','utf8');assert.equal((discover.match(/class="topbar-status"/g)||[]).length,1);
+ assert.ok(discover.includes('<a class="topbar-status" href="#/sources"><span aria-hidden="true"></span>Curated collection</a>'));
+ // The generated detail-page migration is separate; retain the existing runtime recovery.
+ for(const route of ['about.html','terms/index.html','technology/index.html','terms/MLD-1370-stt-mram.html','technology/TECH-0001-adversarial-robustness-toolbox.html'])assert.ok(!fs.readFileSync(route,'utf8').includes('class="topbar-status"'));
+});
