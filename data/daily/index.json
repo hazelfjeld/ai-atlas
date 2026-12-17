@@ -715,7 +715,7 @@
       "published_at": "2026-12-17T09:29:18Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-17T06:03:26Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-17 v1: Atlas-only STT-MRAM guide; no fresh news collection. Pending exact Cloudflare/GitHack/browser checks; December 16 revision 8 remains the last production-verified edition."
+  "last_successful_publish_at": "2026-12-17T10:07:31Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-17 v1: Atlas-only STT-MRAM guide; no fresh news collection. Exact Cloudflare HTTP/browser and GitHack checks passed; revision 1 is production-verified."
 }
