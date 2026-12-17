@@ -691,7 +691,7 @@
       "published_at": "2026-12-17T01:29:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-17T01:01:37Z",
-  "status": "edition_revision_6_pending_production_verification",
-  "coverage_note": "2026-12-16 v6 candidate: one Atlas-only technique. Last certified news-bearing edition is revision 3; last certified catalog-only edition is revision 5. No fresh collection."
+  "last_successful_publish_at": "2026-12-17T02:11:18Z",
+  "status": "edition_revision_6_production_verified",
+  "coverage_note": "2026-12-16 v6 production-verified: one Atlas-only technique. Last certified news-bearing edition is revision 3; last certified catalog-only edition is revision 6. No fresh collection."
 }
