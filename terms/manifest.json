@@ -1551,7 +1551,7 @@
   },
   "MLD-0311": {
     "path": "terms/MLD-0311-diffusion-model.html",
-    "sha256": "9a2887b779afa10de5fbf99027a9c131cc4331c0b30342632729ec2671e5db21",
+    "sha256": "1922e3bd5e7ede2229f264486f3e0719c83cc769a1afcdd741424cd132474380",
     "expanded": false
   },
   "MLD-0312": {
@@ -1991,7 +1991,7 @@
   },
   "MLD-0399": {
     "path": "terms/MLD-0399-exposure-bias.html",
-    "sha256": "c8fbd8e61d7b932ee6348457d918980b24d72dac5132be86cd054535a1449d7c",
+    "sha256": "16f7b67a3f52a3a4f75fe3b996ca949883a06bc08d4c5423d21dee6dc2e4c81b",
     "expanded": false
   },
   "MLD-0400": {
@@ -3021,7 +3021,7 @@
   },
   "MLD-0605": {
     "path": "terms/MLD-0605-key-value-cache.html",
-    "sha256": "9a89bce35f72d8eaddf55b6cd0165a628b5ef87b15d1d9c55da750f6798041d8",
+    "sha256": "1e3621964d9a0ed874e7f7f119e9864f33f323d2221016717ced6029cdb08d10",
     "expanded": false
   },
   "MLD-0606": {
@@ -5406,7 +5406,7 @@
   },
   "MLD-1082": {
     "path": "terms/MLD-1082-scheduled-sampling.html",
-    "sha256": "23e9c64fdc76e4f70e69108cd6e247dbc5e782a673ff99ca0932a6f3f1f4dee3",
+    "sha256": "f46515e3d365d8d9c3080dda35e649a60c84ba009919c7e91f1399886cc5a13f",
     "expanded": false
   },
   "MLD-1083": {
@@ -6061,7 +6061,7 @@
   },
   "MLD-1213": {
     "path": "terms/MLD-1213-teacher-forcing.html",
-    "sha256": "9daf2028b737d083fb72c9de5f18d85e9637b2cc00ae0c9b4f9fcdd6912efe3e",
+    "sha256": "338e584b9e44bd8e1d0172f02b346c9a3b9edc29653c1d9adf2039cfd5b06b63",
     "expanded": false
   },
   "MLD-1214": {
@@ -6686,7 +6686,7 @@
   },
   "MLD-1338": {
     "path": "terms/MLD-1338-world-model.html",
-    "sha256": "67cdcf13476bcacc9016c89f0193a04be8ccd96879d0c92a89ef13dcd0a56b59",
+    "sha256": "0d83157bb8afe29fb5de835f3819ab2fe9ddda29d414892041f0d25551d05f0c",
     "expanded": false
   },
   "MLD-1339": {
@@ -6832,6 +6832,11 @@
   "MLD-1367": {
     "path": "terms/MLD-1367-ssd-backed-expert-streaming.html",
     "sha256": "0e91e83130a21e38d43c7bfd6d1e529691b0ad8a4fde82df515afca04dc5b8fe",
+    "expanded": true
+  },
+  "MLD-1368": {
+    "path": "terms/MLD-1368-self-forcing.html",
+    "sha256": "6b193c33a93a42a74ef951a873b9c19f677e6225d8ac1bd41c0b3b32db05671d",
     "expanded": true
   }
 }

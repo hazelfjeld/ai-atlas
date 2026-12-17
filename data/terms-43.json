@@ -1,0 +1,48 @@
+[
+  {
+    "id": "MLD-1368",
+    "term": "Self Forcing",
+    "definition": "A training method for autoregressive video diffusion in which a student generates its own preceding frames during training and is supervised on the resulting sequence, reducing the mismatch between training context and inference context.",
+    "topic": "Generative models",
+    "level": "Advanced",
+    "example": "If a synthesized first video chunk shifts a moving object slightly, the student learns to generate the next chunk using that imperfect generated history rather than a clean reference chunk. A video-level objective evaluates the resulting rollout.",
+    "caveat": "Self-generated context can still accumulate errors; the method does not guarantee stable physics, action consistency or indefinite temporal coherence. Rollout training has additional compute and memory costs, and the effect of truncating gradients must be measured.",
+    "reference_url": "https://arxiv.org/abs/2506.08009",
+    "notes": "Named video-diffusion training method introduced in June 2025 and published at NeurIPS 2025. Newly cataloged, not a December 2026 invention. Not a synonym for all training on generated histories.",
+    "aliases": [
+      "Self Forcing training"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "Generative AI",
+      "Vision"
+    ],
+    "stages": [
+      "Training",
+      "Inference",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-1213",
+      "MLD-0399",
+      "MLD-1082",
+      "MLD-0311",
+      "MLD-0605",
+      "MLD-1338"
+    ],
+    "source_ids": [
+      "SF-HUANG-2025",
+      "SF-NEURIPS-2025"
+    ],
+    "related": [
+      "Teacher forcing",
+      "Exposure bias",
+      "Scheduled sampling",
+      "Diffusion model",
+      "Key-value cache",
+      "World model"
+    ]
+  }
+]

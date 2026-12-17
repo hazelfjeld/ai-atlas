@@ -4052,5 +4052,45 @@
         "https://arxiv.org/abs/2601.17063"
       ]
     ]
+  },
+  "MLD-1368": {
+    "reviewed_on": "2026-12-16",
+    "prerequisites": [
+      "MLD-0311",
+      "MLD-1213",
+      "MLD-0399"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "Train a causal video diffusion student by generating earlier frames or chunks autoregressively, then condition subsequent denoising on those generated outputs. The original method caches past keys and values, uses a few denoising steps, and limits gradient propagation through the rollout to control cost. A sequence-level distribution objective supervises the generated video as a whole. This targets exposure bias: at inference the student has no ground-truth past frames."
+      ],
+      [
+        "When to use it",
+        "Consider the method when a causal video generator must stream or extrapolate and teacher-forced training leaves it brittle to imperfect previous outputs. Compare matched model size, context length, sampling steps and training compute against teacher-forced or other causal baselines."
+      ],
+      [
+        "Worked example",
+        "If a synthesized first video chunk shifts a moving object slightly, the student learns to generate the next chunk using that imperfect generated history rather than a clean reference chunk. A video-level objective evaluates the resulting rollout. This example is illustrative, not a benchmark. The model need not reconstruct the exact clean reference history; a whole-video objective can encourage plausible coherent motion despite a changed generated prefix."
+      ],
+      [
+        "Related methods",
+        "Teacher forcing supplies reference previous states during training. Scheduled sampling mixes model predictions with references; Self Forcing is a specific rollout-and-video-supervision method, not simply a new name for scheduled sampling. Diffusion denoising steps operate within a frame or chunk; autoregressive rollout operates across chunks. The rolling KV cache is an inference-efficiency mechanism, not the source of the training signal."
+      ],
+      [
+        "Limitations and validation",
+        "Self-generated context can still accumulate errors; the method does not guarantee stable physics, action consistency or indefinite temporal coherence. Rollout training has additional compute and memory costs, and the effect of truncating gradients must be measured. Evaluate short and long rollouts separately, including temporal consistency, object identity, action or prompt fidelity, motion realism and latency. Report the GPU, resolution, chunk length, context window and sampling steps. The original paper reports streaming results under its evaluated settings; they do not establish universal real-time performance."
+      ]
+    ],
+    "citations": [
+      [
+        "Huang et al. — Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion (2025)",
+        "https://arxiv.org/abs/2506.08009"
+      ],
+      [
+        "NeurIPS 2025 — Self Forcing conference publication",
+        "https://papers.nips.cc/paper_files/paper/2025/hash/f4823f831af67a3ef15e41a85434422a-Abstract-Conference.html"
+      ]
+    ]
   }
 }

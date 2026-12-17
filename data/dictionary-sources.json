@@ -831,5 +831,19 @@
     "url": "https://arxiv.org/abs/2601.17063",
     "kind": "Research paper",
     "review_status": "Primary repository documentation or research abstract reviewed on 2026-12-16; no independent experiments"
+  },
+  {
+    "id": "SF-HUANG-2025",
+    "title": "Huang et al. — Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion (2025)",
+    "url": "https://arxiv.org/abs/2506.08009",
+    "kind": "Research paper",
+    "review_status": "Primary research abstract reviewed on 2026-12-16; no independent experiments"
+  },
+  {
+    "id": "SF-NEURIPS-2025",
+    "title": "NeurIPS 2025 — Self Forcing conference publication",
+    "url": "https://papers.nips.cc/paper_files/paper/2025/hash/f4823f831af67a3ef15e41a85434422a-Abstract-Conference.html",
+    "kind": "Conference proceedings",
+    "review_status": "Primary research abstract reviewed on 2026-12-16; no independent experiments"
   }
 ]

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-16",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-17T03:26:00Z",
+  "coverage": {
+    "start": "2026-12-17T03:26:00Z",
+    "end": "2026-12-17T03:26:00Z",
+    "status": "partial",
+    "note": "Atlas-only review of one previously deferred technique; no fresh news collection or independent experiments. December 16 revision 3 retains the eight reviewed reports.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/2506.08009",
+        "publisher": "Huang et al. — Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion (2025)",
+        "type": "Research paper",
+        "status": "success",
+        "checked_at": "2026-12-17T03:26:00Z",
+        "method": "Primary research abstract reviewed; no independent experiments."
+      },
+      {
+        "url": "https://papers.nips.cc/paper_files/paper/2025/hash/f4823f831af67a3ef15e41a85434422a-Abstract-Conference.html",
+        "publisher": "NeurIPS 2025 — Self Forcing conference publication",
+        "type": "Conference proceedings",
+        "status": "success",
+        "checked_at": "2026-12-17T03:26:00Z",
+        "method": "Primary research abstract reviewed; no independent experiments."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds a guide to Self Forcing, a method for training autoregressive video diffusion on generated history.",
+    "No outside-world news was collected; December 16 revision 3 contains the eight reviewed reports."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1368",
+      "title": "Self Forcing",
+      "summary": "A training method for autoregressive video diffusion in which a student generates its own preceding frames during training and is supervised on the resulting sequence, reducing the mismatch between training context and inference context.",
+      "category": "training",
+      "tags": [
+        "Atlas",
+        "Video",
+        "Training",
+        "Generative AI"
+      ],
+      "why_it_matters": "Training on generated history targets the mismatch encountered when a streaming generator must condition on imperfect prior outputs.",
+      "caveat": "Self-generated context can still accumulate errors; the method does not guarantee stable physics, action consistency or indefinite temporal coherence. Rollout training has additional compute and memory costs, and the effect of truncating gradients must be measured.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2506.08009",
+      "publication_date": "2025-06-09",
+      "event_date": null,
+      "discovered_at": "2026-11-07T14:21:33.611Z",
+      "added_to_atlas_at": "2026-12-17T03:26:00Z",
+      "catalog_path": "terms/MLD-1368-self-forcing.html",
+      "source_record_id": "term-proposal:self-forcing:2026-11-07"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}
