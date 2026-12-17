@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-16",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-16T21:32:53Z",
+  "coverage": {
+    "start": "2026-12-16T21:32:53Z",
+    "end": "2026-12-16T21:32:53Z",
+    "status": "partial",
+    "note": "Atlas-only review of one previously deferred established concept. No fresh news collection, no independent experiments; collector cutoff unchanged. December 16 revision 3 retains the eight reviewed reports.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/2307.15593",
+        "publisher": "Kuditipudi et al. — Robust Distortion-free Watermarks for Language Models (2023 preprint)",
+        "type": "Research paper",
+        "status": "success",
+        "checked_at": "2026-12-16T21:32:53Z",
+        "method": "Primary abstract or technical report reviewed; no independent experiments."
+      },
+      {
+        "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "publisher": "Mistral — Keyrings and TextOrca (December 2, 2026)",
+        "type": "Primary technical report",
+        "status": "success",
+        "checked_at": "2026-12-16T21:32:53Z",
+        "method": "Primary abstract or technical report reviewed; no independent experiments."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds an expanded guide to distortion-free watermarking, an established approach to generation provenance.",
+    "No new outside-world news was collected; December 16 revision 3 contains the eight reviewed reports."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1366",
+      "title": "Distortion-free watermarking",
+      "summary": "A generation watermark that uses keyed randomness to embed statistical evidence while preserving the target sampling distribution under the scheme’s stated assumptions.",
+      "category": "inference",
+      "tags": [
+        "Atlas",
+        "LLM",
+        "Safety",
+        "Inference"
+      ],
+      "why_it_matters": "A provider can seek detectable provenance evidence without directly changing next-token probabilities. The exact preservation and detection guarantees depend on the construction.",
+      "caveat": "Distribution preservation is conditional on the scheme’s randomness and generation assumptions. Reused keys or contexts can reduce diversity; low-entropy text, edits and adaptive attacks can reduce detection power. A positive result is statistical evidence, not proof of authorship; a negative result is not proof of human origin.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2307.15593",
+      "publication_date": "2023-07-28",
+      "event_date": null,
+      "discovered_at": "2026-12-04T14:15:51.899Z",
+      "added_to_atlas_at": "2026-12-16T21:32:53Z",
+      "catalog_path": "terms/MLD-1366-distortion-free-watermarking.html",
+      "source_record_id": "term-proposal:distortion-free-watermarking:2026-12-04"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

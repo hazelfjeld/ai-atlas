@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1365,
+    "terms": 1366,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -460,6 +460,13 @@
         "sha256": "a597a6b8fad4a2469cc8887042aaee411130c16ad316e098ff8844be2667092f",
         "kind": "terms",
         "count": 2
+      },
+      {
+        "path": "data/terms-41.json",
+        "bytes": 1902,
+        "sha256": "d006f27e1f93424a7328858c05f5396e3bcf618872a58acd49101b24058afaf2",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -471,8 +478,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 27643,
-      "sha256": "7933d3bc5ef7bfd7ac240726554dd639d105fd1ef05124d62fd6114ab0f77894"
+      "bytes": 28307,
+      "sha256": "3eee0df792463c4c179b3ee3329ce7e228a988877bd253dac3ea095841c4de0c"
     },
     {
       "path": "data/technology-sources.json",
@@ -527,10 +534,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1365,
-    "linked_term_count": 1365,
-    "detailed_page_count": 77,
-    "editorially_reviewed_guide_count": 77,
+    "imported_term_count": 1366,
+    "linked_term_count": 1366,
+    "detailed_page_count": 78,
+    "editorially_reviewed_guide_count": 78,
     "reviewed_on": "2026-12-16",
     "page_manifest": "terms/manifest.json"
   },
@@ -738,6 +745,13 @@
         "date_added": "2026-12-16",
         "source_checked_on": "2026-12-16",
         "review_scope": "Primary references and canonical names/aliases independently checked. No independent experiments. Pending production verification."
+      },
+      {
+        "id": "MLD-1366",
+        "source_proposal_id": "term-proposal:distortion-free-watermarking:2026-12-04",
+        "date_added": "2026-12-16",
+        "source_checked_on": "2026-12-16",
+        "review_scope": "Original 2023 primary abstract and December 2, 2026 technical report reviewed; canonical names and aliases checked. No independent experiments. Pending production verification."
       }
     ]
   }

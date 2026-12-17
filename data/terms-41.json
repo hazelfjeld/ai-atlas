@@ -1,0 +1,44 @@
+[
+  {
+    "id": "MLD-1366",
+    "term": "Distortion-free watermarking",
+    "definition": "A generation watermark that uses keyed randomness to embed statistical evidence while preserving the target sampling distribution under the scheme’s stated assumptions.",
+    "topic": "Decoding and inference behavior",
+    "level": "Advanced",
+    "example": "For a generator sampling tokens A and B with probabilities 0.7 and 0.3, a keyed inverse-CDF sampler chooses A when its uniform draw is below 0.7 and B otherwise. Across independent uniform draws the probabilities remain 0.7 and 0.3; a verifier can test whether an observed passage aligns unusually well with the key.",
+    "caveat": "Distribution preservation is conditional on the scheme’s randomness and generation assumptions. Reused keys or contexts can reduce diversity; low-entropy text, edits and adaptive attacks can reduce detection power. A positive result is statistical evidence, not proof of authorship; a negative result is not proof of human origin.",
+    "reference_url": "https://arxiv.org/abs/2307.15593",
+    "notes": "Established research direction, documented in 2023; newly added to Atlas, not a December 2026 invention. Different constructions preserve either the sequence distribution under a bounded generation budget or a one-step marginal distribution under stated assumptions.",
+    "aliases": [
+      "Distribution-preserving watermarking"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "LLM",
+      "NLP"
+    ],
+    "stages": [
+      "Inference",
+      "Evaluation",
+      "Deployment",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-1072",
+      "MLD-0866",
+      "MLD-0414",
+      "MLD-1155"
+    ],
+    "source_ids": [
+      "DFW-KUDITIPUDI-2023",
+      "DFW-MISTRAL-2026"
+    ],
+    "related": [
+      "Sampling",
+      "P-value",
+      "False positive rate",
+      "Speculative decoding"
+    ]
+  }
+]

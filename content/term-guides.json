@@ -3973,5 +3973,44 @@
         "https://weightspacelabs.ai/theta/"
       ]
     ]
+  },
+  "MLD-1366": {
+    "reviewed_on": "2026-12-16",
+    "prerequisites": [
+      "MLD-1072",
+      "MLD-0866"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "A conventional watermark may bias selected token probabilities. A distortion-free construction instead couples sampling to keyed pseudorandom values with the same marginal law as ordinary randomness. For example, in inverse-CDF sampling a uniform value determines which probability interval is selected. A verifier uses the key to reconstruct expected random values and measure an association with the observed tokens. Distribution guarantees depend on how keys, random offsets, repeated contexts and generation length are handled."
+      ],
+      [
+        "When to use it",
+        "Consider this family when a model provider controls generation and wants statistical provenance evidence while preserving the intended sampling law. Compare the distribution and downstream behavior with an unwatermarked baseline, and assess detection sensitivity, false alarms and serving cost under realistic generation settings."
+      ],
+      [
+        "Worked example",
+        "For a generator sampling tokens A and B with probabilities 0.7 and 0.3, a keyed inverse-CDF sampler chooses A when its uniform draw is below 0.7 and B otherwise. Across independent uniform draws the probabilities remain 0.7 and 0.3; a verifier can test whether an observed passage aligns unusually well with the key. A passage-level detector aggregates evidence over many positions; this two-token example illustrates marginal preservation only, not a complete detection protocol."
+      ],
+      [
+        "Related methods",
+        "Kuditipudi et al. study inverse-transform and exponential-minimum constructions under a finite generation budget. Mistral describes a keyed Gumbel-max sampler and a detector that combines token-level evidence; additional randomness or multiple key banks are used to address repeated-prompt diversity. These are specific schemes, not interchangeable guarantees. Speculative decoding may require a separate correctness argument to preserve the intended sampling law."
+      ],
+      [
+        "Limitations and validation",
+        "Distribution preservation is conditional on the scheme’s randomness and generation assumptions. Reused keys or contexts can reduce diversity; low-entropy text, edits and adaptive attacks can reduce detection power. A positive result is statistical evidence, not proof of authorship; a negative result is not proof of human origin. Report the false-positive rate, true-positive rate, passage length, entropy and edit conditions. A p-value is not the probability that a passage was AI-generated. At a 0.1% false-positive rate, testing 10,000 genuinely unwatermarked passages would yield about ten false flags in expectation under the assumed null. Do not treat watermark detection as sole evidence for high-stakes decisions."
+      ]
+    ],
+    "citations": [
+      [
+        "Kuditipudi et al. — Robust Distortion-free Watermarks for Language Models (2023 preprint)",
+        "https://arxiv.org/abs/2307.15593"
+      ],
+      [
+        "Mistral — Keyrings and TextOrca (December 2, 2026)",
+        "https://mistral.ai/news/keyrings-textorca-watermark/"
+      ]
+    ]
   }
 }
