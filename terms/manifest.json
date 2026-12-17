@@ -46,7 +46,7 @@
   },
   "MLD-0010": {
     "path": "terms/MLD-0010-action-space.html",
-    "sha256": "719a73906cedc146c6516e44025457698cd6a96979bc627399d1d59bc7a09916",
+    "sha256": "2f9471af1145790e1c5e0711649a266c5d060fbb6f7af2347f5f7adae56d376d",
     "expanded": false
   },
   "MLD-0011": {
@@ -1181,7 +1181,7 @@
   },
   "MLD-0237": {
     "path": "terms/MLD-0237-covariate-shift.html",
-    "sha256": "bd7f19d40fba79171fb27d0b3f127eebe1b5575837a0e1c1a271b20e55343d10",
+    "sha256": "1bbeea823f2e65513046e17e3792ef5871b0d0b60fa239aade0fd869b05ecf57",
     "expanded": true
   },
   "MLD-0238": {
@@ -1851,7 +1851,7 @@
   },
   "MLD-0371": {
     "path": "terms/MLD-0371-environment.html",
-    "sha256": "31ba2875dcb449f2178af6ad27064f894032d53aadd16704f2a78b17f3cb0330",
+    "sha256": "5f13c74345af85f87eedd4cd44c41159410cdc3e011a89764469d33a497876f7",
     "expanded": true
   },
   "MLD-0372": {
@@ -2696,7 +2696,7 @@
   },
   "MLD-0540": {
     "path": "terms/MLD-0540-imitation-learning.html",
-    "sha256": "8e064c2c542eeb5b2bc41f71705e13352a2d062bcca084b5cfe01b9c8e539b03",
+    "sha256": "a5440708525d1d655707d6c3ecd2e88cc7cbdf5fb4650d8086f9485770d89b46",
     "expanded": false
   },
   "MLD-0541": {
@@ -6862,6 +6862,11 @@
   "MLD-1373": {
     "path": "terms/MLD-1373-weight-space-sampling.html",
     "sha256": "ff50bf739186f9bdb9c46ee37ab9390a4ddb31bc324b459c3c2cdf8e6a2a035a",
+    "expanded": true
+  },
+  "MLD-1374": {
+    "path": "terms/MLD-1374-bimanual-teleoperation.html",
+    "sha256": "1bf18affc76aaf719fb4135cd675858a8ec3fb2bb90ad4c0071e194804d4f898",
     "expanded": true
   }
 }
