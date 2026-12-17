@@ -43,7 +43,7 @@ def shell(title, body, path, description, structured=None, *, native_concept_art
     # All concept references announce their own article title in the shared
     # menu before scripts load, including the original generic-label cohort.
     first_paint_reference = path.startswith('terms/MLD-')
-    directory_nav = render_directory_nav('../', (None if path == 'terms/index.html' else 'Concept dictionary'), canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, secondary_current=('encyclopedia' if path == 'terms/index.html' else None), page_label=('Concept encyclopedia' if path == 'terms/index.html' else title), topbar_title=('Concept encyclopedia' if path == 'terms/index.html' else title), rail_bottom=(path == 'terms/index.html' or expanded_concept or first_paint_reference), first_paint_context=True, current_kind=("location" if first_paint_reference else "page"))
+    directory_nav = render_directory_nav('../', (None if path == 'terms/index.html' else 'Concept dictionary'), canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, secondary_current=('encyclopedia' if path == 'terms/index.html' else None), page_label=('Concept encyclopedia' if path == 'terms/index.html' else title), topbar_title=('Concept encyclopedia' if path == 'terms/index.html' else title), rail_bottom=(path == 'terms/index.html' or expanded_concept or first_paint_reference), first_paint_context=True, current_kind=("location" if first_paint_reference else "page"), native_collection=(path == "terms/index.html"))
     if expanded_concept or first_paint_reference:
         assert directory_nav.count('class="sidebar-bottom site-chrome__bottom"') == 1, path
     elif path.startswith('terms/MLD-'):

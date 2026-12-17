@@ -26,5 +26,15 @@ test('top-level native workspaces have one coverage shortcut before search at fi
  const discover=fs.readFileSync('index.html','utf8');assert.equal((discover.match(/class="topbar-status"/g)||[]).length,1);
  assert.ok(discover.includes('<a class="topbar-status" href="#/sources"><span aria-hidden="true"></span>Curated collection</a>'));
  // The generated detail-page migration is separate; retain the existing runtime recovery.
- for(const route of ['about.html','terms/index.html','technology/index.html','terms/MLD-1370-stt-mram.html','technology/TECH-0001-adversarial-robustness-toolbox.html'])assert.ok(!fs.readFileSync(route,'utf8').includes('class="topbar-status"'));
+ for(const route of ['terms/MLD-1370-stt-mram.html','technology/TECH-0001-adversarial-robustness-toolbox.html'])assert.ok(!fs.readFileSync(route,'utf8').includes('class="topbar-status"'));
+});
+
+test('reference landing pages have one native coverage shortcut before working search',()=>{
+ for(const route of ['about.html','terms/index.html','technology/index.html']){
+  const page=fs.readFileSync(route,'utf8'),prefix=route.includes('/')?'../':'',start=page.indexOf('class="site-mobile-chrome__title"'),end=page.indexOf('</div>',start),header=page.slice(start,end);
+  const link='<a class="topbar-status" href="'+prefix+'index.html#/sources"><span aria-hidden="true"></span>Curated collection</a>';
+  assert.equal((page.match(/class="topbar-status"/g)||[]).length,1,route);
+  assert.ok(header.includes(link)&&header.indexOf(link)<header.indexOf('data-search-route'),route);
+  assert.ok(header.includes('href="'+prefix+'terms/index.html" data-search-route="'+prefix+'index.html#/search"'),route);
+ }
 });
