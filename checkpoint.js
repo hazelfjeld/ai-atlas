@@ -140,8 +140,19 @@ function route() {
  render(); const selected = state.params.get('record'); if (selected) { const r = rows[view].find(r => r.id === selected); if (r) showRecord(r); }
 }
 async function request(path) {
- const controller = new AbortController(), timer = setTimeout(() => controller.abort(), 30000);
- try { const response = await fetch(path, {signal: controller.signal}); if (!response.ok) throw new Error(path + ' returned HTTP ' + response.status); return await response.arrayBuffer(); } finally { clearTimeout(timer); }
+ // Like Discover, recover from transient transport failures before giving up.
+ // Do not retry HTTP or integrity errors; they must remain visible to readers.
+ for (let attempt = 0; ; attempt++) {
+  const controller = new AbortController(), timer = setTimeout(() => controller.abort(), 30000);
+  try {
+   const response = await fetch(path, {signal: controller.signal});
+   if (!response.ok) throw new Error(path + ' returned HTTP ' + response.status);
+   return await response.arrayBuffer();
+  } catch (transportError) {
+   if (attempt !== 0 || transportError.name !== 'TypeError') throw transportError;
+  } finally { clearTimeout(timer); }
+  await new Promise(resolve => setTimeout(resolve, 250));
+ }
 }
 async function start() {
  try {
