@@ -5126,8 +5126,8 @@
       "source_batch_bytes": 36420,
       "edition_date": "2026-12-17",
       "validation_result": "independent_sha256_receipt_reconciliation_full_archive_dedup_primary_sources",
-      "status": "partially_published_8_news_5_catalog_deferred_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "partially_published_8_news_5_catalog_deferred_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-17-v3",
       "accepted_news_ids": [
         "ai-news-arxiv-2612-27227",
@@ -5181,8 +5181,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-17T14:23:17Z",
           "note": "Candidate SHA-256 9486c961d36947a360813bcddcc1f74b63652aee5efd65ff42fefabb73010f3c, 23466 UTF-8 bytes; prior verified clock retained."
+        },
+        {
+          "edition": "2026-12-17-v3",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 0eb47976b42da5d24efac53c35bfbd95ecae8fcc passed Cloudflare workflow 50076983852 (production job 154396776226), including actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 50076983889 passed both jobs. Local edition SHA-256 matched the indexed bytes. Direct public retrieval unavailable; certification relies on successful hosted job steps.",
+          "verified_at": "2026-12-17T15:08:37Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-17T15:08:37Z",
+      "production_verified_revision": 3,
+      "last_verified_at": "2026-12-17T15:08:37Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-17&revision=3",
+      "production_commit": "0eb47976b42da5d24efac53c35bfbd95ecae8fcc",
+      "production_workflow_run_id": 50076983852,
+      "githack_workflow_run_id": 50076983889,
+      "verification_scope": "Exact main 0eb47976b42da5d24efac53c35bfbd95ecae8fcc passed Cloudflare workflow 50076983852 (production job 154396776226), including actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 50076983889 passed both jobs. Local edition SHA-256 matched the indexed bytes. Direct public retrieval unavailable; certification relies on successful hosted job steps."
     }
   ]
 }

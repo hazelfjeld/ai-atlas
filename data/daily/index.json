@@ -731,7 +731,7 @@
       "published_at": "2026-12-17T14:23:17Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-17T13:50:42Z",
-  "status": "edition_revision_3_pending_production_verification",
-  "coverage_note": "2026-12-17 v3: eight source-reviewed reports, two retained Atlas-only concepts, one news and five catalog proposals deferred. Pending production verification; prior verified publication clock retained."
+  "last_successful_publish_at": "2026-12-17T15:08:37Z",
+  "status": "edition_revision_3_production_verified",
+  "coverage_note": "2026-12-17 v3: eight source-reviewed reports, two retained Atlas-only concepts, one news and five catalog proposals deferred. Production verified by hosted HTTP and browser checks."
 }
