@@ -737,9 +737,17 @@
       "bytes": 5799,
       "sha256": "27afabe1241d9b405b678c3a46dfc6400d61f504c3fd01722d3ed4601e3433b7",
       "published_at": "2026-12-17T15:33:15Z"
+    },
+    {
+      "date": "2026-12-17",
+      "revision": 5,
+      "path": "data/daily/editions/2026-12-17-v5.json",
+      "bytes": 6843,
+      "sha256": "c2acce329ce2adbf3eba38781d2e04e919fb8a87fa5d5cd7aeca50e1b80b54b4",
+      "published_at": "2026-12-17T21:30:22Z"
     }
   ],
   "last_successful_publish_at": "2026-12-17T18:55:27Z",
-  "status": "edition_revision_4_production_verified",
-  "coverage_note": "2026-12-17 v4: Atlas-only PPI guide; original revision 3 news preserved. Production verified by exact Cloudflare HTTP/browser and GitHack checks."
+  "status": "edition_revision_5_pending_production_verification",
+  "coverage_note": "2026-12-17 v5: Atlas-only weight-space sampling guide; prior revisions unchanged. Pending production verification; prior verified publication clock retained."
 }

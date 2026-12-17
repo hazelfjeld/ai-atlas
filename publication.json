@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1372,
+    "terms": 1373,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -509,6 +509,13 @@
         "sha256": "abc5177f7214627a7f3ea59908ada5bbd1872e4b90588f64741b44de9889b59d",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-48.json",
+        "bytes": 1770,
+        "sha256": "4e3768e9e6baa500b0aaaddae797b71eb64953c582a26ba1bf0a6ee6099f0f28",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -520,8 +527,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 32911,
-      "sha256": "ad02250ac8ab842eadd6f678d6d67a06e1e0de279502ee4dea46cb0bedd0f483"
+      "bytes": 33231,
+      "sha256": "0f1f6194858cab27ee53d00eb6b20190e28a5b3e270995ae1081da254e6662ea"
     },
     {
       "path": "data/technology-sources.json",
@@ -576,10 +583,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1372,
-    "linked_term_count": 1372,
-    "detailed_page_count": 84,
-    "editorially_reviewed_guide_count": 84,
+    "imported_term_count": 1373,
+    "linked_term_count": 1373,
+    "detailed_page_count": 85,
+    "editorially_reviewed_guide_count": 85,
     "reviewed_on": "2026-12-17",
     "page_manifest": "terms/manifest.json"
   },
@@ -836,6 +843,13 @@
         "date_added": "2026-12-17",
         "source_checked_on": "2026-12-17",
         "review_scope": "Original 2023 paper and December 2026 corpus-mining abstract checked, source batch SHA-256 independently verified, canonical IDs and aliases screened. No independent experiments. Pending production verification."
+      },
+      {
+        "id": "MLD-1373",
+        "source_proposal_id": "term-proposal:weight-space-sampling:2026-12-17",
+        "date_added": "2026-12-17",
+        "source_checked_on": "2026-12-17",
+        "review_scope": "Original primary HTML paper reviewed; exact staging batch digest and canonical aliases checked. No independent experiment. Pending production verification."
       }
     ]
   }

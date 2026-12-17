@@ -4256,5 +4256,41 @@
         "https://arxiv.org/abs/2612.27149"
       ]
     ]
+  },
+  "MLD-1373": {
+    "reviewed_on": "2026-12-17",
+    "prerequisites": [
+      "MLD-0491",
+      "MLD-1072",
+      "MLD-1215"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "Draw a separate nearby model for each sequence. For parameter tensor W, use W′ = W + s·RMS(W)·ε, with independent standard normal entries in ε and a relative scale s. Decode greedily with W′ fixed for the full candidate. Repeated draws induce a distribution over sequences and, at a fixed prefix, a distribution over which token wins the argmax. At s=0 the procedure reduces to ordinary greedy decoding."
+      ],
+      [
+        "When to use it",
+        "Use to investigate inference-time variation, the local parameter neighborhood, or multiple candidate generation when access to model parameters is available. The 2026 preprint compares full-weight and normalization-only perturbations against token sampling on factual recall, code and math. It reports comparable performance in its tested settings, not a general speed or accuracy improvement."
+      ],
+      [
+        "Worked example",
+        "For an illustrative tensor with RMS 0.2 and relative strength s=0.05, the noise standard deviation per entry is 0.01. On one fixed prompt, suppose 100 independent perturbed models choose token A 65 times and B 35 times. The empirical top-1 frequencies are 65% and 35%; a binomial standard error for A is sqrt(0.65×0.35/100) ≈ 0.048. These are hypothetical values, not paper measurements. For longer candidates retain the same perturbed weights across decoding steps."
+      ],
+      [
+        "Related methods",
+        "Temperature sampling changes probabilities with fixed weights; positive temperature preserves the ordering of logits. Weight-space sampling can reorder preferences. A first-order approximation gives logit change Jδ, with input-dependent correlated noise, unlike independent Gumbel noise in the categorical-sampling construction. Bayesian posterior predictive sampling requires a justified parameter distribution, while this method uses a local perturbation rule. Weight-space learning instead learns representations or functions of weights."
+      ],
+      [
+        "Limitations and validation",
+        "Tune perturbation strength per architecture and compare with greedy and temperature/top-p baselines at matched candidate budgets, tokens, latency and memory. Restore unmodified weights between independent draws; do not reuse a cache computed with incompatible parameters. Report task success, diversity, safety and failures separately. The preprint reports that normalization-only perturbations recover much of the variation in its studied models while changing less than 0.01% of parameters; this is not a universal threshold, guaranteed diversity gain or equivalent output distribution. Larger perturbations can depart from any fitted temperature."
+      ]
+    ],
+    "citations": [
+      [
+        "Gupta et al. — Sampling a Language Model by Perturbing Its Weights (2026)",
+        "https://arxiv.org/abs/2612.27227"
+      ]
+    ]
   }
 }

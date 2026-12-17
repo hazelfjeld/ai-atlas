@@ -1,0 +1,46 @@
+[
+  {
+    "id": "MLD-1373",
+    "term": "Weight-space sampling",
+    "definition": "Generating alternative model outputs by drawing perturbations of the model parameters and then decoding from each modified model. In the cited language-model method, each candidate uses a fixed perturbed model and greedy decoding.",
+    "topic": "Decoding and inference behavior",
+    "level": "Advanced",
+    "example": "With one prompt, draw 100 small independent parameter perturbations and greedily decode one candidate from each. If 65 predict token A first and 35 token B, their empirical first-token frequencies are 0.65 and 0.35.",
+    "caveat": "Weight perturbations can change token ranking and capabilities; an approximate temperature correspondence is not distributional equivalence. Benchmark accuracy and variation are model- and workload-dependent. Changing weights can invalidate cached activations.",
+    "reference_url": "https://arxiv.org/abs/2612.27227",
+    "notes": "The specific language-model method is documented in a December 16, 2026 preprint publicly listed December 17. Broader weight sampling predates it; not a synonym for Bayesian posterior sampling or weight-space learning.",
+    "aliases": [
+      "Parameter-space sampling",
+      "Weight perturbation sampling"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "LLM",
+      "Inference"
+    ],
+    "stages": [
+      "Inference",
+      "Evaluation",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-1072",
+      "MLD-1250",
+      "MLD-1365",
+      "MLD-0491",
+      "MLD-1215"
+    ],
+    "source_ids": [
+      "WSS-GUPTA-2026"
+    ],
+    "related": [
+      "Sampling",
+      "Top-p sampling",
+      "Weight-space learning",
+      "Greedy decoding",
+      "Temperature"
+    ]
+  }
+]

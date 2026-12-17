@@ -2451,7 +2451,7 @@
   },
   "MLD-0491": {
     "path": "terms/MLD-0491-greedy-decoding.html",
-    "sha256": "91e6b4bafdbe8601a53cd9af5966908aa2e6834c9a0746703c9118f0173eee6a",
+    "sha256": "330e831e29385fbb018017b5a2b483ac87a9de14d065c0777771f12cd5e2fc34",
     "expanded": false
   },
   "MLD-0492": {
@@ -5356,7 +5356,7 @@
   },
   "MLD-1072": {
     "path": "terms/MLD-1072-sampling.html",
-    "sha256": "9d82f548c68887f3bc613368f488d2b7f547fac5ff6ef17475f57f319e4c556c",
+    "sha256": "db91b95a8cbd9516c351fb2883d5ae875f3c4ff4d03aaf82288fb714ce4a2446",
     "expanded": false
   },
   "MLD-1073": {
@@ -6071,7 +6071,7 @@
   },
   "MLD-1215": {
     "path": "terms/MLD-1215-temperature.html",
-    "sha256": "7663a4caec4797254fe23afdd92d605e92df1b54a900b708355a8b47cd65c930",
+    "sha256": "25a0d512e7e05bf30351f36064581a55f4f45f138e0033b6a838d8c6c0b89afc",
     "expanded": false
   },
   "MLD-1216": {
@@ -6246,7 +6246,7 @@
   },
   "MLD-1250": {
     "path": "terms/MLD-1250-top-p-sampling.html",
-    "sha256": "5a00303c2533ef1a4c55c3f3d80bc898917f6556269e7917475ff3dde6626bf7",
+    "sha256": "fe0de85ce31a409153a3f2ebb3b01bfb3877fc04f225fbd40e67ee3e13dd77b5",
     "expanded": false
   },
   "MLD-1251": {
@@ -6821,7 +6821,7 @@
   },
   "MLD-1365": {
     "path": "terms/MLD-1365-weight-space-learning.html",
-    "sha256": "e1ea5f20265330c7d0c7c5130eb71673fd4295bc9330083f90aa41fc876798b8",
+    "sha256": "557dd1c6ee6b89d071faaa895a305453fe215b358287d613f30874df86e7e8a8",
     "expanded": true
   },
   "MLD-1366": {
@@ -6857,6 +6857,11 @@
   "MLD-1372": {
     "path": "terms/MLD-1372-prediction-powered-inference.html",
     "sha256": "e0d216af3a405b734b3c735eab94eba557b1fb5841e647a815f352b3caa4c634",
+    "expanded": true
+  },
+  "MLD-1373": {
+    "path": "terms/MLD-1373-weight-space-sampling.html",
+    "sha256": "ee1bd5965719860814a36763db81c77585b5330e70056b317edab0e63ae2aa13",
     "expanded": true
   }
 }

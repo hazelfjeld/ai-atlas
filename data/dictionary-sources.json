@@ -915,5 +915,12 @@
     "url": "https://arxiv.org/abs/2612.27149",
     "kind": "Research preprint",
     "review_status": "Primary research abstract reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "WSS-GUPTA-2026",
+    "title": "Gupta et al. — Sampling a Language Model by Perturbing Its Weights (2026)",
+    "url": "https://arxiv.org/abs/2612.27227",
+    "kind": "Research preprint",
+    "review_status": "Primary research HTML sections 2–5 reviewed on 2026-12-17; no independent experiments"
   }
 ]
