@@ -745,9 +745,17 @@
       "bytes": 6843,
       "sha256": "c2acce329ce2adbf3eba38781d2e04e919fb8a87fa5d5cd7aeca50e1b80b54b4",
       "published_at": "2026-12-17T21:30:22Z"
+    },
+    {
+      "date": "2026-12-17",
+      "revision": 6,
+      "path": "data/daily/editions/2026-12-17-v6.json",
+      "bytes": 8940,
+      "sha256": "ae8c207d2559c792a3f0e91a924697953eb2fad2cfbf95e2b49da3a7cabf9a39",
+      "published_at": "2026-12-17T23:25:00Z"
     }
   ],
   "last_successful_publish_at": "2026-12-17T22:16:49Z",
-  "status": "edition_revision_5_production_verified",
-  "coverage_note": "2026-12-17 v5: Atlas-only weight-space sampling guide; original revision 3 news preserved. Production verified by exact Cloudflare HTTP/browser and GitHack checks."
+  "status": "edition_revision_6_pending_production_verification",
+  "coverage_note": "2026-12-17 v6: Atlas-only bimanual teleoperation guide, pending production verification. Original revision 3 news and certified revision 5 preserved."
 }

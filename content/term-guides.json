@@ -4292,5 +4292,48 @@
         "https://arxiv.org/abs/2612.27227"
       ]
     ]
+  },
+  "MLD-1374": {
+    "reviewed_on": "2026-12-17",
+    "prerequisites": [
+      "MLD-0010",
+      "MLD-0540"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "A person sends coordinated commands to two robotic arms through a leader-follower setup, motion controllers or another interface. The robot returns camera views and may expose joint positions, gripper states or forces. Logging these observations alongside commands creates sequences that can be used for supervised policy learning. Synchronize clocks and distinguish commanded actions from measured motion."
+      ],
+      [
+        "When to use it",
+        "Collect demonstrations for contact-rich tasks where two arms must coordinate, such as stabilizing an object while manipulating it. Teleoperation is useful when specifying a complete analytical controller is difficult. It is not required for every bimanual policy: demonstrations can also come from scripted or other control systems."
+      ],
+      [
+        "Worked example",
+        "A 20-second hypothetical box-folding trial at 45 Hz yields about 900 synchronized observation-action time steps (assuming no dropped samples). If both arms have six commanded joint values plus one gripper value each, the illustrative joint-command vector has 14 components. These are illustrative dimensions, not the LingYu dataset schema. The same time step should associate both arms with observations from the relevant instant."
+      ],
+      [
+        "Related methods",
+        "Behavior cloning maps recorded observations to demonstrator actions. ALOHA uses a custom teleoperation interface and Action Chunking with Transformers to learn sequences of actions from demonstrations. Mobile ALOHA extends this setup to mobile manipulation. A dual-arm data collection interface is not itself an autonomous controller or a particular policy architecture."
+      ],
+      [
+        "Limitations and validation",
+        "Test a learned policy on held-out object configurations and, where metadata permits, held-out operators or recording sessions. Measure whole-task success, failure recovery, collisions and intervention frequency separately from human teleoperation success. The LingYu November 5, 2026 public release describes successful demonstrations without failed or recovery episodes; this creates a coverage limitation. Human control latency, calibration and embodiment mismatch can also affect results. Publisher-reported results are not independent replication."
+      ]
+    ],
+    "citations": [
+      [
+        "Zhao et al. — Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (RSS 2023)",
+        "https://www.roboticsproceedings.org/rss19/p016.html"
+      ],
+      [
+        "Fu et al. — Mobile ALOHA (PMLR 270, 2025)",
+        "https://proceedings.mlr.press/v270/fu25b.html"
+      ],
+      [
+        "LingYu Robotics — Bimanual First-Person Teleoperation Data (2026-11-05)",
+        "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-bimanual-first"
+      ]
+    ]
   }
 }

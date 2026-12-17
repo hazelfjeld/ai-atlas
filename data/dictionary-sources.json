@@ -922,5 +922,26 @@
     "url": "https://arxiv.org/abs/2612.27227",
     "kind": "Research preprint",
     "review_status": "Primary research HTML sections 2–5 reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "BIMANUAL-ALOHA-2023",
+    "title": "Zhao et al. — Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (RSS 2023)",
+    "url": "https://www.roboticsproceedings.org/rss19/p016.html",
+    "kind": "Peer-reviewed conference research",
+    "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "BIMANUAL-MOBILE-ALOHA-2025",
+    "title": "Fu et al. — Mobile ALOHA (PMLR 270, 2025)",
+    "url": "https://proceedings.mlr.press/v270/fu25b.html",
+    "kind": "Peer-reviewed conference research",
+    "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "BIMANUAL-LINGYU-2026",
+    "title": "LingYu Robotics — Bimanual First-Person Teleoperation Data (2026-11-05)",
+    "url": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-bimanual-first",
+    "kind": "First-party dataset description",
+    "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
   }
 ]
