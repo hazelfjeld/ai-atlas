@@ -747,7 +747,7 @@
       "published_at": "2026-12-17T21:30:22Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-17T18:55:27Z",
-  "status": "edition_revision_5_pending_production_verification",
-  "coverage_note": "2026-12-17 v5: Atlas-only weight-space sampling guide; prior revisions unchanged. Pending production verification; prior verified publication clock retained."
+  "last_successful_publish_at": "2026-12-17T22:16:49Z",
+  "status": "edition_revision_5_production_verified",
+  "coverage_note": "2026-12-17 v5: Atlas-only weight-space sampling guide; original revision 3 news preserved. Production verified by exact Cloudflare HTTP/browser and GitHack checks."
 }
