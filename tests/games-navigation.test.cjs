@@ -1039,7 +1039,7 @@ test('all standalone page families share the Discover desktop sidebar frame', ()
   // layout. Permit exactly the reviewed content-grid rules instead, while
   // preserving the ban on additional tablet navigation/frame overrides.
   const tabletFrameGuard = css.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ');
-  const allowedTabletGrid = '@media (min-width:651px) and (max-width:850px){ '
+  const allowedTabletGrid = '@media (min-width:651px) and (max-width:900px){ '
     + '.app-shell :is(.featured-story,.discovery-grid,.discover-rail), '
     + '.site-static-fallback__stories, .shell:has(> .site-chrome.nav) .grid, '
     + '.tech-shell #tech-results, .playbook-shell #playbook-results, '
@@ -1050,7 +1050,7 @@ test('all standalone page families share the Discover desktop sidebar frame', ()
     + '.shell:has(> .site-chrome.top) > main > header#main{gap:16px} '
     + '.term-shell .reference-grid{ grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); } }';
   assert.ok(tabletFrameGuard.includes(allowedTabletGrid), 'tablet exception must be content-grid-only');
-  assert.ok(!tabletFrameGuard.replace(allowedTabletGrid, '').includes('@media (min-width:651px) and (max-width:850px)'), 'no other tablet breakpoint override may change the shared frame');
+  assert.ok(!/@media \(min-width:651px\) and \(max-width:(?:850|900)px\)/.test(tabletFrameGuard.replace(allowedTabletGrid, '')), 'no other tablet breakpoint override may change the shared frame');
   assert.ok(css.includes('@media (max-width:650px){.site-chrome{display:none!important}}'));
 });
 

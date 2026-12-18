@@ -2670,9 +2670,10 @@ html:not(.atlas-enhanced) :is(.sidebar-actions,.games-header__inner) > #theme-to
 
 /* atlas-tablet-reading-grid:begin */
 /* At the existing desktop-rail breakpoint the usable reading column loses
-   204px. Follow the workspace's <=850px single-column card rhythm rather
-   than treating the full viewport as available to editorial cards. */
-@media (min-width:651px) and (max-width:850px){
+   204px. Keep the same single-column reading rhythm through 900px:
+   the fixed rail still leaves less than 640px for rich editorial cards.
+   At 901px the existing midwidth workspace rules take over. */
+@media (min-width:651px) and (max-width:900px){
   .app-shell :is(.featured-story,.discovery-grid,.discover-rail),
   .site-static-fallback__stories,
   .shell:has(> .site-chrome.nav) .grid,

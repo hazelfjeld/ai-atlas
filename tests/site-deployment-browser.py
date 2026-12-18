@@ -184,6 +184,29 @@ with sync_playwright() as p:
             check('Discover no-JS browse navigation ' + scriptless_scheme + ' ' + str(scriptless_width),
                   scriptless_page.url.endswith('/terms/index.html')
                   and scriptless_page.locator('main').count() == 1)
+        # The desktop rail still consumes reading width between 851 and 900px.
+        # Exercise actual native page navigation and both sides of the breakpoint.
+        for route, selector in (('index.html', '.featured-story'),
+                                ('whats-new.html', '.site-static-fallback__stories'),
+                                ('research.html', '.site-static-fallback__stories'),
+                                ('playbooks.html', '.site-static-fallback__stories')):
+            scriptless_page.goto(base + route, wait_until='load')
+            grid = scriptless_page.locator(selector).first
+            for width in (850, 851, 875, 900, 901):
+                scriptless_page.set_viewport_size({'width': width, 'height': 844})
+                expected = 1 if width <= 900 or route == 'index.html' else 2
+                check(f'Shared native reading grid {route} {scriptless_scheme} {width}px',
+                      grid.is_visible() and grid.evaluate(
+                          "el => getComputedStyle(el).gridTemplateColumns.trim().split(' ').length") == expected
+                      and scriptless_page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
+                if route == 'index.html' and width <= 900:
+                    for rail in ('.discovery-grid', '.discover-rail'):
+                        check(f'Discover reading grid {rail} {scriptless_scheme} {width}px',
+                              scriptless_page.locator(rail).evaluate(
+                                  """(el, adaptive) => {
+                                    const columns = getComputedStyle(el).gridTemplateColumns.trim().split(' ').length;
+                                    return columns === (adaptive && el.clientWidth >= 616 ? 2 : 1);
+                                  }""", rail == '.discovery-grid'))
         scriptless_page.set_viewport_size({'width': 1280, 'height': 844})
         scriptless_page.goto(base + 'downloads/Atlas_Demo_Offline.html', wait_until='load')
         check('Offline no-JS hides inert theme action ' + scriptless_scheme,
@@ -3830,7 +3853,7 @@ with sync_playwright() as p:
     page.screenshot(path=str(out / 'daily-tablet-768.png'), full_page=True)
     if index['editions']:
         page.locator('#edition-content article.item').first.wait_for(timeout=45000)
-        for width in (781, 820, 850, 851, 1280):
+        for width in (781, 820, 850, 851, 875, 900, 901, 1280):
             page.set_viewport_size({'width':width,'height':1024})
             check(f'{width}px archive shares the editorial reading breakpoint and preserves source links',
                   page.evaluate('''(width) => {
@@ -3844,7 +3867,7 @@ with sync_playwright() as p:
                         rows.set(y, (rows.get(y) || 0) + 1);
                     }
                     const filterColumns = Math.max(0, ...rows.values());
-                    const narrow = width <= 850;
+                    const narrow = width <= 900;
                     return columns(grid) === (narrow ? 1 : 2)
                         && columns(header) === (narrow ? 1 : 2)
                         && getComputedStyle(filters).display === 'flex'

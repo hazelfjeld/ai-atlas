@@ -8,7 +8,7 @@ test('Rich editorial cards share the existing narrow desktop workspace breakpoin
   const css = read('site-chrome.css');
   const block = css.split('/* atlas-tablet-reading-grid:begin */')[1]?.split('/* atlas-tablet-reading-grid:end */')[0];
   assert.ok(block);
-  assert.match(block, /@media \(min-width:651px\) and \(max-width:850px\)\{/);
+  assert.match(block, /@media \(min-width:651px\) and \(max-width:900px\)\{/);
   const rule = block.match(/\.app-shell :is\(\.featured-story,\.discovery-grid,\.discover-rail\),[\s\S]*?\{\s*grid-template-columns:minmax\(0,1fr\);\s*\}/)?.[0];
   assert.ok(rule);
   for (const selector of ['.site-static-fallback__stories', '.shell:has(> .site-chrome.nav) .grid', '.tech-shell #tech-results', '.playbook-shell #playbook-results', '.shell:has(> .site-chrome.top) #edition-content .cards', '.shell:has(> .site-chrome.top) > main > header#main', '.shell:has(> .site-chrome.research-site-chrome) #results']) assert.ok(rule.includes(selector), selector);
