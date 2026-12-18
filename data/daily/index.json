@@ -771,7 +771,7 @@
       "published_at": "2026-12-18T04:34:10Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-18T03:02:24Z",
-  "status": "edition_revision_8_pending_production_verification",
-  "coverage_note": "2026-12-17 v8: Atlas-only filled pause guide, pending production verification. Original revision 3 news and certified revision 7 preserved."
+  "last_successful_publish_at": "2026-12-18T05:40:20Z",
+  "status": "edition_revision_8_production_verified",
+  "coverage_note": "2026-12-17 v8: Atlas-only filled pause guide, production-verified by HTTP/browser and GitHack. Original revision 3 news and immutable earlier editions preserved."
 }

@@ -5453,8 +5453,8 @@
       "source_batch_id": "atlas-daily-20261127-145246z-source-review-a",
       "edition_date": "2026-12-17",
       "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
-      "status": "one_term_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "one_term_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-17-v8",
       "accepted_news_ids": [],
       "source_news_ids": [],
@@ -5486,8 +5486,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-18T04:34:10Z",
           "note": "Candidate SHA-256 732c1895bd0145326e41548fedcb5a6f4fdc818c376b167cc51675aa33996986; previous verified clock retained."
+        },
+        {
+          "edition": "2026-12-17-v8",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 1398b731a0131f551b48c333d57117e13f0154ff passed Cloudflare workflow 50226196962 (production job 154923068051), including production assets, caching, navigation, Quiz and Match; 8,972 PASS log lines. Catalog/GitHack workflow 50226196914 passed; GitHack log verified MLD-1376 and December 17 v8. Edition SHA-256 732c1895bd0145326e41548fedcb5a6f4fdc818c376b167cc51675aa33996986, 12037 bytes, independently recomputed along with original staging batch. Direct public retrieval unavailable; certification relies on hosted HTTP and browser checks. No fresh news collection.",
+          "verified_at": "2026-12-18T05:40:20Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-18T05:40:20Z",
+      "production_verified_revision": 8,
+      "last_verified_at": "2026-12-18T05:40:20Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-17&revision=8",
+      "production_commit": "1398b731a0131f551b48c333d57117e13f0154ff",
+      "production_workflow_run_id": 50226196962,
+      "githack_workflow_run_id": 50226196914,
+      "verification_scope": "Exact main 1398b731a0131f551b48c333d57117e13f0154ff passed Cloudflare workflow 50226196962 (production job 154923068051), including production assets, caching, navigation, Quiz and Match; 8,972 PASS log lines. Catalog/GitHack workflow 50226196914 passed; GitHack log verified MLD-1376 and December 17 v8. Edition SHA-256 732c1895bd0145326e41548fedcb5a6f4fdc818c376b167cc51675aa33996986, 12037 bytes, independently recomputed along with original staging batch. Direct public retrieval unavailable; certification relies on hosted HTTP and browser checks. No fresh news collection."
     }
   ]
 }
