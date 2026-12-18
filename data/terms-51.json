@@ -1,0 +1,46 @@
+[
+  {
+    "id": "MLD-1376",
+    "term": "Filled pause",
+    "definition": "An audible hesitation such as 'um' or 'uh' that occupies time in spontaneous speech without functioning as an ordinary lexical contribution. Speech systems may retain, label or omit these events according to the transcription task.",
+    "topic": "Computer vision and multimodal learning",
+    "level": "Intermediate",
+    "example": "A verbatim recognizer outputs 'I, um, agree'; an intended-speech recognizer may output 'I agree' instead.",
+    "caveat": "Filled pauses vary by language and speaker and may be confused with lexical interjections or meaningful backchannels. Their presence alone is not evidence of emotion, deception, diagnosis or intent. Evaluate using the intended transcription convention.",
+    "reference_url": "https://www.isca-archive.org/eurospeech_1999/goto99_eurospeech.html",
+    "notes": "An established speech-processing concept, not newly coined in 2026. The original queued preprint was unavailable; three alternative primary studies from 1999, 2024 and 2025 support the definition and ASR use cases.",
+    "aliases": [
+      "Hesitation filler",
+      "Vocalized pause"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "Audio",
+      "Multimodal"
+    ],
+    "stages": [
+      "Training",
+      "Inference",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0078",
+      "MLD-0201",
+      "MLD-1229",
+      "MLD-1333"
+    ],
+    "source_ids": [
+      "FILLED-PAUSE-GOTO-1999",
+      "FILLED-PAUSE-MIHAJLIK-2024",
+      "FILLED-PAUSE-LIN-2025"
+    ],
+    "related": [
+      "Automatic speech recognition",
+      "Connectionist temporal classification",
+      "Text-to-speech",
+      "Word error rate"
+    ]
+  }
+]
