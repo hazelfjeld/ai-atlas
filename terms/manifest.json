@@ -386,7 +386,7 @@
   },
   "MLD-0078": {
     "path": "terms/MLD-0078-automatic-speech-recognition.html",
-    "sha256": "376c11ec1903aaec0c43d58e6f71dc2bfa09ba0c0974e2e2c337dd3fc6406dcd",
+    "sha256": "b9cfc6ef79cfceb5c4707c98ac8c03924add5836e91b6042ef772844767094c6",
     "expanded": false
   },
   "MLD-0079": {
@@ -521,7 +521,7 @@
   },
   "MLD-0105": {
     "path": "terms/MLD-0105-beam-search.html",
-    "sha256": "cdf41c6dce7e1e3e4dfbb1ac69b87b64d064be0e0555d21dcbf8428ece4c52bb",
+    "sha256": "b23c25cdd9a2afda1688402e05c504e366e8b8c583571dea8b2d3bc5d3fbbf19",
     "expanded": false
   },
   "MLD-0106": {
@@ -6661,7 +6661,7 @@
   },
   "MLD-1333": {
     "path": "terms/MLD-1333-word-error-rate.html",
-    "sha256": "b215f94ca160ee79af61f820ed0bc5c7bd536f899e282fc4a8f6fec9250f6c38",
+    "sha256": "ae4ba84c9062a0d55c25cea60360ec815a9fde4e2a40b1fcd0eb30011654cd72",
     "expanded": false
   },
   "MLD-1334": {
@@ -6876,7 +6876,12 @@
   },
   "MLD-1376": {
     "path": "terms/MLD-1376-filled-pause.html",
-    "sha256": "3fc4e71a3b53b4b2b2e54cfc4ac33785ffded7fe0029283295c869b2d261095a",
+    "sha256": "ccce03c468d528d6ba5ec1a9f3d2af15520fbb165afaa70a92c03287f1e2ba14",
+    "expanded": true
+  },
+  "MLD-1377": {
+    "path": "terms/MLD-1377-asr-context-biasing.html",
+    "sha256": "5e420b61595537170e8ffb02fe60e30fcd461ca15277bbe9a7cfd639c01e70fb",
     "expanded": true
   }
 }

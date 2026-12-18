@@ -611,11 +611,11 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1376,
-    "linked_term_count": 1376,
-    "detailed_page_count": 88,
-    "editorially_reviewed_guide_count": 88,
-    "reviewed_on": "2026-12-17",
+    "imported_term_count": 1377,
+    "linked_term_count": 1377,
+    "detailed_page_count": 89,
+    "editorially_reviewed_guide_count": 89,
+    "reviewed_on": "2026-12-18",
     "page_manifest": "terms/manifest.json"
   },
   "legacy_imports": [
@@ -758,7 +758,7 @@
         "source_proposal_id": "term-proposal:severity-aware-factuality-evaluation:2026-12-08",
         "date_added": "2026-12-15",
         "source_checked_on": "2026-12-15",
-        "review_scope": "Primary December 7 preprint and authors’ annotation dataset card reviewed; no independent replication. Pending production verification."
+        "review_scope": "Primary December 7 preprint and authors\u2019 annotation dataset card reviewed; no independent replication. Pending production verification."
       },
       {
         "id": "MLD-1357",
