@@ -615,9 +615,9 @@ with sync_playwright() as p:
                         path=str(out / ('discover-submit-' + scheme + '-390.png')))
             else:
                 frame = submit_page.locator('#global-search').bounding_box()
-                check('Discover desktop search shares the 40px native row ' +
+                check('Discover desktop search shares the 44px native row ' +
                       scheme + ' ' + str(width),
-                      frame is not None and abs(frame['height'] - 40) <= 1)
+                      frame is not None and abs(frame['height'] - 44) <= 1)
             submit_page.locator('#global-query').fill('reward hacking')
             submit_page.wait_for_function(
                 "() => !document.getElementById('catalog-loading')",
@@ -667,11 +667,14 @@ with sync_playwright() as p:
                       native_font == ('16px' if search_width <= 650 else '12px'))
                 if search_width >= 651:
                     native_search_frame = search_page.locator('form.site-mobile-chrome__search-form').bounding_box()
-                    check('Shared desktop search right edge and width ' + search_route +
+                    check('Shared desktop search right edge, width and height ' + search_route +
                           ' ' + search_scheme + ' ' + str(search_width),
                           discover_search_frame is not None and native_search_frame is not None
                           and abs(discover_search_frame['x'] - native_search_frame['x']) <= 2
-                          and abs(discover_search_frame['width'] - native_search_frame['width']) <= 2)
+                          and abs(discover_search_frame['width'] - native_search_frame['width']) <= 2
+                          and abs(discover_search_frame['height'] - 44) <= 1
+                          and abs(native_search_frame['height'] - 44) <= 1
+                          and abs(discover_search_frame['height'] - native_search_frame['height']) <= 1)
                 if search_width in (390, 1280) and search_route == 'research.html':
                     search_page.screenshot(path=str(out /
                         ('research-shared-search-' + search_scheme +
@@ -5860,10 +5863,10 @@ with sync_playwright() as p:
                       and frame['padding']==expected_padding
                       and frame['titleSize']=='13px'
                       and frame['searchHeight'] is not None
-                      and frame['searchHeight']>=40
+                      and frame['searchHeight']==44
                       and (baseline is None or
                            all(frame[key]==baseline[key]
-                               for key in ('height','padding','background','border','titleSize'))))
+                               for key in ('height','padding','background','border','titleSize','searchHeight'))))
                 if baseline is None:
                     baseline = frame
                 if route in ('index.html','research.html','technology/index.html'):
