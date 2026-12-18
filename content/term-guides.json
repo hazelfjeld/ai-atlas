@@ -4379,5 +4379,48 @@
         "https://www.together.ai/blog/multi-teacher-on-policy-distillation"
       ]
     ]
+  },
+  "MLD-1376": {
+    "reviewed_on": "2026-12-17",
+    "prerequisites": [
+      "MLD-0078",
+      "MLD-1333"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "A filled pause occupies an interval of audio, unlike a silent pause. Annotators can label its start, end and realized form. Acoustic detectors can exploit pitch and spectral structure, while end-to-end ASR can learn filler tokens or separate disfluency labels from annotated speech. The target convention determines whether the decoder preserves or omits them."
+      ],
+      [
+        "When to use it",
+        "Retain fillers when exact speech behavior matters, such as speech annotation, conversational turn-taking research and verbatim transcription. For clean reading transcripts, explicitly choose an intended-speech convention. In speech synthesis, annotated fillers can help model conversational timing, but inserting random fillers is not equivalent to learning conversational behavior."
+      ],
+      [
+        "Worked example",
+        "For the reference 'I um agree', a system producing 'I agree' has one deletion over three reference tokens: 33.3% word error rate under a filler-preserving convention. Under the intended-speech reference 'I agree', the same output has 0% WER. In a separate event detector, 80 true positives, 10 false positives and 20 false negatives give precision 80/90 ≈ 88.9%, recall 80/100 = 80%, and F1 ≈ 84.2%. These are hypothetical counts, not reported benchmarks."
+      ],
+      [
+        "Related methods",
+        "A silent pause has no voiced filler; a repetition or self-repair is another kind of disfluency. A meaningful backchannel such as 'mhm' is not automatically a hesitation filler. Distinguish these labels instead of treating every non-lexical sound as interchangeable. ASR token decoding and event-level timing can be evaluated separately."
+      ],
+      [
+        "Limitations and validation",
+        "Use language-specific annotation rules, report filler precision, recall and timing tolerance alongside WER, and test across speakers, microphones and speech styles. Compare clean versus verbatim outputs on the same audio. Do not infer a speaker's psychological state or honesty from fillers. The cited experiments provide task-dependent evidence, not universal accuracy."
+      ]
+    ],
+    "citations": [
+      [
+        "Goto, Itou and Hayamizu — A real-time filled pause detection system for spontaneous speech recognition (1999)",
+        "https://www.isca-archive.org/eurospeech_1999/goto99_eurospeech.html"
+      ],
+      [
+        "Mihajlik et al. — On Disfluency and Non-lexical Sound Labeling for End-to-end Automatic Speech Recognition (2024)",
+        "https://www.isca-archive.org/interspeech_2024/mihajlik24_interspeech.html"
+      ],
+      [
+        "Lin et al. — Acoustically Precise Hesitation Tagging Is Essential for End-to-End Verbatim Transcription Systems (2025)",
+        "https://arxiv.org/abs/2506.04076"
+      ]
+    ]
   }
 }

@@ -386,7 +386,7 @@
   },
   "MLD-0078": {
     "path": "terms/MLD-0078-automatic-speech-recognition.html",
-    "sha256": "c80939a0fea56cf97259581a6c3326765416d52557a7807e0853df6f89ff63d5",
+    "sha256": "376c11ec1903aaec0c43d58e6f71dc2bfa09ba0c0974e2e2c337dd3fc6406dcd",
     "expanded": false
   },
   "MLD-0079": {
@@ -1001,7 +1001,7 @@
   },
   "MLD-0201": {
     "path": "terms/MLD-0201-connectionist-temporal-classification.html",
-    "sha256": "bbcf8889d59d18a4d45b80ff41da5366c7b8266ba3743809354d50eef830f819",
+    "sha256": "cd6197dd4c4e96eb5207844ee4df58227d776146b14bc8595770d86e53729f26",
     "expanded": false
   },
   "MLD-0202": {
@@ -6141,7 +6141,7 @@
   },
   "MLD-1229": {
     "path": "terms/MLD-1229-text-to-speech.html",
-    "sha256": "dca5e4a4871875d847511e26b28e637aac18e2326a5d05993676e9fc8d1060d2",
+    "sha256": "002cc13e5916ff313da8c54713d109fb84c4f595d452336660d4289d1ae2b21d",
     "expanded": false
   },
   "MLD-1230": {
@@ -6661,7 +6661,7 @@
   },
   "MLD-1333": {
     "path": "terms/MLD-1333-word-error-rate.html",
-    "sha256": "8821a86bdf7782efffdd6c18e4839e85e1b7a1b20db068aff83d00e9ae4c0561",
+    "sha256": "b215f94ca160ee79af61f820ed0bc5c7bd536f899e282fc4a8f6fec9250f6c38",
     "expanded": false
   },
   "MLD-1334": {
@@ -6872,6 +6872,11 @@
   "MLD-1375": {
     "path": "terms/MLD-1375-multi-teacher-on-policy-distillation.html",
     "sha256": "41ef216c71a389ddebe9cd3aaef3b8ff7da978ac9ead1591ca699060bfe48f75",
+    "expanded": true
+  },
+  "MLD-1376": {
+    "path": "terms/MLD-1376-filled-pause.html",
+    "sha256": "3fc4e71a3b53b4b2b2e54cfc4ac33785ffded7fe0029283295c869b2d261095a",
     "expanded": true
   }
 }

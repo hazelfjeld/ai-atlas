@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1375,
+    "terms": 1376,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -530,6 +530,13 @@
         "sha256": "19b0a179a14586dd6048f040776493dadc8afff153982d52f544fe17fc2cfba6",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-51.json",
+        "bytes": 1742,
+        "sha256": "80cfdc10a72b0c757fbb3808d9af14c449549c8faba949014707f8d7439b976b",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -541,8 +548,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 35265,
-      "sha256": "e8c95f76a240cfcce0dd356740364f5e4f35a19aa138509cfb159518b2dff5b1"
+      "bytes": 36381,
+      "sha256": "31a0919e0b61353fa3d193893e6881e9385c6e8f647685eeebacd7796c423a31"
     },
     {
       "path": "data/technology-sources.json",
@@ -597,10 +604,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1375,
-    "linked_term_count": 1375,
-    "detailed_page_count": 87,
-    "editorially_reviewed_guide_count": 87,
+    "imported_term_count": 1376,
+    "linked_term_count": 1376,
+    "detailed_page_count": 88,
+    "editorially_reviewed_guide_count": 88,
     "reviewed_on": "2026-12-17",
     "page_manifest": "terms/manifest.json"
   },
@@ -878,6 +885,13 @@
         "date_added": "2026-12-17",
         "source_checked_on": "2026-12-17",
         "review_scope": "Exact November 28 batch SHA-256 checked; 1,374 canonical terms and aliases screened. Ma et al., GigaChat and Together AI primary sources reviewed. No independent experiment. Pending production verification."
+      },
+      {
+        "id": "MLD-1376",
+        "source_proposal_id": "term-proposal:filled-pause:2026-11-27",
+        "date_added": "2026-12-17",
+        "source_checked_on": "2026-12-17",
+        "review_scope": "Exact November 27 staging SHA-256 matched; 1,375 canonical terms and aliases screened using manifest-verified deployment artifact. Three alternative primary sources reviewed; original queued preprint unavailable. Pending production verification."
       }
     ]
   }

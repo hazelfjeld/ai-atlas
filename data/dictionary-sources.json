@@ -964,5 +964,26 @@
     "url": "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
     "kind": "First-party implementation report",
     "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "FILLED-PAUSE-GOTO-1999",
+    "title": "Goto, Itou and Hayamizu — A real-time filled pause detection system for spontaneous speech recognition (1999)",
+    "url": "https://www.isca-archive.org/eurospeech_1999/goto99_eurospeech.html",
+    "kind": "Conference paper",
+    "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "FILLED-PAUSE-MIHAJLIK-2024",
+    "title": "Mihajlik et al. — On Disfluency and Non-lexical Sound Labeling for End-to-end Automatic Speech Recognition (2024)",
+    "url": "https://www.isca-archive.org/interspeech_2024/mihajlik24_interspeech.html",
+    "kind": "Conference paper",
+    "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "FILLED-PAUSE-LIN-2025",
+    "title": "Lin et al. — Acoustically Precise Hesitation Tagging Is Essential for End-to-End Verbatim Transcription Systems (2025)",
+    "url": "https://arxiv.org/abs/2506.04076",
+    "kind": "Research preprint",
+    "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
   }
 ]
