@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1374,
+    "terms": 1375,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -523,6 +523,13 @@
         "sha256": "9b4e3658c93eedda31fd126c65e1bdd956560e4dc267208e34bb80fbaf71b704",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-50.json",
+        "bytes": 1810,
+        "sha256": "19b0a179a14586dd6048f040776493dadc8afff153982d52f544fe17fc2cfba6",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -534,8 +541,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 34271,
-      "sha256": "ece8f9fbd7956ff0c0b0ea4288c5f8c89bd5fd25205aed8d4ea712922ef68b20"
+      "bytes": 35265,
+      "sha256": "e8c95f76a240cfcce0dd356740364f5e4f35a19aa138509cfb159518b2dff5b1"
     },
     {
       "path": "data/technology-sources.json",
@@ -590,10 +597,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1374,
-    "linked_term_count": 1374,
-    "detailed_page_count": 86,
-    "editorially_reviewed_guide_count": 86,
+    "imported_term_count": 1375,
+    "linked_term_count": 1375,
+    "detailed_page_count": 87,
+    "editorially_reviewed_guide_count": 87,
     "reviewed_on": "2026-12-17",
     "page_manifest": "terms/manifest.json"
   },
@@ -864,6 +871,13 @@
         "date_added": "2026-12-17",
         "source_checked_on": "2026-12-17",
         "review_scope": "Exact November 9 batch SHA-256 checked; 1,373 canonical terms and aliases screened. ALOHA, Mobile ALOHA and LingYu primary sources reviewed. No independent experiment. Pending production verification."
+      },
+      {
+        "id": "MLD-1375",
+        "source_proposal_id": "term-proposal:multi-teacher-on-policy-distillation:2026-11-28",
+        "date_added": "2026-12-17",
+        "source_checked_on": "2026-12-17",
+        "review_scope": "Exact November 28 batch SHA-256 checked; 1,374 canonical terms and aliases screened. Ma et al., GigaChat and Together AI primary sources reviewed. No independent experiment. Pending production verification."
       }
     ]
   }

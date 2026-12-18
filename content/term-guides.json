@@ -4335,5 +4335,49 @@
         "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-bimanual-first"
       ]
     ]
+  },
+  "MLD-1375": {
+    "reviewed_on": "2026-12-17",
+    "prerequisites": [
+      "MLD-0607",
+      "MLD-0838",
+      "MLD-0610"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "Start with a shared checkpoint, train separate domain specialists, freeze them, then sample responses from the current student. Route each prompt to the relevant teacher and score the student-generated prefix and continuation. Minimize token-level reverse KL from the student to that teacher, or approximate it with sampled-token log-probability differences. Update the one student and repeat. The teacher need not generate a separate target answer."
+      ],
+      [
+        "When to use it",
+        "Use when independently optimized experts offer complementary capabilities and one deployable checkpoint is preferred over an inference-time ensemble. The specialist training jobs can run in parallel. Unlike ordinary static teacher-generated supervised fine-tuning, the student is trained on the prefixes it actually produces. Unlike model merging, integration occurs through behavior rather than weight arithmetic."
+      ],
+      [
+        "Worked example",
+        "Suppose a sampled student token has probability 0.20 and its routed coding teacher gives the same token probability 0.50. Its illustrative sampled-token advantage is ln(0.50/0.20) ≈ +0.916 nats, favoring that token under the detached policy-gradient approximation. If the teacher instead assigns 0.05, the advantage is ln(0.05/0.20) ≈ −1.386. This is not the full KL, which sums over possible tokens; the numbers are hypothetical, not benchmark results. A mathematics prompt in the same batch is scored by a different expert."
+      ],
+      [
+        "Related methods",
+        "Single-teacher on-policy distillation uses one teacher for student-generated prefixes. Mixed-domain RL uses rewards defined by each task rather than necessarily supplying a learned teacher distribution at every token. Offline distillation learns from a fixed dataset; parameter merging combines checkpoints without the same iterative policy-matching process. The cited MOPD method routes prompts by domain during training and does not require a routed ensemble at inference."
+      ],
+      [
+        "Limitations and validation",
+        "Expert training, student sampling and teacher scoring increase total compute. Shared tokenization and a common initialization simplify distribution matching; domain routing quality and token-count imbalance matter. Compare held-out tasks against single teachers, the starting checkpoint, mixed RL and static distillation with matched budgets. Measure interference, calibration and safety independently. Together AI reports inheritance of a teacher reward hack, illustrating why expert inspection is essential; this method does not guarantee capability transfer or eliminate harmful teacher behavior."
+      ]
+    ],
+    "citations": [
+      [
+        "Ma et al. — MOPD: Multi-Teacher On-Policy Distillation for Capability Integration in LLM Post-Training (2026)",
+        "https://arxiv.org/abs/2606.30406"
+      ],
+      [
+        "GigaChat team — GigaChat 4 technical announcement (2026)",
+        "https://giga.chat/blog/en/posts/gigachat-4"
+      ],
+      [
+        "Together AI — Multi-teacher on-policy distillation implementation (2026)",
+        "https://www.together.ai/blog/multi-teacher-on-policy-distillation"
+      ]
+    ]
   }
 }

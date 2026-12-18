@@ -943,7 +943,7 @@ if (typeof window !== 'undefined' && window.addEventListener) {
 function syncSharedNativeCatalogCounts(primary) {
   if (!primary || typeof primary.querySelectorAll !== 'function') return;
   /* atlas-native-catalog-counts:begin */
-  const counts = {"index.html#/dictionary":1374,"index.html#/technologies":307,"index.html#/safety":10,"index.html#/papers":30,"research.html":30};
+  const counts = {"index.html#/dictionary":1375,"index.html#/technologies":307,"index.html#/safety":10,"index.html#/papers":30,"research.html":30};
   /* atlas-native-catalog-counts:end */
   for (const link of primary.querySelectorAll('a[href]')) {
     const route = link.getAttribute('href').replace(/^\.\.\//, '');

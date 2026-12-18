@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-17",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-18T01:30:24Z",
+  "coverage": {
+    "start": "2026-12-17T23:25:00Z",
+    "end": "2026-12-18T01:30:24Z",
+    "status": "partial",
+    "note": "Atlas-only integration of a deferred November 28 proposal; no fresh news collection or independent experiment. Revision 3 retains eight reviewed reports; revision 6 remains unchanged.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/2606.30406",
+        "publisher": "Ma et al. — MOPD: Multi-Teacher On-Policy Distillation for Capability Integration in LLM Post-Training (2026)",
+        "type": "Research preprint",
+        "status": "success",
+        "checked_at": "2026-12-18T01:30:24Z",
+        "method": "Primary research or first-party implementation reviewed."
+      },
+      {
+        "url": "https://giga.chat/blog/en/posts/gigachat-4",
+        "publisher": "GigaChat team — GigaChat 4 technical announcement (2026)",
+        "type": "First-party technical announcement",
+        "status": "success",
+        "checked_at": "2026-12-18T01:30:24Z",
+        "method": "Primary research or first-party implementation reviewed."
+      },
+      {
+        "url": "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
+        "publisher": "Together AI — Multi-teacher on-policy distillation implementation (2026)",
+        "type": "First-party implementation report",
+        "status": "success",
+        "checked_at": "2026-12-18T01:30:24Z",
+        "method": "Primary research or first-party implementation reviewed."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds multi-teacher on-policy distillation, a technique for integrating specialist capabilities into one student.",
+    "No fresh outside-world news was collected; December 17 revision 3 retains eight reviewed reports."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1370",
+      "title": "STT-MRAM",
+      "summary": "Spin-transfer torque magnetoresistive random-access memory: nonvolatile memory that stores bits in magnetic states and changes the state of a magnetic tunnel junction using spin-polarized electric current.",
+      "category": "hardware",
+      "tags": [
+        "Atlas",
+        "Hardware",
+        "Inference",
+        "Systems"
+      ],
+      "why_it_matters": "Persistent embedded model weights can reduce cold-start data movement in memory-constrained edge workloads.",
+      "caveat": "Write current, switching reliability, endurance, retention, density, read disturbance, fabrication cost and available bandwidth depend on the implementation. STT-MRAM is not automatically a replacement for GPU HBM or DRAM; a persistent local memory does not itself perform matrix multiplication.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://www.nature.com/articles/s44287-024-00111-z",
+      "publication_date": "2024-11-06",
+      "event_date": null,
+      "discovered_at": "2026-11-03T14:24:43.802Z",
+      "added_to_atlas_at": "2026-12-17T09:29:18Z",
+      "catalog_path": "terms/MLD-1370-stt-mram.html",
+      "source_record_id": "term-proposal:stt-mram"
+    },
+    {
+      "id": "MLD-1371",
+      "title": "Expert co-activation",
+      "summary": "The tendency for particular experts in a sparse mixture-of-experts layer to be selected together for the same input tokens. Joint selection frequencies can be compared with individual selection frequencies to describe routing patterns.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "MoE",
+        "Interpretability",
+        "Inference"
+      ],
+      "why_it_matters": "Joint selection patterns can inform hypotheses about expert interactions, compression and device placement; causal tests and held-out benchmarks remain necessary.",
+      "caveat": "Co-selection is observational, not proof of causal cooperation or redundancy. Fixed top-k routing, shared inputs, workload shifts and small calibration sets affect observed joint frequencies. Validate pruning or placement changes on held-out tasks.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2609.18916",
+      "publication_date": "2026-09-16",
+      "event_date": null,
+      "discovered_at": "2026-11-09T14:46:52Z",
+      "added_to_atlas_at": "2026-12-17T11:41:22Z",
+      "catalog_path": "terms/MLD-1371-expert-co-activation.html",
+      "source_record_id": "term-proposal:expert-coactivation:2026-11-09"
+    },
+    {
+      "id": "MLD-1372",
+      "title": "Prediction-powered inference",
+      "summary": "A statistical inference framework that uses model predictions on a large unlabeled sample together with a smaller labeled sample to estimate a population quantity and quantify uncertainty while accounting for prediction errors.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "Statistics",
+        "Evaluation",
+        "ML"
+      ],
+      "why_it_matters": "Model predictions can improve statistical precision when labels are scarce, provided sampling and inference assumptions are satisfied.",
+      "caveat": "Validity depends on the sampling and estimation assumptions, not simply model accuracy. Nonrepresentative labels, dependent observations, leakage or inappropriate variance estimates can invalidate intervals. Poor predictions may make intervals wider than label-only estimates.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2301.09633",
+      "publication_date": "2023-01-23",
+      "event_date": null,
+      "discovered_at": "2026-12-17T14:06:13Z",
+      "added_to_atlas_at": "2026-12-17T15:33:15Z",
+      "catalog_path": "terms/MLD-1372-prediction-powered-inference.html",
+      "source_record_id": "term-proposal:prediction-powered-inference"
+    },
+    {
+      "id": "MLD-1373",
+      "title": "Weight-space sampling",
+      "summary": "Generating alternative model outputs by drawing perturbations of the model parameters and then decoding from each modified model. In the cited language-model method, each candidate uses a fixed perturbed model and greedy decoding.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "LLM",
+        "Inference",
+        "Decoding"
+      ],
+      "why_it_matters": "Offers a distinct way to study variation and generate multiple candidates from nearby models; the cited experiments compare it with ordinary token sampling.",
+      "caveat": "Weight perturbations can change token ranking and capabilities; an approximate temperature correspondence is not distributional equivalence. Benchmark accuracy and variation are model- and workload-dependent. Changing weights can invalidate cached activations.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2612.27227",
+      "publication_date": "2026-12-16",
+      "event_date": null,
+      "discovered_at": "2026-12-17T14:06:13Z",
+      "added_to_atlas_at": "2026-12-17T21:30:22Z",
+      "catalog_path": "terms/MLD-1373-weight-space-sampling.html",
+      "source_record_id": "term-proposal:weight-space-sampling:2026-12-17"
+    },
+    {
+      "id": "MLD-1374",
+      "title": "Bimanual teleoperation",
+      "summary": "Human remote control of two robotic manipulators in a coordinated task, often using a pair of leader controllers or a motion-tracked interface and feedback from the robot's cameras and sensors.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "Robotics",
+        "Imitation learning",
+        "ML"
+      ],
+      "why_it_matters": "Coordinated demonstrations provide aligned observations and actions for learning tasks involving two manipulators.",
+      "caveat": "Operator success does not establish autonomous success. Latency, calibration, action-space differences, missing recovery demonstrations and distribution shift can all reduce transfer to a learned policy.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://www.roboticsproceedings.org/rss19/p016.html",
+      "publication_date": null,
+      "event_date": null,
+      "discovered_at": "2026-11-09T14:46:52Z",
+      "added_to_atlas_at": "2026-12-17T23:25:00Z",
+      "catalog_path": "terms/MLD-1374-bimanual-teleoperation.html",
+      "source_record_id": "term-proposal:bimanual-teleoperation:2026-11-09"
+    },
+    {
+      "id": "MLD-1375",
+      "title": "Multi-teacher on-policy distillation",
+      "summary": "A post-training method in which a student generates its own responses or trajectories and learns from frozen specialist teachers selected by task or domain. The routed teacher supplies token-level supervision on the states visited by the student.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "Distillation",
+        "Post-training",
+        "LLM"
+      ],
+      "why_it_matters": "Combines independently trained specialists through student-rollout supervision rather than checkpoint arithmetic or a static teacher dataset.",
+      "caveat": "Expert training and scoring require additional compute. Routing errors, domain imbalance, teacher defects or incompatible tokenization can impair transfer. On-policy supervision reduces train–inference trajectory mismatch but does not guarantee accuracy or safety.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2606.30406",
+      "publication_date": "2026-06-29",
+      "event_date": null,
+      "discovered_at": "2026-11-28T14:55:17.426Z",
+      "added_to_atlas_at": "2026-12-18T01:30:24Z",
+      "catalog_path": "terms/MLD-1375-multi-teacher-on-policy-distillation.html",
+      "source_record_id": "term-proposal:multi-teacher-on-policy-distillation:2026-11-28"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}
