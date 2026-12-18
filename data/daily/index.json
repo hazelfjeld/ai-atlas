@@ -763,7 +763,7 @@
       "published_at": "2026-12-18T01:30:24Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-18T00:51:30Z",
-  "status": "edition_revision_7_pending_production_verification",
-  "coverage_note": "2026-12-17 v7: Atlas-only multi-teacher on-policy distillation guide, pending production verification. Original revision 3 news and certified revision 6 preserved."
+  "last_successful_publish_at": "2026-12-18T03:02:24Z",
+  "status": "edition_revision_7_production_verified",
+  "coverage_note": "2026-12-17 v7: Atlas-only multi-teacher on-policy distillation guide, production-verified by HTTP/browser and GitHack. Original revision 3 news and immutable earlier editions preserved."
 }
