@@ -3031,7 +3031,7 @@
   },
   "MLD-0607": {
     "path": "terms/MLD-0607-knowledge-distillation.html",
-    "sha256": "e9a87bf9d78c0546976031e4c15fc072e3164e02f9539ce04efbeef9a923d340",
+    "sha256": "99cd94c5f971d27e71a67e0333e210eae2a18d564f9ac82a3dc1ce7d12289e8c",
     "expanded": false
   },
   "MLD-0608": {
@@ -3046,7 +3046,7 @@
   },
   "MLD-0610": {
     "path": "terms/MLD-0610-kullback-leibler-divergence.html",
-    "sha256": "0d40f1d3a0b1e28f043a583f0a71b6d4d631ebbcffe75ab21e8be79a7243d70e",
+    "sha256": "38726028f5f49cf165c124d6ab14a0c81023d8be6dcba5984e683f6b991c73f2",
     "expanded": false
   },
   "MLD-0611": {
@@ -3791,7 +3791,7 @@
   },
   "MLD-0759": {
     "path": "terms/MLD-0759-model-merging.html",
-    "sha256": "7515e8b803fa63de0c62f4c441f4d10a02a25abc25aba96490eab2f3c8eaa3d1",
+    "sha256": "c63ae362aa5dc197dfa15dbcb61d6e2cbeefc65a0d873fb9b8cff66ec3b3e238",
     "expanded": false
   },
   "MLD-0760": {
@@ -4186,7 +4186,7 @@
   },
   "MLD-0838": {
     "path": "terms/MLD-0838-on-policy-distillation.html",
-    "sha256": "dd7ed6c6a1f1971f87dba1a13ed81c826025e107b82c4ac9ff7da7cd07080f1f",
+    "sha256": "c3341f91e16cf224fe091cf33cfd8fdb5545e6737835ab715e825ed2776fd847",
     "expanded": false
   },
   "MLD-0839": {
@@ -5056,7 +5056,7 @@
   },
   "MLD-1012": {
     "path": "terms/MLD-1012-reinforcement-learning.html",
-    "sha256": "8f2b4316ac3c71da0bbafb4f4927d092be6b3386465b42e4b210207955226bd8",
+    "sha256": "8c92056fa356a79afd094f8acfeff9762a454426629346408941d441cff93f5c",
     "expanded": false
   },
   "MLD-1013": {
@@ -6867,6 +6867,11 @@
   "MLD-1374": {
     "path": "terms/MLD-1374-bimanual-teleoperation.html",
     "sha256": "1bf18affc76aaf719fb4135cd675858a8ec3fb2bb90ad4c0071e194804d4f898",
+    "expanded": true
+  },
+  "MLD-1375": {
+    "path": "terms/MLD-1375-multi-teacher-on-policy-distillation.html",
+    "sha256": "41ef216c71a389ddebe9cd3aaef3b8ff7da978ac9ead1591ca699060bfe48f75",
     "expanded": true
   }
 }
