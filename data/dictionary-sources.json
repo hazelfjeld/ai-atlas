@@ -943,5 +943,26 @@
     "url": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-bimanual-first",
     "kind": "First-party dataset description",
     "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "MOPD-MA-2026",
+    "title": "Ma et al. — MOPD: Multi-Teacher On-Policy Distillation for Capability Integration in LLM Post-Training (2026)",
+    "url": "https://arxiv.org/abs/2606.30406",
+    "kind": "Research preprint",
+    "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "MOPD-GIGACHAT-2026",
+    "title": "GigaChat team — GigaChat 4 technical announcement (2026)",
+    "url": "https://giga.chat/blog/en/posts/gigachat-4",
+    "kind": "First-party technical announcement",
+    "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "MOPD-TOGETHER-2026",
+    "title": "Together AI — Multi-teacher on-policy distillation implementation (2026)",
+    "url": "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
+    "kind": "First-party implementation report",
+    "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
   }
 ]

@@ -1,0 +1,48 @@
+[
+  {
+    "id": "MLD-1375",
+    "term": "Multi-teacher on-policy distillation",
+    "definition": "A post-training method in which a student generates its own responses or trajectories and learns from frozen specialist teachers selected by task or domain. The routed teacher supplies token-level supervision on the states visited by the student.",
+    "topic": "Distillation and model compression",
+    "level": "Advanced",
+    "example": "A shared student attempts both code repair and mathematics problems; a coding expert scores its code trajectories and a mathematics expert scores its proof attempts, updating the same student.",
+    "caveat": "Expert training and scoring require additional compute. Routing errors, domain imbalance, teacher defects or incompatible tokenization can impair transfer. On-policy supervision reduces train–inference trajectory mismatch but does not guarantee accuracy or safety.",
+    "reference_url": "https://arxiv.org/abs/2606.30406",
+    "notes": "Ma et al. introduced the named MOPD pipeline in June 2026. GigaChat and Together AI report related implementations; these are source-reported results, not independent replication by Atlas.",
+    "aliases": [
+      "MOPD",
+      "Multi-teacher OPD"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "SLM",
+      "LLM"
+    ],
+    "stages": [
+      "Training",
+      "Evaluation",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0838",
+      "MLD-0607",
+      "MLD-0610",
+      "MLD-1012",
+      "MLD-0759"
+    ],
+    "source_ids": [
+      "MOPD-MA-2026",
+      "MOPD-GIGACHAT-2026",
+      "MOPD-TOGETHER-2026"
+    ],
+    "related": [
+      "On-policy distillation",
+      "Knowledge distillation",
+      "Kullback-Leibler divergence",
+      "Reinforcement learning",
+      "Model merging"
+    ]
+  }
+]

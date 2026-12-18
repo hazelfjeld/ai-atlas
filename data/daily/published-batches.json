@@ -5380,6 +5380,53 @@
       "production_workflow_run_id": 50191852019,
       "githack_workflow_run_id": 50191851963,
       "verification_scope": "Exact main f6e75fdf35212932fa58d435ec25d2723c5ff364 passed Cloudflare workflow 50191852019 (production job 154796908770), including production assets, caching, navigation, Quiz and Match; 8,913 PASS log lines. Catalog/GitHack workflow 50191851963 passed; GitHack log verified MLD-1374 and December 17 v6. Edition SHA-256 ae8c207d2559c792a3f0e91a924697953eb2fad2cfbf95e2b49da3a7cabf9a39, 8940 bytes, independently recomputed. Direct public retrieval unavailable; certification relies on hosted HTTP and browser checks. No fresh news collection."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "1df69b675a46ff2beb799221642cf38f33933361",
+      "source_batch_path": "daily-queue/batches/2026-11-28-atlas-daily-20261128-20261128t145517426z-source-review-a.json",
+      "source_batch_sha256": "09c24295c4b6ee2cab58d29d20b29e7dacff02acfcff0ab350e1d8f64ef9433e",
+      "source_batch_bytes": 43899,
+      "receipt_type": "catalog_publication",
+      "batch_id": "catalog-publication-20261217-multi-teacher-on-policy-distillation",
+      "source_batch_id": "atlas-daily-20261128-20261128t145517426z-source-review-a",
+      "edition_date": "2026-12-17",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-17-v7",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:multi-teacher-on-policy-distillation:2026-11-28"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1375"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact staging SHA-256 independently recomputed. Three primary sources reviewed; no independent experiment. Original receipts and immutable archives preserved.",
+      "publication_history": [
+        {
+          "edition": "2026-12-17-v7",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-18T01:30:24Z",
+          "note": "Candidate SHA-256 7e8e5e8219c691bdac65381dc455c6c0f60ce0eacc175704e13f707a6e98a4a6; previous verified clock retained."
+        }
+      ]
     }
   ]
 }
