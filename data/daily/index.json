@@ -757,5 +757,5 @@
   ],
   "last_successful_publish_at": "2026-12-18T00:51:30Z",
   "status": "edition_revision_6_production_verified",
-  "coverage_note": "2026-12-17 v6: Atlas-only bimanual teleoperation guide, production HTTP/browser and GitHack verified. Original revision 3 news and immutable earlier editions preserved."
+  "coverage_note": "2026-12-17 v6: Atlas-only bimanual teleoperation guide, production-verified by HTTP/browser and GitHack. Original revision 3 news and immutable earlier editions preserved."
 }
