@@ -769,9 +769,17 @@
       "bytes": 12037,
       "sha256": "732c1895bd0145326e41548fedcb5a6f4fdc818c376b167cc51675aa33996986",
       "published_at": "2026-12-18T04:34:10Z"
+    },
+    {
+      "date": "2026-12-18",
+      "revision": 1,
+      "path": "data/daily/editions/2026-12-18-v1.json",
+      "bytes": 3259,
+      "sha256": "964457647beab647a8360890ad789f5a0f30fa58dd177a383c88dc362bf57d4f",
+      "published_at": "2026-12-18T07:00:00Z"
     }
   ],
   "last_successful_publish_at": "2026-12-18T05:40:20Z",
-  "status": "edition_revision_8_production_verified",
-  "coverage_note": "2026-12-17 v8: Atlas-only filled pause guide, production-verified by HTTP/browser and GitHack. Original revision 3 news and immutable earlier editions preserved."
+  "status": "edition_revision_1_pending_production_verification",
+  "coverage_note": "2026-12-18 v1: Atlas-only ASR context biasing guide, pending production verification. December 17 v8 remains the last certified edition; historical news preserved."
 }

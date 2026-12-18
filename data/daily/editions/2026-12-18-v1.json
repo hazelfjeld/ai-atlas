@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-18",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-18T07:00:00Z",
+  "coverage": {
+    "start": "2026-12-18T06:56:28Z",
+    "end": "2026-12-18T07:00:00Z",
+    "status": "partial",
+    "note": "Atlas-only integration of a deferred November 13 concept; no fresh news collection. December 17 news archive and previous editions remain unchanged.",
+    "sources_checked": [
+      {
+        "url": "https://www.isca-archive.org/interspeech_2019/zhao19d_interspeech.html",
+        "publisher": "Zhao et al. — Shallow-Fusion End-to-End Contextual Biasing (2019)",
+        "type": "Conference paper",
+        "status": "success",
+        "checked_at": "2026-12-18T07:00:00Z",
+        "method": "Primary abstract or first-party technical explanation reviewed."
+      },
+      {
+        "url": "https://arxiv.org/abs/2209.01250",
+        "publisher": "Fox and Delworth — Improving Contextual Recognition of Rare Words with an Alternate Spelling Prediction Model (2022)",
+        "type": "Research preprint",
+        "status": "success",
+        "checked_at": "2026-12-18T07:00:00Z",
+        "method": "Primary abstract or first-party technical explanation reviewed."
+      },
+      {
+        "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-transcribe-1",
+        "publisher": "Dixit et al. — Introducing Salesforce SOV-Transcribe-1 (2026-11-12)",
+        "type": "First-party technical explanation",
+        "status": "success",
+        "checked_at": "2026-12-18T07:00:00Z",
+        "method": "Primary abstract or first-party technical explanation reviewed."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds ASR context biasing, an established method for improving domain-specific speech recognition.",
+    "No fresh news was collected; December 17 retains its reviewed reports."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1377",
+      "title": "ASR context biasing",
+      "summary": "Conditioning automatic speech recognition on relevant context, such as a vocabulary or phrase list, to improve recognition of rare names and domain-specific words without treating those hints as spoken evidence.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "Audio",
+        "ASR"
+      ],
+      "why_it_matters": "Relevant vocabulary can improve recognition of rare names without full retraining, but false insertions must be tested.",
+      "caveat": "Excessive bias or misleading hints can insert words that were never spoken. Measure both rare-word recall and false-positive rate on recordings with and without the target words.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://www.isca-archive.org/interspeech_2019/zhao19d_interspeech.html",
+      "publication_date": null,
+      "event_date": null,
+      "discovered_at": "2026-11-13T14:21:29.588Z",
+      "added_to_atlas_at": "2026-12-18T07:00:00Z",
+      "catalog_path": "terms/MLD-1377-asr-context-biasing.html",
+      "source_record_id": "term-proposal:asr-context-biasing:2026-11-13"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

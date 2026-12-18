@@ -4422,5 +4422,48 @@
         "https://arxiv.org/abs/2506.04076"
       ]
     ]
+  },
+  "MLD-1377": {
+    "reviewed_on": "2026-12-18",
+    "prerequisites": [
+      "MLD-0078",
+      "MLD-0105"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "A recognizer ranks candidate transcripts using learned acoustic and linguistic evidence. Contextual biasing adds context-dependent preferences, for example through shallow fusion with a phrase scorer, a trained context encoder, or natural-language vocabulary instructions in a speech-language model. During beam search a boost can keep plausible rare terms from being pruned. It is not a command to insert every supplied word."
+      ],
+      [
+        "When to use it",
+        "Use a short, relevant list of names, technical terms, or product vocabulary when ordinary recognition makes systematic rare-word errors. Update lists for the actual task or session rather than retraining a whole model. When using prompt-conditioned recognizers, evaluate their behavior separately from explicit weighted decoding."
+      ],
+      [
+        "Worked example",
+        "For an illustrative log-score adjustment, suppose the acoustic/model scores for 'Nira' and 'near a' are -3.8 and -3.2. A context bonus of 0.9 for the listed name changes its score to -2.9, so it outranks the alternative. A much weaker candidate at -6.0 would still lose after the same boost. This is a toy calculation, not a calibrated probability or reported benchmark."
+      ],
+      [
+        "Related methods",
+        "Shallow fusion combines a base decoding score with an external scoring term, while contextual encoders condition internal representations. A pronunciation or alternate-spelling model can improve the treatment of names that lack familiar spellings. Distinguish contextual biasing from general language-model adaptation and from the decision to preserve fillers in verbatim transcripts."
+      ],
+      [
+        "Limitations and validation",
+        "Report ordinary word error rate and target-word precision, recall and F1. Include absent target words, confusable common words, and long distracting vocabulary lists; compare no-context and relevant-context conditions on the same audio. A boost that improves recall but inserts nonexistent names can be worse for critical workflows. First-party benchmark claims are not independently reproduced."
+      ]
+    ],
+    "citations": [
+      [
+        "Zhao et al. — Shallow-Fusion End-to-End Contextual Biasing (2019)",
+        "https://www.isca-archive.org/interspeech_2019/zhao19d_interspeech.html"
+      ],
+      [
+        "Fox and Delworth — Improving Contextual Recognition of Rare Words with an Alternate Spelling Prediction Model (2022)",
+        "https://arxiv.org/abs/2209.01250"
+      ],
+      [
+        "Dixit et al. — Introducing Salesforce SOV-Transcribe-1 (2026-11-12)",
+        "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-transcribe-1"
+      ]
+    ]
   }
 }

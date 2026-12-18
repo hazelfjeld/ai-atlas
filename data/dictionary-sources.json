@@ -985,5 +985,26 @@
     "url": "https://arxiv.org/abs/2506.04076",
     "kind": "Research preprint",
     "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
+  },
+  {
+    "id": "ASR-CONTEXT-ZHAO-2019",
+    "title": "Zhao et al. — Shallow-Fusion End-to-End Contextual Biasing (2019)",
+    "url": "https://www.isca-archive.org/interspeech_2019/zhao19d_interspeech.html",
+    "kind": "Conference paper",
+    "review_status": "Primary abstract or first-party technical explanation reviewed on 2026-12-18; no independent experiments"
+  },
+  {
+    "id": "ASR-CONTEXT-FOX-2022",
+    "title": "Fox and Delworth — Improving Contextual Recognition of Rare Words with an Alternate Spelling Prediction Model (2022)",
+    "url": "https://arxiv.org/abs/2209.01250",
+    "kind": "Research preprint",
+    "review_status": "Primary abstract or first-party technical explanation reviewed on 2026-12-18; no independent experiments"
+  },
+  {
+    "id": "ASR-CONTEXT-SALESFORCE-2026",
+    "title": "Dixit et al. — Introducing Salesforce SOV-Transcribe-1 (2026-11-12)",
+    "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-transcribe-1",
+    "kind": "First-party technical explanation",
+    "review_status": "Primary abstract or first-party technical explanation reviewed on 2026-12-18; no independent experiments"
   }
 ]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "MLD-1377",
+    "term": "ASR context biasing",
+    "definition": "Conditioning automatic speech recognition on relevant context, such as a vocabulary or phrase list, to improve recognition of rare names and domain-specific words without treating those hints as spoken evidence.",
+    "topic": "Computer vision and multimodal learning",
+    "level": "Intermediate",
+    "example": "Give a meeting recognizer a list of company and product names; acoustically plausible rare names can receive higher decoding scores.",
+    "caveat": "Excessive bias or misleading hints can insert words that were never spoken. Measure both rare-word recall and false-positive rate on recordings with and without the target words.",
+    "reference_url": "https://www.isca-archive.org/interspeech_2019/zhao19d_interspeech.html",
+    "notes": "Established speech recognition practice, not a technique newly invented in 2026. Contextual prompting is one implementation; shallow fusion and trained contextual adapters are other approaches.",
+    "aliases": [
+      "Contextual speech recognition",
+      "Keyword biasing",
+      "Vocabulary prompting"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "Audio",
+      "Multimodal"
+    ],
+    "stages": [
+      "Inference",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0078",
+      "MLD-0105",
+      "MLD-1333",
+      "MLD-1376"
+    ],
+    "source_ids": [
+      "ASR-CONTEXT-ZHAO-2019",
+      "ASR-CONTEXT-FOX-2022",
+      "ASR-CONTEXT-SALESFORCE-2026"
+    ],
+    "related": [
+      "Automatic speech recognition",
+      "Beam search",
+      "Word error rate",
+      "Filled pause"
+    ]
+  }
+]
