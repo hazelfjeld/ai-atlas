@@ -54,7 +54,6 @@ test('standalone Games participates in the workspace theme choice without depend
 test('secondary static destinations are identified in the shared rail before hydration', () => {
   for (const [file, href, name] of [
     ['demo.html', 'demo.html', 'Guided professor demo'],
-    ['terms/index.html', '../terms/index.html', 'Concept encyclopedia']
   ]) {
     const html = read(file);
     const current = '<a href="' + href + '" aria-current="location">' + name + '</a>';
@@ -62,6 +61,10 @@ test('secondary static destinations are identified in the shared rail before hyd
     assert.match(html, /<details class="site-chrome__more" open>/, file + ' expands the desktop secondary group');
     assert.match(html, /<details class="site-mobile-chrome__more" open>/, file + ' expands native mobile More sections');
   }
+  const directory=read('terms/index.html');
+  assert.equal(directory.split('href="../index.html#/dictionary" aria-current="location">Concept dictionary').length-1,2);
+  assert.match(directory, /<details class="site-chrome__more">/);
+  assert.match(directory, /<details class="site-mobile-chrome__more">/);
   const css=read('site-chrome.css');
   assert.ok(css.includes('.site-chrome__more-links a:hover,.site-chrome__more-links a[aria-current]'), 'active secondary rail uses the shared visible selection');
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css), 'offline chrome remains the exact shared stylesheet');

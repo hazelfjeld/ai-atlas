@@ -530,7 +530,7 @@ test('About reuses the exact generated catalog navigation, not a parallel templa
     .replace('data-page-label="Concept encyclopedia"', 'data-page-label="About"')
     .replace('aria-label="Toggle navigation · Concept encyclopedia"', 'aria-label="Toggle navigation · About"')
     .replace('<span class="site-mobile-chrome__title">Concept encyclopedia</span>', '<span class="site-mobile-chrome__title">About</span>')
-    .replaceAll('href="index.html#/dictionary" aria-current="page">Concept dictionary','href="index.html#/dictionary">Concept dictionary')
+    .replaceAll('href="index.html#/dictionary" aria-current="location">Concept dictionary','href="index.html#/dictionary">Concept dictionary')
     .replaceAll('href="about.html">About','href="about.html" aria-current="page">About');
   const secondary = ours.match(/<details class="site-chrome__more"(?: open)?>[\s\S]*?<\/details>/)?.[0];
   assert.ok(secondary, 'About must expose secondary destinations before JS loads');
@@ -701,22 +701,14 @@ test('all published concept details share the same script-free primary and secon
   assert.equal((secondary.match(/<a href=/g) || []).length, 8, 'Preserve all eight Discover secondary routes');
   const mobileExtra = dictionaryNav.match(/<details class="site-mobile-chrome__more"(?: open)?>[\s\S]*?<\/details>/)?.[0];
   assert.ok(mobileExtra, 'Directory carries eight static mobile secondary destinations');
-  // The directory alone is the active secondary destination. Detail pages
-  // reuse its exact mobile and desktop link lists with no current-location marker.
+  // Directory and details share the same single current primary location.
   const railBottom = dictionaryNav.match(/<div class="sidebar-bottom site-chrome__bottom">[\s\S]*?<\/div><\/div>/)?.[0];
   assert.ok(railBottom, 'reuse the exact shared native rail bottom from the directory');
   const detailNav = withoutLandingRailBottom(dictionaryNav)
     .replace(' data-page-label="Concept encyclopedia"', ' data-page-label="__PROFILE_TITLE__"')
     .replace('aria-label="Toggle navigation · Concept encyclopedia"', 'aria-label="Toggle navigation"')
     .replace('<span class="site-mobile-chrome__title">Concept encyclopedia</span>',
-      '<span class="site-mobile-chrome__title">__PROFILE_TITLE__</span>')
-    .replace('<details class="site-chrome__more" open>', '<details class="site-chrome__more">')
-    .replace('<details class="site-mobile-chrome__more" open>', '<details class="site-mobile-chrome__more">')
-    .replaceAll('href="../terms/index.html" aria-current="location">Concept encyclopedia',
-                'href="../terms/index.html">Concept encyclopedia')
-    // Detail pages remain members of the parent dictionary workspace.
-    .replaceAll('href="../index.html#/dictionary">Concept dictionary',
-                'href="../index.html#/dictionary" aria-current="location">Concept dictionary');
+      '<span class="site-mobile-chrome__title">__PROFILE_TITLE__</span>');
   const guides = JSON.parse(read('content/term-guides.json'));
   assert.equal(Object.keys(guides).length, JSON.parse(read('publication.json')).encyclopedia.detailed_page_count);
   const manifest = JSON.parse(read('terms/manifest.json'));
@@ -763,7 +755,7 @@ test('all published concept details share the same script-free primary and secon
     assert.equal((links.match(/aria-current="location"/g) || []).length, 1, id);
     assert.equal((links.match(/aria-current="page"/g) || []).length, 0, id);
   }
-  assert.ok(generator.includes("directory_nav = render_directory_nav('../', (None if path == 'terms/index.html' else 'Concept dictionary'), canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, secondary_current=('encyclopedia' if path == 'terms/index.html' else None), page_label=('Concept encyclopedia' if path == 'terms/index.html' else title), topbar_title=('Concept encyclopedia' if path == 'terms/index.html' else title), rail_bottom=(path == 'terms/index.html' or expanded_concept or first_paint_reference), first_paint_context=True, current_kind=(\"location\" if first_paint_reference else \"page\"), native_collection=True)"));
+  assert.ok(generator.includes("directory_nav = render_directory_nav('../', 'Concept dictionary', canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, page_label=('Concept encyclopedia' if path == 'terms/index.html' else title), topbar_title=('Concept encyclopedia' if path == 'terms/index.html' else title), rail_bottom=(path == 'terms/index.html' or expanded_concept or first_paint_reference), first_paint_context=True, current_kind=\"location\", native_collection=True)"));
   assert.ok(generator.includes('directory_css = DIRECTORY_MOBILE_CSS'));
 });
 
@@ -884,7 +876,7 @@ test('standalone tablets use Discover’s fixed left navigation rail', () => {
 
 test('both generated catalog directories share Discover navigation and the native mobile menu', () => {
   const canonical = ['Discover','What’s New Today','Concept dictionary','Technology profiles','Games','Playbooks','About'];
-  for (const [route,active] of [['terms/index.html','Concept encyclopedia'],['technology/index.html','Technology profiles']]) {
+  for (const [route,active] of [['terms/index.html','Concept dictionary'],['technology/index.html','Technology profiles']]) {
     const html = read(route);
     assert.match(html, /<link rel="stylesheet" href="\.\.\/site-chrome\.css">/);
     assert.match(html, /<script src="\.\.\/site-theme\.js"><\/script>/);
@@ -904,17 +896,17 @@ test('both generated catalog directories share Discover navigation and the nativ
     assert.match(menus[0][1], /<details class="site-mobile-chrome__more"(?: open)?>/, route+' has eight additional script-free mobile destinations');
     const mobilePrimary = menus[0][1].split(/<details class="site-mobile-chrome__more"(?: open)?>/)[0];
     for (const markup of [mobilePrimary, desktopPrimary]) {
-      const labels = [...markup.matchAll(/<a href="\.\.\/[^"]+"(?: aria-current="page")?>([^<]+)<\/a>/g)].map(m=>m[1]);
+      const labels = [...markup.matchAll(/<a href="\.\.\/[^"]+"(?: aria-current="(?:page|location)")?>([^<]+)<\/a>/g)].map(m=>m[1]);
       assert.deepEqual(labels, canonical, route);
-      const selected = markup.match(/<a href="\.\.\/[^"]+" aria-current="page">([^<]+)<\/a>/g) || [];
-      assert.equal(selected.length, route === 'terms/index.html' ? 0 : 1, route);
+      const selected = markup.match(/<a href="\.\.\/[^"]+" aria-current="(?:page|location)">([^<]+)<\/a>/g) || [];
+      assert.equal(selected.length, 1, route);
       if (route === 'terms/index.html') {
         const fullNav = markup === desktopPrimary ? desktop : menus[0][1];
         assert.equal((fullNav.match(/aria-current="/g) || []).length, 1,
-          'Only the active encyclopedia destination may be current');
-        assert.match(fullNav, /href="\.\.\/terms\/index\.html" aria-current="location">Concept encyclopedia<\/a>/);
-        assert.ok(markup.includes('href="../index.html#/dictionary">Concept dictionary</a>'),
-          'The canonical dictionary parent link stays navigable');
+          'Only the active dictionary section may be current');
+        assert.match(fullNav, /href="\.\.\/terms\/index\.html">Concept encyclopedia<\/a>/);
+        assert.ok(markup.includes('href="../index.html#/dictionary" aria-current="location">Concept dictionary</a>'),
+          'The canonical dictionary parent link stays navigable and current');
       } else {
         assert.ok(selected[0].endsWith('>' + active + '</a>'), route);
       }
@@ -922,7 +914,7 @@ test('both generated catalog directories share Discover navigation and the nativ
     assert.ok(html.includes('THE FRONTIER, IN CONTEXT'), route);
   }
   const termGenerator=read('scripts/build_term_pages.py'), techGenerator=read('scripts/build_seo.py');
-  assert.ok(termGenerator.includes("render_directory_nav('../', (None if path == 'terms/index.html' else 'Concept dictionary'), canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, secondary_current=('encyclopedia' if path == 'terms/index.html' else None), page_label=('Concept encyclopedia' if path == 'terms/index.html' else title), topbar_title=('Concept encyclopedia' if path == 'terms/index.html' else title), rail_bottom=(path == 'terms/index.html' or expanded_concept or first_paint_reference), first_paint_context=True, current_kind=(\"location\" if first_paint_reference else \"page\"), native_collection=True)"));
+  assert.ok(termGenerator.includes("render_directory_nav('../', 'Concept dictionary', canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, page_label=('Concept encyclopedia' if path == 'terms/index.html' else title), topbar_title=('Concept encyclopedia' if path == 'terms/index.html' else title), rail_bottom=(path == 'terms/index.html' or expanded_concept or first_paint_reference), first_paint_context=True, current_kind=\"location\", native_collection=True)"));
   assert.ok(techGenerator.includes("render_directory_nav(prefix, 'Technology profiles', canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, page_label=('Technology profiles' if path == 'technology/index.html' else article_title), topbar_title=('Technology profiles' if path == 'technology/index.html' else article_title), rail_bottom=True, first_paint_context=True, current_kind=('page' if path == 'technology/index.html' else 'location'), native_collection=True)"));
   assert.ok(read('scripts/site_chrome.py').includes('DIRECTORY_MOBILE_CSS'));
   assert.match(read('site-chrome.css'), /\.site-mobile-chrome__menu a\{[^}]*min-height:44px/);
@@ -1346,11 +1338,12 @@ test('generated reference workspace labels use the selected canonical rail on fi
       const html = read(route);
       assert.match(html, /class="directory-mobile-topbar site-mobile-chrome"/, route);
       if (route === 'terms/index.html') {
-        assert.ok(html.includes('href="../index.html#/dictionary">Concept dictionary</a>'),
+        assert.ok(html.includes('href="../index.html#/dictionary" aria-current="location">Concept dictionary</a>'),
           'The primary dictionary link stays available');
         assert.equal((html.match(/href="\.\.\/index\.html#\/dictionary" aria-current="page"/g) || []).length, 0);
-        assert.equal((html.match(/href="\.\.\/terms\/index\.html" aria-current="location"/g) || []).length, 2,
-          'Both native navigation landmarks must identify the encyclopedia only');
+        assert.equal((html.match(/href="\.\.\/index\.html#\/dictionary" aria-current="location"/g) || []).length, 2,
+          'Both native navigation landmarks must identify the dictionary parent only');
+        assert.doesNotMatch(html,/href="\.\.\/terms\/index\.html" aria-current=/);
       } else {
         const current = route.endsWith('/index.html') ? 'page' : 'location';
         assert.ok(html.includes('href="../index.html#/' + view + '" aria-current="' + current + '">' + label + '</a>'), route);

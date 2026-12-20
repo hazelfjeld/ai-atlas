@@ -1852,15 +1852,15 @@ with sync_playwright() as p:
         scriptless.goto(base + route)
         scriptless.locator('#directory-mobile-nav > summary').click()
         more_menu = scriptless.locator('#directory-mobile-nav .site-mobile-chrome__more')
-        # The encyclopedia is an actual secondary destination, so its shared
-        # More sections disclosure starts open with aria-current even without JS.
-        # Other reference pages keep the normal closed disclosure.
+        # Directory and details use the same current primary section. The
+        # native secondary links remain available on request.
         if not more_menu.evaluate('(el) => el.open'):
             more_menu.locator('summary').click()
         if route == 'terms/index.html':
-            check('Concept Encyclopedia is identified as the script-free active secondary section',
-                  more_menu.locator('a[href="../terms/index.html"][aria-current="location"]').count() == 1
-                  and more_menu.evaluate('(el) => el.open'))
+            check('Concept encyclopedia shares the script-free current dictionary parent',
+                  scriptless.locator('.site-mobile-chrome__menu a[href="../index.html#/dictionary"][aria-current="location"]').count() == 1
+                  and scriptless.locator('.site-mobile-chrome__menu a[aria-current]').count() == 1
+                  and more_menu.locator('a[href="../terms/index.html"]').is_visible())
         expected_research = '../research.html'
         check('A-Z directory script-free mobile secondary navigation: ' + route,
               scriptless.locator('#directory-mobile-nav .site-mobile-chrome__more-links a').count() == 8
@@ -4305,7 +4305,7 @@ with sync_playwright() as p:
     # The two large generated directories previously looked like separate
     # sites with inconsistent five/six-link navigation. Compare their shared
     # header with Discover's editorial navigation at mobile and desktop sizes.
-    for route, selected in (('terms/index.html', 'Concept encyclopedia'),
+    for route, selected in (('terms/index.html', 'Concept dictionary'),
                             ('about.html', 'About'),
                             ('technology/index.html', 'Technology profiles'),
                             ('terms/MLD-0002-ablation-study.html', 'Concept dictionary'),
@@ -4824,12 +4824,15 @@ with sync_playwright() as p:
                           rail.locator('.sidebar-bottom.site-chrome__bottom').count() == 1 and
                           rail.locator('a[href="../index.html#/sources"]').count() >= 1)
                 if width >= 768:
-                    # The selected encyclopedia secondary page starts expanded.
-                    # All other native reference routes start closed.
-                    expected_open = route == 'terms/index.html'
+                    # All native reference routes start with the same closed secondary disclosure.
+                    expected_open = False
                     check('reference directory More sections has the correct script-free state ' + route + ' ' + theme + ' ' + str(width),
                           more.locator('summary').is_visible() and
                           more.evaluate('el => el.open') == expected_open)
+                    if route == 'terms/index.html':
+                        check('reference encyclopedia shares the desktop dictionary parent ' + theme + ' ' + str(width),
+                              rail.locator('a[href="../index.html#/dictionary"][aria-current="location"]').count() == 1
+                              and rail.locator('a[aria-current]').count() == 1)
                     if not expected_open:
                         more.locator('summary').click()
                     check('reference directory keeps all eight destinations ' + route + ' ' + theme + ' ' + str(width),
@@ -4854,12 +4857,14 @@ with sync_playwright() as p:
                     secondary = mobile.locator('.site-mobile-chrome__more')
                     check('reference mobile disclosure exists before JS ' + route + ' ' + theme + ' ' + str(width),
                           secondary.count() == 1 and secondary.locator('summary').is_visible())
+                    check('reference mobile secondary disclosure starts closed ' + route + ' ' + theme + ' ' + str(width),
+                          not secondary.evaluate('el => el.open'))
+                    secondary.locator('summary').click()
                     if route == 'terms/index.html':
-                        check('reference encyclopedia is the active native mobile secondary destination',
-                              secondary.locator('a[href="../terms/index.html"][aria-current="location"]').count() == 1
-                              and secondary.evaluate('el => el.open'))
-                    else:
-                        secondary.locator('summary').click()
+                        check('reference encyclopedia shares the mobile dictionary parent ' + theme + ' ' + str(width),
+                              mobile.locator('a[href="../index.html#/dictionary"][aria-current="location"]').count() == 1
+                              and mobile.locator('a[aria-current]').count() == 1
+                              and secondary.locator('a[href="../terms/index.html"]').is_visible())
                     expected_research = '../research.html'
                     check('reference native mobile secondary routes before JS ' + route + ' ' + theme + ' ' + str(width),
                           secondary.locator('a').count() == 8 and
@@ -5185,29 +5190,28 @@ with sync_playwright() as p:
           ).evaluate('(el) => el.open'))
     secondary_active.close()
 
-    # A rotated mobile drawer must focus its actual active secondary destination
-    # on the shared desktop rail, not the primary parent. This catches keyboard
-    # context loss across the guided-demo and concept-encyclopedia page families.
+    # A rotated mobile drawer must focus the actual active destination on the
+    # shared desktop rail, whether a primary parent or a secondary destination.
     secondary_resize = browser.new_page(viewport={'width':390,'height':844},
                                         reduced_motion='reduce')
     secondary_resize.on('pageerror', lambda e: errors.append(str(e)))
-    for route, active_href in (
-        ('demo.html', 'demo.html'),
-        ('terms/index.html', '../terms/index.html'),
+    for route, active_href, selector in (
+        ('demo.html', 'demo.html', '.site-chrome__more a[aria-current="location"]'),
+        ('terms/index.html', '../index.html#/dictionary', '.site-chrome__links a[aria-current="location"]'),
     ):
         secondary_resize.set_viewport_size({'width':390,'height':844})
         secondary_resize.goto(base + route)
         drawer = secondary_resize.locator('details.site-mobile-chrome__nav')
         drawer.locator(':scope > summary').click()
-        check('active secondary drawer opens on ' + route,
+        check('active section drawer opens on ' + route,
               drawer.evaluate('(el) => el.open'))
         secondary_resize.set_viewport_size({'width':768,'height':844})
-        secondary_resize.wait_for_function("""() => {
-          const active = document.querySelector('.site-chrome__more a[aria-current="location"]');
+        secondary_resize.wait_for_function("""selector => {
+          const active = document.querySelector(selector);
           return active && document.activeElement === active;
-        }""", timeout=10000)
-        active = secondary_resize.locator('.site-chrome__more a[aria-current="location"]')
-        check('desktop focus follows actual secondary destination on ' + route,
+        }""", arg=selector, timeout=10000)
+        active = secondary_resize.locator(selector)
+        check('desktop focus follows actual current destination on ' + route,
               active.get_attribute('href') == active_href
               and active.is_visible()
               and not drawer.evaluate('(el) => el.open'))
@@ -5234,17 +5238,29 @@ with sync_playwright() as p:
             check('mobile drawer opens before collapsed desktop handoff ' + route + ' ' + scheme,
                   drawer.evaluate('(el) => el.open'))
             collapsed_page.set_viewport_size({'width':768, 'height':844})
-            collapsed_page.wait_for_function("""() => {
-                const more=document.querySelector('details.site-chrome__more');
-                return more && !more.open &&
-                  document.activeElement === more.querySelector(':scope > summary');
-            }""", timeout=10000)
-            check('closed desktop More preserves visible focus on ' + route + ' ' + scheme,
-                  not drawer.evaluate('(el) => el.open')
-                  and not more.evaluate('(el) => el.open')
-                  and more.locator(':scope > summary').is_visible()
-                  and more.locator('a[aria-current="location"]').count()==1
-                  and not more.locator('a[aria-current="location"]').is_visible())
+            if route == 'terms/index.html':
+                collapsed_page.wait_for_function("""() => {
+                    const current=document.querySelector('.site-chrome__links a[aria-current="location"]');
+                    return current && document.activeElement === current;
+                }""", timeout=10000)
+                check('closed desktop More preserves visible primary focus on ' + route + ' ' + scheme,
+                      not drawer.evaluate('(el) => el.open')
+                      and not more.evaluate('(el) => el.open')
+                      and more.locator(':scope > summary').is_visible()
+                      and more.locator('a[aria-current]').count()==0
+                      and collapsed_page.locator('.site-chrome__links a[href="../index.html#/dictionary"][aria-current="location"]').is_visible())
+            else:
+                collapsed_page.wait_for_function("""() => {
+                    const more=document.querySelector('details.site-chrome__more');
+                    return more && !more.open &&
+                      document.activeElement === more.querySelector(':scope > summary');
+                }""", timeout=10000)
+                check('closed desktop More preserves visible focus on ' + route + ' ' + scheme,
+                      not drawer.evaluate('(el) => el.open')
+                      and not more.evaluate('(el) => el.open')
+                      and more.locator(':scope > summary').is_visible()
+                      and more.locator('a[aria-current="location"]').count()==1
+                      and not more.locator('a[aria-current="location"]').is_visible())
             if scheme=='dark' and route=='research.html':
                 collapsed_page.screenshot(
                     path=str(out/'collapsed-more-keyboard-research-768-dark.png'))

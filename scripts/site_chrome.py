@@ -390,8 +390,8 @@ def render_directory_nav(prefix, selected, *, mobile_classes="directory-mobile-t
     assert prefix in ("", "../")
     assert selected is None or selected in {name for _, name in DESTINATIONS}
     assert current_kind in ("page", "location")
-    # An encyclopedia subdestination is the current page, not its parent
-    # dictionary workspace. Announcing both as current confuses navigation.
+    # A section may be represented by its primary or secondary destination,
+    # but never by two simultaneous current links in the same landmark.
     assert not (selected and secondary_current), "Only one current navigation destination"
     assert not first_paint_context or (topbar_title or page_label), "A contextual toggle needs a real workspace title"
     links = render_primary_links(prefix, selected, current_kind)

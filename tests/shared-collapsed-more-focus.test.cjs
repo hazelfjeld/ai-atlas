@@ -81,11 +81,14 @@ test('hidden or absent current rail link falls back to a visible brand', () => {
 test('browser handoff and offline demo retain the shared responsive focus fix', () => {
   const browser = read('tests/site-deployment-browser.py');
   assert.match(browser, /closed desktop More preserves visible focus/);
-  for (const page of ['research.html','demo.html','terms/index.html']) {
+  for (const page of ['research.html','demo.html']) {
     const html=read(page);
     assert.match(html, /details class="site-chrome__more" open/);
     assert.match(html, /aria-current="location"/);
   }
+  const directory=read('terms/index.html');
+  assert.match(directory, /details class="site-chrome__more">/);
+  assert.match(directory, /href="\.\.\/index\.html#\/dictionary" aria-current="location"/);
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(script),
     'offline fallback embeds the exact updated shared script');
 });

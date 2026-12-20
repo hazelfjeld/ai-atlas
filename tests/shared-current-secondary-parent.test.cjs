@@ -25,7 +25,6 @@ test('selected current secondary route remains the only current link in each nat
   for(const [page,name] of [
     ['research.html','Research library'],
     ['demo.html','Guided professor demo'],
-    ['terms/index.html','Concept encyclopedia'],
   ]){
     const html=read(page);
     for(const kind of ['site-mobile-chrome__more','site-chrome__more']){
@@ -36,6 +35,15 @@ test('selected current secondary route remains the only current link in each nat
       assert.equal((markup.match(/aria-current=/g)||[]).length,1,page+' has one current child');
     }
   }
+  const directory=read('terms/index.html');
+  for(const kind of ['site-mobile-chrome__more','site-chrome__more']){
+    const at=directory.indexOf('<details class="'+kind+'"');
+    assert.ok(at>=0);
+    const markup=directory.slice(at,directory.indexOf('</details>',at));
+    assert.ok(markup.includes('href="../terms/index.html">Concept encyclopedia</a>'));
+    assert.equal((markup.match(/aria-current=/g)||[]).length,0);
+  }
+  assert.equal((directory.match(/href="\.\.\/index\.html#\/dictionary" aria-current="location"/g)||[]).length,2);
   const discover=read('index.html');
   const app=read('app.js');
   assert.ok(discover.includes('id="additional-navigation"'),'Discover retains canonical secondary rail');

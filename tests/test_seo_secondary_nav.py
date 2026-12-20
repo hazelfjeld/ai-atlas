@@ -95,7 +95,6 @@ class SecondaryNavigationTests(unittest.TestCase):
         from site_chrome import render_secondary_nav, render_mobile_secondary_nav
         for route, prefix, key in (
             ("demo.html", "", "demo"),
-            ("terms/index.html", "../", "encyclopedia"),
         ):
             with self.subTest(route=route):
                 html = (ROOT / route).read_text(encoding="utf-8")
@@ -109,6 +108,15 @@ class SecondaryNavigationTests(unittest.TestCase):
                 self.assertEqual(mobile.count('aria-current="location"'), 1)
                 self.assertIn('href="' + prefix + 'terms/index.html" data-search-route="' + prefix + 'index.html#/search"', html)
                 self.assertEqual(html.count('aria-label="AI Updates primary navigation"'), 1)
+
+    def test_encyclopedia_and_details_select_same_primary_section(self):
+        from site_chrome import render_secondary_nav, render_mobile_secondary_nav
+        for route in ("terms/index.html", "terms/MLD-0002-ablation-study.html"):
+            html = (ROOT / route).read_text(encoding="utf-8")
+            self.assertIn(render_secondary_nav("../", canonical_research=True), html)
+            self.assertIn(render_mobile_secondary_nav("../", canonical_research=True), html)
+            self.assertEqual(html.count('href="../index.html#/dictionary" aria-current="location"'), 2)
+            self.assertNotIn('href="../terms/index.html" aria-current=', html)
 
     def test_native_disclosure_surfaces_share_routes_and_current_state(self):
         """Responsive surfaces must differ only in their existing CSS namespace."""

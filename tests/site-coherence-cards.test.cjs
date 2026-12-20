@@ -1304,8 +1304,8 @@ test('the Concept encyclopedia has one current navigation destination per shared
   const html = fs.readFileSync(path.join(__dirname, '..', 'terms/index.html'), 'utf8');
   const generator = fs.readFileSync(path.join(__dirname, '..', 'scripts/build_term_pages.py'), 'utf8');
   const shared = fs.readFileSync(path.join(__dirname, '..', 'scripts/site_chrome.py'), 'utf8');
-  assert.ok(generator.includes("(None if path == 'terms/index.html' else 'Concept dictionary')"),
-    'the canonical generator must select the encyclopedia, not two destinations');
+  assert.ok(generator.includes("render_directory_nav('../', 'Concept dictionary'"),
+    'the canonical generator must select the dictionary parent section');
   assert.ok(shared.includes('assert not (selected and secondary_current)'),
     'the shared nav component must prevent duplicate active destinations');
   for (const [name, pattern] of [
@@ -1316,10 +1316,10 @@ test('the Concept encyclopedia has one current navigation destination per shared
     assert.ok(nav, 'Missing ' + name + ' navigation');
     assert.equal((nav.match(/<a\b[^>]*aria-current="/g) || []).length, 1,
       name + ' must not announce two simultaneous current pages');
-    assert.match(nav, /href="\.\.\/terms\/index\.html" aria-current="location"/);
-    assert.doesNotMatch(nav, /href="\.\.\/index\.html#\/dictionary" aria-current=/);
-    assert.match(nav, /href="\.\.\/index\.html#\/dictionary"/,
-      'the dictionary navigation destination must remain available');
+    assert.match(nav, /href="\.\.\/index\.html#\/dictionary" aria-current="location"/);
+    assert.doesNotMatch(nav, /href="\.\.\/terms\/index\.html" aria-current=/);
+    assert.match(nav, /href="\.\.\/terms\/index\.html"/,
+      'the direct encyclopedia navigation destination must remain available');
   }
 });
 
