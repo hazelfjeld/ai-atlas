@@ -787,7 +787,7 @@
       "published_at": "2026-12-20T01:32:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-20T00:31:21Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-19 v1: Atlas-only looped transformer guide, pending exact-commit production verification. Previous verified publication clock retained; no fresh news collection."
+  "last_successful_publish_at": "2026-12-20T02:28:08Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-19 v1: Atlas-only looped transformer guide, production-verified by exact-commit Cloudflare and GitHack checks. No fresh news collection."
 }
