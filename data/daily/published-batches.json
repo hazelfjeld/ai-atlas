@@ -5889,8 +5889,8 @@
       "source_batch_bytes": 41402,
       "edition_date": "2026-12-20",
       "validation_result": "independent_sha256_receipt_reconciliation_recent_archive_and_all_receipt_id_dedup_primary_sources",
-      "status": "partially_published_11_news_5_catalog_deferred_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "partially_published_11_news_5_catalog_deferred_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-20-v4",
       "accepted_news_ids": [
         "ai-news-meta-muse-glimmer-1-5-2026-12-18",
@@ -5948,8 +5948,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-20T15:23:04Z",
           "note": "Candidate SHA-256 971932ac151c716ec90de2146da993d353d61dea0deffa4a1dbd6fe287920978, 35119 UTF-8 bytes; prior verified clock retained."
+        },
+        {
+          "edition": "2026-12-20-v4",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main ed690dd171295c15106adc7092d1c0a86b81ac6f passed Cloudflare workflow 50643810037 (production job 156273766024): 639 exact HTTP assets on aiupdates.app, hosted browser and Games verification, 9,128 PASS log lines. Catalog/GitHack workflow 50643810015 passed, including exact immutable v4 bytes. Independently recomputed edition SHA-256 971932ac151c716ec90de2146da993d353d61dea0deffa4a1dbd6fe287920978 (35119 UTF-8 bytes) and source batch SHA-256 95e331ee5cb8044ecc0baaf34ff85765559bf9186bb0eba3be52b774f0e1ce2f (41402 UTF-8 bytes). Direct public retrieval unavailable; certification relies on hosted exact-commit checks. Partial catch-up coverage, five catalog proposals pending.",
+          "verified_at": "2026-12-20T15:55:19Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-20T15:55:19Z",
+      "production_verified_revision": 4,
+      "last_verified_at": "2026-12-20T15:55:19Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-20&revision=4",
+      "production_commit": "ed690dd171295c15106adc7092d1c0a86b81ac6f",
+      "production_workflow_run_id": 50643810037,
+      "githack_workflow_run_id": 50643810015,
+      "verification_scope": "Exact main ed690dd171295c15106adc7092d1c0a86b81ac6f passed Cloudflare workflow 50643810037 (production job 156273766024): 639 exact HTTP assets on aiupdates.app, hosted browser and Games verification, 9,128 PASS log lines. Catalog/GitHack workflow 50643810015 passed, including exact immutable v4 bytes. Independently recomputed edition SHA-256 971932ac151c716ec90de2146da993d353d61dea0deffa4a1dbd6fe287920978 (35119 UTF-8 bytes) and source batch SHA-256 95e331ee5cb8044ecc0baaf34ff85765559bf9186bb0eba3be52b774f0e1ce2f (41402 UTF-8 bytes). Direct public retrieval unavailable; certification relies on hosted exact-commit checks. Partial catch-up coverage, five catalog proposals pending."
     }
   ]
 }

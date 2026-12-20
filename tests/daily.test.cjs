@@ -1962,6 +1962,8 @@ test('script-free news preview always uses the most recent production-verified e
  const escapePreview=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
  assert.ok(fallback.includes('edition ('+edition.news.length+' reports total).'),'Fallback count comes from the certified edition, not hardcoded copy');
  for(const item of edition.news.slice(0,3)){
+  assert.ok(fallback.includes('href="'+escapePreview(item.source_url)+'"'),'Every preview story must link to its verified source: '+item.id);
+  assert.ok(fallback.includes(escapePreview(item.title)+'</a>'),'Every preview title must match the certified edition: '+item.id);
   const note=item.caveat||'Primary report reviewed; independent replication not established';
   assert.ok(fallback.includes('Source published '+escapePreview(item.publication_date||'unreported')+' · '+escapePreview(note)+'</small>'),'Fallback must preserve the specific source caveat: '+item.id);
  }
