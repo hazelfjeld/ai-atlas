@@ -5964,6 +5964,53 @@
       "production_workflow_run_id": 50643810037,
       "githack_workflow_run_id": 50643810015,
       "verification_scope": "Exact main ed690dd171295c15106adc7092d1c0a86b81ac6f passed Cloudflare workflow 50643810037 (production job 156273766024): 639 exact HTTP assets on aiupdates.app, hosted browser and Games verification, 9,128 PASS log lines. Catalog/GitHack workflow 50643810015 passed, including exact immutable v4 bytes. Independently recomputed edition SHA-256 971932ac151c716ec90de2146da993d353d61dea0deffa4a1dbd6fe287920978 (35119 UTF-8 bytes) and source batch SHA-256 95e331ee5cb8044ecc0baaf34ff85765559bf9186bb0eba3be52b774f0e1ce2f (41402 UTF-8 bytes). Direct public retrieval unavailable; certification relies on hosted exact-commit checks. Partial catch-up coverage, five catalog proposals pending."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "c71a03842c475c96ef9858166315f29ba01ae1e9",
+      "source_batch_path": "daily-queue/batches/2026-11-11-atlas-daily-20261111-20261111T144728890z-source-review-a.json",
+      "source_batch_sha256": "806048d784dc1047c9acab156c5a081c564e74d4e6fd2861f11e501c6ef4420b",
+      "source_batch_bytes": 40606,
+      "receipt_type": "catalog_publication",
+      "batch_id": "catalog-publication-20261220-webgpu-browser-inference",
+      "source_batch_id": "atlas-daily-20261111-20261111T144728890z-source-review-a",
+      "edition_date": "2026-12-20",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-20-v5",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:webgpu-browser-inference:2026-11-11"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1383"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact source batch digest recomputed at original source commit; staging path unavailable at branch head. Canonical aliases and three primary publishers reviewed. Prior eleven verified catch-up reports retained, no new news collection.",
+      "publication_history": [
+        {
+          "edition": "2026-12-20-v5",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-20T16:35:00Z",
+          "note": "Candidate SHA-256 e9aab0c7871cb3edf77dcebcd40de94710bf9a1f0c24a171a3a8cb3647f2e335 (36588 UTF-8 bytes); previous verified clock retained."
+        }
+      ]
     }
   ]
 }

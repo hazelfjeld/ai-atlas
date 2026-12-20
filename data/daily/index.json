@@ -825,9 +825,17 @@
       "bytes": 35119,
       "sha256": "971932ac151c716ec90de2146da993d353d61dea0deffa4a1dbd6fe287920978",
       "published_at": "2026-12-20T15:23:04Z"
+    },
+    {
+      "date": "2026-12-20",
+      "revision": 5,
+      "path": "data/daily/editions/2026-12-20-v5.json",
+      "bytes": 36588,
+      "sha256": "e9aab0c7871cb3edf77dcebcd40de94710bf9a1f0c24a171a3a8cb3647f2e335",
+      "published_at": "2026-12-20T16:35:00Z"
     }
   ],
   "last_successful_publish_at": "2026-12-20T15:55:19Z",
-  "status": "edition_revision_4_production_verified",
-  "coverage_note": "2026-12-20 v4: eleven source-reviewed catch-up reports from December 15–18; three earlier Atlas concept additions retained. Partial collection; five catalog proposals pending integration. Production verified via HTTP, browser and GitHack."
+  "status": "edition_revision_5_pending_production_verification",
+  "coverage_note": "2026-12-20 v5: catalog-only addition of WebGPU browser inference; eleven earlier verified catch-up reports and three earlier Atlas terms retained. No new collection; pending production verification."
 }

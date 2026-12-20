@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1382,
+    "terms": 1383,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -579,6 +579,13 @@
         "sha256": "ff8ad001d1190c67f818f69028e18e230e18688bd489091daabfec14c2147ae1",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-58.json",
+        "bytes": 1679,
+        "sha256": "d578bd34fd19c9a8d45a5f334e3c5025e0bac21cdca8fc0b0ab9fb20709aa309",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -590,8 +597,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 42863,
-      "sha256": "73f3d26667386abe1310bd19d52c4df1123f49f3f0a44649257391ff5f439658"
+      "bytes": 44137,
+      "sha256": "f9aadb103323c20c5dc74bfb037e60cdb5c07b685dec9e4ae12f41169bfb678a"
     },
     {
       "path": "data/technology-sources.json",
@@ -646,10 +653,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1382,
-    "linked_term_count": 1382,
-    "detailed_page_count": 94,
-    "editorially_reviewed_guide_count": 94,
+    "imported_term_count": 1383,
+    "linked_term_count": 1383,
+    "detailed_page_count": 95,
+    "editorially_reviewed_guide_count": 95,
     "reviewed_on": "2026-12-20",
     "page_manifest": "terms/manifest.json"
   },
@@ -976,6 +983,13 @@
         "date_added": "2026-12-20",
         "source_checked_on": "2026-12-20",
         "review_scope": "Exact November 19 source batch SHA-256 independently verified. All 1,381 canonical names and aliases checked. AWS, LMCache and vLLM primary documentation reviewed; no independent benchmark. Pending production verification."
+      },
+      {
+        "id": "MLD-1383",
+        "source_proposal_id": "term-proposal:webgpu-browser-inference:2026-11-11",
+        "date_added": "2026-12-20",
+        "source_checked_on": "2026-12-20",
+        "review_scope": "Exact original November 11 batch digest verified at original source commit; 1,382 canonical names and aliases screened. PyTorch, ONNX Runtime and Hugging Face primary material reviewed; no independent performance benchmark. Pending production verification."
       }
     ]
   }

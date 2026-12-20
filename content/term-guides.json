@@ -4685,5 +4685,57 @@
         "https://docs.vllm.ai/en/latest/design/prefix_caching/?h=cache_salt"
       ]
     ]
+  },
+  "MLD-1383": {
+    "reviewed_on": "2026-12-20",
+    "prerequisites": [
+      "MLD-0837",
+      "MLD-0472",
+      "MLD-0554"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "WebGPU browser inference is a specific on-device deployment route. A web application obtains a GPU device and uses a model runtime to execute supported operators in that browser. WebGPU itself is a general-purpose compute and graphics API, not a model format or a guarantee of local-only execution."
+      ],
+      [
+        "How it works",
+        "Load a compatible model artifact and initialize the runtime. The runtime partitions or lowers supported operations to GPU compute shaders, manages GPU buffers, compiles pipelines, and submits work through command queues. Other work, such as preprocessing, may still run on the CPU. ONNX Runtime Web can use the WebGPU execution provider; ExecuTorch can run compatible exported .pte programs through a browser WebAssembly runtime and a WebGPU backend."
+      ],
+      [
+        "When to use it",
+        "Consider local GPU inference for responsive interactive tasks, repeated private inputs, or reducing per-request server inference costs. Verify hardware and browser compatibility and design a fallback or a clear unsupported-device state. Small models may be faster or simpler on the CPU, and first-load model downloads can dominate short sessions."
+      ],
+      [
+        "Worked example",
+        "Illustrative, not measured: a one-billion-parameter model stored at four bits per weight needs about 500 MB of raw weight payload, before quantization metadata, runtime buffers, activations and KV cache. At an effective 50 Mbit/s download rate, 500 MB alone takes about 80 seconds. Caching the model may remove most of that cost on repeat visits; it does not remove memory, compilation, or compute costs. A local speech transcription app can instead load a small compatible exported model and run it in the browser, without uploading the audio for inference."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Browser/device support, storage quotas, supported operators and data types, GPU buffer limits, memory pressure, shader compilation, CPU/GPU data transfer, power use, and thermal throttling can all affect performance. Local inference is not a privacy guarantee: telemetry, remote fallbacks, third-party scripts and network requests need separate review. Offline use depends on model/runtime availability and caching policy."
+      ],
+      [
+        "How to evaluate",
+        "Compare the same model and input on WebGPU and a supported CPU path using equivalent accuracy and precision where possible. Report cold download and initialization separately from warm inference, record hardware/browser/runtime versions, measure peak memory and energy where feasible, and monitor network requests to verify local-input handling. Avoid treating a vendor benchmark as a universal speedup."
+      ]
+    ],
+    "citations": [
+      [
+        "PyTorch — ExecuTorch WebGPU: models on the GPU in the browser",
+        "https://pytorch.org/blog/executorch-webgpu-pytorch-models-on-the-gpu-in-the-browser/"
+      ],
+      [
+        "ONNX Runtime — Using WebGPU execution provider",
+        "https://onnxruntime.ai/docs/tutorials/web/ep-webgpu.html"
+      ],
+      [
+        "ONNX Runtime — Web deployment tutorial",
+        "https://onnxruntime.ai/docs/tutorials/web/"
+      ],
+      [
+        "Hugging Face — Transformers.js documentation",
+        "https://huggingface.co/docs/transformers.js/en/index"
+      ]
+    ]
   }
 }

@@ -1118,5 +1118,33 @@
     "url": "https://docs.vllm.ai/en/latest/design/prefix_caching/?h=cache_salt",
     "kind": "First-party technical documentation or release",
     "review_status": "Reviewed 2026-12-20; no independent performance validation"
+  },
+  {
+    "id": "WEBGPU-PYTORCH",
+    "title": "PyTorch — ExecuTorch WebGPU: models on the GPU in the browser",
+    "url": "https://pytorch.org/blog/executorch-webgpu-pytorch-models-on-the-gpu-in-the-browser/",
+    "kind": "First-party technical documentation or release",
+    "review_status": "Reviewed 2026-12-20; no independent performance validation"
+  },
+  {
+    "id": "WEBGPU-ORT",
+    "title": "ONNX Runtime — Using WebGPU execution provider",
+    "url": "https://onnxruntime.ai/docs/tutorials/web/ep-webgpu.html",
+    "kind": "First-party technical documentation or release",
+    "review_status": "Reviewed 2026-12-20; no independent performance validation"
+  },
+  {
+    "id": "WEBGPU-ORT-WEB",
+    "title": "ONNX Runtime — Web deployment tutorial",
+    "url": "https://onnxruntime.ai/docs/tutorials/web/",
+    "kind": "First-party technical documentation or release",
+    "review_status": "Reviewed 2026-12-20; no independent performance validation"
+  },
+  {
+    "id": "WEBGPU-HF",
+    "title": "Hugging Face — Transformers.js documentation",
+    "url": "https://huggingface.co/docs/transformers.js/en/index",
+    "kind": "First-party technical documentation or release",
+    "review_status": "Reviewed 2026-12-20; no independent performance validation"
   }
 ]

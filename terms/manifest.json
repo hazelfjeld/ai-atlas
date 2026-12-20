@@ -306,7 +306,7 @@
   },
   "MLD-0062": {
     "path": "terms/MLD-0062-arithmetic-intensity.html",
-    "sha256": "52f13a79faef11fed493f82577b7fa52481e47b9c45ea079b934eace63de8590",
+    "sha256": "7710ecd16b3b57bc87e5932d850c8b8b7c412124ef8a01bb6b8277710d70ef67",
     "expanded": true
   },
   "MLD-0063": {
@@ -2356,7 +2356,7 @@
   },
   "MLD-0472": {
     "path": "terms/MLD-0472-gpu.html",
-    "sha256": "b6f5d93555155c22bfec21a836a9bdc7ff6946b075318f1e76b4471af080497a",
+    "sha256": "d5d347976de3fadac38c1290aafc686dcdc67923f9c0ea4c412e9f6427260b71",
     "expanded": false
   },
   "MLD-0473": {
@@ -2766,7 +2766,7 @@
   },
   "MLD-0554": {
     "path": "terms/MLD-0554-inference.html",
-    "sha256": "5cf406151155350ed2b00458a9bc0ec795a24a84e85aa105952db3ea98339491",
+    "sha256": "ea2fff3b7243e0f569a52ed8e79c78d22f5823e35e119c4cc015a2d452be307d",
     "expanded": false
   },
   "MLD-0555": {
@@ -3616,7 +3616,7 @@
   },
   "MLD-0724": {
     "path": "terms/MLD-0724-memory-bandwidth.html",
-    "sha256": "9ab157fbc5befa02c43d3ff5711ce5953cb00e3ca66438f00fadf538a12ae825",
+    "sha256": "2d45d88fef77b5c12068d41e744085cdba82a9d29579d9d8be4d5baf867d057d",
     "expanded": true
   },
   "MLD-0725": {
@@ -4181,7 +4181,7 @@
   },
   "MLD-0837": {
     "path": "terms/MLD-0837-on-device-inference.html",
-    "sha256": "3538d533239e8492d81c5e9098b5cc110ffbaa412c7ff56c0e0562503a69d72a",
+    "sha256": "01ab9bb5f372777943aa7e74cb8e48ea0021581564e511fe9d8f17f2dfa64349",
     "expanded": false
   },
   "MLD-0838": {
@@ -6907,6 +6907,11 @@
   "MLD-1382": {
     "path": "terms/MLD-1382-distributed-kv-cache-tier.html",
     "sha256": "0804b2f3158e86b003b6f66571eede72c6a8650043dc0e1b27b5e4f788178970",
+    "expanded": true
+  },
+  "MLD-1383": {
+    "path": "terms/MLD-1383-webgpu-browser-inference.html",
+    "sha256": "d7b58363a8d6bd07ee6e3adbc38e335648dde1fd5309b1c8afa19325b327ffaf",
     "expanded": true
   }
 }

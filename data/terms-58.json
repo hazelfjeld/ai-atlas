@@ -1,0 +1,48 @@
+[
+  {
+    "id": "MLD-1383",
+    "term": "WebGPU browser inference",
+    "definition": "Executing machine-learning predictions in a web browser by dispatching supported tensor operations to the local GPU through WebGPU, rather than relying on remote inference for those operations.",
+    "topic": "Systems and efficient execution",
+    "level": "Intermediate",
+    "example": "A browser page loads a compatible exported speech recognition model and transcribes audio with local GPU execution, without sending audio to a remote inference endpoint.",
+    "caveat": "Local inference does not itself guarantee privacy or offline operation. GPU memory, supported operators, browser/device support, model downloads, telemetry and remote fallbacks need separate review.",
+    "reference_url": "https://pytorch.org/blog/executorch-webgpu-pytorch-models-on-the-gpu-in-the-browser/",
+    "notes": "Established deployment technique proposed November 11; new to Atlas, not newly invented on December 20. WebGPU is a general-purpose API rather than a model format.",
+    "aliases": [
+      "WebGPU local inference",
+      "In-browser GPU model inference"
+    ],
+    "tags": [
+      "DL",
+      "LLM",
+      "SLM",
+      "Systems"
+    ],
+    "stages": [
+      "Inference",
+      "Deployment",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0837",
+      "MLD-0472",
+      "MLD-0554",
+      "MLD-0724",
+      "MLD-0062"
+    ],
+    "related": [
+      "On-device inference",
+      "GPU",
+      "Inference",
+      "Memory bandwidth",
+      "Arithmetic intensity"
+    ],
+    "source_ids": [
+      "WEBGPU-PYTORCH",
+      "WEBGPU-ORT",
+      "WEBGPU-ORT-WEB",
+      "WEBGPU-HF"
+    ]
+  }
+]
