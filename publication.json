@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1383,
+    "terms": 1384,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -586,6 +586,13 @@
         "sha256": "d578bd34fd19c9a8d45a5f334e3c5025e0bac21cdca8fc0b0ab9fb20709aa309",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-59.json",
+        "bytes": 1735,
+        "sha256": "64ad06c11fa3544a1e7f023dc421bea6f2e59e60a04e51a999190d052341201f",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -597,8 +604,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 44137,
-      "sha256": "f9aadb103323c20c5dc74bfb037e60cdb5c07b685dec9e4ae12f41169bfb678a"
+      "bytes": 44778,
+      "sha256": "832d133c573992a5b501c80a9fb8448d9322ad3edd174c2c8bcf2e6144a15259"
     },
     {
       "path": "data/technology-sources.json",
@@ -653,10 +660,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1383,
-    "linked_term_count": 1383,
-    "detailed_page_count": 95,
-    "editorially_reviewed_guide_count": 95,
+    "imported_term_count": 1384,
+    "linked_term_count": 1384,
+    "detailed_page_count": 96,
+    "editorially_reviewed_guide_count": 96,
     "reviewed_on": "2026-12-20",
     "page_manifest": "terms/manifest.json"
   },
@@ -990,6 +997,13 @@
         "date_added": "2026-12-20",
         "source_checked_on": "2026-12-20",
         "review_scope": "Exact original November 11 batch digest verified at original source commit; 1,382 canonical names and aliases screened. PyTorch, ONNX Runtime and Hugging Face primary material reviewed; no independent performance benchmark. Pending production verification."
+      },
+      {
+        "id": "MLD-1384",
+        "source_proposal_id": "term-proposal:recursive-language-model",
+        "date_added": "2026-12-20",
+        "source_checked_on": "2026-12-20",
+        "review_scope": "Exact December 20 staging SHA-256 matched; 1,383 canonical terms and aliases screened. Original RLM preprint and first-party INTELLECT-4 release reviewed. No independent performance validation. Pending production verification."
       }
     ]
   }

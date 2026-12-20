@@ -1046,7 +1046,7 @@
   },
   "MLD-0210": {
     "path": "terms/MLD-0210-context-window.html",
-    "sha256": "9f5d9d92e9f947696d6b996ab10d96be5301c360c3545dcc91113defb1f9fb37",
+    "sha256": "ac701d1d972428903e5590dbda4546f4d9992adc5460507307e84dcd5c253125",
     "expanded": false
   },
   "MLD-0211": {
@@ -5376,7 +5376,7 @@
   },
   "MLD-1076": {
     "path": "terms/MLD-1076-sandbox.html",
-    "sha256": "0afd80dc299d3675337a2f3cc390b58654a9b577579b03486d5071cfbb0236fa",
+    "sha256": "efb9c77b7cf0c23c0d22bc8e448f54adedba4b4b91cda9726a9faa3b3b4dedc3",
     "expanded": false
   },
   "MLD-1077": {
@@ -5911,7 +5911,7 @@
   },
   "MLD-1183": {
     "path": "terms/MLD-1183-subagent.html",
-    "sha256": "f8cfc809c4f027040e4f4fd73bb0306429ae1d9bef889a426d1357c2951d18ce",
+    "sha256": "2324bca9c0eb508d06f3bc52e7210e5fddda77658b1c7914eda72c6584020662",
     "expanded": false
   },
   "MLD-1184": {
@@ -6126,7 +6126,7 @@
   },
   "MLD-1226": {
     "path": "terms/MLD-1226-test-time-compute.html",
-    "sha256": "36775791342e934e6a621a9e2a79e8173d748ae76dbfc651323c80c71d3507f0",
+    "sha256": "8fead53862fb51ed82c19ff2c2489c7f1dcd57295007c81de46c0b3e1c719b76",
     "expanded": false
   },
   "MLD-1227": {
@@ -6791,7 +6791,7 @@
   },
   "MLD-1359": {
     "path": "terms/MLD-1359-programmatic-inference.html",
-    "sha256": "c85ee1d90b8b014bc0d5067bd8e3277a47097c171a389eeffe9f272d7021a96e",
+    "sha256": "e577e1a08c5803e9fed950205a937f0025f828b8a1b7b01198cede4a5ee73b66",
     "expanded": true
   },
   "MLD-1360": {
@@ -6891,7 +6891,7 @@
   },
   "MLD-1379": {
     "path": "terms/MLD-1379-agent-harness.html",
-    "sha256": "0145b8b238b78285756503901b7840f34229ecf8220a2ba0df554f34a4828e00",
+    "sha256": "1e19b1dfe3c2bf47b25227a42a6d23bd8e8ba3973de13ac9158da6775c767475",
     "expanded": true
   },
   "MLD-1380": {
@@ -6912,6 +6912,11 @@
   "MLD-1383": {
     "path": "terms/MLD-1383-webgpu-browser-inference.html",
     "sha256": "d7b58363a8d6bd07ee6e3adbc38e335648dde1fd5309b1c8afa19325b327ffaf",
+    "expanded": true
+  },
+  "MLD-1384": {
+    "path": "terms/MLD-1384-recursive-language-model.html",
+    "sha256": "f6f88b21de0eebf2472f9211d98cfc07d175b3eda5d5fa5c8577a57e1f6a2984",
     "expanded": true
   }
 }

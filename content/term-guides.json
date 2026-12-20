@@ -4737,5 +4737,49 @@
         "https://huggingface.co/docs/transformers.js/en/index"
       ]
     ]
+  },
+  "MLD-1384": {
+    "reviewed_on": "2026-12-20",
+    "prerequisites": [
+      "MLD-0210",
+      "MLD-1379",
+      "MLD-1359"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "A recursive language model (RLM) is an inference organization, not a requirement to train a new neural architecture. A controller uses a model to reason about external input, inspect pieces using code, and optionally call a model on subproblems. A trained model may be adapted to this harness, but ordinary model calls can implement the strategy."
+      ],
+      [
+        "How it works",
+        "Store the input in an external program environment rather than placing the entire input in a single model prompt. Give the parent a bounded way to inspect, select and transform the input. The parent can delegate selected fragments or derived questions to child model calls, then inspect or combine their results. Track depth, token and wall-clock budgets, termination and errors at the harness boundary. A child may itself use a recursive call if permitted."
+      ],
+      [
+        "When to use it",
+        "Consider RLMs when an input is large, amenable to programmatic inspection, or decomposable into local reasoning tasks with verifiable outputs. Compare against retrieval-augmented generation, ordinary long-context inference and map-reduce summarization. RLMs permit dynamic selection and delegation, but a fixed search or extraction pipeline may be cheaper and more reliable."
+      ],
+      [
+        "Worked example",
+        "Illustrative, not a benchmark: a 1,000,000-token log is stored externally. A parent identifies ten relevant intervals, each 2,000 tokens. Ten child calls consume 20,000 input tokens for those intervals, excluding instructions, outputs, repeated context, orchestration and parent calls. This does not prove a 50-fold end-to-end saving: searching, missed intervals, verification and further recursion all have costs. Record which spans support each final claim."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Recursion can amplify mistakes, miss cross-chunk dependencies, run up latency or cost, and generate insecure or unreliable code. A finite context window still limits each individual invocation. Cap call depth and total tokens, sandbox execution with least privilege, constrain file and network access, and preserve provenance. Do not confuse recursive inference with self-modifying weights or unlimited context."
+      ],
+      [
+        "How to evaluate",
+        "Use the same tasks and base model for the native long-context, retrieval, nonrecursive programmatic and recursive baselines. Measure answer accuracy, evidence coverage, end-to-end latency, total input/output tokens, cost, maximum depth and failure rate. Include tasks with distributed evidence that cannot be solved by a single retrieval hit. The original paper and the December 18 first-party INTELLECT-4 release are evidence of the technique, not independent replication."
+      ]
+    ],
+    "citations": [
+      [
+        "Zhang, Kraska and Khattab — Recursive Language Models (2025; revised May 2026)",
+        "https://arxiv.org/abs/2512.24601"
+      ],
+      [
+        "Prime Intellect — INTELLECT-4 (December 18, 2026)",
+        "https://www.primeintellect.ai/blog/intellect-4"
+      ]
+    ]
   }
 }

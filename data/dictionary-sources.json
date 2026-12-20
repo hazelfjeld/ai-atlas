@@ -1146,5 +1146,19 @@
     "url": "https://huggingface.co/docs/transformers.js/en/index",
     "kind": "First-party technical documentation or release",
     "review_status": "Reviewed 2026-12-20; no independent performance validation"
+  },
+  {
+    "id": "RLM-ZHANG-2025",
+    "title": "Zhang, Kraska and Khattab — Recursive Language Models (2025; revised May 2026)",
+    "url": "https://arxiv.org/abs/2512.24601",
+    "kind": "Primary research or first-party technical release",
+    "review_status": "Reviewed 2026-12-20; no independent performance validation"
+  },
+  {
+    "id": "RLM-PRIME-2026",
+    "title": "Prime Intellect — INTELLECT-4 (December 18, 2026)",
+    "url": "https://www.primeintellect.ai/blog/intellect-4",
+    "kind": "Primary research or first-party technical release",
+    "review_status": "Reviewed 2026-12-20; no independent performance validation"
   }
 ]

@@ -833,9 +833,17 @@
       "bytes": 36588,
       "sha256": "e9aab0c7871cb3edf77dcebcd40de94710bf9a1f0c24a171a3a8cb3647f2e335",
       "published_at": "2026-12-20T16:35:00Z"
+    },
+    {
+      "date": "2026-12-20",
+      "revision": 6,
+      "path": "data/daily/editions/2026-12-20-v6.json",
+      "bytes": 37892,
+      "sha256": "bd575684777cff2d21db8a79c0139e8494dad371459ce97b7be47e7a4e97c289",
+      "published_at": "2026-12-20T17:48:28Z"
     }
   ],
   "last_successful_publish_at": "2026-12-20T18:05:02Z",
-  "status": "edition_revision_5_production_verified",
-  "coverage_note": "2026-12-20 v5: production-verified catalog-only addition of WebGPU browser inference; eleven earlier verified catch-up reports and three earlier Atlas terms retained. No new collection."
+  "status": "edition_revision_6_pending_production_verification",
+  "coverage_note": "2026-12-20 v6: catalog-only addition of Recursive language model; eleven earlier verified catch-up reports and four earlier Atlas terms retained. No new collection; pending production verification."
 }

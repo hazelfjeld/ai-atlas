@@ -1,0 +1,49 @@
+[
+  {
+    "id": "MLD-1384",
+    "term": "Recursive language model",
+    "definition": "An inference-time strategy in which a language model programmatically examines an input stored outside its own context window and can recursively invoke language models on selected subproblems before combining their results.",
+    "topic": "Agents and tool use",
+    "level": "Advanced",
+    "example": "A model uses code to locate intervals in a long log, delegates selected intervals to bounded subcalls, checks the returned evidence, and composes an incident report.",
+    "caveat": "Each model invocation has a finite context window. Recursive calls can consume substantial tokens, time and compute; they do not guarantee correctness or change model weights. Generated code needs isolation and explicit resource and permission limits.",
+    "reference_url": "https://arxiv.org/abs/2512.24601",
+    "notes": "Zhang, Kraska and Khattab first posted their RLM paper on December 31, 2025; new to Atlas, not newly coined today. Distinct from a recurrent architecture or recursive weight updates.",
+    "aliases": [
+      "Recursive language models",
+      "RLM (recursive language model)",
+      "RLM"
+    ],
+    "tags": [
+      "LLM",
+      "SLM",
+      "Agents",
+      "Inference"
+    ],
+    "stages": [
+      "Inference",
+      "Deployment",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0210",
+      "MLD-1379",
+      "MLD-1359",
+      "MLD-1183",
+      "MLD-1076",
+      "MLD-1226"
+    ],
+    "related": [
+      "Context window",
+      "Agent harness",
+      "Programmatic inference",
+      "Subagent",
+      "Sandbox",
+      "Test-time compute"
+    ],
+    "source_ids": [
+      "RLM-ZHANG-2025",
+      "RLM-PRIME-2026"
+    ]
+  }
+]
