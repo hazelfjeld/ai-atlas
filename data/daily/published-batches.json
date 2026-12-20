@@ -6037,8 +6037,8 @@
       "source_batch_id": "atlas-daily-20261220-143641z-catchup-a",
       "edition_date": "2026-12-20",
       "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
-      "status": "one_term_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "one_term_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-20-v6",
       "accepted_news_ids": [],
       "source_news_ids": [],
@@ -6070,8 +6070,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-20T17:48:28Z",
           "note": "Candidate SHA-256 bd575684777cff2d21db8a79c0139e8494dad371459ce97b7be47e7a4e97c289 (37892 UTF-8 bytes); previous verified clock retained."
+        },
+        {
+          "edition": "2026-12-20-v6",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 78ef811098538c40f462b265eff0e46e21d8ea4f passed Cloudflare workflow 50670378062 (production job 156412778745, third attempt): 645 exact HTTP assets per hostname on three hosts and 9,128 PASS log entries. Catalog/GitHack workflow 50670378106 passed, including immutable v6 and concept page. Independently recomputed edition SHA-256 bd575684777cff2d21db8a79c0139e8494dad371459ce97b7be47e7a4e97c289 (37892 UTF-8 bytes) and original source batch SHA-256 95e331ee5cb8044ecc0baaf34ff85765559bf9186bb0eba3be52b774f0e1ce2f (41402 UTF-8 bytes). Direct public retrieval unavailable; certification relies on exact-commit hosted verification. Earlier transport failures did not recur in this successful attempt.",
+          "verified_at": "2026-12-20T22:51:29Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-20T22:51:29Z",
+      "production_verified_revision": 6,
+      "last_verified_at": "2026-12-20T22:51:29Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-20&revision=6",
+      "production_commit": "78ef811098538c40f462b265eff0e46e21d8ea4f",
+      "production_workflow_run_id": 50670378062,
+      "githack_workflow_run_id": 50670378106,
+      "verification_scope": "Exact main 78ef811098538c40f462b265eff0e46e21d8ea4f passed Cloudflare workflow 50670378062 (production job 156412778745, third attempt): 645 exact HTTP assets per hostname on three hosts and 9,128 PASS log entries. Catalog/GitHack workflow 50670378106 passed, including immutable v6 and concept page. Independently recomputed edition SHA-256 bd575684777cff2d21db8a79c0139e8494dad371459ce97b7be47e7a4e97c289 (37892 UTF-8 bytes) and original source batch SHA-256 95e331ee5cb8044ecc0baaf34ff85765559bf9186bb0eba3be52b774f0e1ce2f (41402 UTF-8 bytes). Direct public retrieval unavailable; certification relies on exact-commit hosted verification. Earlier transport failures did not recur in this successful attempt."
     }
   ]
 }
