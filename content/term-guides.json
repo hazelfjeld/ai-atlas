@@ -4465,5 +4465,48 @@
         "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-transcribe-1"
       ]
     ]
+  },
+  "MLD-1378": {
+    "reviewed_on": "2026-12-19",
+    "prerequisites": [
+      "MLD-1264",
+      "MLD-1327"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "A shared block F maps hidden states h to updated states. For a fixed loop count k, compute h_(i+1) = F(h_i) for i from 0 to k-1, optionally conditioned on a step signal. Attention still mixes information across token positions; recurrence is over computational depth, not the autoregressive generation of additional tokens."
+      ],
+      [
+        "Worked example",
+        "A toy decoder has 4 unique layers before a shared 6-layer block and 2 after it. Running the block 3 times gives 4 + 6 x 3 + 2 = 24 layer applications from 12 unique layers. Thinking Machines reports an analogous 48 applications from 24 layers of weights for Inkling 2 Mini. Application counts are not measured FLOPs or latency."
+      ],
+      [
+        "When to use it",
+        "Explore shared-depth architectures when parameter storage is a binding constraint but additional computation is affordable. Variable depth can permit more refinement on difficult inputs if the training objective and inference implementation support it. Compare with a non-looped baseline at fixed parameter count and at fixed compute."
+      ],
+      [
+        "Related methods",
+        "Weight tying shares parameters without necessarily repeating a whole block. Universal Transformers combine recurrent transitions with a possible learned halting mechanism. Ordinary chain-of-thought generates extra tokens; depth recurrence updates hidden representations within the model. A fixed loop does not automatically support adaptive test-time depth."
+      ],
+      [
+        "Tradeoffs and validation",
+        "Measure quality, prefill and decode throughput, latency, parameter memory and activation or KV-cache costs separately. Extra recurrence may amplify errors or saturate rather than refine representations. Compare trained loop counts and any extrapolated counts, and validate halting decisions where used. The cited work is primary research or a model-provider description, not independent replication."
+      ]
+    ],
+    "citations": [
+      [
+        "Dehghani et al. - Universal Transformers (2018)",
+        "https://arxiv.org/abs/1807.03819"
+      ],
+      [
+        "Giannou et al. - Looped Transformers as Programmable Computers (2023)",
+        "https://arxiv.org/abs/2301.13196"
+      ],
+      [
+        "Thinking Machines Lab - Inkling 2 Mini Model Card (2026-11-20)",
+        "https://thinkingmachines.ai/model-card/inkling-2-mini/"
+      ]
+    ]
   }
 }

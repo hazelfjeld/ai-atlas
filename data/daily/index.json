@@ -777,9 +777,17 @@
       "bytes": 3259,
       "sha256": "964457647beab647a8360890ad789f5a0f30fa58dd177a383c88dc362bf57d4f",
       "published_at": "2026-12-18T07:00:00Z"
+    },
+    {
+      "date": "2026-12-19",
+      "revision": 1,
+      "path": "data/daily/editions/2026-12-19-v1.json",
+      "bytes": 3352,
+      "sha256": "944a69d67159d8523c1f9e2fc776a61b30d51a5011d5e0c0ef5281ee97575888",
+      "published_at": "2026-12-20T01:32:00Z"
     }
   ],
   "last_successful_publish_at": "2026-12-20T00:31:21Z",
-  "status": "edition_revision_1_production_verified",
-  "coverage_note": "2026-12-18 v1: Atlas-only ASR context biasing guide, production verified via exact-commit hosted HTTP and browser checks. December 17 reviewed news and historical editions remain unchanged."
+  "status": "edition_revision_1_pending_production_verification",
+  "coverage_note": "2026-12-19 v1: Atlas-only looped transformer guide, pending exact-commit production verification. Previous verified publication clock retained; no fresh news collection."
 }

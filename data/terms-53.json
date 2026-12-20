@@ -1,0 +1,48 @@
+[
+  {
+    "id": "MLD-1378",
+    "term": "Looped transformer",
+    "definition": "A transformer architecture that applies the same learned layer or block weights repeatedly to evolving hidden states, increasing effective computation depth without allocating a distinct parameter set for every pass.",
+    "topic": "Sequence architectures and attention",
+    "level": "Intermediate",
+    "example": "Inkling 2 Mini reports 24 layers of weights with the middle 12 applied three times: 12 non-looped layer applications plus 36 repeated applications, or 48 total per token.",
+    "caveat": "Repeated passes increase computation and can increase activation or cache memory. More passes do not guarantee better accuracy; latency, training stability and stopping policies must be measured.",
+    "reference_url": "https://arxiv.org/abs/1807.03819",
+    "notes": "Established architecture family, not newly invented in 2026. Universal Transformers are an earlier related design with recurrent transitions and optional per-position halting; not every looped transformer uses that halting mechanism.",
+    "aliases": [
+      "Layer-looped transformer",
+      "Parameter-shared recurrent transformer depth",
+      "Recurrent-depth transformer"
+    ],
+    "tags": [
+      "AI",
+      "DL",
+      "LLM",
+      "SLM",
+      "Architecture"
+    ],
+    "stages": [
+      "Training",
+      "Inference"
+    ],
+    "related_ids": [
+      "MLD-1264",
+      "MLD-1327",
+      "MLD-1000",
+      "MLD-1226",
+      "MLD-0554"
+    ],
+    "source_ids": [
+      "LOOPED-UT-2018",
+      "LOOPED-GIANNOU-2023",
+      "LOOPED-INKLING-2026"
+    ],
+    "related": [
+      "Transformer",
+      "Weight tying",
+      "Recurrent neural network",
+      "Test-time compute",
+      "Inference"
+    ]
+  }
+]

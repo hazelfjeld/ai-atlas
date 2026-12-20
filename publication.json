@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1377,
+    "terms": 1378,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -544,6 +544,13 @@
         "sha256": "aad2ec105cd19d2ff2b7e48ec977887b532b14bc9289665bc95f8197870fad4c",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-53.json",
+        "bytes": 1766,
+        "sha256": "45076aaa09d37bad4eec0825c6163094f9335bb5e310aba4dec3ce88ae87fe3a",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -555,8 +562,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 37546,
-      "sha256": "eb50fa1bb0b844232eed1eb4cf5a04fce0084c29fcac3028883bc3df1e250080"
+      "bytes": 38547,
+      "sha256": "07d6f3861a78930b59683b6cc2219e460677ae4e7e8c9c1b2d2d2dd682b0a9d3"
     },
     {
       "path": "data/technology-sources.json",
@@ -611,11 +618,11 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1377,
-    "linked_term_count": 1377,
-    "detailed_page_count": 89,
-    "editorially_reviewed_guide_count": 89,
-    "reviewed_on": "2026-12-18",
+    "imported_term_count": 1378,
+    "linked_term_count": 1378,
+    "detailed_page_count": 90,
+    "editorially_reviewed_guide_count": 90,
+    "reviewed_on": "2026-12-19",
     "page_manifest": "terms/manifest.json"
   },
   "legacy_imports": [
@@ -906,6 +913,13 @@
         "date_added": "2026-12-18",
         "source_checked_on": "2026-12-18",
         "review_scope": "Exact November 13 staging digest checked; manifest-verified catalog of 1,376 terms and aliases screened. Primary research abstracts and original queued first-party implementation reviewed. No independent experiments. Pending production verification."
+      },
+      {
+        "id": "MLD-1378",
+        "source_proposal_id": "term-proposal:looped-transformer:2026-11-21",
+        "date_added": "2026-12-19",
+        "source_checked_on": "2026-12-19",
+        "review_scope": "Exact November 21 staging digest checked; manifest catalog IDs and aliases screened. Two primary research abstracts and original queued model card reviewed; queued dLoop preprint unavailable. No independent experiments. Pending production verification."
       }
     ]
   }

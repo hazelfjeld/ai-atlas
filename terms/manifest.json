@@ -2766,7 +2766,7 @@
   },
   "MLD-0554": {
     "path": "terms/MLD-0554-inference.html",
-    "sha256": "cfb5df8c65ceeb05d61800ccf39be3d4054306686a1ad6c68c62b5306a47a855",
+    "sha256": "5cf406151155350ed2b00458a9bc0ec795a24a84e85aa105952db3ea98339491",
     "expanded": false
   },
   "MLD-0555": {
@@ -4996,7 +4996,7 @@
   },
   "MLD-1000": {
     "path": "terms/MLD-1000-recurrent-neural-network.html",
-    "sha256": "f215931ce1544b98ba4722370b495c8a2868281b116e6c78d50ff9e8bdf69d31",
+    "sha256": "d670e9de289d63639641d026f4e5b48751ea48f199b424b45c568268a65c4d7b",
     "expanded": false
   },
   "MLD-1001": {
@@ -6126,7 +6126,7 @@
   },
   "MLD-1226": {
     "path": "terms/MLD-1226-test-time-compute.html",
-    "sha256": "b4151361bb7f2e82f537c32ab8d675a6bb2723a45c7b2ca11f0595d283d92b01",
+    "sha256": "36775791342e934e6a621a9e2a79e8173d748ae76dbfc651323c80c71d3507f0",
     "expanded": false
   },
   "MLD-1227": {
@@ -6316,7 +6316,7 @@
   },
   "MLD-1264": {
     "path": "terms/MLD-1264-transformer.html",
-    "sha256": "bdce59f09e5c985d9b1f1c96cbbeb1777a4c1105b866c334ef99253da2692da2",
+    "sha256": "6cb21464a8d00ac06fa1c4110f26bfd18b07e5a3e1217d757917fd9e63af6d4a",
     "expanded": true
   },
   "MLD-1265": {
@@ -6631,7 +6631,7 @@
   },
   "MLD-1327": {
     "path": "terms/MLD-1327-weight-tying.html",
-    "sha256": "fd246b05b6eb8d1d20fa39bc04d80c8c5b7ba76da3652a26f0a8ed935fbdcf0d",
+    "sha256": "9b28d56a81d095f000e5d02ed5da4d731ec908db342d5508b2fb22be301747ec",
     "expanded": false
   },
   "MLD-1328": {
@@ -6882,6 +6882,11 @@
   "MLD-1377": {
     "path": "terms/MLD-1377-asr-context-biasing.html",
     "sha256": "5e420b61595537170e8ffb02fe60e30fcd461ca15277bbe9a7cfd639c01e70fb",
+    "expanded": true
+  },
+  "MLD-1378": {
+    "path": "terms/MLD-1378-looped-transformer.html",
+    "sha256": "a1aec872d4ad254420424897c396b720f549432cbfc56a756d5b8c0bf71835f2",
     "expanded": true
   }
 }

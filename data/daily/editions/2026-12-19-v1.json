@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-19",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-20T01:32:00Z",
+  "coverage": {
+    "start": "2026-12-20T01:29:00Z",
+    "end": "2026-12-20T01:32:00Z",
+    "status": "partial",
+    "note": "Atlas-only integration of a deferred November 21 concept; no fresh news collection. December 17 news and historical archives remain unchanged.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/1807.03819",
+        "publisher": "Dehghani et al. - Universal Transformers (2018)",
+        "type": "Research preprint",
+        "status": "success",
+        "checked_at": "2026-12-20T01:32:00Z",
+        "method": "Primary abstract or first-party model card reviewed."
+      },
+      {
+        "url": "https://arxiv.org/abs/2301.13196",
+        "publisher": "Giannou et al. - Looped Transformers as Programmable Computers (2023)",
+        "type": "Research preprint",
+        "status": "success",
+        "checked_at": "2026-12-20T01:32:00Z",
+        "method": "Primary abstract or first-party model card reviewed."
+      },
+      {
+        "url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+        "publisher": "Thinking Machines Lab - Inkling 2 Mini Model Card (2026-11-20)",
+        "type": "First-party model card",
+        "status": "success",
+        "checked_at": "2026-12-20T01:32:00Z",
+        "method": "Primary abstract or first-party model card reviewed."
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://arxiv.org/abs/2611.26275",
+        "publisher": "dLoop authors / arXiv",
+        "type": "Research preprint",
+        "status": "unavailable",
+        "reason": "Direct retrieval failed; no claims from this source used."
+      }
+    ]
+  },
+  "tldr": [
+    "Atlas adds looped transformers, an established architecture family for sharing weights across computation depth.",
+    "No fresh news was collected; previous reviewed editions remain available."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1378",
+      "title": "Looped transformer",
+      "summary": "A transformer architecture that applies the same learned layer or block weights repeatedly to evolving hidden states, increasing effective computation depth without allocating a distinct parameter set for every pass.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "Architecture",
+        "LLM"
+      ],
+      "why_it_matters": "Repeated blocks can trade additional computation for fewer unique parameters; compare actual speed and quality under matched budgets.",
+      "caveat": "Repeated passes increase computation and can increase activation or cache memory. More passes do not guarantee better accuracy; latency, training stability and stopping policies must be measured.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/1807.03819",
+      "publication_date": null,
+      "event_date": null,
+      "discovered_at": "2026-11-21T14:14:37.554Z",
+      "added_to_atlas_at": "2026-12-20T01:32:00Z",
+      "catalog_path": "terms/MLD-1378-looped-transformer.html",
+      "source_record_id": "term-proposal:looped-transformer:2026-11-21"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

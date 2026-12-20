@@ -5563,6 +5563,53 @@
       "production_workflow_run_id": 50244968896,
       "githack_workflow_run_id": 50244968860,
       "verification_scope": "Exact main 8510b950450815507872d19c41427ef9ed4c2ae4 passed Cloudflare workflow 50244968896 (production job 154971377100, completed 2026-12-18T07:35:11Z), including production assets, caching, navigation, Quiz and Match; 8,973 PASS log lines. Catalog/GitHack workflow 50244968860 passed; GitHack log verified MLD-1377 and December 18 v1. Edition SHA-256 964457647beab647a8360890ad789f5a0f30fa58dd177a383c88dc362bf57d4f, 3259 bytes, independently recomputed along with original staging batch. Direct public retrieval unavailable during December 19 review; certification relies on the exact-commit hosted HTTP and browser checks. No fresh news collection."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "e7a94043ba9d2237bb86300a330178a1d136bb1a",
+      "source_batch_path": "daily-queue/batches/2026-11-21-atlas-daily-20261121-20261121141437554-source-review-a.json",
+      "source_batch_sha256": "4cfd97f0d01165e5b291ed49b265d20e72fefe4652dee1f4024e6abb2b9cc5f5",
+      "source_batch_bytes": 54922,
+      "receipt_type": "catalog_publication",
+      "batch_id": "catalog-publication-20261219-looped-transformer",
+      "source_batch_id": "atlas-daily-20261121-20261121141437554-source-review-a",
+      "edition_date": "2026-12-19",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-19-v1",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:looped-transformer:2026-11-21"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1378"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact original batch SHA-256 independently recomputed; queued model card and two earlier primary abstracts reviewed. Queued dLoop preprint unavailable, no claims used. No fresh news collection.",
+      "publication_history": [
+        {
+          "edition": "2026-12-19-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-20T01:32:00Z",
+          "note": "Candidate SHA-256 944a69d67159d8523c1f9e2fc776a61b30d51a5011d5e0c0ef5281ee97575888; previous verified clock retained."
+        }
+      ]
     }
   ]
 }
