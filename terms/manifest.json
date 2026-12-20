@@ -2241,7 +2241,7 @@
   },
   "MLD-0449": {
     "path": "terms/MLD-0449-function-calling.html",
-    "sha256": "e4deafda60eaab6a9d6479f228a75a9cbb341b37dbd58f0c4b7db806ebddb27f",
+    "sha256": "a2449b2218aac2930ccc2347e7e2940b257245ef10faf2f07eec1d177a4f30a6",
     "expanded": false
   },
   "MLD-0450": {
@@ -6221,12 +6221,12 @@
   },
   "MLD-1245": {
     "path": "terms/MLD-1245-tool-schema.html",
-    "sha256": "c02059a76e492ecb7891262f26ff9db70ff28db4c1fc0bbc3a4f3859fe7d43f7",
+    "sha256": "b98f7f2f2b2845afad0001aa702beacd5ebc951f1d72c91d036dc869ea082751",
     "expanded": false
   },
   "MLD-1246": {
     "path": "terms/MLD-1246-tool-use.html",
-    "sha256": "91d35729c623c4c6f04d45570fb4bed93f4a283b14473a602b50e84e1dbde6d4",
+    "sha256": "54e02a792060af73792196ef0c8de3eafb91c742c7a787e3c1fa05ce4e277edf",
     "expanded": false
   },
   "MLD-1247": {
@@ -6891,12 +6891,17 @@
   },
   "MLD-1379": {
     "path": "terms/MLD-1379-agent-harness.html",
-    "sha256": "aeb9fcf66f26938b02e0e7378a9073bbb13ee1d5b339a6fc635e7ec861dd508a",
+    "sha256": "0145b8b238b78285756503901b7840f34229ecf8220a2ba0df554f34a4828e00",
     "expanded": true
   },
   "MLD-1380": {
     "path": "terms/MLD-1380-time-to-first-audio.html",
     "sha256": "c76db9f4f3f491ba896df9620950a579cdf90e38fdfc6f5612e56a3bf36e8152",
+    "expanded": true
+  },
+  "MLD-1381": {
+    "path": "terms/MLD-1381-deferred-tool-schema-loading.html",
+    "sha256": "10fa7b786577dc28fdd55f9d87b84607ba45826afdd45e29a79ea8fac6baa891",
     "expanded": true
   }
 }

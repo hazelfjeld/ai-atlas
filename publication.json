@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1380,
+    "terms": 1381,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -565,6 +565,13 @@
         "sha256": "23c6466266f96b96d9c725d8296869e5f6b8dbebad88c06119ccf301a82ad80f",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-56.json",
+        "bytes": 1596,
+        "sha256": "382355b1bdc3773d30088a071081fa8c34b77699edead0651fca5e690446b2b0",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -576,8 +583,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 40874,
-      "sha256": "b141dca349a9aafee52ff3577cfdc383e7253194d7f4e24289f63f1ce0b1714a"
+      "bytes": 41865,
+      "sha256": "985ec1d0456ecd89f069321dd9409002f2e4121c7add6e530b832ef87c1e573c"
     },
     {
       "path": "data/technology-sources.json",
@@ -632,10 +639,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1380,
-    "linked_term_count": 1380,
-    "detailed_page_count": 92,
-    "editorially_reviewed_guide_count": 92,
+    "imported_term_count": 1381,
+    "linked_term_count": 1381,
+    "detailed_page_count": 93,
+    "editorially_reviewed_guide_count": 93,
     "reviewed_on": "2026-12-20",
     "page_manifest": "terms/manifest.json"
   },
@@ -948,6 +955,13 @@
         "date_added": "2026-12-20",
         "source_checked_on": "2026-12-20",
         "review_scope": "Exact November 13 source batch SHA-256 verified. Canonical names and aliases screened. Microsoft first-party latency and voice-agent documentation and Zyphra first-party technical release reviewed; no independent performance validation. Pending production verification."
+      },
+      {
+        "id": "MLD-1381",
+        "source_proposal_id": "term-proposal:deferred-tool-schema-loading:2026-11-20",
+        "date_added": "2026-12-20",
+        "source_checked_on": "2026-12-20",
+        "review_scope": "Exact November 20 source batch SHA-256 independently verified. Canonical names and aliases checked. Google, OpenAI and Anthropic first-party documentation reviewed; no independent performance benchmark. Pending production verification."
       }
     ]
   }

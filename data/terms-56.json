@@ -1,0 +1,45 @@
+[
+  {
+    "id": "MLD-1381",
+    "term": "Deferred tool-schema loading",
+    "definition": "An agent interface strategy that makes tools discoverable while deferring insertion of their full parameter schemas into the model context until a tool is needed.",
+    "topic": "Agents and tool use",
+    "level": "Intermediate",
+    "example": "A customer-support agent keeps refund-tool metadata available and retrieves its full argument schema only after selecting it for a refund-related task.",
+    "caveat": "Discovery can miss relevant tools or add latency; actual token savings depend on metadata, caching and protocol overhead. Tool discovery never grants execution authorization.",
+    "reference_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+    "notes": "Established systems technique proposed on November 20; not a newly invented December 20 concept. Google announced its implementation in preview on November 19. Other providers expose differing discovery surfaces.",
+    "aliases": [
+      "Lazy tool-schema loading",
+      "On-demand tool parameter schema"
+    ],
+    "tags": [
+      "SLM",
+      "LLM",
+      "Agents",
+      "Safety"
+    ],
+    "stages": [
+      "Inference",
+      "Deployment",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-1245",
+      "MLD-1246",
+      "MLD-0449",
+      "MLD-1379"
+    ],
+    "related": [
+      "Tool schema",
+      "Tool use",
+      "Function calling",
+      "Agent harness"
+    ],
+    "source_ids": [
+      "DEFER-GOOGLE",
+      "DEFER-OPENAI",
+      "DEFER-ANTHROPIC"
+    ]
+  }
+]

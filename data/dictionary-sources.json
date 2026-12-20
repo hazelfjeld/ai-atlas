@@ -1076,5 +1076,26 @@
     "url": "https://huggingface.co/blog/Zyphra/zonos3-mini",
     "kind": "First-party technical documentation or release",
     "review_status": "Reviewed 2026-12-19; no independent performance validation"
+  },
+  {
+    "id": "DEFER-GOOGLE",
+    "title": "Google — Introducing Tool Retrieval in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+    "kind": "First-party technical documentation or release",
+    "review_status": "Reviewed 2026-12-20; no independent performance validation"
+  },
+  {
+    "id": "DEFER-OPENAI",
+    "title": "OpenAI API — Tool search",
+    "url": "https://developers.openai.com/api/docs/guides/tools-tool-search",
+    "kind": "First-party technical documentation or release",
+    "review_status": "Reviewed 2026-12-20; no independent performance validation"
+  },
+  {
+    "id": "DEFER-ANTHROPIC",
+    "title": "Claude Platform Docs — Tool search tool",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool",
+    "kind": "First-party technical documentation or release",
+    "review_status": "Reviewed 2026-12-20; no independent performance validation"
   }
 ]

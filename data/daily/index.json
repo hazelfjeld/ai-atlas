@@ -801,9 +801,17 @@
       "bytes": 3344,
       "sha256": "caa8caac928da35f94cbc06a7981c3f278d971ccf8af8e8762086abaa4cf289b",
       "published_at": "2026-12-20T07:24:00Z"
+    },
+    {
+      "date": "2026-12-20",
+      "revision": 2,
+      "path": "data/daily/editions/2026-12-20-v2.json",
+      "bytes": 5841,
+      "sha256": "765c422536b5454ded061ef0a21f4123aa8d5242a097a0e6125fdc77b425839b",
+      "published_at": "2026-12-20T09:38:20Z"
     }
   ],
   "last_successful_publish_at": "2026-12-20T08:28:11Z",
-  "status": "edition_revision_1_production_verified",
-  "coverage_note": "2026-12-20 v1: Atlas-only time to first audio guide; production verified via HTTP, browser and GitHack. No fresh news collection."
+  "status": "edition_revision_2_pending_production_verification",
+  "coverage_note": "2026-12-20 v2: Atlas-only deferred tool-schema loading guide; TTFA retained. Pending production verification. No fresh news collection."
 }

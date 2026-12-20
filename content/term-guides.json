@@ -4598,5 +4598,48 @@
         "https://huggingface.co/blog/Zyphra/zonos3-mini"
       ]
     ]
+  },
+  "MLD-1381": {
+    "reviewed_on": "2026-12-20",
+    "prerequisites": [
+      "MLD-1245",
+      "MLD-0449"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "Maintain a registry of candidate tools and expose a search mechanism or lightweight descriptions. The model selects a candidate; the harness loads the corresponding full parameter schema, checks arguments against it and applies separate execution policy. Some APIs expose each function name and description initially, while others search grouped namespaces or return tool references that expand into definitions."
+      ],
+      [
+        "Worked example",
+        "Illustrative token accounting: 100 full tool definitions at 300 tokens each consume 30,000 tokens. If metadata costs 20 tokens per tool and four selected schemas add 280 tokens each, the total is 2,000 + 1,120 = 3,120 tokens before search prompts, results and protocol overhead. These assumed sizes are not measured provider benchmarks."
+      ],
+      [
+        "When to use it",
+        "Use deferred loading for large registries where only a small subset is relevant per request, especially multi-service agent harnesses. Keep a small set of frequently needed or discovery tools eagerly available if that reduces avoidable round trips."
+      ],
+      [
+        "Related techniques",
+        "Tool retrieval decides which candidates to expose. Tool-schema loading decides when detailed definitions enter the model context. Function calling produces structured arguments once a schema is available; the surrounding agent harness dispatches the actual call. Retrieval can be semantic, keyword-based or provider-managed."
+      ],
+      [
+        "Tradeoffs and validation",
+        "Compare eager and deferred loading on matched tasks, model and permissions. Measure task success, tool-selection recall, context tokens, end-to-end latency and failures; report cold and warm-cache cases separately. Validate schemas and arguments independently, and enforce execution authorization outside the model. Treat untrusted descriptions as data. Discovery may miss relevant tools, especially with ambiguous metadata; neither token savings nor better accuracy are guaranteed."
+      ]
+    ],
+    "citations": [
+      [
+        "Google — Introducing Tool Retrieval in the Gemini API",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+      ],
+      [
+        "OpenAI API — Tool search",
+        "https://developers.openai.com/api/docs/guides/tools-tool-search"
+      ],
+      [
+        "Claude Platform Docs — Tool search tool",
+        "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool"
+      ]
+    ]
   }
 }

@@ -5757,6 +5757,53 @@
       "production_workflow_run_id": 50596824214,
       "githack_workflow_run_id": 50596824250,
       "verification_scope": "Exact main 2c2c888625453439d6ae6a27713a54fd7aa0f1f3 passed Cloudflare workflow 50596824214 (production job 156126910934): 632 exact HTTP assets on each of three hosts and hosted browser verification; 8,995 PASS log lines. GitHack workflow 50596824250 verified the edition and MLD-1380. Edition SHA-256 caa8caac928da35f94cbc06a7981c3f278d971ccf8af8e8762086abaa4cf289b (3344 bytes) and original staging batch SHA-256 independently recomputed. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks. No fresh news collection."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "c0e135e08c874b7d6dc0df103c02e23f19fa5453",
+      "source_batch_path": "daily-queue/batches/2026-11-20-atlas-daily-20261120-20261120t144529290z-primary-review-a.json",
+      "source_batch_sha256": "e8f6ae539c87d7b7a02f2b4ecc2cac6ef5657f524c999c3a2ac6154705896e63",
+      "source_batch_bytes": 51634,
+      "receipt_type": "catalog_publication",
+      "batch_id": "catalog-publication-20261220-deferred-tool-schema-loading",
+      "source_batch_id": "atlas-daily-20261120-20261120t144529290z-primary-review-a",
+      "edition_date": "2026-12-20",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-20-v2",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:deferred-tool-schema-loading:2026-11-20"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1381"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact source batch digest recomputed; three first-party references reviewed; no fresh news collection. Prior v1 retained.",
+      "publication_history": [
+        {
+          "edition": "2026-12-20-v2",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-20T09:38:20Z",
+          "note": "Candidate SHA-256 765c422536b5454ded061ef0a21f4123aa8d5242a097a0e6125fdc77b425839b; previous verified clock retained."
+        }
+      ]
     }
   ]
 }

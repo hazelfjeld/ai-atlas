@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-20",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-20T09:38:20Z",
+  "coverage": {
+    "start": "2026-12-20T07:24:00Z",
+    "end": "2026-12-20T09:38:20Z",
+    "status": "partial",
+    "note": "Atlas-only revision retains the prior TTFA addition and integrates the deferred November 20 tool-schema proposal. No fresh news collection; prior news editions remain unchanged.",
+    "sources_checked": [
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-lower-speech-synthesis-latency",
+        "publisher": "Microsoft Learn — Lower speech synthesis latency using Speech SDK",
+        "type": "First-party technical documentation or release",
+        "status": "success",
+        "checked_at": "2026-12-20T07:24:00Z",
+        "method": "First-party documentation or technical release reviewed."
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/voice-agent-observability",
+        "publisher": "Microsoft Foundry — Voice agent tracing, monitoring, and evaluation",
+        "type": "First-party technical documentation or release",
+        "status": "success",
+        "checked_at": "2026-12-20T07:24:00Z",
+        "method": "First-party documentation or technical release reviewed."
+      },
+      {
+        "url": "https://huggingface.co/blog/Zyphra/zonos3-mini",
+        "publisher": "Zyphra — ZONOS3-Mini technical release (2026-11-12)",
+        "type": "First-party technical documentation or release",
+        "status": "success",
+        "checked_at": "2026-12-20T07:24:00Z",
+        "method": "First-party documentation or technical release reviewed."
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+        "publisher": "Google — Introducing Tool Retrieval in the Gemini API",
+        "type": "First-party technical documentation or release",
+        "status": "success",
+        "checked_at": "2026-12-20T09:38:20Z",
+        "method": "First-party documentation or technical release reviewed."
+      },
+      {
+        "url": "https://developers.openai.com/api/docs/guides/tools-tool-search",
+        "publisher": "OpenAI API — Tool search",
+        "type": "First-party technical documentation or release",
+        "status": "success",
+        "checked_at": "2026-12-20T09:38:20Z",
+        "method": "First-party documentation or technical release reviewed."
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool",
+        "publisher": "Claude Platform Docs — Tool search tool",
+        "type": "First-party technical documentation or release",
+        "status": "success",
+        "checked_at": "2026-12-20T09:38:20Z",
+        "method": "First-party documentation or technical release reviewed."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds deferred tool-schema loading, including an illustrative context-token example, while retaining the time to first audio guide.",
+    "No fresh news was collected; earlier reviewed news editions remain available."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1380",
+      "title": "Time to first audio",
+      "summary": "Elapsed time between a specified request or turn-start event and the first playable audio output, with the start and end measurement boundaries explicitly stated.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "Audio",
+        "Inference"
+      ],
+      "why_it_matters": "Separating first-audio latency from full generation time reveals responsiveness and buffering bottlenecks in streaming speech systems.",
+      "caveat": "Server generation, client receipt and actual audible playback are distinct endpoints. Network delay, codec framing, buffering, hardware, concurrency and warm-up can change comparisons.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-lower-speech-synthesis-latency",
+      "publication_date": null,
+      "event_date": null,
+      "discovered_at": "2026-11-13T14:21:29.588Z",
+      "added_to_atlas_at": "2026-12-20T07:24:00Z",
+      "catalog_path": "terms/MLD-1380-time-to-first-audio.html",
+      "source_record_id": "term-proposal:time-to-first-audio:2026-11-13"
+    },
+    {
+      "id": "MLD-1381",
+      "title": "Deferred tool-schema loading",
+      "summary": "An agent interface strategy that makes tools discoverable while deferring insertion of their full parameter schemas into the model context until a tool is needed.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "Agents",
+        "Inference"
+      ],
+      "why_it_matters": "Deferring unused parameter schemas can reduce initial context consumption in large agent tool registries.",
+      "caveat": "Discovery can miss relevant tools or add latency; actual token savings depend on metadata, caching and protocol overhead. Tool discovery never grants execution authorization.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "publication_date": null,
+      "event_date": null,
+      "discovered_at": "2026-11-20T14:45:29.290Z",
+      "added_to_atlas_at": "2026-12-20T09:38:20Z",
+      "catalog_path": "terms/MLD-1381-deferred-tool-schema-loading.html",
+      "source_record_id": "term-proposal:deferred-tool-schema-loading:2026-11-20"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}
