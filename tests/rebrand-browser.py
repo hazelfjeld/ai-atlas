@@ -469,7 +469,7 @@ with sync_playwright() as p:
         for theme in ('light', 'dark'):
             page.emulate_media(color_scheme=theme)
             for route, title, active_label in (
-                ('terms/index.html', 'Concept encyclopedia', 'Concept encyclopedia'),
+                ('terms/index.html', 'Concept encyclopedia', 'Concept dictionary'),
                 ('terms/MLD-0002-ablation-study.html', 'Ablation study', 'Concept dictionary'),
                 ('technology/index.html', 'Technology profiles', 'Technology profiles'),
                 ('technology/TECH-0216-pytorch.html', 'PyTorch', 'Technology profiles'),
@@ -479,12 +479,26 @@ with sync_playwright() as p:
                 # share the same script-free sibling navigation landmarks.
                 header = page.locator('body > .site-mobile-chrome')
                 is_detail = not route.endswith('/index.html')
-                if route == 'terms/index.html':
-                    active = page.locator('body > .site-chrome .site-chrome__more a[aria-current="location"]')
-                elif is_detail:
+                if route == 'terms/index.html' or is_detail:
                     active = page.locator('body > .site-chrome .site-chrome__links a[aria-current="location"]')
                 else:
                     active = page.locator('body > .site-chrome .site-chrome__links a[aria-current="page"]')
+                if route == 'terms/index.html':
+                    mobile_active = header.locator('.site-mobile-chrome__menu a[aria-current="location"]')
+                    desktop_more = page.locator('body > .site-chrome .site-chrome__more')
+                    mobile_more = header.locator('.site-mobile-chrome__more')
+                    check(f'{route} {width}px {theme} selects the dictionary parent exactly once in each rail',
+                          page.locator('body > .site-chrome a[aria-current]').count() == 1
+                          and header.locator('.site-mobile-chrome__menu a[aria-current]').count() == 1
+                          and active.count() == 1
+                          and active.get_attribute('href') == '../index.html#/dictionary'
+                          and mobile_active.count() == 1
+                          and mobile_active.text_content() == active_label
+                          and mobile_active.get_attribute('href') == '../index.html#/dictionary'
+                          and desktop_more.get_attribute('open') is None
+                          and mobile_more.get_attribute('open') is None
+                          and desktop_more.locator('a[href="../terms/index.html"]').count() == 1
+                          and mobile_more.locator('a[href="../terms/index.html"]').count() == 1)
                 if is_detail:
                     mobile_active = header.locator('.site-mobile-chrome__menu a[aria-current="location"]')
                     breadcrumb = page.locator('.breadcrumb-links [aria-current="page"]')
