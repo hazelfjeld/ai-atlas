@@ -21,3 +21,21 @@ test('Time to first audio is a unique source-reviewed metric with stable links a
  assert.equal(matching[0].source_batch_sha256,'a421a4ebf1f8b8aa8417d0c31ccb8399e6a6d3628256515cd42a5bb03e7d5a27');
  if(matching[0].publication_outcome==='pending_production_verification')assert.equal(idx.last_successful_publish_at,receipts.find(x=>x.batch_id==='catalog-publication-20261219-agent-harness').production_verified_at);
 });
+
+test('TTFA receipt certifies exact deployment and keeps the latest script-free edition discoverable',()=>{
+ const r=read('data/daily/published-batches.json').receipts.find(x=>x.batch_id==='catalog-publication-20261220-time-to-first-audio');
+ assert.equal(r.publication_outcome,'cloudflare_http_browser_and_githack_verified');
+ assert.equal(r.production_commit,'2c2c888625453439d6ae6a27713a54fd7aa0f1f3');
+ assert.equal(r.production_workflow_run_id,50596824214);assert.equal(r.githack_workflow_run_id,50596824250);
+ assert.equal(r.publication_history.at(-1).status,r.publication_outcome);
+ assert.equal(r.last_verified_public_url,'https://aiupdates.app/whats-new.html?date=2026-12-20&revision=1');
+ assert.equal(digest('data/daily/editions/2026-12-20-v1.json'),'caa8caac928da35f94cbc06a7981c3f278d971ccf8af8e8762086abaa4cf289b');
+ const index=read('data/daily/index.json'),latest=index.editions.at(-1);
+ if(latest.date==='2026-12-20'&&latest.revision===1){
+  assert.equal(index.last_successful_publish_at,r.production_verified_at);
+  const html=fs.readFileSync('whats-new.html','utf8').split('id="scriptfree-daily-archive"')[1].split('</section>')[0];
+  assert.match(html,/data-edition-date="2026-12-17"/);
+  assert.ok(html.includes('href="data/daily/editions/2026-12-20-v1.json"'));
+  assert.ok(html.includes('href="data/daily/editions/2026-12-19-v2.json"'));
+ }
+});

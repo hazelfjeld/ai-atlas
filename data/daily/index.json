@@ -803,7 +803,7 @@
       "published_at": "2026-12-20T07:24:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-20T06:31:10Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-20 v1: Atlas-only time to first audio guide; pending production verification. No fresh news collection."
+  "last_successful_publish_at": "2026-12-20T08:28:11Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-20 v1: Atlas-only time to first audio guide; production verified via HTTP, browser and GitHack. No fresh news collection."
 }
