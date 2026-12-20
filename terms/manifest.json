@@ -386,7 +386,7 @@
   },
   "MLD-0078": {
     "path": "terms/MLD-0078-automatic-speech-recognition.html",
-    "sha256": "b9cfc6ef79cfceb5c4707c98ac8c03924add5836e91b6042ef772844767094c6",
+    "sha256": "c599183a763e5aef4e62afce693a7a41e4e74141dad39930dc066267fe01a517",
     "expanded": false
   },
   "MLD-0079": {
@@ -2851,7 +2851,7 @@
   },
   "MLD-0571": {
     "path": "terms/MLD-0571-inter-token-latency.html",
-    "sha256": "418017c56911bbc19825c9b8457438ec68d7ed01e2f0663851feb1a4aad862c4",
+    "sha256": "890f3bb5d6466c96a34c59f2000cce8f6a9a15ac65ac521fec6b689fcf21c236",
     "expanded": false
   },
   "MLD-0572": {
@@ -3136,7 +3136,7 @@
   },
   "MLD-0628": {
     "path": "terms/MLD-0628-latency.html",
-    "sha256": "780177625cb553325917f147f5d7fba512b602a715af8116b02b7ad079beb9d7",
+    "sha256": "9ce16517e98f6b871a5642c8519bc618cc0293313344599be1972d49940b5e51",
     "expanded": false
   },
   "MLD-0629": {
@@ -6141,7 +6141,7 @@
   },
   "MLD-1229": {
     "path": "terms/MLD-1229-text-to-speech.html",
-    "sha256": "002cc13e5916ff313da8c54713d109fb84c4f595d452336660d4289d1ae2b21d",
+    "sha256": "4115733ab4060b6dac427fbe4e38657ef5aba65c82c54f43c75cd25ae96364fc",
     "expanded": false
   },
   "MLD-1230": {
@@ -6166,7 +6166,7 @@
   },
   "MLD-1234": {
     "path": "terms/MLD-1234-time-to-first-token.html",
-    "sha256": "d2da033169c43ada3da7f593f6ad71e698058d78f0536385a277900d493cd763",
+    "sha256": "6ef0da1023b66f71aeaf9cfbe364051443d045093b6cd6a123f30240120d1715",
     "expanded": false
   },
   "MLD-1235": {
@@ -6892,6 +6892,11 @@
   "MLD-1379": {
     "path": "terms/MLD-1379-agent-harness.html",
     "sha256": "aeb9fcf66f26938b02e0e7378a9073bbb13ee1d5b339a6fc635e7ec861dd508a",
+    "expanded": true
+  },
+  "MLD-1380": {
+    "path": "terms/MLD-1380-time-to-first-audio.html",
+    "sha256": "c76db9f4f3f491ba896df9620950a579cdf90e38fdfc6f5612e56a3bf36e8152",
     "expanded": true
   }
 }

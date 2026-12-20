@@ -793,9 +793,17 @@
       "bytes": 6360,
       "sha256": "f39fe30ab9206ff87d0732f4e8a85234a91a9f71325f2778603871b0013c3f5f",
       "published_at": "2026-12-20T04:33:00Z"
+    },
+    {
+      "date": "2026-12-20",
+      "revision": 1,
+      "path": "data/daily/editions/2026-12-20-v1.json",
+      "bytes": 3344,
+      "sha256": "caa8caac928da35f94cbc06a7981c3f278d971ccf8af8e8762086abaa4cf289b",
+      "published_at": "2026-12-20T07:24:00Z"
     }
   ],
   "last_successful_publish_at": "2026-12-20T06:31:10Z",
-  "status": "edition_revision_2_production_verified",
-  "coverage_note": "2026-12-19 v2: Atlas-only Agent harness guide plus retained looped transformer guide; production verified (HTTP, browser and GitHack). No fresh news collection."
+  "status": "edition_revision_1_pending_production_verification",
+  "coverage_note": "2026-12-20 v1: Atlas-only time to first audio guide; pending production verification. No fresh news collection."
 }

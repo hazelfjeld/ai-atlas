@@ -4555,5 +4555,48 @@
         "https://github.blog/changelog/2026-11-17-github-copilot-benchmarks-site-adds-harness-comparisons/"
       ]
     ]
+  },
+  "MLD-1380": {
+    "reviewed_on": "2026-12-20",
+    "prerequisites": [
+      "MLD-1229",
+      "MLD-0628"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "Use a monotonic clock for a declared start event and the first output event. TTFA = t_first - t_start. A service may report its first emitted chunk; a client can instead measure the first decodable frame or actual playback. For an interactive voice agent, end-of-turn detection is a possible start event, including upstream model and orchestration delays."
+      ],
+      [
+        "Worked example",
+        "In an illustrative sequential trace, queueing takes 20 ms, generation to a first encoded frame takes 80 ms, transport takes 30 ms and playback buffering takes 40 ms. Server-side first audio is 100 ms, client receipt is 130 ms and playback starts at 170 ms. Real components can overlap; use timestamps instead of adding overlapping spans."
+      ],
+      [
+        "When to use it",
+        "Use TTFA to diagnose responsiveness in streaming speech synthesis, voice cloning, assistants and accessibility interfaces. Compare cold and warm requests separately and report the device, concurrency, input length distribution, codec, network and buffering settings."
+      ],
+      [
+        "Related metrics",
+        "Time to first token measures the text or model output boundary, not necessarily playable audio. Inter-token latency measures spacing between tokens. Real-time factor compares processing time with the duration of processed or produced audio; throughput is work per unit time. Neither alone determines when the first audible sample arrives."
+      ],
+      [
+        "Tradeoffs and validation",
+        "Smaller chunks and reduced buffering may lower TTFA but can increase scheduling overhead, gaps or underruns. More aggressive streaming may reduce contextual prosody quality. Report median and tail latency with failures, audio quality and continuity; silence and empty chunks must not count as first usable speech. Zyphra reports TTFA as a model evaluation metric; its device-dependent values are not independently reproduced here."
+      ]
+    ],
+    "citations": [
+      [
+        "Microsoft Learn — Lower speech synthesis latency using Speech SDK",
+        "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-lower-speech-synthesis-latency"
+      ],
+      [
+        "Microsoft Foundry — Voice agent tracing, monitoring, and evaluation",
+        "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/voice-agent-observability"
+      ],
+      [
+        "Zyphra — ZONOS3-Mini technical release (2026-11-12)",
+        "https://huggingface.co/blog/Zyphra/zonos3-mini"
+      ]
+    ]
   }
 }

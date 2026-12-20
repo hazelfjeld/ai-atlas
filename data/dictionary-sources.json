@@ -1055,5 +1055,26 @@
     "url": "https://github.blog/changelog/2026-11-17-github-copilot-benchmarks-site-adds-harness-comparisons/",
     "kind": "First-party evaluation changelog",
     "review_status": "Reviewed 2026-12-19; publisher-reported evaluation design, no independent performance validation"
+  },
+  {
+    "id": "TTFA-MS-SPEECH",
+    "title": "Microsoft Learn — Lower speech synthesis latency using Speech SDK",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-lower-speech-synthesis-latency",
+    "kind": "First-party technical documentation or release",
+    "review_status": "Reviewed 2026-12-19; no independent performance validation"
+  },
+  {
+    "id": "TTFA-MS-VOICE",
+    "title": "Microsoft Foundry — Voice agent tracing, monitoring, and evaluation",
+    "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/voice-agent-observability",
+    "kind": "First-party technical documentation or release",
+    "review_status": "Reviewed 2026-12-19; no independent performance validation"
+  },
+  {
+    "id": "TTFA-ZYPHRA",
+    "title": "Zyphra — ZONOS3-Mini technical release (2026-11-12)",
+    "url": "https://huggingface.co/blog/Zyphra/zonos3-mini",
+    "kind": "First-party technical documentation or release",
+    "review_status": "Reviewed 2026-12-19; no independent performance validation"
   }
 ]

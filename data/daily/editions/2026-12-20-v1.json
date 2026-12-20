@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-20",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-20T07:24:00Z",
+  "coverage": {
+    "start": "2026-12-20T07:24:00Z",
+    "end": "2026-12-20T07:24:00Z",
+    "status": "partial",
+    "note": "Atlas-only integration of a previously deferred November 13 latency-metric proposal. No fresh news collection; prior news editions remain unchanged.",
+    "sources_checked": [
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-lower-speech-synthesis-latency",
+        "publisher": "Microsoft Learn — Lower speech synthesis latency using Speech SDK",
+        "type": "First-party technical documentation or release",
+        "status": "success",
+        "checked_at": "2026-12-20T07:24:00Z",
+        "method": "First-party documentation or technical release reviewed."
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/voice-agent-observability",
+        "publisher": "Microsoft Foundry — Voice agent tracing, monitoring, and evaluation",
+        "type": "First-party technical documentation or release",
+        "status": "success",
+        "checked_at": "2026-12-20T07:24:00Z",
+        "method": "First-party documentation or technical release reviewed."
+      },
+      {
+        "url": "https://huggingface.co/blog/Zyphra/zonos3-mini",
+        "publisher": "Zyphra — ZONOS3-Mini technical release (2026-11-12)",
+        "type": "First-party technical documentation or release",
+        "status": "success",
+        "checked_at": "2026-12-20T07:24:00Z",
+        "method": "First-party documentation or technical release reviewed."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds time to first audio, with separate server, client and playback latency boundaries and a worked streaming example.",
+    "No fresh news was collected; earlier reviewed news editions remain available."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1380",
+      "title": "Time to first audio",
+      "summary": "Elapsed time between a specified request or turn-start event and the first playable audio output, with the start and end measurement boundaries explicitly stated.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "Audio",
+        "Inference"
+      ],
+      "why_it_matters": "Separating first-audio latency from full generation time reveals responsiveness and buffering bottlenecks in streaming speech systems.",
+      "caveat": "Server generation, client receipt and actual audible playback are distinct endpoints. Network delay, codec framing, buffering, hardware, concurrency and warm-up can change comparisons.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-lower-speech-synthesis-latency",
+      "publication_date": null,
+      "event_date": null,
+      "discovered_at": "2026-11-13T14:21:29.588Z",
+      "added_to_atlas_at": "2026-12-20T07:24:00Z",
+      "catalog_path": "terms/MLD-1380-time-to-first-audio.html",
+      "source_record_id": "term-proposal:time-to-first-audio:2026-11-13"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "MLD-1380",
+    "term": "Time to first audio",
+    "definition": "Elapsed time between a specified request or turn-start event and the first playable audio output, with the start and end measurement boundaries explicitly stated.",
+    "topic": "Systems and efficient execution",
+    "level": "Intermediate",
+    "example": "A streaming speech synthesizer receives a request at 0 ms, returns playable audio at 150 ms and completes generation at 2,000 ms. Its request-to-playable TTFA is 150 ms, not two seconds.",
+    "caveat": "Server generation, client receipt and actual audible playback are distinct endpoints. Network delay, codec framing, buffering, hardware, concurrency and warm-up can change comparisons.",
+    "reference_url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-lower-speech-synthesis-latency",
+    "notes": "Existing latency metric proposed for Atlas on November 13; not a newly invented technique. Report synthesis-only and end-to-end conversational measurements separately.",
+    "aliases": [
+      "TTFA",
+      "First-audio latency"
+    ],
+    "tags": [
+      "Audio",
+      "Multimodal",
+      "Systems",
+      "SLM"
+    ],
+    "stages": [
+      "Inference",
+      "Deployment",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-1229",
+      "MLD-1234",
+      "MLD-0078",
+      "MLD-0628",
+      "MLD-0571"
+    ],
+    "related": [
+      "Text-to-speech",
+      "Time to first token",
+      "Automatic speech recognition",
+      "Latency",
+      "Inter-token latency"
+    ],
+    "source_ids": [
+      "TTFA-MS-SPEECH",
+      "TTFA-MS-VOICE",
+      "TTFA-ZYPHRA"
+    ]
+  }
+]
