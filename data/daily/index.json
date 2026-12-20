@@ -811,7 +811,7 @@
       "published_at": "2026-12-20T09:38:20Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-20T08:28:11Z",
-  "status": "edition_revision_2_pending_production_verification",
-  "coverage_note": "2026-12-20 v2: Atlas-only deferred tool-schema loading guide; TTFA retained. Pending production verification. No fresh news collection."
+  "last_successful_publish_at": "2026-12-20T12:29:47Z",
+  "status": "edition_revision_2_production_verified",
+  "coverage_note": "2026-12-20 v2: Atlas-only deferred tool-schema loading guide; TTFA retained. Production verified via HTTP, browser and GitHack. No fresh news collection."
 }
