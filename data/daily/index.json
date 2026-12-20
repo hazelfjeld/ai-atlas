@@ -779,7 +779,7 @@
       "published_at": "2026-12-18T07:00:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-18T05:40:20Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-18 v1: Atlas-only ASR context biasing guide, pending production verification. December 17 v8 remains the last certified edition; historical news preserved."
+  "last_successful_publish_at": "2026-12-20T00:31:21Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-18 v1: Atlas-only ASR context biasing guide, production verified via exact-commit hosted HTTP and browser checks. December 17 reviewed news and historical editions remain unchanged."
 }
