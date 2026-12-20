@@ -835,7 +835,7 @@
       "published_at": "2026-12-20T16:35:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-20T15:55:19Z",
-  "status": "edition_revision_5_pending_production_verification",
-  "coverage_note": "2026-12-20 v5: catalog-only addition of WebGPU browser inference; eleven earlier verified catch-up reports and three earlier Atlas terms retained. No new collection; pending production verification."
+  "last_successful_publish_at": "2026-12-20T18:05:02Z",
+  "status": "edition_revision_5_production_verified",
+  "coverage_note": "2026-12-20 v5: production-verified catalog-only addition of WebGPU browser inference; eleven earlier verified catch-up reports and three earlier Atlas terms retained. No new collection."
 }
