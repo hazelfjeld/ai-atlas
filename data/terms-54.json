@@ -1,0 +1,54 @@
+[
+  {
+    "id": "MLD-1379",
+    "term": "Agent harness",
+    "definition": "The execution infrastructure surrounding a language model that supplies its context, dispatches authorized tools, manages state and decides whether to continue, pause or stop an agent task.",
+    "topic": "Agents and tool use",
+    "level": "Intermediate",
+    "example": "A coding agent harness permits reading project files, requests approval before writing outside its workspace, returns test output to the model and stops when the task succeeds or its tool budget expires.",
+    "caveat": "A harness can constrain actions and improve reliability, but its policies and tools may contain vulnerabilities. Changing it can change measured agent performance without changing model weights.",
+    "reference_url": "https://docs.langchain.com/oss/python/langgraph/overview",
+    "notes": "Established systems concept; not a new model architecture or a claim of a novel technique in December 2026. Agent frameworks and orchestration runtimes can provide components of a harness, but the terms are not interchangeable.",
+    "aliases": [
+      "Agent execution harness",
+      "Tool-use harness"
+    ],
+    "tags": [
+      "SLM",
+      "LLM",
+      "Agents",
+      "Safety"
+    ],
+    "stages": [
+      "Inference",
+      "Deployment",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0039",
+      "MLD-0043",
+      "MLD-0449",
+      "MLD-0042",
+      "MLD-1076",
+      "MLD-0528",
+      "MLD-0041",
+      "MLD-0957"
+    ],
+    "source_ids": [
+      "HARNESS-LANGGRAPH",
+      "HARNESS-LANGCHAIN",
+      "HARNESS-MS",
+      "HARNESS-GITHUB"
+    ],
+    "related": [
+      "Agent",
+      "Agentic workflow",
+      "Function calling",
+      "Agent memory",
+      "Sandbox",
+      "Human-in-the-loop",
+      "Agent evaluation",
+      "Prompt injection"
+    ]
+  }
+]

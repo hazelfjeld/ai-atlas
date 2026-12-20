@@ -4508,5 +4508,52 @@
         "https://thinkingmachines.ai/model-card/inkling-2-mini/"
       ]
     ]
+  },
+  "MLD-1379": {
+    "reviewed_on": "2026-12-19",
+    "prerequisites": [
+      "MLD-0039",
+      "MLD-0449"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "The harness assembles the instructions, current state and permitted tool descriptions for a model call. When the model proposes a tool action, the harness validates its schema and authorization, dispatches it if allowed, records the result, and returns the observation to the next model call. The application enforces termination conditions, retry limits and approval boundaries independently of model-generated requests."
+      ],
+      [
+        "Worked example",
+        "Suppose a coding task has a three-tool-call budget. The first permitted call reads a test, the second runs the test, and the third applies an authorized edit. A subsequent test invocation must be denied or require an explicit budget extension. The harness, not the model alone, enforces the budget. It must not report success without the missing verification."
+      ],
+      [
+        "When to use it",
+        "Use a harness when model output needs to trigger real actions or manage a multistep task. A simple read-only assistant may require only a small tool loop, whereas long-running coding and research tasks can benefit from checkpointing, recovery, context selection and approval controls."
+      ],
+      [
+        "Related methods",
+        "An agentic workflow describes the order and structure of task steps. A harness is the surrounding execution machinery. Agent memory preserves relevant state; function calling represents proposed tool actions; an orchestration runtime may implement scheduling and state transitions without prescribing a complete harness."
+      ],
+      [
+        "Tradeoffs and validation",
+        "More middleware and tools add complexity, latency and possible failure paths. Restrict privileges, isolate sessions, treat tool output as untrusted, validate arguments, and require approvals for consequential side effects. Compare the same model across harness configurations using matched task sets, tool budgets, success criteria and execution permissions. Report model and harness versions separately. No architecture here implies guaranteed safety or performance. GitHub’s November 17 benchmark announcement illustrates matched-model, matched-reasoning-effort harness comparisons; its vendor-reported results are not independent replication."
+      ]
+    ],
+    "citations": [
+      [
+        "LangGraph overview",
+        "https://docs.langchain.com/oss/python/langgraph/overview"
+      ],
+      [
+        "LangChain overview",
+        "https://docs.langchain.com/oss/python/langchain/overview"
+      ],
+      [
+        "Microsoft Agent Framework: Agent Harness",
+        "https://learn.microsoft.com/en-us/agent-framework/concepts/harness"
+      ],
+      [
+        "GitHub Copilot benchmarks site adds harness comparisons (2026-11-17)",
+        "https://github.blog/changelog/2026-11-17-github-copilot-benchmarks-site-adds-harness-comparisons/"
+      ]
+    ]
   }
 }

@@ -5624,6 +5624,64 @@
       "production_workflow_run_id": 50566214928,
       "githack_workflow_run_id": 50566214995,
       "verification_scope": "Exact main 5cea03a2e71b689c494c805d1e7cc27346c1d38d passed Cloudflare workflow 50566214928 (production job 156031866071), including production assets, caching, navigation, Quiz and Match; 8,973 PASS log lines. Catalog/GitHack workflow 50566214995 passed; GitHack log verified MLD-1378 and December 19 v1. Edition SHA-256 944a69d67159d8523c1f9e2fc776a61b30d51a5011d5e0c0ef5281ee97575888, 3352 bytes, independently recomputed along with original staging batch. Direct public retrieval unavailable during December 19 review; certification relies on exact-commit hosted HTTP and browser checks. No fresh news collection."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "da93e2fd5545cabc0b001310eab55bf8eeea9da8",
+      "source_batch_path": "daily-queue/batches/2026-11-02-atlas-daily-20261102-first-0850ct-a.json",
+      "source_batch_sha256": "2dcb25af14b960f9989527170fd88daf8ba2fb5f42dcff3b72f512b08ddb57d7",
+      "source_batch_bytes": 38557,
+      "receipt_type": "catalog_publication",
+      "batch_id": "catalog-publication-20261219-agent-harness",
+      "source_batch_id": "atlas-daily-20261102-first-0850ct-a",
+      "edition_date": "2026-12-19",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-19-v2",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:agent-harness",
+        "term-proposal:agent-harness:2026-11-18"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1379"
+      ],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "additional_source_batches": [
+        {
+          "source_batch_id": "atlas-daily-20261118-20261118t143921859z-review-a",
+          "source_commit": "59b0bd09e9e753c1d67309a907b4823d90c2abfd",
+          "source_batch_path": "daily-queue/batches/2026-11-18-atlas-daily-20261118-20261118t143921859z-review-a.json",
+          "source_batch_sha256": "6be4bbe7533ff8c00d7212a82b054bd9494868d162cad3fcee74dc926a313161",
+          "source_batch_bytes": 49974,
+          "resolved_catalog_proposal_id": "term-proposal:agent-harness:2026-11-18"
+        }
+      ],
+      "review_notes": "Both original batch digests independently recomputed. November 18 proposal describes the same canonical concept; merged as evidence, not another ID. Original receipts and v1 preserved. No fresh news collection.",
+      "publication_history": [
+        {
+          "edition": "2026-12-19-v2",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-20T04:33:00Z",
+          "note": "Candidate SHA-256 f39fe30ab9206ff87d0732f4e8a85234a91a9f71325f2778603871b0013c3f5f; previous verified clock retained."
+        }
+      ]
     }
   ]
 }

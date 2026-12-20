@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1378,
+    "terms": 1379,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -551,6 +551,13 @@
         "sha256": "45076aaa09d37bad4eec0825c6163094f9335bb5e310aba4dec3ce88ae87fe3a",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-54.json",
+        "bytes": 1841,
+        "sha256": "b0cb1ce6fe114c6df40772c2709508cd1d3f803d59e572f9ebf54837b179acbd",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -562,8 +569,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 38547,
-      "sha256": "07d6f3861a78930b59683b6cc2219e460677ae4e7e8c9c1b2d2d2dd682b0a9d3"
+      "bytes": 39811,
+      "sha256": "6006ed9d68573e1675c3a82055916da8bd5236e993e08110f9a4fa4850cb8501"
     },
     {
       "path": "data/technology-sources.json",
@@ -618,10 +625,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1378,
-    "linked_term_count": 1378,
-    "detailed_page_count": 90,
-    "editorially_reviewed_guide_count": 90,
+    "imported_term_count": 1379,
+    "linked_term_count": 1379,
+    "detailed_page_count": 91,
+    "editorially_reviewed_guide_count": 91,
     "reviewed_on": "2026-12-19",
     "page_manifest": "terms/manifest.json"
   },
@@ -920,6 +927,13 @@
         "date_added": "2026-12-19",
         "source_checked_on": "2026-12-19",
         "review_scope": "Exact November 21 staging digest checked; manifest catalog IDs and aliases screened. Two primary research abstracts and original queued model card reviewed; queued dLoop preprint unavailable. No independent experiments. Pending production verification."
+      },
+      {
+        "id": "MLD-1379",
+        "source_proposal_id": "term-proposal:agent-harness",
+        "date_added": "2026-12-19",
+        "source_checked_on": "2026-12-19",
+        "review_scope": "Both November 2 and November 18 staging digests verified. Canonical IDs and aliases screened. LangChain, LangGraph, Microsoft and GitHub primary documentation reviewed; no independent experiment. Pending production verification."
       }
     ]
   }

@@ -191,7 +191,7 @@
   },
   "MLD-0039": {
     "path": "terms/MLD-0039-agent.html",
-    "sha256": "cb8b45a24279b5203343101a326fba92e554aea2a0a362f07da3c12d3df8e70d",
+    "sha256": "3d8d25d1dcc986d5f1a4656141c2da7e195aabd1ad010d566c544f7d03d5fca4",
     "expanded": false
   },
   "MLD-0040": {
@@ -201,17 +201,17 @@
   },
   "MLD-0041": {
     "path": "terms/MLD-0041-agent-evaluation.html",
-    "sha256": "5d117fea441c4b915415205cbb85e4e78c699f42b58f9e6ff4a45d80c9968349",
+    "sha256": "8c649804a3b968794db85ddf34f49a36b72cbf4c275fe0fa77b00e6661967bc1",
     "expanded": true
   },
   "MLD-0042": {
     "path": "terms/MLD-0042-agent-memory.html",
-    "sha256": "53ae68c16ea15b61b0f5dfe877bca0dd8083cac3444da7fbb7102c2fd604051a",
+    "sha256": "9f05e2edbccf95037299926e195ef3c91faa01399d7a0476821cc6ec25b43f3c",
     "expanded": false
   },
   "MLD-0043": {
     "path": "terms/MLD-0043-agentic-workflow.html",
-    "sha256": "2f4c02efd5d3f1366588a99b35065577e493bdb5a17c9eeb04301b035e31610b",
+    "sha256": "995ccf13ef5f80041c4be4a56bcc6700e496e7d17dbae23c0d480425fc421a00",
     "expanded": true
   },
   "MLD-0044": {
@@ -2241,7 +2241,7 @@
   },
   "MLD-0449": {
     "path": "terms/MLD-0449-function-calling.html",
-    "sha256": "f65333309eba9100fd41d0c586e08c600fbe3548fa2fda40d3329ef3d4443850",
+    "sha256": "e4deafda60eaab6a9d6479f228a75a9cbb341b37dbd58f0c4b7db806ebddb27f",
     "expanded": false
   },
   "MLD-0450": {
@@ -2636,7 +2636,7 @@
   },
   "MLD-0528": {
     "path": "terms/MLD-0528-human-in-the-loop.html",
-    "sha256": "851581b8ef21b644268f50343990db3adaf856e2cfb875039086f521da466099",
+    "sha256": "b242d03f049173e2ddd03995994f581a50593b9e08f563abc5ebae65f278b48e",
     "expanded": false
   },
   "MLD-0529": {
@@ -4781,7 +4781,7 @@
   },
   "MLD-0957": {
     "path": "terms/MLD-0957-prompt-injection.html",
-    "sha256": "d7ad8f6e9aaecb9aafc2955b863307eecf77a9de74e41fdcd1d31cb60f39e0e1",
+    "sha256": "ba6b4c0856793af4f6e900777a1250c6d6d9108a401847251c4bf87b3c7aef2f",
     "expanded": true
   },
   "MLD-0958": {
@@ -5376,7 +5376,7 @@
   },
   "MLD-1076": {
     "path": "terms/MLD-1076-sandbox.html",
-    "sha256": "848778ffb3ac066c5e0e040e51ae1a4d2304c44d551d3fe5d902d2951c8a84f6",
+    "sha256": "0afd80dc299d3675337a2f3cc390b58654a9b577579b03486d5071cfbb0236fa",
     "expanded": false
   },
   "MLD-1077": {
@@ -6887,6 +6887,11 @@
   "MLD-1378": {
     "path": "terms/MLD-1378-looped-transformer.html",
     "sha256": "a1aec872d4ad254420424897c396b720f549432cbfc56a756d5b8c0bf71835f2",
+    "expanded": true
+  },
+  "MLD-1379": {
+    "path": "terms/MLD-1379-agent-harness.html",
+    "sha256": "aeb9fcf66f26938b02e0e7378a9073bbb13ee1d5b339a6fc635e7ec861dd508a",
     "expanded": true
   }
 }

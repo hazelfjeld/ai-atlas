@@ -1,0 +1,26 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const crypto=require('node:crypto');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+const digest=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+test('Agent harness resolves both source proposals into one stable, linked catalog record and immutable edition',()=>{
+ const p=read('publication.json'), rows=p.extensions.terms.flatMap(f=>read(f.path)), r=rows.find(x=>x.id==='MLD-1379');
+ assert.ok(r);const norm=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+ for(const name of [r.term,...r.aliases])assert.equal(rows.filter(x=>[x.term,...x.aliases].some(t=>norm(t)===norm(name))).length,1);
+ assert.ok(r.related_ids.every(id=>rows.some(x=>x.id===id)));
+ assert.ok(r.source_ids.every(id=>read('data/dictionary-sources.json').some(s=>s.id===id)));
+ assert.ok(read('content/term-guides.json')['MLD-1379'].sections.length>=5);
+ assert.match(fs.readFileSync('terms/MLD-1379-agent-harness.html','utf8'),/Agent harness/);
+ assert.match(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8'),/MLD-1379/);
+ const idx=read('data/daily/index.json'),e=idx.editions.find(x=>x.date==='2026-12-19'&&x.revision===2);
+ assert.equal(digest(e.path),e.sha256);assert.equal(fs.statSync(e.path).size,e.bytes);
+ assert.equal(read(e.path).news.length,0);assert.deepEqual(read(e.path).terms.map(x=>x.id),['MLD-1378','MLD-1379']);
+ assert.equal(digest('data/daily/editions/2026-12-19-v1.json'),'944a69d67159d8523c1f9e2fc776a61b30d51a5011d5e0c0ef5281ee97575888');
+ const receipts=read('data/daily/published-batches.json').receipts;
+ for(const id of ['term-proposal:agent-harness','term-proposal:agent-harness:2026-11-18'])assert.equal(receipts.filter(x=>x.resolved_catalog_proposal_ids?.includes(id)).length,1);
+ const receipt=receipts.find(x=>x.batch_id==='catalog-publication-20261219-agent-harness');
+ assert.equal(receipt.source_batch_sha256,'2dcb25af14b960f9989527170fd88daf8ba2fb5f42dcff3b72f512b08ddb57d7');
+ assert.equal(receipt.additional_source_batches[0].source_batch_sha256,'6be4bbe7533ff8c00d7212a82b054bd9494868d162cad3fcee74dc926a313161');
+ if(receipt.publication_outcome==='pending_production_verification')assert.equal(idx.last_successful_publish_at,receipts.find(x=>x.batch_id==='catalog-publication-20261219-looped-transformer').production_verified_at);
+});
