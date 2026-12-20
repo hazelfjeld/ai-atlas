@@ -5879,6 +5879,77 @@
       "production_workflow_run_id": 50632217259,
       "githack_workflow_run_id": 50632217212,
       "verification_scope": "Exact main 662aa3c5aaed9f2b921eaccd1ce1d01556674925 passed Cloudflare workflow 50632217259 (production job 156237036812): 638 exact HTTP assets on each of three hosts and hosted browser verification; 9,122 PASS log lines. GitHack workflow 50632217212 verified the edition and MLD-1382. Edition SHA-256 695b8d1e4178c63a2ef79019bd91e94da901fd39e4eaefa296534735d1102548 (8397 bytes) and original staging batch SHA-256 independently recomputed. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks. No fresh news collection."
+    },
+    {
+      "batch_id": "atlas-daily-20261220-143641z-catchup-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "f95cff0ab40d40f5074c33501b9cf221db780222",
+      "source_batch_path": "daily-queue/batches/2026-12-20-atlas-daily-20261220-143641z-catchup-a.json",
+      "source_batch_sha256": "95e331ee5cb8044ecc0baaf34ff85765559bf9186bb0eba3be52b774f0e1ce2f",
+      "source_batch_bytes": 41402,
+      "edition_date": "2026-12-20",
+      "validation_result": "independent_sha256_receipt_reconciliation_recent_archive_and_all_receipt_id_dedup_primary_sources",
+      "status": "partially_published_11_news_5_catalog_deferred_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-20-v4",
+      "accepted_news_ids": [
+        "ai-news-meta-muse-glimmer-1-5-2026-12-18",
+        "ai-news-prime-intellect-intellect-4-2026-12-18",
+        "ai-news-mistral-mistral-5-nano-flash-2026-12-17",
+        "ai-news-arxiv-2612-29416",
+        "ai-news-arxiv-2612-29397",
+        "ai-news-arxiv-2612-29411",
+        "ai-news-arxiv-2612-29437",
+        "ai-news-huggingface-qwen4-harness-adapters-2026-12-18",
+        "ai-news-gradium-phonon-small-2026-12-15",
+        "ai-news-huggingface-third-party-evaluator-rolodex-2026-12-17",
+        "ai-news-ggml-org-llama-cpp-b13465"
+      ],
+      "source_news_ids": [
+        "ai-news:meta:muse-glimmer-1.5:2026-12-18",
+        "ai-news:prime-intellect:intellect-4:2026-12-18",
+        "ai-news:mistral:mistral-5-nano-flash:2026-12-17",
+        "ai-news:arxiv:2612.29416",
+        "ai-news:arxiv:2612.29397",
+        "ai-news:arxiv:2612.29411",
+        "ai-news:arxiv:2612.29437",
+        "ai-news:huggingface:qwen4-harness-adapters:2026-12-18",
+        "ai-news:gradium:phonon-small:2026-12-15",
+        "ai-news:huggingface:third-party-evaluator-rolodex:2026-12-17",
+        "ai-news:ggml-org:llama.cpp:b13465"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:meta-muse-glimmer-1.5:2026-12-18",
+        "tech-proposal:intellect-4:2026-12-18",
+        "term-proposal:recursive-language-model",
+        "term-proposal:conditional-mutual-information",
+        "term-proposal:joint-discrete-diffusion:2026-12-18"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [],
+      "resolved_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 11,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 5,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact source batch SHA-256 recomputed. All 44 original prior batches reconciled by ID; all accepted receipt IDs and source IDs checked, plus URLs in latest December 15–20 editions. Eleven primary story pages, two model cards and Anthropic update reviewed; no benchmark execution. Four papers submitted December 17, collector listing December 18 retained with date precision. Five catalog proposals require full canonical alias/guide/profile integration. Prior certified clock and script-free verified headlines retained until production verification.",
+      "publication_history": [
+        {
+          "edition": "2026-12-20-v4",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-20T15:23:04Z",
+          "note": "Candidate SHA-256 971932ac151c716ec90de2146da993d353d61dea0deffa4a1dbd6fe287920978, 35119 UTF-8 bytes; prior verified clock retained."
+        }
+      ]
     }
   ]
 }

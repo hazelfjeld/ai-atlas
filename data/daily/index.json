@@ -817,6 +817,14 @@
       "bytes": 8397,
       "sha256": "695b8d1e4178c63a2ef79019bd91e94da901fd39e4eaefa296534735d1102548",
       "published_at": "2026-12-20T12:36:42Z"
+    },
+    {
+      "date": "2026-12-20",
+      "revision": 4,
+      "path": "data/daily/editions/2026-12-20-v4.json",
+      "bytes": 35119,
+      "sha256": "971932ac151c716ec90de2146da993d353d61dea0deffa4a1dbd6fe287920978",
+      "published_at": "2026-12-20T15:23:04Z"
     }
   ],
   "last_successful_publish_at": "2026-12-20T14:04:42Z",
