@@ -828,6 +828,6 @@
     }
   ],
   "last_successful_publish_at": "2026-12-20T14:04:42Z",
-  "status": "edition_revision_3_production_verified",
-  "coverage_note": "2026-12-20 v3: Atlas-only distributed KV cache tier guide; earlier same-day additions retained. Production verified via HTTP, browser and GitHack. No fresh news collection."
+  "status": "edition_revision_4_pending_production_verification",
+  "coverage_note": "2026-12-20 v4: eleven source-reviewed catch-up reports from December 15–18; three earlier Atlas concept additions retained. Partial collection; five catalog proposals pending integration. Pending exact Cloudflare/GitHack/browser checks; prior verified publication clock retained."
 }
