@@ -1438,6 +1438,7 @@ with sync_playwright() as p:
             routes=page.locator('main > .quick-intro')
             check(f'Demo {width}px {theme} shares narrative measure and section cadence',
                   routes.count()==2 and all(route.evaluate(narrative_metrics)==expected for route in routes.all())
+                  and all(route.locator('p:not(.eyebrow)').evaluate("el => {const s=getComputedStyle(el);return [s.fontSize,s.lineHeight,s.marginBottom]}")==['15px','26.25px','0px'] for route in routes.all())
                   and page.locator('#quick-tour article').count()==4
                   and page.locator('#tour article').count()==6
                   and page.evaluate('document.documentElement.scrollWidth <= innerWidth')

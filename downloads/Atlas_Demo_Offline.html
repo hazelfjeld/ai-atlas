@@ -2810,8 +2810,11 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
 /* Narrative paragraphs and lists belong to the same reading component.
    Native reference cards and evidence desks previously inherited different
    body leading and the browser's 40px list indent, wasting narrow screens.
-   Keep source links, list semantics, tables and interactive cards intact. */
+   Apply the same reading component to the daily summary and guided route
+   introductions. Keep source links, lists, tables and interactive cards intact. */
 :root{--atlas-reading-size:15px;--atlas-reading-leading:1.75;--atlas-reading-measure:70ch;--atlas-reading-gap:12px}
+#edition-summary > #summary-content > p:not([class]),
+body:has(> .site-chrome.demo-site-chrome) > main > .quick-intro > p:not([class]),
 :is(.term-shell > .profile-section,
     .term-shell > .detail-block,
     .review-shell > section,
@@ -2842,6 +2845,8 @@ body:has(> .site-chrome.term-nav) > main.term-shell:has(> :is(.breadcrumb-links,
     .shell:has(> .site-chrome.nav) > main > section) > :is(ul,ol):not([class]) > li + li{
   margin-block-start:.5em;
 }
+#edition-summary > #summary-content > p:not([class]):last-child,
+body:has(> .site-chrome.demo-site-chrome) > main > .quick-intro > p:not([class]):last-child,
 :is(.term-shell > .profile-section,
     .term-shell > .detail-block,
     .review-shell > section,

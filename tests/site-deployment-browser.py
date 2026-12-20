@@ -5996,6 +5996,21 @@ with sync_playwright() as p:
                   heading.evaluate(styles) == baseline)
             check('Shared Discover/news collection spacing ' + scheme + ' ' + str(width),
                   heading.locator('..').evaluate(spacing) == feed_spacing)
+            summary_paragraphs = heading_page.locator('#edition-summary > #summary-content > p')
+            expect(summary_paragraphs.first).to_be_visible()
+            check('Shared archive summary reading measure ' + scheme + ' ' + str(width),
+                  summary_paragraphs.evaluate_all("""els => els.length > 0 && els.every((el,i) => {
+                      const s=getComputedStyle(el);
+                      const probe=document.createElement('span');
+                      probe.style.cssText='position:absolute;visibility:hidden;width:70ch;font:'+s.font;
+                      document.body.append(probe);
+                      const measure=probe.getBoundingClientRect().width;probe.remove();
+                      return s.fontSize==='15px' && s.lineHeight==='26.25px'
+                          && Math.abs(parseFloat(s.maxWidth)-measure)<1
+                          && el.getBoundingClientRect().width<=measure+1
+                          && s.marginBottom===(i===els.length-1?'0px':'12px');
+                  })""")
+                  and heading_page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
             heading.scroll_into_view_if_needed()
             heading_page.screenshot(path=str(out / (
                 'shared-news-subsection-' + scheme + '-' + str(width) + '.png')))

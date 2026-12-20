@@ -38,3 +38,14 @@ test('real native article templates retain prose, native list markers and source
   assert.match(evidence, /<ol>\s*<li>/);
   assert.match(evidence, /<a href="https:\/\//);
 });
+
+test('daily summary and guided route introductions use the same narrative component, not card or metadata styles', () => {
+  const block = css.split('/* atlas-shared-reading-prose:begin */')[1].split('/* atlas-shared-reading-prose:end */')[0];
+  for (const selector of ['#edition-summary > #summary-content > p:not([class])', 'body:has(> .site-chrome.demo-site-chrome) > main > .quick-intro > p:not([class])']) {
+    assert.ok(block.includes(selector + ','), selector);
+    assert.ok(block.includes(selector + ':last-child,'), selector);
+  }
+  assert.match(read('whats-new.html'), /id="edition-summary"[^>]*>.*id="summary-content"/);
+  assert.ok(read('whats-new.js').includes("$('summary-content').replaceChildren(...edition.tldr.map(s=>element('p',s)))"));
+  assert.equal((read('demo.html').match(/class="quick-intro"/g) || []).length, 2);
+});
