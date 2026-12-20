@@ -795,7 +795,7 @@
       "published_at": "2026-12-20T04:33:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-20T02:28:08Z",
-  "status": "edition_revision_2_pending_production_verification",
-  "coverage_note": "2026-12-19 v2: Atlas-only Agent harness guide plus retained looped transformer guide; pending production verification. No fresh news collection."
+  "last_successful_publish_at": "2026-12-20T06:31:10Z",
+  "status": "edition_revision_2_production_verified",
+  "coverage_note": "2026-12-19 v2: Atlas-only Agent harness guide plus retained looped transformer guide; production verified (HTTP, browser and GitHack). No fresh news collection."
 }

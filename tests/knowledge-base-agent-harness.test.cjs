@@ -24,3 +24,20 @@ test('Agent harness resolves both source proposals into one stable, linked catal
  assert.equal(receipt.additional_source_batches[0].source_batch_sha256,'6be4bbe7533ff8c00d7212a82b054bd9494868d162cad3fcee74dc926a313161');
  if(receipt.publication_outcome==='pending_production_verification')assert.equal(idx.last_successful_publish_at,receipts.find(x=>x.batch_id==='catalog-publication-20261219-looped-transformer').production_verified_at);
 });
+
+test('Agent harness receipt certifies exact deployment and script-free archive keeps current revision',()=>{
+ const r=read('data/daily/published-batches.json').receipts.find(x=>x.batch_id==='catalog-publication-20261219-agent-harness');
+ assert.equal(r.publication_outcome,'cloudflare_http_browser_and_githack_verified');
+ assert.equal(r.production_commit,'b09c2b04092b3d9af1ac8420983dbf8d40de011f');
+ assert.equal(r.production_workflow_run_id,50581768770);assert.equal(r.githack_workflow_run_id,50581768734);
+ assert.equal(r.publication_history.at(-1).status,r.publication_outcome);
+ assert.equal(r.last_verified_public_url,'https://aiupdates.app/whats-new.html?date=2026-12-19&revision=2');
+ assert.equal(digest('data/daily/editions/2026-12-19-v2.json'),'f39fe30ab9206ff87d0732f4e8a85234a91a9f71325f2778603871b0013c3f5f');
+ const index=read('data/daily/index.json'),latest=index.editions.at(-1);
+ if(latest.date==='2026-12-19'&&latest.revision===2){
+  assert.equal(index.last_successful_publish_at,r.production_verified_at);
+  const html=fs.readFileSync('whats-new.html','utf8').split('id="scriptfree-daily-archive"')[1].split('</section>')[0];
+  assert.match(html,/data-edition-date="2026-12-17"/);
+  assert.ok(html.includes('href="data/daily/editions/2026-12-19-v2.json"'));
+ }
+});

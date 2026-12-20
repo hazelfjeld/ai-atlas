@@ -5636,8 +5636,8 @@
       "source_batch_id": "atlas-daily-20261102-first-0850ct-a",
       "edition_date": "2026-12-19",
       "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
-      "status": "one_term_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "one_term_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-19-v2",
       "accepted_news_ids": [],
       "source_news_ids": [],
@@ -5680,8 +5680,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-20T04:33:00Z",
           "note": "Candidate SHA-256 f39fe30ab9206ff87d0732f4e8a85234a91a9f71325f2778603871b0013c3f5f; previous verified clock retained."
+        },
+        {
+          "edition": "2026-12-19-v2",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main b09c2b04092b3d9af1ac8420983dbf8d40de011f passed Cloudflare workflow 50581768770 (retry production job 156089368466): 629 exact HTTP assets on each of three hosts including the edition and MLD-1379, hosted browser verification and 8,994 PASS log lines. GitHack workflow 50581768734 verified the edition and MLD-1379. Edition SHA-256 f39fe30ab9206ff87d0732f4e8a85234a91a9f71325f2778603871b0013c3f5f (6360 bytes) and both original staging batch digests independently recomputed. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks. No fresh news collection.",
+          "verified_at": "2026-12-20T06:31:10Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-20T06:31:10Z",
+      "production_verified_revision": 2,
+      "last_verified_at": "2026-12-20T06:31:10Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-19&revision=2",
+      "production_commit": "b09c2b04092b3d9af1ac8420983dbf8d40de011f",
+      "production_workflow_run_id": 50581768770,
+      "githack_workflow_run_id": 50581768734,
+      "verification_scope": "Exact main b09c2b04092b3d9af1ac8420983dbf8d40de011f passed Cloudflare workflow 50581768770 (retry production job 156089368466): 629 exact HTTP assets on each of three hosts including the edition and MLD-1379, hosted browser verification and 8,994 PASS log lines. GitHack workflow 50581768734 verified the edition and MLD-1379. Edition SHA-256 f39fe30ab9206ff87d0732f4e8a85234a91a9f71325f2778603871b0013c3f5f (6360 bytes) and both original staging batch digests independently recomputed. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks. No fresh news collection."
     }
   ]
 }
