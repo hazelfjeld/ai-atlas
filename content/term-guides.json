@@ -4641,5 +4641,49 @@
         "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool"
       ]
     ]
+  },
+  "MLD-1382": {
+    "reviewed_on": "2026-12-20",
+    "prerequisites": [
+      "MLD-0605",
+      "MLD-0934",
+      "MLD-0935"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "A serving engine derives an identity for reusable prompt blocks and looks for matching state in GPU memory, then optional host RAM or disk, then a shared remote tier. A hit loads valid tensors into the active worker and skips prefill for the matched prefix; the engine still processes unmatched tokens and decodes the answer. New blocks can be written back asynchronously. Cache namespaces must distinguish model revisions, adapters, tokenization and positional/attention configuration, tensor representation and tenant scope."
+      ],
+      [
+        "Worked example",
+        "Illustrative, not a hardware benchmark: a decoder with 32 layers, 8 KV heads, head dimension 128 and 2 bytes per element stores 2 × 32 × 8 × 128 × 2 = 131,072 bytes of KV state per token. A 4,096-token shared prefix occupies 512 MiB before metadata. At an effective 4 GiB/s, transferring it takes about 125 ms before lookup and staging overhead. If recomputing that prefix takes 500 ms, transfer plus 25 ms overhead saves roughly 350 ms of prefill latency; if recomputing takes 80 ms, the remote hit is slower. These values are assumed for explanation, not vendor measurements."
+      ],
+      [
+        "When to use it",
+        "Use shared tiers for multi-worker serving with substantial repeated context, long sessions, or requests routed among workers. Measure real cache-hit frequency and repeated prefix lengths before adding storage. Short or unique prompts and decode-dominated workloads may benefit little."
+      ],
+      [
+        "Related techniques",
+        "Prefix caching is the policy for finding reusable prompt states; a distributed tier is a placement and retrieval mechanism. Disaggregated serving transfers states from dedicated prefill workers to decode workers; a shared cache may support that architecture but does not require it. KV-cache quantization reduces memory and transfer sizes at possible quality cost."
+      ],
+      [
+        "Tradeoffs and validation",
+        "Compare local-only and shared-tier serving with identical model, prompts, concurrency and generation settings. Measure hit rates by tokens, time to first token, throughput, network traffic, storage cost and tail latency, including cold-cache and failure cases. Recompute on a miss or invalid entry. Use tenant-isolated namespaces, access controls and retention policies; do not equate hashing with confidentiality. Treat cache contents as sensitive and consider timing leakage. Compatible cache formats are not interchangeable by default."
+      ]
+    ],
+    "citations": [
+      [
+        "AWS — Distributed KV caching for self-hosted LLMs (November 18, 2026)",
+        "https://aws.amazon.com/blogs/database/announcing-distributed-kv-caching-for-self-hosted-llms-with-amazon-elasticache/"
+      ],
+      [
+        "LMCache — Integration",
+        "https://docs.lmcache.ai/developer_guide/integration.html"
+      ],
+      [
+        "vLLM — Automatic Prefix Caching",
+        "https://docs.vllm.ai/en/latest/design/prefix_caching/?h=cache_salt"
+      ]
+    ]
   }
 }

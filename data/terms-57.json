@@ -1,0 +1,47 @@
+[
+  {
+    "id": "MLD-1382",
+    "term": "Distributed KV cache tier",
+    "definition": "A shared memory or storage tier for attention key and value tensors, enabling compatible inference workers to reuse previously computed prompt states instead of repeating prefill.",
+    "topic": "Systems and efficient execution",
+    "level": "Intermediate",
+    "example": "A coding-agent request lands on a different inference worker; the worker retrieves valid KV blocks for a repeated instruction prefix from shared storage and computes the remaining tokens.",
+    "caveat": "Reuse requires compatible model state, prefix identity, tensor format and isolation policy. Transfer, lookup and eviction overhead can exceed recomputation savings, and cached prompt state is sensitive.",
+    "reference_url": "https://aws.amazon.com/blogs/database/announcing-distributed-kv-caching-for-self-hosted-llms-with-amazon-elasticache/",
+    "notes": "Established inference systems technique proposed on November 19; not a new invention on December 20. AWS announced its managed implementation on November 18. The approach is distinct from a local GPU cache.",
+    "aliases": [
+      "Remote KV cache tier",
+      "Shared LLM KV cache"
+    ],
+    "tags": [
+      "DL",
+      "LLM",
+      "SLM",
+      "Systems"
+    ],
+    "stages": [
+      "Inference",
+      "Deployment",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0605",
+      "MLD-0611",
+      "MLD-0935",
+      "MLD-0934",
+      "MLD-0315"
+    ],
+    "related": [
+      "Key-value cache",
+      "KV-cache quantization",
+      "Prefix caching",
+      "Prefill",
+      "Disaggregated serving"
+    ],
+    "source_ids": [
+      "DISTKV-AWS",
+      "DISTKV-LMCACHE",
+      "DISTKV-VLLM"
+    ]
+  }
+]

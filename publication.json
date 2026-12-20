@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1381,
+    "terms": 1382,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -572,6 +572,13 @@
         "sha256": "382355b1bdc3773d30088a071081fa8c34b77699edead0651fca5e690446b2b0",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-57.json",
+        "bytes": 1740,
+        "sha256": "ff8ad001d1190c67f818f69028e18e230e18688bd489091daabfec14c2147ae1",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -583,8 +590,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 41865,
-      "sha256": "985ec1d0456ecd89f069321dd9409002f2e4121c7add6e530b832ef87c1e573c"
+      "bytes": 42863,
+      "sha256": "73f3d26667386abe1310bd19d52c4df1123f49f3f0a44649257391ff5f439658"
     },
     {
       "path": "data/technology-sources.json",
@@ -639,10 +646,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1381,
-    "linked_term_count": 1381,
-    "detailed_page_count": 93,
-    "editorially_reviewed_guide_count": 93,
+    "imported_term_count": 1382,
+    "linked_term_count": 1382,
+    "detailed_page_count": 94,
+    "editorially_reviewed_guide_count": 94,
     "reviewed_on": "2026-12-20",
     "page_manifest": "terms/manifest.json"
   },
@@ -962,6 +969,13 @@
         "date_added": "2026-12-20",
         "source_checked_on": "2026-12-20",
         "review_scope": "Exact November 20 source batch SHA-256 independently verified. Canonical names and aliases checked. Google, OpenAI and Anthropic first-party documentation reviewed; no independent performance benchmark. Pending production verification."
+      },
+      {
+        "id": "MLD-1382",
+        "source_proposal_id": "term-proposal:distributed-kv-cache-tier:2026-11-19",
+        "date_added": "2026-12-20",
+        "source_checked_on": "2026-12-20",
+        "review_scope": "Exact November 19 source batch SHA-256 independently verified. All 1,381 canonical names and aliases checked. AWS, LMCache and vLLM primary documentation reviewed; no independent benchmark. Pending production verification."
       }
     ]
   }

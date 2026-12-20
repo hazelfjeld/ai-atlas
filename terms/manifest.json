@@ -1571,7 +1571,7 @@
   },
   "MLD-0315": {
     "path": "terms/MLD-0315-disaggregated-serving.html",
-    "sha256": "17eb193096053ab96de2fb32812140e1db5cba4aa38bd2772cac647795462ae0",
+    "sha256": "293504282580109a4ef4ce4d041630cd5c17d96f99cae36b503c95ae56c99815",
     "expanded": false
   },
   "MLD-0316": {
@@ -3021,7 +3021,7 @@
   },
   "MLD-0605": {
     "path": "terms/MLD-0605-key-value-cache.html",
-    "sha256": "f0ceb37dd8013a277f26068f372089e89300f3e527fcde4b2134e054a22f50a2",
+    "sha256": "d5d0648c280ae8d26ce9e6611bd1017b3ca3a3ff6f95a851a7a6a9449dbbb163",
     "expanded": false
   },
   "MLD-0606": {
@@ -3051,7 +3051,7 @@
   },
   "MLD-0611": {
     "path": "terms/MLD-0611-kv-cache-quantization.html",
-    "sha256": "22601353f8eb6fdbc42c42d7cc11837e6918b76a929f72278dcd78d8fa8e5dc7",
+    "sha256": "2dc704c7203af6438745530407cfa2d30483407ca00796e85e58612e4a89b808",
     "expanded": false
   },
   "MLD-0612": {
@@ -4666,12 +4666,12 @@
   },
   "MLD-0934": {
     "path": "terms/MLD-0934-prefill.html",
-    "sha256": "fd81669fdffdee44446b89bdbdd1d637188b5cfecd8d224d04cd79ad98eb206e",
+    "sha256": "b07579cf66741fa18eb04a6e633c67ef72e855c1c928550f77062529e0a21c71",
     "expanded": false
   },
   "MLD-0935": {
     "path": "terms/MLD-0935-prefix-caching.html",
-    "sha256": "3ca028282280c507730e7523c6f80965027a55c7997cc4c6d49a7918b7712459",
+    "sha256": "0ca795355151d3cc363df5bf2196d611cf262b5f5a53b331138e85acc7e7fbd4",
     "expanded": false
   },
   "MLD-0936": {
@@ -6902,6 +6902,11 @@
   "MLD-1381": {
     "path": "terms/MLD-1381-deferred-tool-schema-loading.html",
     "sha256": "10fa7b786577dc28fdd55f9d87b84607ba45826afdd45e29a79ea8fac6baa891",
+    "expanded": true
+  },
+  "MLD-1382": {
+    "path": "terms/MLD-1382-distributed-kv-cache-tier.html",
+    "sha256": "0804b2f3158e86b003b6f66571eede72c6a8650043dc0e1b27b5e4f788178970",
     "expanded": true
   }
 }

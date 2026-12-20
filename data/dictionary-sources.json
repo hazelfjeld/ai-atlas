@@ -1097,5 +1097,26 @@
     "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool",
     "kind": "First-party technical documentation or release",
     "review_status": "Reviewed 2026-12-20; no independent performance validation"
+  },
+  {
+    "id": "DISTKV-AWS",
+    "title": "AWS — Distributed KV caching for self-hosted LLMs (November 18, 2026)",
+    "url": "https://aws.amazon.com/blogs/database/announcing-distributed-kv-caching-for-self-hosted-llms-with-amazon-elasticache/",
+    "kind": "First-party technical documentation or release",
+    "review_status": "Reviewed 2026-12-20; no independent performance validation"
+  },
+  {
+    "id": "DISTKV-LMCACHE",
+    "title": "LMCache — Integration",
+    "url": "https://docs.lmcache.ai/developer_guide/integration.html",
+    "kind": "First-party technical documentation or release",
+    "review_status": "Reviewed 2026-12-20; no independent performance validation"
+  },
+  {
+    "id": "DISTKV-VLLM",
+    "title": "vLLM — Automatic Prefix Caching",
+    "url": "https://docs.vllm.ai/en/latest/design/prefix_caching/?h=cache_salt",
+    "kind": "First-party technical documentation or release",
+    "review_status": "Reviewed 2026-12-20; no independent performance validation"
   }
 ]
