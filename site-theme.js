@@ -553,6 +553,16 @@ document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') {
     if (event.defaultPrevented) return;
     if (document.querySelectorAll('details.site-mobile-chrome__nav[open]').length) {
+      // Dismiss the focused secondary disclosure first, just as on desktop.
+      // Keep the enclosing mobile drawer modal until its own Escape.
+      const nestedMore = document.activeElement?.closest?.(
+        'details.site-mobile-chrome__nav[open] details.site-mobile-chrome__more[open]');
+      if (nestedMore) {
+        nestedMore.open = false;
+        nestedMore.querySelector(':scope > summary')?.focus({preventScroll:true});
+        event.preventDefault();
+        return;
+      }
       closeSharedDrawers({restoreFocus:true});
       event.preventDefault();
       return;

@@ -1708,7 +1708,11 @@ with sync_playwright() as p:
             page.keyboard.press('Tab')
             check('Discover nested More summary keeps its first link keyboard reachable at ' + str(width),
                   mobile_more.locator('a').first.evaluate('el => document.activeElement === el'))
-            mobile_more.locator('summary').click()
+            page.keyboard.press('Escape')
+            check('Discover Escape closes More but retains the mobile drawer at ' + str(width),
+                  not mobile_more.evaluate('el => el.open')
+                  and mobile_more.locator('summary').evaluate('el => document.activeElement === el')
+                  and page.locator('#discover-mobile-nav').evaluate('el => el.open'))
         about_link.click()
         page.wait_for_url('**/about.html')
         check('Discover-to-About uses shared navigation at ' + str(width),
@@ -2299,9 +2303,18 @@ with sync_playwright() as p:
                       menu.locator('.site-mobile-chrome__menu > a[href]').count() >= 7)
                 check(f'{route} {mobile_width}px {chosen_theme} has the same nested secondary menu',
                       menu.locator('.site-mobile-chrome__more > summary').count() == 1)
+                more = menu.locator('.site-mobile-chrome__more')
+                if not more.evaluate('el => el.open'):
+                    more.locator('summary').click()
+                more.locator('a').first.focus()
+                sticky_page.keyboard.press('Escape')
+                check(f'{route} {mobile_width}px {chosen_theme} Escape closes only the focused More section',
+                      not more.evaluate('el => el.open') and menu.evaluate('el => el.open')
+                      and more.locator('summary').evaluate('el => document.activeElement === el'))
                 sticky_page.keyboard.press('Escape')
                 check(f'{route} {mobile_width}px {chosen_theme} closes the pinned navigation accessibly',
-                      not menu.evaluate('el => el.open'))
+                      not menu.evaluate('el => el.open')
+                      and menu.locator(':scope > summary').evaluate('el => document.activeElement === el'))
                 if mobile_width == 390 and chosen_theme == 'dark' and route in ('about.html', 'terms/index.html'):
                     sticky_page.screenshot(
                         path=str(out / ('pinned-mobile-' + route.replace('/', '-') + '.png')),
