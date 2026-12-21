@@ -39,5 +39,22 @@
       try { history.replaceState(history.state, '', url.href); } catch { /* Keep filtering usable without history. */ }
     }
   }
-  return {restoreNativeCollectionFilters,writeNativeCollectionFilters,technologyPath,termPath,escapeHTML,safeURL,normalize,searchable,matches,relevance,csv,bibtex,formatDate,isStale,validateNotebook};
+  // Dates are when concepts joined Atlas, not dates of the underlying research.
+  function monthlyConceptAdditions(terms, publication, now = new Date()) {
+    const formatter = new Intl.DateTimeFormat('en-US', {timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'});
+    const parts = Object.fromEntries(formatter.formatToParts(now).map(p => [p.type,p.value]));
+    const today = `${parts.year}-${parts.month}-${parts.day}`;
+    const month = today.slice(0,7);
+    const known = new Set(terms.map(term => term.id));
+    const earliest = new Map();
+    for (const entry of publication?.catalog_additions?.terms || []) {
+      const d = entry.date_added;
+      if (!known.has(entry.id) || typeof d !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(d)) continue;
+      const parsed = new Date(d + 'T00:00:00Z');
+      if (!Number.isFinite(+parsed) || parsed.toISOString().slice(0,10) !== d || d > today) continue;
+      if (!earliest.has(entry.id) || d < earliest.get(entry.id)) earliest.set(entry.id,d);
+    }
+    return {month,label:new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',month:'long',year:'numeric'}).format(now),dates:new Map([...earliest].filter(([,d]) => d.startsWith(month+'-')))};
+  }
+  return {monthlyConceptAdditions,restoreNativeCollectionFilters,writeNativeCollectionFilters,technologyPath,termPath,escapeHTML,safeURL,normalize,searchable,matches,relevance,csv,bibtex,formatDate,isStale,validateNotebook};
 });
