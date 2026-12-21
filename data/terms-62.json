@@ -1,0 +1,48 @@
+[
+  {
+    "id": "MLD-1387",
+    "term": "Cross-modality imputation",
+    "definition": "Estimating missing measurements or representations in one modality from other observed modalities using a learned conditional relationship between them.",
+    "topic": "Computer vision and multimodal learning",
+    "level": "Intermediate",
+    "example": "Predict chromatin accessibility from measured single-cell RNA expression using a model trained on paired RNA and accessibility measurements.",
+    "caveat": "Inferred values are model predictions, not experimental observations. Weak cross-modal relationships, distribution shift and missingness patterns can make plausible estimates systematically wrong.",
+    "reference_url": "https://pubmed.ncbi.nlm.nih.gov/33827925/",
+    "notes": "Cross-omics imputation is a narrower biological application, not an exact alias of the general method. Established method, new to Atlas; author results are not independently replicated.",
+    "aliases": [
+      "Cross-modal imputation"
+    ],
+    "tags": [
+      "ML",
+      "DL",
+      "Multimodal"
+    ],
+    "stages": [
+      "Data",
+      "Training",
+      "Inference",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0544",
+      "MLD-0788",
+      "MLD-0246",
+      "MLD-0785",
+      "MLD-0076",
+      "MLD-1385"
+    ],
+    "related": [
+      "Imputation",
+      "Multiple imputation",
+      "Cross-modal alignment",
+      "Multimodal model",
+      "Autoencoder",
+      "Conditional mutual information"
+    ],
+    "source_ids": [
+      "BABEL-2021",
+      "PRIMO-2026",
+      "ALPHAGENOME2-2026-IMPUTATION"
+    ]
+  }
+]

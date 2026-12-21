@@ -1803,6 +1803,7 @@ with sync_playwright() as p:
     # mobile disclosure's accessible name, not the stable native link set.
     native_hash_contexts = (
         ('dictionary', 'Concept dictionary'), ('terms', 'Concept dictionary'),
+        ('dictionary?added=this-month', 'Concept dictionary'),
         ('technologies', 'Technology profiles'), ('games', 'Games'),
         ('safety', 'Safety observatory'), ('alerts', 'Safety observatory'),
         ('papers', 'Research library'), ('compare', 'Compare tools'),

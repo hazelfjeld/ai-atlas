@@ -6208,6 +6208,53 @@
       "production_workflow_run_id": 50722532544,
       "githack_workflow_run_id": 50722532602,
       "verification_scope": "Exact main f721b9083aace90fd4544abab20ce4788cb37560 passed Cloudflare workflow 50722532544 (production job 156523660097): 651 exact HTTP assets per hostname on three hosts and 9,128 PASS log entries. Catalog/GitHack workflow 50722532602 passed. Independently checked local edition SHA-256 d442630ec51ca2bc9827358c1c9323ab73891909e6b6450899642d42a3f6d2c5; original source digest retained from the earlier reviewed receipt. Direct public retrieval unavailable; certification relies on exact-commit hosted verification."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "287c853e8f08fe776c3170374fbeb94a07f4af87",
+      "source_batch_path": "daily-queue/batches/2026-11-12-atlas-daily-20261112-20261112T141239072z-bounded-a.json",
+      "source_batch_sha256": "bac863d4b2f8f667cbe56fd382345b9af2b19cdca99a2a870bb4894ce18c9a6b",
+      "source_batch_bytes": 31204,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261112-20261112T141239072z-bounded-a",
+      "edition_date": "2026-12-20",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_technology_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "batch_id": "catalog-publication-20261220-cross-modality-imputation",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-20-v9",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:cross-modality-imputation:2026-11-12"
+      ],
+      "accepted_term_ids": [
+        "MLD-1387"
+      ],
+      "review_notes": "Original November 12 staging digest matched; canonical alias audit and BABEL, PRIMO, AlphaGenome 2 source review completed. Cross-omics imputation is a narrower application. Earlier records retained; no new collection.",
+      "publication_history": [
+        {
+          "edition": "2026-12-20-v9",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-21T05:27:44Z",
+          "note": "Candidate SHA-256 de575fff9da65f460f2e883d4cacda21705e219c33919fb6f6b15b83f3dddb18 (41744 UTF-8 bytes); prior verified clock retained."
+        }
+      ]
     }
   ]
 }

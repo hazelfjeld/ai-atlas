@@ -56,3 +56,21 @@ test('actual dictionary collection filtering is newest-first, searchable, and do
   assert.equal(run('dictionary',{}).length,4);
   assert.equal(run('technologies',{added:'this-month'}).length,4);
 });
+test('script-free monthly dictionary route preserves shared navigation and links to dated native list',()=>{
+ const read=f=>fs.readFileSync(path.join(__dirname,'..',f),'utf8');
+ const publication=JSON.parse(read('publication.json'));
+ const rows=publication.extensions.terms.flatMap(f=>JSON.parse(read(f.path)));
+ const latest=publication.catalog_additions.terms.map(x=>x.date_added).sort().at(-1);
+ const month=monthlyConceptAdditions(rows,publication,new Date(latest+'T18:00:00Z'));
+ const section=read('terms/index.html').split('id="recent-concepts">')[1].split('</section>')[0];
+ assert.ok(section.includes(month.label));assert.ok(section.includes('Latest cataloged month in this build'));
+ const ids=[...section.matchAll(/href="(MLD-\d{4})-[^"]+\.html"/g)].map(m=>m[1]);
+ assert.deepEqual(ids,[...month.dates.keys()].sort((a,b)=>month.dates.get(b).localeCompare(month.dates.get(a))||b.localeCompare(a)));
+ const active='html:has(.nojs-primary-routes > .notice[id="/dictionary?added=this-month"]:target)';
+ for(const [file,dest] of [['index.html','terms/index.html#recent-concepts'],['downloads/Atlas_Demo_Offline.html','https://aiupdates.app/terms/index.html#recent-concepts']]){
+  const html=read(file),fallback=html.split('id="/dictionary?added=this-month">')[1].split('</section>')[0];
+  assert.ok(fallback.includes('href="'+dest+'"'));assert.ok(fallback.includes('aria-current="location">Concept dictionary'));
+  assert.ok(html.includes(active+' .atlas-hash-context > [data-atlas-hash-context~="dictionary"]{display:inline}'));
+ }
+ const css=read('site-chrome.css');assert.ok(css.includes(active+' #navigation a.nav-link[data-view="dictionary"]'));assert.ok(css.includes(active+' .discover-mobile-chrome .site-mobile-chrome__menu a[href="#/dictionary"]'));
+});

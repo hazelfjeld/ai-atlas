@@ -1195,5 +1195,26 @@
     "url": "https://github.com/yhsure/joint-discrete-diffusion",
     "kind": "Author implementation documentation",
     "review_status": "Reviewed 2026-12-20; no independent experimental validation"
+  },
+  {
+    "id": "BABEL-2021",
+    "title": "Wu et al. — BABEL enables cross-modality translation between multiomic profiles at single-cell resolution (2021)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33827925/",
+    "kind": "Primary journal article",
+    "review_status": "Reviewed 2026-12-20; no independent experimental validation"
+  },
+  {
+    "id": "PRIMO-2026",
+    "title": "Madaan, Chopra and Cho — Characterizing the Predictive Impact of Modalities with Supervised Latent-Variable Modeling (ICML 2026)",
+    "url": "https://proceedings.mlr.press/v306/madaan26a.html",
+    "kind": "Primary conference paper",
+    "review_status": "Reviewed 2026-12-20; no independent experimental validation"
+  },
+  {
+    "id": "ALPHAGENOME2-2026-IMPUTATION",
+    "title": "Google DeepMind — AlphaGenome 2 (November 11, 2026)",
+    "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+    "kind": "First-party research announcement",
+    "review_status": "Reviewed 2026-12-20; no independent experimental validation"
   }
 ]

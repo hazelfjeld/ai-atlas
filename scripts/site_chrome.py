@@ -667,6 +667,10 @@ def sync_discover_hash_context(html):
            'html:has(.nojs-primary-routes > .notice:target) .atlas-hash-context > .atlas-hash-default{display:none}\n' +
            ''.join('html:has(.nojs-primary-routes > .notice[id="/' + key + '"]:target) .atlas-hash-context > [data-atlas-hash-context~="' + key + '"]{display:inline}\n'
                    for key, _ in rows))
+    # The monthly filter is a dictionary route, not a new workspace title.
+    if 'id="/dictionary?added=this-month"' in routes:
+        assert any(key == 'dictionary' for key, _ in rows)
+        css += 'html:has(.nojs-primary-routes > .notice[id="/dictionary?added=this-month"]:target) .atlas-hash-context > [data-atlas-hash-context~="dictionary"]{display:inline}\n'
     start = '<!-- atlas-native-hash-context:begin -->'
     end = '<!-- atlas-native-hash-context:end -->'
     style = start + '\n<style>' + css + '</style>\n' + end

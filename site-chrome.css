@@ -1436,6 +1436,7 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
    after cross-page navigation, in both themes and without JavaScript. */
 @media(max-width:650px){
   #main{scroll-margin-top:80px}
+  #recent-concepts{scroll-margin-top:80px}
 }
 /* atlas-mobile-skip-clearance:end */
 
@@ -1588,7 +1589,7 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
     content:attr(data-atlas-catalog-count);
   }
   /* atlas-native-count-content:begin */
-  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/dictionary'],[href='../index.html#/dictionary'])::after{content:"1,386" / "";}
+  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/dictionary'],[href='../index.html#/dictionary'])::after{content:"1,387" / "";}
   :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/technologies'],[href='../index.html#/technologies'])::after{content:"307" / "";}
   :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/safety'],[href='../index.html#/safety'])::after{content:"10" / "";}
   :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/papers'],[href='../index.html#/papers'])::after{content:"30" / "";}
@@ -1902,6 +1903,7 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
    The focused notice heading remains the accessible location indication. */
 @supports selector(html:has(.nojs-primary-routes > .notice:target)){
 html:is(:has(.nojs-primary-routes > .notice[id="/dictionary"]:target),:has(.nojs-primary-routes > .notice[id="/terms"]:target)) #navigation > .site-chrome__links > a.nav-link[data-view="overview"],
+html:has(.nojs-primary-routes > .notice[id="/dictionary?added=this-month"]:target) #navigation > .site-chrome__links > a.nav-link[data-view="overview"],
 html:has(.nojs-primary-routes > .notice[id="/technologies"]:target) #navigation > .site-chrome__links > a.nav-link[data-view="overview"],
 html:has(.nojs-primary-routes > .notice[id="/games"]:target) #navigation > .site-chrome__links > a.nav-link[data-view="overview"],
 html:is(:has(.nojs-primary-routes > .notice[id="/safety"]:target),:has(.nojs-primary-routes > .notice[id="/alerts"]:target)) #navigation > .site-chrome__links > a.nav-link[data-view="overview"],
@@ -1914,6 +1916,7 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
   color:var(--side-text);background:transparent;
 }
 html:is(:has(.nojs-primary-routes > .notice[id="/dictionary"]:target),:has(.nojs-primary-routes > .notice[id="/terms"]:target)) #navigation > .site-chrome__links > a.nav-link[data-view="overview"] svg,
+html:has(.nojs-primary-routes > .notice[id="/dictionary?added=this-month"]:target) #navigation > .site-chrome__links > a.nav-link[data-view="overview"] svg,
 html:has(.nojs-primary-routes > .notice[id="/technologies"]:target) #navigation > .site-chrome__links > a.nav-link[data-view="overview"] svg,
 html:has(.nojs-primary-routes > .notice[id="/games"]:target) #navigation > .site-chrome__links > a.nav-link[data-view="overview"] svg,
 html:is(:has(.nojs-primary-routes > .notice[id="/safety"]:target),:has(.nojs-primary-routes > .notice[id="/alerts"]:target)) #navigation > .site-chrome__links > a.nav-link[data-view="overview"] svg,
@@ -1926,6 +1929,7 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
   color:inherit;opacity:.8;
 }
 html:is(:has(.nojs-primary-routes > .notice[id="/dictionary"]:target),:has(.nojs-primary-routes > .notice[id="/terms"]:target)) .discover-mobile-chrome .site-mobile-chrome__menu > a[href="#/overview"],
+html:has(.nojs-primary-routes > .notice[id="/dictionary?added=this-month"]:target) .discover-mobile-chrome .site-mobile-chrome__menu > a[href="#/overview"],
 html:has(.nojs-primary-routes > .notice[id="/technologies"]:target) .discover-mobile-chrome .site-mobile-chrome__menu > a[href="#/overview"],
 html:has(.nojs-primary-routes > .notice[id="/games"]:target) .discover-mobile-chrome .site-mobile-chrome__menu > a[href="#/overview"],
 html:is(:has(.nojs-primary-routes > .notice[id="/safety"]:target),:has(.nojs-primary-routes > .notice[id="/alerts"]:target)) .discover-mobile-chrome .site-mobile-chrome__menu > a[href="#/overview"],
@@ -1938,6 +1942,7 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
   color:var(--ink);background:transparent;
 }
 html:is(:has(.nojs-primary-routes > .notice[id="/dictionary"]:target),:has(.nojs-primary-routes > .notice[id="/terms"]:target)) #navigation a.nav-link[data-view="dictionary"],
+html:has(.nojs-primary-routes > .notice[id="/dictionary?added=this-month"]:target) #navigation a.nav-link[data-view="dictionary"],
 html:has(.nojs-primary-routes > .notice[id="/technologies"]:target) #navigation a.nav-link[data-view="technologies"],
 html:has(.nojs-primary-routes > .notice[id="/games"]:target) #navigation a.nav-link[data-view="games"],
 html:is(:has(.nojs-primary-routes > .notice[id="/safety"]:target),:has(.nojs-primary-routes > .notice[id="/alerts"]:target)) #navigation a.nav-link[data-view="safety"],
@@ -1949,6 +1954,7 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
   --atlas-forced-current:underline;
 }
 html:is(:has(.nojs-primary-routes > .notice[id="/dictionary"]:target),:has(.nojs-primary-routes > .notice[id="/terms"]:target)) #navigation a.nav-link[data-view="dictionary"] svg,
+html:has(.nojs-primary-routes > .notice[id="/dictionary?added=this-month"]:target) #navigation a.nav-link[data-view="dictionary"] svg,
 html:has(.nojs-primary-routes > .notice[id="/technologies"]:target) #navigation a.nav-link[data-view="technologies"] svg,
 html:has(.nojs-primary-routes > .notice[id="/games"]:target) #navigation a.nav-link[data-view="games"] svg,
 html:is(:has(.nojs-primary-routes > .notice[id="/safety"]:target),:has(.nojs-primary-routes > .notice[id="/alerts"]:target)) #navigation a.nav-link[data-view="safety"] svg,
@@ -1959,6 +1965,7 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
   color:#efb77e;opacity:1;
 }
 html:is(:has(.nojs-primary-routes > .notice[id="/dictionary"]:target),:has(.nojs-primary-routes > .notice[id="/terms"]:target)) .discover-mobile-chrome .site-mobile-chrome__menu a[href="#/dictionary"],
+html:has(.nojs-primary-routes > .notice[id="/dictionary?added=this-month"]:target) .discover-mobile-chrome .site-mobile-chrome__menu a[href="#/dictionary"],
 html:has(.nojs-primary-routes > .notice[id="/technologies"]:target) .discover-mobile-chrome .site-mobile-chrome__menu a[href="#/technologies"],
 html:has(.nojs-primary-routes > .notice[id="/games"]:target) .discover-mobile-chrome .site-mobile-chrome__menu a[href="#/games"],
 html:is(:has(.nojs-primary-routes > .notice[id="/safety"]:target),:has(.nojs-primary-routes > .notice[id="/alerts"]:target)) .discover-mobile-chrome .site-mobile-chrome__menu a[href="#/safety"],

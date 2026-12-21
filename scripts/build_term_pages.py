@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Deterministically build direct, script-free pages from preserved records and authored guides."""
 import hashlib
+from datetime import date
+from calendar import month_name
 from html import escape as e
 import json
 from pathlib import Path
@@ -129,6 +131,27 @@ def main():
         manifest[r['id']] = {'path': path, 'sha256': hashlib.sha256(blob).hexdigest(), 'expanded': bool(guide)}
     (out / 'manifest.json').write_bytes((json.dumps(manifest, indent=2) + '\n').encode())
     intro = render_directory_hero('CONCEPT ENCYCLOPEDIA', 'Follow the connections.', f'{len(terms):,} permanent reference pages · {len(guides)} expanded guides. Every reference page preserves its original definition, example, caveat, context and sources. The remaining detailed expansions are visibly pending.')
+    # A script-free directory has no clock: use the latest cataloged month,
+    # label it explicitly, and never misrepresent a stale build as today.
+    publication = json.loads((ROOT / 'publication.json').read_bytes())
+    dates = {}
+    for entry in publication.get('catalog_additions', {}).get('terms', []):
+        try:
+            added = date.fromisoformat(entry['date_added'])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if entry['id'] in by_id:
+            dates[entry['id']] = min(added, dates.get(entry['id'], added))
+    latest = max(dates.values(), default=None)
+    if latest:
+        monthly = sorted((i for i, d in dates.items() if (d.year, d.month) == (latest.year, latest.month)),
+                         key=lambda i: (dates[i], i), reverse=True)
+        title = f'New concepts · {month_name[latest.month]} {latest.year} ({len(monthly)})'
+        recent = '<p>Latest cataloged month in this build, newest first. These are additions to AI Updates, not necessarily newly invented concepts.</p>'
+        recent += '<ul>' + ''.join(f'<li><a href="{e(Path(term_path(by_id[i])).name)}">{e(by_id[i]["term"])}</a> · <time datetime="{dates[i].isoformat()}">{dates[i].isoformat()}</time></li>' for i in monthly) + '</ul>'
+    else:
+        title, recent = 'Recent concept additions', '<p>No dated catalog additions have been recorded yet.</p>'
+    intro += section(title, recent).replace('<section class="detail-block ">', '<section class="detail-block " id="recent-concepts">', 1)
     intro += section('Start with an expanded guide', links(list(guides)))
     intro += section('All concepts, A–Z', links([t['id'] for t in sorted(terms, key=lambda r: r['term'].casefold())]))
     term_count = f'{len(terms):,}'

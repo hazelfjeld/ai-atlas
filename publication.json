@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1386,
+    "terms": 1387,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -607,6 +607,13 @@
         "sha256": "b708d97e1fa5b6a00e4c9e6b48b57d7ad615de04989212c83224ce72f3a04a82",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-62.json",
+        "bytes": 1615,
+        "sha256": "ccfee6cdc79e3e19d212342c1df88902878d51827d6f1dd9f5c6d81dd7958de3",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -618,8 +625,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 46464,
-      "sha256": "5cb25a458e010e5be3b923fa366b3e208ce1badf1d0494a474b445f33c5cede4"
+      "bytes": 47544,
+      "sha256": "7e4d02fb3aba6418ca6f22d0e2c3ad2aa627dc2992d5fc9c5b5ba9f2de746697"
     },
     {
       "path": "data/technology-sources.json",
@@ -674,10 +681,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1386,
-    "linked_term_count": 1386,
-    "detailed_page_count": 98,
-    "editorially_reviewed_guide_count": 98,
+    "imported_term_count": 1387,
+    "linked_term_count": 1387,
+    "detailed_page_count": 99,
+    "editorially_reviewed_guide_count": 99,
     "reviewed_on": "2026-12-20",
     "page_manifest": "terms/manifest.json"
   },
@@ -1032,6 +1039,13 @@
         "date_added": "2026-12-20",
         "source_checked_on": "2026-12-20",
         "review_scope": "Exact original staging batch SHA-256 independently matched; all 1,385 canonical terms and aliases screened. Primary preprint and author implementation reviewed. No independent performance validation. Pending production verification."
+      },
+      {
+        "id": "MLD-1387",
+        "source_proposal_id": "term-proposal:cross-modality-imputation:2026-11-12",
+        "date_added": "2026-12-20",
+        "source_checked_on": "2026-12-20",
+        "review_scope": "Exact November 12 source batch SHA-256 verified; all 1,386 canonical terms and aliases screened. BABEL, PRIMO and original AlphaGenome 2 first-party source reviewed. Cross-omics imputation retained as narrower application, not canonical alias. No independent experiment. Pending production verification."
       }
     ]
   }

@@ -4873,5 +4873,53 @@
         "https://github.com/yhsure/joint-discrete-diffusion"
       ]
     ]
+  },
+  "MLD-1387": {
+    "reviewed_on": "2026-12-20",
+    "prerequisites": [
+      "MLD-0544",
+      "MLD-0785",
+      "MLD-0076"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Cross-modality imputation estimates information from a missing sensor, assay or data type using observed data from another type. Unlike cross-modal alignment, which makes representations comparable, imputation produces a prediction for an unobserved input or representation. Cross-omics imputation is the narrower application to biological measurements."
+      ],
+      [
+        "How it works",
+        "Learn a conditional mapping from observed modality X to target modality Y using paired examples or a model that handles partial observations. For example, encoders can place observed measurements in a shared latent space and modality-specific decoders can predict missing outputs. A probabilistic model instead estimates a distribution over plausible Y values. BABEL uses interoperable neural networks to translate between single-cell RNA and chromatin profiles; PRIMO models missing modalities with latent variables and samples possible completions."
+      ],
+      [
+        "When to use it",
+        "Use the technique when modalities are informative about each other and paired measurements are costly or sometimes absent. A model trained on paired RNA and chromatin accessibility profiles can estimate accessibility when only RNA was measured. In audio-visual systems, an estimated missing embedding can support downstream classification. It is often better to predict a task directly from available inputs if the missing raw signal itself is not needed."
+      ],
+      [
+        "Worked example",
+        "Illustrative calculation, not a benchmark: given an observed RNA profile, suppose a model predicts a chromatin region is accessible with probability 0.7. Across 100 similarly predicted held-out cases, a calibrated model should have about 70 accessible regions. Predicting 1 for all 100 cases makes 30 errors in expectation. The probability is an uncertainty estimate, not evidence that any specific region was measured."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "A conditional mean can smooth rare states, while a sampled completion may look realistic but be wrong for the individual. Missingness correlated with a biological state can bias training and evaluation. Domain shift between donors, instruments or cell types can degrade estimates. Keep imputed and observed values distinguishable; avoid treating predictions as independent evidence or using them to validate the same model."
+      ],
+      [
+        "How to evaluate",
+        "Hold out complete paired examples before fitting preprocessing or model parameters, mask a modality and compare predictions to the actual hidden values. Split by donors or other meaningful groups to test transfer. Compare a simple conditional baseline, a unimodal predictor and complete-data performance; assess calibration, rare-state errors and downstream utility. AlphaGenome 2 describes a conditional model that estimates missing cell readouts; the announcement is first-party evidence, not independent verification."
+      ]
+    ],
+    "citations": [
+      [
+        "Wu et al. — BABEL enables cross-modality translation between multiomic profiles at single-cell resolution (2021)",
+        "https://pubmed.ncbi.nlm.nih.gov/33827925/"
+      ],
+      [
+        "Madaan, Chopra and Cho — Characterizing the Predictive Impact of Modalities with Supervised Latent-Variable Modeling (ICML 2026)",
+        "https://proceedings.mlr.press/v306/madaan26a.html"
+      ],
+      [
+        "Google DeepMind — AlphaGenome 2 (November 11, 2026)",
+        "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
+      ]
+    ]
   }
 }

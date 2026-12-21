@@ -58,6 +58,8 @@ def main():
     for original, replacement, expected in (
         ('href="#/dictionary" data-nojs-static="concepts"',
          'href="https://aiupdates.app/terms/index.html" title="Online static catalog; internet required" data-nojs-static="concepts"', 4),
+        ('href="terms/index.html#recent-concepts" data-nojs-static="monthly-concepts"',
+         'href="https://aiupdates.app/terms/index.html#recent-concepts" title="Online static catalog; internet required" data-nojs-static="monthly-concepts"', 1),
         ('href="#/technologies" data-nojs-static="technologies"',
          'href="https://aiupdates.app/technology/index.html" title="Online static catalog; internet required" data-nojs-static="technologies"', 2),
         ('href="games.html" data-nojs-static="games"',

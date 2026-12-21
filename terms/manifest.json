@@ -376,7 +376,7 @@
   },
   "MLD-0076": {
     "path": "terms/MLD-0076-autoencoder.html",
-    "sha256": "710f13dcdec710756afe781be8a03df6fe0029340836c2ebc2c643829746b3c8",
+    "sha256": "a13776f49ae570a85955ebbb947dd6342efb941f1e102986ffda6c27badfcbfd",
     "expanded": false
   },
   "MLD-0077": {
@@ -1226,7 +1226,7 @@
   },
   "MLD-0246": {
     "path": "terms/MLD-0246-cross-modal-alignment.html",
-    "sha256": "767a72e842d4076cfa155f53ddbeb12ed85f6fa0e20dc766f73d440582e69b38",
+    "sha256": "c2ac1806e3f8af19de7d5ab092824bb6ddf48d36d197c8c353440666add4b8e4",
     "expanded": false
   },
   "MLD-0247": {
@@ -2716,7 +2716,7 @@
   },
   "MLD-0544": {
     "path": "terms/MLD-0544-imputation.html",
-    "sha256": "91ae9d92cd3dd089048b3290935ea7ca9dae224cc7234d3eb4d1896ba4d60a2c",
+    "sha256": "92e2853fa9fb7a4e74eec76d483c5db7565707e3cb2211dd27e8c012f8547b93",
     "expanded": false
   },
   "MLD-0545": {
@@ -3921,7 +3921,7 @@
   },
   "MLD-0785": {
     "path": "terms/MLD-0785-multimodal-model.html",
-    "sha256": "487af946c77f79c303843c094502a463f4b0798a96945fe494d188cf9e436915",
+    "sha256": "7dadf4a818282cec308ed32c21ae155a805a92339922f9626a2521db81697b1d",
     "expanded": false
   },
   "MLD-0786": {
@@ -3936,7 +3936,7 @@
   },
   "MLD-0788": {
     "path": "terms/MLD-0788-multiple-imputation.html",
-    "sha256": "eaafdd76c6ead47679e8501df8bbcba9f54a4321680e788234f5aa759e57c922",
+    "sha256": "4b733f9e0f7314aba8c2c63c5c500ab75fa9a1941a800540487d87c53cf01e81",
     "expanded": false
   },
   "MLD-0789": {
@@ -6921,12 +6921,17 @@
   },
   "MLD-1385": {
     "path": "terms/MLD-1385-conditional-mutual-information.html",
-    "sha256": "d7d8bbc3fbd3fa8f87bbf090c0df6531195e058dfdd1703a4119723fe0c0eacd",
+    "sha256": "0b778c8c4b20cf5c3eb17c24b9adb01cf399bfef7a20a2fbe19a04e1697969a7",
     "expanded": true
   },
   "MLD-1386": {
     "path": "terms/MLD-1386-joint-discrete-diffusion.html",
     "sha256": "7c9341c5b947509e334a1b27dee1bef84af944e99022452a3a10e0cc0d380dc4",
+    "expanded": true
+  },
+  "MLD-1387": {
+    "path": "terms/MLD-1387-cross-modality-imputation.html",
+    "sha256": "319ea7c39d89d63db098e0f7fa028407778de967c26901f8d533789e5136623f",
     "expanded": true
   }
 }
