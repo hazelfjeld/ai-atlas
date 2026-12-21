@@ -2706,7 +2706,7 @@
   },
   "MLD-0542": {
     "path": "terms/MLD-0542-importance-sampling.html",
-    "sha256": "783f8bef16aa7206a4eb20b4b0b6bcec8bdfefd447e651c2a67ba30a9223c4e3",
+    "sha256": "1e4427953d719c8166c4d75b42f181bd7f56d32521ef4e2d7d2b71b719df07de",
     "expanded": false
   },
   "MLD-0543": {
@@ -5771,7 +5771,7 @@
   },
   "MLD-1155": {
     "path": "terms/MLD-1155-speculative-decoding.html",
-    "sha256": "0510802c8df1dc8ce4da4c514388605e03afbd93c2560e3704c6c1206b5d4441",
+    "sha256": "2d7c37d00645a29f6b91658e146752e68ef236495eb77c6ae07a895bd064f9d6",
     "expanded": false
   },
   "MLD-1156": {
@@ -6771,7 +6771,7 @@
   },
   "MLD-1355": {
     "path": "terms/MLD-1355-single-forward-self-speculative-decoding.html",
-    "sha256": "07dc5f920e0365be26c7f5d9f2289962632518bc02874c91893d0eb5ffe22a3c",
+    "sha256": "134112d797d8e94808cd3cfb136451c122b903992d597fae203d523ef08a59ef",
     "expanded": true
   },
   "MLD-1356": {
@@ -6967,6 +6967,11 @@
   "MLD-1394": {
     "path": "terms/MLD-1394-sequential-calibration.html",
     "sha256": "c08a1e6ae86a23b7de5f76d5d55124079e403d3540d85796fe203230b2fbd985",
+    "expanded": true
+  },
+  "MLD-1395": {
+    "path": "terms/MLD-1395-quotaaccept.html",
+    "sha256": "2980658c37d31e3ac5d3df08955f7bad2a177e7290d00e1f761d9e0380ffbf44",
     "expanded": true
   }
 }

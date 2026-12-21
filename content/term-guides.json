@@ -5253,5 +5253,49 @@
         "https://arxiv.org/abs/2612.31356"
       ]
     ]
+  },
+  "MLD-1395": {
+    "reviewed_on": "2026-12-21",
+    "prerequisites": [
+      "MLD-1155",
+      "MLD-0542",
+      "MLD-1355"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "QuotaAccept is a research method for verifying multiple possible next tokens drawn independently by a draft model. The verifier must decide whether to accept each candidate before examining the next. Its purpose is to increase the chance of continuing along an already drafted branch while preserving the target model’s output distribution. It is an acceptance procedure, not a new model architecture."
+      ],
+      [
+        "How it works",
+        "Think of every token’s target probability as a finite quota shared by all candidate checks and the final residual correction. Rather than greedily assigning all available mass to an early check, the method computes allocations that reserve some mass for later checks. The authors use a scalar root-finding procedure instead of a joint multidimensional optimization at each prefix. Acceptance and residual sampling together must reproduce the target distribution, not merely favor plausible draft tokens."
+      ],
+      [
+        "When to use it",
+        "Consider it when an inference system can draw several independent next-token candidates and verify them sequentially with a fixed target distribution. It is relevant to speculative decoding research where rejected drafts waste compute. Standard single-candidate decoding or a different tree verifier may be preferable if the draft produces only one candidate or the execution setting requires jointly inspecting branches."
+      ],
+      [
+        "Worked example",
+        "Illustrative probability accounting, not the paper’s allocation algorithm: suppose a target assigns token A probability 0.30. If the unconditional probability of outputting A via the first check is 0.18, all subsequent checks and final correction combined must contribute 0.12 to reach 0.30. Allocating more than 0.30 in total would bias the output. Reserving part of the quota can improve the opportunity to accept a later independent candidate; the actual optimum depends on the draft distribution and protocol."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The optimality result is restricted to sequential exact verifiers under independent draft sampling and the paper’s protocol. Root finding, draft quality, candidate generation and verification costs can change actual end-to-end latency; acceptance gains are author-reported. The authors report 6.2% to 13.8% more draft tokens accepted per round than SpecInfer in their main SpecBench evaluation across three model pairs. This is not necessarily the same percentage improvement in wall-clock throughput."
+      ],
+      [
+        "How to evaluate",
+        "Compare equal target and draft models, candidate budgets and sampling settings. Check output distribution empirically on a small vocabulary with many samples and compare acceptance per round, tokens per second, time per token, verifier overhead and memory. Test low-quality drafts, repeated candidates and shifted proposal probabilities. The proof’s assumptions must hold for the exactness claim to apply."
+      ]
+    ],
+    "citations": [
+      [
+        "Chen et al. (2026) — QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
+        "https://arxiv.org/abs/2612.31275"
+      ],
+      [
+        "Miao et al. (2023/2024) — SpecInfer",
+        "https://arxiv.org/abs/2305.09781"
+      ]
+    ]
   }
 }

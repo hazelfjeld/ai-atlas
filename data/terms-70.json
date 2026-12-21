@@ -1,0 +1,39 @@
+[
+  {
+    "id": "MLD-1395",
+    "term": "QuotaAccept",
+    "definition": "An exact sequential verifier for independent multi-candidate speculative decoding that allocates target-token probability mass across successive checks to maximize the probability of accepting at least one draft candidate under its stated assumptions.",
+    "topic": "Decoding and inference behavior",
+    "level": "Advanced",
+    "example": "If the target assigns a token probability of 0.30 and there are two candidate checks, allocating 0.18 of its unconditional mass to the first check leaves at most 0.12 for the second check and final correction combined.",
+    "caveat": "The optimality result is restricted to sequential exact verifiers under independent draft sampling and the paper’s protocol. Root finding, draft quality, candidate generation and verification costs can change actual end-to-end latency; acceptance gains are author-reported.",
+    "reference_url": "https://arxiv.org/abs/2612.31275",
+    "notes": "Named research technique submitted December 18, 2026; distinct from single-draft acceptance rules and tree-based speculative verification systems.",
+    "aliases": [
+      "QuotaAccept sequential verifier"
+    ],
+    "tags": [
+      "DL",
+      "SLM",
+      "LLM"
+    ],
+    "stages": [
+      "Inference",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-1155",
+      "MLD-0542",
+      "MLD-1355"
+    ],
+    "related": [
+      "Speculative decoding",
+      "Importance sampling",
+      "Single-forward self-speculative decoding"
+    ],
+    "source_ids": [
+      "QUOTAACCEPT-CHEN-2026",
+      "QUOTAACCEPT-SPECINFER-2023"
+    ]
+  }
+]

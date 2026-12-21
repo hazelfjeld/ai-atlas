@@ -1356,5 +1356,19 @@
     "url": "https://arxiv.org/abs/2612.31356",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-21; primary abstract checked; no independent experimental validation"
+  },
+  {
+    "id": "QUOTAACCEPT-CHEN-2026",
+    "title": "Chen et al. (2026) — QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
+    "url": "https://arxiv.org/abs/2612.31275",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-21; primary abstract checked; no independent experimental validation"
+  },
+  {
+    "id": "QUOTAACCEPT-SPECINFER-2023",
+    "title": "Miao et al. (2023/2024) — SpecInfer",
+    "url": "https://arxiv.org/abs/2305.09781",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-21; primary abstract checked; no independent experimental validation"
   }
 ]

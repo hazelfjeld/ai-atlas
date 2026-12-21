@@ -6783,6 +6783,53 @@
       "production_workflow_run_id": 50893334857,
       "githack_workflow_run_id": 50893334794,
       "verification_scope": "Exact main fcfac55cdff55bc2664bff1fd7154658c409b2b9 passed Cloudflare workflow 50893334857 (production job 157105781475), including actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 50893334794 passed exact-commit catalog and GitHack checks. Revision 8 Git blob matched the preserved candidate whose SHA-256 and length were independently recomputed; all 12 revision 7 news records are unchanged. Direct public retrieval unavailable; certification relies on exact-commit hosted verification."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "0b80dd10038cab27095234f2da94f82476604937",
+      "source_batch_path": "daily-queue/batches/2026-12-21-atlas-daily-20261221-144115z-source-review-a.json",
+      "source_batch_sha256": "d931a917f5fa834438492f13a89d4c5b069b205333b2e6564f8b8e5e91921caf",
+      "source_batch_bytes": 45216,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261221-144115z-source-review-a",
+      "edition_date": "2026-12-21",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_technology_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "batch_id": "catalog-publication-20261221-quotaaccept",
+      "status": "one_term_prepared_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-21-v9",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:quotaaccept:2026-12-18"
+      ],
+      "accepted_term_ids": [
+        "MLD-1395"
+      ],
+      "review_notes": "Exact December 21 staging SHA-256 independently matched; all 1,394 canonical names and aliases screened. QuotaAccept and SpecInfer primary abstracts checked. No independent experiment. Pending production verification.",
+      "publication_history": [
+        {
+          "edition": "2026-12-21-v9",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-21T21:33:34Z",
+          "note": "Candidate SHA-256 831d2a42f37f8a329962fa757529be9aae5ffa845b62f92949fa3632ab34e0f2 (45387 UTF-8 bytes); verified revision 8 preserved; prior verified clock retained."
+        }
+      ]
     }
   ]
 }
