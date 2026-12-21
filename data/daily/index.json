@@ -899,7 +899,7 @@
       "published_at": "2026-12-21T11:33:15Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-21T11:27:33Z",
-  "status": "edition_revision_4_pending_production_verification",
-  "coverage_note": "2026-12-21 v4: catalog-only addition of Schema-directed document field extraction. No new collection; prior verified publication clock retained pending production verification."
+  "last_successful_publish_at": "2026-12-21T12:27:24Z",
+  "status": "edition_revision_4_production_verified",
+  "coverage_note": "2026-12-21 v4: catalog-only addition of Schema-directed document field extraction. No new collection; production-verified through HTTP, hosted browser and GitHack for 14f21797449f73a5220255edecc804e1bf9d8c01."
 }
