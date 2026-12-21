@@ -4921,5 +4921,53 @@
         "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
       ]
     ]
+  },
+  "MLD-1388": {
+    "reviewed_on": "2026-12-21",
+    "prerequisites": [
+      "MLD-0078",
+      "MLD-1154",
+      "MLD-0405"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Speech recognition usually targets words. Non-verbal vocalization recognition identifies audible human sounds that are not lexical words. A joint recognizer can emit both words and typed acoustic-event labels. It is distinct from inferring how a person feels, and from merely detecting whether speech is present. A filled pause can be lexical or nonlexical depending on the labeling convention."
+      ],
+      [
+        "How it works",
+        "An audio encoder extracts time-varying features; a classifier can label events in windows, or a sequence decoder can emit words and special event tokens together. Train on audio with event annotations and a clear alignment convention. Xing-Audio-NVVASR refines supervision using model disagreement, complementary detectors and human review; its model card documents six event types and transcript-relative token positions. No exact onset or offset is implied by such tokens."
+      ],
+      [
+        "When to use it",
+        "Use joint recognition for accessible transcripts, conversational-audio analysis and speech-dataset curation when nonlexical events matter. For locating an event in a long recording, use an explicitly timestamped detector instead of assuming that inline tokens give precise boundaries. For word-only dictation, extra tags may be undesirable; retain a plain transcript option."
+      ],
+      [
+        "Worked example",
+        "Illustrative, not a benchmark: a held-out dataset contains 10 annotated laughs. A detector labels 12 events, 8 of which match a reference laugh under a fixed alignment rule. Precision is 8/12 = 66.7%, recall is 8/10 = 80%, and F1 is 2×8/(2×8+4+2) = 72.7%. The recognizer has four false positives and two misses. Report word error rate separately so accurate event tags do not hide poor lexical transcription."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Breaths can be quiet, wind can resemble breathing, and speaking styles, microphones and language differ. Rare classes yield unstable estimates; training on class-balanced or augmented audio may change prevalence and calibration. Beyond Words studies curriculum learning, inter-token transfer and balancing for sparse event supervision. A sigh or laugh is an observable sound, not proof of happiness, distress, deception or intent. Obtain consent and avoid unsupported sensitive inference."
+      ],
+      [
+        "How to evaluate",
+        "Define a label ontology, overlap and count rules before scoring. Split by speaker or recording session to reduce leakage. Report per-class precision, recall and F1, their macro average, word error rate, and errors on clips without events. For timestamped detection use an explicit temporal matching tolerance; for inline tags use transcript-relative event alignment. Evaluate in noisy and out-of-domain recordings. Compare against a conventional ASR baseline and a separate event detector."
+      ]
+    ],
+    "citations": [
+      [
+        "Xu et al. — Xing-Audio-NVVASR: Scaling and Refining Supervision for Joint Recognition of Speech and Non-Verbal Vocalizations (2026)",
+        "https://arxiv.org/abs/2611.26000"
+      ],
+      [
+        "Yang et al. — Beyond Words: Towards Effective Modeling of Non-Verbal Vocalizations in ASR (2026)",
+        "https://arxiv.org/abs/2607.01563"
+      ],
+      [
+        "XingChen-AGI — Xing-Audio-NVVASR model card",
+        "https://huggingface.co/XingChen-AGI/Xing-Audio-NVVASR"
+      ]
+    ]
   }
 }

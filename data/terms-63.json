@@ -1,0 +1,51 @@
+[
+  {
+    "id": "MLD-1388",
+    "term": "Non-verbal vocalization recognition",
+    "definition": "Recognition and labeling of human vocal sounds other than lexical speech, such as laughter, crying, coughing or audible breaths, optionally alongside spoken words in an automatic transcript.",
+    "topic": "Computer vision and multimodal learning",
+    "level": "Intermediate",
+    "example": "A speech recognizer transcribes \"Well, [breath] I think we should leave\" instead of dropping the audible breath. The bracketed label describes an acoustic event, not the speaker’s emotional state.",
+    "caveat": "Event categories, counting rules and alignment vary by model and dataset. Inline tags indicate transcript-relative positions, not necessarily exact timestamps. Sounds alone cannot reliably establish emotion, intent or medical status.",
+    "reference_url": "https://arxiv.org/abs/2611.26000",
+    "notes": "Established audio-event recognition task, not a new invention or a synonym for emotion recognition. Audible breathing and coughing may be included under a task’s operational non-verbal label set.",
+    "aliases": [
+      "NVV recognition",
+      "Non-speech human vocal event tagging",
+      "Nonverbal vocalization recognition"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "Audio",
+      "Multimodal"
+    ],
+    "stages": [
+      "Training",
+      "Inference",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0078",
+      "MLD-1229",
+      "MLD-1376",
+      "MLD-1333",
+      "MLD-0405",
+      "MLD-1154"
+    ],
+    "related": [
+      "Automatic speech recognition",
+      "Text-to-speech",
+      "Filled pause",
+      "Word error rate",
+      "F1 score",
+      "Spectrogram"
+    ],
+    "source_ids": [
+      "NVVASR-2026",
+      "BEYOND-WORDS-2026",
+      "NVVASR-2026-CARD"
+    ]
+  }
+]

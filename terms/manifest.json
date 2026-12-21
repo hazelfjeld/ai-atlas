@@ -386,7 +386,7 @@
   },
   "MLD-0078": {
     "path": "terms/MLD-0078-automatic-speech-recognition.html",
-    "sha256": "c599183a763e5aef4e62afce693a7a41e4e74141dad39930dc066267fe01a517",
+    "sha256": "f9b4efc80569ce9ec342de05e8bd9a207b05d4d3e167edba247cc3cb74ae0b1e",
     "expanded": false
   },
   "MLD-0079": {
@@ -2021,7 +2021,7 @@
   },
   "MLD-0405": {
     "path": "terms/MLD-0405-f1-score.html",
-    "sha256": "32b1b167c569e5fae86e221452ec20cd416727d0a646fd2e3194ed9a6b18ef39",
+    "sha256": "90462359360cbbbe5fbfdf77399a492819ce005a04fbab48ce588aaf2bc8fef0",
     "expanded": false
   },
   "MLD-0406": {
@@ -5766,7 +5766,7 @@
   },
   "MLD-1154": {
     "path": "terms/MLD-1154-spectrogram.html",
-    "sha256": "0e1776275d046882e743a1bcf67be0ad28e99f2e7b3e5b35380f8b3a7a9c4489",
+    "sha256": "2b097e091a7490403a4f7e6b12c315c21a7dd5e74c785ad37d23ba1606c6b4de",
     "expanded": false
   },
   "MLD-1155": {
@@ -6141,7 +6141,7 @@
   },
   "MLD-1229": {
     "path": "terms/MLD-1229-text-to-speech.html",
-    "sha256": "4115733ab4060b6dac427fbe4e38657ef5aba65c82c54f43c75cd25ae96364fc",
+    "sha256": "659376e2392c140bf9c9e5f5412e097a6d474571fed12415c900ca5ad49adc57",
     "expanded": false
   },
   "MLD-1230": {
@@ -6661,7 +6661,7 @@
   },
   "MLD-1333": {
     "path": "terms/MLD-1333-word-error-rate.html",
-    "sha256": "ae4ba84c9062a0d55c25cea60360ec815a9fde4e2a40b1fcd0eb30011654cd72",
+    "sha256": "b53f37540705957bced272d3f8ff56e045091a373218adb64451899de38898ac",
     "expanded": false
   },
   "MLD-1334": {
@@ -6876,7 +6876,7 @@
   },
   "MLD-1376": {
     "path": "terms/MLD-1376-filled-pause.html",
-    "sha256": "ccce03c468d528d6ba5ec1a9f3d2af15520fbb165afaa70a92c03287f1e2ba14",
+    "sha256": "c46e8146c1ed826ca383536b96903f03cae44f647f1f971751b0ba20a3062098",
     "expanded": true
   },
   "MLD-1377": {
@@ -6932,6 +6932,11 @@
   "MLD-1387": {
     "path": "terms/MLD-1387-cross-modality-imputation.html",
     "sha256": "319ea7c39d89d63db098e0f7fa028407778de967c26901f8d533789e5136623f",
+    "expanded": true
+  },
+  "MLD-1388": {
+    "path": "terms/MLD-1388-non-verbal-vocalization-recognition.html",
+    "sha256": "1c43d09179a69a948d34aa294794070b6e7b1d79e0c3a72024b153af168c9d2b",
     "expanded": true
   }
 }

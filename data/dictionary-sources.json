@@ -1216,5 +1216,26 @@
     "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
     "kind": "First-party research announcement",
     "review_status": "Reviewed 2026-12-20; no independent experimental validation"
+  },
+  {
+    "id": "NVVASR-2026",
+    "title": "Xu et al. — Xing-Audio-NVVASR: Scaling and Refining Supervision for Joint Recognition of Speech and Non-Verbal Vocalizations (2026)",
+    "url": "https://arxiv.org/abs/2611.26000",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-21; primary abstract or model documentation reviewed, no independent experimental validation"
+  },
+  {
+    "id": "BEYOND-WORDS-2026",
+    "title": "Yang et al. — Beyond Words: Towards Effective Modeling of Non-Verbal Vocalizations in ASR (2026)",
+    "url": "https://arxiv.org/abs/2607.01563",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-21; primary abstract or model documentation reviewed, no independent experimental validation"
+  },
+  {
+    "id": "NVVASR-2026-CARD",
+    "title": "XingChen-AGI — Xing-Audio-NVVASR model card",
+    "url": "https://huggingface.co/XingChen-AGI/Xing-Audio-NVVASR",
+    "kind": "First-party model documentation",
+    "review_status": "Reviewed 2026-12-21; primary abstract or model documentation reviewed, no independent experimental validation"
   }
 ]
