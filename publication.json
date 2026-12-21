@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1389,
+    "terms": 1390,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -628,6 +628,13 @@
         "sha256": "557bff34d10640fc09ba174d58f71b4fe623537a6391cca489a7a8896d10d8a4",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-65.json",
+        "bytes": 1874,
+        "sha256": "8be6cb77f1065a1c229ee42b549357a31a7b4254b3c18593a7e823280d27bfb1",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -639,8 +646,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 49804,
-      "sha256": "ea15ba54c7fecee56d69427d822732f410d32c1519913b05acd4e7ebb0a979de"
+      "bytes": 50829,
+      "sha256": "49732ca7072c5f09dd11cf4e412a5e8666b5842991073a7f40a905353a874142"
     },
     {
       "path": "data/technology-sources.json",
@@ -695,10 +702,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1389,
-    "linked_term_count": 1389,
-    "detailed_page_count": 101,
-    "editorially_reviewed_guide_count": 101,
+    "imported_term_count": 1390,
+    "linked_term_count": 1390,
+    "detailed_page_count": 102,
+    "editorially_reviewed_guide_count": 102,
     "reviewed_on": "2026-12-21",
     "page_manifest": "terms/manifest.json"
   },
@@ -1074,6 +1081,13 @@
         "date_added": "2026-12-21",
         "source_checked_on": "2026-12-21",
         "review_scope": "Exact November 21 staging SHA-256 matched; 1,388 canonical names and aliases screened. HiSA primary abstract and available paper excerpts, RoFormer and FlashAttention-3 primary abstracts reviewed. No independent experiment. Pending production verification."
+      },
+      {
+        "id": "MLD-1390",
+        "source_proposal_id": "term-proposal:mixture-of-features-attention:2026-11-20",
+        "date_added": "2026-12-21",
+        "source_checked_on": "2026-12-21",
+        "review_scope": "Exact November 20 staging SHA-256 verified; all 1,389 canonical names and aliases screened. DNeo primary abstract and available sections 4.1/4.3 excerpts, DFlash and speculative decoding primary abstracts reviewed. No independent experiment. Pending production verification."
       }
     ]
   }

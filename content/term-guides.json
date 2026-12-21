@@ -5017,5 +5017,53 @@
         "https://arxiv.org/abs/2407.08608"
       ]
     ]
+  },
+  "MLD-1390": {
+    "reviewed_on": "2026-12-21",
+    "prerequisites": [
+      "MLD-1155",
+      "MLD-0339",
+      "MLD-0516"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Speculative decoding saves target-model calls when a cheaper drafter proposes several tokens that the target accepts. Parallel drafters can condition on hidden states that the target has already computed. MoFA is DNeo’s lightweight way to combine those states, designed to avoid the coordinate mixing of a dense concatenation projection. It is distinct from the attention operation over tokens."
+      ],
+      [
+        "How it works",
+        "Choose c target layers and learn c scalar logits. Softmax converts those logits to nonnegative layer weights that sum to one. At each token position, compute the weighted sum of the selected hidden vectors coordinate by coordinate. The original feature basis is preserved by this fusion; the weights are learned, not a fresh routing decision for every token. DNeo separately encodes the rejected suffix of a verified block with the same encoder, and subsequent masked draft positions can cross-attend to those states. Rejected features are auxiliary context, never accepted output."
+      ],
+      [
+        "When to use it",
+        "Consider feature fusion when training a small parallel drafter to accompany a fixed autoregressive verifier and when target-layer activations are accessible. Compare it with the dense feature encoder in the same draft architecture and under the same verification rule. This is most relevant when drafting accuracy limits speculative throughput, rather than when target verification or memory transfer already dominates latency."
+      ],
+      [
+        "Worked example",
+        "Illustrative, not a measured DNeo result: two selected target layers produce vectors (2, 0) and (0, 4). Weights 0.75 and 0.25 yield a fused vector (1.5, 1). Each output coordinate is formed from its corresponding coordinates, not from cross-coordinate projection. If a four-token proposal accepts only its first two tokens, the verifier has already computed states for the rejected suffix; the next drafting round may attend to encoded rejected states while the accepted prefix remains the actual output."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "A scalar mixture is deliberately less expressive than a dense projection and can still lose information through averaging or cancellation. It requires access to selected target activations and training of a compatible drafter. Rejection memory adds drafter work and introduces dependencies between rounds; training on actual speculative rollouts helps avoid a train-test mismatch. Neither component alone guarantees improved quality or speed."
+      ],
+      [
+        "How to evaluate",
+        "The DNeo authors report a 1.3× generation-speed improvement versus DFlash-2 for their combined architecture, not for MoFA alone. Measure accepted tokens per target forward pass, draft and target latency, end-to-end tokens per second and memory at matched output settings. Ablate scalar fusion, target layer selection and rejection memory separately, and test multiple models, batch sizes and tasks. Verify that acceptance and correction implement the intended target sampling rule."
+      ]
+    ],
+    "citations": [
+      [
+        "Sandler et al. — DNeo: Your Parallel Draft Model Needs Better Target Feature Encoding (2026)",
+        "https://arxiv.org/abs/2611.21925"
+      ],
+      [
+        "Chen, Liang and Liu — DFlash: Block Diffusion for Flash Speculative Decoding (ICML 2026)",
+        "https://proceedings.mlr.press/v306/chen26bv.html"
+      ],
+      [
+        "Leviathan, Kalman and Matias — Fast Inference from Transformers via Speculative Decoding (ICML 2023)",
+        "https://proceedings.mlr.press/v202/leviathan23a.html"
+      ]
+    ]
   }
 }

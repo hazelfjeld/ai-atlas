@@ -1,0 +1,51 @@
+[
+  {
+    "id": "MLD-1390",
+    "term": "Mixture-of-features attention",
+    "definition": "A feature encoder introduced in the DNeo parallel speculative drafter that combines selected target-model hidden states with learned, softmax-normalized scalar weights, rather than a dense projection that mixes their coordinates. DNeo also applies this encoder to rejected draft states for a separate rejection-memory mechanism.",
+    "topic": "Decoding and inference behavior",
+    "level": "Advanced",
+    "example": "A parallel drafter fuses target states from several layers at an accepted token position, then proposes a block; a later round can attend to separately encoded rejected states from verification.",
+    "caveat": "MoFA is a paper-specific feature encoder, not token attention or a universal substitute for Transformer attention. Rejection memory and other DNeo changes must be ablated separately; reported speedups are not independent measurements.",
+    "reference_url": "https://arxiv.org/abs/2611.21925",
+    "notes": "DNeo preprint submitted November 16, 2026. Scalar feature fusion and rejection memory are related but distinct components; performance is author-reported.",
+    "aliases": [
+      "MoFA",
+      "DNeo feature encoder"
+    ],
+    "tags": [
+      "DL",
+      "SLM",
+      "LLM",
+      "Inference",
+      "Attention",
+      "Efficiency"
+    ],
+    "stages": [
+      "Training",
+      "Inference",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-1155",
+      "MLD-0339",
+      "MLD-0516",
+      "MLD-0242",
+      "MLD-1265",
+      "MLD-0607"
+    ],
+    "related": [
+      "Speculative decoding",
+      "Draft model",
+      "Hidden state",
+      "Cross-attention",
+      "Transformer block",
+      "Knowledge distillation"
+    ],
+    "source_ids": [
+      "MOFA-DNEO-2026",
+      "MOFA-DFLASH-2026",
+      "MOFA-SPECDEC-2023"
+    ]
+  }
+]

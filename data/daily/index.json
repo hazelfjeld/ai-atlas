@@ -881,9 +881,17 @@
       "bytes": 5847,
       "sha256": "70ea1573626357c31024dacfa6b7f6502a75c332fdc5a82199ac6a6b8fd4ab8a",
       "published_at": "2026-12-21T07:59:00Z"
+    },
+    {
+      "date": "2026-12-21",
+      "revision": 3,
+      "path": "data/daily/editions/2026-12-21-v3.json",
+      "bytes": 8610,
+      "sha256": "53d8a8f9b50eabec37475901d739a1d869b899e4c82596a8e0fe659158e348a3",
+      "published_at": "2026-12-21T09:37:04Z"
     }
   ],
   "last_successful_publish_at": "2026-12-21T09:23:25Z",
-  "status": "edition_revision_2_production_verified",
-  "coverage_note": "2026-12-21 v2: catalog-only addition of Hidden-dimension sparse attention. No new collection; production-verified through HTTP, hosted browser and GitHack for bcee0b05e15a017bbf4c068355615e6d5f96599b."
+  "status": "edition_revision_3_pending_production_verification",
+  "coverage_note": "2026-12-21 v3: catalog-only addition of Mixture-of-features attention. No new collection; prior verified publication clock retained pending production verification."
 }

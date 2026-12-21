@@ -1258,5 +1258,26 @@
     "url": "https://arxiv.org/abs/2407.08608",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-21; primary abstract and available paper excerpts checked, no independent experimental validation"
+  },
+  {
+    "id": "MOFA-DNEO-2026",
+    "title": "Sandler et al. — DNeo: Your Parallel Draft Model Needs Better Target Feature Encoding (2026)",
+    "url": "https://arxiv.org/abs/2611.21925",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-21; primary abstract and available sections 4.1 and 4.3 excerpts checked; no independent experiment"
+  },
+  {
+    "id": "MOFA-DFLASH-2026",
+    "title": "Chen, Liang and Liu — DFlash: Block Diffusion for Flash Speculative Decoding (ICML 2026)",
+    "url": "https://proceedings.mlr.press/v306/chen26bv.html",
+    "kind": "Primary research paper",
+    "review_status": "Reviewed 2026-12-21; primary abstract checked"
+  },
+  {
+    "id": "MOFA-SPECDEC-2023",
+    "title": "Leviathan, Kalman and Matias — Fast Inference from Transformers via Speculative Decoding (ICML 2023)",
+    "url": "https://proceedings.mlr.press/v202/leviathan23a.html",
+    "kind": "Primary research paper",
+    "review_status": "Reviewed 2026-12-21; primary abstract checked"
   }
 ]

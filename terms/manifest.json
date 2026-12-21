@@ -1206,7 +1206,7 @@
   },
   "MLD-0242": {
     "path": "terms/MLD-0242-cross-attention.html",
-    "sha256": "aaf5860d141ed11d99f9816f91cd250d275087ae257760eafbc8d9c57fcb639e",
+    "sha256": "6149e82f336b144a885840ca1c5b59a1f734e6b20a515a561ed3421983801adb",
     "expanded": false
   },
   "MLD-0243": {
@@ -1691,7 +1691,7 @@
   },
   "MLD-0339": {
     "path": "terms/MLD-0339-draft-model.html",
-    "sha256": "cb575db3fcd700ac31c20ba6baa2459c30c71be55cd618cc8e366932f9065063",
+    "sha256": "2012e69c5821e67303e0ccd8b33c645db598315e3eed0939aa1e3868402578b8",
     "expanded": false
   },
   "MLD-0340": {
@@ -2576,7 +2576,7 @@
   },
   "MLD-0516": {
     "path": "terms/MLD-0516-hidden-state.html",
-    "sha256": "1f9a418b7af9635bcc8316eec1b7ee5211afda1b2402453cc8bf2f61b64a02e4",
+    "sha256": "b2eb31bb411d89fa5502f16c3b245b17a812b8442a976e9807282ed80107d435",
     "expanded": false
   },
   "MLD-0517": {
@@ -3031,7 +3031,7 @@
   },
   "MLD-0607": {
     "path": "terms/MLD-0607-knowledge-distillation.html",
-    "sha256": "99cd94c5f971d27e71a67e0333e210eae2a18d564f9ac82a3dc1ce7d12289e8c",
+    "sha256": "ea06d8eeae188a569554cb0df08f92ddad53897d1f9914317fe4df4e830861db",
     "expanded": false
   },
   "MLD-0608": {
@@ -5771,7 +5771,7 @@
   },
   "MLD-1155": {
     "path": "terms/MLD-1155-speculative-decoding.html",
-    "sha256": "e1603c16461da7abb97ef75c564ba760c682b9e8413844ce27c9f50c2a8f8c00",
+    "sha256": "0510802c8df1dc8ce4da4c514388605e03afbd93c2560e3704c6c1206b5d4441",
     "expanded": false
   },
   "MLD-1156": {
@@ -6321,7 +6321,7 @@
   },
   "MLD-1265": {
     "path": "terms/MLD-1265-transformer-block.html",
-    "sha256": "342abac639de7d8ede0477ea169f3112f52dd6635a8531f3feb9655f8be573f2",
+    "sha256": "b8a9efd211ed4abd2343939f07dde5decc7a799c3a439d1f7cb47a6c06d63d30",
     "expanded": false
   },
   "MLD-1266": {
@@ -6942,6 +6942,11 @@
   "MLD-1389": {
     "path": "terms/MLD-1389-hidden-dimension-sparse-attention.html",
     "sha256": "e22de9f6e58a860d8eb92433605549d59e15387298151ab2bac0aab438d511d5",
+    "expanded": true
+  },
+  "MLD-1390": {
+    "path": "terms/MLD-1390-mixture-of-features-attention.html",
+    "sha256": "5a31df7457f14230ab7d4857995d4d543bf8c0defd8ca1a8c6e3ee1448286fd8",
     "expanded": true
   }
 }
