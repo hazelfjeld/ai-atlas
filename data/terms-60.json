@@ -1,0 +1,49 @@
+[
+  {
+    "id": "MLD-1385",
+    "term": "Conditional mutual information",
+    "definition": "The average reduction in uncertainty about one random variable from observing another, given the value of a third variable. Equivalently, it measures the discrepancy between the conditional joint distribution and the product of the conditional marginal distributions.",
+    "topic": "Mathematics and probability",
+    "level": "Intermediate",
+    "example": "For a robot with a camera observation Z, measure whether a force sensor Y provides additional information about the demonstrated action X.",
+    "caveat": "Conditional association is not causation. Estimating conditional mutual information in finite samples, especially with high-dimensional or continuous conditioning variables, can be difficult and biased.",
+    "reference_url": "https://www.nerini.org/infotheorylib/docs/InfoTheoryLib/MutualInformation/Conditional.html",
+    "notes": "Established information-theoretic quantity, not a December 2026 invention. The December 17 FOCUS preprint illustrates an application.",
+    "aliases": [
+      "Conditional MI",
+      "CMI (information theory)"
+    ],
+    "tags": [
+      "ML",
+      "DL",
+      "SLM",
+      "LLM"
+    ],
+    "stages": [
+      "Theory",
+      "Training",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0791",
+      "MLD-0193",
+      "MLD-0369",
+      "MLD-0610",
+      "MLD-0422",
+      "MLD-0153"
+    ],
+    "related": [
+      "Mutual information",
+      "Conditional independence",
+      "Entropy",
+      "Kullback-Leibler divergence",
+      "Feature selection",
+      "Causal inference"
+    ],
+    "source_ids": [
+      "CMI-INFOTHEORYLIB",
+      "CMI-FOCUS-2026",
+      "CMI-MIT-2016"
+    ]
+  }
+]

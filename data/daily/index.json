@@ -841,9 +841,17 @@
       "bytes": 37892,
       "sha256": "bd575684777cff2d21db8a79c0139e8494dad371459ce97b7be47e7a4e97c289",
       "published_at": "2026-12-20T17:48:28Z"
+    },
+    {
+      "date": "2026-12-20",
+      "revision": 7,
+      "path": "data/daily/editions/2026-12-20-v7.json",
+      "bytes": 39323,
+      "sha256": "33544e83718ac49022560493fbd5524662855807e1e7aa8b12110326234dd0e4",
+      "published_at": "2026-12-20T23:28:59Z"
     }
   ],
   "last_successful_publish_at": "2026-12-20T22:51:29Z",
-  "status": "edition_revision_6_production_verified",
-  "coverage_note": "2026-12-20 v6: production-verified catalog-only addition of Recursive language model; eleven earlier verified catch-up reports and four earlier Atlas terms retained. No new collection."
+  "status": "edition_revision_7_pending_production_verification",
+  "coverage_note": "2026-12-20 v7: catalog-only addition of Conditional mutual information; eleven earlier verified catch-up reports and five earlier Atlas terms retained. No new collection; pending production verification."
 }

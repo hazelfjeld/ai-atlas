@@ -6086,6 +6086,53 @@
       "production_workflow_run_id": 50670378062,
       "githack_workflow_run_id": 50670378106,
       "verification_scope": "Exact main 78ef811098538c40f462b265eff0e46e21d8ea4f passed Cloudflare workflow 50670378062 (production job 156412778745, third attempt): 645 exact HTTP assets per hostname on three hosts and 9,128 PASS log entries. Catalog/GitHack workflow 50670378106 passed, including immutable v6 and concept page. Independently recomputed edition SHA-256 bd575684777cff2d21db8a79c0139e8494dad371459ce97b7be47e7a4e97c289 (37892 UTF-8 bytes) and original source batch SHA-256 95e331ee5cb8044ecc0baaf34ff85765559bf9186bb0eba3be52b774f0e1ce2f (41402 UTF-8 bytes). Direct public retrieval unavailable; certification relies on exact-commit hosted verification. Earlier transport failures did not recur in this successful attempt."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "f95cff0ab40d40f5074c33501b9cf221db780222",
+      "source_batch_path": "daily-queue/batches/2026-12-20-atlas-daily-20261220-143641z-catchup-a.json",
+      "source_batch_sha256": "95e331ee5cb8044ecc0baaf34ff85765559bf9186bb0eba3be52b774f0e1ce2f",
+      "source_batch_bytes": 41402,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261220-143641z-catchup-a",
+      "edition_date": "2026-12-20",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_technology_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "batch_id": "catalog-publication-20261220-conditional-mutual-information",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-20-v7",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:conditional-mutual-information"
+      ],
+      "accepted_term_ids": [
+        "MLD-1385"
+      ],
+      "review_notes": "Exact source batch digest independently recomputed; canonical aliases and established information-theory references plus FOCUS primary preprint reviewed. Earlier news and terms retained; no new collection.",
+      "publication_history": [
+        {
+          "edition": "2026-12-20-v7",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-20T23:28:59Z",
+          "note": "Candidate SHA-256 33544e83718ac49022560493fbd5524662855807e1e7aa8b12110326234dd0e4 (39323 UTF-8 bytes); previous verified clock retained."
+        }
+      ]
     }
   ]
 }

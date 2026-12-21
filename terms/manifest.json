@@ -761,7 +761,7 @@
   },
   "MLD-0153": {
     "path": "terms/MLD-0153-causal-inference.html",
-    "sha256": "c61f9b92e6f75a137ae9108365aa9036f82639442bbc87e8600e83fd9b8b1d87",
+    "sha256": "9d19cfb31c40e46494063230bd2369dfdfd11dd49055a6c21ea8bfd96b5a4284",
     "expanded": false
   },
   "MLD-0154": {
@@ -961,7 +961,7 @@
   },
   "MLD-0193": {
     "path": "terms/MLD-0193-conditional-independence.html",
-    "sha256": "8c08de9629aaed4bb60b06c14b0190df76f1fba1c4db0e5e94f6f9f34446864e",
+    "sha256": "6e24ff1987d6da5d5a0be2fc8aff864109a6621daa0db1fab496396d38109f60",
     "expanded": false
   },
   "MLD-0194": {
@@ -1841,7 +1841,7 @@
   },
   "MLD-0369": {
     "path": "terms/MLD-0369-entropy.html",
-    "sha256": "e97ad250c118ddcde850467cefda0c0e73a6dec9b2c5eca47b11051788185b16",
+    "sha256": "6d13238bf1d9e26ff341335151c4265a45388389f3e5fc6694d8f35f4336c53d",
     "expanded": false
   },
   "MLD-0370": {
@@ -2106,7 +2106,7 @@
   },
   "MLD-0422": {
     "path": "terms/MLD-0422-feature-selection.html",
-    "sha256": "e2d7eb8f453c3e125741c13cf7aa56b7a01d2358bbdfd7c1fb982e4cc36f03c5",
+    "sha256": "d14fb8a6bb3fc24435c3465e09d44b4bef3fd075f5d94c64d888f7c0db622f77",
     "expanded": false
   },
   "MLD-0423": {
@@ -3046,7 +3046,7 @@
   },
   "MLD-0610": {
     "path": "terms/MLD-0610-kullback-leibler-divergence.html",
-    "sha256": "38726028f5f49cf165c124d6ab14a0c81023d8be6dcba5984e683f6b991c73f2",
+    "sha256": "b8b0addf1a398d2ab09a4f513b313786930996f4c54a5f18371baa0118acc742",
     "expanded": false
   },
   "MLD-0611": {
@@ -3951,7 +3951,7 @@
   },
   "MLD-0791": {
     "path": "terms/MLD-0791-mutual-information.html",
-    "sha256": "9f0ad4f2e305a4f8d5ec24b13fdf3a0e074cab8cbde07b8bf5e935f2663b69af",
+    "sha256": "2c3a16d070c77381cf1e1a4049bea05d1d1305593a8f58c6b78fbf12bdb378fc",
     "expanded": false
   },
   "MLD-0792": {
@@ -6917,6 +6917,11 @@
   "MLD-1384": {
     "path": "terms/MLD-1384-recursive-language-model.html",
     "sha256": "f6f88b21de0eebf2472f9211d98cfc07d175b3eda5d5fa5c8577a57e1f6a2984",
+    "expanded": true
+  },
+  "MLD-1385": {
+    "path": "terms/MLD-1385-conditional-mutual-information.html",
+    "sha256": "d7d8bbc3fbd3fa8f87bbf090c0df6531195e058dfdd1703a4119723fe0c0eacd",
     "expanded": true
   }
 }

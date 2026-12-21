@@ -4781,5 +4781,53 @@
         "https://www.primeintellect.ai/blog/intellect-4"
       ]
     ]
+  },
+  "MLD-1385": {
+    "reviewed_on": "2026-12-20",
+    "prerequisites": [
+      "MLD-0791",
+      "MLD-0193",
+      "MLD-0369"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Conditional mutual information I(X;Y|Z) measures remaining statistical dependence between X and Y when Z is observed. For finite discrete variables it is H(X|Z) − H(X|Y,Z). The conditioning is an average over the distribution of Z, not a single arbitrary value."
+      ],
+      [
+        "How it works",
+        "Compute a mutual information for each conditioning value z with positive probability and average using p(z). Equivalently compute the KL divergence between p(x,y,z) and p(z)p(x|z)p(y|z). With base-2 logarithms, the result is measured in bits. It is symmetric in X and Y, nonnegative, and zero precisely when X and Y are conditionally independent almost surely. The KL form is preferable where a difference of entropies is not well-defined."
+      ],
+      [
+        "When to use it",
+        "Use it to examine whether a new feature or sensor contains information about a target beyond an existing observation. The FOCUS robotics preprint of December 17, 2026 applies the quantity to auxiliary observations and demonstrated actions conditioned on policy observations, then uses estimated scores to curate demonstrations. Its results are author-reported, not independent evidence of general performance."
+      ],
+      [
+        "Worked example",
+        "Illustrative exact calculation: X and Z are independent fair bits and Y = X XOR Z. Without Z, X and Y are independent and I(X;Y)=0 bits. Given Z, Y determines X, so H(X|Z)=1 and H(X|Y,Z)=0. Therefore I(X;Y|Z)=1 bit. Conditioning can reveal dependence; it does not necessarily reduce mutual information."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Sparse conditioning strata make estimates noisy; naive empirical entropy estimators can be biased. Continuous data may require density, nearest-neighbor or predictive assumptions. Conditioning on a collider can induce statistical dependence and conditioning alone does not establish causality. A high score does not guarantee a sensor is available at inference time or worth its cost."
+      ],
+      [
+        "How to evaluate",
+        "Compare held-out predictive log loss for a model of X given Z with one given Y and Z using the same split. Under correct conditional distributions, the expected log-loss difference in bits equals conditional mutual information; approximate predictors may yield biased or even negative estimates. Use repeated splits or uncertainty estimates, check for leakage, and compare against feature ablations."
+      ]
+    ],
+    "citations": [
+      [
+        "InfoTheoryLib — Conditional mutual information",
+        "https://www.nerini.org/infotheorylib/docs/InfoTheoryLib/MutualInformation/Conditional.html"
+      ],
+      [
+        "Gao et al. — What Your Policy Cannot See: Robot Data Curation via Observability Estimation (17 December 2026)",
+        "https://arxiv.org/abs/2612.29411"
+      ],
+      [
+        "Polyanskiy and Wu — MIT 6.441 Information Theory, chapter 2, section 2.4 (2016)",
+        "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/pages/lecture-notes/"
+      ]
+    ]
   }
 }

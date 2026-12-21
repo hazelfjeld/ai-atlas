@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1384,
+    "terms": 1385,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -593,6 +593,13 @@
         "sha256": "64ad06c11fa3544a1e7f023dc421bea6f2e59e60a04e51a999190d052341201f",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-60.json",
+        "bytes": 1736,
+        "sha256": "0894187de284adc2e09e3642a238846f1e15216c6dacf8c8aaa92dc96769195b",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -604,8 +611,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 44778,
-      "sha256": "832d133c573992a5b501c80a9fb8448d9322ad3edd174c2c8bcf2e6144a15259"
+      "bytes": 45847,
+      "sha256": "06789d5552ddd7193ca8dcbbb17a42fcf6cc2ed03af2c6f46b6051c7639bfbda"
     },
     {
       "path": "data/technology-sources.json",
@@ -660,10 +667,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1384,
-    "linked_term_count": 1384,
-    "detailed_page_count": 96,
-    "editorially_reviewed_guide_count": 96,
+    "imported_term_count": 1385,
+    "linked_term_count": 1385,
+    "detailed_page_count": 97,
+    "editorially_reviewed_guide_count": 97,
     "reviewed_on": "2026-12-20",
     "page_manifest": "terms/manifest.json"
   },
@@ -807,7 +814,7 @@
         "source_proposal_id": "term-proposal:severity-aware-factuality-evaluation:2026-12-08",
         "date_added": "2026-12-15",
         "source_checked_on": "2026-12-15",
-        "review_scope": "Primary December 7 preprint and authors\u2019 annotation dataset card reviewed; no independent replication. Pending production verification."
+        "review_scope": "Primary December 7 preprint and authors’ annotation dataset card reviewed; no independent replication. Pending production verification."
       },
       {
         "id": "MLD-1357",
@@ -1004,6 +1011,13 @@
         "date_added": "2026-12-20",
         "source_checked_on": "2026-12-20",
         "review_scope": "Exact December 20 staging SHA-256 matched; 1,383 canonical terms and aliases screened. Original RLM preprint and first-party INTELLECT-4 release reviewed. No independent performance validation. Pending production verification."
+      },
+      {
+        "id": "MLD-1385",
+        "source_proposal_id": "term-proposal:conditional-mutual-information",
+        "date_added": "2026-12-20",
+        "source_checked_on": "2026-12-20",
+        "review_scope": "Exact staging batch SHA-256 matched; 1,384 canonical terms and aliases screened. Established information-theory references and FOCUS primary preprint reviewed. No independent experiment. Pending production verification."
       }
     ]
   }

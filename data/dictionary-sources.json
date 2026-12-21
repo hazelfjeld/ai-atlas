@@ -1160,5 +1160,26 @@
     "url": "https://www.primeintellect.ai/blog/intellect-4",
     "kind": "Primary research or first-party technical release",
     "review_status": "Reviewed 2026-12-20; no independent performance validation"
+  },
+  {
+    "id": "CMI-INFOTHEORYLIB",
+    "title": "InfoTheoryLib — Conditional mutual information",
+    "url": "https://www.nerini.org/infotheorylib/docs/InfoTheoryLib/MutualInformation/Conditional.html",
+    "kind": "Formal documentation or academic lecture notes",
+    "review_status": "Reviewed 2026-12-20; no independent experimental validation"
+  },
+  {
+    "id": "CMI-FOCUS-2026",
+    "title": "Gao et al. — What Your Policy Cannot See: Robot Data Curation via Observability Estimation (17 December 2026)",
+    "url": "https://arxiv.org/abs/2612.29411",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-20; no independent experimental validation"
+  },
+  {
+    "id": "CMI-MIT-2016",
+    "title": "Polyanskiy and Wu — MIT 6.441 Information Theory, chapter 2, section 2.4 (2016)",
+    "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/pages/lecture-notes/",
+    "kind": "Formal documentation or academic lecture notes",
+    "review_status": "Reviewed 2026-12-20; no independent experimental validation"
   }
 ]
