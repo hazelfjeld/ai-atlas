@@ -5065,5 +5065,53 @@
         "https://proceedings.mlr.press/v202/leviathan23a.html"
       ]
     ]
+  },
+  "MLD-1391": {
+    "reviewed_on": "2026-12-21",
+    "prerequisites": [
+      "MLD-0329",
+      "MLD-0847",
+      "MLD-1179"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "The target schema specifies which fields a document reader should extract and the required output types and structure. Unlike OCR, which transcribes visible text, field extraction maps evidence to meaningful keys. Unlike generic structured output, this task requires values grounded in the document. The same schema can apply to invoices with different layouts."
+      ],
+      [
+        "How it works",
+        "Supply a document image, PDF or extracted text plus a schema. A layout-aware model or a pipeline with OCR and a text model identifies evidence, associates it with requested fields, normalizes values where appropriate, and fills nested objects or arrays. A parser checks structural validity and types; a separate validation stage checks document evidence, arithmetic or business constraints. Missing values should be marked explicitly, and all relevant repeated records should be preserved. A schema can guide inference, training examples, or both; it does not prescribe a particular architecture."
+      ],
+      [
+        "When to use it",
+        "Use this approach when invoices, forms or reports must feed a downstream application with known fields. If the document type or required fields are unknown, open extraction or OCR may be a better starting point. If the schema is stable and throughput matters, compare a specialized model or rules-based pipeline with a general multimodal model using the same document collection and acceptance criteria."
+      ],
+      [
+        "Worked example",
+        "An illustrative invoice schema requests invoice_number (string), due_date (nullable date), total (number), and two line items. Suppose the document shows amounts 12 and 8 with total 20 but no due date. A grounded extraction returns total 20, both rows, and null for the due date. A valid JSON object containing total 28 or only one line item still fails the extraction task. If three of four predicted field values are correct and there are five gold values, field precision is 3/4, recall 3/5, and F1 is 2/3 (about 0.667), assuming exact one-to-one field matching."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Schema constraints help structural reliability but cannot prevent misreading, wrong units, missing rows, unsupported inference or hallucinated fields. Ambiguous labels and unseen layouts can cause field assignment errors even with good OCR. Long tables may be truncated. Require evidence and an explicit missing-value policy; protect document privacy and treat document text as untrusted input rather than instructions. High-stakes records need review and downstream checks."
+      ],
+      [
+        "How to evaluate",
+        "Report schema validity separately from value accuracy, record completeness, source grounding and cost. Use document-level splits that prevent template leakage, compare unseen schemas and layouts, include absent fields and long tables, and measure normalization rules and row matching. ExtractBench explicitly evaluates value accuracy, completeness, grounding and cost; Dharma reports its own specialized model benchmark. Neither source establishes that one method always outperforms alternatives."
+      ]
+    ],
+    "citations": [
+      [
+        "Dharma-AI — Dharma Field Extractor (November 4, 2026)",
+        "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor"
+      ],
+      [
+        "Zhang et al. — ExtractBench: A Benchmark for Schema-Guided Enterprise Document Extraction (2026)",
+        "https://arxiv.org/abs/2607.29677"
+      ],
+      [
+        "Tata et al. — Glean: Structured Extractions from Templatic Documents (2021)",
+        "https://research.google/pubs/glean-structured-extractions-from-templatic-documents/"
+      ]
+    ]
   }
 }

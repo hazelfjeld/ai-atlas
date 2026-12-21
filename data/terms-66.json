@@ -1,0 +1,51 @@
+[
+  {
+    "id": "MLD-1391",
+    "term": "Schema-directed document field extraction",
+    "definition": "Extracting the requested typed fields, nested records and relevant values from a document using an explicit target schema rather than transcribing the full page or returning arbitrary fields.",
+    "topic": "Computer vision and multimodal learning",
+    "level": "Intermediate",
+    "example": "Given an invoice image, return its invoice number, due date, total and an array of line items, using null for an absent requested field rather than guessing.",
+    "caveat": "Schema-valid JSON does not guarantee correct or complete extraction. Check field values, missing values, repeated records and source evidence; unseen layouts and poor scans can degrade results.",
+    "reference_url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
+    "notes": "Established document-information-extraction task, not a newly invented technique or synonym for generic structured output. Glean (2021) addressed schema-based extraction; ExtractBench (2026) measures newer schema-guided systems. The November 4 Dharma report illustrates a specialized model, not independent validation.",
+    "aliases": [
+      "Schema-guided extraction",
+      "Schema-conditioned extraction"
+    ],
+    "tags": [
+      "DL",
+      "SLM",
+      "LLM",
+      "Vision",
+      "Multimodal"
+    ],
+    "stages": [
+      "Data",
+      "Inference",
+      "Evaluation",
+      "Deployment"
+    ],
+    "related_ids": [
+      "MLD-0329",
+      "MLD-0847",
+      "MLD-1179",
+      "MLD-0494",
+      "MLD-0386",
+      "MLD-0405"
+    ],
+    "related": [
+      "Document understanding",
+      "Optical character recognition",
+      "Structured output",
+      "Grounding",
+      "Exact match",
+      "F1 score"
+    ],
+    "source_ids": [
+      "SDFE-DHARMA-2026",
+      "SDFE-EXTRACTBENCH-2026",
+      "SDFE-GLEAN-2021"
+    ]
+  }
+]

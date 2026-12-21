@@ -6452,6 +6452,53 @@
       "production_workflow_run_id": 50781250785,
       "githack_workflow_run_id": 50781250791,
       "verification_scope": "Exact main 1b774b1d0cc40597694bf5f9d36f9a0796bf953f passed Cloudflare workflow 50781250785 (production job 156717094424): 663 exact HTTP assets per hostname on three hosts and 9,138 PASS log entries. Catalog/GitHack workflow 50781250791 passed. Independently verified edition SHA-256 53d8a8f9b50eabec37475901d739a1d869b899e4c82596a8e0fe659158e348a3 and source batch SHA-256 e8f6ae539c87d7b7a02f2b4ecc2cac6ef5657f524c999c3a2ac6154705896e63. Direct public retrieval unavailable; certification relies on exact-commit hosted verification."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "17f1b0ac5d90e0bf3848fce1ec8e1c90e7883a24",
+      "source_batch_path": "daily-queue/batches/2026-11-07-atlas-daily-20261107-recovery-20261107T142133z.json",
+      "source_batch_sha256": "9560ee475c10351e4ff0b64de236a320d084383685e52d92ff67bc61d4899f2b",
+      "source_batch_bytes": 37216,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261107-recovery-20261107T142133z",
+      "edition_date": "2026-12-21",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_technology_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "batch_id": "catalog-publication-20261221-schema-directed-document-field-extraction",
+      "status": "one_term_prepared_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-21-v4",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:schema-directed-extraction:2026-11-07"
+      ],
+      "accepted_term_ids": [
+        "MLD-1391"
+      ],
+      "review_notes": "Exact November 7 staging SHA-256 independently matched; all 1,390 canonical names and aliases screened. Dharma first-party report, ExtractBench primary abstract and Glean primary abstract reviewed. No independent experiment. Pending production verification.",
+      "publication_history": [
+        {
+          "edition": "2026-12-21-v4",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-21T11:33:15Z",
+          "note": "Candidate SHA-256 0023fef83affc540869370e15ef404b12971404a96035ce5315d07fb82f7a356 (11264 UTF-8 bytes); prior verified clock retained."
+        }
+      ]
     }
   ]
 }

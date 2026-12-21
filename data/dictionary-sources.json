@@ -1279,5 +1279,26 @@
     "url": "https://proceedings.mlr.press/v202/leviathan23a.html",
     "kind": "Primary research paper",
     "review_status": "Reviewed 2026-12-21; primary abstract checked"
+  },
+  {
+    "id": "SDFE-DHARMA-2026",
+    "title": "Dharma-AI — Dharma Field Extractor (November 4, 2026)",
+    "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
+    "kind": "First-party technical report",
+    "review_status": "Reviewed 2026-12-21; primary abstract or first-party technical report checked; no independent experimental validation"
+  },
+  {
+    "id": "SDFE-EXTRACTBENCH-2026",
+    "title": "Zhang et al. — ExtractBench: A Benchmark for Schema-Guided Enterprise Document Extraction (2026)",
+    "url": "https://arxiv.org/abs/2607.29677",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-21; primary abstract or first-party technical report checked; no independent experimental validation"
+  },
+  {
+    "id": "SDFE-GLEAN-2021",
+    "title": "Tata et al. — Glean: Structured Extractions from Templatic Documents (2021)",
+    "url": "https://research.google/pubs/glean-structured-extractions-from-templatic-documents/",
+    "kind": "Primary research paper",
+    "review_status": "Reviewed 2026-12-21; primary abstract or first-party technical report checked; no independent experimental validation"
   }
 ]

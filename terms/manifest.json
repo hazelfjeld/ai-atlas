@@ -1641,7 +1641,7 @@
   },
   "MLD-0329": {
     "path": "terms/MLD-0329-document-understanding.html",
-    "sha256": "44e3e7db9b7f75749b2d00d110f0850754281364f4a5264da4e74e985c08f8c1",
+    "sha256": "5693261ddfda33245a1078f96cda77e3de1b8ce72bf2cee2f63f56a752548f7f",
     "expanded": false
   },
   "MLD-0330": {
@@ -1926,7 +1926,7 @@
   },
   "MLD-0386": {
     "path": "terms/MLD-0386-exact-match.html",
-    "sha256": "c4121bc56e97da6984a6b05b9459794222c8801b64993e7e8dd2a9a97cfa091f",
+    "sha256": "4acbfa8e90e49751ba315c3e6349a0969b343d6a6ba380449dfcaa79d992ce15",
     "expanded": true
   },
   "MLD-0387": {
@@ -2021,7 +2021,7 @@
   },
   "MLD-0405": {
     "path": "terms/MLD-0405-f1-score.html",
-    "sha256": "90462359360cbbbe5fbfdf77399a492819ce005a04fbab48ce588aaf2bc8fef0",
+    "sha256": "19020b7da87a2df382c5a7bc41b03cdd5d68b35ce8c5725b394d2a6e44d98de1",
     "expanded": false
   },
   "MLD-0406": {
@@ -2466,7 +2466,7 @@
   },
   "MLD-0494": {
     "path": "terms/MLD-0494-grounding.html",
-    "sha256": "e5e68ea6f1f0c7bd9bb9b1103e5689e496cf333df75c44603caa0bab81557359",
+    "sha256": "352fa17fb59cb7bfe86f2541d9ce326a1c04f608fc51cba357ba2d894e92cd5e",
     "expanded": false
   },
   "MLD-0495": {
@@ -4231,7 +4231,7 @@
   },
   "MLD-0847": {
     "path": "terms/MLD-0847-optical-character-recognition.html",
-    "sha256": "ccd74aaa89d637079d76ca0556ad539e23b74c2bab6b5634bc4a9f9a00ed488f",
+    "sha256": "cafd45e47da6765dd3ea792766876a838e4c2391e5f1f14fac952c7af98ce2ad",
     "expanded": false
   },
   "MLD-0848": {
@@ -5891,7 +5891,7 @@
   },
   "MLD-1179": {
     "path": "terms/MLD-1179-structured-output.html",
-    "sha256": "d9ec02f369768d3dab39a8b839a97459f6951c11a3c6c87acffb28fdbb472526",
+    "sha256": "0d2c8b6bcfa890dd5422f7216d5b1beba147df1de4d0f7112c71e53e53897a23",
     "expanded": true
   },
   "MLD-1180": {
@@ -6947,6 +6947,11 @@
   "MLD-1390": {
     "path": "terms/MLD-1390-mixture-of-features-attention.html",
     "sha256": "5a31df7457f14230ab7d4857995d4d543bf8c0defd8ca1a8c6e3ee1448286fd8",
+    "expanded": true
+  },
+  "MLD-1391": {
+    "path": "terms/MLD-1391-schema-directed-document-field-extraction.html",
+    "sha256": "c239f94c4bb77d66f3578755920ffc9f57ce397fc96738c856e05ba4c03af626",
     "expanded": true
   }
 }

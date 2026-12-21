@@ -889,9 +889,17 @@
       "bytes": 8610,
       "sha256": "53d8a8f9b50eabec37475901d739a1d869b899e4c82596a8e0fe659158e348a3",
       "published_at": "2026-12-21T09:37:04Z"
+    },
+    {
+      "date": "2026-12-21",
+      "revision": 4,
+      "path": "data/daily/editions/2026-12-21-v4.json",
+      "bytes": 11264,
+      "sha256": "0023fef83affc540869370e15ef404b12971404a96035ce5315d07fb82f7a356",
+      "published_at": "2026-12-21T11:33:15Z"
     }
   ],
   "last_successful_publish_at": "2026-12-21T11:27:33Z",
-  "status": "edition_revision_3_production_verified",
-  "coverage_note": "2026-12-21 v3: catalog-only addition of Mixture-of-features attention. No new collection; production-verified through HTTP, hosted browser and GitHack for 1b774b1d0cc40597694bf5f9d36f9a0796bf953f."
+  "status": "edition_revision_4_pending_production_verification",
+  "coverage_note": "2026-12-21 v4: catalog-only addition of Schema-directed document field extraction. No new collection; prior verified publication clock retained pending production verification."
 }

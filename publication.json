@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1390,
+    "terms": 1391,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -635,6 +635,13 @@
         "sha256": "8be6cb77f1065a1c229ee42b549357a31a7b4254b3c18593a7e823280d27bfb1",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-66.json",
+        "bytes": 1903,
+        "sha256": "42d447076c57b66302b8f80d6dbbe0a168ab979ac1b8d72305000c595770d9f8",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -646,8 +653,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 50829,
-      "sha256": "49732ca7072c5f09dd11cf4e412a5e8666b5842991073a7f40a905353a874142"
+      "bytes": 51998,
+      "sha256": "2e306d3980b6099ae5a9587029688555e394a860328197bd0f74cc10cdaceed4"
     },
     {
       "path": "data/technology-sources.json",
@@ -702,10 +709,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1390,
-    "linked_term_count": 1390,
-    "detailed_page_count": 102,
-    "editorially_reviewed_guide_count": 102,
+    "imported_term_count": 1391,
+    "linked_term_count": 1391,
+    "detailed_page_count": 103,
+    "editorially_reviewed_guide_count": 103,
     "reviewed_on": "2026-12-21",
     "page_manifest": "terms/manifest.json"
   },
@@ -1088,6 +1095,13 @@
         "date_added": "2026-12-21",
         "source_checked_on": "2026-12-21",
         "review_scope": "Exact November 20 staging SHA-256 verified; all 1,389 canonical names and aliases screened. DNeo primary abstract and available sections 4.1/4.3 excerpts, DFlash and speculative decoding primary abstracts reviewed. No independent experiment. Pending production verification."
+      },
+      {
+        "id": "MLD-1391",
+        "source_proposal_id": "term-proposal:schema-directed-extraction:2026-11-07",
+        "date_added": "2026-12-21",
+        "source_checked_on": "2026-12-21",
+        "review_scope": "Exact November 7 staging SHA-256 independently matched; all 1,390 canonical names and aliases screened. Dharma first-party report, ExtractBench primary abstract and Glean primary abstract reviewed. No independent experiment. Pending production verification."
       }
     ]
   }
