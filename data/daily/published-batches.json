@@ -6147,6 +6147,53 @@
       "production_workflow_run_id": 50702461067,
       "githack_workflow_run_id": 50702461121,
       "verification_scope": "Exact main 58e4dbeddf8ee4ce5c1755ce73807103eafb6c5e passed Cloudflare workflow 50702461067 (production job 156459914234): 648 exact HTTP assets per hostname on three hosts and 9,128 PASS log entries. Catalog/GitHack workflow 50702461121 passed. Independently recomputed edition SHA-256 33544e83718ac49022560493fbd5524662855807e1e7aa8b12110326234dd0e4 (39323 UTF-8 bytes) and original source batch SHA-256 95e331ee5cb8044ecc0baaf34ff85765559bf9186bb0eba3be52b774f0e1ce2f (41402 UTF-8 bytes). Direct public retrieval unavailable; certification relies on exact-commit hosted verification."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "f95cff0ab40d40f5074c33501b9cf221db780222",
+      "source_batch_path": "daily-queue/batches/2026-12-20-atlas-daily-20261220-143641z-catchup-a.json",
+      "source_batch_sha256": "95e331ee5cb8044ecc0baaf34ff85765559bf9186bb0eba3be52b774f0e1ce2f",
+      "source_batch_bytes": 41402,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261220-143641z-catchup-a",
+      "edition_date": "2026-12-20",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_technology_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "batch_id": "catalog-publication-20261220-joint-discrete-diffusion",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-20-v8",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:joint-discrete-diffusion:2026-12-18"
+      ],
+      "accepted_term_ids": [
+        "MLD-1386"
+      ],
+      "review_notes": "Exact original staging batch SHA-256 independently matched; canonical names and aliases and primary preprint and implementation reviewed. Earlier reports and terms retained; no new collection.",
+      "publication_history": [
+        {
+          "edition": "2026-12-20-v8",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-21T02:31:24Z",
+          "note": "Candidate SHA-256 d442630ec51ca2bc9827358c1c9323ab73891909e6b6450899642d42a3f6d2c5 (40484 UTF-8 bytes); previous verified clock retained."
+        }
+      ]
     }
   ]
 }

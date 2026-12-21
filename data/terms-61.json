@@ -1,0 +1,48 @@
+[
+  {
+    "id": "MLD-1386",
+    "term": "Joint discrete diffusion",
+    "definition": "A specific discrete diffusion language-model decoding method that samples masked tokens jointly using a lightweight conditional random field on a frozen backbone, rather than drawing each token independently within a denoising step.",
+    "topic": "Decoding and inference behavior",
+    "level": "Advanced",
+    "example": "When two masked positions form a phrase, pairwise compatibility can make mutually consistent choices more probable while preserving parallel generation.",
+    "caveat": "A linear-chain model represents local pairwise dependence, not arbitrary joint dependencies. Actual speed depends on the backbone, sequence length, reveal schedule and inference implementation.",
+    "reference_url": "https://arxiv.org/abs/2612.29437",
+    "notes": "Specific research method, not a synonym for all discrete diffusion. The preprint was submitted December 17, 2026; the collector lists December 18 as public listing date. Performance is author-reported and not independently reproduced.",
+    "aliases": [
+      "JoDD",
+      "Joint discrete diffusion (JoDD)"
+    ],
+    "tags": [
+      "DL",
+      "SLM",
+      "LLM",
+      "Inference"
+    ],
+    "stages": [
+      "Training",
+      "Inference",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0311",
+      "MLD-0312",
+      "MLD-0702",
+      "MLD-0344",
+      "MLD-0369",
+      "MLD-1355"
+    ],
+    "related": [
+      "Diffusion model",
+      "Diffusion sampler",
+      "Masked language modeling",
+      "Dynamic programming",
+      "Entropy",
+      "Single-forward self-speculative decoding"
+    ],
+    "source_ids": [
+      "JODD-2026-PREPRINT",
+      "JODD-2026-CODE"
+    ]
+  }
+]

@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1385,
+    "terms": 1386,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -600,6 +600,13 @@
         "sha256": "0894187de284adc2e09e3642a238846f1e15216c6dacf8c8aaa92dc96769195b",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-61.json",
+        "bytes": 1742,
+        "sha256": "b708d97e1fa5b6a00e4c9e6b48b57d7ad615de04989212c83224ce72f3a04a82",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -611,8 +618,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 45847,
-      "sha256": "06789d5552ddd7193ca8dcbbb17a42fcf6cc2ed03af2c6f46b6051c7639bfbda"
+      "bytes": 46464,
+      "sha256": "5cb25a458e010e5be3b923fa366b3e208ce1badf1d0494a474b445f33c5cede4"
     },
     {
       "path": "data/technology-sources.json",
@@ -667,10 +674,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1385,
-    "linked_term_count": 1385,
-    "detailed_page_count": 97,
-    "editorially_reviewed_guide_count": 97,
+    "imported_term_count": 1386,
+    "linked_term_count": 1386,
+    "detailed_page_count": 98,
+    "editorially_reviewed_guide_count": 98,
     "reviewed_on": "2026-12-20",
     "page_manifest": "terms/manifest.json"
   },
@@ -1018,6 +1025,13 @@
         "date_added": "2026-12-20",
         "source_checked_on": "2026-12-20",
         "review_scope": "Exact staging batch SHA-256 matched; 1,384 canonical terms and aliases screened. Established information-theory references and FOCUS primary preprint reviewed. No independent experiment. Pending production verification."
+      },
+      {
+        "id": "MLD-1386",
+        "source_proposal_id": "term-proposal:joint-discrete-diffusion:2026-12-18",
+        "date_added": "2026-12-20",
+        "source_checked_on": "2026-12-20",
+        "review_scope": "Exact original staging batch SHA-256 independently matched; all 1,385 canonical terms and aliases screened. Primary preprint and author implementation reviewed. No independent performance validation. Pending production verification."
       }
     ]
   }

@@ -1181,5 +1181,19 @@
     "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/pages/lecture-notes/",
     "kind": "Formal documentation or academic lecture notes",
     "review_status": "Reviewed 2026-12-20; no independent experimental validation"
+  },
+  {
+    "id": "JODD-2026-PREPRINT",
+    "title": "Bjerregaard and Winther — Joint Discrete Diffusion (submitted 17 December 2026)",
+    "url": "https://arxiv.org/abs/2612.29437",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-20; no independent experimental validation"
+  },
+  {
+    "id": "JODD-2026-CODE",
+    "title": "Authors’ implementation — Joint Discrete Diffusion",
+    "url": "https://github.com/yhsure/joint-discrete-diffusion",
+    "kind": "Author implementation documentation",
+    "review_status": "Reviewed 2026-12-20; no independent experimental validation"
   }
 ]

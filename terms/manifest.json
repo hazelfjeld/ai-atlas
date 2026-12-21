@@ -1551,12 +1551,12 @@
   },
   "MLD-0311": {
     "path": "terms/MLD-0311-diffusion-model.html",
-    "sha256": "f04b672c20f971c9408beb39f653412eef5968acd1dcbcadf1b9a4440ab8bed2",
+    "sha256": "3cc76286f09b4a1fab509a5992fa731af0493a4fcf3b98fd12e1cf86008f9eb1",
     "expanded": false
   },
   "MLD-0312": {
     "path": "terms/MLD-0312-diffusion-sampler.html",
-    "sha256": "0c4b1d4c23975a6702a7720983ef8e7df1d25e8af01c258c96ea2159589cecbb",
+    "sha256": "14fa4055b754fe48c3d538da38aa2f7f5b6658bcc082696e50fa7c11c40d2d6e",
     "expanded": false
   },
   "MLD-0313": {
@@ -1716,7 +1716,7 @@
   },
   "MLD-0344": {
     "path": "terms/MLD-0344-dynamic-programming.html",
-    "sha256": "ec2657f7d4fa49de21f44cdff7e39770f08bc9099c9cf1ba2a91d85ee119ddb9",
+    "sha256": "f79d6116ffbfccacd356ad623c0c33a3da281ec84e2629acdd4f5df19451f211",
     "expanded": false
   },
   "MLD-0345": {
@@ -1841,7 +1841,7 @@
   },
   "MLD-0369": {
     "path": "terms/MLD-0369-entropy.html",
-    "sha256": "6d13238bf1d9e26ff341335151c4265a45388389f3e5fc6694d8f35f4336c53d",
+    "sha256": "f7f50880837cd16fa0db6eb8507c4f73bcc329b3de654f00d2bbd9587a1cb84a",
     "expanded": false
   },
   "MLD-0370": {
@@ -3506,7 +3506,7 @@
   },
   "MLD-0702": {
     "path": "terms/MLD-0702-masked-language-modeling.html",
-    "sha256": "afbb2585077b03a0285592ebb86d845fc2e2bc4b179e603f63704a05d5205089",
+    "sha256": "f1391caf17dfc0d5e028640d0df04255e2bebc1e791b68094684d5cb99feeb9c",
     "expanded": false
   },
   "MLD-0703": {
@@ -6771,7 +6771,7 @@
   },
   "MLD-1355": {
     "path": "terms/MLD-1355-single-forward-self-speculative-decoding.html",
-    "sha256": "bf905252290e2fa41fafded0e63f85ffdeafed5a6da5184902ceba57108262ee",
+    "sha256": "07dc5f920e0365be26c7f5d9f2289962632518bc02874c91893d0eb5ffe22a3c",
     "expanded": true
   },
   "MLD-1356": {
@@ -6922,6 +6922,11 @@
   "MLD-1385": {
     "path": "terms/MLD-1385-conditional-mutual-information.html",
     "sha256": "d7d8bbc3fbd3fa8f87bbf090c0df6531195e058dfdd1703a4119723fe0c0eacd",
+    "expanded": true
+  },
+  "MLD-1386": {
+    "path": "terms/MLD-1386-joint-discrete-diffusion.html",
+    "sha256": "7c9341c5b947509e334a1b27dee1bef84af944e99022452a3a10e0cc0d380dc4",
     "expanded": true
   }
 }

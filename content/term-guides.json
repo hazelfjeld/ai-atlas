@@ -4829,5 +4829,49 @@
         "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/pages/lecture-notes/"
       ]
     ]
+  },
+  "MLD-1386": {
+    "reviewed_on": "2026-12-20",
+    "prerequisites": [
+      "MLD-0311",
+      "MLD-0312",
+      "MLD-0344"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Joint discrete diffusion (JoDD) is a method for coordinating multiple missing-token choices in one diffusion denoising step. A conventional factorized decoder can have good per-position predictions but combine them into an implausible sequence. JoDD adds a small learned structured head rather than replacing the pretrained diffusion network."
+      ],
+      [
+        "How it works",
+        "Treat the backbone token probabilities as unary factors and multiply them by positive compatibility factors for neighboring token pairs. Divide the resulting sequence weight by the partition function to define a probability distribution. A low-rank contextual factorization avoids constructing dense vocabulary-by-vocabulary transition matrices. Forward-backward dynamic programming and backward sampling give exact probabilities and samples under the chain model; exactness refers to this model, not to the true language distribution."
+      ],
+      [
+        "Training and when to use it",
+        "The reveal-all objective jointly scores the masked positions during training, supplying supervision for dependencies that small reveal sets can miss. A learned head can then be evaluated with several denoising budgets. This is relevant when using a diffusion language model to generate many tokens per step, especially if reducing the number of steps causes incoherent combinations."
+      ],
+      [
+        "Worked example",
+        "Illustrative two-position calculation, not a measured JoDD result: assume each position independently assigns probability 0.5 to A and B. Independent sampling gives AA, AB, BA and BB each probability 0.25. Multiply the weights for AA and BB by four while leaving the other weights unchanged. Normalizing produces probabilities 0.4, 0.1, 0.1 and 0.4. The probability of a matching pair rises from 0.5 to 0.8, even though each position still has a marginal probability of 0.5 for A."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The chain factorization is tractable but limits direct interactions to neighboring positions. Global context can enter the factors via the backbone, but arbitrary sequence-wide constraints are not guaranteed. Head inference, sampling kernels and memory traffic add overhead. A head trained for one backbone may not transfer to another; hardware and workload affect throughput."
+      ],
+      [
+        "How to evaluate",
+        "The authors report approximately 1.9× throughput with fewer denoising steps in their text experiments across four backbones and about 1.2× at matched accuracy for math and code. These are their benchmark results, not universal speed guarantees. Compare identical backbones, token budgets and entropy or task accuracy, and report end-to-end latency including head and sampler overhead. Include independent sampling at multiple step counts and evaluate failure cases."
+      ]
+    ],
+    "citations": [
+      [
+        "Bjerregaard and Winther — Joint Discrete Diffusion (submitted 17 December 2026)",
+        "https://arxiv.org/abs/2612.29437"
+      ],
+      [
+        "Authors’ implementation — Joint Discrete Diffusion",
+        "https://github.com/yhsure/joint-discrete-diffusion"
+      ]
+    ]
   }
 }

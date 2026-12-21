@@ -849,9 +849,17 @@
       "bytes": 39323,
       "sha256": "33544e83718ac49022560493fbd5524662855807e1e7aa8b12110326234dd0e4",
       "published_at": "2026-12-20T23:28:59Z"
+    },
+    {
+      "date": "2026-12-20",
+      "revision": 8,
+      "path": "data/daily/editions/2026-12-20-v8.json",
+      "bytes": 40484,
+      "sha256": "d442630ec51ca2bc9827358c1c9323ab73891909e6b6450899642d42a3f6d2c5",
+      "published_at": "2026-12-21T02:31:24Z"
     }
   ],
   "last_successful_publish_at": "2026-12-21T01:15:42Z",
-  "status": "edition_revision_7_production_verified",
-  "coverage_note": "2026-12-20 v7: catalog-only addition of Conditional mutual information; eleven earlier verified catch-up reports and five earlier Atlas terms retained. No new collection; production verified."
+  "status": "edition_revision_8_pending_production_verification",
+  "coverage_note": "2026-12-20 v8: catalog-only addition of Joint discrete diffusion; eleven earlier verified catch-up reports and six earlier Atlas terms retained. No new collection; pending exact Cloudflare/GitHack/browser checks. Last verified clock unchanged."
 }
