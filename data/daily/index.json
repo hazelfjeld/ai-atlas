@@ -923,7 +923,7 @@
       "published_at": "2026-12-21T17:30:55Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-21T16:04:49Z",
-  "status": "edition_revision_7_pending_production_verification",
-  "coverage_note": "2026-12-21 v7: agent-aware KV-cache retention added to the candidate catalog; 12 previously reviewed news reports retained unchanged from verified revision 6. No new collection; prior verified publication clock retained pending production verification."
+  "last_successful_publish_at": "2026-12-21T19:09:26Z",
+  "status": "edition_revision_7_production_verified",
+  "coverage_note": "2026-12-21 v7: agent-aware KV-cache retention production-verified; all 12 reviewed news reports retained unchanged from revision 6. No new collection."
 }
