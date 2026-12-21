@@ -1,0 +1,50 @@
+[
+  {
+    "id": "MLD-1393",
+    "term": "Agent-aware KV-cache retention",
+    "definition": "An inference cache policy that uses agent execution state, such as active branches, suspended tasks and context compaction, to decide which attention key-value blocks to retain or evict in anticipation of reuse.",
+    "topic": "Systems and efficient execution",
+    "level": "Advanced",
+    "example": "A subagent waiting on a tool retains its reusable prefix while a compacted, unreferenced branch becomes an eviction candidate.",
+    "caveat": "Execution-state signals may be stale or unavailable. Retention consumes memory and may add metadata, coordination or transfer overhead; benefits depend on workload and must preserve tenant isolation and live references.",
+    "reference_url": "https://arxiv.org/abs/2611.12304",
+    "notes": "Distinct from prefix matching, KV-cache quantization and distributed cache tiers: this is a retention and eviction policy informed by agent lifecycle or workflow state.",
+    "aliases": [
+      "Agent-aware KV eviction",
+      "Agent-aware KV retention"
+    ],
+    "tags": [
+      "DL",
+      "LLM",
+      "SLM",
+      "Systems",
+      "Agents"
+    ],
+    "stages": [
+      "Inference",
+      "Deployment",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0605",
+      "MLD-0935",
+      "MLD-1379",
+      "MLD-1382",
+      "MLD-0315",
+      "MLD-0934"
+    ],
+    "related": [
+      "Key-value cache",
+      "Prefix caching",
+      "Agent harness",
+      "Distributed KV cache tier",
+      "Disaggregated serving",
+      "Prefill"
+    ],
+    "source_ids": [
+      "AKVR-EVOLVING-2026",
+      "AKVR-KVTETHER-2026",
+      "AKVR-KVFLOW-2025"
+    ]
+  }
+]

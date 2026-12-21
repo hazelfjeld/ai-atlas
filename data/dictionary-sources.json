@@ -1321,5 +1321,26 @@
     "url": "https://huggingface.co/myboker/Concertina-2.27B",
     "kind": "First-party model documentation",
     "review_status": "Reviewed 2026-12-21; primary abstract or first-party documentation checked; no independent experimental validation"
+  },
+  {
+    "id": "AKVR-EVOLVING-2026",
+    "title": "Evolving Infra (2026) — agent-aware infrastructure",
+    "url": "https://arxiv.org/abs/2611.12304",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-21; primary paper or abstract checked; no independent experimental validation"
+  },
+  {
+    "id": "AKVR-KVTETHER-2026",
+    "title": "KVTether (2026) — lifecycle-aware KV cache management",
+    "url": "https://arxiv.org/abs/2609.39819",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-21; primary paper or abstract checked; no independent experimental validation"
+  },
+  {
+    "id": "AKVR-KVFLOW-2025",
+    "title": "KVFlow (2025) — workflow-aware KV cache management",
+    "url": "https://arxiv.org/abs/2507.07400",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-21; primary paper or abstract checked; no independent experimental validation"
   }
 ]

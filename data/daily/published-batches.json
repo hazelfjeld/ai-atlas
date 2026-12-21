@@ -6661,6 +6661,53 @@
       "production_workflow_run_id": 50834399712,
       "githack_workflow_run_id": 50834399786,
       "verification_scope": "Exact main 4fdfa2878e59b5016b6797c0a2327346d573bcca passed Cloudflare workflow 50834399712 (production job 156899570002), including actual production assets, caching, cross-page navigation, guided-tour readability and games, with 9,136 PASS log entries. Catalog/GitHack workflow 50834399786 passed (816 Node tests, exact GitHack bytes including v6). Independently matched immutable edition and source-batch SHA-256 and byte counts. Direct public retrieval unavailable; certification relies on exact-commit hosted checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "34d005a5553e654007145d7982d8db100cc375aa",
+      "source_batch_path": "daily-queue/batches/2026-11-10-atlas-daily-20261110-20261110141757944-a.json",
+      "source_batch_sha256": "8c2ac34c15f9bacb9a0b7981188f32796696cf90c941f43ae4c3eac0b152a1b0",
+      "source_batch_bytes": 32020,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261110-20261110141757944-a",
+      "edition_date": "2026-12-21",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_technology_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "batch_id": "catalog-publication-20261221-agent-aware-kv-cache-retention",
+      "status": "one_term_prepared_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-21-v7",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:agent-aware-kv-retention:2026-11-10"
+      ],
+      "accepted_term_ids": [
+        "MLD-1393"
+      ],
+      "review_notes": "Exact November 10 staging SHA-256 independently matched; 1,392 canonical names and aliases screened. Evolving Infra primary paper and KVTether and KVFlow primary abstracts reviewed. No independent experiment. Pending production verification.",
+      "publication_history": [
+        {
+          "edition": "2026-12-21-v7",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-21T17:30:55Z",
+          "note": "Candidate SHA-256 5d2bda095e84ad646bc08085fbb48923a46ff06871a161ef8218b0c07b414d1c (42396 UTF-8 bytes); verified revision 6 preserved; prior verified clock retained."
+        }
+      ]
     }
   ]
 }

@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1392,
+    "terms": 1393,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -649,6 +649,13 @@
         "sha256": "7257ca3bfce905600c9ab4b787324e9faf40930a2d086cbc66a204582f768371",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-68.json",
+        "bytes": 1692,
+        "sha256": "0be49b0417f8161298709b8cfe626e1291ea8e964883d51349dae347811e1ffc",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -660,8 +667,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 53040,
-      "sha256": "e83c4cc265fc8bf5389266569f218787f7b0869d18b38e79f0c03a6fa60788b1"
+      "bytes": 53989,
+      "sha256": "a7fe508bc53cd03911a122fabbdbedf8024874a0b1713a9ed6f28bab4d48b3ac"
     },
     {
       "path": "data/technology-sources.json",
@@ -716,10 +723,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1392,
-    "linked_term_count": 1392,
-    "detailed_page_count": 104,
-    "editorially_reviewed_guide_count": 104,
+    "imported_term_count": 1393,
+    "linked_term_count": 1393,
+    "detailed_page_count": 105,
+    "editorially_reviewed_guide_count": 105,
     "reviewed_on": "2026-12-21",
     "page_manifest": "terms/manifest.json"
   },
@@ -1116,6 +1123,13 @@
         "date_added": "2026-12-21",
         "source_checked_on": "2026-12-21",
         "review_scope": "Exact November 17 staging SHA-256 independently matched; 1,391 canonical names and aliases screened. Concertina primary preprint abstract, author code documentation and model card reviewed. No independent experiment. Pending production verification."
+      },
+      {
+        "id": "MLD-1393",
+        "source_proposal_id": "term-proposal:agent-aware-kv-retention:2026-11-10",
+        "date_added": "2026-12-21",
+        "source_checked_on": "2026-12-21",
+        "review_scope": "Exact November 10 staging SHA-256 independently matched; 1,392 canonical names and aliases screened. Evolving Infra primary paper and KVTether and KVFlow primary abstracts reviewed. No independent experiment. Pending production verification."
       }
     ]
   }

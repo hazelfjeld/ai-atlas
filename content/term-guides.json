@@ -5161,5 +5161,53 @@
         "https://huggingface.co/myboker/Concertina-2.27B"
       ]
     ]
+  },
+  "MLD-1393": {
+    "reviewed_on": "2026-12-21",
+    "prerequisites": [
+      "MLD-0605",
+      "MLD-0935",
+      "MLD-1379"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Agent-aware KV-cache retention is an inference-serving policy for keeping attention keys and values likely to be reused by a later agent step. Unlike least-recently-used eviction, it can distinguish a temporarily idle agent from a finished or compacted branch. It does not change attention mathematics or guarantee a cache hit."
+      ],
+      [
+        "How it works",
+        "Track lifecycle events such as branch creation, suspension, completion, compaction and migration. In Evolving Infra, active branch references help identify cache blocks still useful to live execution; unreferenced blocks can be prioritized for eviction. KVTether uses agent lifecycle information, while KVFlow uses workflow scheduling information. Policies can combine these signals with recency, memory budgets and expected reuse. Shared references and consistency across cache locations must be handled correctly."
+      ],
+      [
+        "When to use it",
+        "Consider this policy when workloads include tool waits, multi-agent workflows, shared prefixes or repeated context compaction and memory is constrained. Compare against recency-based retention with the same cache capacity, model, routing and workload. For short independent requests with little reuse, extra tracking may not pay for itself."
+      ],
+      [
+        "Worked example",
+        "Illustrative example: two cached prefixes each occupy 4 GiB. Prefix A belongs to a suspended subagent waiting for a tool. Prefix B belongs to a recently compacted branch and has no remaining live references. If 4 GiB must be reclaimed, a lifecycle-aware policy can evict B instead of A even when A was accessed less recently. Resuming A can then avoid recomputing its retained prefix, assuming it still matches the request and is available. This example is not a measured speedup."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Execution-state signals may be stale or unavailable. Retention consumes memory and may add metadata, coordination or transfer overhead; benefits depend on workload and must preserve tenant isolation and live references. Reference counts and lifecycle signals need timely updates. Eviction and retention decisions must respect correctness, memory pressure and isolation; agent metadata is not authorization to reuse another tenant’s cached data. A cache tier or quantization scheme can complement this policy without being synonymous with it."
+      ],
+      [
+        "How to evaluate",
+        "Replay representative agent traces against LRU and other baselines. Measure token-weighted prefix hits, time to first token, prefill compute, cache bytes, eviction rates, transfer bytes, metadata overhead and tail latency. Control cache capacity, routing, compaction and concurrency; separately ablate lifecycle and workflow signals. The cited systems are research implementations, not independent validation of a universal speedup."
+      ]
+    ],
+    "citations": [
+      [
+        "Evolving Infra (2026) — agent-aware infrastructure",
+        "https://arxiv.org/abs/2611.12304"
+      ],
+      [
+        "KVTether (2026) — lifecycle-aware KV cache management",
+        "https://arxiv.org/abs/2609.39819"
+      ],
+      [
+        "KVFlow (2025) — workflow-aware KV cache management",
+        "https://arxiv.org/abs/2507.07400"
+      ]
+    ]
   }
 }

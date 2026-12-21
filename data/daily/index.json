@@ -913,9 +913,17 @@
       "bytes": 40929,
       "sha256": "49d8e98960a453ffeb74e3bf0b5f3d77b9ac80cac9837b4e003e5cefb2b3e3b4",
       "published_at": "2026-12-21T15:26:00Z"
+    },
+    {
+      "date": "2026-12-21",
+      "revision": 7,
+      "path": "data/daily/editions/2026-12-21-v7.json",
+      "bytes": 42396,
+      "sha256": "5d2bda095e84ad646bc08085fbb48923a46ff06871a161ef8218b0c07b414d1c",
+      "published_at": "2026-12-21T17:30:55Z"
     }
   ],
   "last_successful_publish_at": "2026-12-21T16:04:49Z",
-  "status": "edition_revision_6_production_verified",
-  "coverage_note": "2026-12-21 v6: 12 source-reviewed news records (9 same-day and 3 catch-up), retaining five previously integrated concepts. One news item and three catalog proposals remain deferred. Production-verified through HTTP, hosted browser and GitHack for 4fdfa2878e59b5016b6797c0a2327346d573bcca."
+  "status": "edition_revision_7_pending_production_verification",
+  "coverage_note": "2026-12-21 v7: agent-aware KV-cache retention added to the candidate catalog; 12 previously reviewed news reports retained unchanged from verified revision 6. No new collection; prior verified publication clock retained pending production verification."
 }

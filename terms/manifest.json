@@ -1571,7 +1571,7 @@
   },
   "MLD-0315": {
     "path": "terms/MLD-0315-disaggregated-serving.html",
-    "sha256": "293504282580109a4ef4ce4d041630cd5c17d96f99cae36b503c95ae56c99815",
+    "sha256": "09d60e4240e6c08e28781ec1384ac6922da4656263e474f60e81b08182c3aaa8",
     "expanded": false
   },
   "MLD-0316": {
@@ -3021,7 +3021,7 @@
   },
   "MLD-0605": {
     "path": "terms/MLD-0605-key-value-cache.html",
-    "sha256": "ae1448713d401c460e475269b0cd57fbb5f523ba09b4248c21da2b58c1c308cb",
+    "sha256": "669c64043bd4e9a18cdc8bf4b967181bebdfaf90c025158ea2fd9557cea926f4",
     "expanded": false
   },
   "MLD-0606": {
@@ -4666,12 +4666,12 @@
   },
   "MLD-0934": {
     "path": "terms/MLD-0934-prefill.html",
-    "sha256": "b07579cf66741fa18eb04a6e633c67ef72e855c1c928550f77062529e0a21c71",
+    "sha256": "72218907e1f833690ec159198dcddfc59ac4e3a3dd9face70094b93a27f51b63",
     "expanded": false
   },
   "MLD-0935": {
     "path": "terms/MLD-0935-prefix-caching.html",
-    "sha256": "0ca795355151d3cc363df5bf2196d611cf262b5f5a53b331138e85acc7e7fbd4",
+    "sha256": "2e504c5fd00c0abcb3f2e4c33b237d705670a7cf5fe0a71f5dbae763cace87d0",
     "expanded": false
   },
   "MLD-0936": {
@@ -6891,7 +6891,7 @@
   },
   "MLD-1379": {
     "path": "terms/MLD-1379-agent-harness.html",
-    "sha256": "1e19b1dfe3c2bf47b25227a42a6d23bd8e8ba3973de13ac9158da6775c767475",
+    "sha256": "10cd3814d8416f4828eb83a05d3bdcb598c4a1e162403d53a1060ad9be2aa383",
     "expanded": true
   },
   "MLD-1380": {
@@ -6906,7 +6906,7 @@
   },
   "MLD-1382": {
     "path": "terms/MLD-1382-distributed-kv-cache-tier.html",
-    "sha256": "0804b2f3158e86b003b6f66571eede72c6a8650043dc0e1b27b5e4f788178970",
+    "sha256": "c3c2fe295eb453a0862c931d2ce9536060629ec6ad3fa40e7cd106a883a90ac5",
     "expanded": true
   },
   "MLD-1383": {
@@ -6957,6 +6957,11 @@
   "MLD-1392": {
     "path": "terms/MLD-1392-layer-folding-distillation.html",
     "sha256": "3545f7aaa772e8befe981564d9af7ee1a9a21805261acc777af312a561a1c085",
+    "expanded": true
+  },
+  "MLD-1393": {
+    "path": "terms/MLD-1393-agent-aware-kv-cache-retention.html",
+    "sha256": "712b602adacd246bf376f7ec859d74fd4b2fa8217aa88e6c4a513382c6482bef",
     "expanded": true
   }
 }
