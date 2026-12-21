@@ -883,7 +883,7 @@
       "published_at": "2026-12-21T07:59:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-21T07:12:47Z",
-  "status": "edition_revision_2_pending_production_verification",
-  "coverage_note": "2026-12-21 v2: catalog-only addition of Hidden-dimension sparse attention. No fresh news collection; pending production verification. Last verified clock retained."
+  "last_successful_publish_at": "2026-12-21T09:23:25Z",
+  "status": "edition_revision_2_production_verified",
+  "coverage_note": "2026-12-21 v2: catalog-only addition of Hidden-dimension sparse attention. No new collection; production-verified through HTTP, hosted browser and GitHack for bcee0b05e15a017bbf4c068355615e6d5f96599b."
 }
