@@ -200,6 +200,7 @@ const viewInfo={technologies:['BUILD WITH INTENT','A technology for the problem.
 function filterDef(v){const rows=sets[v]||[];if(v==='technologies')return [['section','Section',unique(rows,'section')],['execution','Execution',unique(rows,'execution')],['evidence','Evidence',unique(rows,'evidence_status')]];if(v==='dictionary')return [['topic','Primary topic',['Techniques',...unique(rows,'topic')]],['level','Level',unique(rows,'level')],['tag','Field',unique(rows,'tags')]];if(v==='safety')return [['kind','Record type',unique(rows,'kind')],['tag','Safety topic',unique(rows,'tags')],['sort','Order',['Latest update','First disclosure','Title']]];if(v==='papers')return [['tag','Research topic',unique(rows,'tags')],['review','Review status',unique(rows,'review_status')],['sort','Order',['Newest first','Oldest first','Recently revised','Title']]];if(v==='playbooks')return [['tag','Field / problem',unique(rows,'tags')]];return [['source','Source',unique(rows,'source_id')]];}
 function filtersHTML(v){return filterDef(v).map(([key,label,options])=>`<label>${label}<select data-filter="${key}" aria-label="${E(label)}">${key==='sort'?'':`<option value="">All ${E(label.toLowerCase())}</option>`}${options.map(x=>`<option value="${E(x)}" ${state[key]===x?'selected':''}>${E(x)}</option>`).join('')}</select></label>`).join('');}
 function dictionaryMonthNotice(){
+ conceptMonth=C.monthlyConceptAdditions(D.terms,D.publication);
  const {dates,label}=conceptMonth;
  const active=state.added==='this-month';
  const title=`New concepts this month (${dates.size.toLocaleString('en-US')})`;
@@ -256,7 +257,6 @@ function route(){
   const previousQuery = state.q || '';
   if(disposeGames){disposeGames();disposeGames=null;}
   parse();
-  if(view==='dictionary')conceptMonth=C.monthlyConceptAdditions(D.terms,D.publication);
   /* atlas-search-query-recovery:begin */
   if (typeof window.atlasSyncDiscoverSearchQuery === 'function') {
     window.atlasSyncDiscoverSearchQuery(view, state.q || '');
