@@ -154,3 +154,13 @@ test('Technology and Playbooks reuse source-faithful native preview cards before
   }
  }
 });
+
+// Keep the human-readable fallback date and total aligned with the same verified
+// news edition as its immutable source cards; never imply the three cards are all reports.
+test('native news preview heading and report count identify the verified edition',()=>{
+ const block=h.slice(h.indexOf('<section class="site-static-fallback" id="scriptfree-daily-archive"'),h.indexOf('<p class="status" id="edition-status"'));
+ const date=new Date(edition.edition_date+'T12:00:00Z');
+ const label=new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric',timeZone:'UTC'}).format(date);
+ assert.ok(block.includes('<h2>'+label+' reviewed reports</h2>'));
+ assert.ok(block.includes('production-verified '+label+', '+date.getUTCFullYear()+' edition ('+edition.news.length+' reports total)'));
+});
