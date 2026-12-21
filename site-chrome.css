@@ -2632,6 +2632,7 @@ body:has(> .site-chrome.demo-site-chrome) > main > .quick-intro > p:not([class])
    stable when filters reduce the results; do not alter print or detail grids. */
 @media screen{
   :is(.app-shell .discovery-grid,
+      .app-shell #collection.grid,
       .tech-shell #tech-results,
       .playbook-shell #playbook-results,
       .shell:has(> .site-chrome.research-site-chrome) #results){
