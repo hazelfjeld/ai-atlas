@@ -875,7 +875,7 @@
       "published_at": "2026-12-21T06:34:27Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-21T06:08:41Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-21 v1: catalog-only addition of Non-verbal vocalization recognition. No new collection; production verification pending. Last verified clock unchanged."
+  "last_successful_publish_at": "2026-12-21T07:12:47Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-21 v1: catalog-only addition of Non-verbal vocalization recognition. No new collection; production-verified through HTTP, hosted browser and GitHack for 60cf6b071c211918d3fd0a3c3fb0fb498faa126c."
 }
