@@ -5209,5 +5209,49 @@
         "https://arxiv.org/abs/2507.07400"
       ]
     ]
+  },
+  "MLD-1394": {
+    "reviewed_on": "2026-12-21",
+    "prerequisites": [
+      "MLD-0142",
+      "MLD-0845",
+      "MLD-0137"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Sequential calibration asks whether probabilities announced before outcomes are observed agree with empirical frequencies along a stream. For binary outcomes, predictions near 0.7 should be followed by positives around 70% of the time in the relevant group. Unlike a calibration map fitted once on a held-out dataset, the sequential protocol restricts the forecaster to information available before each outcome."
+      ],
+      [
+        "How it works",
+        "At round t, emit a probability p_t in [0,1], then observe binary outcome y_t. For each discrete forecast value p, accumulate the signed residual sum of y_t minus p over rounds assigned to that value. A common cumulative calibration score sums the absolute residual across values. Dividing by the number of rounds gives a normalized score; bins are a practical approximation for continuous probabilities. Foster and Vohra established asymptotic calibration using randomized forecasts. Noarov’s 2026 preprint studies a minimax cumulative L1 error rate and an anytime randomized forecaster under the specified adversarial protocol."
+      ],
+      [
+        "When to use it",
+        "Use sequential calibration when predictions are issued continuously and labels arrive later, such as streaming classifiers, rolling demand forecasts and risk monitors. Record forecast and label timestamps so that updates never use future observations. If a fixed offline test distribution is the only requirement, held-out calibration metrics may be simpler."
+      ],
+      [
+        "Worked example",
+        "Illustrative example: a model predicts p=0.7 in 40 rounds. If 24 positives arrive, the observed rate is 24/40=0.6, the absolute bin discrepancy is 0.1 and the cumulative absolute residual for that bin is |24 - 40×0.7|=4. If there are 28 positives the discrepancy is zero. In a two-bin report, add each bin’s absolute residual before dividing by the total number of labeled forecasts; do not cancel opposite signed errors across bins."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Calibration does not imply discrimination, sharpness or low prediction loss. Delayed feedback, finite bins, drift and the adversary model affect what can be measured or guaranteed. A constant base-rate forecast can be calibrated without being informative. Randomization and adversary timing matter for theoretical guarantees, while practical implementations may use smoothing and minimum bin counts. The 2026 paper reports bounds on the minimax exponent, not a universal empirical accuracy gain."
+      ],
+      [
+        "How to evaluate",
+        "Replay forecasts chronologically with an explicit feedback delay, compare a fixed calibrator and an online baseline, and report normalized cumulative calibration discrepancy, bin support, Brier score and a discrimination metric. Keep a separate held-out stream for tuning. Examine performance during shifts and on meaningful subgroups; do not interpret a sparsely populated bin as strong evidence."
+      ]
+    ],
+    "citations": [
+      [
+        "Foster and Vohra (1998) — Asymptotic calibration",
+        "https://academic.oup.com/biomet/article-abstract/85/2/379/298827"
+      ],
+      [
+        "Noarov (2026) — Optimal Sequential Calibration",
+        "https://arxiv.org/abs/2612.31356"
+      ]
+    ]
   }
 }

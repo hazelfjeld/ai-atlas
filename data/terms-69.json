@@ -1,0 +1,46 @@
+[
+  {
+    "id": "MLD-1394",
+    "term": "Sequential calibration",
+    "definition": "Probability calibration for sequential forecasts, made before their outcomes are observed, measured by the agreement between forecast probabilities and empirical outcome frequencies over the prediction stream.",
+    "topic": "Evaluation metrics and uncertainty",
+    "level": "Advanced",
+    "example": "Of 40 streaming binary predictions made at probability 0.7, 28 positives give zero calibration discrepancy for that bin; 24 positives give a 0.1 discrepancy.",
+    "caveat": "Calibration does not imply discrimination, sharpness or low prediction loss. Delayed feedback, finite bins, drift and the adversary model affect what can be measured or guaranteed.",
+    "reference_url": "https://academic.oup.com/biomet/article-abstract/85/2/379/298827",
+    "notes": "A sequential, nonanticipating forecasting protocol, distinct from fitting a static held-out calibration map. An established concept, not a new December 2026 invention.",
+    "aliases": [
+      "Online calibration",
+      "Sequential probability calibration"
+    ],
+    "tags": [
+      "ML",
+      "DL",
+      "LLM",
+      "Statistics"
+    ],
+    "stages": [
+      "Evaluation",
+      "Inference",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0142",
+      "MLD-0389",
+      "MLD-0845",
+      "MLD-0137",
+      "MLD-0441"
+    ],
+    "related": [
+      "Calibration",
+      "Expected calibration error",
+      "Online learning",
+      "Brier score",
+      "Forecasting"
+    ],
+    "source_ids": [
+      "SEQCAL-FV-1998",
+      "SEQCAL-NOAROV-2026"
+    ]
+  }
+]

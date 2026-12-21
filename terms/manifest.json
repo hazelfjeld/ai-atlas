@@ -681,7 +681,7 @@
   },
   "MLD-0137": {
     "path": "terms/MLD-0137-brier-score.html",
-    "sha256": "aab1e82af1441103e36f6088893aa8e47b9917a793760fd1493d34c950629dc7",
+    "sha256": "8fcdaabf4d19760856cc66f39cc368c133272fdfcddd396577ff033a8e316491",
     "expanded": false
   },
   "MLD-0138": {
@@ -706,7 +706,7 @@
   },
   "MLD-0142": {
     "path": "terms/MLD-0142-calibration.html",
-    "sha256": "11aa117af1de69a5b2b1ce866de78377cf80f055ee3c25a6e38e4d635c9abbf4",
+    "sha256": "7aebb6fce4dc9aacf5735f7b517e9a7c9f48d1141cb2ee58bbaca1ba96a17cf0",
     "expanded": true
   },
   "MLD-0143": {
@@ -1941,7 +1941,7 @@
   },
   "MLD-0389": {
     "path": "terms/MLD-0389-expected-calibration-error.html",
-    "sha256": "110339258d982be79e38d13804480c9f04242c495263bb8e4d490811b17323ce",
+    "sha256": "abc4ab957eb6ae23ae183fca9d2fa49eace89d867056cf49a82e650e2d0e27a1",
     "expanded": true
   },
   "MLD-0390": {
@@ -2201,7 +2201,7 @@
   },
   "MLD-0441": {
     "path": "terms/MLD-0441-forecasting.html",
-    "sha256": "e9cc4a5cd626765b675997279fd0696767510dbc315822b6bccd2b2f2c98cd10",
+    "sha256": "670342fecd79ff67528da433e750659d5d9831f99fcaa64d8f8252145ebc6020",
     "expanded": false
   },
   "MLD-0442": {
@@ -4221,7 +4221,7 @@
   },
   "MLD-0845": {
     "path": "terms/MLD-0845-online-learning.html",
-    "sha256": "be74952759768961fd48b8449f470b45e8a2e49f6ae6dceac41e4b57fd48dd49",
+    "sha256": "ab4a0cccb4c6a689e3eb836ee58e12f1c11046528e26505339ab5a3dccd9ea03",
     "expanded": false
   },
   "MLD-0846": {
@@ -6962,6 +6962,11 @@
   "MLD-1393": {
     "path": "terms/MLD-1393-agent-aware-kv-cache-retention.html",
     "sha256": "712b602adacd246bf376f7ec859d74fd4b2fa8217aa88e6c4a513382c6482bef",
+    "expanded": true
+  },
+  "MLD-1394": {
+    "path": "terms/MLD-1394-sequential-calibration.html",
+    "sha256": "c08a1e6ae86a23b7de5f76d5d55124079e403d3540d85796fe203230b2fbd985",
     "expanded": true
   }
 }

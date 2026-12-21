@@ -6722,6 +6722,53 @@
       "production_workflow_run_id": 50869705661,
       "githack_workflow_run_id": 50869705678,
       "verification_scope": "Exact main 2b970f6bc20b00ea7d36e08988d68012dcba6185 passed Cloudflare workflow 50869705661 (production job 157023042495), including actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 50869705678 passed exact-commit catalog and GitHack checks. Downloaded exact source artifact and independently matched revision 7 and revision 6 SHA-256; all 12 previous news records unchanged. Direct public retrieval unavailable; certification relies on exact-commit hosted verification."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "0b80dd10038cab27095234f2da94f82476604937",
+      "source_batch_path": "daily-queue/batches/2026-12-21-atlas-daily-20261221-144115z-source-review-a.json",
+      "source_batch_sha256": "d931a917f5fa834438492f13a89d4c5b069b205333b2e6564f8b8e5e91921caf",
+      "source_batch_bytes": 45216,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261221-144115z-source-review-a",
+      "edition_date": "2026-12-21",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_technology_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "batch_id": "catalog-publication-20261221-sequential-calibration",
+      "status": "one_term_prepared_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-21-v8",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:sequential-calibration"
+      ],
+      "accepted_term_ids": [
+        "MLD-1394"
+      ],
+      "review_notes": "Exact December 21 staging SHA-256 independently matched; all 1,393 canonical names and aliases screened. Foster–Vohra journal abstract and Noarov primary preprint abstract checked. No independent experiment. Pending production verification.",
+      "publication_history": [
+        {
+          "edition": "2026-12-21-v8",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-21T19:34:00Z",
+          "note": "Candidate SHA-256 cfa1a5de4eb1df942c22d88fcd6fc73f1df21cf48241d6c5c6e68cc7b95372b0 (43843 UTF-8 bytes); verified revision 7 preserved; prior verified clock retained."
+        }
+      ]
     }
   ]
 }

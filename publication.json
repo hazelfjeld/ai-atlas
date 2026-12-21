@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1393,
+    "terms": 1394,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -656,6 +656,13 @@
         "sha256": "0be49b0417f8161298709b8cfe626e1291ea8e964883d51349dae347811e1ffc",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-69.json",
+        "bytes": 1618,
+        "sha256": "f7f09a24439ca43de37d2c8dfde8e7c4a6c407d878df8c9b2b3516afc999e16f",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -667,8 +674,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 53989,
-      "sha256": "a7fe508bc53cd03911a122fabbdbedf8024874a0b1713a9ed6f28bab4d48b3ac"
+      "bytes": 54623,
+      "sha256": "2893bc87abd5ba65977a62b38a0912cb9bfa162c4e53e131877388163347bfb2"
     },
     {
       "path": "data/technology-sources.json",
@@ -723,10 +730,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1393,
-    "linked_term_count": 1393,
-    "detailed_page_count": 105,
-    "editorially_reviewed_guide_count": 105,
+    "imported_term_count": 1394,
+    "linked_term_count": 1394,
+    "detailed_page_count": 106,
+    "editorially_reviewed_guide_count": 106,
     "reviewed_on": "2026-12-21",
     "page_manifest": "terms/manifest.json"
   },
@@ -1130,6 +1137,13 @@
         "date_added": "2026-12-21",
         "source_checked_on": "2026-12-21",
         "review_scope": "Exact November 10 staging SHA-256 independently matched; 1,392 canonical names and aliases screened. Evolving Infra primary paper and KVTether and KVFlow primary abstracts reviewed. No independent experiment. Pending production verification."
+      },
+      {
+        "id": "MLD-1394",
+        "source_proposal_id": "term-proposal:sequential-calibration",
+        "date_added": "2026-12-21",
+        "source_checked_on": "2026-12-21",
+        "review_scope": "Exact December 21 staging SHA-256 independently matched; all 1,393 canonical names and aliases screened. Foster\u2013Vohra journal abstract and Noarov primary preprint abstract checked. No independent experiment. Pending production verification."
       }
     ]
   }
