@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1391,
+    "terms": 1392,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -642,6 +642,13 @@
         "sha256": "42d447076c57b66302b8f80d6dbbe0a168ab979ac1b8d72305000c595770d9f8",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-67.json",
+        "bytes": 1841,
+        "sha256": "7257ca3bfce905600c9ab4b787324e9faf40930a2d086cbc66a204582f768371",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -653,8 +660,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 51998,
-      "sha256": "2e306d3980b6099ae5a9587029688555e394a860328197bd0f74cc10cdaceed4"
+      "bytes": 53040,
+      "sha256": "e83c4cc265fc8bf5389266569f218787f7b0869d18b38e79f0c03a6fa60788b1"
     },
     {
       "path": "data/technology-sources.json",
@@ -709,10 +716,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1391,
-    "linked_term_count": 1391,
-    "detailed_page_count": 103,
-    "editorially_reviewed_guide_count": 103,
+    "imported_term_count": 1392,
+    "linked_term_count": 1392,
+    "detailed_page_count": 104,
+    "editorially_reviewed_guide_count": 104,
     "reviewed_on": "2026-12-21",
     "page_manifest": "terms/manifest.json"
   },
@@ -1102,6 +1109,13 @@
         "date_added": "2026-12-21",
         "source_checked_on": "2026-12-21",
         "review_scope": "Exact November 7 staging SHA-256 independently matched; all 1,390 canonical names and aliases screened. Dharma first-party report, ExtractBench primary abstract and Glean primary abstract reviewed. No independent experiment. Pending production verification."
+      },
+      {
+        "id": "MLD-1392",
+        "source_proposal_id": "term-proposal:layer-folding-distillation:2026-11-17",
+        "date_added": "2026-12-21",
+        "source_checked_on": "2026-12-21",
+        "review_scope": "Exact November 17 staging SHA-256 independently matched; 1,391 canonical names and aliases screened. Concertina primary preprint abstract, author code documentation and model card reviewed. No independent experiment. Pending production verification."
       }
     ]
   }

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "MLD-1392",
+    "term": "Layer-folding distillation",
+    "definition": "A teacher-initialized compression method that replaces groups of adjacent pretrained layers with repeated applications of a shared block, retains step-specific corrections, and distills the resulting student to recover teacher behavior.",
+    "topic": "Distillation and model compression",
+    "level": "Advanced",
+    "example": "Fold two consecutive decoder blocks into a single shared block executed twice, initialize a low-rank correction from the difference between their original weights, then train the student against teacher outputs.",
+    "caveat": "Reduced parameter storage does not automatically reduce sequential computation or KV-cache size. Accuracy, latency and memory depend on the model, correction rank, routing and runtime.",
+    "reference_url": "https://arxiv.org/abs/2611.18113",
+    "notes": "Concertina is a specific November 13, 2026 implementation of teacher-initialized layer folding. Not synonymous with ordinary depth pruning, quantization, LoRA or all looped transformers. Reported results are not independently reproduced.",
+    "aliases": [
+      "Concertina layer folding",
+      "Teacher-weight layer folding"
+    ],
+    "tags": [
+      "DL",
+      "SLM",
+      "LLM",
+      "Training"
+    ],
+    "stages": [
+      "Training",
+      "Evaluation",
+      "Inference"
+    ],
+    "related_ids": [
+      "MLD-0607",
+      "MLD-1327",
+      "MLD-1378",
+      "MLD-0689",
+      "MLD-1125",
+      "MLD-0754"
+    ],
+    "related": [
+      "Knowledge distillation",
+      "Weight tying",
+      "Looped transformer",
+      "Low-rank approximation",
+      "Singular value decomposition",
+      "Model compression"
+    ],
+    "source_ids": [
+      "LFD-CONCERTINA-2026",
+      "LFD-CODE-2026",
+      "LFD-MODEL-2026"
+    ]
+  }
+]

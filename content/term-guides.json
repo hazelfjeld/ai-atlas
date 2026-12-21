@@ -5113,5 +5113,53 @@
         "https://research.google/pubs/glean-structured-extractions-from-templatic-documents/"
       ]
     ]
+  },
+  "MLD-1392": {
+    "reviewed_on": "2026-12-21",
+    "prerequisites": [
+      "MLD-0607",
+      "MLD-1327",
+      "MLD-1378"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Layer-folding distillation initializes a compressed student from a pretrained teacher instead of starting from random weights. Concertina retains the number of sequential block applications while reducing the number of distinct weight sets. This is a specific compression strategy within the broader family of recurrent-depth transformers."
+      ],
+      [
+        "How it works",
+        "Group adjacent teacher layers. For each linear map, reuse the first layer weight W as the shared base. For later steps, initialize a rank-r correction to the difference from that step’s original weight, using a truncated singular value decomposition. A token-dependent gate mixes corrections; step-specific normalization weights are preserved. Distill the folded student against the original teacher on a balanced corpus. The corrections are not generic task adapters: they approximate differences among pretrained layers."
+      ],
+      [
+        "When to use it",
+        "Consider this approach if weight memory constrains deployment and a pretrained teacher is available with permission to modify its weights. Compare against equally sized dense and weight-sharing students, standard distillation, quantization and pruning. If latency is the bottleneck, reducing effective depth or using faster kernels may be preferable."
+      ],
+      [
+        "Worked example",
+        "Illustrative parameter arithmetic: two 4096 × 4096 linear maps contain 33,554,432 weights in total. Reusing one map and adding a rank-64 correction requires 16,777,216 + 2 × 4096 × 64 = 17,301,504 weights, about 51.6% of the original pair, ignoring gates and biases. Both maps are still applied at two sequential steps, so this does not imply a 48.4% latency reduction."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "A low-rank residual may fail to capture differences between layers. Gating, repeated computation and custom inference support add complexity. KV-cache storage depends on effective attention depth rather than the number of distinct parameter blocks alone. The released Concertina model maintains the teacher’s effective depth and reports the same KV-cache size. Review custom model code before execution."
+      ],
+      [
+        "How to evaluate",
+        "The authors report a 2.27B student folded from Qwen3-4B and distilled on 22B tokens; they report 84% average relative retention across eight benchmarks. These are author-reported results, not a universal compression law. Measure task accuracy, calibration, weight bytes, cache bytes, prefill and decoding latency at matched settings. Ablate correction rank, token gating, folding group size and distillation data. Compare with the same teacher, tokenizer, data and inference precision where feasible."
+      ]
+    ],
+    "citations": [
+      [
+        "Zhang et al. — Folding Language Models into Themselves (2026)",
+        "https://arxiv.org/abs/2611.18113"
+      ],
+      [
+        "Concertina authors — method implementation",
+        "https://github.com/myboker/concertina"
+      ],
+      [
+        "Concertina authors — Concertina-2.27B model card",
+        "https://huggingface.co/myboker/Concertina-2.27B"
+      ]
+    ]
   }
 }

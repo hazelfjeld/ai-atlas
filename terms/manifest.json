@@ -3031,7 +3031,7 @@
   },
   "MLD-0607": {
     "path": "terms/MLD-0607-knowledge-distillation.html",
-    "sha256": "ea06d8eeae188a569554cb0df08f92ddad53897d1f9914317fe4df4e830861db",
+    "sha256": "c8a704a7aba236e61f2fb6428dedf8403f0f6e860dd9649bcecc95a5ab63951d",
     "expanded": false
   },
   "MLD-0608": {
@@ -3441,7 +3441,7 @@
   },
   "MLD-0689": {
     "path": "terms/MLD-0689-low-rank-approximation.html",
-    "sha256": "757ba26eb8d6c04cc9edb5632955e5c89eec2eda5284bf55b21d0d6629a44451",
+    "sha256": "5a751a9c96461fe845541846632d6a0184738ea0357600868f9faf4e91341a7d",
     "expanded": false
   },
   "MLD-0690": {
@@ -3766,7 +3766,7 @@
   },
   "MLD-0754": {
     "path": "terms/MLD-0754-model-compression.html",
-    "sha256": "e43479bd2fe8ae3cd0c07eefdcedb130cbc8323bd3145315da1b03df67bef159",
+    "sha256": "71952ba1bbbb7d42ac36b8b961991291267e9cea86332353b2e212e1514673c3",
     "expanded": false
   },
   "MLD-0755": {
@@ -5621,7 +5621,7 @@
   },
   "MLD-1125": {
     "path": "terms/MLD-1125-singular-value-decomposition.html",
-    "sha256": "0ae9a80f7c06b00e226164e1931893109e8bfaf07ea1cee6d1a108a5df1d4c1a",
+    "sha256": "acf4a87499476036b177ade9e71db36f63c5d81655891bebf627b0529670dce9",
     "expanded": false
   },
   "MLD-1126": {
@@ -6631,7 +6631,7 @@
   },
   "MLD-1327": {
     "path": "terms/MLD-1327-weight-tying.html",
-    "sha256": "9b28d56a81d095f000e5d02ed5da4d731ec908db342d5508b2fb22be301747ec",
+    "sha256": "231e94e8b242942ac231764554ed0e6648c7dae6cfc0a41fe90f545c586b975b",
     "expanded": false
   },
   "MLD-1328": {
@@ -6886,7 +6886,7 @@
   },
   "MLD-1378": {
     "path": "terms/MLD-1378-looped-transformer.html",
-    "sha256": "a1aec872d4ad254420424897c396b720f549432cbfc56a756d5b8c0bf71835f2",
+    "sha256": "77522b99dea8834ed5263893a23e22e4e6a830317f0db6f293adc8c5ac09fa56",
     "expanded": true
   },
   "MLD-1379": {
@@ -6952,6 +6952,11 @@
   "MLD-1391": {
     "path": "terms/MLD-1391-schema-directed-document-field-extraction.html",
     "sha256": "c239f94c4bb77d66f3578755920ffc9f57ce397fc96738c856e05ba4c03af626",
+    "expanded": true
+  },
+  "MLD-1392": {
+    "path": "terms/MLD-1392-layer-folding-distillation.html",
+    "sha256": "3545f7aaa772e8befe981564d9af7ee1a9a21805261acc777af312a561a1c085",
     "expanded": true
   }
 }

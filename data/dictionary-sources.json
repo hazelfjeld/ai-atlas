@@ -1300,5 +1300,26 @@
     "url": "https://research.google/pubs/glean-structured-extractions-from-templatic-documents/",
     "kind": "Primary research paper",
     "review_status": "Reviewed 2026-12-21; primary abstract or first-party technical report checked; no independent experimental validation"
+  },
+  {
+    "id": "LFD-CONCERTINA-2026",
+    "title": "Zhang et al. — Folding Language Models into Themselves (2026)",
+    "url": "https://arxiv.org/abs/2611.18113",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-21; primary abstract or first-party documentation checked; no independent experimental validation"
+  },
+  {
+    "id": "LFD-CODE-2026",
+    "title": "Concertina authors — method implementation",
+    "url": "https://github.com/myboker/concertina",
+    "kind": "First-party implementation documentation",
+    "review_status": "Reviewed 2026-12-21; primary abstract or first-party documentation checked; no independent experimental validation"
+  },
+  {
+    "id": "LFD-MODEL-2026",
+    "title": "Concertina authors — Concertina-2.27B model card",
+    "url": "https://huggingface.co/myboker/Concertina-2.27B",
+    "kind": "First-party model documentation",
+    "review_status": "Reviewed 2026-12-21; primary abstract or first-party documentation checked; no independent experimental validation"
   }
 ]

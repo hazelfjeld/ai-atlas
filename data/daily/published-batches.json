@@ -6513,6 +6513,53 @@
       "production_workflow_run_id": 50792642837,
       "githack_workflow_run_id": 50792642787,
       "verification_scope": "Exact main 14f21797449f73a5220255edecc804e1bf9d8c01 passed Cloudflare workflow 50792642837 (production job 156753991372): 666 exact HTTP assets per hostname on three hosts and 9,138 PASS log entries. Catalog/GitHack workflow 50792642787 passed. Independently verified edition SHA-256 0023fef83affc540869370e15ef404b12971404a96035ce5315d07fb82f7a356 and source batch SHA-256 9560ee475c10351e4ff0b64de236a320d084383685e52d92ff67bc61d4899f2b. Direct public retrieval unavailable; certification relies on exact-commit hosted verification."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "a0434a7e700d03bd36b393133e0e0ba8b05bf052",
+      "source_batch_path": "daily-queue/batches/2026-11-17-atlas-daily-20261117-bounded-0820ct-verified-relations-b.json",
+      "source_batch_sha256": "2a9db3de61d5d1f3d1735b914995f57e3938a16a08ab248645f6652e3c7c09a5",
+      "source_batch_bytes": 53783,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261117-bounded-0820ct-verified-relations-b",
+      "edition_date": "2026-12-21",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_technology_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "batch_id": "catalog-publication-20261221-layer-folding-distillation",
+      "status": "one_term_prepared_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-21-v5",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:layer-folding-distillation:2026-11-17"
+      ],
+      "accepted_term_ids": [
+        "MLD-1392"
+      ],
+      "review_notes": "Exact November 17 staging SHA-256 independently matched; 1,391 canonical names and aliases screened. Concertina primary preprint abstract, author code documentation and model card reviewed. No independent experiment. Pending production verification.",
+      "publication_history": [
+        {
+          "edition": "2026-12-21-v5",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-21T12:32:00Z",
+          "note": "Candidate SHA-256 76d354d7b6f7afec089f46edec71ba9b9149dfc1110a693838650f04f9cd39e5 (13834 UTF-8 bytes); prior verified clock retained."
+        }
+      ]
     }
   ]
 }
