@@ -6574,6 +6574,79 @@
       "production_workflow_run_id": 50812417363,
       "githack_workflow_run_id": 50812417488,
       "verification_scope": "Exact main d97f182865a1b59c6b7baf36d6bb18f0a0cfded4 passed Cloudflare workflow 50812417363 (production job 156823958731): 669 exact HTTP assets per hostname on three hosts and 9,138 PASS log entries. Catalog/GitHack workflow 50812417488 passed. Independently verified edition SHA-256 76d354d7b6f7afec089f46edec71ba9b9149dfc1110a693838650f04f9cd39e5 and source batch SHA-256 2a9db3de61d5d1f3d1735b914995f57e3938a16a08ab248645f6652e3c7c09a5. Direct public retrieval unavailable; certification relies on exact-commit hosted verification."
+    },
+    {
+      "batch_id": "atlas-daily-20261221-144115z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "0b80dd10038cab27095234f2da94f82476604937",
+      "source_batch_path": "daily-queue/batches/2026-12-21-atlas-daily-20261221-144115z-source-review-a.json",
+      "source_batch_sha256": "d931a917f5fa834438492f13a89d4c5b069b205333b2e6564f8b8e5e91921caf",
+      "source_batch_bytes": 45216,
+      "edition_date": "2026-12-21",
+      "validation_result": "independent_sha256_receipt_reconciliation_recent_archive_and_all_receipt_id_dedup_primary_sources",
+      "status": "partially_published_12_news_1_news_and_3_catalog_deferred_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-21-v6",
+      "accepted_news_ids": [
+        "ai-news-openai-eim1-goal-drift-2026-12-20",
+        "ai-news-us-senate-export-controls-modernization-2026-12-20",
+        "ai-news-harness-hub-oppi-2026-12-17",
+        "ai-news-ggml-org-llama-cpp-b13565",
+        "ai-news-arxiv-2612-31275",
+        "ai-news-arxiv-2612-31265",
+        "ai-news-arxiv-2612-31328",
+        "ai-news-arxiv-2612-31309",
+        "ai-news-arxiv-2612-31356",
+        "ai-news-arxiv-2612-31363",
+        "ai-news-arxiv-2612-31345",
+        "ai-news-arxiv-2612-31348"
+      ],
+      "source_news_ids": [
+        "ai-news:openai:eim1-goal-drift:2026-12-20",
+        "ai-news:us-senate:export-controls-modernization:2026-12-20",
+        "ai-news:harness-hub:oppi:2026-12-17",
+        "ai-news:ggml-org:llama.cpp:b13565",
+        "ai-news:arxiv:2612.31275",
+        "ai-news:arxiv:2612.31265",
+        "ai-news:arxiv:2612.31328",
+        "ai-news:arxiv:2612.31309",
+        "ai-news:arxiv:2612.31356",
+        "ai-news:arxiv:2612.31363",
+        "ai-news:arxiv:2612.31345",
+        "ai-news:arxiv:2612.31348"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [
+        "ai-news:modelscope:ms-swift-5.0:2026-12-21"
+      ],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:ms-swift-5.0:2026-12-21",
+        "term-proposal:sequential-calibration",
+        "term-proposal:quotaaccept:2026-12-18"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [],
+      "resolved_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 12,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 1,
+        "catalog_deferred": 3,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact SHA-256 and prior immutable edition checksum matched. 45 original receipts reconciled; all prior accepted/source IDs and latest editions December 15–20 checked. Primary reports, abstracts, dated category listings and release notes reviewed. MS-SWIFT news deferred: exact article inaccessible; official site dates earlier v5 release December 9. All three catalog proposals require canonical alias/guide/profile integration; exact name scan found no obvious manifest matches. Earlier agent-aware KV-cache retention candidate requires rebase onto this immutable edition and guided-tour readability fix; it remains unresolved. Preserve verified clock and no-JS headlines until production passes.",
+      "publication_history": [
+        {
+          "edition": "2026-12-21-v6",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-21T15:26:00Z",
+          "note": "Candidate SHA-256 49d8e98960a453ffeb74e3bf0b5f3d77b9ac80cac9837b4e003e5cefb2b3e3b4 (40929 UTF-8 bytes); prior verified clock retained."
+        }
+      ]
     }
   ]
 }
