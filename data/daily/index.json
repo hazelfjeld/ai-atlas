@@ -873,9 +873,17 @@
       "bytes": 3341,
       "sha256": "9cd8b251d7ac4199acaaa716f77c975818fc5f37e3127c6344d6ea8164cc7229",
       "published_at": "2026-12-21T06:34:27Z"
+    },
+    {
+      "date": "2026-12-21",
+      "revision": 2,
+      "path": "data/daily/editions/2026-12-21-v2.json",
+      "bytes": 5847,
+      "sha256": "70ea1573626357c31024dacfa6b7f6502a75c332fdc5a82199ac6a6b8fd4ab8a",
+      "published_at": "2026-12-21T07:59:00Z"
     }
   ],
   "last_successful_publish_at": "2026-12-21T07:12:47Z",
-  "status": "edition_revision_1_production_verified",
-  "coverage_note": "2026-12-21 v1: catalog-only addition of Non-verbal vocalization recognition. No new collection; production-verified through HTTP, hosted browser and GitHack for 60cf6b071c211918d3fd0a3c3fb0fb498faa126c."
+  "status": "edition_revision_2_pending_production_verification",
+  "coverage_note": "2026-12-21 v2: catalog-only addition of Hidden-dimension sparse attention. No fresh news collection; pending production verification. Last verified clock retained."
 }

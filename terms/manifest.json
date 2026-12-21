@@ -341,7 +341,7 @@
   },
   "MLD-0069": {
     "path": "terms/MLD-0069-attention-head.html",
-    "sha256": "8a87555f6e320b6aa458adf9312ca0bb4e529ea02e20b98e7598318795ae786c",
+    "sha256": "4e34523db3bc517155fe85e137864c1a3e17d89b17b555fbb98f4ae6470f72a2",
     "expanded": false
   },
   "MLD-0070": {
@@ -2161,7 +2161,7 @@
   },
   "MLD-0433": {
     "path": "terms/MLD-0433-flashattention.html",
-    "sha256": "f67956780cb0f840be6e2d447bd8783761c1d80be5713b191f5070f10d54f073",
+    "sha256": "612fbb3ccf3bc3b582da2675adebfd87bf858466b00d16d28eab7710b2fbb52f",
     "expanded": false
   },
   "MLD-0434": {
@@ -3021,7 +3021,7 @@
   },
   "MLD-0605": {
     "path": "terms/MLD-0605-key-value-cache.html",
-    "sha256": "d5d0648c280ae8d26ce9e6611bd1017b3ca3a3ff6f95a851a7a6a9449dbbb163",
+    "sha256": "ae1448713d401c460e475269b0cd57fbb5f523ba09b4248c21da2b58c1c308cb",
     "expanded": false
   },
   "MLD-0606": {
@@ -5296,7 +5296,7 @@
   },
   "MLD-1060": {
     "path": "terms/MLD-1060-rotary-position-embedding.html",
-    "sha256": "1139c76a1167ceb48ef23648b0230e51d5d58f04c1c55232dce6dd0257dd67df",
+    "sha256": "1f1b96ed4b1c9d4b215a1956de52264194b43ea670420016fdbb685c62884d68",
     "expanded": false
   },
   "MLD-1061": {
@@ -5396,7 +5396,7 @@
   },
   "MLD-1080": {
     "path": "terms/MLD-1080-scaled-dot-product-attention.html",
-    "sha256": "5eaeb7784dbd19edfc1633cb90c8417e7cb77d9ae0874d39752152ac165df519",
+    "sha256": "d807d2dc3ab1a19b9f64a9f81b940ed35f826cd24968a3c306837072162dc751",
     "expanded": false
   },
   "MLD-1081": {
@@ -5686,7 +5686,7 @@
   },
   "MLD-1138": {
     "path": "terms/MLD-1138-sparse-attention.html",
-    "sha256": "4ad9ff9d05a8b53be989ee3a407084aa58498d5f1309ea3f1d0d1d96abf93fd3",
+    "sha256": "6ff0368d7fcf01b37baaa479007bc624ca7b528da1ca467c90b5ea2595ae2e1e",
     "expanded": false
   },
   "MLD-1139": {
@@ -6937,6 +6937,11 @@
   "MLD-1388": {
     "path": "terms/MLD-1388-non-verbal-vocalization-recognition.html",
     "sha256": "1c43d09179a69a948d34aa294794070b6e7b1d79e0c3a72024b153af168c9d2b",
+    "expanded": true
+  },
+  "MLD-1389": {
+    "path": "terms/MLD-1389-hidden-dimension-sparse-attention.html",
+    "sha256": "e22de9f6e58a860d8eb92433605549d59e15387298151ab2bac0aab438d511d5",
     "expanded": true
   }
 }

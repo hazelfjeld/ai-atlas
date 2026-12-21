@@ -1237,5 +1237,26 @@
     "url": "https://huggingface.co/XingChen-AGI/Xing-Audio-NVVASR",
     "kind": "First-party model documentation",
     "review_status": "Reviewed 2026-12-21; primary abstract or model documentation reviewed, no independent experimental validation"
+  },
+  {
+    "id": "HISA-2026",
+    "title": "Borbely, Salzmann and Verscheure — HiSA: Sparsifying the Hidden Dimension of RoPE Attention in LLMs (2026)",
+    "url": "https://arxiv.org/abs/2611.26363",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-21; primary abstract and available paper excerpts checked, no independent experimental validation"
+  },
+  {
+    "id": "HISA-ROFORMER-2021",
+    "title": "Su et al. — RoFormer: Enhanced Transformer with Rotary Position Embedding (2021)",
+    "url": "https://arxiv.org/abs/2104.09864",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-21; primary abstract and available paper excerpts checked, no independent experimental validation"
+  },
+  {
+    "id": "HISA-FA3-2024",
+    "title": "Shah et al. — FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision (2024)",
+    "url": "https://arxiv.org/abs/2407.08608",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-21; primary abstract and available paper excerpts checked, no independent experimental validation"
   }
 ]

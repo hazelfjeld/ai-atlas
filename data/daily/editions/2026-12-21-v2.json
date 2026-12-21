@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-21",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-21T07:59:00Z",
+  "coverage": {
+    "start": "2026-12-21T06:28:00Z",
+    "end": "2026-12-21T07:59:00Z",
+    "status": "partial",
+    "note": "Atlas-only integration of deferred November 21 concepts; no fresh December 21 news collection was performed. Earlier source-qualified editions are preserved.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/2611.26000",
+        "publisher": "Xu et al. — Xing-Audio-NVVASR: Scaling and Refining Supervision for Joint Recognition of Speech and Non-Verbal Vocalizations (2026)",
+        "type": "Primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-21T06:34:27Z",
+        "method": "Primary abstract or first-party model card reviewed; no independent experiment."
+      },
+      {
+        "url": "https://arxiv.org/abs/2607.01563",
+        "publisher": "Yang et al. — Beyond Words: Towards Effective Modeling of Non-Verbal Vocalizations in ASR (2026)",
+        "type": "Primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-21T06:34:27Z",
+        "method": "Primary abstract or first-party model card reviewed; no independent experiment."
+      },
+      {
+        "url": "https://huggingface.co/XingChen-AGI/Xing-Audio-NVVASR",
+        "publisher": "XingChen-AGI — Xing-Audio-NVVASR model card",
+        "type": "First-party model documentation",
+        "status": "success",
+        "checked_at": "2026-12-21T06:34:27Z",
+        "method": "Primary abstract or first-party model card reviewed; no independent experiment."
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.26363",
+        "publisher": "Borbely, Salzmann and Verscheure — HiSA: Sparsifying the Hidden Dimension of RoPE Attention in LLMs (2026)",
+        "type": "Primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-21T07:59:00Z",
+        "method": "Primary abstracts and available paper excerpts checked; no independent experiment."
+      },
+      {
+        "url": "https://arxiv.org/abs/2104.09864",
+        "publisher": "Su et al. — RoFormer: Enhanced Transformer with Rotary Position Embedding (2021)",
+        "type": "Primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-21T07:59:00Z",
+        "method": "Primary abstracts and available paper excerpts checked; no independent experiment."
+      },
+      {
+        "url": "https://arxiv.org/abs/2407.08608",
+        "publisher": "Shah et al. — FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision (2024)",
+        "type": "Primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-21T07:59:00Z",
+        "method": "Primary abstracts and available paper excerpts checked; no independent experiment."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds non-verbal vocalization recognition and hidden-dimension sparse attention (HiSA), two source-reviewed techniques.",
+    "No fresh news was collected; earlier reviewed editions remain available."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1388",
+      "title": "Non-verbal vocalization recognition",
+      "summary": "Recognition and labeling of human vocal sounds other than lexical speech, such as laughter, crying, coughing or audible breaths, optionally alongside spoken words in an automatic transcript.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "Audio",
+        "ASR"
+      ],
+      "why_it_matters": "Preserves acoustic events in speech transcripts for accessibility, analysis and dataset curation.",
+      "caveat": "Event categories, counting rules and alignment vary by model and dataset. Inline tags indicate transcript-relative positions, not necessarily exact timestamps. Sounds alone cannot reliably establish emotion, intent or medical status.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2611.26000",
+      "publication_date": "2026-11-19",
+      "event_date": null,
+      "discovered_at": "2026-11-21T14:14:37.554Z",
+      "added_to_atlas_at": "2026-12-21T06:34:27Z",
+      "catalog_path": "terms/MLD-1388-non-verbal-vocalization-recognition.html",
+      "source_record_id": "term-proposal:nonverbal-vocalization-recognition:2026-11-21"
+    },
+    {
+      "id": "MLD-1389",
+      "title": "Hidden-dimension sparse attention",
+      "summary": "An attention method that omits selected feature-pair contributions to query-key scores rather than dropping entire token interactions. HiSA selects rotary position embedding frequency pairs using a fixed distance-dependent angle budget.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "Attention",
+        "Inference"
+      ],
+      "why_it_matters": "Provides a feature-axis alternative to token pruning in RoPE attention.",
+      "caveat": "HiSA changes attention scores and needs suitable training and kernels. Fewer query-key products do not imply an equal reduction in end-to-end compute, memory or latency.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2611.26363",
+      "publication_date": "2026-11-19",
+      "event_date": null,
+      "discovered_at": "2026-11-21T14:14:37.554Z",
+      "added_to_atlas_at": "2026-12-21T07:59:00Z",
+      "catalog_path": "terms/MLD-1389-hidden-dimension-sparse-attention.html",
+      "source_record_id": "term-proposal:hidden-dimension-sparse-attention:2026-11-21"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

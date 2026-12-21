@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 307,
-    "terms": 1388,
+    "terms": 1389,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -621,6 +621,13 @@
         "sha256": "997a3d1a82d9a37447b957c31ee9dd8e9e07867b710b35b43eccdb41e1fab342",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-64.json",
+        "bytes": 1803,
+        "sha256": "557bff34d10640fc09ba174d58f71b4fe623537a6391cca489a7a8896d10d8a4",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -632,8 +639,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 48674,
-      "sha256": "a9799e46cb7a9f0fcf17c367ad28b8c4a4dc44ec144811867bfed83b7fec4b55"
+      "bytes": 49804,
+      "sha256": "ea15ba54c7fecee56d69427d822732f410d32c1519913b05acd4e7ebb0a979de"
     },
     {
       "path": "data/technology-sources.json",
@@ -688,10 +695,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1388,
-    "linked_term_count": 1388,
-    "detailed_page_count": 100,
-    "editorially_reviewed_guide_count": 100,
+    "imported_term_count": 1389,
+    "linked_term_count": 1389,
+    "detailed_page_count": 101,
+    "editorially_reviewed_guide_count": 101,
     "reviewed_on": "2026-12-21",
     "page_manifest": "terms/manifest.json"
   },
@@ -1060,6 +1067,13 @@
         "date_added": "2026-12-21",
         "source_checked_on": "2026-12-21",
         "review_scope": "Exact November 21 staging batch SHA-256 verified; 1,387 canonical names and aliases screened. Two primary research abstracts and first-party model card reviewed. No independent experiment. Pending production verification."
+      },
+      {
+        "id": "MLD-1389",
+        "source_proposal_id": "term-proposal:hidden-dimension-sparse-attention:2026-11-21",
+        "date_added": "2026-12-21",
+        "source_checked_on": "2026-12-21",
+        "review_scope": "Exact November 21 staging SHA-256 matched; 1,388 canonical names and aliases screened. HiSA primary abstract and available paper excerpts, RoFormer and FlashAttention-3 primary abstracts reviewed. No independent experiment. Pending production verification."
       }
     ]
   }

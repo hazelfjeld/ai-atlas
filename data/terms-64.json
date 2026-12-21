@@ -1,0 +1,52 @@
+[
+  {
+    "id": "MLD-1389",
+    "term": "Hidden-dimension sparse attention",
+    "definition": "An attention method that omits selected feature-pair contributions to query-key scores rather than dropping entire token interactions. HiSA selects rotary position embedding frequency pairs using a fixed distance-dependent angle budget.",
+    "topic": "Sequence architectures and attention",
+    "level": "Advanced",
+    "example": "A distant key can retain a slowly rotating feature pair while faster-rotating pairs are omitted, reducing the work used to compute its attention score.",
+    "caveat": "HiSA changes attention scores and needs suitable training and kernels. Fewer query-key products do not imply an equal reduction in end-to-end compute, memory or latency.",
+    "reference_url": "https://arxiv.org/abs/2611.26363",
+    "notes": "HiSA is a particular position-dependent hidden-dimension sparsity method introduced in a November 19, 2026 preprint, not a synonym for all token-sparse or feature-pruning attention. Author results are not independently reproduced.",
+    "aliases": [
+      "Hidden Sparse Attention",
+      "HiSA",
+      "Feature-axis sparse attention"
+    ],
+    "tags": [
+      "DL",
+      "SLM",
+      "LLM",
+      "NLP",
+      "Attention",
+      "Efficiency"
+    ],
+    "stages": [
+      "Training",
+      "Inference",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0069",
+      "MLD-0433",
+      "MLD-0605",
+      "MLD-1060",
+      "MLD-1080",
+      "MLD-1138"
+    ],
+    "related": [
+      "Attention head",
+      "FlashAttention",
+      "Key-value cache",
+      "Rotary position embedding",
+      "Scaled dot-product attention",
+      "Sparse attention"
+    ],
+    "source_ids": [
+      "HISA-2026",
+      "HISA-ROFORMER-2021",
+      "HISA-FA3-2024"
+    ]
+  }
+]

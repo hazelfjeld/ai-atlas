@@ -4969,5 +4969,53 @@
         "https://huggingface.co/XingChen-AGI/Xing-Audio-NVVASR"
       ]
     ]
+  },
+  "MLD-1389": {
+    "reviewed_on": "2026-12-21",
+    "prerequisites": [
+      "MLD-1080",
+      "MLD-1060",
+      "MLD-1138"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Dense attention adds all feature contributions to a query-key score. Token-sparse attention skips selected keys altogether. Hidden-dimension sparsity instead keeps selected features for a key; the set may differ by distance. HiSA is a particular RoPE-based method, not a blanket term for every form of feature pruning."
+      ],
+      [
+        "How it works",
+        "RoPE groups coordinates into two-dimensional pairs with different angular frequencies. For a causal query at position i and key at j, HiSA retains pair l only when (i − j) times its angular frequency is below an angle budget. The retained rotated pair dot products are summed using the original head-width scaling. Query and key projections are unchanged. Each frequency pair has its own reach; beyond the longest reach, no score parts remain."
+      ],
+      [
+        "When to use it",
+        "Consider this approach when training or adapting RoPE-based language models for long-context inference. Position-only masks can be prepared without content-dependent routing. Evaluate it against dense attention, sliding-window attention and cache compression; it is not automatically a drop-in change to a pretrained checkpoint."
+      ],
+      [
+        "Worked example",
+        "Illustrative: four rotated feature-pair dot products are 3, 1, −2 and 4, listed from fast to slow frequency. If a distant key retains only the last two pairs, the unscaled score changes from 3 + 1 − 2 + 4 = 6 to −2 + 4 = 2. Two of four pair products are retained (50%). With head width 8 the scaled score becomes 2/√8 instead of 6/√8. This does not mean the full model runs twice as fast."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The original HiSA authors report retaining roughly one third of query-key products in tested from-scratch language models, and report improved loss, decoding speed and memory footprint with custom kernels. These are author-reported experiments, not independent benchmarks. Changing scores can harm retrieval or quality outside the tested distributions. Value aggregation, projections, MLPs and hardware overhead remain; savings depend on implementation, context and workload."
+      ],
+      [
+        "How to evaluate",
+        "Hold model size, training data, tokens and optimization constant. Measure validation loss and long-context retrieval alongside prefill/decode throughput, peak KV memory and wall-clock latency. Compare the actual number of retained score products separately from total FLOPs. Include a dense baseline and check whether any approximation or cache truncation changes correctness at long distances. Report model size, hardware, RoPE base, budget and kernel version."
+      ]
+    ],
+    "citations": [
+      [
+        "Borbely, Salzmann and Verscheure — HiSA: Sparsifying the Hidden Dimension of RoPE Attention in LLMs (2026)",
+        "https://arxiv.org/abs/2611.26363"
+      ],
+      [
+        "Su et al. — RoFormer: Enhanced Transformer with Rotary Position Embedding (2021)",
+        "https://arxiv.org/abs/2104.09864"
+      ],
+      [
+        "Shah et al. — FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision (2024)",
+        "https://arxiv.org/abs/2407.08608"
+      ]
+    ]
   }
 }
