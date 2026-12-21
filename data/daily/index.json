@@ -891,7 +891,7 @@
       "published_at": "2026-12-21T09:37:04Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-21T09:23:25Z",
-  "status": "edition_revision_3_pending_production_verification",
-  "coverage_note": "2026-12-21 v3: catalog-only addition of Mixture-of-features attention. No new collection; prior verified publication clock retained pending production verification."
+  "last_successful_publish_at": "2026-12-21T11:27:33Z",
+  "status": "edition_revision_3_production_verified",
+  "coverage_note": "2026-12-21 v3: catalog-only addition of Mixture-of-features attention. No new collection; production-verified through HTTP, hosted browser and GitHack for 1b774b1d0cc40597694bf5f9d36f9a0796bf953f."
 }
