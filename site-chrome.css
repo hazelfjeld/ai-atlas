@@ -1084,6 +1084,7 @@ body:has(.site-chrome) .tech-actions > div{
 /* atlas-shared-card-title-links:end */
 
 /* atlas-shared-primary-card-summary:begin */
+:root{--atlas-reading-sans:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 /* Use the existing archive's readable 14px/1.65 body rhythm across
    editorial cards. Only primary summaries change: details, metadata, tags,
    featured stories and evidence callouts keep their own density. */
@@ -1097,6 +1098,7 @@ body:has(.site-chrome) .tech-actions > div{
   font-size:14px;
   line-height:1.65;
   color:var(--muted);
+  font-family:var(--atlas-reading-sans);
 }
 /* atlas-shared-primary-card-summary:end */
 
@@ -2552,6 +2554,7 @@ body:has(> .site-chrome.demo-site-chrome) > main > .quick-intro > p:not([class])
   line-height:var(--atlas-reading-leading);
   margin-block:0 var(--atlas-reading-gap);
   overflow-wrap:anywhere;
+  font-family:var(--atlas-reading-sans);
 }
 :is(.term-shell > .profile-section,
     .term-shell > .detail-block,
