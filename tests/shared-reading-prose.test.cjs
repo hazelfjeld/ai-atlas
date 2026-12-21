@@ -50,12 +50,12 @@ test('daily summary and guided route introductions use the same narrative compon
   assert.equal((read('demo.html').match(/class="quick-intro"/g) || []).length, 2);
 });
 
-test('shared narrative and primary summaries use the Discover reading font while tour notes retain distinct density',()=>{
+test('shared narrative and primary summaries use the Discover reading font while the guided tour retains its presentation reading size',()=>{
   const summary=css.split('/* atlas-shared-primary-card-summary:begin */')[1].split('/* atlas-shared-primary-card-summary:end */')[0];
   const prose=css.split('/* atlas-shared-reading-prose:begin */')[1].split('/* atlas-shared-reading-prose:end */')[0];
   assert.match(summary,/--atlas-reading-sans:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif/);
   assert.match(summary,/font-family:var\(--atlas-reading-sans\)/);
   assert.match(prose,/font-family:var\(--atlas-reading-sans\)/);
-  assert.match(read('demo.html'),/article\.story-body>p:not\(h3\+p\)\{color:var\(--muted\);font-size:16px/);
-  assert.doesNotMatch(read('demo.html'),/article\.story-body>h3\+p\{/);
+  assert.match(read('demo.html'),/article\.story-body>p,article\.story-body>h3\+p\{color:var\(--muted\);font-size:16px;line-height:1\.65;margin:12px 0;font-family:var\(--atlas-reading-sans,system-ui,sans-serif\)\}/);
+  assert.doesNotMatch(read('demo.html'),/article\.story-body>p:not\(h3\+p\)/);
 });
