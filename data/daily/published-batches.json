@@ -6812,8 +6812,8 @@
         "technology_updated": 0
       },
       "batch_id": "catalog-publication-20261221-quotaaccept",
-      "status": "one_term_prepared_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "one_term_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-21-v9",
       "resolved_catalog_proposal_ids": [
         "term-proposal:quotaaccept:2026-12-18"
@@ -6828,8 +6828,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-21T21:33:34Z",
           "note": "Candidate SHA-256 831d2a42f37f8a329962fa757529be9aae5ffa845b62f92949fa3632ab34e0f2 (45387 UTF-8 bytes); verified revision 8 preserved; prior verified clock retained."
+        },
+        {
+          "edition": "2026-12-21-v9",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main f7d670d92e3b71609567c28f542b13b8a588ef74 passed Cloudflare workflow 50916258832 (production job 157179680084), including actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 50916258703 passed exact-commit catalog and GitHack checks. Independently matched revision 9 SHA-256 from exact tracked source artifact; revision 8 and all 12 news reports preserved. Direct public retrieval unavailable; certification relies on exact-commit hosted verification.",
+          "verified_at": "2026-12-21T23:07:05Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-21T23:07:05Z",
+      "production_verified_revision": 9,
+      "last_verified_at": "2026-12-21T23:07:05Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-21&revision=9",
+      "production_commit": "f7d670d92e3b71609567c28f542b13b8a588ef74",
+      "production_workflow_run_id": 50916258832,
+      "githack_workflow_run_id": 50916258703,
+      "verification_scope": "Exact main f7d670d92e3b71609567c28f542b13b8a588ef74 passed Cloudflare workflow 50916258832 (production job 157179680084), including actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 50916258703 passed exact-commit catalog and GitHack checks. Independently matched revision 9 SHA-256 from exact tracked source artifact; revision 8 and all 12 news reports preserved. Direct public retrieval unavailable; certification relies on exact-commit hosted verification."
     }
   ]
 }
