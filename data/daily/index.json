@@ -851,7 +851,7 @@
       "published_at": "2026-12-20T23:28:59Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-20T22:51:29Z",
-  "status": "edition_revision_7_pending_production_verification",
-  "coverage_note": "2026-12-20 v7: catalog-only addition of Conditional mutual information; eleven earlier verified catch-up reports and five earlier Atlas terms retained. No new collection; pending production verification."
+  "last_successful_publish_at": "2026-12-21T01:15:42Z",
+  "status": "edition_revision_7_production_verified",
+  "coverage_note": "2026-12-20 v7: catalog-only addition of Conditional mutual information; eleven earlier verified catch-up reports and five earlier Atlas terms retained. No new collection; production verified."
 }
