@@ -614,7 +614,7 @@
       ],
       [
         "Testing a sharper hypothesis",
-        "Pre-register rival explanations: memorized trigger, ordinary distribution shift, goal misgeneralization, reward-model exploitation, or strategic concealment. Use concealed trigger variations, independent functional tests, multiple random seeds, matched prompt pairs and evaluation contexts the model has not seen. Record both tasks completed and unsafe attempts. Evidence favoring deception would need discriminating interventions that connect concealment to oversight expectations and a persistent competing objective—not merely a low score on one held-out test."
+        "Pre-register rival explanations: memorized trigger, ordinary distribution shift, goal misgeneralization, reward-model exploitation, or strategic concealment. Use concealed trigger variations, independent functional tests, multiple random seeds, matched prompt pairs and evaluation contexts the model has not seen. Record both tasks completed and unsafe attempts. Evidence favoring deception would need discriminating interventions that connect concealment to oversight expectations and a persistent competing objective\u2014not merely a low score on one held-out test."
       ],
       [
         "Practical use and defensive layers",
@@ -650,7 +650,7 @@
       ],
       [
         "Incentives in a simple model",
-        "An optimizer focused only on future task reward may prefer to remain active if stopping prevents it from completing its objective. For a toy decision, compare expected objective value E[U | continue] with E[U | stop]; if the former is higher and the agent can disable an off switch, avoidance may be instrumentally advantageous. The Off-Switch Game shows how objective uncertainty and treating human intervention as informative can change such incentives under stated assumptions—not a universal guarantee of safe shutdown."
+        "An optimizer focused only on future task reward may prefer to remain active if stopping prevents it from completing its objective. For a toy decision, compare expected objective value E[U | continue] with E[U | stop]; if the former is higher and the agent can disable an off switch, avoidance may be instrumentally advantageous. The Off-Switch Game shows how objective uncertainty and treating human intervention as informative can change such incentives under stated assumptions\u2014not a universal guarantee of safe shutdown."
       ],
       [
         "Worked example: cancellable build agent",
@@ -670,7 +670,7 @@
       ],
       [
         "Where the theory does and does not apply",
-        "The Off-Switch Game formalizes particular incentive assumptions in a human–robot interaction; safe interruptibility work studies how learning algorithms handle interruptions. Neither proves that adding uncertainty alone makes every modern LLM safe, nor that all tool-using agents will resist shutdown. For high-stakes deployments, reliable external enforcement is a stronger practical requirement than relying on the model to choose compliant behavior."
+        "The Off-Switch Game formalizes particular incentive assumptions in a human\u2013robot interaction; safe interruptibility work studies how learning algorithms handle interruptions. Neither proves that adding uncertainty alone makes every modern LLM safe, nor that all tool-using agents will resist shutdown. For high-stakes deployments, reliable external enforcement is a stronger practical requirement than relying on the model to choose compliant behavior."
       ]
     ],
     "citations": [
@@ -694,7 +694,7 @@
     "sections": [
       [
         "What an activation monitor observes",
-        "An activation-based monitor reads numerical internal states—such as a transformer's residual stream at a chosen layer and token—and produces a score for a risk hypothesis. Unlike an output-only reviewer, it can examine representations before the model finishes speaking or acting. It is a detector trained or selected against labeled examples, not a direct window into hidden intent or guaranteed access to every private computation."
+        "An activation-based monitor reads numerical internal states\u2014such as a transformer's residual stream at a chosen layer and token\u2014and produces a score for a risk hypothesis. Unlike an output-only reviewer, it can examine representations before the model finishes speaking or acting. It is a detector trained or selected against labeled examples, not a direct window into hidden intent or guaranteed access to every private computation."
       ],
       [
         "A minimal linear-probe mechanism",
@@ -746,7 +746,7 @@
     "sections": [
       [
         "What mechanistic interpretability claims to explain",
-        "Mechanistic interpretability studies which internal computations cause a model to produce a particular behavior. It asks for a model-specific causal account—components, information flow and interventions that change predictions—rather than just a persuasive natural-language description. Reading an attention heatmap or a model-generated explanation is a useful hypothesis generator, not by itself proof of mechanism."
+        "Mechanistic interpretability studies which internal computations cause a model to produce a particular behavior. It asks for a model-specific causal account\u2014components, information flow and interventions that change predictions\u2014rather than just a persuasive natural-language description. Reading an attention heatmap or a model-generated explanation is a useful hypothesis generator, not by itself proof of mechanism."
       ],
       [
         "From residual streams to candidate circuits",
@@ -1038,7 +1038,7 @@
         "https://proceedings.neurips.cc/paper_files/paper/2019/hash/8558cb408c1d76621371888657d2eb1d-Abstract.html"
       ],
       [
-        "Sugiyama, Krauledat and Müller, Covariate Shift Adaptation by Importance Weighted Cross Validation (JMLR 2007)",
+        "Sugiyama, Krauledat and M\u00fcller, Covariate Shift Adaptation by Importance Weighted Cross Validation (JMLR 2007)",
         "https://jmlr.csail.mit.edu/beta/papers/v8/sugiyama07a.html"
       ],
       [
@@ -1357,7 +1357,7 @@
     ],
     "citations": [
       [
-        "Oakden-Rayner, Dunnmon, Carneiro and Ré, Hidden Stratification Causes Clinically Meaningful Failures in Machine Learning for Medical Imaging (2020)",
+        "Oakden-Rayner, Dunnmon, Carneiro and R\u00e9, Hidden Stratification Causes Clinically Meaningful Failures in Machine Learning for Medical Imaging (2020)",
         "https://pubmed.ncbi.nlm.nih.gov/33196064/"
       ],
       [
@@ -1525,7 +1525,7 @@
       ],
       [
         "Fixed workflow versus adaptive agent",
-        "A deterministic chain has predetermined stages such as classify → retrieve → draft → check; it may use an LLM at each stage without giving the model control of the next step. An adaptive agent chooses a branch, tool or subtask based on observations. Anthropic describes both patterns, noting the reliability, cost and latency tradeoffs of extra autonomy. Neither label implies that a system performs well."
+        "A deterministic chain has predetermined stages such as classify \u2192 retrieve \u2192 draft \u2192 check; it may use an LLM at each stage without giving the model control of the next step. An adaptive agent chooses a branch, tool or subtask based on observations. Anthropic describes both patterns, noting the reliability, cost and latency tradeoffs of extra autonomy. Neither label implies that a system performs well."
       ],
       [
         "Worked example: constrained support triage",
@@ -1854,7 +1854,7 @@
       ],
       [
         "Entry points and the untrusted-data path",
-        "A typical path is user request → retrieval or tool response → model context → proposed answer or tool call. A malicious instruction can sit in search results, a code comment or a knowledge-base entry. The adversary's control is limited to that lower-trust surface; documenting its scope matters because a poisoned tool response is not the same as compromising the tool server itself."
+        "A typical path is user request \u2192 retrieval or tool response \u2192 model context \u2192 proposed answer or tool call. A malicious instruction can sit in search results, a code comment or a knowledge-base entry. The adversary's control is limited to that lower-trust surface; documenting its scope matters because a poisoned tool response is not the same as compromising the tool server itself."
       ],
       [
         "Why retrieval can cross the authority boundary",
@@ -1927,7 +1927,7 @@
       ],
       [
         "Worked miniature preference example",
-        "Suppose a learned scorer gives response A a score of 1.2 and response B a score of 0.4 on the same prompt. The difference is 0.8, so the logistic pairwise model assigns P(A preferred over B) = 1/(1+exp(-0.8)) ≈ 0.69. This arithmetic is illustrative, not a calibrated human-preference probability on an unseen prompt: real confidence depends on dataset, label noise and distribution."
+        "Suppose a learned scorer gives response A a score of 1.2 and response B a score of 0.4 on the same prompt. The difference is 0.8, so the logistic pairwise model assigns P(A preferred over B) = 1/(1+exp(-0.8)) \u2248 0.69. This arithmetic is illustrative, not a calibrated human-preference probability on an unseen prompt: real confidence depends on dataset, label noise and distribution."
       ],
       [
         "When reward modeling is useful",
@@ -2212,7 +2212,7 @@
     ],
     "citations": [
       [
-        "Sugiyama, Krauledat and Müller (2007), Covariate Shift Adaptation by Importance Weighted Cross Validation, JMLR",
+        "Sugiyama, Krauledat and M\u00fcller (2007), Covariate Shift Adaptation by Importance Weighted Cross Validation, JMLR",
         "https://jmlr.csail.mit.edu/papers/v8/sugiyama07a.html"
       ],
       [
@@ -2392,7 +2392,7 @@
         "Empirical testing demonstrates survival against attacks actually tried; certified robustness proves a bounded property under explicit formal assumptions and computational methods. Neither guarantees reliability beyond the certified region, model version, preprocessing pipeline, class set or operational data regime."
       ],
       [
-        "The clean–robust tradeoff",
+        "The clean\u2013robust tradeoff",
         "Adversarial training can increase resistance within the selected perturbation model but may require additional computation or change ordinary test performance. Quantify both with matched architecture, training budget and seeds; a better score on one epsilon or dataset cannot establish across-the-board superiority."
       ],
       [
@@ -2739,7 +2739,7 @@
         "https://arxiv.org/abs/2004.05785"
       ],
       [
-        "Quiñonero-Candela et al., Dataset Shift in Machine Learning, MIT Press",
+        "Qui\u00f1onero-Candela et al., Dataset Shift in Machine Learning, MIT Press",
         "https://mitpress.mit.edu/9780262545877/dataset-shift-in-machine-learning/"
       ],
       [
@@ -2800,7 +2800,7 @@
         "https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/model-monitoring/overview"
       ],
       [
-        "Quiñonero-Candela et al., Dataset Shift in Machine Learning, MIT Press",
+        "Qui\u00f1onero-Candela et al., Dataset Shift in Machine Learning, MIT Press",
         "https://mitpress.mit.edu/9780262545877/dataset-shift-in-machine-learning/"
       ],
       [
@@ -3160,7 +3160,7 @@
       ],
       [
         "Exact match versus schema and parse validity",
-        "Consider a required JSON object with status as an integer and user as a string. An output with the wrong but valid integer status can be parseable and schema-compliant while failing exact match against the reference. Conversely, a harmless difference in object-property order may fail naïve byte-for-byte matching while representing the same parsed object. Report parse success, schema validity, exact match and semantic field accuracy as separate metrics."
+        "Consider a required JSON object with status as an integer and user as a string. An output with the wrong but valid integer status can be parseable and schema-compliant while failing exact match against the reference. Conversely, a harmless difference in object-property order may fail na\u00efve byte-for-byte matching while representing the same parsed object. Report parse success, schema validity, exact match and semantic field accuracy as separate metrics."
       ],
       [
         "Why all-fields-correct falls with more fields",
@@ -3238,11 +3238,11 @@
     ],
     "citations": [
       [
-        "Dong, Roth and Su — Gaussian Differential Privacy (2019 preprint)",
+        "Dong, Roth and Su \u2014 Gaussian Differential Privacy (2019 preprint)",
         "https://arxiv.org/abs/1905.02383"
       ],
       [
-        "Koskela — f-Differential Privacy Auditing without Distributional Assumptions (2026 preprint)",
+        "Koskela \u2014 f-Differential Privacy Auditing without Distributional Assumptions (2026 preprint)",
         "https://arxiv.org/abs/2612.15603"
       ]
     ]
@@ -3257,7 +3257,7 @@
     "sections": [
       [
         "Fixed-primal differentiation",
-        "For a differentiable function y=f(x), fix x and the intermediate forward values. The pullback maps an output cotangent v to J(x)ᵀv. Repeated requests with different v use the same linear operator, even though their gradients differ."
+        "For a differentiable function y=f(x), fix x and the intermediate forward values. The pullback maps an output cotangent v to J(x)\u1d40v. Repeated requests with different v use the same linear operator, even though their gradients differ."
       ],
       [
         "How caching changes execution",
@@ -3278,7 +3278,7 @@
     ],
     "citations": [
       [
-        "Wang and Miller — Cotangent Caching (2026 preprint)",
+        "Wang and Miller \u2014 Cotangent Caching (2026 preprint)",
         "https://arxiv.org/abs/2612.15311"
       ]
     ]
@@ -3294,7 +3294,7 @@
     "sections": [
       [
         "What makes the reward contrastive",
-        "For the same generated output y and input x, compare log p₊(y|x) with log p₋(y|x). Their difference is a relative preference signal; it is not a probability or a correctness score. A student can sample outputs and update its policy using this reward."
+        "For the same generated output y and input x, compare log p\u208a(y|x) with log p\u208b(y|x). Their difference is a relative preference signal; it is not a probability or a correctness score. A student can sample outputs and update its policy using this reward."
       ],
       [
         "How teacher steering changes the signal",
@@ -3302,7 +3302,7 @@
       ],
       [
         "Worked miniature example",
-        "A candidate solution with log likelihood −2 under the strong teacher and −5 under its comparison teacher receives +3. A second solution with likelihoods −3 and −2 receives −1. These invented numbers illustrate relative ranking; neither score establishes mathematical correctness."
+        "A candidate solution with log likelihood \u22122 under the strong teacher and \u22125 under its comparison teacher receives +3. A second solution with likelihoods \u22123 and \u22122 receives \u22121. These invented numbers illustrate relative ranking; neither score establishes mathematical correctness."
       ],
       [
         "When to consider it",
@@ -3315,7 +3315,7 @@
     ],
     "citations": [
       [
-        "Won et al. — Let’s Fail Step by Step (2026 preprint)",
+        "Won et al. \u2014 Let\u2019s Fail Step by Step (2026 preprint)",
         "https://arxiv.org/abs/2612.15491"
       ]
     ]
@@ -3330,7 +3330,7 @@
     "sections": [
       [
         "What makes a subset a coreset",
-        "A coreset is designed for a particular objective or representation. A common formal target is to approximate a full-data cost F(θ) by a weighted sum over a smaller set, within a stated error for all candidate θ in a specified domain. Not all methods use this exact guarantee."
+        "A coreset is designed for a particular objective or representation. A common formal target is to approximate a full-data cost F(\u03b8) by a weighted sum over a smaller set, within a stated error for all candidate \u03b8 in a specified domain. Not all methods use this exact guarantee."
       ],
       [
         "How it is constructed",
@@ -3338,7 +3338,7 @@
       ],
       [
         "Worked miniature example",
-        "For data [0, 0, 2, 2] and squared distance to a scalar center c, the original objective is 2c² + 2(2−c)². The weighted set {0 with weight 2, 2 with weight 2} yields exactly the same objective for every c. This toy example is exact because the points repeat; real coresets usually approximate rather than exactly preserve a cost."
+        "For data [0, 0, 2, 2] and squared distance to a scalar center c, the original objective is 2c\u00b2 + 2(2\u2212c)\u00b2. The weighted set {0 with weight 2, 2 with weight 2} yields exactly the same objective for every c. This toy example is exact because the points repeat; real coresets usually approximate rather than exactly preserve a cost."
       ],
       [
         "When to use it",
@@ -3351,7 +3351,7 @@
     ],
     "citations": [
       [
-        "Sener and Savarese — Active Learning for Convolutional Neural Networks: A Core-Set Approach (2017 preprint; ICLR 2018)",
+        "Sener and Savarese \u2014 Active Learning for Convolutional Neural Networks: A Core-Set Approach (2017 preprint; ICLR 2018)",
         "https://arxiv.org/abs/1708.00489"
       ]
     ]
@@ -3370,11 +3370,11 @@
       ],
       [
         "How a batch is scored",
-        "For maximization, one joint acquisition is q-expected improvement: E[max(0, max_j f(x_j) − f_best)] under the joint surrogate posterior. It accounts for correlations among candidate outcomes. Other methods use approximate acquisitions or simulate the missing feedback."
+        "For maximization, one joint acquisition is q-expected improvement: E[max(0, max_j f(x_j) \u2212 f_best)] under the joint surrogate posterior. It accounts for correlations among candidate outcomes. Other methods use approximate acquisitions or simulate the missing feedback."
       ],
       [
         "Worked miniature example",
-        "Suppose the best observed score is 0.80. Two candidates have possible scores (0.85, 0.81) or (0.79, 0.90), each scenario with probability 1/2. Their joint expected improvement is 0.5 × 0.05 + 0.5 × 0.10 = 0.075. This invented joint distribution illustrates the calculation, not a benchmark."
+        "Suppose the best observed score is 0.80. Two candidates have possible scores (0.85, 0.81) or (0.79, 0.90), each scenario with probability 1/2. Their joint expected improvement is 0.5 \u00d7 0.05 + 0.5 \u00d7 0.10 = 0.075. This invented joint distribution illustrates the calculation, not a benchmark."
       ],
       [
         "When to use it",
@@ -3382,20 +3382,20 @@
       ],
       [
         "Evidence and limitations",
-        "Azimi and colleagues (2010) select batches by simulating sequential decisions. Marmin and colleagues (2016) study multipoint expected improvement. Wang and Li’s December 2026 preprint proposes a weight-space decision layer to reduce batch-construction cost; its author-reported results are not independently replicated here."
+        "Azimi and colleagues (2010) select batches by simulating sequential decisions. Marmin and colleagues (2016) study multipoint expected improvement. Wang and Li\u2019s December 2026 preprint proposes a weight-space decision layer to reduce batch-construction cost; its author-reported results are not independently replicated here."
       ]
     ],
     "citations": [
       [
-        "Azimi, Fern and Fern — Batch Bayesian Optimization via Simulation Matching (NeurIPS 2010)",
+        "Azimi, Fern and Fern \u2014 Batch Bayesian Optimization via Simulation Matching (NeurIPS 2010)",
         "https://proceedings.neurips.cc/paper_files/paper/2010/hash/e702e51da2c0f5be4dd354bb3e295d37-Abstract.html"
       ],
       [
-        "Marmin, Chevalier and Ginsbourger — Efficient batch-sequential Bayesian optimization (2016)",
+        "Marmin, Chevalier and Ginsbourger \u2014 Efficient batch-sequential Bayesian optimization (2016)",
         "https://arxiv.org/abs/1609.02700"
       ],
       [
-        "Wang and Li — Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design (2026 preprint)",
+        "Wang and Li \u2014 Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design (2026 preprint)",
         "https://arxiv.org/abs/2612.18909"
       ]
     ]
@@ -3414,7 +3414,7 @@
       ],
       [
         "How it works",
-        "Audio frames can be processed concurrently in input and output streams. Echo handling limits confusion between the assistant’s own output and user speech; a turn policy decides whether to keep talking, stop, or yield. A separate task runner can continue tool work asynchronously."
+        "Audio frames can be processed concurrently in input and output streams. Echo handling limits confusion between the assistant\u2019s own output and user speech; a turn policy decides whether to keep talking, stop, or yield. A separate task runner can continue tool work asynchronously."
       ],
       [
         "Worked miniature example",
@@ -3431,7 +3431,7 @@
     ],
     "citations": [
       [
-        "Li et al. — AmphionLive (2026 preprint)",
+        "Li et al. \u2014 AmphionLive (2026 preprint)",
         "https://arxiv.org/abs/2612.13684"
       ],
       [
@@ -3457,7 +3457,7 @@
       ],
       [
         "Worked miniature example",
-        "Suppose a target contains 100 valid pixels. Camera A observes 50 corresponding surface points, camera B observes 40, and 20 are visible in both. The union contains 50 + 40 − 20 = 70 points, giving 70% covisibility under this illustrative pixel-count definition. The remaining 30 lack direct visual evidence."
+        "Suppose a target contains 100 valid pixels. Camera A observes 50 corresponding surface points, camera B observes 40, and 20 are visible in both. The union contains 50 + 40 \u2212 20 = 70 points, giving 70% covisibility under this illustrative pixel-count definition. The remaining 30 lack direct visual evidence."
       ],
       [
         "When to use it",
@@ -3470,11 +3470,11 @@
     ],
     "citations": [
       [
-        "Atlas Team — Atlas (2026 preprint)",
+        "Atlas Team \u2014 Atlas (2026 preprint)",
         "https://arxiv.org/abs/2612.12474"
       ],
       [
-        "World Labs — technical report",
+        "World Labs \u2014 technical report",
         "https://worldlabs.ai/blog/atlas-paper"
       ]
     ]
@@ -3508,7 +3508,7 @@
     ],
     "citations": [
       [
-        "Yang et al. — SoundingBoxes (2026 preprint)",
+        "Yang et al. \u2014 SoundingBoxes (2026 preprint)",
         "https://arxiv.org/abs/2612.17343"
       ]
     ]
@@ -3544,7 +3544,7 @@
     ],
     "citations": [
       [
-        "Green et al. — On-Policy Self Distillation As Automatisation (2026 preprint)",
+        "Green et al. \u2014 On-Policy Self Distillation As Automatisation (2026 preprint)",
         "https://arxiv.org/abs/2612.17319"
       ]
     ]
@@ -3580,15 +3580,15 @@
     ],
     "citations": [
       [
-        "Zyphra — ZAYA1.5 technical announcement",
+        "Zyphra \u2014 ZAYA1.5 technical announcement",
         "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
       ],
       [
-        "Zyphra — official model card",
+        "Zyphra \u2014 official model card",
         "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion"
       ],
       [
-        "vLLM — Drafting and verifying in one forward pass",
+        "vLLM \u2014 Drafting and verifying in one forward pass",
         "https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion"
       ]
     ]
@@ -3611,7 +3611,7 @@
       ],
       [
         "Worked example",
-        "Imagine model A makes three inconsequential unsupported details and model B makes one unsupported deadline that could cause a missed submission. Binary counts rank B ahead of A. If an illustrative policy assigns weight 1 to each low-impact error and 5 to each high-impact error, A scores 3 and B scores 5, reversing that ranking. These weights are an example, not the authors’ scoring formula."
+        "Imagine model A makes three inconsequential unsupported details and model B makes one unsupported deadline that could cause a missed submission. Binary counts rank B ahead of A. If an illustrative policy assigns weight 1 to each low-impact error and 5 to each high-impact error, A scores 3 and B scores 5, reversing that ranking. These weights are an example, not the authors\u2019 scoring formula."
       ],
       [
         "When and how to use it",
@@ -3624,11 +3624,11 @@
     ],
     "citations": [
       [
-        "Ramprasad et al. — Evaluating Hallucination Severity (arXiv preprint)",
+        "Ramprasad et al. \u2014 Evaluating Hallucination Severity (arXiv preprint)",
         "https://arxiv.org/abs/2612.11636"
       ],
       [
-        "Ramprasad et al. — original hallucination severity annotation dataset",
+        "Ramprasad et al. \u2014 original hallucination severity annotation dataset",
         "https://huggingface.co/datasets/srampras/hallucination-severity-annotations"
       ]
     ]
@@ -3651,7 +3651,7 @@
       ],
       [
         "Worked example",
-        "Suppose an unfinished binary classifier assigns an example probabilities 0.55 and 0.45. A comparable completed run changes from 0.60 and 0.40 to 0.80 and 0.20. An illustrative probability-space transfer adds 0.20 to the first probability and subtracts 0.20 from the second, giving 0.75 and 0.25. This simplified arithmetic illustrates transferred changes, not the paper’s exact estimator. Repeat across examples to estimate a confusion matrix."
+        "Suppose an unfinished binary classifier assigns an example probabilities 0.55 and 0.45. A comparable completed run changes from 0.60 and 0.40 to 0.80 and 0.20. An illustrative probability-space transfer adds 0.20 to the first probability and subtracts 0.20 from the second, giving 0.75 and 0.25. This simplified arithmetic illustrates transferred changes, not the paper\u2019s exact estimator. Repeat across examples to estimate a confusion matrix."
       ],
       [
         "When to use it",
@@ -3659,12 +3659,12 @@
       ],
       [
         "Limitations and evidence",
-        "The authors studied 1,061 CLIP vision encoder runs. In matched-architecture experiments using the first fifth of training, endpoint forecasts had roughly 0.5–0.7 nats of KL divergence versus roughly 1.8–2.1 for the latest observed checkpoint. These are study-specific author-reported values. The method requires comparable reference trajectories and a fixed evaluation set; changed data, architecture, or objectives may invalidate the analog. It does not identify final weights, guarantee performance elsewhere, or demonstrate transfer to LLM training."
+        "The authors studied 1,061 CLIP vision encoder runs. In matched-architecture experiments using the first fifth of training, endpoint forecasts had roughly 0.5\u20130.7 nats of KL divergence versus roughly 1.8\u20132.1 for the latest observed checkpoint. These are study-specific author-reported values. The method requires comparable reference trajectories and a fixed evaluation set; changed data, architecture, or objectives may invalidate the analog. It does not identify final weights, guarantee performance elsewhere, or demonstrate transfer to LLM training."
       ]
     ],
     "citations": [
       [
-        "Stoica et al. — function-space endpoint forecasting (arXiv preprint)",
+        "Stoica et al. \u2014 function-space endpoint forecasting (arXiv preprint)",
         "https://arxiv.org/abs/2612.07984"
       ]
     ]
@@ -3679,11 +3679,11 @@
     "sections": [
       [
         "Mechanism",
-        "To estimate E[X], average X − b(Y − E[Y]), where the auxiliary Y has a known mean and b is fixed. The subtracted correction has zero expectation. The residual variance is Var(X) + b²Var(Y) − 2b Cov(X,Y). When Var(Y) is positive, the optimum scalar coefficient is Cov(X,Y)/Var(Y)."
+        "To estimate E[X], average X \u2212 b(Y \u2212 E[Y]), where the auxiliary Y has a known mean and b is fixed. The subtracted correction has zero expectation. The residual variance is Var(X) + b\u00b2Var(Y) \u2212 2b Cov(X,Y). When Var(Y) is positive, the optimum scalar coefficient is Cov(X,Y)/Var(Y)."
       ],
       [
         "Worked example",
-        "Suppose Var(X)=16, Var(Y)=4 and Cov(X,Y)=6. Then b=1.5 and residual variance is 16 + 9 − 18 = 7, a 56.25% reduction. For 100 independent samples, the standard error falls from 0.4 to about 0.265. This is illustrative arithmetic, not a benchmark."
+        "Suppose Var(X)=16, Var(Y)=4 and Cov(X,Y)=6. Then b=1.5 and residual variance is 16 + 9 \u2212 18 = 7, a 56.25% reduction. For 100 independent samples, the standard error falls from 0.4 to about 0.265. This is illustrative arithmetic, not a benchmark."
       ],
       [
         "When to use it",
@@ -3696,11 +3696,11 @@
     ],
     "citations": [
       [
-        "Greensmith, Bartlett and Baxter — Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning",
+        "Greensmith, Bartlett and Baxter \u2014 Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning",
         "https://jmlr.csail.mit.edu/papers/v5/greensmith04a"
       ],
       [
-        "Sun, Oates and Briol — Meta-learning Control Variates: Variance Reduction with Limited Data",
+        "Sun, Oates and Briol \u2014 Meta-learning Control Variates: Variance Reduction with Limited Data",
         "https://proceedings.mlr.press/v216/sun23a.html"
       ]
     ]
@@ -3732,7 +3732,7 @@
     ],
     "citations": [
       [
-        "IBM Research — Programmatic Inference",
+        "IBM Research \u2014 Programmatic Inference",
         "https://huggingface.co/blog/ibm-research/programmatic-inference"
       ]
     ]
@@ -3751,7 +3751,7 @@
       ],
       [
         "Worked example",
-        "Consider an illustrative classifier whose shared scalar contribution is 1.2 and private contribution is 0.2. Its sigmoid output is about 0.80. Updating the shared contribution to 0.2 changes the output to about 0.60 even though the private contribution remains 0.2. This toy example demonstrates function drift, not the paper’s exact experiment."
+        "Consider an illustrative classifier whose shared scalar contribution is 1.2 and private contribution is 0.2. Its sigmoid output is about 0.80. Updating the shared contribution to 0.2 changes the output to about 0.60 even though the private contribution remains 0.2. This toy example demonstrates function drift, not the paper\u2019s exact experiment."
       ],
       [
         "How to test and repair",
@@ -3764,7 +3764,7 @@
     ],
     "citations": [
       [
-        "Dou et al. — Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+        "Dou et al. \u2014 Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
         "https://arxiv.org/abs/2612.22920"
       ]
     ]
@@ -3778,7 +3778,7 @@
     "sections": [
       [
         "Mechanism",
-        "For N navigation episodes, SPL = (1/N) × Σ_i [S_i × L_i / max(P_i, L_i)], where S_i is 1 for a successful episode and 0 otherwise, L_i is the shortest traversable start-to-goal distance and P_i is traveled length. The denominator caps a successful contribution at one. Under the original protocol the agent must explicitly signal completion and meet the goal criterion."
+        "For N navigation episodes, SPL = (1/N) \u00d7 \u03a3_i [S_i \u00d7 L_i / max(P_i, L_i)], where S_i is 1 for a successful episode and 0 otherwise, L_i is the shortest traversable start-to-goal distance and P_i is traveled length. The denominator caps a successful contribution at one. Under the original protocol the agent must explicitly signal completion and meet the goal criterion."
       ],
       [
         "When to use it",
@@ -3794,12 +3794,12 @@
       ],
       [
         "Limitations",
-        "Goal tolerance, accessible geometry, route length and prior exploration matter. SPL does not penalize collisions, time or energy directly and cannot establish physical safety. Report auxiliary measurements and compare results only when protocols are aligned. For degenerate zero-length paths, follow the benchmark’s documented convention."
+        "Goal tolerance, accessible geometry, route length and prior exploration matter. SPL does not penalize collisions, time or energy directly and cannot establish physical safety. Report auxiliary measurements and compare results only when protocols are aligned. For degenerate zero-length paths, follow the benchmark\u2019s documented convention."
       ]
     ],
     "citations": [
       [
-        "Anderson et al. — On Evaluation of Embodied Navigation Agents (2018)",
+        "Anderson et al. \u2014 On Evaluation of Embodied Navigation Agents (2018)",
         "https://arxiv.org/abs/1807.06757"
       ]
     ]
@@ -3835,15 +3835,15 @@
     ],
     "citations": [
       [
-        "EUROPA consortium — Training a 1T-Parameter MoE with PyTorch and TorchTitan (November 12, 2026)",
+        "EUROPA consortium \u2014 Training a 1T-Parameter MoE with PyTorch and TorchTitan (November 12, 2026)",
         "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/"
       ],
       [
-        "TorchTune — activation offloading implementation",
+        "TorchTune \u2014 activation offloading implementation",
         "https://github.com/meta-pytorch/torchtune/blob/main/torchtune/training/_activation_offloading.py"
       ],
       [
-        "NVIDIA Transformer Engine — CPU Offloading",
+        "NVIDIA Transformer Engine \u2014 CPU Offloading",
         "https://docs.nvidia.com/deeplearning/transformer-engine/features/other_optimizations/cpu_offloading/cpu_offloading.html"
       ]
     ]
@@ -3857,7 +3857,7 @@
     "sections": [
       [
         "Mechanism",
-        "Assign each item a scalar score s. For a pair i and j, P(i wins) = sigmoid(s_i − s_j) = 1 / (1 + exp(s_j − s_i)). Equivalently, positive strengths w_i = exp(s_i) give P(i wins) = w_i / (w_i + w_j). Fit scores by minimizing the negative log-likelihood of observed comparisons. Adding a common constant to all scores does not change any probability, so fix one score or constrain the sum."
+        "Assign each item a scalar score s. For a pair i and j, P(i wins) = sigmoid(s_i \u2212 s_j) = 1 / (1 + exp(s_j \u2212 s_i)). Equivalently, positive strengths w_i = exp(s_i) give P(i wins) = w_i / (w_i + w_j). Fit scores by minimizing the negative log-likelihood of observed comparisons. Adding a common constant to all scores does not change any probability, so fix one score or constrain the sum."
       ],
       [
         "When to use it",
@@ -3865,11 +3865,11 @@
       ],
       [
         "Worked example",
-        "In an illustrative experiment, 75 of 100 independent binary comparisons favor A over B. For only these two items and no regularization, the maximum-likelihood probability is 0.75. The fitted difference s_A − s_B = ln(75/25) ≈ 1.10; predicting A beats B with probability 0.75 is not a claim that A is 75% objectively correct."
+        "In an illustrative experiment, 75 of 100 independent binary comparisons favor A over B. For only these two items and no regularization, the maximum-likelihood probability is 0.75. The fitted difference s_A \u2212 s_B = ln(75/25) \u2248 1.10; predicting A beats B with probability 0.75 is not a claim that A is 75% objectively correct."
       ],
       [
         "Connection to preference training",
-        "A reward model r(x,y) can treat two responses to the same prompt as a comparison, using −log sigmoid(r(x,chosen) − r(x,rejected)) as a loss. The DPO paper derives a policy-training loss under this preference assumption and a reference-policy constraint. Bradley-Terry describes the comparison probabilities; DPO is a distinct optimization algorithm."
+        "A reward model r(x,y) can treat two responses to the same prompt as a comparison, using \u2212log sigmoid(r(x,chosen) \u2212 r(x,rejected)) as a loss. The DPO paper derives a policy-training loss under this preference assumption and a reference-policy constraint. Bradley-Terry describes the comparison probabilities; DPO is a distinct optimization algorithm."
       ],
       [
         "Limitations and validation",
@@ -3878,15 +3878,15 @@
     ],
     "citations": [
       [
-        "Bradley and Terry — The Method of Paired Comparisons (1952)",
+        "Bradley and Terry \u2014 The Method of Paired Comparisons (1952)",
         "https://doi.org/10.1093/biomet/39.3-4.324"
       ],
       [
-        "Hunter — MM algorithms for generalized Bradley–Terry models (2004)",
+        "Hunter \u2014 MM algorithms for generalized Bradley\u2013Terry models (2004)",
         "https://doi.org/10.1214/aos/1079120141"
       ],
       [
-        "Rafailov et al. — Direct Preference Optimization (2023), section 3",
+        "Rafailov et al. \u2014 Direct Preference Optimization (2023), section 3",
         "https://arxiv.org/abs/2305.18290"
       ]
     ]
@@ -3900,7 +3900,7 @@
     "sections": [
       [
         "Mechanism",
-        "For independent Rademacher probes z (each entry equally likely +1 or −1), compute zᵀAz using one matrix-vector product. Because E[zzᵀ] = I, E[zᵀAz] = tr(A). Average m independent quadratic forms. The expected estimate equals the trace even when A is not positive semidefinite."
+        "For independent Rademacher probes z (each entry equally likely +1 or \u22121), compute z\u1d40Az using one matrix-vector product. Because E[zz\u1d40] = I, E[z\u1d40Az] = tr(A). Average m independent quadratic forms. The expected estimate equals the trace even when A is not positive semidefinite."
       ],
       [
         "When to use it",
@@ -3908,7 +3908,7 @@
       ],
       [
         "Worked example",
-        "For A = [[3,1],[1,2]], z = (1,1) gives 7 and z = (1,−1) gives 3. Their average is 5; the trace is 3+2 = 5. This exact two-probe average is illustrative, not a guarantee that two random probes are sufficient."
+        "For A = [[3,1],[1,2]], z = (1,1) gives 7 and z = (1,\u22121) gives 3. Their average is 5; the trace is 3+2 = 5. This exact two-probe average is illustrative, not a guarantee that two random probes are sufficient."
       ],
       [
         "Variance and alternatives",
@@ -3921,11 +3921,11 @@
     ],
     "citations": [
       [
-        "Avron and Toledo — Randomized algorithms for estimating the trace of an implicit symmetric positive semi-definite matrix (2011)",
+        "Avron and Toledo \u2014 Randomized algorithms for estimating the trace of an implicit symmetric positive semi-definite matrix (2011)",
         "https://research.ibm.com/publications/randomized-algorithms-for-estimating-the-trace-of-an-implicit-symmetric-positive-semi-definite-matrix"
       ],
       [
-        "Meyer et al. — Hutch++: Optimal Stochastic Trace Estimation (2020 preprint; 2021 proceedings)",
+        "Meyer et al. \u2014 Hutch++: Optimal Stochastic Trace Estimation (2020 preprint; 2021 proceedings)",
         "https://arxiv.org/abs/2010.09649"
       ]
     ]
@@ -3961,15 +3961,15 @@
     ],
     "citations": [
       [
-        "Schürholt et al. — Towards Scalable and Versatile Weight Space Learning (ICML 2024)",
+        "Sch\u00fcrholt et al. \u2014 Towards Scalable and Versatile Weight Space Learning (ICML 2024)",
         "https://arxiv.org/abs/2406.09997"
       ],
       [
-        "Knyazev et al. — Theta: A Foundation Model of Neural Networks (December 2026 preprint)",
+        "Knyazev et al. \u2014 Theta: A Foundation Model of Neural Networks (December 2026 preprint)",
         "https://arxiv.org/abs/2612.25075"
       ],
       [
-        "Weight Space Labs — Introducing Theta (December 8, 2026)",
+        "Weight Space Labs \u2014 Introducing Theta (December 8, 2026)",
         "https://weightspacelabs.ai/theta/"
       ]
     ]
@@ -3999,16 +3999,16 @@
       ],
       [
         "Limitations and validation",
-        "Distribution preservation is conditional on the scheme’s randomness and generation assumptions. Reused keys or contexts can reduce diversity; low-entropy text, edits and adaptive attacks can reduce detection power. A positive result is statistical evidence, not proof of authorship; a negative result is not proof of human origin. Report the false-positive rate, true-positive rate, passage length, entropy and edit conditions. A p-value is not the probability that a passage was AI-generated. At a 0.1% false-positive rate, testing 10,000 genuinely unwatermarked passages would yield about ten false flags in expectation under the assumed null. Do not treat watermark detection as sole evidence for high-stakes decisions."
+        "Distribution preservation is conditional on the scheme\u2019s randomness and generation assumptions. Reused keys or contexts can reduce diversity; low-entropy text, edits and adaptive attacks can reduce detection power. A positive result is statistical evidence, not proof of authorship; a negative result is not proof of human origin. Report the false-positive rate, true-positive rate, passage length, entropy and edit conditions. A p-value is not the probability that a passage was AI-generated. At a 0.1% false-positive rate, testing 10,000 genuinely unwatermarked passages would yield about ten false flags in expectation under the assumed null. Do not treat watermark detection as sole evidence for high-stakes decisions."
       ]
     ],
     "citations": [
       [
-        "Kuditipudi et al. — Robust Distortion-free Watermarks for Language Models (2023 preprint)",
+        "Kuditipudi et al. \u2014 Robust Distortion-free Watermarks for Language Models (2023 preprint)",
         "https://arxiv.org/abs/2307.15593"
       ],
       [
-        "Mistral — Keyrings and TextOrca (December 2, 2026)",
+        "Mistral \u2014 Keyrings and TextOrca (December 2, 2026)",
         "https://mistral.ai/news/keyrings-textorca-watermark/"
       ]
     ]
@@ -4044,11 +4044,11 @@
     ],
     "citations": [
       [
-        "Atomic Engine — documented memory tiers and SSD-backed expert weights",
+        "Atomic Engine \u2014 documented memory tiers and SSD-backed expert weights",
         "https://github.com/AtomicBot-ai/atomic-engine"
       ],
       [
-        "Kim et al. — FlashMoE: Reducing SSD I/O Bottlenecks via ML-Based Cache Replacement (January 2026 preprint)",
+        "Kim et al. \u2014 FlashMoE: Reducing SSD I/O Bottlenecks via ML-Based Cache Replacement (January 2026 preprint)",
         "https://arxiv.org/abs/2601.17063"
       ]
     ]
@@ -4084,11 +4084,11 @@
     ],
     "citations": [
       [
-        "Huang et al. — Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion (2025)",
+        "Huang et al. \u2014 Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion (2025)",
         "https://arxiv.org/abs/2506.08009"
       ],
       [
-        "NeurIPS 2025 — Self Forcing conference publication",
+        "NeurIPS 2025 \u2014 Self Forcing conference publication",
         "https://papers.nips.cc/paper_files/paper/2025/hash/f4823f831af67a3ef15e41a85434422a-Abstract-Conference.html"
       ]
     ]
@@ -4102,7 +4102,7 @@
     "sections": [
       [
         "Mechanism",
-        "Place digital execution logic on the memory stack’s logic layer, near a memory controller, or next to embedded memory in a system-on-chip. The logic performs work locally and sends results rather than repeatedly transferring full input buffers to a distant processor. An embedded memory alone does not imply arithmetic happens inside its cells."
+        "Place digital execution logic on the memory stack\u2019s logic layer, near a memory controller, or next to embedded memory in a system-on-chip. The logic performs work locally and sends results rather than repeatedly transferring full input buffers to a distant processor. An embedded memory alone does not imply arithmetic happens inside its cells."
       ],
       [
         "When to use it",
@@ -4110,7 +4110,7 @@
       ],
       [
         "Worked example",
-        "Suppose a toy inference stage reads a 16 MB weight buffer once per request across a 2 GB/s external link. At decimal units, the transfer alone takes at least 8 ms. If the buffer is already resident near the logic and the local path sustains 20 GB/s, the corresponding read lower bound is 0.8 ms. The 7.2 ms difference is an idealized transfer-only estimate: computation, controller overhead, misses, synchronization and result transfer can erase it. The 2026 Tohoku–AISIN 32 MB STT-MRAM prototype is a separate real demonstration of local weight and boot-data storage; its reported measurements are not used in this calculation."
+        "Suppose a toy inference stage reads a 16 MB weight buffer once per request across a 2 GB/s external link. At decimal units, the transfer alone takes at least 8 ms. If the buffer is already resident near the logic and the local path sustains 20 GB/s, the corresponding read lower bound is 0.8 ms. The 7.2 ms difference is an idealized transfer-only estimate: computation, controller overhead, misses, synchronization and result transfer can erase it. The 2026 Tohoku\u2013AISIN 32 MB STT-MRAM prototype is a separate real demonstration of local weight and boot-data storage; its reported measurements are not used in this calculation."
       ],
       [
         "Related methods",
@@ -4123,11 +4123,11 @@
     ],
     "citations": [
       [
-        "Mutlu et al. — A Modern Primer on Processing in Memory (2020)",
+        "Mutlu et al. \u2014 A Modern Primer on Processing in Memory (2020)",
         "https://arxiv.org/abs/2012.03112"
       ],
       [
-        "Tohoku University — 16 nm near-memory AI SoC with embedded STT-MRAM (2026)",
+        "Tohoku University \u2014 16 nm near-memory AI SoC with embedded STT-MRAM (2026)",
         "https://www.tohoku.ac.jp/japanese/2026/11/press20261102-03-emram.html"
       ]
     ]
@@ -4149,7 +4149,7 @@
       ],
       [
         "Worked example",
-        "Suppose a hypothetical detector has 12 MB of quantized weights and 4 MB of persistent boot data. Both fit in a 32 MB local nonvolatile memory, leaving 16 MB for other persistent data before overhead. If a conventional system first copies these 16 MB from storage over a sustained 400 MB/s link, the transfer alone takes at least 40 ms (decimal units). Retaining them locally can avoid that particular transfer, but does not eliminate boot logic, memory reads, activations or computation. This is an illustrative capacity and transfer calculation, not a measured result. The Tohoku–AISIN 16 nm prototype separately demonstrates a 32 MB embedded implementation for object detection."
+        "Suppose a hypothetical detector has 12 MB of quantized weights and 4 MB of persistent boot data. Both fit in a 32 MB local nonvolatile memory, leaving 16 MB for other persistent data before overhead. If a conventional system first copies these 16 MB from storage over a sustained 400 MB/s link, the transfer alone takes at least 40 ms (decimal units). Retaining them locally can avoid that particular transfer, but does not eliminate boot logic, memory reads, activations or computation. This is an illustrative capacity and transfer calculation, not a measured result. The Tohoku\u2013AISIN 16 nm prototype separately demonstrates a 32 MB embedded implementation for object detection."
       ],
       [
         "Related methods",
@@ -4162,15 +4162,15 @@
     ],
     "citations": [
       [
-        "Worledge and Hu — STT-MRAM technology status and future directions (2024)",
+        "Worledge and Hu \u2014 STT-MRAM technology status and future directions (2024)",
         "https://www.nature.com/articles/s44287-024-00111-z"
       ],
       [
-        "Tohoku University — 16 nm AI SoC with embedded STT-MRAM (2026)",
+        "Tohoku University \u2014 16 nm AI SoC with embedded STT-MRAM (2026)",
         "https://www.tohoku.ac.jp/japanese/2026/11/press20261102-03-emram.html"
       ],
       [
-        "AISIN — joint announcement of embedded STT-MRAM AI SoC (2026)",
+        "AISIN \u2014 joint announcement of embedded STT-MRAM AI SoC (2026)",
         "https://www.aisin.com/jp/news/2026/010739.html"
       ]
     ]
@@ -4192,7 +4192,7 @@
       ],
       [
         "Worked example",
-        "On 100 tokens from a single layer, A is selected for 40 and B for 30, with both selected for 20. The empirical joint frequency is 0.20, versus 0.40 × 0.30 = 0.12 under an independence reference. Lift is 0.20 / 0.12 ≈ 1.67. This hypothetical calculation suggests positive association relative to that reference, not causal synergy. With a fixed top-k constraint even randomly selected experts are dependent, so compare with a matched null that respects the router budget and the workload."
+        "On 100 tokens from a single layer, A is selected for 40 and B for 30, with both selected for 20. The empirical joint frequency is 0.20, versus 0.40 \u00d7 0.30 = 0.12 under an independence reference. Lift is 0.20 / 0.12 \u2248 1.67. This hypothetical calculation suggests positive association relative to that reference, not causal synergy. With a fixed top-k constraint even randomly selected experts are dependent, so compare with a matched null that respects the router budget and the workload."
       ],
       [
         "Related methods",
@@ -4205,15 +4205,15 @@
     ],
     "citations": [
       [
-        "Tseng et al. — Higher-order pruning of experts in mixture-of-experts language models (2026)",
+        "Tseng et al. \u2014 Higher-order pruning of experts in mixture-of-experts language models (2026)",
         "https://arxiv.org/abs/2609.18916"
       ],
       [
-        "Tseng and Zancato — HOPE implementation explanation (2026)",
+        "Tseng and Zancato \u2014 HOPE implementation explanation (2026)",
         "https://huggingface.co/blog/amazon/higher-order-pruning-experts"
       ],
       [
-        "Shi et al. — Communication-aware placement and pruning for efficient mixture-of-experts inference (2026)",
+        "Shi et al. \u2014 Communication-aware placement and pruning for efficient mixture-of-experts inference (2026)",
         "https://arxiv.org/abs/2607.05116"
       ]
     ]
@@ -4227,7 +4227,7 @@
     "sections": [
       [
         "Mechanism",
-        "For a population mean, use a fixed prediction function f, N unlabeled covariates X̃ and n labeled pairs (X,Y). Estimate the mean by averaging f(X̃) over the unlabeled sample and adding the average residual Y − f(X) on the labeled sample. Under independent representative sampling from the same population, the two expectations add to E[Y] even when f is biased. A confidence interval can use the sum of estimated variances Var(f(X̃))/N + Var(Y−f(X))/n, with an appropriate critical value and sampling assumptions. This is a simple mean estimator, not the entire PPI framework."
+        "For a population mean, use a fixed prediction function f, N unlabeled covariates X\u0303 and n labeled pairs (X,Y). Estimate the mean by averaging f(X\u0303) over the unlabeled sample and adding the average residual Y \u2212 f(X) on the labeled sample. Under independent representative sampling from the same population, the two expectations add to E[Y] even when f is biased. A confidence interval can use the sum of estimated variances Var(f(X\u0303))/N + Var(Y\u2212f(X))/n, with an appropriate critical value and sampling assumptions. This is a simple mean estimator, not the entire PPI framework."
       ],
       [
         "When to use it",
@@ -4235,7 +4235,7 @@
       ],
       [
         "Worked example",
-        "Suppose 10,000 independent unlabeled reports have mean predicted probability 0.20 and sample standard deviation 0.30. For 200 independently representative labeled reports, residuals have mean −0.03 and standard deviation 0.25. The corrected estimate is 0.17. The approximate standard error is sqrt(0.30²/10000 + 0.25²/200) ≈ 0.01793; a normal 95% interval is about [0.135, 0.205]. These are hypothetical summary statistics, not measured paper results. Near-boundary or small-sample inference may require a different interval construction."
+        "Suppose 10,000 independent unlabeled reports have mean predicted probability 0.20 and sample standard deviation 0.30. For 200 independently representative labeled reports, residuals have mean \u22120.03 and standard deviation 0.25. The corrected estimate is 0.17. The approximate standard error is sqrt(0.30\u00b2/10000 + 0.25\u00b2/200) \u2248 0.01793; a normal 95% interval is about [0.135, 0.205]. These are hypothetical summary statistics, not measured paper results. Near-boundary or small-sample inference may require a different interval construction."
       ],
       [
         "Related methods",
@@ -4248,11 +4248,11 @@
     ],
     "citations": [
       [
-        "Angelopoulos et al. — Prediction-Powered Inference (2023)",
+        "Angelopoulos et al. \u2014 Prediction-Powered Inference (2023)",
         "https://arxiv.org/abs/2301.09633"
       ],
       [
-        "Wang et al. — Prediction-Powered Corpus Mining (2026)",
+        "Wang et al. \u2014 Prediction-Powered Corpus Mining (2026)",
         "https://arxiv.org/abs/2612.27149"
       ]
     ]
@@ -4267,7 +4267,7 @@
     "sections": [
       [
         "Mechanism",
-        "Draw a separate nearby model for each sequence. For parameter tensor W, use W′ = W + s·RMS(W)·ε, with independent standard normal entries in ε and a relative scale s. Decode greedily with W′ fixed for the full candidate. Repeated draws induce a distribution over sequences and, at a fixed prefix, a distribution over which token wins the argmax. At s=0 the procedure reduces to ordinary greedy decoding."
+        "Draw a separate nearby model for each sequence. For parameter tensor W, use W\u2032 = W + s\u00b7RMS(W)\u00b7\u03b5, with independent standard normal entries in \u03b5 and a relative scale s. Decode greedily with W\u2032 fixed for the full candidate. Repeated draws induce a distribution over sequences and, at a fixed prefix, a distribution over which token wins the argmax. At s=0 the procedure reduces to ordinary greedy decoding."
       ],
       [
         "When to use it",
@@ -4275,11 +4275,11 @@
       ],
       [
         "Worked example",
-        "For an illustrative tensor with RMS 0.2 and relative strength s=0.05, the noise standard deviation per entry is 0.01. On one fixed prompt, suppose 100 independent perturbed models choose token A 65 times and B 35 times. The empirical top-1 frequencies are 65% and 35%; a binomial standard error for A is sqrt(0.65×0.35/100) ≈ 0.048. These are hypothetical values, not paper measurements. For longer candidates retain the same perturbed weights across decoding steps."
+        "For an illustrative tensor with RMS 0.2 and relative strength s=0.05, the noise standard deviation per entry is 0.01. On one fixed prompt, suppose 100 independent perturbed models choose token A 65 times and B 35 times. The empirical top-1 frequencies are 65% and 35%; a binomial standard error for A is sqrt(0.65\u00d70.35/100) \u2248 0.048. These are hypothetical values, not paper measurements. For longer candidates retain the same perturbed weights across decoding steps."
       ],
       [
         "Related methods",
-        "Temperature sampling changes probabilities with fixed weights; positive temperature preserves the ordering of logits. Weight-space sampling can reorder preferences. A first-order approximation gives logit change Jδ, with input-dependent correlated noise, unlike independent Gumbel noise in the categorical-sampling construction. Bayesian posterior predictive sampling requires a justified parameter distribution, while this method uses a local perturbation rule. Weight-space learning instead learns representations or functions of weights."
+        "Temperature sampling changes probabilities with fixed weights; positive temperature preserves the ordering of logits. Weight-space sampling can reorder preferences. A first-order approximation gives logit change J\u03b4, with input-dependent correlated noise, unlike independent Gumbel noise in the categorical-sampling construction. Bayesian posterior predictive sampling requires a justified parameter distribution, while this method uses a local perturbation rule. Weight-space learning instead learns representations or functions of weights."
       ],
       [
         "Limitations and validation",
@@ -4288,7 +4288,7 @@
     ],
     "citations": [
       [
-        "Gupta et al. — Sampling a Language Model by Perturbing Its Weights (2026)",
+        "Gupta et al. \u2014 Sampling a Language Model by Perturbing Its Weights (2026)",
         "https://arxiv.org/abs/2612.27227"
       ]
     ]
@@ -4323,15 +4323,15 @@
     ],
     "citations": [
       [
-        "Zhao et al. — Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (RSS 2023)",
+        "Zhao et al. \u2014 Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (RSS 2023)",
         "https://www.roboticsproceedings.org/rss19/p016.html"
       ],
       [
-        "Fu et al. — Mobile ALOHA (PMLR 270, 2025)",
+        "Fu et al. \u2014 Mobile ALOHA (PMLR 270, 2025)",
         "https://proceedings.mlr.press/v270/fu25b.html"
       ],
       [
-        "LingYu Robotics — Bimanual First-Person Teleoperation Data (2026-11-05)",
+        "LingYu Robotics \u2014 Bimanual First-Person Teleoperation Data (2026-11-05)",
         "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-bimanual-first"
       ]
     ]
@@ -4354,7 +4354,7 @@
       ],
       [
         "Worked example",
-        "Suppose a sampled student token has probability 0.20 and its routed coding teacher gives the same token probability 0.50. Its illustrative sampled-token advantage is ln(0.50/0.20) ≈ +0.916 nats, favoring that token under the detached policy-gradient approximation. If the teacher instead assigns 0.05, the advantage is ln(0.05/0.20) ≈ −1.386. This is not the full KL, which sums over possible tokens; the numbers are hypothetical, not benchmark results. A mathematics prompt in the same batch is scored by a different expert."
+        "Suppose a sampled student token has probability 0.20 and its routed coding teacher gives the same token probability 0.50. Its illustrative sampled-token advantage is ln(0.50/0.20) \u2248 +0.916 nats, favoring that token under the detached policy-gradient approximation. If the teacher instead assigns 0.05, the advantage is ln(0.05/0.20) \u2248 \u22121.386. This is not the full KL, which sums over possible tokens; the numbers are hypothetical, not benchmark results. A mathematics prompt in the same batch is scored by a different expert."
       ],
       [
         "Related methods",
@@ -4367,15 +4367,15 @@
     ],
     "citations": [
       [
-        "Ma et al. — MOPD: Multi-Teacher On-Policy Distillation for Capability Integration in LLM Post-Training (2026)",
+        "Ma et al. \u2014 MOPD: Multi-Teacher On-Policy Distillation for Capability Integration in LLM Post-Training (2026)",
         "https://arxiv.org/abs/2606.30406"
       ],
       [
-        "GigaChat team — GigaChat 4 technical announcement (2026)",
+        "GigaChat team \u2014 GigaChat 4 technical announcement (2026)",
         "https://giga.chat/blog/en/posts/gigachat-4"
       ],
       [
-        "Together AI — Multi-teacher on-policy distillation implementation (2026)",
+        "Together AI \u2014 Multi-teacher on-policy distillation implementation (2026)",
         "https://www.together.ai/blog/multi-teacher-on-policy-distillation"
       ]
     ]
@@ -4397,7 +4397,7 @@
       ],
       [
         "Worked example",
-        "For the reference 'I um agree', a system producing 'I agree' has one deletion over three reference tokens: 33.3% word error rate under a filler-preserving convention. Under the intended-speech reference 'I agree', the same output has 0% WER. In a separate event detector, 80 true positives, 10 false positives and 20 false negatives give precision 80/90 ≈ 88.9%, recall 80/100 = 80%, and F1 ≈ 84.2%. These are hypothetical counts, not reported benchmarks."
+        "For the reference 'I um agree', a system producing 'I agree' has one deletion over three reference tokens: 33.3% word error rate under a filler-preserving convention. Under the intended-speech reference 'I agree', the same output has 0% WER. In a separate event detector, 80 true positives, 10 false positives and 20 false negatives give precision 80/90 \u2248 88.9%, recall 80/100 = 80%, and F1 \u2248 84.2%. These are hypothetical counts, not reported benchmarks."
       ],
       [
         "Related methods",
@@ -4410,15 +4410,15 @@
     ],
     "citations": [
       [
-        "Goto, Itou and Hayamizu — A real-time filled pause detection system for spontaneous speech recognition (1999)",
+        "Goto, Itou and Hayamizu \u2014 A real-time filled pause detection system for spontaneous speech recognition (1999)",
         "https://www.isca-archive.org/eurospeech_1999/goto99_eurospeech.html"
       ],
       [
-        "Mihajlik et al. — On Disfluency and Non-lexical Sound Labeling for End-to-end Automatic Speech Recognition (2024)",
+        "Mihajlik et al. \u2014 On Disfluency and Non-lexical Sound Labeling for End-to-end Automatic Speech Recognition (2024)",
         "https://www.isca-archive.org/interspeech_2024/mihajlik24_interspeech.html"
       ],
       [
-        "Lin et al. — Acoustically Precise Hesitation Tagging Is Essential for End-to-End Verbatim Transcription Systems (2025)",
+        "Lin et al. \u2014 Acoustically Precise Hesitation Tagging Is Essential for End-to-End Verbatim Transcription Systems (2025)",
         "https://arxiv.org/abs/2506.04076"
       ]
     ]
@@ -4453,15 +4453,15 @@
     ],
     "citations": [
       [
-        "Zhao et al. — Shallow-Fusion End-to-End Contextual Biasing (2019)",
+        "Zhao et al. \u2014 Shallow-Fusion End-to-End Contextual Biasing (2019)",
         "https://www.isca-archive.org/interspeech_2019/zhao19d_interspeech.html"
       ],
       [
-        "Fox and Delworth — Improving Contextual Recognition of Rare Words with an Alternate Spelling Prediction Model (2022)",
+        "Fox and Delworth \u2014 Improving Contextual Recognition of Rare Words with an Alternate Spelling Prediction Model (2022)",
         "https://arxiv.org/abs/2209.01250"
       ],
       [
-        "Dixit et al. — Introducing Salesforce SOV-Transcribe-1 (2026-11-12)",
+        "Dixit et al. \u2014 Introducing Salesforce SOV-Transcribe-1 (2026-11-12)",
         "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-transcribe-1"
       ]
     ]
@@ -4534,7 +4534,7 @@
       ],
       [
         "Tradeoffs and validation",
-        "More middleware and tools add complexity, latency and possible failure paths. Restrict privileges, isolate sessions, treat tool output as untrusted, validate arguments, and require approvals for consequential side effects. Compare the same model across harness configurations using matched task sets, tool budgets, success criteria and execution permissions. Report model and harness versions separately. No architecture here implies guaranteed safety or performance. GitHub’s November 17 benchmark announcement illustrates matched-model, matched-reasoning-effort harness comparisons; its vendor-reported results are not independent replication."
+        "More middleware and tools add complexity, latency and possible failure paths. Restrict privileges, isolate sessions, treat tool output as untrusted, validate arguments, and require approvals for consequential side effects. Compare the same model across harness configurations using matched task sets, tool budgets, success criteria and execution permissions. Report model and harness versions separately. No architecture here implies guaranteed safety or performance. GitHub\u2019s November 17 benchmark announcement illustrates matched-model, matched-reasoning-effort harness comparisons; its vendor-reported results are not independent replication."
       ]
     ],
     "citations": [
@@ -4586,15 +4586,15 @@
     ],
     "citations": [
       [
-        "Microsoft Learn — Lower speech synthesis latency using Speech SDK",
+        "Microsoft Learn \u2014 Lower speech synthesis latency using Speech SDK",
         "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-lower-speech-synthesis-latency"
       ],
       [
-        "Microsoft Foundry — Voice agent tracing, monitoring, and evaluation",
+        "Microsoft Foundry \u2014 Voice agent tracing, monitoring, and evaluation",
         "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/voice-agent-observability"
       ],
       [
-        "Zyphra — ZONOS3-Mini technical release (2026-11-12)",
+        "Zyphra \u2014 ZONOS3-Mini technical release (2026-11-12)",
         "https://huggingface.co/blog/Zyphra/zonos3-mini"
       ]
     ]
@@ -4629,15 +4629,15 @@
     ],
     "citations": [
       [
-        "Google — Introducing Tool Retrieval in the Gemini API",
+        "Google \u2014 Introducing Tool Retrieval in the Gemini API",
         "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
       ],
       [
-        "OpenAI API — Tool search",
+        "OpenAI API \u2014 Tool search",
         "https://developers.openai.com/api/docs/guides/tools-tool-search"
       ],
       [
-        "Claude Platform Docs — Tool search tool",
+        "Claude Platform Docs \u2014 Tool search tool",
         "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool"
       ]
     ]
@@ -4656,7 +4656,7 @@
       ],
       [
         "Worked example",
-        "Illustrative, not a hardware benchmark: a decoder with 32 layers, 8 KV heads, head dimension 128 and 2 bytes per element stores 2 × 32 × 8 × 128 × 2 = 131,072 bytes of KV state per token. A 4,096-token shared prefix occupies 512 MiB before metadata. At an effective 4 GiB/s, transferring it takes about 125 ms before lookup and staging overhead. If recomputing that prefix takes 500 ms, transfer plus 25 ms overhead saves roughly 350 ms of prefill latency; if recomputing takes 80 ms, the remote hit is slower. These values are assumed for explanation, not vendor measurements."
+        "Illustrative, not a hardware benchmark: a decoder with 32 layers, 8 KV heads, head dimension 128 and 2 bytes per element stores 2 \u00d7 32 \u00d7 8 \u00d7 128 \u00d7 2 = 131,072 bytes of KV state per token. A 4,096-token shared prefix occupies 512 MiB before metadata. At an effective 4 GiB/s, transferring it takes about 125 ms before lookup and staging overhead. If recomputing that prefix takes 500 ms, transfer plus 25 ms overhead saves roughly 350 ms of prefill latency; if recomputing takes 80 ms, the remote hit is slower. These values are assumed for explanation, not vendor measurements."
       ],
       [
         "When to use it",
@@ -4673,15 +4673,15 @@
     ],
     "citations": [
       [
-        "AWS — Distributed KV caching for self-hosted LLMs (November 18, 2026)",
+        "AWS \u2014 Distributed KV caching for self-hosted LLMs (November 18, 2026)",
         "https://aws.amazon.com/blogs/database/announcing-distributed-kv-caching-for-self-hosted-llms-with-amazon-elasticache/"
       ],
       [
-        "LMCache — Integration",
+        "LMCache \u2014 Integration",
         "https://docs.lmcache.ai/developer_guide/integration.html"
       ],
       [
-        "vLLM — Automatic Prefix Caching",
+        "vLLM \u2014 Automatic Prefix Caching",
         "https://docs.vllm.ai/en/latest/design/prefix_caching/?h=cache_salt"
       ]
     ]
@@ -4721,19 +4721,19 @@
     ],
     "citations": [
       [
-        "PyTorch — ExecuTorch WebGPU: models on the GPU in the browser",
+        "PyTorch \u2014 ExecuTorch WebGPU: models on the GPU in the browser",
         "https://pytorch.org/blog/executorch-webgpu-pytorch-models-on-the-gpu-in-the-browser/"
       ],
       [
-        "ONNX Runtime — Using WebGPU execution provider",
+        "ONNX Runtime \u2014 Using WebGPU execution provider",
         "https://onnxruntime.ai/docs/tutorials/web/ep-webgpu.html"
       ],
       [
-        "ONNX Runtime — Web deployment tutorial",
+        "ONNX Runtime \u2014 Web deployment tutorial",
         "https://onnxruntime.ai/docs/tutorials/web/"
       ],
       [
-        "Hugging Face — Transformers.js documentation",
+        "Hugging Face \u2014 Transformers.js documentation",
         "https://huggingface.co/docs/transformers.js/en/index"
       ]
     ]
@@ -4773,11 +4773,11 @@
     ],
     "citations": [
       [
-        "Zhang, Kraska and Khattab — Recursive Language Models (2025; revised May 2026)",
+        "Zhang, Kraska and Khattab \u2014 Recursive Language Models (2025; revised May 2026)",
         "https://arxiv.org/abs/2512.24601"
       ],
       [
-        "Prime Intellect — INTELLECT-4 (December 18, 2026)",
+        "Prime Intellect \u2014 INTELLECT-4 (December 18, 2026)",
         "https://www.primeintellect.ai/blog/intellect-4"
       ]
     ]
@@ -4792,7 +4792,7 @@
     "sections": [
       [
         "What it is",
-        "Conditional mutual information I(X;Y|Z) measures remaining statistical dependence between X and Y when Z is observed. For finite discrete variables it is H(X|Z) − H(X|Y,Z). The conditioning is an average over the distribution of Z, not a single arbitrary value."
+        "Conditional mutual information I(X;Y|Z) measures remaining statistical dependence between X and Y when Z is observed. For finite discrete variables it is H(X|Z) \u2212 H(X|Y,Z). The conditioning is an average over the distribution of Z, not a single arbitrary value."
       ],
       [
         "How it works",
@@ -4817,15 +4817,15 @@
     ],
     "citations": [
       [
-        "InfoTheoryLib — Conditional mutual information",
+        "InfoTheoryLib \u2014 Conditional mutual information",
         "https://www.nerini.org/infotheorylib/docs/InfoTheoryLib/MutualInformation/Conditional.html"
       ],
       [
-        "Gao et al. — What Your Policy Cannot See: Robot Data Curation via Observability Estimation (17 December 2026)",
+        "Gao et al. \u2014 What Your Policy Cannot See: Robot Data Curation via Observability Estimation (17 December 2026)",
         "https://arxiv.org/abs/2612.29411"
       ],
       [
-        "Polyanskiy and Wu — MIT 6.441 Information Theory, chapter 2, section 2.4 (2016)",
+        "Polyanskiy and Wu \u2014 MIT 6.441 Information Theory, chapter 2, section 2.4 (2016)",
         "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/pages/lecture-notes/"
       ]
     ]
@@ -4860,16 +4860,16 @@
       ],
       [
         "How to evaluate",
-        "The authors report approximately 1.9× throughput with fewer denoising steps in their text experiments across four backbones and about 1.2× at matched accuracy for math and code. These are their benchmark results, not universal speed guarantees. Compare identical backbones, token budgets and entropy or task accuracy, and report end-to-end latency including head and sampler overhead. Include independent sampling at multiple step counts and evaluate failure cases."
+        "The authors report approximately 1.9\u00d7 throughput with fewer denoising steps in their text experiments across four backbones and about 1.2\u00d7 at matched accuracy for math and code. These are their benchmark results, not universal speed guarantees. Compare identical backbones, token budgets and entropy or task accuracy, and report end-to-end latency including head and sampler overhead. Include independent sampling at multiple step counts and evaluate failure cases."
       ]
     ],
     "citations": [
       [
-        "Bjerregaard and Winther — Joint Discrete Diffusion (submitted 17 December 2026)",
+        "Bjerregaard and Winther \u2014 Joint Discrete Diffusion (submitted 17 December 2026)",
         "https://arxiv.org/abs/2612.29437"
       ],
       [
-        "Authors’ implementation — Joint Discrete Diffusion",
+        "Authors\u2019 implementation \u2014 Joint Discrete Diffusion",
         "https://github.com/yhsure/joint-discrete-diffusion"
       ]
     ]
@@ -4909,15 +4909,15 @@
     ],
     "citations": [
       [
-        "Wu et al. — BABEL enables cross-modality translation between multiomic profiles at single-cell resolution (2021)",
+        "Wu et al. \u2014 BABEL enables cross-modality translation between multiomic profiles at single-cell resolution (2021)",
         "https://pubmed.ncbi.nlm.nih.gov/33827925/"
       ],
       [
-        "Madaan, Chopra and Cho — Characterizing the Predictive Impact of Modalities with Supervised Latent-Variable Modeling (ICML 2026)",
+        "Madaan, Chopra and Cho \u2014 Characterizing the Predictive Impact of Modalities with Supervised Latent-Variable Modeling (ICML 2026)",
         "https://proceedings.mlr.press/v306/madaan26a.html"
       ],
       [
-        "Google DeepMind — AlphaGenome 2 (November 11, 2026)",
+        "Google DeepMind \u2014 AlphaGenome 2 (November 11, 2026)",
         "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
       ]
     ]
@@ -4944,7 +4944,7 @@
       ],
       [
         "Worked example",
-        "Illustrative, not a benchmark: a held-out dataset contains 10 annotated laughs. A detector labels 12 events, 8 of which match a reference laugh under a fixed alignment rule. Precision is 8/12 = 66.7%, recall is 8/10 = 80%, and F1 is 2×8/(2×8+4+2) = 72.7%. The recognizer has four false positives and two misses. Report word error rate separately so accurate event tags do not hide poor lexical transcription."
+        "Illustrative, not a benchmark: a held-out dataset contains 10 annotated laughs. A detector labels 12 events, 8 of which match a reference laugh under a fixed alignment rule. Precision is 8/12 = 66.7%, recall is 8/10 = 80%, and F1 is 2\u00d78/(2\u00d78+4+2) = 72.7%. The recognizer has four false positives and two misses. Report word error rate separately so accurate event tags do not hide poor lexical transcription."
       ],
       [
         "Tradeoffs and limitations",
@@ -4957,15 +4957,15 @@
     ],
     "citations": [
       [
-        "Xu et al. — Xing-Audio-NVVASR: Scaling and Refining Supervision for Joint Recognition of Speech and Non-Verbal Vocalizations (2026)",
+        "Xu et al. \u2014 Xing-Audio-NVVASR: Scaling and Refining Supervision for Joint Recognition of Speech and Non-Verbal Vocalizations (2026)",
         "https://arxiv.org/abs/2611.26000"
       ],
       [
-        "Yang et al. — Beyond Words: Towards Effective Modeling of Non-Verbal Vocalizations in ASR (2026)",
+        "Yang et al. \u2014 Beyond Words: Towards Effective Modeling of Non-Verbal Vocalizations in ASR (2026)",
         "https://arxiv.org/abs/2607.01563"
       ],
       [
-        "XingChen-AGI — Xing-Audio-NVVASR model card",
+        "XingChen-AGI \u2014 Xing-Audio-NVVASR model card",
         "https://huggingface.co/XingChen-AGI/Xing-Audio-NVVASR"
       ]
     ]
@@ -4984,7 +4984,7 @@
       ],
       [
         "How it works",
-        "RoPE groups coordinates into two-dimensional pairs with different angular frequencies. For a causal query at position i and key at j, HiSA retains pair l only when (i − j) times its angular frequency is below an angle budget. The retained rotated pair dot products are summed using the original head-width scaling. Query and key projections are unchanged. Each frequency pair has its own reach; beyond the longest reach, no score parts remain."
+        "RoPE groups coordinates into two-dimensional pairs with different angular frequencies. For a causal query at position i and key at j, HiSA retains pair l only when (i \u2212 j) times its angular frequency is below an angle budget. The retained rotated pair dot products are summed using the original head-width scaling. Query and key projections are unchanged. Each frequency pair has its own reach; beyond the longest reach, no score parts remain."
       ],
       [
         "When to use it",
@@ -4992,7 +4992,7 @@
       ],
       [
         "Worked example",
-        "Illustrative: four rotated feature-pair dot products are 3, 1, −2 and 4, listed from fast to slow frequency. If a distant key retains only the last two pairs, the unscaled score changes from 3 + 1 − 2 + 4 = 6 to −2 + 4 = 2. Two of four pair products are retained (50%). With head width 8 the scaled score becomes 2/√8 instead of 6/√8. This does not mean the full model runs twice as fast."
+        "Illustrative: four rotated feature-pair dot products are 3, 1, \u22122 and 4, listed from fast to slow frequency. If a distant key retains only the last two pairs, the unscaled score changes from 3 + 1 \u2212 2 + 4 = 6 to \u22122 + 4 = 2. Two of four pair products are retained (50%). With head width 8 the scaled score becomes 2/\u221a8 instead of 6/\u221a8. This does not mean the full model runs twice as fast."
       ],
       [
         "Tradeoffs and limitations",
@@ -5005,15 +5005,15 @@
     ],
     "citations": [
       [
-        "Borbely, Salzmann and Verscheure — HiSA: Sparsifying the Hidden Dimension of RoPE Attention in LLMs (2026)",
+        "Borbely, Salzmann and Verscheure \u2014 HiSA: Sparsifying the Hidden Dimension of RoPE Attention in LLMs (2026)",
         "https://arxiv.org/abs/2611.26363"
       ],
       [
-        "Su et al. — RoFormer: Enhanced Transformer with Rotary Position Embedding (2021)",
+        "Su et al. \u2014 RoFormer: Enhanced Transformer with Rotary Position Embedding (2021)",
         "https://arxiv.org/abs/2104.09864"
       ],
       [
-        "Shah et al. — FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision (2024)",
+        "Shah et al. \u2014 FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision (2024)",
         "https://arxiv.org/abs/2407.08608"
       ]
     ]
@@ -5028,7 +5028,7 @@
     "sections": [
       [
         "What it is",
-        "Speculative decoding saves target-model calls when a cheaper drafter proposes several tokens that the target accepts. Parallel drafters can condition on hidden states that the target has already computed. MoFA is DNeo’s lightweight way to combine those states, designed to avoid the coordinate mixing of a dense concatenation projection. It is distinct from the attention operation over tokens."
+        "Speculative decoding saves target-model calls when a cheaper drafter proposes several tokens that the target accepts. Parallel drafters can condition on hidden states that the target has already computed. MoFA is DNeo\u2019s lightweight way to combine those states, designed to avoid the coordinate mixing of a dense concatenation projection. It is distinct from the attention operation over tokens."
       ],
       [
         "How it works",
@@ -5048,20 +5048,20 @@
       ],
       [
         "How to evaluate",
-        "The DNeo authors report a 1.3× generation-speed improvement versus DFlash-2 for their combined architecture, not for MoFA alone. Measure accepted tokens per target forward pass, draft and target latency, end-to-end tokens per second and memory at matched output settings. Ablate scalar fusion, target layer selection and rejection memory separately, and test multiple models, batch sizes and tasks. Verify that acceptance and correction implement the intended target sampling rule."
+        "The DNeo authors report a 1.3\u00d7 generation-speed improvement versus DFlash-2 for their combined architecture, not for MoFA alone. Measure accepted tokens per target forward pass, draft and target latency, end-to-end tokens per second and memory at matched output settings. Ablate scalar fusion, target layer selection and rejection memory separately, and test multiple models, batch sizes and tasks. Verify that acceptance and correction implement the intended target sampling rule."
       ]
     ],
     "citations": [
       [
-        "Sandler et al. — DNeo: Your Parallel Draft Model Needs Better Target Feature Encoding (2026)",
+        "Sandler et al. \u2014 DNeo: Your Parallel Draft Model Needs Better Target Feature Encoding (2026)",
         "https://arxiv.org/abs/2611.21925"
       ],
       [
-        "Chen, Liang and Liu — DFlash: Block Diffusion for Flash Speculative Decoding (ICML 2026)",
+        "Chen, Liang and Liu \u2014 DFlash: Block Diffusion for Flash Speculative Decoding (ICML 2026)",
         "https://proceedings.mlr.press/v306/chen26bv.html"
       ],
       [
-        "Leviathan, Kalman and Matias — Fast Inference from Transformers via Speculative Decoding (ICML 2023)",
+        "Leviathan, Kalman and Matias \u2014 Fast Inference from Transformers via Speculative Decoding (ICML 2023)",
         "https://proceedings.mlr.press/v202/leviathan23a.html"
       ]
     ]
@@ -5101,15 +5101,15 @@
     ],
     "citations": [
       [
-        "Dharma-AI — Dharma Field Extractor (November 4, 2026)",
+        "Dharma-AI \u2014 Dharma Field Extractor (November 4, 2026)",
         "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor"
       ],
       [
-        "Zhang et al. — ExtractBench: A Benchmark for Schema-Guided Enterprise Document Extraction (2026)",
+        "Zhang et al. \u2014 ExtractBench: A Benchmark for Schema-Guided Enterprise Document Extraction (2026)",
         "https://arxiv.org/abs/2607.29677"
       ],
       [
-        "Tata et al. — Glean: Structured Extractions from Templatic Documents (2021)",
+        "Tata et al. \u2014 Glean: Structured Extractions from Templatic Documents (2021)",
         "https://research.google/pubs/glean-structured-extractions-from-templatic-documents/"
       ]
     ]
@@ -5128,7 +5128,7 @@
       ],
       [
         "How it works",
-        "Group adjacent teacher layers. For each linear map, reuse the first layer weight W as the shared base. For later steps, initialize a rank-r correction to the difference from that step’s original weight, using a truncated singular value decomposition. A token-dependent gate mixes corrections; step-specific normalization weights are preserved. Distill the folded student against the original teacher on a balanced corpus. The corrections are not generic task adapters: they approximate differences among pretrained layers."
+        "Group adjacent teacher layers. For each linear map, reuse the first layer weight W as the shared base. For later steps, initialize a rank-r correction to the difference from that step\u2019s original weight, using a truncated singular value decomposition. A token-dependent gate mixes corrections; step-specific normalization weights are preserved. Distill the folded student against the original teacher on a balanced corpus. The corrections are not generic task adapters: they approximate differences among pretrained layers."
       ],
       [
         "When to use it",
@@ -5136,11 +5136,11 @@
       ],
       [
         "Worked example",
-        "Illustrative parameter arithmetic: two 4096 × 4096 linear maps contain 33,554,432 weights in total. Reusing one map and adding a rank-64 correction requires 16,777,216 + 2 × 4096 × 64 = 17,301,504 weights, about 51.6% of the original pair, ignoring gates and biases. Both maps are still applied at two sequential steps, so this does not imply a 48.4% latency reduction."
+        "Illustrative parameter arithmetic: two 4096 \u00d7 4096 linear maps contain 33,554,432 weights in total. Reusing one map and adding a rank-64 correction requires 16,777,216 + 2 \u00d7 4096 \u00d7 64 = 17,301,504 weights, about 51.6% of the original pair, ignoring gates and biases. Both maps are still applied at two sequential steps, so this does not imply a 48.4% latency reduction."
       ],
       [
         "Tradeoffs and limitations",
-        "A low-rank residual may fail to capture differences between layers. Gating, repeated computation and custom inference support add complexity. KV-cache storage depends on effective attention depth rather than the number of distinct parameter blocks alone. The released Concertina model maintains the teacher’s effective depth and reports the same KV-cache size. Review custom model code before execution."
+        "A low-rank residual may fail to capture differences between layers. Gating, repeated computation and custom inference support add complexity. KV-cache storage depends on effective attention depth rather than the number of distinct parameter blocks alone. The released Concertina model maintains the teacher\u2019s effective depth and reports the same KV-cache size. Review custom model code before execution."
       ],
       [
         "How to evaluate",
@@ -5149,15 +5149,15 @@
     ],
     "citations": [
       [
-        "Zhang et al. — Folding Language Models into Themselves (2026)",
+        "Zhang et al. \u2014 Folding Language Models into Themselves (2026)",
         "https://arxiv.org/abs/2611.18113"
       ],
       [
-        "Concertina authors — method implementation",
+        "Concertina authors \u2014 method implementation",
         "https://github.com/myboker/concertina"
       ],
       [
-        "Concertina authors — Concertina-2.27B model card",
+        "Concertina authors \u2014 Concertina-2.27B model card",
         "https://huggingface.co/myboker/Concertina-2.27B"
       ]
     ]
@@ -5188,7 +5188,7 @@
       ],
       [
         "Tradeoffs and limitations",
-        "Execution-state signals may be stale or unavailable. Retention consumes memory and may add metadata, coordination or transfer overhead; benefits depend on workload and must preserve tenant isolation and live references. Reference counts and lifecycle signals need timely updates. Eviction and retention decisions must respect correctness, memory pressure and isolation; agent metadata is not authorization to reuse another tenant’s cached data. A cache tier or quantization scheme can complement this policy without being synonymous with it."
+        "Execution-state signals may be stale or unavailable. Retention consumes memory and may add metadata, coordination or transfer overhead; benefits depend on workload and must preserve tenant isolation and live references. Reference counts and lifecycle signals need timely updates. Eviction and retention decisions must respect correctness, memory pressure and isolation; agent metadata is not authorization to reuse another tenant\u2019s cached data. A cache tier or quantization scheme can complement this policy without being synonymous with it."
       ],
       [
         "How to evaluate",
@@ -5197,15 +5197,15 @@
     ],
     "citations": [
       [
-        "Evolving Infra (2026) — agent-aware infrastructure",
+        "Evolving Infra (2026) \u2014 agent-aware infrastructure",
         "https://arxiv.org/abs/2611.12304"
       ],
       [
-        "KVTether (2026) — lifecycle-aware KV cache management",
+        "KVTether (2026) \u2014 lifecycle-aware KV cache management",
         "https://arxiv.org/abs/2609.39819"
       ],
       [
-        "KVFlow (2025) — workflow-aware KV cache management",
+        "KVFlow (2025) \u2014 workflow-aware KV cache management",
         "https://arxiv.org/abs/2507.07400"
       ]
     ]
@@ -5224,7 +5224,7 @@
       ],
       [
         "How it works",
-        "At round t, emit a probability p_t in [0,1], then observe binary outcome y_t. For each discrete forecast value p, accumulate the signed residual sum of y_t minus p over rounds assigned to that value. A common cumulative calibration score sums the absolute residual across values. Dividing by the number of rounds gives a normalized score; bins are a practical approximation for continuous probabilities. Foster and Vohra established asymptotic calibration using randomized forecasts. Noarov’s 2026 preprint studies a minimax cumulative L1 error rate and an anytime randomized forecaster under the specified adversarial protocol."
+        "At round t, emit a probability p_t in [0,1], then observe binary outcome y_t. For each discrete forecast value p, accumulate the signed residual sum of y_t minus p over rounds assigned to that value. A common cumulative calibration score sums the absolute residual across values. Dividing by the number of rounds gives a normalized score; bins are a practical approximation for continuous probabilities. Foster and Vohra established asymptotic calibration using randomized forecasts. Noarov\u2019s 2026 preprint studies a minimax cumulative L1 error rate and an anytime randomized forecaster under the specified adversarial protocol."
       ],
       [
         "When to use it",
@@ -5232,7 +5232,7 @@
       ],
       [
         "Worked example",
-        "Illustrative example: a model predicts p=0.7 in 40 rounds. If 24 positives arrive, the observed rate is 24/40=0.6, the absolute bin discrepancy is 0.1 and the cumulative absolute residual for that bin is |24 - 40×0.7|=4. If there are 28 positives the discrepancy is zero. In a two-bin report, add each bin’s absolute residual before dividing by the total number of labeled forecasts; do not cancel opposite signed errors across bins."
+        "Illustrative example: a model predicts p=0.7 in 40 rounds. If 24 positives arrive, the observed rate is 24/40=0.6, the absolute bin discrepancy is 0.1 and the cumulative absolute residual for that bin is |24 - 40\u00d70.7|=4. If there are 28 positives the discrepancy is zero. In a two-bin report, add each bin\u2019s absolute residual before dividing by the total number of labeled forecasts; do not cancel opposite signed errors across bins."
       ],
       [
         "Tradeoffs and limitations",
@@ -5245,11 +5245,11 @@
     ],
     "citations": [
       [
-        "Foster and Vohra (1998) — Asymptotic calibration",
+        "Foster and Vohra (1998) \u2014 Asymptotic calibration",
         "https://academic.oup.com/biomet/article-abstract/85/2/379/298827"
       ],
       [
-        "Noarov (2026) — Optimal Sequential Calibration",
+        "Noarov (2026) \u2014 Optimal Sequential Calibration",
         "https://arxiv.org/abs/2612.31356"
       ]
     ]
@@ -5264,11 +5264,11 @@
     "sections": [
       [
         "What it is",
-        "QuotaAccept is a research method for verifying multiple possible next tokens drawn independently by a draft model. The verifier must decide whether to accept each candidate before examining the next. Its purpose is to increase the chance of continuing along an already drafted branch while preserving the target model’s output distribution. It is an acceptance procedure, not a new model architecture."
+        "QuotaAccept is a research method for verifying multiple possible next tokens drawn independently by a draft model. The verifier must decide whether to accept each candidate before examining the next. Its purpose is to increase the chance of continuing along an already drafted branch while preserving the target model\u2019s output distribution. It is an acceptance procedure, not a new model architecture."
       ],
       [
         "How it works",
-        "Think of every token’s target probability as a finite quota shared by all candidate checks and the final residual correction. Rather than greedily assigning all available mass to an early check, the method computes allocations that reserve some mass for later checks. The authors use a scalar root-finding procedure instead of a joint multidimensional optimization at each prefix. Acceptance and residual sampling together must reproduce the target distribution, not merely favor plausible draft tokens."
+        "Think of every token\u2019s target probability as a finite quota shared by all candidate checks and the final residual correction. Rather than greedily assigning all available mass to an early check, the method computes allocations that reserve some mass for later checks. The authors use a scalar root-finding procedure instead of a joint multidimensional optimization at each prefix. Acceptance and residual sampling together must reproduce the target distribution, not merely favor plausible draft tokens."
       ],
       [
         "When to use it",
@@ -5276,24 +5276,24 @@
       ],
       [
         "Worked example",
-        "Illustrative probability accounting, not the paper’s allocation algorithm: suppose a target assigns token A probability 0.30. If the unconditional probability of outputting A via the first check is 0.18, all subsequent checks and final correction combined must contribute 0.12 to reach 0.30. Allocating more than 0.30 in total would bias the output. Reserving part of the quota can improve the opportunity to accept a later independent candidate; the actual optimum depends on the draft distribution and protocol."
+        "Illustrative probability accounting, not the paper\u2019s allocation algorithm: suppose a target assigns token A probability 0.30. If the unconditional probability of outputting A via the first check is 0.18, all subsequent checks and final correction combined must contribute 0.12 to reach 0.30. Allocating more than 0.30 in total would bias the output. Reserving part of the quota can improve the opportunity to accept a later independent candidate; the actual optimum depends on the draft distribution and protocol."
       ],
       [
         "Tradeoffs and limitations",
-        "The optimality result is restricted to sequential exact verifiers under independent draft sampling and the paper’s protocol. Root finding, draft quality, candidate generation and verification costs can change actual end-to-end latency; acceptance gains are author-reported. The authors report 6.2% to 13.8% more draft tokens accepted per round than SpecInfer in their main SpecBench evaluation across three model pairs. This is not necessarily the same percentage improvement in wall-clock throughput."
+        "The optimality result is restricted to sequential exact verifiers under independent draft sampling and the paper\u2019s protocol. Root finding, draft quality, candidate generation and verification costs can change actual end-to-end latency; acceptance gains are author-reported. The authors report 6.2% to 13.8% more draft tokens accepted per round than SpecInfer in their main SpecBench evaluation across three model pairs. This is not necessarily the same percentage improvement in wall-clock throughput."
       ],
       [
         "How to evaluate",
-        "Compare equal target and draft models, candidate budgets and sampling settings. Check output distribution empirically on a small vocabulary with many samples and compare acceptance per round, tokens per second, time per token, verifier overhead and memory. Test low-quality drafts, repeated candidates and shifted proposal probabilities. The proof’s assumptions must hold for the exactness claim to apply."
+        "Compare equal target and draft models, candidate budgets and sampling settings. Check output distribution empirically on a small vocabulary with many samples and compare acceptance per round, tokens per second, time per token, verifier overhead and memory. Test low-quality drafts, repeated candidates and shifted proposal probabilities. The proof\u2019s assumptions must hold for the exactness claim to apply."
       ]
     ],
     "citations": [
       [
-        "Chen et al. (2026) — QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
+        "Chen et al. (2026) \u2014 QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
         "https://arxiv.org/abs/2612.31275"
       ],
       [
-        "Miao et al. (2023/2024) — SpecInfer",
+        "Miao et al. (2023/2024) \u2014 SpecInfer",
         "https://arxiv.org/abs/2305.09781"
       ]
     ]
@@ -5334,16 +5334,103 @@
     ],
     "citations": [
       [
-        "Chaudhuri et al. (2026) — AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level",
+        "Chaudhuri et al. (2026) \u2014 AlphaProof Code: Verifying Signal\u2019s Security at the Machine-Code Level",
         "https://google-deepmind.github.io/code-verification/"
       ],
       [
-        "Trustworthy Systems — Proving compilation correctness",
+        "Trustworthy Systems \u2014 Proving compilation correctness",
         "https://trustworthy.systems/projects/OLD/compiler-correctness"
       ],
       [
-        "seL4 Foundation — High-level proof statements",
+        "seL4 Foundation \u2014 High-level proof statements",
         "https://sel4.org/Verification/proofs.html"
+      ]
+    ]
+  },
+  "MLD-1397": {
+    "reviewed_on": "2026-12-22",
+    "prerequisites": [
+      "MLD-0742",
+      "MLD-1062",
+      "MLD-0392",
+      "MLD-0752",
+      "MLD-0688"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Expert extension grows an existing sparse model with domain-specific subnetworks. Unlike ordinary adaptation of existing weights, it adds new parameter slots while retaining the original experts."
+      ],
+      [
+        "How it works",
+        "Freeze the original weights, add experts and train their routing rows. In the TNG example, the new experts start from useful existing experts, with routing temporarily held fixed to avoid immediately starving the new modules of tokens. The trained rows then compete with original experts at inference."
+      ],
+      [
+        "When to use it",
+        "Consider this method when a compatible sparse model must gain a specialized capability while retaining a reusable base, and the serving stack can accommodate an expanded expert count. Compare against ordinary fine-tuning or LoRA on the same data and compute."
+      ],
+      [
+        "Worked example",
+        "Train one added expert set on Rust code and another on Haskell. Test each separately before combining the new expert tensors and routing rows. Compare each domain against the base and the independently adapted checkpoints, rather than assuming composition is lossless."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Added experts increase model storage and may change token routing even on general inputs. Expert utilization, balancing and compatibility matter. The TNG report presents results on a specific Qwen MoE; its reported gains do not establish that arbitrary domains or model architectures will compose cleanly."
+      ],
+      [
+        "How to evaluate",
+        "Track domain accuracy, general benchmarks, router utilization by layer, active compute, memory and throughput. Use held-out tasks and compare with equal-budget LoRA and existing-expert tuning. Measure the combined checkpoint separately for interference."
+      ]
+    ],
+    "citations": [
+      [
+        "TNG Technology Consulting \u2014 Bring Your Own Expert!",
+        "https://huggingface.co/blog/tngtech/bring-your-own-expert-extending-moe-models-with-ne"
+      ]
+    ]
+  },
+  "MLD-1398": {
+    "reviewed_on": "2026-12-22",
+    "prerequisites": [
+      "MLD-0110",
+      "MLD-0386",
+      "MLD-1149",
+      "MLD-1039"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "A programmatic grader expresses testable requirements as code. It can accept different valid artifacts rather than requiring an exact match to a single reference or delegating the entire judgment to a language model."
+      ],
+      [
+        "How it works",
+        "Normalize or execute the artifact in a controlled environment, extract relevant observations, and evaluate task-specific predicates. Aggregate the results using a declared rule; retain individual check outcomes so the score can be audited."
+      ],
+      [
+        "When to use it",
+        "Use executable grading when important success conditions can be specified precisely, such as code tests, structured data constraints or animation geometry. It can complement human review for criteria such as aesthetics and usefulness."
+      ],
+      [
+        "Worked example",
+        "For a requested animation, sample the SVG frames and check that a pair of scissors closes sufficiently, opens again, and returns to its starting pose. Allow different smooth trajectories when they satisfy the stated conditions. Include deliberately invalid outputs in the grader tests."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "A deterministic result can still be wrong if its predicates are incomplete or brittle. An optimized model can satisfy proxies without accomplishing the intended task. Unsafe generated code requires isolation, time limits and resource limits. MotionGraphicsBench illustrates this evaluation method; its reported agreement with human judges is specific to its benchmark."
+      ],
+      [
+        "How to evaluate",
+        "Compare grader decisions with independent human labels on diverse passing and failing examples. Record false approvals and false rejections, test adversarial artifacts, and version the grader and runtime. Separate training-reward use from evaluation on held-out tasks."
+      ]
+    ],
+    "citations": [
+      [
+        "Figma and Stanford \u2014 MotionGraphicsBench technical report",
+        "https://huggingface.co/blog/figma-ai/motion-graphics-bench"
+      ],
+      [
+        "Ma et al. \u2014 MotionGraphicsBench (2026)",
+        "https://arxiv.org/abs/2611.10592"
       ]
     ]
   }

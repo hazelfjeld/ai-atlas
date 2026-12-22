@@ -1,0 +1,45 @@
+[
+  {
+    "id": "MLD-1397",
+    "term": "MoE expert extension",
+    "definition": "Adapting a pretrained mixture-of-experts model by adding specialized expert parameters and corresponding routing parameters, instead of changing only its existing weights.",
+    "topic": "Sequence architectures and attention",
+    "example": "Add domain-specific Rust experts to a frozen coding model and compare Rust accuracy, routing behavior and general-language quality against the original.",
+    "caveat": "Frozen base weights do not guarantee unchanged base behavior because the new experts compete for routing. Extra parameters increase storage and serving memory, and independently trained experts may interfere when composed.",
+    "level": "Advanced",
+    "reference_url": "https://huggingface.co/blog/tngtech/bring-your-own-expert-extending-moe-models-with-ne",
+    "notes": "Established method newly cataloged; November 2026 source is an example, not evidence of invention.",
+    "aliases": [
+      "Additive mixture-of-experts adaptation",
+      "Expert grafting"
+    ],
+    "tags": [
+      "DL",
+      "LLM",
+      "SLM",
+      "MoE"
+    ],
+    "stages": [
+      "Training",
+      "Inference",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0742",
+      "MLD-1062",
+      "MLD-0392",
+      "MLD-0752",
+      "MLD-0688"
+    ],
+    "related": [
+      "Mixture of experts",
+      "Router",
+      "Expert",
+      "Model capacity",
+      "Low-rank adaptation"
+    ],
+    "source_ids": [
+      "MOE-EXTENSION-TNG-2026"
+    ]
+  }
+]

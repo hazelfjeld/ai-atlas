@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 308,
-    "terms": 1396,
+    "terms": 1398,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -684,6 +684,20 @@
         "sha256": "7976021abd3bf1d84917cdcc9698ea29de4a87089cd008ba808c6f5fab56172f",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-72.json",
+        "bytes": 1532,
+        "sha256": "cdc0d700ec9dac453e4401d5324519d50b0b8bd2f273ab989cd7b591850e584a",
+        "kind": "terms",
+        "count": 1
+      },
+      {
+        "path": "data/terms-73.json",
+        "bytes": 1456,
+        "sha256": "b9a834fc10d9201db1e506f6861923dbe479345282f14d8975562f4536650fdd",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -695,8 +709,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 56353,
-      "sha256": "00ca2ea6eb2ae16c064d649af6172bf4d5755787bb4ed5f7672d1398b6ad79ba"
+      "bytes": 57732,
+      "sha256": "79d44317886a1422139fac9a8d7d621c08210037b1c713c9838c794b82b34ac8"
     },
     {
       "path": "data/technology-sources.json",
@@ -751,11 +765,11 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1396,
-    "linked_term_count": 1396,
-    "detailed_page_count": 108,
-    "editorially_reviewed_guide_count": 108,
-    "reviewed_on": "2026-12-21",
+    "imported_term_count": 1398,
+    "linked_term_count": 1398,
+    "detailed_page_count": 110,
+    "editorially_reviewed_guide_count": 110,
+    "reviewed_on": "2026-12-22",
     "page_manifest": "terms/manifest.json"
   },
   "legacy_imports": [
@@ -1186,6 +1200,20 @@
         "date_added": "2026-12-22",
         "source_checked_on": "2026-12-21",
         "review_scope": "Original November 10 collector SHA-256 and 32,020 bytes independently matched; all 1,395 canonical names and aliases screened. DeepMind November 10 technical report, Trustworthy Systems compilation-correctness documentation and seL4 proof statements reviewed. Established concept new to Atlas; no new release or independent proof replay. Pending production verification."
+      },
+      {
+        "id": "MLD-1397",
+        "source_proposal_id": "term-proposal:moe-expert-extension:2026-11-11",
+        "date_added": "2026-12-22",
+        "source_checked_on": "2026-12-22",
+        "review_scope": "Original November 11 collector SHA-256 and 40,606 bytes independently matched; canonical names and aliases screened; original technical report reviewed, no independent experimental replication. Pending production verification."
+      },
+      {
+        "id": "MLD-1398",
+        "source_proposal_id": "term-proposal:programmatic-benchmark-verification:2026-11-11",
+        "date_added": "2026-12-22",
+        "source_checked_on": "2026-12-22",
+        "review_scope": "Original November 11 collector SHA-256 and 40,606 bytes independently matched; canonical names and aliases screened; original technical report reviewed, no independent experimental replication. Pending production verification."
       }
     ]
   }

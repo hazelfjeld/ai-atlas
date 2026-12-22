@@ -1,0 +1,44 @@
+[
+  {
+    "id": "MLD-1398",
+    "term": "Programmatic benchmark verification",
+    "definition": "Scoring a model-produced artifact using executable checks for explicit task requirements rather than relying only on human or model judgments.",
+    "topic": "Evaluation design and benchmarks",
+    "example": "A motion-graphics grader renders an animation and checks object positions, timing and required transitions over sampled frames.",
+    "caveat": "A deterministic grader is only as valid as its specification and execution environment; missing checks permit specification gaming, and subjective quality may remain unmeasured.",
+    "level": "Advanced",
+    "reference_url": "https://huggingface.co/blog/figma-ai/motion-graphics-bench",
+    "notes": "Established method newly cataloged; November 2026 source is an example, not evidence of invention.",
+    "aliases": [
+      "Executable evaluation criteria",
+      "Deterministic benchmark grader"
+    ],
+    "tags": [
+      "ML",
+      "LLM",
+      "Safety",
+      "Evaluation"
+    ],
+    "stages": [
+      "Evaluation",
+      "Research",
+      "Training"
+    ],
+    "related_ids": [
+      "MLD-0110",
+      "MLD-0386",
+      "MLD-1149",
+      "MLD-1039"
+    ],
+    "related": [
+      "Benchmark",
+      "Exact match",
+      "Specification gaming",
+      "Reward hacking"
+    ],
+    "source_ids": [
+      "PROGRAMMATIC-VERIFICATION-FIGMA-2026",
+      "PROGRAMMATIC-VERIFICATION-MGB-PAPER"
+    ]
+  }
+]

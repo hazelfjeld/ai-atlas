@@ -603,406 +603,406 @@
   },
   {
     "id": "FDP-DONG-2019",
-    "title": "Dong, Roth and Su — Gaussian Differential Privacy (2019 preprint)",
+    "title": "Dong, Roth and Su \u2014 Gaussian Differential Privacy (2019 preprint)",
     "url": "https://arxiv.org/abs/1905.02383",
     "kind": "Research paper",
     "review_status": "Primary abstract reviewed 2026-12-14"
   },
   {
     "id": "FDP-KOSKELA-2026",
-    "title": "Koskela — f-Differential Privacy Auditing without Distributional Assumptions (2026 preprint)",
+    "title": "Koskela \u2014 f-Differential Privacy Auditing without Distributional Assumptions (2026 preprint)",
     "url": "https://arxiv.org/abs/2612.15603",
     "kind": "Research paper",
     "review_status": "Primary abstract reviewed 2026-12-14"
   },
   {
     "id": "COTCACHE-WANG-2026",
-    "title": "Wang and Miller — Cotangent Caching (2026 preprint)",
+    "title": "Wang and Miller \u2014 Cotangent Caching (2026 preprint)",
     "url": "https://arxiv.org/abs/2612.15311",
     "kind": "Research paper",
     "review_status": "Primary abstract reviewed 2026-12-14"
   },
   {
     "id": "CD-WON-2026",
-    "title": "Won et al. — Let’s Fail Step by Step (2026 preprint)",
+    "title": "Won et al. \u2014 Let\u2019s Fail Step by Step (2026 preprint)",
     "url": "https://arxiv.org/abs/2612.15491",
     "kind": "Research paper",
     "review_status": "Primary abstract reviewed 2026-12-14"
   },
   {
     "id": "CORESET-SENER-2017",
-    "title": "Sener and Savarese — Active Learning for Convolutional Neural Networks: A Core-Set Approach (2017 preprint; ICLR 2018)",
+    "title": "Sener and Savarese \u2014 Active Learning for Convolutional Neural Networks: A Core-Set Approach (2017 preprint; ICLR 2018)",
     "url": "https://arxiv.org/abs/1708.00489",
     "kind": "Research paper",
     "review_status": "Primary abstract reviewed 2026-12-14"
   },
   {
     "id": "BATCHBO-AZIMI-2010",
-    "title": "Azimi, Fern and Fern — Batch Bayesian Optimization via Simulation Matching (NeurIPS 2010)",
+    "title": "Azimi, Fern and Fern \u2014 Batch Bayesian Optimization via Simulation Matching (NeurIPS 2010)",
     "url": "https://proceedings.neurips.cc/paper_files/paper/2010/hash/e702e51da2c0f5be4dd354bb3e295d37-Abstract.html",
     "kind": "Research paper",
     "review_status": "Primary abstract reviewed 2026-12-14"
   },
   {
     "id": "FULLDUPLEX-LI-2026",
-    "title": "Li et al. — AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent (2026 preprint)",
+    "title": "Li et al. \u2014 AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent (2026 preprint)",
     "url": "https://arxiv.org/abs/2612.13684",
     "kind": "Research paper",
     "review_status": "Primary abstract reviewed 2026-12-14"
   },
   {
     "id": "COVISIBILITY-ATLAS-2026",
-    "title": "Atlas Team — Atlas: Autoregressive View Synthesis from Reconstruction to Generation (2026 preprint)",
+    "title": "Atlas Team \u2014 Atlas: Autoregressive View Synthesis from Reconstruction to Generation (2026 preprint)",
     "url": "https://arxiv.org/abs/2612.12474",
     "kind": "Research paper",
     "review_status": "Primary abstract and technical report reviewed 2026-12-14"
   },
   {
     "id": "SOUNDINGBOXES-YANG-2026",
-    "title": "Yang et al. — SoundingBoxes (2026 preprint)",
+    "title": "Yang et al. \u2014 SoundingBoxes (2026 preprint)",
     "url": "https://arxiv.org/abs/2612.17343",
     "kind": "Research paper",
     "review_status": "Primary abstract reviewed 2026-12-14"
   },
   {
     "id": "THINKING-COLLAPSE-GREEN-2026",
-    "title": "Green et al. — On-Policy Self Distillation As Automatisation (2026 preprint)",
+    "title": "Green et al. \u2014 On-Policy Self Distillation As Automatisation (2026 preprint)",
     "url": "https://arxiv.org/abs/2612.17319",
     "kind": "Research paper",
     "review_status": "Primary abstract reviewed 2026-12-14"
   },
   {
     "id": "ZAYA-SINGLE-FORWARD-2026",
-    "title": "Zyphra — ZAYA1.5-8B-Diffusion: Fast Agentic Diffusion (December 10, 2026)",
+    "title": "Zyphra \u2014 ZAYA1.5-8B-Diffusion: Fast Agentic Diffusion (December 10, 2026)",
     "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
     "kind": "Technical documentation",
     "review_status": "Primary technical documentation reviewed 2026-12-15"
   },
   {
     "id": "SEVERITY-RAMPRASAD-2026",
-    "title": "Ramprasad et al. — Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity (2026 preprint)",
+    "title": "Ramprasad et al. \u2014 Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity (2026 preprint)",
     "url": "https://arxiv.org/abs/2612.11636",
     "kind": "Research paper",
     "review_status": "Primary paper and dataset card reviewed 2026-12-15"
   },
   {
     "id": "FORECAST-STOICA-2026",
-    "title": "Stoica et al. — Function-space endpoint forecasting (2026 preprint)",
+    "title": "Stoica et al. \u2014 Function-space endpoint forecasting (2026 preprint)",
     "url": "https://arxiv.org/abs/2612.07984",
     "kind": "Research paper",
     "review_status": "Primary preprint reviewed 2026-12-15"
   },
   {
     "id": "CV-GREENSMITH-2004",
-    "title": "Greensmith, Bartlett and Baxter — Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning",
+    "title": "Greensmith, Bartlett and Baxter \u2014 Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning",
     "url": "https://jmlr.csail.mit.edu/papers/v5/greensmith04a",
     "kind": "Research paper",
     "review_status": "Primary source reviewed 2026-12-15"
   },
   {
     "id": "CV-SUN-2023",
-    "title": "Sun, Oates and Briol — Meta-learning Control Variates: Variance Reduction with Limited Data",
+    "title": "Sun, Oates and Briol \u2014 Meta-learning Control Variates: Variance Reduction with Limited Data",
     "url": "https://proceedings.mlr.press/v216/sun23a.html",
     "kind": "Research paper",
     "review_status": "Primary source reviewed 2026-12-15"
   },
   {
     "id": "PROGINF-IBM-2026",
-    "title": "IBM Research — Programmatic Inference",
+    "title": "IBM Research \u2014 Programmatic Inference",
     "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
     "kind": "Technical documentation",
     "review_status": "Primary source reviewed 2026-12-15"
   },
   {
     "id": "SHAREDDRIFT-2026",
-    "title": "Dou et al. — Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+    "title": "Dou et al. \u2014 Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
     "url": "https://arxiv.org/abs/2612.22920",
     "kind": "Research paper",
     "review_status": "Primary source reviewed 2026-12-15"
   },
   {
     "id": "SPL-ANDERSON-2018",
-    "title": "Anderson et al. — On Evaluation of Embodied Navigation Agents (2018)",
+    "title": "Anderson et al. \u2014 On Evaluation of Embodied Navigation Agents (2018)",
     "url": "https://arxiv.org/abs/1807.06757",
     "kind": "Research paper",
     "review_status": "Primary research report, section 4 and equation 1 reviewed 2026-12-15"
   },
   {
     "id": "ACT-OFFLOAD-EUROPA",
-    "title": "EUROPA consortium — Training a 1T-Parameter MoE with PyTorch and TorchTitan (November 12, 2026)",
+    "title": "EUROPA consortium \u2014 Training a 1T-Parameter MoE with PyTorch and TorchTitan (November 12, 2026)",
     "url": "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
     "kind": "Technical documentation",
     "review_status": "Primary implementation material reviewed 2026-12-16"
   },
   {
     "id": "ACT-OFFLOAD-TORCHTUNE",
-    "title": "TorchTune — activation offloading implementation",
+    "title": "TorchTune \u2014 activation offloading implementation",
     "url": "https://github.com/meta-pytorch/torchtune/blob/main/torchtune/training/_activation_offloading.py",
     "kind": "Technical documentation",
     "review_status": "Primary implementation material reviewed 2026-12-16"
   },
   {
     "id": "ACT-OFFLOAD-TE",
-    "title": "NVIDIA Transformer Engine — CPU Offloading",
+    "title": "NVIDIA Transformer Engine \u2014 CPU Offloading",
     "url": "https://docs.nvidia.com/deeplearning/transformer-engine/features/other_optimizations/cpu_offloading/cpu_offloading.html",
     "kind": "Technical documentation",
     "review_status": "Primary implementation material reviewed 2026-12-16"
   },
   {
     "id": "BT-1952",
-    "title": "Bradley and Terry — The Method of Paired Comparisons (1952)",
+    "title": "Bradley and Terry \u2014 The Method of Paired Comparisons (1952)",
     "url": "https://doi.org/10.1093/biomet/39.3-4.324",
     "kind": "Research paper",
     "review_status": "Original publication metadata verified; full text access unavailable on 2026-12-16"
   },
   {
     "id": "BT-HUNTER-2004",
-    "title": "Hunter — MM algorithms for generalized Bradley–Terry models (2004)",
+    "title": "Hunter \u2014 MM algorithms for generalized Bradley\u2013Terry models (2004)",
     "url": "https://doi.org/10.1214/aos/1079120141",
     "kind": "Research paper",
     "review_status": "Primary paper introduction and equation 1 reviewed from indexed excerpt on 2026-12-16"
   },
   {
     "id": "BT-DPO-2023",
-    "title": "Rafailov et al. — Direct Preference Optimization (2023), section 3",
+    "title": "Rafailov et al. \u2014 Direct Preference Optimization (2023), section 3",
     "url": "https://arxiv.org/abs/2305.18290",
     "kind": "Research paper",
-    "review_status": "Primary paper equations 1–2 and preference objective reviewed on 2026-12-16"
+    "review_status": "Primary paper equations 1\u20132 and preference objective reviewed on 2026-12-16"
   },
   {
     "id": "HT-AVRON-2011",
-    "title": "Avron and Toledo — Randomized algorithms for estimating the trace of an implicit symmetric positive semi-definite matrix (2011)",
+    "title": "Avron and Toledo \u2014 Randomized algorithms for estimating the trace of an implicit symmetric positive semi-definite matrix (2011)",
     "url": "https://research.ibm.com/publications/randomized-algorithms-for-estimating-the-trace-of-an-implicit-symmetric-positive-semi-definite-matrix",
     "kind": "Research paper",
     "review_status": "Primary abstract or first-party announcement reviewed on 2026-12-16; no independent experiments"
   },
   {
     "id": "HT-HUTCHPLUS-2020",
-    "title": "Meyer et al. — Hutch++: Optimal Stochastic Trace Estimation (2020 preprint; 2021 proceedings)",
+    "title": "Meyer et al. \u2014 Hutch++: Optimal Stochastic Trace Estimation (2020 preprint; 2021 proceedings)",
     "url": "https://arxiv.org/abs/2010.09649",
     "kind": "Research paper",
     "review_status": "Primary abstract or first-party announcement reviewed on 2026-12-16; no independent experiments"
   },
   {
     "id": "WS-SANE-2024",
-    "title": "Schürholt et al. — Towards Scalable and Versatile Weight Space Learning (ICML 2024)",
+    "title": "Sch\u00fcrholt et al. \u2014 Towards Scalable and Versatile Weight Space Learning (ICML 2024)",
     "url": "https://arxiv.org/abs/2406.09997",
     "kind": "Research paper",
     "review_status": "Primary abstract or first-party announcement reviewed on 2026-12-16; no independent experiments"
   },
   {
     "id": "WS-THETA-2026",
-    "title": "Knyazev et al. — Theta: A Foundation Model of Neural Networks (December 2026 preprint)",
+    "title": "Knyazev et al. \u2014 Theta: A Foundation Model of Neural Networks (December 2026 preprint)",
     "url": "https://arxiv.org/abs/2612.25075",
     "kind": "Research paper",
     "review_status": "Primary abstract or first-party announcement reviewed on 2026-12-16; no independent experiments"
   },
   {
     "id": "WS-THETA-RELEASE",
-    "title": "Weight Space Labs — Introducing Theta (December 8, 2026)",
+    "title": "Weight Space Labs \u2014 Introducing Theta (December 8, 2026)",
     "url": "https://weightspacelabs.ai/theta/",
     "kind": "Primary technical announcement",
     "review_status": "Primary abstract or first-party announcement reviewed on 2026-12-16; no independent experiments"
   },
   {
     "id": "DFW-KUDITIPUDI-2023",
-    "title": "Kuditipudi et al. — Robust Distortion-free Watermarks for Language Models (2023 preprint)",
+    "title": "Kuditipudi et al. \u2014 Robust Distortion-free Watermarks for Language Models (2023 preprint)",
     "url": "https://arxiv.org/abs/2307.15593",
     "kind": "Research paper",
     "review_status": "Primary abstract or technical report reviewed on 2026-12-16; no independent experiments"
   },
   {
     "id": "DFW-MISTRAL-2026",
-    "title": "Mistral — Keyrings and TextOrca (December 2, 2026)",
+    "title": "Mistral \u2014 Keyrings and TextOrca (December 2, 2026)",
     "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
     "kind": "Primary technical report",
     "review_status": "Primary abstract or technical report reviewed on 2026-12-16; no independent experiments"
   },
   {
     "id": "SSD-ATOMIC-ENGINE",
-    "title": "Atomic Engine — documented memory tiers and SSD-backed expert weights",
+    "title": "Atomic Engine \u2014 documented memory tiers and SSD-backed expert weights",
     "url": "https://github.com/AtomicBot-ai/atomic-engine",
     "kind": "First-party repository documentation",
     "review_status": "Primary repository documentation or research abstract reviewed on 2026-12-16; no independent experiments"
   },
   {
     "id": "SSD-FLASHMOE-2026",
-    "title": "Kim et al. — FlashMoE: Reducing SSD I/O Bottlenecks via ML-Based Cache Replacement (January 2026 preprint)",
+    "title": "Kim et al. \u2014 FlashMoE: Reducing SSD I/O Bottlenecks via ML-Based Cache Replacement (January 2026 preprint)",
     "url": "https://arxiv.org/abs/2601.17063",
     "kind": "Research paper",
     "review_status": "Primary repository documentation or research abstract reviewed on 2026-12-16; no independent experiments"
   },
   {
     "id": "SF-HUANG-2025",
-    "title": "Huang et al. — Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion (2025)",
+    "title": "Huang et al. \u2014 Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion (2025)",
     "url": "https://arxiv.org/abs/2506.08009",
     "kind": "Research paper",
     "review_status": "Primary research abstract reviewed on 2026-12-16; no independent experiments"
   },
   {
     "id": "SF-NEURIPS-2025",
-    "title": "NeurIPS 2025 — Self Forcing conference publication",
+    "title": "NeurIPS 2025 \u2014 Self Forcing conference publication",
     "url": "https://papers.nips.cc/paper_files/paper/2025/hash/f4823f831af67a3ef15e41a85434422a-Abstract-Conference.html",
     "kind": "Conference proceedings",
     "review_status": "Primary research abstract reviewed on 2026-12-16; no independent experiments"
   },
   {
     "id": "NMC-MUTLU-2020",
-    "title": "Mutlu et al. — A Modern Primer on Processing in Memory (2020)",
+    "title": "Mutlu et al. \u2014 A Modern Primer on Processing in Memory (2020)",
     "url": "https://arxiv.org/abs/2012.03112",
     "kind": "Research primer",
     "review_status": "Primary source reviewed on 2026-12-16; no independent experiments"
   },
   {
     "id": "NMC-TOHOKU-2026",
-    "title": "Tohoku University — 16 nm near-memory AI SoC with embedded STT-MRAM (2026)",
+    "title": "Tohoku University \u2014 16 nm near-memory AI SoC with embedded STT-MRAM (2026)",
     "url": "https://www.tohoku.ac.jp/japanese/2026/11/press20261102-03-emram.html",
     "kind": "First-party research announcement",
     "review_status": "Primary source reviewed on 2026-12-16; no independent experiments"
   },
   {
     "id": "STT-MRAM-WORLEDGE-HU-2024",
-    "title": "Worledge and Hu — STT-MRAM technology status and future directions (2024)",
+    "title": "Worledge and Hu \u2014 STT-MRAM technology status and future directions (2024)",
     "url": "https://www.nature.com/articles/s44287-024-00111-z",
     "kind": "Research review",
     "review_status": "Source reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "STT-MRAM-TOHOKU-2026",
-    "title": "Tohoku University — 16 nm AI SoC with embedded STT-MRAM (2026)",
+    "title": "Tohoku University \u2014 16 nm AI SoC with embedded STT-MRAM (2026)",
     "url": "https://www.tohoku.ac.jp/japanese/2026/11/press20261102-03-emram.html",
     "kind": "First-party research announcement",
     "review_status": "Source reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "STT-MRAM-AISIN-2026",
-    "title": "AISIN — joint announcement of embedded STT-MRAM AI SoC (2026)",
+    "title": "AISIN \u2014 joint announcement of embedded STT-MRAM AI SoC (2026)",
     "url": "https://www.aisin.com/jp/news/2026/010739.html",
     "kind": "First-party research announcement",
     "review_status": "Source reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "EXPERT-COACT-HOPE-2026",
-    "title": "Tseng et al. — Higher-order pruning of experts in mixture-of-experts language models (2026)",
+    "title": "Tseng et al. \u2014 Higher-order pruning of experts in mixture-of-experts language models (2026)",
     "url": "https://arxiv.org/abs/2609.18916",
     "kind": "Research preprint",
     "review_status": "Source reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "EXPERT-COACT-AMAZON-2026",
-    "title": "Tseng and Zancato — HOPE implementation explanation (2026)",
+    "title": "Tseng and Zancato \u2014 HOPE implementation explanation (2026)",
     "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
     "kind": "First-party technical explanation",
     "review_status": "Source reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "EXPERT-COACT-CAP-2026",
-    "title": "Shi et al. — Communication-aware placement and pruning for efficient mixture-of-experts inference (2026)",
+    "title": "Shi et al. \u2014 Communication-aware placement and pruning for efficient mixture-of-experts inference (2026)",
     "url": "https://arxiv.org/abs/2607.05116",
     "kind": "Research preprint",
     "review_status": "Source reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "PPI-ANGELOPOULOS-2023",
-    "title": "Angelopoulos et al. — Prediction-Powered Inference (2023)",
+    "title": "Angelopoulos et al. \u2014 Prediction-Powered Inference (2023)",
     "url": "https://arxiv.org/abs/2301.09633",
     "kind": "Research preprint",
     "review_status": "Primary research abstract reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "PPI-WANG-2026",
-    "title": "Wang et al. — Prediction-Powered Corpus Mining (2026)",
+    "title": "Wang et al. \u2014 Prediction-Powered Corpus Mining (2026)",
     "url": "https://arxiv.org/abs/2612.27149",
     "kind": "Research preprint",
     "review_status": "Primary research abstract reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "WSS-GUPTA-2026",
-    "title": "Gupta et al. — Sampling a Language Model by Perturbing Its Weights (2026)",
+    "title": "Gupta et al. \u2014 Sampling a Language Model by Perturbing Its Weights (2026)",
     "url": "https://arxiv.org/abs/2612.27227",
     "kind": "Research preprint",
-    "review_status": "Primary research HTML sections 2–5 reviewed on 2026-12-17; no independent experiments"
+    "review_status": "Primary research HTML sections 2\u20135 reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "BIMANUAL-ALOHA-2023",
-    "title": "Zhao et al. — Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (RSS 2023)",
+    "title": "Zhao et al. \u2014 Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (RSS 2023)",
     "url": "https://www.roboticsproceedings.org/rss19/p016.html",
     "kind": "Peer-reviewed conference research",
     "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "BIMANUAL-MOBILE-ALOHA-2025",
-    "title": "Fu et al. — Mobile ALOHA (PMLR 270, 2025)",
+    "title": "Fu et al. \u2014 Mobile ALOHA (PMLR 270, 2025)",
     "url": "https://proceedings.mlr.press/v270/fu25b.html",
     "kind": "Peer-reviewed conference research",
     "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "BIMANUAL-LINGYU-2026",
-    "title": "LingYu Robotics — Bimanual First-Person Teleoperation Data (2026-11-05)",
+    "title": "LingYu Robotics \u2014 Bimanual First-Person Teleoperation Data (2026-11-05)",
     "url": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-bimanual-first",
     "kind": "First-party dataset description",
     "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "MOPD-MA-2026",
-    "title": "Ma et al. — MOPD: Multi-Teacher On-Policy Distillation for Capability Integration in LLM Post-Training (2026)",
+    "title": "Ma et al. \u2014 MOPD: Multi-Teacher On-Policy Distillation for Capability Integration in LLM Post-Training (2026)",
     "url": "https://arxiv.org/abs/2606.30406",
     "kind": "Research preprint",
     "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "MOPD-GIGACHAT-2026",
-    "title": "GigaChat team — GigaChat 4 technical announcement (2026)",
+    "title": "GigaChat team \u2014 GigaChat 4 technical announcement (2026)",
     "url": "https://giga.chat/blog/en/posts/gigachat-4",
     "kind": "First-party technical announcement",
     "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "MOPD-TOGETHER-2026",
-    "title": "Together AI — Multi-teacher on-policy distillation implementation (2026)",
+    "title": "Together AI \u2014 Multi-teacher on-policy distillation implementation (2026)",
     "url": "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
     "kind": "First-party implementation report",
     "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "FILLED-PAUSE-GOTO-1999",
-    "title": "Goto, Itou and Hayamizu — A real-time filled pause detection system for spontaneous speech recognition (1999)",
+    "title": "Goto, Itou and Hayamizu \u2014 A real-time filled pause detection system for spontaneous speech recognition (1999)",
     "url": "https://www.isca-archive.org/eurospeech_1999/goto99_eurospeech.html",
     "kind": "Conference paper",
     "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "FILLED-PAUSE-MIHAJLIK-2024",
-    "title": "Mihajlik et al. — On Disfluency and Non-lexical Sound Labeling for End-to-end Automatic Speech Recognition (2024)",
+    "title": "Mihajlik et al. \u2014 On Disfluency and Non-lexical Sound Labeling for End-to-end Automatic Speech Recognition (2024)",
     "url": "https://www.isca-archive.org/interspeech_2024/mihajlik24_interspeech.html",
     "kind": "Conference paper",
     "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "FILLED-PAUSE-LIN-2025",
-    "title": "Lin et al. — Acoustically Precise Hesitation Tagging Is Essential for End-to-End Verbatim Transcription Systems (2025)",
+    "title": "Lin et al. \u2014 Acoustically Precise Hesitation Tagging Is Essential for End-to-End Verbatim Transcription Systems (2025)",
     "url": "https://arxiv.org/abs/2506.04076",
     "kind": "Research preprint",
     "review_status": "Primary source reviewed on 2026-12-17; no independent experiments"
   },
   {
     "id": "ASR-CONTEXT-ZHAO-2019",
-    "title": "Zhao et al. — Shallow-Fusion End-to-End Contextual Biasing (2019)",
+    "title": "Zhao et al. \u2014 Shallow-Fusion End-to-End Contextual Biasing (2019)",
     "url": "https://www.isca-archive.org/interspeech_2019/zhao19d_interspeech.html",
     "kind": "Conference paper",
     "review_status": "Primary abstract or first-party technical explanation reviewed on 2026-12-18; no independent experiments"
   },
   {
     "id": "ASR-CONTEXT-FOX-2022",
-    "title": "Fox and Delworth — Improving Contextual Recognition of Rare Words with an Alternate Spelling Prediction Model (2022)",
+    "title": "Fox and Delworth \u2014 Improving Contextual Recognition of Rare Words with an Alternate Spelling Prediction Model (2022)",
     "url": "https://arxiv.org/abs/2209.01250",
     "kind": "Research preprint",
     "review_status": "Primary abstract or first-party technical explanation reviewed on 2026-12-18; no independent experiments"
   },
   {
     "id": "ASR-CONTEXT-SALESFORCE-2026",
-    "title": "Dixit et al. — Introducing Salesforce SOV-Transcribe-1 (2026-11-12)",
+    "title": "Dixit et al. \u2014 Introducing Salesforce SOV-Transcribe-1 (2026-11-12)",
     "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-transcribe-1",
     "kind": "First-party technical explanation",
     "review_status": "Primary abstract or first-party technical explanation reviewed on 2026-12-18; no independent experiments"
@@ -1058,338 +1058,359 @@
   },
   {
     "id": "TTFA-MS-SPEECH",
-    "title": "Microsoft Learn — Lower speech synthesis latency using Speech SDK",
+    "title": "Microsoft Learn \u2014 Lower speech synthesis latency using Speech SDK",
     "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-lower-speech-synthesis-latency",
     "kind": "First-party technical documentation or release",
     "review_status": "Reviewed 2026-12-19; no independent performance validation"
   },
   {
     "id": "TTFA-MS-VOICE",
-    "title": "Microsoft Foundry — Voice agent tracing, monitoring, and evaluation",
+    "title": "Microsoft Foundry \u2014 Voice agent tracing, monitoring, and evaluation",
     "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/voice-agent-observability",
     "kind": "First-party technical documentation or release",
     "review_status": "Reviewed 2026-12-19; no independent performance validation"
   },
   {
     "id": "TTFA-ZYPHRA",
-    "title": "Zyphra — ZONOS3-Mini technical release (2026-11-12)",
+    "title": "Zyphra \u2014 ZONOS3-Mini technical release (2026-11-12)",
     "url": "https://huggingface.co/blog/Zyphra/zonos3-mini",
     "kind": "First-party technical documentation or release",
     "review_status": "Reviewed 2026-12-19; no independent performance validation"
   },
   {
     "id": "DEFER-GOOGLE",
-    "title": "Google — Introducing Tool Retrieval in the Gemini API",
+    "title": "Google \u2014 Introducing Tool Retrieval in the Gemini API",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
     "kind": "First-party technical documentation or release",
     "review_status": "Reviewed 2026-12-20; no independent performance validation"
   },
   {
     "id": "DEFER-OPENAI",
-    "title": "OpenAI API — Tool search",
+    "title": "OpenAI API \u2014 Tool search",
     "url": "https://developers.openai.com/api/docs/guides/tools-tool-search",
     "kind": "First-party technical documentation or release",
     "review_status": "Reviewed 2026-12-20; no independent performance validation"
   },
   {
     "id": "DEFER-ANTHROPIC",
-    "title": "Claude Platform Docs — Tool search tool",
+    "title": "Claude Platform Docs \u2014 Tool search tool",
     "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool",
     "kind": "First-party technical documentation or release",
     "review_status": "Reviewed 2026-12-20; no independent performance validation"
   },
   {
     "id": "DISTKV-AWS",
-    "title": "AWS — Distributed KV caching for self-hosted LLMs (November 18, 2026)",
+    "title": "AWS \u2014 Distributed KV caching for self-hosted LLMs (November 18, 2026)",
     "url": "https://aws.amazon.com/blogs/database/announcing-distributed-kv-caching-for-self-hosted-llms-with-amazon-elasticache/",
     "kind": "First-party technical documentation or release",
     "review_status": "Reviewed 2026-12-20; no independent performance validation"
   },
   {
     "id": "DISTKV-LMCACHE",
-    "title": "LMCache — Integration",
+    "title": "LMCache \u2014 Integration",
     "url": "https://docs.lmcache.ai/developer_guide/integration.html",
     "kind": "First-party technical documentation or release",
     "review_status": "Reviewed 2026-12-20; no independent performance validation"
   },
   {
     "id": "DISTKV-VLLM",
-    "title": "vLLM — Automatic Prefix Caching",
+    "title": "vLLM \u2014 Automatic Prefix Caching",
     "url": "https://docs.vllm.ai/en/latest/design/prefix_caching/?h=cache_salt",
     "kind": "First-party technical documentation or release",
     "review_status": "Reviewed 2026-12-20; no independent performance validation"
   },
   {
     "id": "WEBGPU-PYTORCH",
-    "title": "PyTorch — ExecuTorch WebGPU: models on the GPU in the browser",
+    "title": "PyTorch \u2014 ExecuTorch WebGPU: models on the GPU in the browser",
     "url": "https://pytorch.org/blog/executorch-webgpu-pytorch-models-on-the-gpu-in-the-browser/",
     "kind": "First-party technical documentation or release",
     "review_status": "Reviewed 2026-12-20; no independent performance validation"
   },
   {
     "id": "WEBGPU-ORT",
-    "title": "ONNX Runtime — Using WebGPU execution provider",
+    "title": "ONNX Runtime \u2014 Using WebGPU execution provider",
     "url": "https://onnxruntime.ai/docs/tutorials/web/ep-webgpu.html",
     "kind": "First-party technical documentation or release",
     "review_status": "Reviewed 2026-12-20; no independent performance validation"
   },
   {
     "id": "WEBGPU-ORT-WEB",
-    "title": "ONNX Runtime — Web deployment tutorial",
+    "title": "ONNX Runtime \u2014 Web deployment tutorial",
     "url": "https://onnxruntime.ai/docs/tutorials/web/",
     "kind": "First-party technical documentation or release",
     "review_status": "Reviewed 2026-12-20; no independent performance validation"
   },
   {
     "id": "WEBGPU-HF",
-    "title": "Hugging Face — Transformers.js documentation",
+    "title": "Hugging Face \u2014 Transformers.js documentation",
     "url": "https://huggingface.co/docs/transformers.js/en/index",
     "kind": "First-party technical documentation or release",
     "review_status": "Reviewed 2026-12-20; no independent performance validation"
   },
   {
     "id": "RLM-ZHANG-2025",
-    "title": "Zhang, Kraska and Khattab — Recursive Language Models (2025; revised May 2026)",
+    "title": "Zhang, Kraska and Khattab \u2014 Recursive Language Models (2025; revised May 2026)",
     "url": "https://arxiv.org/abs/2512.24601",
     "kind": "Primary research or first-party technical release",
     "review_status": "Reviewed 2026-12-20; no independent performance validation"
   },
   {
     "id": "RLM-PRIME-2026",
-    "title": "Prime Intellect — INTELLECT-4 (December 18, 2026)",
+    "title": "Prime Intellect \u2014 INTELLECT-4 (December 18, 2026)",
     "url": "https://www.primeintellect.ai/blog/intellect-4",
     "kind": "Primary research or first-party technical release",
     "review_status": "Reviewed 2026-12-20; no independent performance validation"
   },
   {
     "id": "CMI-INFOTHEORYLIB",
-    "title": "InfoTheoryLib — Conditional mutual information",
+    "title": "InfoTheoryLib \u2014 Conditional mutual information",
     "url": "https://www.nerini.org/infotheorylib/docs/InfoTheoryLib/MutualInformation/Conditional.html",
     "kind": "Formal documentation or academic lecture notes",
     "review_status": "Reviewed 2026-12-20; no independent experimental validation"
   },
   {
     "id": "CMI-FOCUS-2026",
-    "title": "Gao et al. — What Your Policy Cannot See: Robot Data Curation via Observability Estimation (17 December 2026)",
+    "title": "Gao et al. \u2014 What Your Policy Cannot See: Robot Data Curation via Observability Estimation (17 December 2026)",
     "url": "https://arxiv.org/abs/2612.29411",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-20; no independent experimental validation"
   },
   {
     "id": "CMI-MIT-2016",
-    "title": "Polyanskiy and Wu — MIT 6.441 Information Theory, chapter 2, section 2.4 (2016)",
+    "title": "Polyanskiy and Wu \u2014 MIT 6.441 Information Theory, chapter 2, section 2.4 (2016)",
     "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/pages/lecture-notes/",
     "kind": "Formal documentation or academic lecture notes",
     "review_status": "Reviewed 2026-12-20; no independent experimental validation"
   },
   {
     "id": "JODD-2026-PREPRINT",
-    "title": "Bjerregaard and Winther — Joint Discrete Diffusion (submitted 17 December 2026)",
+    "title": "Bjerregaard and Winther \u2014 Joint Discrete Diffusion (submitted 17 December 2026)",
     "url": "https://arxiv.org/abs/2612.29437",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-20; no independent experimental validation"
   },
   {
     "id": "JODD-2026-CODE",
-    "title": "Authors’ implementation — Joint Discrete Diffusion",
+    "title": "Authors\u2019 implementation \u2014 Joint Discrete Diffusion",
     "url": "https://github.com/yhsure/joint-discrete-diffusion",
     "kind": "Author implementation documentation",
     "review_status": "Reviewed 2026-12-20; no independent experimental validation"
   },
   {
     "id": "BABEL-2021",
-    "title": "Wu et al. — BABEL enables cross-modality translation between multiomic profiles at single-cell resolution (2021)",
+    "title": "Wu et al. \u2014 BABEL enables cross-modality translation between multiomic profiles at single-cell resolution (2021)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33827925/",
     "kind": "Primary journal article",
     "review_status": "Reviewed 2026-12-20; no independent experimental validation"
   },
   {
     "id": "PRIMO-2026",
-    "title": "Madaan, Chopra and Cho — Characterizing the Predictive Impact of Modalities with Supervised Latent-Variable Modeling (ICML 2026)",
+    "title": "Madaan, Chopra and Cho \u2014 Characterizing the Predictive Impact of Modalities with Supervised Latent-Variable Modeling (ICML 2026)",
     "url": "https://proceedings.mlr.press/v306/madaan26a.html",
     "kind": "Primary conference paper",
     "review_status": "Reviewed 2026-12-20; no independent experimental validation"
   },
   {
     "id": "ALPHAGENOME2-2026-IMPUTATION",
-    "title": "Google DeepMind — AlphaGenome 2 (November 11, 2026)",
+    "title": "Google DeepMind \u2014 AlphaGenome 2 (November 11, 2026)",
     "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
     "kind": "First-party research announcement",
     "review_status": "Reviewed 2026-12-20; no independent experimental validation"
   },
   {
     "id": "NVVASR-2026",
-    "title": "Xu et al. — Xing-Audio-NVVASR: Scaling and Refining Supervision for Joint Recognition of Speech and Non-Verbal Vocalizations (2026)",
+    "title": "Xu et al. \u2014 Xing-Audio-NVVASR: Scaling and Refining Supervision for Joint Recognition of Speech and Non-Verbal Vocalizations (2026)",
     "url": "https://arxiv.org/abs/2611.26000",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-21; primary abstract or model documentation reviewed, no independent experimental validation"
   },
   {
     "id": "BEYOND-WORDS-2026",
-    "title": "Yang et al. — Beyond Words: Towards Effective Modeling of Non-Verbal Vocalizations in ASR (2026)",
+    "title": "Yang et al. \u2014 Beyond Words: Towards Effective Modeling of Non-Verbal Vocalizations in ASR (2026)",
     "url": "https://arxiv.org/abs/2607.01563",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-21; primary abstract or model documentation reviewed, no independent experimental validation"
   },
   {
     "id": "NVVASR-2026-CARD",
-    "title": "XingChen-AGI — Xing-Audio-NVVASR model card",
+    "title": "XingChen-AGI \u2014 Xing-Audio-NVVASR model card",
     "url": "https://huggingface.co/XingChen-AGI/Xing-Audio-NVVASR",
     "kind": "First-party model documentation",
     "review_status": "Reviewed 2026-12-21; primary abstract or model documentation reviewed, no independent experimental validation"
   },
   {
     "id": "HISA-2026",
-    "title": "Borbely, Salzmann and Verscheure — HiSA: Sparsifying the Hidden Dimension of RoPE Attention in LLMs (2026)",
+    "title": "Borbely, Salzmann and Verscheure \u2014 HiSA: Sparsifying the Hidden Dimension of RoPE Attention in LLMs (2026)",
     "url": "https://arxiv.org/abs/2611.26363",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-21; primary abstract and available paper excerpts checked, no independent experimental validation"
   },
   {
     "id": "HISA-ROFORMER-2021",
-    "title": "Su et al. — RoFormer: Enhanced Transformer with Rotary Position Embedding (2021)",
+    "title": "Su et al. \u2014 RoFormer: Enhanced Transformer with Rotary Position Embedding (2021)",
     "url": "https://arxiv.org/abs/2104.09864",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-21; primary abstract and available paper excerpts checked, no independent experimental validation"
   },
   {
     "id": "HISA-FA3-2024",
-    "title": "Shah et al. — FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision (2024)",
+    "title": "Shah et al. \u2014 FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision (2024)",
     "url": "https://arxiv.org/abs/2407.08608",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-21; primary abstract and available paper excerpts checked, no independent experimental validation"
   },
   {
     "id": "MOFA-DNEO-2026",
-    "title": "Sandler et al. — DNeo: Your Parallel Draft Model Needs Better Target Feature Encoding (2026)",
+    "title": "Sandler et al. \u2014 DNeo: Your Parallel Draft Model Needs Better Target Feature Encoding (2026)",
     "url": "https://arxiv.org/abs/2611.21925",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-21; primary abstract and available sections 4.1 and 4.3 excerpts checked; no independent experiment"
   },
   {
     "id": "MOFA-DFLASH-2026",
-    "title": "Chen, Liang and Liu — DFlash: Block Diffusion for Flash Speculative Decoding (ICML 2026)",
+    "title": "Chen, Liang and Liu \u2014 DFlash: Block Diffusion for Flash Speculative Decoding (ICML 2026)",
     "url": "https://proceedings.mlr.press/v306/chen26bv.html",
     "kind": "Primary research paper",
     "review_status": "Reviewed 2026-12-21; primary abstract checked"
   },
   {
     "id": "MOFA-SPECDEC-2023",
-    "title": "Leviathan, Kalman and Matias — Fast Inference from Transformers via Speculative Decoding (ICML 2023)",
+    "title": "Leviathan, Kalman and Matias \u2014 Fast Inference from Transformers via Speculative Decoding (ICML 2023)",
     "url": "https://proceedings.mlr.press/v202/leviathan23a.html",
     "kind": "Primary research paper",
     "review_status": "Reviewed 2026-12-21; primary abstract checked"
   },
   {
     "id": "SDFE-DHARMA-2026",
-    "title": "Dharma-AI — Dharma Field Extractor (November 4, 2026)",
+    "title": "Dharma-AI \u2014 Dharma Field Extractor (November 4, 2026)",
     "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
     "kind": "First-party technical report",
     "review_status": "Reviewed 2026-12-21; primary abstract or first-party technical report checked; no independent experimental validation"
   },
   {
     "id": "SDFE-EXTRACTBENCH-2026",
-    "title": "Zhang et al. — ExtractBench: A Benchmark for Schema-Guided Enterprise Document Extraction (2026)",
+    "title": "Zhang et al. \u2014 ExtractBench: A Benchmark for Schema-Guided Enterprise Document Extraction (2026)",
     "url": "https://arxiv.org/abs/2607.29677",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-21; primary abstract or first-party technical report checked; no independent experimental validation"
   },
   {
     "id": "SDFE-GLEAN-2021",
-    "title": "Tata et al. — Glean: Structured Extractions from Templatic Documents (2021)",
+    "title": "Tata et al. \u2014 Glean: Structured Extractions from Templatic Documents (2021)",
     "url": "https://research.google/pubs/glean-structured-extractions-from-templatic-documents/",
     "kind": "Primary research paper",
     "review_status": "Reviewed 2026-12-21; primary abstract or first-party technical report checked; no independent experimental validation"
   },
   {
     "id": "LFD-CONCERTINA-2026",
-    "title": "Zhang et al. — Folding Language Models into Themselves (2026)",
+    "title": "Zhang et al. \u2014 Folding Language Models into Themselves (2026)",
     "url": "https://arxiv.org/abs/2611.18113",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-21; primary abstract or first-party documentation checked; no independent experimental validation"
   },
   {
     "id": "LFD-CODE-2026",
-    "title": "Concertina authors — method implementation",
+    "title": "Concertina authors \u2014 method implementation",
     "url": "https://github.com/myboker/concertina",
     "kind": "First-party implementation documentation",
     "review_status": "Reviewed 2026-12-21; primary abstract or first-party documentation checked; no independent experimental validation"
   },
   {
     "id": "LFD-MODEL-2026",
-    "title": "Concertina authors — Concertina-2.27B model card",
+    "title": "Concertina authors \u2014 Concertina-2.27B model card",
     "url": "https://huggingface.co/myboker/Concertina-2.27B",
     "kind": "First-party model documentation",
     "review_status": "Reviewed 2026-12-21; primary abstract or first-party documentation checked; no independent experimental validation"
   },
   {
     "id": "AKVR-EVOLVING-2026",
-    "title": "Evolving Infra (2026) — agent-aware infrastructure",
+    "title": "Evolving Infra (2026) \u2014 agent-aware infrastructure",
     "url": "https://arxiv.org/abs/2611.12304",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-21; primary paper or abstract checked; no independent experimental validation"
   },
   {
     "id": "AKVR-KVTETHER-2026",
-    "title": "KVTether (2026) — lifecycle-aware KV cache management",
+    "title": "KVTether (2026) \u2014 lifecycle-aware KV cache management",
     "url": "https://arxiv.org/abs/2609.39819",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-21; primary paper or abstract checked; no independent experimental validation"
   },
   {
     "id": "AKVR-KVFLOW-2025",
-    "title": "KVFlow (2025) — workflow-aware KV cache management",
+    "title": "KVFlow (2025) \u2014 workflow-aware KV cache management",
     "url": "https://arxiv.org/abs/2507.07400",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-21; primary paper or abstract checked; no independent experimental validation"
   },
   {
     "id": "SEQCAL-FV-1998",
-    "title": "Foster and Vohra (1998) — Asymptotic calibration",
+    "title": "Foster and Vohra (1998) \u2014 Asymptotic calibration",
     "url": "https://academic.oup.com/biomet/article-abstract/85/2/379/298827",
     "kind": "Primary journal article",
     "review_status": "Reviewed 2026-12-21; primary abstract checked; no independent experimental validation"
   },
   {
     "id": "SEQCAL-NOAROV-2026",
-    "title": "Noarov (2026) — Optimal Sequential Calibration",
+    "title": "Noarov (2026) \u2014 Optimal Sequential Calibration",
     "url": "https://arxiv.org/abs/2612.31356",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-21; primary abstract checked; no independent experimental validation"
   },
   {
     "id": "QUOTAACCEPT-CHEN-2026",
-    "title": "Chen et al. (2026) — QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
+    "title": "Chen et al. (2026) \u2014 QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
     "url": "https://arxiv.org/abs/2612.31275",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-21; primary abstract checked; no independent experimental validation"
   },
   {
     "id": "QUOTAACCEPT-SPECINFER-2023",
-    "title": "Miao et al. (2023/2024) — SpecInfer",
+    "title": "Miao et al. (2023/2024) \u2014 SpecInfer",
     "url": "https://arxiv.org/abs/2305.09781",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-21; primary abstract checked; no independent experimental validation"
   },
   {
     "id": "BINARY-ALPHAPROOF-CODE-2026",
-    "title": "Chaudhuri et al. (2026) — AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level",
+    "title": "Chaudhuri et al. (2026) \u2014 AlphaProof Code: Verifying Signal\u2019s Security at the Machine-Code Level",
     "url": "https://google-deepmind.github.io/code-verification/",
     "kind": "Primary research report",
     "review_status": "Reviewed 2026-12-21; original technical source checked; no independent proof replay"
   },
   {
     "id": "BINARY-SEL4-TRANSLATION-VALIDATION",
-    "title": "Trustworthy Systems — Proving compilation correctness",
+    "title": "Trustworthy Systems \u2014 Proving compilation correctness",
     "url": "https://trustworthy.systems/projects/OLD/compiler-correctness",
     "kind": "Primary technical documentation",
     "review_status": "Reviewed 2026-12-21; original technical source checked; no independent proof replay"
   },
   {
     "id": "BINARY-SEL4-PROOFS",
-    "title": "seL4 Foundation — High-level proof statements",
+    "title": "seL4 Foundation \u2014 High-level proof statements",
     "url": "https://sel4.org/Verification/proofs.html",
     "kind": "Primary technical documentation",
     "review_status": "Reviewed 2026-12-21; original technical source checked; no independent proof replay"
+  },
+  {
+    "id": "MOE-EXTENSION-TNG-2026",
+    "title": "TNG Technology Consulting \u2014 Bring Your Own Expert!",
+    "url": "https://huggingface.co/blog/tngtech/bring-your-own-expert-extending-moe-models-with-ne",
+    "kind": "Primary technical report",
+    "review_status": "Reviewed 2026-12-22; primary source checked; no independent experimental replication"
+  },
+  {
+    "id": "PROGRAMMATIC-VERIFICATION-FIGMA-2026",
+    "title": "Figma and Stanford \u2014 MotionGraphicsBench technical report",
+    "url": "https://huggingface.co/blog/figma-ai/motion-graphics-bench",
+    "kind": "Primary technical report",
+    "review_status": "Reviewed 2026-12-22; primary source checked; no independent experimental replication"
+  },
+  {
+    "id": "PROGRAMMATIC-VERIFICATION-MGB-PAPER",
+    "title": "Ma et al. \u2014 MotionGraphicsBench (2026)",
+    "url": "https://arxiv.org/abs/2611.10592",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-22; primary source checked; no independent experimental replication"
   }
 ]

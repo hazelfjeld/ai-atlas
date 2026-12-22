@@ -961,9 +961,17 @@
       "sha256": "fa7564d2d522c73724328ef6f84e320f44f0412be664bf091b625392b43520bb",
       "bytes": 3489,
       "published_at": "2026-12-22T06:30:55Z"
+    },
+    {
+      "date": "2026-12-22",
+      "revision": 2,
+      "path": "data/daily/editions/2026-12-22-v2.json",
+      "sha256": "a28f569e84ee1f05680ed9cb0f6f04a87e85367e197d9cbf644eaafdfa340783",
+      "bytes": 7201,
+      "published_at": "2026-12-22T10:27:34Z"
     }
   ],
   "last_successful_publish_at": "2026-12-22T08:32:00Z",
-  "status": "edition_revision_1_production_verified",
-  "coverage_note": "2026-12-22 v1: production-verified machine-code-level formal verification concept; catalog-only maintenance, no new news collection. December 21 reviewed news remains available separately."
+  "status": "edition_revision_2_pending_production_verification",
+  "coverage_note": "2026-12-22 v2: pending production verification for two source-reviewed concepts; catalog-only maintenance, no new news collection. December 22 v1 and December 21 reviewed news remain available."
 }

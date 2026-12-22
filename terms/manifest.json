@@ -546,7 +546,7 @@
   },
   "MLD-0110": {
     "path": "terms/MLD-0110-benchmark.html",
-    "sha256": "03f051254f4217418824ef31b14f148d1ebf7eb17f36f55b69e9e789a5d66b5f",
+    "sha256": "8e6b86d8171b0f44ec8194e5ec97cc00b68921adc9c4e197199ad4a246a0b821",
     "expanded": true
   },
   "MLD-0111": {
@@ -1926,7 +1926,7 @@
   },
   "MLD-0386": {
     "path": "terms/MLD-0386-exact-match.html",
-    "sha256": "4acbfa8e90e49751ba315c3e6349a0969b343d6a6ba380449dfcaa79d992ce15",
+    "sha256": "14936b264843288395a395b622733d492e5bf0d0b88928d5e3326f47d930d675",
     "expanded": true
   },
   "MLD-0387": {
@@ -1956,7 +1956,7 @@
   },
   "MLD-0392": {
     "path": "terms/MLD-0392-expert.html",
-    "sha256": "84cce7995111224e8576537a29513b632f0afde3486fb6d819e8164400ae2180",
+    "sha256": "123e7dc89c9a093aa115b184f5b9e34ea597957baa69ab92da951206683645db",
     "expanded": false
   },
   "MLD-0393": {
@@ -3436,7 +3436,7 @@
   },
   "MLD-0688": {
     "path": "terms/MLD-0688-low-rank-adaptation.html",
-    "sha256": "990605b6c3ba4056a1f8345cdd93f2754f849b1b4d1eb3a2eb0af0a509b36c9d",
+    "sha256": "80b67bca13abd35b1ff35a109fb98d5d034bf194beac27b168aaa36f302b3698",
     "expanded": false
   },
   "MLD-0689": {
@@ -3706,7 +3706,7 @@
   },
   "MLD-0742": {
     "path": "terms/MLD-0742-mixture-of-experts.html",
-    "sha256": "95d3cd494ea100d446e8ed479e905b436470307f9f9e7695a211216a364587d6",
+    "sha256": "ad15ab3121e021fb534997b88ac29118b0aac404e1e9519b00b3ec0c652dd570",
     "expanded": false
   },
   "MLD-0743": {
@@ -3756,7 +3756,7 @@
   },
   "MLD-0752": {
     "path": "terms/MLD-0752-model-capacity.html",
-    "sha256": "af6f0e955f02fe48f7562beefd0ff696407eb0d5ae581c8b187742d257941894",
+    "sha256": "a20cf433c577bb7027456bd4ebb40e2bb054fe8f6d8db9864648669d69ec76ed",
     "expanded": false
   },
   "MLD-0753": {
@@ -5191,7 +5191,7 @@
   },
   "MLD-1039": {
     "path": "terms/MLD-1039-reward-hacking.html",
-    "sha256": "d7ef14159ea27bd14508863183ef1c277a9d717d1e1d14879a51d94fe449d319",
+    "sha256": "fa93013fbd5b97ceb13ae599b5221a6ae06c3c05655db8609f2afce5e85d0343",
     "expanded": true
   },
   "MLD-1040": {
@@ -5306,7 +5306,7 @@
   },
   "MLD-1062": {
     "path": "terms/MLD-1062-router.html",
-    "sha256": "70e4b622fe487ba6f64ec725c00363e683a69e650bc65cc6eeccaa71f2fed4d2",
+    "sha256": "7bba595a460b5da3a36ac4aad894c42a7e8da04a748024e4895ffd6591fbbdc0",
     "expanded": false
   },
   "MLD-1063": {
@@ -5741,7 +5741,7 @@
   },
   "MLD-1149": {
     "path": "terms/MLD-1149-specification-gaming.html",
-    "sha256": "63e8a29d8c88df744b44265cdf6cca0e32d99df5f8d72aa13a5354fc649521e7",
+    "sha256": "de0ca6c5b47be9e7f441d1ccc6452c337937df5b2c28f99e17c3b75b445bb2d8",
     "expanded": true
   },
   "MLD-1150": {
@@ -6977,6 +6977,16 @@
   "MLD-1396": {
     "path": "terms/MLD-1396-machine-code-level-formal-verification.html",
     "sha256": "d7d3249260361a13d321bcdc61fbdbf4fb4bd39725ef35ac7fbac41534c1150d",
+    "expanded": true
+  },
+  "MLD-1397": {
+    "path": "terms/MLD-1397-moe-expert-extension.html",
+    "sha256": "48dd097a2041d1bcd3da90ec2f46edd185291984f2548c2c3c3a100051d263b7",
+    "expanded": true
+  },
+  "MLD-1398": {
+    "path": "terms/MLD-1398-programmatic-benchmark-verification.html",
+    "sha256": "ee55c744ad339c375ec457e00b8312f0c9050a4a2deda1e9ed0ed6e5f2a24fa1",
     "expanded": true
   }
 }
