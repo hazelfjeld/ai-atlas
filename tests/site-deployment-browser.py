@@ -2593,15 +2593,34 @@ with sync_playwright() as p:
           mobile_games.evaluate("""() => document.querySelector('main').inert
               && document.querySelector('.site-mobile-chrome__search').inert
               && !document.querySelector('#games-mobile-nav').inert"""))
-    mobile_games.locator('#games-mobile-nav > summary').focus()
-    mobile_games.keyboard.press('Shift+Tab')
-    check('Shift-Tab wraps to the shared drawer appearance action',
-          mobile_games.locator('#games-mobile-nav .site-chrome__theme-toggle').evaluate(
-              '(el) => document.activeElement === el && el.getBoundingClientRect().height >= 44'))
-    mobile_games.keyboard.press('Tab')
-    check('Tab from final drawer action returns to its close control',
-          mobile_games.locator('#games-mobile-nav > summary').evaluate(
-              '(el) => document.activeElement === el'))
+    # Appearance now precedes More. The focus trap must wrap to the actual
+    # last visible control, not the former hard-coded appearance endpoint.
+    drawer_close = mobile_games.locator('#games-mobile-nav > summary')
+    drawer_theme = mobile_games.locator('#games-mobile-nav .site-chrome__theme-toggle')
+    drawer_more = mobile_games.locator('#games-mobile-nav .site-mobile-chrome__more')
+    drawer_more_summary = drawer_more.locator(':scope > summary')
+    original_more_open = drawer_more.evaluate('el => el.open')
+    check('shared drawer appearance action remains keyboard reachable and touch sized',
+          drawer_theme.evaluate('el => el.getBoundingClientRect().height >= 44'))
+    for expanded in (False, True):
+        drawer_more.evaluate('(el, value) => el.open = value', expanded)
+        endpoint = (drawer_more.locator('a[href]').last if expanded else drawer_more_summary)
+        drawer_close.focus()
+        mobile_games.keyboard.press('Shift+Tab')
+        check('Shift-Tab wraps to final visible drawer control, More open=' + str(expanded),
+              endpoint.evaluate('el => document.activeElement === el'))
+        mobile_games.keyboard.press('Tab')
+        check('Tab from final drawer control returns to close, More open=' + str(expanded),
+              drawer_close.evaluate('el => document.activeElement === el'))
+        drawer_theme.focus()
+        mobile_games.keyboard.press('Tab')
+        check('Tab from appearance enters More, More open=' + str(expanded),
+              drawer_more_summary.evaluate('el => document.activeElement === el'))
+        mobile_games.keyboard.press('Shift+Tab')
+        check('Shift-Tab from More returns to appearance, More open=' + str(expanded),
+              drawer_theme.evaluate('el => document.activeElement === el'))
+    drawer_more.evaluate('(el, value) => el.open = value', original_more_open)
+    drawer_close.focus()
     mobile_games.mouse.click(310, 160)
     check('outside click dismisses the shared mobile drawer',
           not mobile_games.locator('#games-mobile-nav').evaluate('(el) => el.open'))
