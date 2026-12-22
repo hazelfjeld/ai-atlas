@@ -963,7 +963,7 @@
       "published_at": "2026-12-22T06:30:55Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-22T05:25:25Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-22 v1: one established machine-code-level formal verification concept integrated locally; no new news collection, prior verified clock retained pending production checks."
+  "last_successful_publish_at": "2026-12-22T08:32:00Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-22 v1: production-verified machine-code-level formal verification concept; catalog-only maintenance, no new news collection. December 21 reviewed news remains available separately."
 }

@@ -6998,8 +6998,8 @@
         "technology_updated": 0
       },
       "batch_id": "catalog-publication-20261222-machine-code-verification",
-      "status": "pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "one_term_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-22-v1",
       "resolved_catalog_proposal_ids": [
         "term-proposal:binary-level-formal-verification:2026-11-10"
@@ -7014,8 +7014,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-22T06:30:55Z",
           "note": "Candidate SHA-256 fa7564d2d522c73724328ef6f84e320f44f0412be664bf091b625392b43520bb (3489 UTF-8 bytes); verified December 21 revision 11 preserved; prior verified clock retained. Date corrected before integration after Chicago midnight."
+        },
+        {
+          "edition": "2026-12-22-v1",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 06ee03a08df59800046373fa82f06f8305b7363a passed Cloudflare workflow 51001089095 (production job 157460666102), including actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 51001089047 passed exact-commit catalog and GitHack checks. Independently matched December 21 revision 11 and December 22 revision 1 SHA-256 from exact tracked source artifact. Direct public retrieval unavailable; certification relies on exact-commit hosted verification.",
+          "verified_at": "2026-12-22T08:32:00Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-22T08:32:00Z",
+      "production_verified_revision": 1,
+      "last_verified_at": "2026-12-22T08:32:00Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-22&revision=1",
+      "production_commit": "06ee03a08df59800046373fa82f06f8305b7363a",
+      "production_workflow_run_id": 51001089095,
+      "githack_workflow_run_id": 51001089047,
+      "verification_scope": "Exact main 06ee03a08df59800046373fa82f06f8305b7363a passed Cloudflare workflow 51001089095 (production job 157460666102), including actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 51001089047 passed exact-commit catalog and GitHack checks. Independently matched December 21 revision 11 and December 22 revision 1 SHA-256 from exact tracked source artifact. Direct public retrieval unavailable; certification relies on exact-commit hosted verification."
     }
   ]
 }
