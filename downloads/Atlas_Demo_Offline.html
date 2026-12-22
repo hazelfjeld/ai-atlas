@@ -5075,7 +5075,19 @@ function renderNav(){
     }
   }
   if(window.ATLAS_OFFLINE){
-    for(const id of ['daily','offline'])nav.querySelector(`[data-static="${id}"]`)?.setAttribute('hidden','');
+    // Keep the downloaded drawer aligned with the desktop rail: these two
+    // online-only destinations are not bundled. Match the canonical hrefs,
+    // not translated labels or another independently maintained route list.
+    const mobileLinks = mobileNav?.querySelectorAll('a[href]') || [];
+    for (const id of ['daily','offline']) {
+      const link = nav.querySelector(`[data-static="${id}"]`);
+      if (!link) continue;
+      link.hidden = true;
+      const href = link.getAttribute('href');
+      for (const mobile of mobileLinks) {
+        if (mobile.getAttribute('href') === href) mobile.hidden = true;
+      }
+    }
     const demo=nav.querySelector('[data-static="demo"]'), encyclopedia=nav.querySelector('[data-static="encyclopedia"]');
     if(demo)demo.setAttribute('href','#/overview');
     if(encyclopedia)encyclopedia.setAttribute('href','#/dictionary');
