@@ -977,9 +977,17 @@
       "sha256": "2b4d9e3b785258256801500c752cd974f91a06799fd36211b8d433c2f623a2b9",
       "bytes": 9241,
       "published_at": "2026-12-22T14:34:38Z"
+    },
+    {
+      "date": "2026-12-22",
+      "revision": 4,
+      "path": "data/daily/editions/2026-12-22-v4.json",
+      "sha256": "52feaf5780730fe0a4c0531ad419049da44af8379ac046636ad96d9d61a42b9b",
+      "bytes": 37109,
+      "published_at": "2026-12-22T16:28:00Z"
     }
   ],
   "last_successful_publish_at": "2026-12-22T15:54:05Z",
-  "status": "edition_revision_3_production_verified",
-  "coverage_note": "2026-12-22 v3: production-verified Harness adapter catalog addition; catalog-only maintenance, no new news collection. December 21 reviewed news remains available separately."
+  "status": "edition_revision_4_pending_production_verification",
+  "coverage_note": "2026-12-22 v4: 12 source-reviewed reports and four previously certified catalog additions retained; four new catalog proposals pending integration. Partial coverage; verified publication clock retained."
 }

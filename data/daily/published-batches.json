@@ -7154,6 +7154,78 @@
       "production_workflow_run_id": 51086692981,
       "githack_workflow_run_id": 51086692713,
       "verification_scope": "Exact main 41b5a8c916214f5c14bcd2383b6699df92d9fffd passed Cloudflare workflow 51086692981 attempt 2 (production job 157779956814), including actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 51086692713 passed exact-commit catalog and GitHack checks including revision 3 JSON and Harness adapter detail. Independently matched all 122 immutable archive SHA-256 hashes and sizes from the exact tracked source artifact. Direct public retrieval unavailable; certification relies on exact-commit hosted verification."
+    },
+    {
+      "batch_id": "atlas-daily-20261222-143920z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "e22a844670f5182ecbec31bec14c151720438e12",
+      "source_batch_path": "daily-queue/batches/2026-12-22-atlas-daily-20261222-143920z-source-review-a.json",
+      "source_batch_sha256": "be32ce71f7a5cc174b1e2d4ae033c851fb9141108f56b97df6b43eae804c8301",
+      "source_batch_bytes": 41923,
+      "edition_date": "2026-12-22",
+      "validation_result": "independent_sha256_receipt_reconciliation_all_immutable_archive_url_and_id_dedup_primary_sources",
+      "status": "partially_published_12_news_4_catalog_deferred_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-22-v4",
+      "accepted_news_ids": [
+        "ai-news-openai-voyager-gpt-ada-2026-12-21",
+        "ai-news-openai-gpt-ada-physics-2026-12-21",
+        "ai-news-anthropic-claude-5-6-2026-12-21",
+        "ai-news-reflection-beam2-base-trusted-access-2026-12-21",
+        "ai-news-liquidai-lfm3-dflash2-2026-12-21",
+        "ai-news-openai-gpt-6-2-cyber-2026-12-21",
+        "ai-news-arxiv-2612-35410",
+        "ai-news-arxiv-2612-35343",
+        "ai-news-arxiv-2612-35337",
+        "ai-news-arxiv-2612-35514",
+        "ai-news-arxiv-2612-35449",
+        "ai-news-ggml-org-llama-cpp-b13599"
+      ],
+      "source_news_ids": [
+        "ai-news:openai:voyager-gpt-ada:2026-12-21",
+        "ai-news:openai:gpt-ada-physics:2026-12-21",
+        "ai-news:anthropic:claude-5.6:2026-12-21",
+        "ai-news:reflection:beam2-base-trusted-access:2026-12-21",
+        "ai-news:liquidai:lfm3-dflash2:2026-12-21",
+        "ai-news:openai:gpt-6.2-cyber:2026-12-21",
+        "ai-news:arxiv:2612.35410",
+        "ai-news:arxiv:2612.35343",
+        "ai-news:arxiv:2612.35337",
+        "ai-news:arxiv:2612.35514",
+        "ai-news:arxiv:2612.35449",
+        "ai-news:ggml-org:llama-cpp:b13599"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:lfm3-dflash2:2026-12-21",
+        "tech-proposal:anthropic-claude-api:5.6:2026-12-21",
+        "term-proposal:antithetic-variates",
+        "term-proposal:activation-driven-neuron-pruning:2026-12-22"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [],
+      "resolved_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 12,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 4,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact 41,923-byte source batch SHA-256 verified; 46 original receipts reconciled and all 122 archived editions checked for news URL and ID collisions. Primary sources and arXiv dated listings reopened; unavailable Reuters secondary link excluded from stories. Both term proposals passed exact alias and canonical name screening across 1,399 terms; related IDs exist. Antithetic variates and ADP still need expanded guide, reciprocal links, manifests and offline generation; LFM3-DFlash2 needs differentiated technology integration and Claude API is an update to TECH-0006, not a new ID. Preserve verified clock and no-JavaScript shortcuts until production verification.",
+      "publication_history": [
+        {
+          "edition": "2026-12-22-v4",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-22T16:28:00Z",
+          "note": "Candidate SHA-256 52feaf5780730fe0a4c0531ad419049da44af8379ac046636ad96d9d61a42b9b (37109 UTF-8 bytes); original collection window and all prior editions retained."
+        }
+      ]
     }
   ]
 }
