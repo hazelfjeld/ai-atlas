@@ -6365,6 +6365,16 @@ with sync_playwright() as p:
     # desktop and phone widths with live calculations and a reset action.
     for width in (1280, 390):
         calc = browser.new_page(viewport={'width': width, 'height': 900})
+        for route in ('terms/MLD-1339-worst-group-accuracy.html', 'technology/TECH-0216-pytorch.html', 'research.html'):
+            calc.goto(base + route)
+            if width < 650:
+                calc.locator('.site-mobile-chrome__nav > summary').click()
+                destination = calc.locator('.site-mobile-chrome__menu .calculator-mobile-link')
+            else:
+                destination = calc.locator('.site-chrome .calculator-rail-link')
+            expect(destination).to_be_visible()
+            check(f'Global calculator tab points to the site root from {route} at {width}px',
+                  destination.evaluate('a => a.href') == base + 'calculators.html')
         calc.goto(base + 'index.html')
         if width < 650:
             calc.locator('#discover-mobile-nav > summary').click()
@@ -6375,6 +6385,7 @@ with sync_playwright() as p:
         destination.click()
         calc.wait_for_url('**/calculators.html')
         expect(calc.locator('.calc-card')).to_have_count(10)
+        expect(calc.locator('.site-chrome .calculator-rail-link')).to_have_attribute('aria-current', 'page')
         initial = calc.locator('#training .calc-results').inner_text()
         field = calc.locator('#training input[name="n"]')
         field.fill('0.6')
