@@ -32,3 +32,18 @@ test('calculator route is discoverable and included in public allowlist',()=>{
  for(const file of ['calculators.html','calculators.js','calculators.css'])assert.ok(allow.root_files.includes(file));
  assert.ok(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8').includes('https://aiupdates.app/calculators.html'));
 });
+
+test('shared first-paint calculator entries preserve native route, order and selection',()=>{
+ for(const route of ['index.html','whats-new.html','research.html','playbooks.html','games.html','about.html','technologies.html','catalog-review.html','hardware-review.html','demo.html','terms/index.html','technology/index.html','terms/MLD-1400-antithetic-variates.html','technology/TECH-0006-anthropic-claude-api.html','calculators.html']){
+  const html=fs.readFileSync(route,'utf8'),prefix=route.includes('/')?'../':'',current=route==='calculators.html'?' aria-current="page"':'';
+  for(const cls of ['calculator-mobile-link','calculator-rail-link']){
+   const marker=`class="${cls}" href="${prefix}calculators.html"${current}>`;
+   assert.equal(html.split(marker).length,2,route+' '+cls);
+  }
+  assert.match(html,/<div class="calculator-nav-entry"><a class="calculator-mobile-link"[^>]*>Calculators<\/a><\/div><details class="site-mobile-chrome__more"/);
+  assert.match(html,/<div class="calculator-nav-entry"><a class="calculator-rail-link"[^>]*><svg[\s\S]*?<\/svg>Calculators<\/a><\/div><details class="(?:nav-more|site-chrome__more)"/);
+ }
+ const offline=fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8');
+ assert.equal((offline.match(/href="https:\/\/aiupdates.app\/calculators.html" title="Online calculators; internet required"/g)||[]).length,2);
+ assert.doesNotMatch(fs.readFileSync('site-theme.js','utf8'),/syncCalculatorNavigation/);
+});

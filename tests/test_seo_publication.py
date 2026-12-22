@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 from site_seo import ORIGIN, absolute, technology_path
 from build_term_pages import rows, term_path
-from site_chrome import DESTINATIONS, render_discover_primary, normalize_discover_sidebar
+from site_chrome import DESTINATIONS, render_discover_primary, normalize_discover_sidebar, render_calculator_entry
 
 
 class Page(HTMLParser):
@@ -173,7 +173,7 @@ class SEOPublication(unittest.TestCase):
         primary = source.split(begin, 1)[1].split('<details class="nav-more"', 1)[0]
         self.assertEqual(len(DESTINATIONS), 7)
         self.assertEqual(primary, '<div class="site-chrome__links">' +
-                         render_discover_primary(pub['terms'], pub['technologies']) + '</div>')
+                         render_discover_primary(pub['terms'], pub['technologies']) + '</div>' + render_calculator_entry('', desktop=True))
         self.assertEqual(normalize_discover_sidebar(source, pub['terms'], pub['technologies']), source)
         self.assertIn('<nav class="sidebar" id="sidebar" aria-label="AI Updates primary navigation">', source)
         self.assertIn('</details></div><div class="sidebar-bottom">', source)

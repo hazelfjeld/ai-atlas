@@ -428,3 +428,11 @@ test('Reference article and directory introductions use the shared responsive ed
   const offline = read('downloads/Atlas_Demo_Offline.html');
   assert.ok(offline.includes(css) && offline.includes(brand));
 });
+
+test('all permanent concept guides retain the native calculator route',()=>{
+ for(const [id,entry] of Object.entries(termManifest)){
+  const html=fs.readFileSync(path.join(root,entry.path),'utf8');
+  for(const cls of ['calculator-rail-link','calculator-mobile-link'])
+   assert.equal(html.split(`class="${cls}" href="../calculators.html"`).length,2,id+' '+cls);
+ }
+});

@@ -355,8 +355,18 @@ def render_discover_brand():
     )
 
 
+def render_calculator_entry(prefix, *, desktop=False, current=False):
+    """Keep the same calculator route, order and current state before hydration."""
+    assert prefix in ("", "../")
+    icon = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h2m4 0h2m-8 4h2m4 0h2m-8 4h2m4 0h2"/></svg>' if desktop else '')
+    cls = 'calculator-rail-link' if desktop else 'calculator-mobile-link'
+    active = ' aria-current="page"' if current else ''
+    return ('<div class="calculator-nav-entry"><a class="' + cls + '" href="' + prefix +
+            'calculators.html"' + active + '>' + icon + 'Calculators</a></div>')
+
+
 def render_desktop_rail(prefix, links, secondary, *, desktop_classes="site-chrome term-nav",
-                        rail_bottom=True, discover=False):
+                        rail_bottom=True, discover=False, calculator_current=False):
     """Assemble the common desktop navigation landmark; retain SPA hooks."""
     assert prefix in ("", "../")
     assert not discover or (prefix == "" and rail_bottom)
@@ -368,7 +378,7 @@ def render_desktop_rail(prefix, links, secondary, *, desktop_classes="site-chrom
     bottom = (render_rail_bottom(discover=True) if discover else
               render_static_rail_bottom(prefix) if rail_bottom else '')
     return ('<nav class="' + classes + '"' + attrs + ' aria-label="AI Updates primary navigation">'
-            + brand + context + primary + secondary + ('</div>' if discover else '') + bottom + '</nav>')
+            + brand + context + primary + render_calculator_entry(prefix, desktop=True, current=calculator_current) + secondary + ('</div>' if discover else '') + bottom + '</nav>')
 
 
 def render_workspace_collection_link(prefix, *, discover=False):
@@ -395,6 +405,7 @@ def render_directory_nav(prefix, selected, *, mobile_classes="directory-mobile-t
     assert not (selected and secondary_current), "Only one current navigation destination"
     assert not first_paint_context or (topbar_title or page_label), "A contextual toggle needs a real workspace title"
     links = render_primary_links(prefix, selected, current_kind)
+    calculator_current = page_label == "Calculators"
     brand = render_brand(prefix)
     mobile_wordmark = render_brand(prefix, "site-mobile-chrome__brand") if mobile_brand else ""
     title = ('<span class="site-mobile-chrome__title">' + escape(topbar_title) + '</span>') if topbar_title else ''
@@ -411,14 +422,14 @@ def render_directory_nav(prefix, selected, *, mobile_classes="directory-mobile-t
         '<summary class="' + toggle_classes + '" aria-label="Toggle navigation' +
         (' · ' + escape(topbar_title or page_label) if first_paint_context else '') +
         '"><span aria-hidden="true">☰</span></summary>'
-        '<nav class="' + menu_classes + '" aria-label="AI Updates sections">' + mobile_wordmark + links +
+        '<nav class="' + menu_classes + '" aria-label="AI Updates sections">' + mobile_wordmark + links + render_calculator_entry(prefix, current=calculator_current) +
         (render_mobile_secondary_nav(prefix, secondary_current, canonical_research=canonical_research) if mobile_secondary else '') + '</nav></details>' + title +
         (render_workspace_collection_link(prefix) if include_search and native_collection else '') + mobile_search + '</div>'
     )
     desktop = render_desktop_rail(
         prefix, links,
         render_secondary_nav(prefix, secondary_current, canonical_research=canonical_research) if native_secondary else "",
-        desktop_classes=desktop_classes, rail_bottom=rail_bottom,
+        desktop_classes=desktop_classes, rail_bottom=rail_bottom, calculator_current=calculator_current,
     )
     return mobile if mobile_only else mobile + desktop
 
@@ -465,7 +476,6 @@ def render_rail_bottom(prefix="", *, discover=False):
              if discover else '')
     return (
         '<div class="' + classes + '">'
-        + ('<a class="nav-link calculator-nav-entry" href="calculators.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h2m4 0h2m-8 4h2m4 0h2m-8 4h2m4 0h2"/></svg><span>Calculators</span></a>' if discover else '') +
         '<div class="snapshot">' + dot + '<span>Research snapshot'
         '<small' + date_attrs + '>November 1, 2026</small></span></div>'
         '<p>Sources, not speculation.<br>Tradeoffs, not rankings.</p>'
@@ -624,7 +634,6 @@ def render_discover_mobile():
     # aria-current at DOMContentLoaded; do not statically announce Discover
     # as current when no-JavaScript native links target another hash view.
     assert mobile.count('href="index.html#/overview" aria-current="page">Discover') == 1
-    mobile = mobile.replace('</nav></details>', '<div class="calculator-nav-entry"><a href="calculators.html">Calculators</a></div></nav></details>', 1)
     return (mobile.replace('aria-label="Toggle navigation"',
                            'aria-label="Toggle navigation · Discover"', 1)
                   .replace('href="index.html#/', 'href="#/')
@@ -747,6 +756,9 @@ def normalize_discover_sidebar(html, term_count, tech_count):
     secondary_tail, after = trailing.split('</details></div><div class="sidebar-bottom">', 1)
     secondary = disclosure + secondary_tail + '</details>'
     assert secondary.count('<div class="nav-more-links">') == 1
+    calculator = render_calculator_entry("", desktop=True)
+    if original_primary.endswith(calculator):
+        original_primary = original_primary[:-len(calculator)]
     primary_wrapper = '<div class="site-chrome__links">'
     if original_primary.startswith(primary_wrapper):
         assert original_primary.endswith('</div>'), 'Malformed Discover primary-link wrapper'

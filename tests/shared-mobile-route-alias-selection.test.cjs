@@ -20,7 +20,7 @@ function getNavigation(html) {
     .map(([,view,href,label]) => ({view,href,label:text(label)}));
   assert.equal(desktop.length, 10);
   assert.equal(mobile.length, 16);
-  assert.equal(mobile.at(-1).label, 'Calculators');
+  assert.equal(mobile[7].label, 'Calculators');
   return {mobile, desktop};
 }
 function exercise({desktop,mobile}) {
