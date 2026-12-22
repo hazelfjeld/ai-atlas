@@ -1,0 +1,894 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261222-143920z-source-review-a",
+  "edition_date": "2026-12-22",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-12-22T14:39:20Z",
+  "coverage_start": "2026-12-21T12:41:15Z",
+  "coverage_end": "2026-12-22T14:39:20Z",
+  "coverage_status": "partial",
+  "coverage_note": "Bounded recent collection starting two hours before the previous attempted cutoff; index has null last successful cutoff. December 21 announcements are catch-up discoveries; December 22 arXiv public listing is distinguished from December 21 submission. No full historical coverage claimed.",
+  "overlap_lookback_start": "2026-12-21T12:41:15Z",
+  "catch_up_window_start": "2026-12-21T00:00:00-06:00",
+  "sources_checked": [
+    {
+      "url": "https://openai.com/index/voyager/",
+      "publisher": "OpenAI",
+      "type": "official program announcement",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
+      "publisher": "Reuters",
+      "type": "independent reporting",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "publisher": "OpenAI",
+      "type": "first-party science report",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "publisher": "Anthropic",
+      "type": "official release announcement",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://reflection.ai/blog/beam2-base-access",
+      "publisher": "Reflection",
+      "type": "official access announcement",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "publisher": "Liquid AI",
+      "type": "developer technical announcement",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2",
+      "publisher": "Liquid AI",
+      "type": "model card",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://docs.liquid.ai/lfm/key-concepts/speculative-decoding",
+      "publisher": "Liquid AI",
+      "type": "official documentation",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "publisher": "OpenAI",
+      "type": "official release announcement",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+      "publisher": "OpenAI",
+      "type": "system card",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13599",
+      "publisher": "ggml-org",
+      "type": "prerelease notes",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "publisher": "arXiv",
+      "type": "category discovery listing",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/recent",
+      "publisher": "arXiv",
+      "type": "category discovery listing",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://doi.org/10.1017/S0305004100031455",
+      "publisher": "Hammersley and Morton / Cambridge University Press",
+      "type": "original journal article extract",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.35410",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint abstract",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.35343",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint abstract",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.35337",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint abstract",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.35514",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint abstract",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.35449",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint abstract",
+      "status": "success",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "method": "Opened public primary text, abstract or independent report; no independent experiment."
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&start=0&max_results=5",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "error": "Metadata endpoint inaccessible; sampled category listings and opened primary abstracts instead."
+    },
+    {
+      "url": "https://github.com/hazelfjeld/ai-atlas/blob/main/data/daily/sources.json",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "error": "Guessed path did not exist; actual data/sources.json and data/source-health.json subsequently read successfully."
+    }
+  ],
+  "source_health_note": "Current main README, pipeline, publication, source registry, source health, dictionary and technology sources, manifest, latest news edition and receipt ledger read; all 46 previous queue entries matched original receipt hashes. Canonical term paths and technology source names screened; full alias and historical URL audit not complete. Source release index consulted via search result for Voyager date, not counted as opened.",
+  "coverage_backlog": [
+    "Recover earlier partial intervals without resetting null cutoff; expand specialist retrieval, audio, vision, hardware, governance and smaller project sources.",
+    "Review older deferred technologies (Muse, INTELLECT-4, Tokenizers, Crashtral) when material new evidence is available; no unchanged duplicates.",
+    "Complete alias screening for proposals and full-paper review of preprints; independent publisher review required."
+  ],
+  "pending_review": [
+    "Kimi K3.2 Flash and SubQ Savant 1.5 reports not primary-confirmed during this pass; do not publish as confirmed.",
+    "AsyncRUA and weight-space programming secondary reports found but exact primary identifiers unresolved.",
+    "Beam 2.0 Base access is planned, not released weights. Voyager access is restricted.",
+    "No materially resolved older deferred proposal identified in bounded review."
+  ],
+  "tldr": [
+    "Restricted frontier access and new Claude releases widen engineering options while preserving important access and safety distinctions.",
+    "Edge-tuned speculative drafters, robotic context learning and evidence on the failure modes of agent verification point toward improving systems and evaluation rather than simply enlarging models."
+  ],
+  "news": [
+    {
+      "id": "ai-news:openai:voyager-gpt-ada:2026-12-21",
+      "title": "OpenAI introduces restricted GPT-Ada research partnerships",
+      "category": "models",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Research",
+        "Hardware",
+        "Safety"
+      ],
+      "summary": "Voyager offers selected organizations access to emerging models, starting with GPT-Ada, for research and engineering projects. Some partners will use models directly while others collaborate with OpenAI researchers.",
+      "why_it_matters": "May enable difficult engineering and scientific experiments without making every internal model generally available.",
+      "caveat": "Invitation-based access; capabilities are reported from selected trials and demos, not a universal performance guarantee. No public weights, general API entitlement or link to the earlier EIM1 incident established.",
+      "canonical_url": "https://openai.com/index/voyager/",
+      "source_url": "https://openai.com/index/voyager/",
+      "publisher": "OpenAI",
+      "type": "official program announcement",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2026-12-21",
+      "discovered_at": "2026-12-22T14:39:20Z",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "official_announcement_independently_reported",
+      "release_status": "restricted partner program",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://openai.com/index/voyager/",
+          "publisher": "OpenAI",
+          "type": "official program announcement"
+        },
+        {
+          "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
+          "publisher": "Reuters",
+          "type": "independent reporting"
+        },
+        {
+          "url": "https://openai.com/news/product-releases/?display=list",
+          "publisher": "OpenAI",
+          "type": "official dated release index"
+        }
+      ],
+      "version": "GPT-Ada"
+    },
+    {
+      "id": "ai-news:openai:gpt-ada-physics:2026-12-21",
+      "title": "Physicists report GPT-Ada-assisted theoretical advances",
+      "category": "research",
+      "tags": [
+        "AI",
+        "LLM",
+        "Science",
+        "Research"
+      ],
+      "summary": "Two preprints described in OpenAI's report explore accelerated cosmic expansion in M-theory and simulation approaches for particle physics.",
+      "why_it_matters": "Illustrates model assistance with specialized scientific reasoning rather than just text production.",
+      "caveat": "First-party summary of preprints; underlying proofs and physical assumptions were not independently checked in this collection. Not evidence of a solved theory of quantum gravity.",
+      "canonical_url": "https://openai.com/index/gpt-ada-physics/",
+      "source_url": "https://openai.com/index/gpt-ada-physics/",
+      "publisher": "OpenAI",
+      "type": "first-party science report",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2026-12-21",
+      "discovered_at": "2026-12-22T14:39:20Z",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_report_of_preprints",
+      "release_status": "research report",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://openai.com/index/gpt-ada-physics/",
+          "publisher": "OpenAI",
+          "type": "first-party science report"
+        },
+        {
+          "url": "https://openai.com/index/voyager/",
+          "publisher": "OpenAI",
+          "type": "official program announcement"
+        }
+      ],
+      "version": "GPT-Ada"
+    },
+    {
+      "id": "ai-news:anthropic:claude-5.6:2026-12-21",
+      "title": "Anthropic releases Claude Opus and Sonnet 5.6",
+      "category": "models",
+      "tags": [
+        "AI",
+        "LLM",
+        "Multimodal",
+        "Coding",
+        "Safety"
+      ],
+      "summary": "Anthropic announces upgrades for coding, analysis and spatial tasks, with Sonnet 5.6 becoming the free default. Both have always-on thinking and safeguards for selected high-risk tasks.",
+      "why_it_matters": "Changes the capability and integration choices available to developers; provider reports unchanged per-token prices relative to 5.5.",
+      "caveat": "Developer-reported comparisons; benchmark results not replicated. Safety routing and thinking behavior may affect existing integrations; check plan and API availability.",
+      "canonical_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "publisher": "Anthropic",
+      "type": "official release announcement",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2026-12-21",
+      "discovered_at": "2026-12-22T14:39:20Z",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "official_release",
+      "release_status": "provider-announced availability",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "publisher": "Anthropic",
+          "type": "official release announcement"
+        }
+      ],
+      "version": "Opus 5.6 / Sonnet 5.6"
+    },
+    {
+      "id": "ai-news:reflection:beam2-base-trusted-access:2026-12-21",
+      "title": "Reflection invites applications for Beam 2.0 Base weights",
+      "category": "models",
+      "tags": [
+        "AI",
+        "LLM",
+        "MoE",
+        "Post-training",
+        "Safety"
+      ],
+      "summary": "Reflection says pretraining of its 839B-total, 39B-active model is complete and invites organizations with in-house research capacity to apply for future licensed base-weight access.",
+      "why_it_matters": "Qualified teams may eventually be able to customize a frontier-scale pretrained model.",
+      "caveat": "This is an application announcement, not a public weight release. Delivery is expected in early 2027 subject to approval and safety review; exact license, costs and runtime unverified.",
+      "canonical_url": "https://reflection.ai/blog/beam2-base-access",
+      "source_url": "https://reflection.ai/blog/beam2-base-access",
+      "publisher": "Reflection",
+      "type": "official access announcement",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2026-12-21",
+      "discovered_at": "2026-12-22T14:39:20Z",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "official_announcement",
+      "release_status": "planned restricted access",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://reflection.ai/blog/beam2-base-access",
+          "publisher": "Reflection",
+          "type": "official access announcement"
+        }
+      ],
+      "version": "Beam 2.0 Base"
+    },
+    {
+      "id": "ai-news:liquidai:lfm3-dflash2:2026-12-21",
+      "title": "Liquid AI releases edge-tuned speculative drafters for LFM3",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM",
+        "Inference",
+        "Vision"
+      ],
+      "summary": "New draft models for text and vision LFM3 variants propose blocks of candidate tokens and use hardware-tuned verification trees. Liquid reports 3.4x text decoding acceleration on M5 Max and about 4.5x on Galaxy S26 Ultra against its own 4-bit baselines.",
+      "why_it_matters": "Can reduce target-model decoding passes on suitable edge accelerators without replacing the target model.",
+      "caveat": "Batch-one vendor results on specified hardware, runtime and sampling settings. Added drafter memory and verification compute; no independent replication or universal speedup.",
+      "canonical_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "publisher": "Liquid AI",
+      "type": "developer technical announcement",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2026-12-21",
+      "discovered_at": "2026-12-22T14:39:20Z",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "official_release_and_vendor_benchmarks",
+      "release_status": "released draft checkpoints; runtime-specific",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "publisher": "Liquid AI",
+          "type": "developer technical announcement"
+        },
+        {
+          "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2",
+          "publisher": "Liquid AI",
+          "type": "model card"
+        },
+        {
+          "url": "https://docs.liquid.ai/lfm/key-concepts/speculative-decoding",
+          "publisher": "Liquid AI",
+          "type": "official documentation"
+        }
+      ],
+      "version": "LFM3-DFlash2"
+    },
+    {
+      "id": "ai-news:openai:gpt-6.2-cyber:2026-12-21",
+      "title": "OpenAI expands vetted access to cybersecurity models",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "Security",
+        "Safety",
+        "Agents"
+      ],
+      "summary": "GPT-6.2 Cyber is announced for select Daybreak Red participants, alongside expanded access to other models for approved defensive research. The system card describes specialized post-training and safeguards.",
+      "why_it_matters": "Improved vulnerability assessment and patching could help defenders, while powerful dual-use capabilities require scoped authorization and monitoring.",
+      "caveat": "Controlled evaluations and vendor-reported investigations are not evidence of widespread real-world misuse. Access is restricted; do not infer that safety controls eliminate risk.",
+      "canonical_url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "publisher": "OpenAI",
+      "type": "official release announcement",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2026-12-21",
+      "discovered_at": "2026-12-22T14:39:20Z",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "official_release_independently_reported",
+      "release_status": "limited vetted access",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+          "publisher": "OpenAI",
+          "type": "official release announcement"
+        },
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "publisher": "OpenAI",
+          "type": "system card"
+        },
+        {
+          "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
+          "publisher": "Reuters",
+          "type": "independent reporting"
+        }
+      ],
+      "version": "GPT-6.2 Cyber"
+    },
+    {
+      "id": "ai-news:arxiv:2612.35410",
+      "title": "BeyondDRC tests AI-generated chip layouts beyond basic checks",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "LLM",
+        "Hardware",
+        "Agents",
+        "Evaluation"
+      ],
+      "summary": "The authors compare agent-generated analog circuit layouts with expert designs under physical stress tests. They report that 94.5% of layouts passing basic checks still trail human references on at least one stress measure.",
+      "why_it_matters": "Automated verification of nominal circuit behavior does not establish robustness under manufacturing and reliability effects.",
+      "caveat": "Thirty benchmark circuits and five modeled stress criteria; no independent replication or fabricated-chip yield claim.",
+      "canonical_url": "https://arxiv.org/abs/2612.35410",
+      "source_url": "https://arxiv.org/abs/2612.35410",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint abstract",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-22T14:39:20Z",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; publicly listed December 22",
+      "collection_classification": "same_day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.35410",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint abstract"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.35410",
+      "submission_date": "2026-12-21"
+    },
+    {
+      "id": "ai-news:arxiv:2612.35343",
+      "title": "Activation-driven pruning shapes neuron activity before removal",
+      "category": "training",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Compression",
+        "Optimization"
+      ],
+      "summary": "ADP uses differentiable activation regularization during fine-tuning to induce structured inactivity before pruning. Authors evaluate accuracy and computation tradeoffs on ResNet18 and VGG16.",
+      "why_it_matters": "A structured removal strategy may make smaller networks easier to deploy on conventional hardware.",
+      "caveat": "Results are limited to evaluated models and datasets; theoretical FLOP reductions need not translate into latency gains.",
+      "canonical_url": "https://arxiv.org/abs/2612.35343",
+      "source_url": "https://arxiv.org/abs/2612.35343",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint abstract",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-22T14:39:20Z",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; publicly listed December 22",
+      "collection_classification": "same_day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.35343",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint abstract"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.35343",
+      "submission_date": "2026-12-21"
+    },
+    {
+      "id": "ai-news:arxiv:2612.35337",
+      "title": "Verification loops can reduce rather than improve agent accuracy",
+      "category": "research",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Evaluation",
+        "Safety"
+      ],
+      "summary": "A theoretical analysis identifies assumptions under which local verifier-and-repair loops preserve final workflow accuracy. Exploratory math experiments found equal observed accuracy among four policies, with one-pass generation costing least.",
+      "why_it_matters": "Supports evaluating the verifier's ability to preserve correct work, not just its ability to repair errors.",
+      "caveat": "Formal results rely on stated binary-correctness and dependence assumptions; exploratory tasks do not prove all verification loops fail.",
+      "canonical_url": "https://arxiv.org/abs/2612.35337",
+      "source_url": "https://arxiv.org/abs/2612.35337",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint abstract",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-22T14:39:20Z",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; publicly listed December 22",
+      "collection_classification": "same_day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.35337",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint abstract"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.35337",
+      "submission_date": "2026-12-21",
+      "submission_time_utc": "2026-12-21T17:50:24Z"
+    },
+    {
+      "id": "ai-news:arxiv:2612.35514",
+      "title": "SIMON improves humanoid motion programs using reusable context",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Agents",
+        "Robotics"
+      ],
+      "summary": "The authors generate editable whole-body motion programs, execute them using a tracker, and retain verified lessons for subsequent tasks. Simulated and physical experiments investigate transfer without updating model weights.",
+      "why_it_matters": "Shows how robot skill learning can occur through programs and accumulated context rather than repeated neural-network training.",
+      "caveat": "Reported results depend on task setup, tracker and embodiment; not unrestricted recursive weight improvement or a safety certification.",
+      "canonical_url": "https://arxiv.org/abs/2612.35514",
+      "source_url": "https://arxiv.org/abs/2612.35514",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint abstract",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-22T14:39:20Z",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; publicly listed December 22",
+      "collection_classification": "same_day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.35514",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint abstract"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.35514",
+      "submission_date": "2026-12-21",
+      "submission_time_utc": "2026-12-21T18:59:02Z"
+    },
+    {
+      "id": "ai-news:arxiv:2612.35449",
+      "title": "DexWLA combines egocentric video and tactile training for robot hands",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Vision",
+        "Robotics",
+        "Multimodal"
+      ],
+      "summary": "The authors integrate diverse instruction and sensor data into a dexterous manipulation model and connect it to an agent harness for feedback and recovery. They report real-platform tests and scaling experiments using egocentric video.",
+      "why_it_matters": "Suggests that visual pretraining and closed-loop execution can complement dexterous control.",
+      "caveat": "Results depend on specific hands, tasks and datasets; no general reliability guarantee or independent replication.",
+      "canonical_url": "https://arxiv.org/abs/2612.35449",
+      "source_url": "https://arxiv.org/abs/2612.35449",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint abstract",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-22T14:39:20Z",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint; publicly listed December 22",
+      "collection_classification": "same_day",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.35449",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint abstract"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.35449",
+      "submission_date": "2026-12-21",
+      "submission_time_utc": "2026-12-21T18:44:21Z"
+    },
+    {
+      "id": "ai-news:ggml-org:llama-cpp:b13599",
+      "title": "llama.cpp prerelease enables Intel Alchemist Vulkan attention path",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Hardware",
+        "Inference"
+      ],
+      "summary": "Build b13599 enables the Xe flash-attention prefill path for Alchemist discrete GPUs in its Vulkan backend.",
+      "why_it_matters": "May improve local prompt processing on supported Intel GPUs when the optimized path applies.",
+      "caveat": "Prerelease change notes only; speed, driver compatibility and regression behavior were not tested.",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13599",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13599",
+      "publisher": "ggml-org",
+      "type": "prerelease notes",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2026-12-22",
+      "discovered_at": "2026-12-22T14:39:20Z",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "official_release_notes",
+      "release_status": "prerelease",
+      "collection_classification": "same_day",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13599",
+          "publisher": "ggml-org",
+          "type": "prerelease notes"
+        }
+      ],
+      "version": "b13599"
+    }
+  ],
+  "technologies": [
+    {
+      "date_checked": "2026-12-22",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "related_profile_ids": [],
+      "id": "tech-proposal:lfm3-dflash2:2026-12-21",
+      "name": "LFM3-DFlash2",
+      "aliases": [
+        "LFM3-1.7B-DFlash2",
+        "LFM3-VL-2B-DFlash2"
+      ],
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM",
+        "Inference",
+        "Vision"
+      ],
+      "explanation": "A family of auxiliary draft checkpoints for LFM3 text and vision targets. A drafter proposes blocks and branches, and the target checks candidates in parallel.",
+      "conditional_advantage": "When generation is memory-bandwidth bound and spare compute is available, accepting several tokens per target pass can lower per-token latency.",
+      "best_fit_uses": [
+        "Batch-one local text assistants",
+        "Edge vision-language inference",
+        "Comparing speculative decoding under quantization"
+      ],
+      "tradeoffs": [
+        "Extra draft parameters and verification compute",
+        "Tree sizing must match the device",
+        "Acceptance varies by prompt distribution and sampling settings"
+      ],
+      "alternatives": [
+        "Target-only autoregressive decoding",
+        "LFM3-DSpark",
+        "Other compatible speculative drafters"
+      ],
+      "hardware_runtime_constraints": "Vendor benchmarks use 4-bit target models and a 338.8M-parameter drafter; Apple reference runtime needs Metal 4 Neural Accelerators (M5/A19 or newer); Galaxy measurements use a device-specific NPU engine. No universal CUDA or mobile compatibility claimed.",
+      "official_documentation_url": "https://docs.liquid.ai/lfm/key-concepts/speculative-decoding",
+      "license_uncertainty": "Exact model-card and dependency license compatibility not independently audited.",
+      "availability_uncertainty": "Announcement links downloadable weights and Apple reference engine; other device support must be checked.",
+      "pricing_uncertainty": "No hosted pricing checked; local hardware costs vary.",
+      "source_links": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "publisher": "Liquid AI",
+          "type": "developer technical announcement"
+        },
+        {
+          "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2",
+          "publisher": "Liquid AI",
+          "type": "model card"
+        },
+        {
+          "url": "https://docs.liquid.ai/lfm/key-concepts/speculative-decoding",
+          "publisher": "Liquid AI",
+          "type": "official documentation"
+        }
+      ],
+      "existing_profile_id": null
+    },
+    {
+      "date_checked": "2026-12-22",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "related_profile_ids": [],
+      "id": "tech-proposal:anthropic-claude-api:5.6:2026-12-21",
+      "name": "Anthropic Claude API",
+      "aliases": [
+        "Claude Platform",
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6"
+      ],
+      "usage_tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Coding",
+        "Multimodal"
+      ],
+      "explanation": "Update the existing API profile for the new Opus and Sonnet versions. Both use always-on thinking and provider-supported thinking summaries.",
+      "conditional_advantage": "For workflows where spatial reasoning or coding reliability is a bottleneck, evaluating the newer models may improve task completion without changing provider integration.",
+      "best_fit_uses": [
+        "Complex engineering and visual analysis",
+        "High-volume coding assistants",
+        "Structured model comparisons"
+      ],
+      "tradeoffs": [
+        "Thinking cannot be disabled on these versions",
+        "Safeguards can reroute selected sensitive tasks",
+        "Hosted dependency and variable total token usage"
+      ],
+      "alternatives": [
+        "Prior Claude versions",
+        "OpenAI Responses API",
+        "Local open-weight models"
+      ],
+      "hardware_runtime_constraints": "Hosted API; local inference weights not offered in this announcement. Check model-specific request parameters and cloud-provider availability.",
+      "official_documentation_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "license_uncertainty": "Hosted proprietary service; applicable terms need review.",
+      "availability_uncertainty": "Provider lists model IDs claude-opus-5-6 and claude-sonnet-5-6; actual account or region access untested.",
+      "pricing_uncertainty": "Announcement lists Opus $4/$20 and Sonnet $2/$10 per million input/output tokens; discounts, caching and cloud-specific billing not audited.",
+      "source_links": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "publisher": "Anthropic",
+          "type": "official release announcement"
+        }
+      ],
+      "existing_profile_id": "TECH-0006"
+    }
+  ],
+  "terms": [
+    {
+      "date_checked": "2026-12-22",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "existing_term_id": null,
+      "related_profile_ids": [],
+      "id": "term-proposal:antithetic-variates",
+      "name": "Antithetic variates",
+      "aliases": [
+        "Antithetic sampling",
+        "Antithetic variance reduction"
+      ],
+      "definition": "A Monte Carlo variance-reduction method that pairs random draws so their estimator values tend to move in opposite directions while preserving each draw's target distribution.",
+      "mechanism": "For U uniform on [0,1], U and 1-U have the same marginal distribution. The mean of f(U) and f(1-U) is unbiased for E[f(U)] when the expectations exist; its variance includes half the covariance, so negative covariance improves efficiency compared with an independent pair of equal-cost draws.",
+      "usage_tags": [
+        "AI",
+        "ML",
+        "Statistics",
+        "Optimization"
+      ],
+      "example": "To estimate E[U] from pairs, average U and 1-U. Each pair returns exactly 0.5. For nonlinear f the cancellation is generally partial. In stochastic ML experiments, paired noise can reduce estimation noise when the resulting measurements are negatively correlated.",
+      "caveat": "Preserving marginals is essential. Opposite input noise does not guarantee negatively correlated outputs; positive covariance may worsen variance. Paired observations are not independent; estimate uncertainty using independent pairs.",
+      "alternatives": [
+        "Control variates",
+        "Importance sampling",
+        "Stratified sampling",
+        "Independent Monte Carlo"
+      ],
+      "related_existing_ids": [
+        "MLD-0770",
+        "MLD-0542",
+        "MLD-1358"
+      ],
+      "primary_references": [
+        {
+          "url": "https://doi.org/10.1017/S0305004100031455",
+          "publisher": "Hammersley and Morton / Cambridge University Press",
+          "type": "original journal article extract"
+        }
+      ],
+      "term_origin": "Established technique from the 1956 Monte Carlo literature, potentially new to Atlas; canonical manifest screened but full aliases pending."
+    },
+    {
+      "date_checked": "2026-12-22",
+      "checked_at": "2026-12-22T14:39:20Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "existing_term_id": null,
+      "related_profile_ids": [],
+      "id": "term-proposal:activation-driven-neuron-pruning:2026-12-22",
+      "name": "Activation-driven neuron pruning",
+      "aliases": [
+        "ADP (Activation-Driven Neuron Pruning)"
+      ],
+      "definition": "A structured model-compression technique that fine-tunes hidden-neuron activity patterns before removing selected neurons.",
+      "mechanism": "The ADP proposal regularizes activation patterns during fine-tuning, suppressing unnecessary activity and encouraging retained units to compensate. Once structured inactivity is induced, selected units can be removed and the smaller model evaluated.",
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Compression",
+        "Training"
+      ],
+      "example": "Fine-tune a vision classifier to make selected hidden channels consistently inactive; prune the corresponding channel groups, then compare accuracy and measured latency with an unpruned and magnitude-pruned baseline.",
+      "caveat": "Inactivity on sampled data does not prove irrelevance under distribution shift. The paper evaluates particular CNNs; do not generalize to every transformer or assume parameter reduction yields proportional wall-clock speed.",
+      "alternatives": [
+        "Magnitude pruning",
+        "Structured channel pruning",
+        "Knowledge distillation",
+        "Quantization"
+      ],
+      "related_existing_ids": [
+        "MLD-0962",
+        "MLD-1180",
+        "MLD-1289"
+      ],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2612.35343",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint abstract"
+        }
+      ],
+      "term_origin": "Specific ADP technique described in a preprint submitted December 21 and publicly listed December 22; activation-based pruning more broadly is established. Canonical names screened, full alias check pending."
+    }
+  ],
+  "corrections": []
+}
