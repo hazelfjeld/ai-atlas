@@ -1,0 +1,113 @@
+[
+  {
+    "id": "TECH-0308",
+    "name": "MS-SWIFT",
+    "section": "06 · Fine-tuning and compression",
+    "kind": "Training and post-training framework",
+    "tags": [
+      "ML",
+      "DL",
+      "SLM",
+      "LLM",
+      "Agents"
+    ],
+    "stages": [
+      "Train",
+      "Fine-tune",
+      "Evaluate"
+    ],
+    "what": "ModelScope’s framework for training and adapting text and multimodal models, including supervised fine-tuning, preference optimization and reinforcement learning. The v5 architecture separates sampling, training, reward and environment components and supports local, distributed and remote execution.",
+    "edge": "When rollout generation and optimizer work have different runtimes, asynchronous scheduling can overlap them; shared training interfaces may reduce the work needed to change compatible backends. This is a conditional systems advantage, not a universal speed ranking.",
+    "best_for": "Fine-tuning or agentic RL with a testable reward. For example, start with a small LoRA supervised baseline, then compare synchronous and asynchronous GRPO on the same held-out task, controlling rollout budget and reward checks.",
+    "watch_out": "Asynchronous trajectories can use older policy versions, introducing off-policy error; cap and measure staleness. External harnesses and execution environments need isolation and explicit permissions. v5 is the development line, so migrate and test representative scripts before replacing working v4 workflows.",
+    "alternatives": [
+      "Hugging Face TRL",
+      "verl",
+      "OpenRLHF",
+      "Axolotl"
+    ],
+    "source_url": "https://github.com/modelscope/ms-swift",
+    "keywords": [
+      "modelscope",
+      "ms-swift",
+      "agentic RL",
+      "asynchronous rollout",
+      "GRPO",
+      "distributed post-training",
+      "LoRA"
+    ],
+    "aliases": [
+      "ModelScope SWIFT",
+      "MS-SWIFT 5.0"
+    ],
+    "access": "Project repository lists Apache-2.0; models, datasets and dependencies have their own terms. No hosted-service pricing or package installation independently verified.",
+    "runtime": "The documented example uses separate training and sampling devices for asynchronous GRPO; accelerator and feature compatibility depend on the selected engine and version. Start with a supported single-device SFT example before scaling. No claim that large-model RL fits consumer VRAM.",
+    "concept_ids": [
+      "MLD-0500",
+      "MLD-0688",
+      "MLD-1012",
+      "MLD-1189",
+      "MLD-0933",
+      "MLD-0542"
+    ],
+    "alternative_ids": [
+      "TECH-0114",
+      "TECH-0286",
+      "TECH-0188",
+      "TECH-0019"
+    ],
+    "initial_release_date": null,
+    "source_revision": "ModelScope v5 documentation, release registry and repository reviewed December 21, 2026",
+    "notes": "Official site dates its v5 announcement to December 9, 2026. The repository identifies v4 as stable for existing scripts and v5 as the development line. The visible tagged release list starts with v4.6.2. A stable v5 package was not independently established.",
+    "lifecycle": "Existing open-source framework; v5 development documentation publicly accessible. No installation, training run or benchmark independently performed.",
+    "comparison_basis": "First-party docs and release registry; no matched comparison or independently reproduced performance result.",
+    "complexity": "Advanced",
+    "execution": "Python CLI or code API, with supported local, distributed or remote training and sampling engines",
+    "test_before_choice": "Pin model, data, reward implementation, hardware, software and seed. Compare synchronous and asynchronous runs on held-out outcomes, reward failures, wall-clock time, trainer idle fraction, token throughput and policy lag. Sandbox tool calls and validate checkpoints and resume behavior.",
+    "primary_sources": [
+      {
+        "title": "ModelScope project documentation and license",
+        "url": "https://github.com/modelscope/ms-swift"
+      },
+      {
+        "title": "Official v5 announcement dated December 9",
+        "url": "https://modelscope.github.io/ms-swift-space/en/"
+      },
+      {
+        "title": "Quick start and training methods",
+        "url": "https://modelscope.github.io/ms-swift-space/en/docs/latest/get-started/quick-start/"
+      },
+      {
+        "title": "Asynchrony and staleness parameters",
+        "url": "https://modelscope.github.io/ms-swift-space/en/docs/latest/interfaces/cli/"
+      },
+      {
+        "title": "Tagged releases",
+        "url": "https://github.com/modelscope/ms-swift/releases"
+      },
+      {
+        "title": "Author-reported performance and stability",
+        "url": "https://modelscope.github.io/ms-swift-space/en/docs/latest/get-started/performance/"
+      }
+    ],
+    "evidence_status": "First-party repository, v5 documentation and visible release registry reviewed December 21; no independent installation, security audit or benchmark replication.",
+    "reviewed_on": "2026-12-21",
+    "catalog_added_on": "2026-12-21",
+    "concepts": [
+      "GRPO",
+      "Low-rank adaptation",
+      "Reinforcement learning",
+      "Supervised fine-tuning",
+      "Preference optimization",
+      "Importance sampling"
+    ],
+    "linked_concepts": [
+      "GRPO",
+      "Low-rank adaptation",
+      "Reinforcement learning",
+      "Supervised fine-tuning",
+      "Preference optimization",
+      "Importance sampling"
+    ]
+  }
+]

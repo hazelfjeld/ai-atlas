@@ -6844,6 +6844,53 @@
       "production_workflow_run_id": 50916258832,
       "githack_workflow_run_id": 50916258703,
       "verification_scope": "Exact main f7d670d92e3b71609567c28f542b13b8a588ef74 passed Cloudflare workflow 50916258832 (production job 157179680084), including actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 50916258703 passed exact-commit catalog and GitHack checks. Independently matched revision 9 SHA-256 from exact tracked source artifact; revision 8 and all 12 news reports preserved. Direct public retrieval unavailable; certification relies on exact-commit hosted verification."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "0b80dd10038cab27095234f2da94f82476604937",
+      "source_batch_path": "daily-queue/batches/2026-12-21-atlas-daily-20261221-144115z-source-review-a.json",
+      "source_batch_sha256": "d931a917f5fa834438492f13a89d4c5b069b205333b2e6564f8b8e5e91921caf",
+      "source_batch_bytes": 45216,
+      "receipt_type": "catalog_publication",
+      "batch_id": "catalog-publication-20261221-ms-swift",
+      "source_batch_id": "atlas-daily-20261221-144115z-source-review-a",
+      "edition_date": "2026-12-21",
+      "validation_result": "independent_source_sha256_canonical_alias_dedup_primary_source_review",
+      "status": "one_technology_prepared_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-21-v10",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "resolved_catalog_proposal_ids": [
+        "tech-proposal:ms-swift-5.0:2026-12-21"
+      ],
+      "accepted_technology_ids": [
+        "TECH-0308"
+      ],
+      "accepted_term_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 1,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Original December 21 batch SHA-256 independently matched; all 307 profile names and aliases screened. Official docs, December 9 announcement, project license and tagged release list reviewed. Distinct from Apple Swift. No independent execution or new collection. Original news proposal remains pending. December 21 technical article retrieved on recheck; article date confirmed and distinguished from the December 9 official announcement. Original news proposal remains pending a validated deferred-news receipt; no new launch or independent benchmark claimed.",
+      "publication_history": [
+        {
+          "edition": "2026-12-21-v10",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-22T00:25:42Z",
+          "note": "Candidate SHA-256 fb4978979717311c28be81356651c50407c9f1ec8005bf89571f417e1a23bd1e (47543 UTF-8 bytes); verified revision 9 preserved; prior verified clock retained."
+        }
+      ]
     }
   ]
 }

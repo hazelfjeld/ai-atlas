@@ -8,7 +8,7 @@
   "published_counts": {
     "papers": 30,
     "alerts": 10,
-    "technologies": 307,
+    "technologies": 308,
     "terms": 1395,
     "playbooks": 20
   },
@@ -178,6 +178,13 @@
         "count": 2,
         "bytes": 9146,
         "sha256": "eb090ac04c0d691a6203d607c1f0c5502f0d72fd89b0d840ba45e0ac8687afb7"
+      },
+      {
+        "path": "data/technologies-11.json",
+        "bytes": 5432,
+        "sha256": "07a4bcd6e0f0167e3672dfec51570789cf11500f6234e8ddf3a96f12c8b3d329",
+        "kind": "technologies",
+        "count": 1
       }
     ],
     "terms": [
@@ -806,6 +813,13 @@
         "date_added": "2026-12-16",
         "source_checked_on": "2026-12-16",
         "review_scope": "NVIDIA model card, December 15 technical announcement and implementation repository reviewed 2026-12-16; no independent execution."
+      },
+      {
+        "id": "TECH-0308",
+        "source_proposal_id": "tech-proposal:ms-swift-5.0:2026-12-21",
+        "date_added": "2026-12-21",
+        "source_checked_on": "2026-12-21",
+        "review_scope": "ModelScope repository, official v5 documentation, December 9 announcement and tagged-release registry reviewed; no independent install or performance replication."
       }
     ],
     "terms": [

@@ -2496,7 +2496,7 @@
   },
   "MLD-0500": {
     "path": "terms/MLD-0500-grpo.html",
-    "sha256": "4d83feffb2b46558f9df4185506ef83a552ccba6b61127374a31630ac3cc191c",
+    "sha256": "20f7fd3e8db307f7bc35a7b1a9cea02968a3c1378a3d97d0cfb96e1010ef4872",
     "expanded": false
   },
   "MLD-0501": {
@@ -2706,7 +2706,7 @@
   },
   "MLD-0542": {
     "path": "terms/MLD-0542-importance-sampling.html",
-    "sha256": "1e4427953d719c8166c4d75b42f181bd7f56d32521ef4e2d7d2b71b719df07de",
+    "sha256": "47d62e01997c3cc750708a71461be9b4f39906d9705930c645097bd5d1c234b6",
     "expanded": false
   },
   "MLD-0543": {
@@ -3436,7 +3436,7 @@
   },
   "MLD-0688": {
     "path": "terms/MLD-0688-low-rank-adaptation.html",
-    "sha256": "c154bb85bb44a00d651769b568368976b8bfc8d8b5dc81939412bd127df7eda9",
+    "sha256": "990605b6c3ba4056a1f8345cdd93f2754f849b1b4d1eb3a2eb0af0a509b36c9d",
     "expanded": false
   },
   "MLD-0689": {
@@ -4661,7 +4661,7 @@
   },
   "MLD-0933": {
     "path": "terms/MLD-0933-preference-optimization.html",
-    "sha256": "23db4dbb86370199a580e03d703e06704b45c16c2cb9c042508eb61e2fc71857",
+    "sha256": "294e58339c31ee9ed0d9db15c4e5706bd0412faf25f753f17227ec4c83b085e5",
     "expanded": false
   },
   "MLD-0934": {
@@ -5056,7 +5056,7 @@
   },
   "MLD-1012": {
     "path": "terms/MLD-1012-reinforcement-learning.html",
-    "sha256": "8c92056fa356a79afd094f8acfeff9762a454426629346408941d441cff93f5c",
+    "sha256": "88eb191d9f924f44274b2530da3143febfe6e58513c2ae9a72c33c3753e047df",
     "expanded": false
   },
   "MLD-1013": {
@@ -5941,7 +5941,7 @@
   },
   "MLD-1189": {
     "path": "terms/MLD-1189-supervised-fine-tuning.html",
-    "sha256": "78426ded9296869a8e57f1e213856f59f9fa996bf3c00fbd33fa08138c6250f4",
+    "sha256": "79baee66e40591fc2c702d451f0eb7911ae350598ceac3bfd00c0e7b31904714",
     "expanded": false
   },
   "MLD-1190": {
