@@ -1950,7 +1950,7 @@ with sync_playwright() as p:
                               'terms/MLD-1339-worst-group-accuracy.html',
                               'technology/TECH-0216-pytorch.html'):
                     native_page.goto(base + route)
-                    coverage = native_page.locator('.sidebar-bottom > a')
+                    coverage = native_page.locator('.sidebar-bottom > a[href$="/sources"]')
                     check('shared rail coverage link geometry ' + route + ' ' + scheme + ' ' + str(width),
                           coverage.count() == 1 and coverage.evaluate("""el => {
                               const css = getComputedStyle(el);
@@ -6360,6 +6360,34 @@ with sync_playwright() as p:
                           opener.evaluate('el => document.activeElement === el'))
                     paging_page.screenshot(path=str(out / f'record-close-research-{scheme}-{width}.png'))
         paging_context.close()
+
+    # Calculator workspace is independent of the catalog loader and works at
+    # desktop and phone widths with live calculations and a reset action.
+    for width in (1280, 390):
+        calc = browser.new_page(viewport={'width': width, 'height': 900})
+        calc.goto(base + 'index.html')
+        if width < 650:
+            calc.locator('#discover-mobile-nav > summary').click()
+            destination = calc.locator('#discover-mobile-nav a[href="calculators.html"]')
+        else:
+            destination = calc.locator('.sidebar a[href="calculators.html"]')
+        expect(destination).to_be_visible()
+        destination.click()
+        calc.wait_for_url('**/calculators.html')
+        expect(calc.locator('.calc-card')).to_have_count(10)
+        initial = calc.locator('#training .calc-results').inner_text()
+        field = calc.locator('#training input[name="n"]')
+        field.fill('0.6')
+        check(f'Calculator live recomputation at {width}px',
+              calc.locator('#training .calc-results').inner_text() != initial)
+        field.fill('0')
+        expect(calc.locator('#training .calc-error')).to_be_visible()
+        calc.locator('#training button').click()
+        expect(calc.locator('#training .calc-results')).to_have_text(initial)
+        check(f'Calculator viewport fits at {width}px',
+              calc.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
+        calc.screenshot(path=str(out / f'calculators-{width}.png'))
+        calc.close()
 
     check('no application runtime exceptions', not errors)
     browser.close()
