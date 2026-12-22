@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 308,
-    "terms": 1395,
+    "terms": 1396,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -677,6 +677,13 @@
         "sha256": "827c7d91253d9b818bbe5610e7ade5a2f591f3ef61f18f10e5eec2462b739375",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-71.json",
+        "bytes": 1806,
+        "sha256": "7976021abd3bf1d84917cdcc9698ea29de4a87089cd008ba808c6f5fab56172f",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -688,8 +695,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 55299,
-      "sha256": "09d772cee736f23b7a33acb6f4e8102db450f4c4dbaed99e9c8763229d585258"
+      "bytes": 56353,
+      "sha256": "00ca2ea6eb2ae16c064d649af6172bf4d5755787bb4ed5f7672d1398b6ad79ba"
     },
     {
       "path": "data/technology-sources.json",
@@ -744,10 +751,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1395,
-    "linked_term_count": 1395,
-    "detailed_page_count": 107,
-    "editorially_reviewed_guide_count": 107,
+    "imported_term_count": 1396,
+    "linked_term_count": 1396,
+    "detailed_page_count": 108,
+    "editorially_reviewed_guide_count": 108,
     "reviewed_on": "2026-12-21",
     "page_manifest": "terms/manifest.json"
   },
@@ -1172,6 +1179,13 @@
         "date_added": "2026-12-21",
         "source_checked_on": "2026-12-21",
         "review_scope": "Exact December 21 staging SHA-256 independently matched; all 1,394 canonical names and aliases screened. QuotaAccept and SpecInfer primary abstracts checked. No independent experiment. Pending production verification."
+      },
+      {
+        "id": "MLD-1396",
+        "source_proposal_id": "term-proposal:binary-level-formal-verification:2026-11-10",
+        "date_added": "2026-12-22",
+        "source_checked_on": "2026-12-21",
+        "review_scope": "Original November 10 collector SHA-256 and 32,020 bytes independently matched; all 1,395 canonical names and aliases screened. DeepMind November 10 technical report, Trustworthy Systems compilation-correctness documentation and seL4 proof statements reviewed. Established concept new to Atlas; no new release or independent proof replay. Pending production verification."
       }
     ]
   }

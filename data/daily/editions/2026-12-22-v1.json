@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-22",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-22T06:30:55Z",
+  "coverage": {
+    "start": "2026-12-22T06:30:55Z",
+    "end": "2026-12-22T06:30:55Z",
+    "status": "partial",
+    "note": "Atlas-only catalog maintenance. No news collection was performed; the collector cutoff is unchanged. This is an established concept newly added to Atlas, not a new real-world release.",
+    "sources_checked": [
+      {
+        "url": "https://google-deepmind.github.io/code-verification/",
+        "publisher": "Chaudhuri et al. (2026) — AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level",
+        "type": "Primary technical source",
+        "status": "success",
+        "checked_at": "2026-12-22T05:29:48Z",
+        "method": "Original technical documentation reviewed; proof not independently replayed."
+      },
+      {
+        "url": "https://trustworthy.systems/projects/OLD/compiler-correctness",
+        "publisher": "Trustworthy Systems — Proving compilation correctness",
+        "type": "Primary technical source",
+        "status": "success",
+        "checked_at": "2026-12-22T05:29:48Z",
+        "method": "Original technical documentation reviewed; proof not independently replayed."
+      },
+      {
+        "url": "https://sel4.org/Verification/proofs.html",
+        "publisher": "seL4 Foundation — High-level proof statements",
+        "type": "Primary technical source",
+        "status": "success",
+        "checked_at": "2026-12-22T05:29:48Z",
+        "method": "Original technical documentation reviewed; proof not independently replayed."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Machine-code-level formal verification is a new Atlas concept guide, with practical examples, assumptions and source references.",
+    "No new news collection was performed; the December 21 news edition remains available separately."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1396",
+      "title": "Machine-code-level formal verification",
+      "summary": "A mathematical proof that a particular compiled executable satisfies specified properties under a formal model of the instruction set, execution environment and explicit assumptions.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "Safety",
+        "Evaluation"
+      ],
+      "why_it_matters": "Provides a way to distinguish mathematical guarantees about an actual executable from model-generated claims, tests, and high-level source proofs.",
+      "caveat": "The guarantee applies only to the proved property, exact binary, modeled instructions and stated assumptions. Incorrect or incomplete specifications, unmodeled environment behavior, or an invalid trusted base can invalidate the intended assurance; it does not imply that an entire application is bug-free.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_established_concept",
+      "source_url": "https://google-deepmind.github.io/code-verification/",
+      "publication_date": "2026-11-10",
+      "event_date": null,
+      "discovered_at": "2026-11-10T14:17:57.944Z",
+      "added_to_atlas_at": "2026-12-22T06:30:55Z",
+      "catalog_path": "terms/MLD-1396-machine-code-level-formal-verification.html",
+      "source_record_id": "term-proposal:binary-level-formal-verification:2026-11-10"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

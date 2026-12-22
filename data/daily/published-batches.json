@@ -6969,6 +6969,53 @@
       "production_workflow_run_id": 50972131781,
       "githack_workflow_run_id": 50972131733,
       "verification_scope": "Exact main 26808a09770e7f40aaae81cb325c0099aae06a66 passed Cloudflare workflow 50972131781 (production job 157365749591), including deployment, actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 50972131733 passed exact-commit catalog and GitHack checks, including revision 11 JSON. Independently matched revision 10 and 11 SHA-256 from the exact tracked source artifact. Direct public retrieval unavailable; certification relies on hosted verification."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "34d005a5553e654007145d7982d8db100cc375aa",
+      "source_batch_path": "daily-queue/batches/2026-11-10-atlas-daily-20261110-20261110141757944-a.json",
+      "source_batch_sha256": "8c2ac34c15f9bacb9a0b7981188f32796696cf90c941f43ae4c3eac0b152a1b0",
+      "source_batch_bytes": 32020,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261110-20261110141757944-a",
+      "edition_date": "2026-12-22",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_technology_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "batch_id": "catalog-publication-20261222-machine-code-verification",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-22-v1",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:binary-level-formal-verification:2026-11-10"
+      ],
+      "accepted_term_ids": [
+        "MLD-1396"
+      ],
+      "review_notes": "Original November 10 collector SHA-256 and 32,020 bytes independently matched; all 1,395 canonical names and aliases screened. DeepMind November 10 technical report, Trustworthy Systems compilation-correctness documentation and seL4 proof statements reviewed. Established concept new to Atlas; no new release or independent proof replay.",
+      "publication_history": [
+        {
+          "edition": "2026-12-22-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-22T06:30:55Z",
+          "note": "Candidate SHA-256 fa7564d2d522c73724328ef6f84e320f44f0412be664bf091b625392b43520bb (3489 UTF-8 bytes); verified December 21 revision 11 preserved; prior verified clock retained. Date corrected before integration after Chicago midnight."
+        }
+      ]
     }
   ]
 }

@@ -5297,5 +5297,54 @@
         "https://arxiv.org/abs/2305.09781"
       ]
     ]
+  },
+  "MLD-1396": {
+    "reviewed_on": "2026-12-21",
+    "prerequisites": [
+      "MLD-0041",
+      "MLD-1090",
+      "MLD-1076",
+      "MLD-1359"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Machine-code-level formal verification makes a precise claim about the executable that actually runs, rather than only a high-level design or source file. A proof links machine instructions to a formal property such as memory safety, functional correctness, or a specified security theorem. The proof is a logical guarantee within an explicit model, not a statistical estimate from testing."
+      ],
+      [
+        "How it works",
+        "Start with an executable and a formal instruction-set semantics. Model the environment and external calls; specify the preconditions and the intended postconditions or security property. Symbolically reason about instruction transitions and prove that the relevant executions preserve the property. A proof assistant checks the resulting proof against the approved theorem. Another route is translation validation: prove a particular compiled binary implements the already-verified source semantics. seL4 uses this route on supported configurations."
+      ],
+      [
+        "When to use it",
+        "Use it when assurance must survive compilation and linking, such as cryptographic libraries, trusted kernels, or components controlling high-impact agent actions. AI can assist in drafting specifications and searching for proofs, but a human-reviewed specification and independently checking proof kernel remain important. For ordinary applications, tests, fuzzing and code review often offer a much cheaper first line of evidence."
+      ],
+      [
+        "Worked example",
+        "Illustrative toy property: a compiled bounds-checking routine should return an error without accessing buffer memory whenever an unsigned index is at least the buffer length. Model registers, memory, the calling convention and the instruction branches. Prove that every permitted execution under that precondition reaches the error return with no read from the buffer. Re-run the proof or translation check after a compiler or binary change. This example is not a proof of a real routine."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The guarantee applies only to the proved property, exact binary, modeled instructions and stated assumptions. Incorrect or incomplete specifications, unmodeled environment behavior, or an invalid trusted base can invalidate the intended assurance; it does not imply that an entire application is bug-free. A machine-checkable proof can still establish a vacuous or incorrectly specified theorem. Proof development may require substantial expert labor, compute, environment modeling and maintenance. The November 10 AlphaProof Code report uses human-approved Lean specifications and agents to prove selected libsignal properties on a compiled AArch64 harness; it does not establish security for every messaging application or deployment."
+      ],
+      [
+        "How to evaluate",
+        "Record the exact executable hash, architecture, theorem statements, preconditions, external contracts and proof-tool versions. Review the trusted computing base and make sure the kernel checks the intended statement without admitted gaps. Test deliberately incorrect implementations and review which faults the stated theorem excludes. Compare against independent testing and inspect whether rebuilding the software changes the verified artifact. Distinguish proof synthesis success from specification adequacy."
+      ]
+    ],
+    "citations": [
+      [
+        "Chaudhuri et al. (2026) — AlphaProof Code: Verifying Signal’s Security at the Machine-Code Level",
+        "https://google-deepmind.github.io/code-verification/"
+      ],
+      [
+        "Trustworthy Systems — Proving compilation correctness",
+        "https://trustworthy.systems/projects/OLD/compiler-correctness"
+      ],
+      [
+        "seL4 Foundation — High-level proof statements",
+        "https://sel4.org/Verification/proofs.html"
+      ]
+    ]
   }
 }

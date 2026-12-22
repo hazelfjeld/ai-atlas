@@ -1,0 +1,45 @@
+[
+  {
+    "id": "MLD-1396",
+    "term": "Machine-code-level formal verification",
+    "definition": "A mathematical proof that a particular compiled executable satisfies specified properties under a formal model of the instruction set, execution environment and explicit assumptions.",
+    "topic": "Evaluation design and benchmarks",
+    "level": "Advanced",
+    "example": "A proof assistant checks a theorem about a pinned AArch64 executable linked against libsignal, rather than assuming that an optimizing compiler preserved every security-relevant property of the source.",
+    "caveat": "The guarantee applies only to the proved property, exact binary, modeled instructions and stated assumptions. Incorrect or incomplete specifications, unmodeled environment behavior, or an invalid trusted base can invalidate the intended assurance; it does not imply that an entire application is bug-free.",
+    "reference_url": "https://google-deepmind.github.io/code-verification/",
+    "notes": "Established formal-methods concept, not invented in 2026. The November 10 AlphaProof Code report is a modern AI-assisted example; binary-level correctness proofs predate it.",
+    "aliases": [
+      "Binary-level formal verification",
+      "Machine-code verification",
+      "Binary verification"
+    ],
+    "tags": [
+      "AI",
+      "LLM",
+      "Safety"
+    ],
+    "stages": [
+      "Evaluation",
+      "Research",
+      "Deployment"
+    ],
+    "related_ids": [
+      "MLD-0041",
+      "MLD-1090",
+      "MLD-1076",
+      "MLD-1359"
+    ],
+    "related": [
+      "Agent evaluation",
+      "Security evaluation",
+      "Sandbox",
+      "Programmatic inference"
+    ],
+    "source_ids": [
+      "BINARY-ALPHAPROOF-CODE-2026",
+      "BINARY-SEL4-TRANSLATION-VALIDATION",
+      "BINARY-SEL4-PROOFS"
+    ]
+  }
+]

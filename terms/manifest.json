@@ -201,7 +201,7 @@
   },
   "MLD-0041": {
     "path": "terms/MLD-0041-agent-evaluation.html",
-    "sha256": "8c649804a3b968794db85ddf34f49a36b72cbf4c275fe0fa77b00e6661967bc1",
+    "sha256": "38fe4f51ccd60c7afc3e6c959bcc8d0fb89d47dc75e27ce2042df974940b6a49",
     "expanded": true
   },
   "MLD-0042": {
@@ -5376,7 +5376,7 @@
   },
   "MLD-1076": {
     "path": "terms/MLD-1076-sandbox.html",
-    "sha256": "efb9c77b7cf0c23c0d22bc8e448f54adedba4b4b91cda9726a9faa3b3b4dedc3",
+    "sha256": "1b0fcaa240ca44950c0aca9c232a64a65f5b3d0ed01a60085a0bea72349185e9",
     "expanded": false
   },
   "MLD-1077": {
@@ -5446,7 +5446,7 @@
   },
   "MLD-1090": {
     "path": "terms/MLD-1090-security-evaluation.html",
-    "sha256": "0e66042ed76e1b81d261964720d313ace6d16bee7e2361a7f8760174d212d7cd",
+    "sha256": "4376b46284dc0ab0427335a1b885dad5e37b20c7c843e539c4b83dc2d327e868",
     "expanded": false
   },
   "MLD-1091": {
@@ -6791,7 +6791,7 @@
   },
   "MLD-1359": {
     "path": "terms/MLD-1359-programmatic-inference.html",
-    "sha256": "e577e1a08c5803e9fed950205a937f0025f828b8a1b7b01198cede4a5ee73b66",
+    "sha256": "8198fc0d23c1ea9a0b88b6d11e34b1ba278a4d5293df7bfca27de302c566b242",
     "expanded": true
   },
   "MLD-1360": {
@@ -6972,6 +6972,11 @@
   "MLD-1395": {
     "path": "terms/MLD-1395-quotaaccept.html",
     "sha256": "2980658c37d31e3ac5d3df08955f7bad2a177e7290d00e1f761d9e0380ffbf44",
+    "expanded": true
+  },
+  "MLD-1396": {
+    "path": "terms/MLD-1396-machine-code-level-formal-verification.html",
+    "sha256": "d7d3249260361a13d321bcdc61fbdbf4fb4bd39725ef35ac7fbac41534c1150d",
     "expanded": true
   }
 }
