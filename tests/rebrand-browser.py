@@ -144,13 +144,19 @@ with sync_playwright() as p:
                     return {open:el.parentElement.open, dx:m.x-t.x, gap:m.y-t.bottom,
                             wordGap:word.left-icon.right, right:m.right, bottom:m.bottom,
                             overflow:document.documentElement.scrollWidth>innerWidth,
-                            links:el.querySelectorAll('a[href]:not(.site-mobile-chrome__brand)').length};
+                            links:el.querySelectorAll('a[href]:not(.site-mobile-chrome__brand)').length,
+                            calculators:el.querySelectorAll('a[href="calculators.html"]').length};
                 }""")
+                # Discover ships its calculator link in HTML. Other menus add it
+                # when the shared navigation script runs.
+                calculator_links = 1 if route == 'index.html' else 0
                 check(f'{route} {width}px {theme} native dropdown and wordmark share toggle alignment',
                       drawer.count()==1 and metrics['open'] and menu.is_visible()
                       and abs(metrics['dx'])<=1 and abs(metrics['gap']-12)<=1
                       and abs(metrics['wordGap']-8)<=1 and metrics['right']<=width+1
-                      and metrics['bottom']<=845 and not metrics['overflow'] and metrics['links']==15)
+                      and metrics['bottom']<=845 and not metrics['overflow']
+                      and metrics['calculators'] == calculator_links
+                      and metrics['links'] == 15 + calculator_links)
                 if width==390 and theme=='dark' and route in ('index.html','whats-new.html','research.html','games.html'):
                     page.screenshot(path=str(out / f'native-dropdown-{route.replace("/", "-")}.png'))
                 toggle.press('Space')
