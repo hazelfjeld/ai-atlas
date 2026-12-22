@@ -654,7 +654,21 @@ document.addEventListener('click', event => {
 // cross-document links, downloads and modified activations to the browser.
 function dismissSharedHashDrawer(event) {
   const link = event.target?.closest?.('details.site-mobile-chrome__nav[open] a[href^="#/"]');
-  if (!link || link.hasAttribute('download') || (link.target && link.target !== '_self')) return;
+  if (!link) {
+    // Native pages use ordinary relative links. Selecting the exact current
+    // document should dismiss the drawer like Discover, not reload the page
+    // and discard a draft, scroll position or in-progress game. Compare the
+    // full resolved URL so a different query or fragment still navigates.
+    const current = typeof window !== 'undefined' ? window.location.href : '';
+    if (!current) return;
+    const native = event.target?.closest?.('details.site-mobile-chrome__nav[open] a[href]');
+    if (!native || native.href !== current || native.hasAttribute('download') ||
+        (native.target && native.target !== '_self')) return;
+    event.preventDefault();
+    closeSharedDrawers({restoreFocus:true});
+    return;
+  }
+  if (link.hasAttribute('download') || (link.target && link.target !== '_self')) return;
   const sameRoute = link.getAttribute('href') === window.location.hash;
   closeSharedDrawers({restoreFocus:true});
   if (!sameRoute) document.getElementById('main')?.focus({preventScroll:true});
