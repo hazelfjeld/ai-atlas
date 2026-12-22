@@ -1113,7 +1113,14 @@ document.addEventListener('DOMContentLoaded', () => {
         button.setAttribute('aria-label', 'Toggle color theme');
         button.addEventListener('click', toggleSharedTheme);
         if (container === desktopAction) container.prepend(button);
-        else container.append(button);
+        else {
+          // Keep the appearance action in the same place on every mobile
+          // workspace, even when its selected secondary section expands More.
+          // Insert in DOM order so keyboard navigation matches the visual rail.
+          const more = menu.querySelector('.site-mobile-chrome__more');
+          if (more) more.before(button);
+          else container.append(button);
+        }
         controls.push(button);
       }
       syncThemeButtons();

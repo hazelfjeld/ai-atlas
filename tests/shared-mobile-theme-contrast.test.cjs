@@ -28,3 +28,10 @@ test('one theme-aware mobile drawer appearance control across every existing pag
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css),
     'Single-file fallback must embed exactly the same theme-aware shared stylesheet');
 });
+
+
+test('mobile appearance action precedes expandable secondary navigation in the shared DOM', () => {
+  const script = read('site-theme.js');
+  assert.match(script, /const more = menu\.querySelector\('\.site-mobile-chrome__more'\);\s*if \(more\) more\.before\(button\);/);
+  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(script));
+});

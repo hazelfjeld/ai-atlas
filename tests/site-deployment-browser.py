@@ -588,6 +588,18 @@ with sync_playwright() as p:
                 toggle = contrast_page.locator(
                     '.site-mobile-chrome__menu > .site-chrome__theme-toggle')
                 toggle.wait_for(state='visible')
+                # The appearance action must not move below eight secondary
+                # links when Research (or any other secondary page) is active.
+                more = contrast_page.locator('.site-mobile-chrome__more')
+                before_y = toggle.bounding_box()['y']
+                original_open = more.evaluate('el => el.open')
+                more.evaluate('el => el.open = true')
+                check('shared mobile appearance position ' + mobile_route +
+                      ' ' + mobile_scheme + ' ' + str(mobile_width),
+                      toggle.evaluate('el => el.nextElementSibling?.matches(".site-mobile-chrome__more")')
+                      and abs(toggle.bounding_box()['y'] - before_y) <= 1
+                      and toggle.bounding_box()['y'] + toggle.bounding_box()['height'] <= 760)
+                more.evaluate('(el, value) => el.open = value', original_open)
                 actual_contrast = toggle.evaluate("""(el) => {
                     const rgb = value => (value.match(/\d+(?:\.\d+)?/g) || [])
                       .slice(0, 3).map(n => Number(n)/255)
