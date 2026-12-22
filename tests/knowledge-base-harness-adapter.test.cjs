@@ -1,0 +1,13 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto'),daily=require('../daily-core.js'),C=require('../core.js');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),digest=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const id='MLD-1399',proposal='term-proposal:harness-adapter:2026-11-07';
+test('Harness adapter is unique, searchable and reciprocally linked',()=>{
+ const p=read('publication.json'),rows=p.extensions.terms.flatMap(f=>read(f.path)),m=read('terms/manifest.json'),guides=read('content/term-guides.json'),sources=read('data/dictionary-sources.json'),norm=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(),r=rows.find(x=>x.id===id);assert.ok(r);
+ for(const n of [r.term,...r.aliases]){assert.equal(rows.filter(x=>[x.term,...x.aliases].some(t=>norm(t)===norm(n))).length,1);assert.equal(rows.filter(t=>C.matches(t,n)).sort((a,b)=>C.relevance(b,n)-C.relevance(a,n))[0].id,id);}
+ assert.equal(guides[id].sections.length,6);assert.equal(guides[id].citations.length,2);assert.ok(r.source_ids.every(id=>sources.some(s=>s.id===id)));for(const rel of r.related_ids)assert.ok(fs.readFileSync(m[rel].path,'utf8').includes(m[id].path.split('/').at(-1)));assert.match(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8'),new RegExp(id));
+});
+test('December 22 revision 3 retains prior records and resolves exactly the deferred harness proposal',()=>{
+ const idx=read('data/daily/index.json'),e=idx.editions.find(x=>x.date==='2026-12-22'&&x.revision===3),ed=read(e.path),prev='data/daily/editions/2026-12-22-v2.json';assert.equal(digest(prev),'a28f569e84ee1f05680ed9cb0f6f04a87e85367e197d9cbf644eaafdfa340783');assert.equal(digest(e.path),e.sha256);assert.equal(fs.statSync(e.path).size,e.bytes);daily.validateEdition(ed,e);for(const k of ['news','technologies','corrections','site_changes'])assert.deepEqual(ed[k],[]);assert.deepEqual(ed.terms.slice(0,-1),read(prev).terms);assert.equal(ed.terms.at(-1).id,id);assert.match(ed.coverage.note,/No news collection was performed/);
+ const ledger=read('data/daily/published-batches.json').receipts,r=ledger.find(x=>x.batch_id==='catalog-publication-20261222-harness-adapter'),src=ledger.find(x=>x.batch_id===r.source_batch_id);assert.deepEqual(r.resolved_catalog_proposal_ids,[proposal]);assert.deepEqual(r.accepted_term_ids,[id]);assert.equal(r.source_batch_sha256,'9560ee475c10351e4ff0b64de236a320d084383685e52d92ff67bc61d4899f2b');assert.equal(r.source_batch_sha256,src.source_batch_sha256);assert.ok(src.deferred_catalog_proposal_ids.includes(proposal));assert.equal(ledger.filter(x=>x.resolved_catalog_proposal_ids?.includes(proposal)).length,1);
+});

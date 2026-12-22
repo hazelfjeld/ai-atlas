@@ -7093,6 +7093,53 @@
       "production_workflow_run_id": 51048296827,
       "githack_workflow_run_id": 51048296901,
       "verification_scope": "Exact main 3aacd37add6228b029ebed42895c149d51fa6118 passed Cloudflare workflow 51048296827 (production job 157623876096), including actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 51048296901 passed exact-commit catalog and GitHack checks, including revision 2 JSON and both new term pages. Independently matched all 121 immutable archive SHA-256 hashes and sizes from the exact tracked source artifact. Direct public retrieval unavailable; certification relies on exact-commit hosted verification."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "17f1b0ac5d90e0bf3848fce1ec8e1c90e7883a24",
+      "source_batch_path": "daily-queue/batches/2026-11-07-atlas-daily-20261107-recovery-20261107T142133z.json",
+      "source_batch_sha256": "9560ee475c10351e4ff0b64de236a320d084383685e52d92ff67bc61d4899f2b",
+      "source_batch_bytes": 37216,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261107-recovery-20261107T142133z",
+      "edition_date": "2026-12-22",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_technology_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "batch_id": "catalog-publication-20261222-harness-adapter",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-22-v3",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:harness-adapter:2026-11-07"
+      ],
+      "accepted_term_ids": [
+        "MLD-1399"
+      ],
+      "review_notes": "Original November 7 collector SHA-256 and 37,216 bytes independently matched; all 1,398 canonical names and aliases screened. November 6 first-party technical report and follow-up at-scale report reviewed; no independent experimental replication. Pending production verification.",
+      "publication_history": [
+        {
+          "edition": "2026-12-22-v3",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-22T14:34:38Z",
+          "note": "Candidate SHA-256 2b4d9e3b785258256801500c752cd974f91a06799fd36211b8d433c2f623a2b9 (9241 UTF-8 bytes); previous editions preserved, prior verified clock retained."
+        }
+      ]
     }
   ]
 }

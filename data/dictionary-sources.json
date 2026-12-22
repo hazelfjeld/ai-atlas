@@ -1412,5 +1412,19 @@
     "url": "https://arxiv.org/abs/2611.10592",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-22; primary source checked; no independent experimental replication"
+  },
+  {
+    "id": "HARNESS-ADAPTER-HUB-2026",
+    "title": "Harness Hub — Harness adapters: Safe RL for efficient agentic development (2026-11-06)",
+    "url": "https://huggingface.co/blog/harness-hub/harness-adapters",
+    "kind": "Primary technical report",
+    "review_status": "Reviewed 2026-12-22; primary report checked; no independent experimental replication"
+  },
+  {
+    "id": "HARNESS-ADAPTER-SCALE-2026",
+    "title": "Hugging Face — Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+    "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+    "kind": "Primary technical report",
+    "review_status": "Reviewed 2026-12-22; primary report checked; no independent experimental replication"
   }
 ]

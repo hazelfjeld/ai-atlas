@@ -3436,7 +3436,7 @@
   },
   "MLD-0688": {
     "path": "terms/MLD-0688-low-rank-adaptation.html",
-    "sha256": "80b67bca13abd35b1ff35a109fb98d5d034bf194beac27b168aaa36f302b3698",
+    "sha256": "5eea763e37a6322dfb3f9ace7b26347b038070414b1e294dc9bfdefd116648c4",
     "expanded": false
   },
   "MLD-0689": {
@@ -5056,7 +5056,7 @@
   },
   "MLD-1012": {
     "path": "terms/MLD-1012-reinforcement-learning.html",
-    "sha256": "88eb191d9f924f44274b2530da3143febfe6e58513c2ae9a72c33c3753e047df",
+    "sha256": "c429b1062490da5c082af7eca20e958a1f0e625395449b622f1d9714e1b58263",
     "expanded": false
   },
   "MLD-1013": {
@@ -5191,7 +5191,7 @@
   },
   "MLD-1039": {
     "path": "terms/MLD-1039-reward-hacking.html",
-    "sha256": "fa93013fbd5b97ceb13ae599b5221a6ae06c3c05655db8609f2afce5e85d0343",
+    "sha256": "2f8488f708c99712d2396897c747d4c39c1fc168dcc9cf3ffd56108be375154b",
     "expanded": true
   },
   "MLD-1040": {
@@ -6891,7 +6891,7 @@
   },
   "MLD-1379": {
     "path": "terms/MLD-1379-agent-harness.html",
-    "sha256": "10cd3814d8416f4828eb83a05d3bdcb598c4a1e162403d53a1060ad9be2aa383",
+    "sha256": "82a1f8446bccb71ea778f711d9a92afac994015143de356a6fa475d68b139ac5",
     "expanded": true
   },
   "MLD-1380": {
@@ -6986,7 +6986,12 @@
   },
   "MLD-1398": {
     "path": "terms/MLD-1398-programmatic-benchmark-verification.html",
-    "sha256": "ee55c744ad339c375ec457e00b8312f0c9050a4a2deda1e9ed0ed6e5f2a24fa1",
+    "sha256": "9b0431ffcf62f5aa7954cf4e330a64c1349387627b26fb3202e1055deb9686e1",
+    "expanded": true
+  },
+  "MLD-1399": {
+    "path": "terms/MLD-1399-harness-adapter.html",
+    "sha256": "8e141460c01955d62f081a484e7d352c406dfe168d23869bc8720c0d5d83e06c",
     "expanded": true
   }
 }

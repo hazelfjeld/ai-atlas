@@ -1,0 +1,46 @@
+[
+  {
+    "id": "MLD-1399",
+    "term": "Harness adapter",
+    "definition": "A parameter-efficient model update trained for the prompts, tools and execution conventions of a particular agent harness.",
+    "topic": "Agents and tool use",
+    "example": "Train separate LoRA weights for the same base model under Pi and OpenCode, then compare each adapter with the unchanged base using held-out coding tasks.",
+    "caveat": "Improvement within one harness does not guarantee transfer to another harness or immunity to reward hacking. Tool interfaces, task distributions and reward verifiers can change.",
+    "level": "Advanced",
+    "reference_url": "https://huggingface.co/blog/harness-hub/harness-adapters",
+    "notes": "New to Atlas; the November 6, 2026 report describes a specific implementation, not a claim that all harness-specific adaptation originated then.",
+    "aliases": [
+      "Agent harness adapter",
+      "Per-harness LoRA"
+    ],
+    "tags": [
+      "AI",
+      "LLM",
+      "Agents",
+      "LoRA"
+    ],
+    "stages": [
+      "Training",
+      "Evaluation",
+      "Deployment"
+    ],
+    "related_ids": [
+      "MLD-1379",
+      "MLD-0688",
+      "MLD-1012",
+      "MLD-1398",
+      "MLD-1039"
+    ],
+    "related": [
+      "Agent harness",
+      "Low-rank adaptation",
+      "Reinforcement learning",
+      "Programmatic benchmark verification",
+      "Reward hacking"
+    ],
+    "source_ids": [
+      "HARNESS-ADAPTER-HUB-2026",
+      "HARNESS-ADAPTER-SCALE-2026"
+    ]
+  }
+]

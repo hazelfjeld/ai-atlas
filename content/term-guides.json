@@ -5433,5 +5433,50 @@
         "https://arxiv.org/abs/2611.10592"
       ]
     ]
+  },
+  "MLD-1399": {
+    "reviewed_on": "2026-12-22",
+    "prerequisites": [
+      "MLD-1379",
+      "MLD-0688",
+      "MLD-1012",
+      "MLD-1398"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "A harness adapter changes the model policy rather than rewriting the agent runtime. A small learned weight update is selected for a particular harness and loaded with a compatible base model."
+      ],
+      [
+        "How it works",
+        "Run the existing agent loop in an isolated training environment, record the model tokens and score the final task outcome with a verifier. Reinforcement learning updates the adapter while the base weights remain fixed. The November 6 report used GRPO and separate adapters for different runtimes."
+      ],
+      [
+        "When to use it",
+        "Consider an adapter when one model must serve several agent runtimes, but the tool schemas, prompts and interaction patterns differ enough that a general policy is inefficient. Compare the cost of maintaining adapters against a single shared policy."
+      ],
+      [
+        "Worked example",
+        "Use identical held-out repositories and resource limits to compare a base model and its Pi-specific adapter inside Pi. Repeat for OpenCode, then deliberately cross-evaluate both adapters in both runtimes. Record task success, token use, tool calls and failures separately."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "A runtime update can shift the distribution learned by the adapter. Extra training and evaluation are needed for every supported combination; a task verifier can miss shortcuts. The research team reports improvements on its benchmarks, not a universal transfer or safety guarantee."
+      ],
+      [
+        "How to evaluate",
+        "Keep tasks and verification data out of training, compare against the same base checkpoint, and report uncertainty across tasks and seeds. Include cross-harness transfer, cost per correct task, invalid tool calls and independent checks of reward integrity."
+      ]
+    ],
+    "citations": [
+      [
+        "Harness Hub — Harness adapters: Safe RL for efficient agentic development (2026-11-06)",
+        "https://huggingface.co/blog/harness-hub/harness-adapters"
+      ],
+      [
+        "Hugging Face — Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+        "https://huggingface.co/blog/harness-adapters-at-scale"
+      ]
+    ]
   }
 }
