@@ -96,7 +96,7 @@ class SEOPublication(unittest.TestCase):
     def test_sitemap_only_lists_real_canonical_pages_with_unique_metadata(self):
         urls = [node.text for node in ET.parse(ROOT/'sitemap.xml').findall('{*}url/{*}loc')]
         self.assertEqual(len(urls), len(set(urls)))
-        self.assertEqual(len(urls), len(rows('terms')) + len(rows('technologies')) + 12)
+        self.assertEqual(len(urls), len(rows('terms')) + len(rows('technologies')) + 13)
         self.assertIn(ORIGIN+'/catalog-review.html', urls)
         titles = set()
         for url in urls:
@@ -263,7 +263,7 @@ class SEOPublication(unittest.TestCase):
                 prefix = "" if page.parent == ROOT else "../"
                 self.assertEqual(pattern.findall(page.read_text(encoding='utf-8')), [render_rail_bottom(prefix)])
         offline = (ROOT / 'downloads' / 'Atlas_Demo_Offline.html').read_text(encoding='utf-8')
-        self.assertEqual(pattern.findall(offline), [discover])
+        self.assertEqual(pattern.findall(offline), [discover.replace('href="calculators.html"', 'href="https://aiupdates.app/calculators.html" title="Online calculators; internet required"')])
         pub = json.loads((ROOT / 'publication.json').read_text(encoding='utf-8'))['published_counts']
         drifted = source.replace('Coverage & collection status ↗', 'Stale rail label', 1)
         self.assertNotEqual(drifted, source)

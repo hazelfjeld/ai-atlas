@@ -19,7 +19,8 @@ function getNavigation(html) {
   const desktop = [...rail.matchAll(/<a\b[^>]*data-view="([^"]+)"[^>]*href="([^"]+)"[^>]*>[\s\S]*?<span>([^<]+)<\/span>/g)]
     .map(([,view,href,label]) => ({view,href,label:text(label)}));
   assert.equal(desktop.length, 10);
-  assert.equal(mobile.length, 15);
+  assert.equal(mobile.length, 16);
+  assert.equal(mobile.at(-1).label, 'Calculators');
   return {mobile, desktop};
 }
 function exercise({desktop,mobile}) {
