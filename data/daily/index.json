@@ -987,7 +987,7 @@
       "published_at": "2026-12-22T16:28:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-22T15:54:05Z",
-  "status": "edition_revision_4_pending_production_verification",
-  "coverage_note": "2026-12-22 v4: 12 source-reviewed reports and four previously certified catalog additions retained; four new catalog proposals pending integration. Partial coverage; verified publication clock retained."
+  "last_successful_publish_at": "2026-12-22T17:11:54Z",
+  "status": "edition_revision_4_production_verified",
+  "coverage_note": "2026-12-22 v4: production-verified 12 source-reviewed reports and four previously certified catalog additions retained; four new catalog proposals pending integration. Partial coverage."
 }

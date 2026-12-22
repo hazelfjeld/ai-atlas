@@ -7164,8 +7164,8 @@
       "source_batch_bytes": 41923,
       "edition_date": "2026-12-22",
       "validation_result": "independent_sha256_receipt_reconciliation_all_immutable_archive_url_and_id_dedup_primary_sources",
-      "status": "partially_published_12_news_4_catalog_deferred_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "partially_published_12_news_4_catalog_deferred_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-22-v4",
       "accepted_news_ids": [
         "ai-news-openai-voyager-gpt-ada-2026-12-21",
@@ -7224,8 +7224,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-22T16:28:00Z",
           "note": "Candidate SHA-256 52feaf5780730fe0a4c0531ad419049da44af8379ac046636ad96d9d61a42b9b (37109 UTF-8 bytes); original collection window and all prior editions retained."
+        },
+        {
+          "edition": "2026-12-22-v4",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main eb60c89b79d214ec25e23fe571353ce16f097629 passed Cloudflare workflow 51110380450 (production job 157842820911), including actual production assets, caching, cross-page navigation, Quiz and Match. Catalog/GitHack workflow 51110380266 passed catalog and exact GitHack checks. Independently matched all 123 immutable archive SHA-256 hashes and sizes from the exact tracked source artifact, reconciled 47 original receipts and matched the latest source batch hash and size. Direct public retrieval unavailable; certification relies on exact-commit hosted verification.",
+          "verified_at": "2026-12-22T17:11:54Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-22T17:11:54Z",
+      "production_verified_revision": 4,
+      "last_verified_at": "2026-12-22T17:11:54Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-22&revision=4",
+      "production_commit": "eb60c89b79d214ec25e23fe571353ce16f097629",
+      "production_workflow_run_id": 51110380450,
+      "githack_workflow_run_id": 51110380266,
+      "verification_scope": "Exact main eb60c89b79d214ec25e23fe571353ce16f097629 passed Cloudflare workflow 51110380450 (production job 157842820911), including actual production assets, caching, cross-page navigation, Quiz and Match. Catalog/GitHack workflow 51110380266 passed catalog and exact GitHack checks. Independently matched all 123 immutable archive SHA-256 hashes and sizes from the exact tracked source artifact, reconciled 47 original receipts and matched the latest source batch hash and size. Direct public retrieval unavailable; certification relies on exact-commit hosted verification."
     }
   ]
 }
