@@ -655,7 +655,7 @@
           "site_changes_added": 2,
           "published_at": "2026-11-04T03:24:34Z",
           "status": "cloudflare_http_browser_and_githack_verified",
-          "note": "Two preexisting substantive guides indexed as Atlas-only additions. Original collection evidence, canonical counts and Nov 3 v1\u2013v5 immutable archives preserved. Revision 5 remains production-verified until current deployment jobs pass.",
+          "note": "Two preexisting substantive guides indexed as Atlas-only additions. Original collection evidence, canonical counts and Nov 3 v1–v5 immutable archives preserved. Revision 5 remains production-verified until current deployment jobs pass.",
           "verified_at": "2026-11-04T03:35:50Z",
           "production_commit": "e549b579d413e717e4784ed942a20ad4c06529bc",
           "production_workflow_run_id": 41767787139,
@@ -720,7 +720,7 @@
         "news_deferred": 0,
         "catalog_deferred": 8
       },
-      "review_notes": "The November 7 collection is a bounded November 3\u20137 catch-up; all 11 original source dates are November 3\u20136. Publisher independently checked ten original websites and Reuters report via a contemporaneous Reuters syndication. Claims, benchmark limits and planned deployments are explicitly qualified. All eight canonical proposals remain deferred for duplicate, availability and licensing reviews. No historic archive rewritten. Staging colon-delimited item identifiers were deterministically normalized to safe public archive IDs; source_accepted_news_ids preserves the original mapping.",
+      "review_notes": "The November 7 collection is a bounded November 3–7 catch-up; all 11 original source dates are November 3–6. Publisher independently checked ten original websites and Reuters report via a contemporaneous Reuters syndication. Claims, benchmark limits and planned deployments are explicitly qualified. All eight canonical proposals remain deferred for duplicate, availability and licensing reviews. No historic archive rewritten. Staging colon-delimited item identifiers were deterministically normalized to safe public archive IDs; source_accepted_news_ids preserves the original mapping.",
       "publication_history": [
         {
           "edition": "2026-11-07-v1",
@@ -883,7 +883,7 @@
         "catalog_deferred": 6,
         "technology_updated": 0
       },
-      "review_notes": "Eight Nov 9 and three Nov 5\u20136 reports; source- and date-checked with qualified author/Reuters evidence. Regulatory inquiries are not findings, research benchmarks unreplicated. Partial coverage, six deferred canonical proposals, historical immutable editions unchanged.",
+      "review_notes": "Eight Nov 9 and three Nov 5–6 reports; source- and date-checked with qualified author/Reuters evidence. Regulatory inquiries are not findings, research benchmarks unreplicated. Partial coverage, six deferred canonical proposals, historical immutable editions unchanged.",
       "production_verified_at": "2026-11-09T16:46:11Z",
       "publication_history": [
         {
@@ -1283,7 +1283,7 @@
         "catalog_deferred": 6,
         "technology_updated": 0
       },
-      "review_notes": "Publisher independently checked Perplexity's localized official article plus Hugging Face model cards, AWS technical articles, arXiv preprint, GitHub changelog, Reuters indexed reporting corroborated by Malaysian reporting. All November 12\u201313 items labeled catch-up; benchmark/availability caveats, announced future deprecations and mere chip re-export inquiry explicitly qualified. Localized Perplexity article available; unlocalized English reader inaccessible. Six catalog proposals require separate canonical dedup/license validation. Partial coverage retained. Production verification pending.",
+      "review_notes": "Publisher independently checked Perplexity's localized official article plus Hugging Face model cards, AWS technical articles, arXiv preprint, GitHub changelog, Reuters indexed reporting corroborated by Malaysian reporting. All November 12–13 items labeled catch-up; benchmark/availability caveats, announced future deprecations and mere chip re-export inquiry explicitly qualified. Localized Perplexity article available; unlocalized English reader inaccessible. Six catalog proposals require separate canonical dedup/license validation. Partial coverage retained. Production verification pending.",
       "production_verified_at": "2026-11-15T14:44:40Z",
       "publication_history": [
         {
@@ -1435,7 +1435,7 @@
         "catalog_deferred": 8,
         "technology_updated": 0
       },
-      "review_notes": "Bounded source-reviewed Nov 16\u201317 window: 11 accepted reports from first-party announcements, an official legal filing, Reuters reporting and research preprints. GitHub, Tencent and arXiv dates independently checked; Reuters financing/robotics plans reported, not independently replicated. California allegations are NOT court findings. K2 Horizon proposal deferred after a date conflict with the institute's September 3, 2026 release; VoxMel access and Garlic's original publication date remain unresolved. All five technology and three terminology proposals remain pending catalog deduplication, primary-source and license review. One arXiv API failure disclosed. Collection is partial, not exhaustive.",
+      "review_notes": "Bounded source-reviewed Nov 16–17 window: 11 accepted reports from first-party announcements, an official legal filing, Reuters reporting and research preprints. GitHub, Tencent and arXiv dates independently checked; Reuters financing/robotics plans reported, not independently replicated. California allegations are NOT court findings. K2 Horizon proposal deferred after a date conflict with the institute's September 3, 2026 release; VoxMel access and Garlic's original publication date remain unresolved. All five technology and three terminology proposals remain pending catalog deduplication, primary-source and license review. One arXiv API failure disclosed. Collection is partial, not exhaustive.",
       "publication_history": [
         {
           "edition": "2026-11-17-v1",
@@ -1529,7 +1529,7 @@
         "catalog_deferred": 8,
         "technology_updated": 0
       },
-      "review_notes": "Bounded November 17\u201318 collection. Fifteen source-reviewed reports retain original event dates and distinguish company statements, official policy, Reuters reporting and an unreviewed research preprint. OpenAI background-mode changelog timing and EFF original publication date remain unresolved, so two news candidates are deferred. Five technologies and three terms await catalog and license/alias review; no catalog additions implied. Eighteen sources checked, two failures. Coverage remains partial.",
+      "review_notes": "Bounded November 17–18 collection. Fifteen source-reviewed reports retain original event dates and distinguish company statements, official policy, Reuters reporting and an unreviewed research preprint. OpenAI background-mode changelog timing and EFF original publication date remain unresolved, so two news candidates are deferred. Five technologies and three terms await catalog and license/alias review; no catalog additions implied. Eighteen sources checked, two failures. Coverage remains partial.",
       "publication_history": [
         {
           "edition": "2026-11-18-v1",
@@ -2213,7 +2213,7 @@
         "catalog_deferred": 6,
         "technology_updated": 0
       },
-      "review_notes": "All six abstracts and November 26 public listings checked; first-party announcements, legislative record and Together experiment reviewed. Reuters indexed news text checked, full article unavailable; report stays attributed. Previous receipts and November 18\u201325 archives checked for duplicate IDs/source identity. Six catalog proposals remain deferred, no canonical additions. Keep prior certified script-free preview until hosted verification.",
+      "review_notes": "All six abstracts and November 26 public listings checked; first-party announcements, legislative record and Together experiment reviewed. Reuters indexed news text checked, full article unavailable; report stays attributed. Previous receipts and November 18–25 archives checked for duplicate IDs/source identity. Six catalog proposals remain deferred, no canonical additions. Keep prior certified script-free preview until hosted verification.",
       "publication_history": [
         {
           "edition": "2026-11-26-v1",
@@ -5941,7 +5941,7 @@
         "catalog_deferred": 5,
         "technology_updated": 0
       },
-      "review_notes": "Exact source batch SHA-256 recomputed. All 44 original prior batches reconciled by ID; all accepted receipt IDs and source IDs checked, plus URLs in latest December 15\u201320 editions. Eleven primary story pages, two model cards and Anthropic update reviewed; no benchmark execution. Four papers submitted December 17, collector listing December 18 retained with date precision. Five catalog proposals require full canonical alias/guide/profile integration. Prior certified clock and script-free verified headlines retained until production verification.",
+      "review_notes": "Exact source batch SHA-256 recomputed. All 44 original prior batches reconciled by ID; all accepted receipt IDs and source IDs checked, plus URLs in latest December 15–20 editions. Eleven primary story pages, two model cards and Anthropic update reviewed; no benchmark execution. Four papers submitted December 17, collector listing December 18 retained with date precision. Five catalog proposals require full canonical alias/guide/profile integration. Prior certified clock and script-free verified headlines retained until production verification.",
       "publication_history": [
         {
           "edition": "2026-12-20-v4",
@@ -6638,7 +6638,7 @@
         "catalog_deferred": 3,
         "technology_updated": 0
       },
-      "review_notes": "Exact SHA-256 and prior immutable edition checksum matched. 45 original receipts reconciled; all prior accepted/source IDs and latest editions December 15\u201320 checked. Primary reports, abstracts, dated category listings and release notes reviewed. MS-SWIFT news deferred: exact article inaccessible; official site dates earlier v5 release December 9. All three catalog proposals require canonical alias/guide/profile integration; exact name scan found no obvious manifest matches. Earlier agent-aware KV-cache retention candidate requires rebase onto this immutable edition and guided-tour readability fix; it remains unresolved. Preserve verified clock and no-JS headlines until production passes.",
+      "review_notes": "Exact SHA-256 and prior immutable edition checksum matched. 45 original receipts reconciled; all prior accepted/source IDs and latest editions December 15–20 checked. Primary reports, abstracts, dated category listings and release notes reviewed. MS-SWIFT news deferred: exact article inaccessible; official site dates earlier v5 release December 9. All three catalog proposals require canonical alias/guide/profile integration; exact name scan found no obvious manifest matches. Earlier agent-aware KV-cache retention candidate requires rebase onto this immutable edition and guided-tour readability fix; it remains unresolved. Preserve verified clock and no-JS headlines until production passes.",
       "publication_history": [
         {
           "edition": "2026-12-21-v6",
@@ -6760,7 +6760,7 @@
       "accepted_term_ids": [
         "MLD-1394"
       ],
-      "review_notes": "Exact December 21 staging SHA-256 independently matched; all 1,393 canonical names and aliases screened. Foster\u2013Vohra journal abstract and Noarov primary preprint abstract checked. No independent experiment. Pending production verification.",
+      "review_notes": "Exact December 21 staging SHA-256 independently matched; all 1,393 canonical names and aliases screened. Foster–Vohra journal abstract and Noarov primary preprint abstract checked. No independent experiment. Pending production verification.",
       "publication_history": [
         {
           "edition": "2026-12-21-v8",
@@ -7122,8 +7122,8 @@
         "technology_updated": 0
       },
       "batch_id": "catalog-publication-20261222-harness-adapter",
-      "status": "one_term_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "one_term_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-22-v3",
       "resolved_catalog_proposal_ids": [
         "term-proposal:harness-adapter:2026-11-07"
@@ -7138,8 +7138,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-22T14:34:38Z",
           "note": "Candidate SHA-256 2b4d9e3b785258256801500c752cd974f91a06799fd36211b8d433c2f623a2b9 (9241 UTF-8 bytes); previous editions preserved, prior verified clock retained."
+        },
+        {
+          "edition": "2026-12-22-v3",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 41b5a8c916214f5c14bcd2383b6699df92d9fffd passed Cloudflare workflow 51086692981 attempt 2 (production job 157779956814), including actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 51086692713 passed exact-commit catalog and GitHack checks including revision 3 JSON and Harness adapter detail. Independently matched all 122 immutable archive SHA-256 hashes and sizes from the exact tracked source artifact. Direct public retrieval unavailable; certification relies on exact-commit hosted verification.",
+          "verified_at": "2026-12-22T15:54:05Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-22T15:54:05Z",
+      "production_verified_revision": 3,
+      "last_verified_at": "2026-12-22T15:54:05Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-22&revision=3",
+      "production_commit": "41b5a8c916214f5c14bcd2383b6699df92d9fffd",
+      "production_workflow_run_id": 51086692981,
+      "githack_workflow_run_id": 51086692713,
+      "verification_scope": "Exact main 41b5a8c916214f5c14bcd2383b6699df92d9fffd passed Cloudflare workflow 51086692981 attempt 2 (production job 157779956814), including actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 51086692713 passed exact-commit catalog and GitHack checks including revision 3 JSON and Harness adapter detail. Independently matched all 122 immutable archive SHA-256 hashes and sizes from the exact tracked source artifact. Direct public retrieval unavailable; certification relies on exact-commit hosted verification."
     }
   ]
 }

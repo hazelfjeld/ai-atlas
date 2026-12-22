@@ -979,7 +979,7 @@
       "published_at": "2026-12-22T14:34:38Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-22T12:13:49Z",
-  "status": "edition_revision_3_pending_production_verification",
-  "coverage_note": "2026-12-22 v3: harness adapter catalog addition pending production verification; catalog-only maintenance, no new news collection. December 21 reviewed news remains available separately."
+  "last_successful_publish_at": "2026-12-22T15:54:05Z",
+  "status": "edition_revision_3_production_verified",
+  "coverage_note": "2026-12-22 v3: production-verified Harness adapter catalog addition; catalog-only maintenance, no new news collection. December 21 reviewed news remains available separately."
 }
