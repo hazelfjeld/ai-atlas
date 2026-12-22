@@ -552,14 +552,22 @@ document.addEventListener('keydown', (event) => {
   }
   if (event.key === 'Escape') {
     if (event.defaultPrevented) return;
+    // Escape has the same deliberate disclosure ownership on both rails.
+    const dismissMore = more => {
+      if (more.dataset?.atlasAutoOpened === 'true') {
+        delete more.dataset.atlasAutoOpened;
+        more.dataset.atlasManualTouched = 'true';
+      }
+      more.open = false;
+      more.querySelector(':scope > summary')?.focus({preventScroll:true});
+    };
     if (document.querySelectorAll('details.site-mobile-chrome__nav[open]').length) {
       // Dismiss the focused secondary disclosure first, just as on desktop.
       // Keep the enclosing mobile drawer modal until its own Escape.
       const nestedMore = document.activeElement?.closest?.(
         'details.site-mobile-chrome__nav[open] details.site-mobile-chrome__more[open]');
       if (nestedMore) {
-        nestedMore.open = false;
-        nestedMore.querySelector(':scope > summary')?.focus({preventScroll:true});
+        dismissMore(nestedMore);
         event.preventDefault();
         return;
       }
@@ -573,14 +581,7 @@ document.addEventListener('keydown', (event) => {
     if (document.querySelector('dialog[open],[role="dialog"][aria-modal="true"]')) return;
     const more = document.activeElement?.closest?.('details.site-chrome__more[open], details#additional-navigation[open]');
     if (more) {
-      // Escape is an explicit dismissal too, not an automatic route change.
-      // Do not let asynchronous hydration reopen an auto-revealed Discover rail.
-      if (more.dataset?.atlasAutoOpened === 'true') {
-        delete more.dataset.atlasAutoOpened;
-        more.dataset.atlasManualTouched = 'true';
-      }
-      more.open = false;
-      more.querySelector(':scope > summary')?.focus({preventScroll:true});
+      dismissMore(more);
       event.preventDefault();
     }
     return;

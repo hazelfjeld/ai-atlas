@@ -5220,6 +5220,29 @@ with sync_playwright() as p:
           and secondary_active.locator(
               '#discover-mobile-nav details.site-mobile-chrome__more'
           ).evaluate('(el) => el.open'))
+    # The nested mobile disclosure must keep the same explicit Escape choice.
+    for width in (320, 390):
+        secondary_active.set_viewport_size({'width':width,'height':844})
+        secondary_active.goto(base+'index.html#/safety')
+        secondary_active.reload()
+        secondary_active.locator('#local-query').wait_for(state='visible',timeout=20000)
+        drawer = secondary_active.locator('#discover-mobile-nav')
+        drawer.locator(':scope > summary').click()
+        mobile_escape_more = drawer.locator('details.site-mobile-chrome__more')
+        mobile_escape_more.locator(':scope > summary').focus()
+        secondary_active.keyboard.press('Escape')
+        check('Mobile Escape explicitly dismisses auto-revealed More '+str(width),
+              mobile_escape_more.evaluate('(el) => !el.open && el.dataset.atlasManualTouched === "true" && !el.dataset.atlasAutoOpened')
+              and drawer.evaluate('(el) => el.open'))
+        secondary_active.evaluate("location.hash='#/safety?q=alignment'")
+        secondary_active.wait_for_function("""() =>
+            document.querySelector('#local-query')?.value === 'alignment'
+        """, timeout=10000)
+        check('Mobile Escape dismissal survives same-section render '+str(width),
+              mobile_escape_more.evaluate('(el) => !el.open && !el.dataset.atlasAutoOpened')
+              and drawer.evaluate('(el) => el.open'))
+        secondary_active.keyboard.press('Escape')
+        check('Second Escape dismisses outer drawer '+str(width), drawer.evaluate('(el) => !el.open'))
     secondary_active.close()
 
     # A rotated mobile drawer must focus the actual active destination on the

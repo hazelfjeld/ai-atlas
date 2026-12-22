@@ -12,7 +12,7 @@ test('Escape dismisses focused mobile More before the shared outer drawer', () =
   const end = source.indexOf('// A tap or keyboard activation', start);
   assert.ok(start >= 0 && end > start);
   let handler, outerOpen = true, outerCloses = 0, focused = 'child';
-  const more = {open:true, querySelector(selector) {
+  const more = {open:true, dataset:{atlasAutoOpened:'true'}, querySelector(selector) {
     assert.equal(selector, ':scope > summary');
     return {focus() { focused = 'summary'; }};
   }};
@@ -37,6 +37,13 @@ test('Escape dismisses focused mobile More before the shared outer drawer', () =
   assert.equal(more.open, true);
   assert.equal(escape(), true);
   assert.equal(more.open, false);
+  assert.equal(more.dataset.atlasAutoOpened, undefined);
+  assert.equal(more.dataset.atlasManualTouched, 'true');
+  // The exact parser-loaded ownership helper also serves the hydrated router.
+  const syncStart = source.indexOf('function syncAutomaticDisclosure(');
+  const syncEnd = source.indexOf("if (typeof window !== 'undefined') window.atlasSyncAutomaticDisclosure", syncStart);
+  vm.runInNewContext(source.slice(syncStart, syncEnd) + '\nsyncAutomaticDisclosure(more, true);', {more});
+  assert.equal(more.open, false, 'a same-section render must not undo Escape');
   assert.equal(focused, 'summary');
   assert.equal(outerOpen, true);
   assert.equal(outerCloses, 0);
