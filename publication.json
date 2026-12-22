@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 308,
-    "terms": 1399,
+    "terms": 1401,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -705,6 +705,13 @@
         "sha256": "eff7bd84e9edb3a17991a75ec055f7739d05a1edc579dc5b7bdd40ccfb756a88",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-75.json",
+        "bytes": 2966,
+        "sha256": "de491ed4abd2ab20a470b7757a0a6ebf91606bc8ac8077fb893b2d2e4fbbc42e",
+        "kind": "terms",
+        "count": 2
       }
     ]
   },
@@ -716,8 +723,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 58505,
-      "sha256": "6d4480980d3becfc7cfd1d3ad965caff657a11f12d21ace0a15d70d10af643bc"
+      "bytes": 58838,
+      "sha256": "efc877ac748f86e913071cd5b31a555affce3505e83f8c8d51106b0d414d7759"
     },
     {
       "path": "data/technology-sources.json",
@@ -772,10 +779,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1399,
-    "linked_term_count": 1399,
-    "detailed_page_count": 111,
-    "editorially_reviewed_guide_count": 111,
+    "imported_term_count": 1401,
+    "linked_term_count": 1401,
+    "detailed_page_count": 113,
+    "editorially_reviewed_guide_count": 113,
     "reviewed_on": "2026-12-22",
     "page_manifest": "terms/manifest.json"
   },
@@ -1228,6 +1235,20 @@
         "date_added": "2026-12-22",
         "source_checked_on": "2026-12-22",
         "review_scope": "Original November 7 collector SHA-256 and 37,216 bytes independently matched; all 1,398 canonical names and aliases screened. November 6 first-party technical report and follow-up at-scale report reviewed; no independent experimental replication. Pending production verification."
+      },
+      {
+        "id": "MLD-1400",
+        "source_proposal_id": "term-proposal:antithetic-variates",
+        "date_added": "2026-12-22",
+        "source_checked_on": "2026-12-22",
+        "review_scope": "Exact December 22 source batch SHA-256 and 41,923 bytes independently matched; all 1,399 canonical names and aliases screened. Original primary source checked; no independent experimental replication. Pending production verification."
+      },
+      {
+        "id": "MLD-1401",
+        "source_proposal_id": "term-proposal:activation-driven-neuron-pruning:2026-12-22",
+        "date_added": "2026-12-22",
+        "source_checked_on": "2026-12-22",
+        "review_scope": "Exact December 22 source batch SHA-256 and 41,923 bytes independently matched; all 1,399 canonical names and aliases screened. Original primary source checked; no independent experimental replication. Pending production verification."
       }
     ]
   }

@@ -61,7 +61,7 @@
   },
   "MLD-0013": {
     "path": "terms/MLD-0013-activation-function.html",
-    "sha256": "067419f4a01f407a29838ea7fdc7e076ffec8540e1310cb49c7f0fab68c2afba",
+    "sha256": "32de7ef38811ffc915a13296f3920369c3e6cb82e9db07379d365ef4356b64f5",
     "expanded": false
   },
   "MLD-0014": {
@@ -1176,7 +1176,7 @@
   },
   "MLD-0236": {
     "path": "terms/MLD-0236-covariance.html",
-    "sha256": "15836d2205b307d0ab0a2303a1f1a6bb07645caf0ac37f86775d943f62ae8466",
+    "sha256": "8e72f943b2d0196222d008df10a402fff5071d8d5cc01c42d5ec7794c25d5661",
     "expanded": false
   },
   "MLD-0237": {
@@ -2706,7 +2706,7 @@
   },
   "MLD-0542": {
     "path": "terms/MLD-0542-importance-sampling.html",
-    "sha256": "47d62e01997c3cc750708a71461be9b4f39906d9705930c645097bd5d1c234b6",
+    "sha256": "3aa7ee70d77d33fb0ae38b593c1d6d267eb6bee83cfe31cc94543871ed175240",
     "expanded": false
   },
   "MLD-0543": {
@@ -3846,7 +3846,7 @@
   },
   "MLD-0770": {
     "path": "terms/MLD-0770-monte-carlo-estimation.html",
-    "sha256": "9900eee29e42fc2a50d5756c5acd8349068e57c57b0ba421a82ac6733d9f39ad",
+    "sha256": "427bbb9d66f223e3749ed87f9af71666f938014206f361a2557f99c2a14cd286",
     "expanded": false
   },
   "MLD-0771": {
@@ -4806,7 +4806,7 @@
   },
   "MLD-0962": {
     "path": "terms/MLD-0962-pruning.html",
-    "sha256": "a2d2866275a331cc069b5e4ace0eebdefaaf49ee1f38ed94df40af382f8cbb61",
+    "sha256": "ab01bc949dab14676f20cda2738c26752d923dc4a53f99417b5bc849670e8603",
     "expanded": false
   },
   "MLD-0963": {
@@ -5896,7 +5896,7 @@
   },
   "MLD-1180": {
     "path": "terms/MLD-1180-structured-pruning.html",
-    "sha256": "7cc9b7be3b1632193df3af99d72185b386fb28f78cc6be633405e5c4931117ed",
+    "sha256": "18ce83148e3cb0b44773eda7e3954f07ecb9d2e9dc2cdfb17fcac19513ced1cd",
     "expanded": false
   },
   "MLD-1181": {
@@ -6441,7 +6441,7 @@
   },
   "MLD-1289": {
     "path": "terms/MLD-1289-unstructured-pruning.html",
-    "sha256": "33a2b6be832cde2d51d81e231b4bca5f4508c449eb0cece9ec1c27293e997645",
+    "sha256": "734b2de6dccfbb9b75c459f0901f81c64f3cd1ef95667304119b84d111a0dddb",
     "expanded": false
   },
   "MLD-1290": {
@@ -6786,7 +6786,7 @@
   },
   "MLD-1358": {
     "path": "terms/MLD-1358-control-variate.html",
-    "sha256": "0a3aedd56d5f33d5593de4443c9a69c321a5495a2f8f465438ca86d68e8dc2dd",
+    "sha256": "62cdb1d4f6d32053fae4fb1ea0ba0cb55536a3ef5f40d57a0c2bc0ed594c9092",
     "expanded": true
   },
   "MLD-1359": {
@@ -6992,6 +6992,16 @@
   "MLD-1399": {
     "path": "terms/MLD-1399-harness-adapter.html",
     "sha256": "8e141460c01955d62f081a484e7d352c406dfe168d23869bc8720c0d5d83e06c",
+    "expanded": true
+  },
+  "MLD-1400": {
+    "path": "terms/MLD-1400-antithetic-variates.html",
+    "sha256": "c9412fe47a5e1efc0cd25c2bd400c75a6d394ffb3f654bd5a6fc67a83b848efb",
+    "expanded": true
+  },
+  "MLD-1401": {
+    "path": "terms/MLD-1401-activation-driven-neuron-pruning.html",
+    "sha256": "95caa71db4266bfb50421a0f3f603664e9c44aee6732a7eedaaed400f544ac7a",
     "expanded": true
   }
 }

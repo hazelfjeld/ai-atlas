@@ -985,9 +985,17 @@
       "sha256": "52feaf5780730fe0a4c0531ad419049da44af8379ac046636ad96d9d61a42b9b",
       "bytes": 37109,
       "published_at": "2026-12-22T16:28:00Z"
+    },
+    {
+      "date": "2026-12-22",
+      "revision": 5,
+      "path": "data/daily/editions/2026-12-22-v5.json",
+      "bytes": 39873,
+      "sha256": "586d33b20b478192e4d1898dc81f37de6e900c5d7db2f18848bb59c05622c656",
+      "published_at": "2026-12-22T17:33:47Z"
     }
   ],
   "last_successful_publish_at": "2026-12-22T17:11:54Z",
-  "status": "edition_revision_4_production_verified",
-  "coverage_note": "2026-12-22 v4: production-verified 12 source-reviewed reports and four previously certified catalog additions retained; four new catalog proposals pending integration. Partial coverage."
+  "status": "edition_revision_5_pending_production_verification",
+  "coverage_note": "2026-12-22 v5: two deferred concepts integrated; 12 previously certified news reports retained. No new news collection; prior verified clock retained."
 }

@@ -1,0 +1,81 @@
+[
+  {
+    "id": "MLD-1400",
+    "term": "Antithetic variates",
+    "definition": "A Monte Carlo variance-reduction method that pairs samples with the same target distribution so their estimator values tend to be negatively correlated.",
+    "topic": "Mathematics and probability",
+    "example": "Estimate the expectation of U by averaging U and 1-U for independent uniform draws U on [0,1]. Every pair gives 0.5 exactly; nonlinear functions generally have only partial cancellation.",
+    "caveat": "Opposite inputs do not guarantee negative output covariance. Preserve the marginal distributions and estimate uncertainty across independent pairs rather than treating the two observations in each pair as independent.",
+    "level": "Intermediate",
+    "reference_url": "https://doi.org/10.1017/S0305004100031455",
+    "notes": "New to Atlas; established Monte Carlo technique described by Hammersley and Morton in 1956, not a new December 2026 discovery.",
+    "aliases": [
+      "Antithetic sampling",
+      "Antithetic variance reduction"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "Statistics"
+    ],
+    "stages": [
+      "Training",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0770",
+      "MLD-0542",
+      "MLD-1358",
+      "MLD-0236"
+    ],
+    "related": [
+      "Monte Carlo estimation",
+      "Importance sampling",
+      "Control variate",
+      "Covariance"
+    ],
+    "source_ids": [
+      "ANTITHETIC-HM-1956"
+    ]
+  },
+  {
+    "id": "MLD-1401",
+    "term": "Activation-driven neuron pruning",
+    "definition": "A structured neural-network compression method that uses activation-aware fine-tuning to induce inactivity in selected neurons before removing them.",
+    "topic": "Distillation and model compression",
+    "example": "Fine-tune a vision classifier to suppress selected channels, remove their associated parameters, then compare held-out accuracy and measured latency against the unpruned and magnitude-pruned baselines.",
+    "caveat": "Inactive units on sampled data can matter under distribution shift. ADP reports results for particular convolutional networks; no general transformer effectiveness or proportional hardware speedup is established.",
+    "level": "Advanced",
+    "reference_url": "https://arxiv.org/abs/2612.35343",
+    "notes": "New to Atlas; specific ADP preprint submitted December 21, 2026 and publicly listed December 22. Author-reported results, not independently replicated.",
+    "aliases": [
+      "ADP (Activation-Driven Neuron Pruning)"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "Compression"
+    ],
+    "stages": [
+      "Training",
+      "Evaluation",
+      "Deployment"
+    ],
+    "related_ids": [
+      "MLD-0962",
+      "MLD-1180",
+      "MLD-1289",
+      "MLD-0013"
+    ],
+    "related": [
+      "Pruning",
+      "Structured pruning",
+      "Unstructured pruning",
+      "Activation function"
+    ],
+    "source_ids": [
+      "ADP-LAZZARO-2026"
+    ]
+  }
+]
