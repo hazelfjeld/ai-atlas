@@ -23,7 +23,8 @@ function fixture(html) {
   const mobile = [...drawer.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/g)]
     .map(([, href, label]) => link(href, label));
   assert.equal(desktop.length, 10);
-  assert.equal(mobile.length, 15);
+  assert.equal(mobile.length, 16);
+  assert.equal(mobile.at(-1).textContent, 'Calculators');
   function disclosure(links) {
     let listener;
     return {dataset: {}, open: false,
@@ -32,7 +33,7 @@ function fixture(html) {
       }} : links.find(a => a.current()) || null;},
       click() {listener(); this.open = !this.open;}};
   }
-  const mobileMore = disclosure(mobile.slice(7));
+  const mobileMore = disclosure(mobile.slice(7,15));
   const desktopMore = disclosure(desktop.slice(5));
   const mobileNav = {dataset: {}, querySelectorAll: () => mobile};
   const nav = {querySelectorAll: () => desktop, querySelector(s) {

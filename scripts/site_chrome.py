@@ -465,6 +465,7 @@ def render_rail_bottom(prefix="", *, discover=False):
              if discover else '')
     return (
         '<div class="' + classes + '">'
+        + ('<a class="nav-link calculator-nav-entry" href="calculators.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h2m4 0h2m-8 4h2m4 0h2m-8 4h2m4 0h2"/></svg><span>Calculators</span></a>' if discover else '') +
         '<div class="snapshot">' + dot + '<span>Research snapshot'
         '<small' + date_attrs + '>November 1, 2026</small></span></div>'
         '<p>Sources, not speculation.<br>Tradeoffs, not rankings.</p>'
@@ -623,6 +624,7 @@ def render_discover_mobile():
     # aria-current at DOMContentLoaded; do not statically announce Discover
     # as current when no-JavaScript native links target another hash view.
     assert mobile.count('href="index.html#/overview" aria-current="page">Discover') == 1
+    mobile = mobile.replace('</nav></details>', '<div class="calculator-nav-entry"><a href="calculators.html">Calculators</a></div></nav></details>', 1)
     return (mobile.replace('aria-label="Toggle navigation"',
                            'aria-label="Toggle navigation · Discover"', 1)
                   .replace('href="index.html#/', 'href="#/')
