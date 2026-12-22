@@ -995,7 +995,7 @@
       "published_at": "2026-12-22T17:33:47Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-22T17:11:54Z",
-  "status": "edition_revision_5_pending_production_verification",
-  "coverage_note": "2026-12-22 v5: two deferred concepts integrated; 12 previously certified news reports retained. No new news collection; prior verified clock retained."
+  "last_successful_publish_at": "2026-12-22T19:18:18Z",
+  "status": "edition_revision_5_production_verified",
+  "coverage_note": "2026-12-22 v5: production-verified two deferred concepts integrated; 12 previously certified news reports retained. No new news collection."
 }
