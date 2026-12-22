@@ -6365,6 +6365,7 @@ with sync_playwright() as p:
     # desktop and phone widths with live calculations and a reset action.
     for width in (1280, 390):
         calc = browser.new_page(viewport={'width': width, 'height': 900})
+        calc.on('pageerror', lambda error: errors.append(str(error)))
         for route in ('terms/MLD-1339-worst-group-accuracy.html', 'technology/TECH-0216-pytorch.html', 'research.html'):
             calc.goto(base + route)
             if width < 650:
@@ -6375,6 +6376,10 @@ with sync_playwright() as p:
             expect(destination).to_be_visible()
             check(f'Global calculator tab points to the site root from {route} at {width}px',
                   destination.evaluate('a => a.href') == base + 'calculators.html')
+            if route.startswith('terms/'):
+                destination.click()
+                calc.wait_for_url(base + 'calculators.html')
+                expect(calc.locator('#loss .calc-results strong').first).to_have_text('2.58 nats')
         calc.goto(base + 'index.html')
         if width < 650:
             calc.locator('#discover-mobile-nav > summary').click()
@@ -6386,15 +6391,20 @@ with sync_playwright() as p:
         calc.wait_for_url('**/calculators.html')
         expect(calc.locator('.calc-card')).to_have_count(10)
         expect(calc.locator('.site-chrome .calculator-rail-link')).to_have_attribute('aria-current', 'page')
-        initial = calc.locator('#training .calc-results').inner_text()
+        results = calc.locator('#training .calc-results')
+        initial = results.inner_text()
         field = calc.locator('#training input[name="n"]')
+        initial_size = field.input_value()
         field.fill('0.6')
+        expect(results.locator('strong').first).to_have_text('2.160e+19')
         check(f'Calculator live recomputation at {width}px',
               calc.locator('#training .calc-results').inner_text() != initial)
         field.fill('0')
         expect(calc.locator('#training .calc-error')).to_be_visible()
         calc.locator('#training button').click()
-        expect(calc.locator('#training .calc-results')).to_have_text(initial)
+        expect(field).to_have_value(initial_size)
+        # Match the rendered text captured above, including layout whitespace.
+        expect(results).to_have_text(initial, use_inner_text=True)
         check(f'Calculator viewport fits at {width}px',
               calc.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
         calc.screenshot(path=str(out / f'calculators-{width}.png'))
