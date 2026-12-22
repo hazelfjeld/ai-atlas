@@ -2913,3 +2913,16 @@ body:has(> .site-chrome.demo-site-chrome) > main > .quick-intro > p:not([class])
   }
 }
 /* atlas-shared-desktop-rail-focus:end */
+
+/* The research utility sits directly after the standard primary destinations. */
+:is(.site-chrome,#sidebar) .calculator-nav-entry{flex:none;width:100%;min-width:0;margin-top:4px}
+:is(.site-chrome,#sidebar) .calculator-nav-entry > a.calculator-rail-link{
+  display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:8px;
+  color:#c5cfc6!important;background:transparent!important;text-decoration:none!important;
+  min-height:44px;padding:11px 12px!important;border-radius:8px;font-size:13px!important;font-weight:540;line-height:1.55;box-sizing:border-box
+}
+:is(.site-chrome,#sidebar) .calculator-nav-entry > a.calculator-rail-link svg{flex:0 0 17px;width:17px;height:17px}
+:is(.site-chrome,#sidebar) .calculator-nav-entry > a.calculator-rail-link:hover{color:#fff!important;background:#ffffff0c!important}
+:is(.site-chrome,#sidebar) .calculator-nav-entry > a.calculator-rail-link[aria-current]{color:#fff!important;background:#ffffff13!important}
+:is(.site-chrome,#sidebar) .calculator-nav-entry > a.calculator-rail-link:focus-visible{outline:3px solid #edba87;outline-offset:2px}
+.site-mobile-chrome__menu .calculator-nav-entry > a.calculator-mobile-link{width:100%;box-sizing:border-box}

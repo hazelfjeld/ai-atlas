@@ -3193,6 +3193,19 @@ body:has(> .site-chrome.demo-site-chrome) > main > .quick-intro > p:not([class])
   }
 }
 /* atlas-shared-desktop-rail-focus:end */
+
+/* The research utility sits directly after the standard primary destinations. */
+:is(.site-chrome,#sidebar) .calculator-nav-entry{flex:none;width:100%;min-width:0;margin-top:4px}
+:is(.site-chrome,#sidebar) .calculator-nav-entry > a.calculator-rail-link{
+  display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:8px;
+  color:#c5cfc6!important;background:transparent!important;text-decoration:none!important;
+  min-height:44px;padding:11px 12px!important;border-radius:8px;font-size:13px!important;font-weight:540;line-height:1.55;box-sizing:border-box
+}
+:is(.site-chrome,#sidebar) .calculator-nav-entry > a.calculator-rail-link svg{flex:0 0 17px;width:17px;height:17px}
+:is(.site-chrome,#sidebar) .calculator-nav-entry > a.calculator-rail-link:hover{color:#fff!important;background:#ffffff0c!important}
+:is(.site-chrome,#sidebar) .calculator-nav-entry > a.calculator-rail-link[aria-current]{color:#fff!important;background:#ffffff13!important}
+:is(.site-chrome,#sidebar) .calculator-nav-entry > a.calculator-rail-link:focus-visible{outline:3px solid #edba87;outline-offset:2px}
+.site-mobile-chrome__menu .calculator-nav-entry > a.calculator-mobile-link{width:100%;box-sizing:border-box}
 </style><script>/* Enhance the native dropdown only when scripts can make its drawer modal.
    Without JavaScript, keep the accessible, nonmodal <details> fallback. */
 document.documentElement.classList?.add('atlas-enhanced');
@@ -4336,7 +4349,54 @@ document.addEventListener('DOMContentLoaded', () => {
       syncThemeButtons();
     }
   }  syncCanonicalResearchEntry();
+  syncCalculatorNavigation(desktopRail, desktopPrimary, menu);
 });
+
+/* Research calculators are a prominent, independent destination. Preserve the
+   catalog links and their native no-JS behavior, including the offline demo. */
+function syncCalculatorNavigation(nativeRail, nativePrimary, menu) {
+  if (typeof document.createElementNS !== 'function') return;
+  const discoverRail = document.getElementById?.('sidebar');
+  const rail = nativeRail || discoverRail;
+  const primary = nativePrimary || discoverRail?.querySelector('#navigation > .site-chrome__links');
+  if (!rail || !primary || !menu) return;
+  const desktopExisting = rail.querySelector('a[href$="calculators.html"]');
+  const mobileExisting = menu.querySelector('a[href$="calculators.html"]');
+  const home = nativeRail?.querySelector('.site-chrome__brand')?.getAttribute('href') || '';
+  const root = home.endsWith('index.html#/overview') ? home.slice(0, -'index.html#/overview'.length) : '';
+  const href = desktopExisting?.getAttribute('href') || mobileExisting?.getAttribute('href') || root + 'calculators.html';
+  const isCurrent = /(?:^|\/)calculators\.html$/.test(window.location.pathname);
+  function linkEntry(existing, desktop) {
+    const wrapper = existing?.parentElement?.classList.contains('calculator-nav-entry') ?
+      existing.parentElement : document.createElement('div');
+    wrapper.className = 'calculator-nav-entry';
+    const link = existing || document.createElement('a');
+    link.className = desktop ? 'calculator-rail-link' : 'calculator-mobile-link';
+    link.setAttribute('href', href);
+    link.textContent = 'Calculators';
+    if (isCurrent) link.setAttribute('aria-current', 'page');
+    if (desktop) {
+      const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      svg.setAttribute('viewBox', '0 0 24 24');
+      svg.setAttribute('fill', 'none');
+      svg.setAttribute('stroke', 'currentColor');
+      svg.setAttribute('stroke-width', '1.5');
+      svg.setAttribute('aria-hidden', 'true');
+      const rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+      rect.setAttribute('x','5'); rect.setAttribute('y','2'); rect.setAttribute('width','14'); rect.setAttribute('height','20'); rect.setAttribute('rx','2');
+      const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      path.setAttribute('d','M8 6h8M8 11h2m4 0h2m-8 4h2m4 0h2m-8 4h2m4 0h2');
+      svg.append(rect,path); link.prepend(svg);
+    }
+    if (link.parentElement !== wrapper) wrapper.append(link);
+    return wrapper;
+  }
+  primary.after(linkEntry(desktopExisting, true));
+  const mobileAnchor = menu.querySelector('.site-chrome__theme-toggle, .site-mobile-chrome__more');
+  const mobileEntry = linkEntry(mobileExisting, false);
+  if (mobileAnchor) mobileAnchor.before(mobileEntry);
+  else menu.append(mobileEntry);
+}
 
 /* atlas-early-research-activation:begin */
 // Reuse the already registered shared click, pointerdown and focus handlers;

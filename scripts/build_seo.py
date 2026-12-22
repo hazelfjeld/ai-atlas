@@ -275,6 +275,15 @@ def main():
     research_text = research.read_text(encoding='utf-8')
     research.write_bytes(re.sub(r'includes all \d+ technologies and [\d,]+ concepts', f'includes all {len(techs)} technologies and {len(terms):,} concepts', research_text).encode())
     (ROOT / 'about.html').write_bytes(ensure_skip_destination_focusable(shell(*PAGES['about.html'], 'about.html', about), 'about.html').encode())
+    calculator = ROOT / 'calculators.html'
+    page = calculator.read_text(encoding='utf-8')
+    chrome = render_directory_nav("", None, mobile_brand=True, native_secondary=True, mobile_secondary=True,
+        page_label="Calculators", topbar_title="Calculators", rail_bottom=True, first_paint_context=True,
+        native_collection=True, canonical_research=True)
+    page, count = re.subn(r'<!-- calculator-chrome:start -->.*?<!-- calculator-chrome:end -->',
+        lambda _: '<!-- calculator-chrome:start -->' + chrome + '<!-- calculator-chrome:end -->', page, flags=re.S)
+    assert count == 1
+    calculator.write_bytes(page.encode())
     # Normalize existing page headers from the shared site-chrome component.
     for route in STANDALONE_NAVS:
         page = ROOT / route
