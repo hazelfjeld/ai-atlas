@@ -461,7 +461,7 @@ test('Discover shares the native script-free mobile drawer used by standalone pa
         name==='What’s New Today'?'https://aiupdates.app/whats-new.html':name==='Calculators'?'https://aiupdates.app/calculators.html':href,name])]]) {
     const nav=source.split('id="discover-mobile-nav"')[1]?.split('</nav>')[0];
     assert.ok(nav, 'Shared native menu must survive the offline build');
-    const links=[...primaryMobile(nav).matchAll(/<a href="([^"]+)"[^>]*>([^<]+)<\/a>/g)];
+    const links=[...primaryMobile(nav).matchAll(/<a (?:class="calculator-mobile-link" )?href="([^"]+)"[^>]*>([^<]+)<\/a>/g)];
     assert.deepEqual(links.map(m=>[m[1],m[2]]),expected);
   }
 });
@@ -1287,7 +1287,7 @@ test('all page families share the real Discover wordmark before JavaScript', () 
     assert.ok(brand, route+' has a real keyboard-accessible logo on first paint');
     const expected = route.includes('/') ? '../index.html#/overview' : 'index.html#/overview';
     assert.equal(brand[1], expected, route+' logo goes to Discover');
-    assert.equal((primaryMobile(menu).match(/<a /g) || []).length, 8, route+' has one logo and seven section links');
+    assert.equal((primaryMobile(menu).match(/<a /g) || []).length, 9, route+' has one logo, seven section links and the calculator link');
     assert.equal((menu.match(/class="site-mobile-chrome__brand"/g) || []).length, 1);
     assert.match(menu, /<svg viewBox="0 0 36 36"/, route+' uses the same SVG wordmark');
   }

@@ -6361,6 +6361,33 @@ with sync_playwright() as p:
                     paging_page.screenshot(path=str(out / f'record-close-research-{scheme}-{width}.png'))
         paging_context.close()
 
+    # Calculator navigation must work at first paint, including without scripts.
+    for width in (320, 390, 820, 1280):
+        for scheme in ('light', 'dark'):
+            native_calc = browser.new_context(viewport={'width': width, 'height': 900},
+                                              color_scheme=scheme, java_script_enabled=False)
+            page = native_calc.new_page()
+            for i, route in enumerate(('index.html', 'whats-new.html', 'terms/MLD-1400-antithetic-variates.html',
+                                      'technology/TECH-0006-anthropic-claude-api.html', 'research.html',
+                                      'playbooks.html', 'games.html', 'about.html')):
+                page.goto(base + route)
+                if width <= 650:
+                    page.locator('.site-mobile-chrome__nav > summary').click()
+                    link = page.locator('.site-mobile-chrome__menu .calculator-mobile-link')
+                else:
+                    link = page.locator('nav[aria-label="AI Updates primary navigation"] .calculator-rail-link')
+                expect(link).to_have_count(1)
+                expect(link).to_be_visible()
+                check(f'Native calculator link {route} {scheme} {width}',
+                      link.get_attribute('href') == ('../' if '/' in route else '') + 'calculators.html')
+                if i in (0, 2):
+                    page.screenshot(path=str(out / f'calculator-native-{i}-{scheme}-{width}.png'))
+                link.click()
+                page.wait_for_url(base + 'calculators.html')
+                for cls in ('calculator-rail-link', 'calculator-mobile-link'):
+                    expect(page.locator('.' + cls)).to_have_attribute('aria-current', 'page')
+            native_calc.close()
+
     # Calculator workspace is independent of the catalog loader and works at
     # desktop and phone widths with live calculations and a reset action.
     for width in (1280, 390):
