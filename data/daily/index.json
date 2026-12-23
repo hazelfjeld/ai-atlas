@@ -1035,7 +1035,7 @@
       "published_at": "2026-12-23T18:22:12Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-23T17:04:10Z",
-  "status": "edition_revision_4_pending_production_verification",
-  "coverage_note": "2026-12-23 v4: one source-reviewed encyclopedia definition; 11 prior news reports retained. Pending exact Cloudflare/GitHack/browser checks; verified clock and script-free archive unchanged."
+  "last_successful_publish_at": "2026-12-23T21:10:38Z",
+  "status": "edition_revision_4_production_verified",
+  "coverage_note": "2026-12-23 v4: production-verified one source-reviewed encyclopedia definition; 11 prior news reports retained. Exact Cloudflare, GitHack and browser checks passed."
 }
