@@ -1,0 +1,696 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-23",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-23T18:22:12Z",
+  "coverage": {
+    "start": "2026-12-22T12:39:20Z",
+    "end": "2026-12-23T14:44:31Z",
+    "status": "partial",
+    "note": "Reviewed December 23 collector batch, including seven December 21–22 catch-up reports and four December 23 arXiv listings. The prior catalog-only additions are retained. Source coverage is bounded and partial; no successful collector cutoff advances. The collector's five failed/incomplete checks are preserved. This revision adds a previously deferred encyclopedia definition; no news collection was performed and the original coverage window, reports and failed checks are retained.",
+    "sources_checked": [
+      {
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "publisher": "Anthropic",
+        "type": "Primary technical source",
+        "status": "success",
+        "checked_at": "2026-12-23T07:31:00Z",
+        "method": "First-party documentation reviewed; no independent benchmark or API test."
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "publisher": "Anthropic",
+        "type": "Primary technical source",
+        "status": "success",
+        "checked_at": "2026-12-23T07:31:00Z",
+        "method": "First-party documentation reviewed; no independent benchmark or API test."
+      },
+      {
+        "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+        "publisher": "Anthropic",
+        "type": "Primary technical source",
+        "status": "success",
+        "checked_at": "2026-12-23T07:31:00Z",
+        "method": "First-party documentation reviewed; no independent benchmark or API test."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.02448",
+        "publisher": "Ruixiang Zhang",
+        "type": "Primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-23T11:26:17Z",
+        "method": "Original abstract and method excerpts checked; no independent replication."
+      },
+      {
+        "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "publisher": "METR",
+        "type": "independent embedded assessment",
+        "status": "success",
+        "checked_at": "2026-12-23T15:25:31Z",
+        "method": "Publisher reopened primary source or dated listing; no independent experiment or runtime test."
+      },
+      {
+        "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "publisher": "Anthropic",
+        "type": "first-party policy report",
+        "status": "success",
+        "checked_at": "2026-12-23T15:25:31Z",
+        "method": "Publisher reopened primary source or dated listing; no independent experiment or runtime test."
+      },
+      {
+        "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+        "publisher": "Moonshot AI",
+        "type": "developer announcement",
+        "status": "success",
+        "checked_at": "2026-12-23T15:25:31Z",
+        "method": "Publisher reopened primary source or dated listing; no independent experiment or runtime test."
+      },
+      {
+        "url": "https://www.kimi.com/en/blog/",
+        "publisher": "Moonshot AI",
+        "type": "dated release index",
+        "status": "success",
+        "checked_at": "2026-12-23T15:25:31Z",
+        "method": "Publisher reopened primary source or dated listing; no independent experiment or runtime test."
+      },
+      {
+        "url": "https://hub.openhands.dev/blog/openhands-joins-micro1",
+        "publisher": "OpenHands",
+        "type": "company announcement",
+        "status": "success",
+        "checked_at": "2026-12-23T15:25:31Z",
+        "method": "Publisher reopened primary source or dated listing; no independent experiment or runtime test."
+      },
+      {
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "publisher": "Google DeepMind",
+        "type": "developer technical report",
+        "status": "success",
+        "checked_at": "2026-12-23T15:25:31Z",
+        "method": "Publisher reopened primary source or dated listing; no independent experiment or runtime test."
+      },
+      {
+        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+        "publisher": "SGLang",
+        "type": "official tagged release",
+        "status": "success",
+        "checked_at": "2026-12-23T15:25:31Z",
+        "method": "Publisher reopened primary source or dated listing; no independent experiment or runtime test."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13636",
+        "publisher": "llama.cpp",
+        "type": "official prerelease",
+        "status": "success",
+        "checked_at": "2026-12-23T15:25:31Z",
+        "method": "Publisher reopened primary source or dated listing; no independent experiment or runtime test."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.37206",
+        "publisher": "Lin et al.",
+        "type": "primary preprint abstract",
+        "status": "success",
+        "checked_at": "2026-12-23T15:25:31Z",
+        "method": "Publisher reopened primary source or dated listing; no independent experiment or runtime test."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.RO/recent",
+        "publisher": "arXiv",
+        "type": "dated public category listing",
+        "status": "success",
+        "checked_at": "2026-12-23T15:25:31Z",
+        "method": "Publisher reopened primary source or dated listing; no independent experiment or runtime test."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.35593",
+        "publisher": "Nie et al.",
+        "type": "primary preprint abstract",
+        "status": "success",
+        "checked_at": "2026-12-23T15:25:31Z",
+        "method": "Publisher reopened primary source or dated listing; no independent experiment or runtime test."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/recent?skip=50&show=50",
+        "publisher": "arXiv",
+        "type": "dated public category listing",
+        "status": "success",
+        "checked_at": "2026-12-23T15:25:31Z",
+        "method": "Publisher reopened primary source or dated listing; no independent experiment or runtime test."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.35664",
+        "publisher": "Abel and Ullman",
+        "type": "primary preprint abstract",
+        "status": "success",
+        "checked_at": "2026-12-23T15:25:31Z",
+        "method": "Publisher reopened primary source or dated listing; no independent experiment or runtime test."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.35814",
+        "publisher": "Isik et al.",
+        "type": "primary preprint abstract",
+        "status": "success",
+        "checked_at": "2026-12-23T15:25:31Z",
+        "method": "Publisher reopened primary source or dated listing; no independent experiment or runtime test."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.SD/recent",
+        "publisher": "arXiv",
+        "type": "dated public category listing",
+        "status": "success",
+        "checked_at": "2026-12-23T15:25:31Z",
+        "method": "Publisher reopened primary source or dated listing; no independent experiment or runtime test."
+      },
+      {
+        "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/performance-qualified-fp16-inference-and-expanded-quantization-o.html",
+        "publisher": "AMD",
+        "type": "Primary technical documentation",
+        "status": "success",
+        "checked_at": "2026-12-23T18:22:12Z",
+        "method": "First-party technical documentation reviewed; no independent benchmark or runtime test."
+      },
+      {
+        "url": "https://docs.amd.com/r/en-US/57300-ZenDNN-user-guide/DA8W4",
+        "publisher": "AMD",
+        "type": "Primary technical documentation",
+        "status": "success",
+        "checked_at": "2026-12-23T18:22:12Z",
+        "method": "First-party technical documentation reviewed; no independent benchmark or runtime test."
+      },
+      {
+        "url": "https://docs.amd.com/r/en-US/57300-ZenDNN-user-guide/Weight-Only-Quantization-W4A16",
+        "publisher": "AMD",
+        "type": "Primary technical documentation",
+        "status": "success",
+        "checked_at": "2026-12-23T18:22:12Z",
+        "method": "First-party technical documentation reviewed; no independent benchmark or runtime test."
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&start=0&max_results=5",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-23T14:44:31Z",
+        "error": "Metadata API inaccessible; public category pages used."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.37219",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-23T14:44:31Z",
+        "error": "Primary abstract inaccessible; excluded."
+      },
+      {
+        "url": "https://doi.org/10.1214/aos/1176344552",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-23T14:44:31Z",
+        "error": "Landing page returned iframe only; SIAM author chapter used instead."
+      },
+      {
+        "url": "https://github.com/hazelfjeld/ai-atlas/blob/main/data/catalog/index.json",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-23T14:44:31Z",
+        "error": "Incorrect path; resolved through publication.json and terms manifest."
+      },
+      {
+        "url": "https://github.com/hazelfjeld/ai-atlas/blob/main/data/sources/index.json",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-23T14:44:31Z",
+        "error": "Incorrect path; actual data/sources.json read."
+      }
+    ]
+  },
+  "tldr": [
+    "Today's reviewed collection includes 11 reports: independent AI control assessment, a frontier research waiting-period pilot, coding and model-serving updates, and four research preprints.",
+    "The previously verified Claude API profile and sequence-level score-centering guide are retained. Four new catalog proposals are pending integration; coverage remains partial.",
+    "Atlas adds a DA8W4 quantization guide from the December 6 deferred terminology queue. No new world-event reports were collected for this revision."
+  ],
+  "news": [
+    {
+      "id": "ai-news-metr-anthropic-control-assessment-2026-12-22",
+      "title": "Independent audit identifies gaps in Anthropic's internal agent oversight",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Safety",
+        "Security"
+      ],
+      "summary": "Embedded evaluators found that some internal agent controls were insufficient against hypothetical motivated sabotage. They also describe observed control failures without establishing malicious intent.",
+      "why_it_matters": "Highlights the need for independently protected monitoring and layered enforcement, not just model-based review.",
+      "caveat": "Assessment ran October 8 to December 11; scope was limited and no end-to-end malicious sabotage was demonstrated. Findings are not proof that present deployments are uncontrolled.",
+      "release_status": "published assessment",
+      "source_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "publication_date": "2026-12-22",
+      "event_date": null,
+      "discovered_at": "2026-12-23T14:44:31Z",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "sources": [
+        {
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "publisher": "METR",
+          "type": "independent embedded assessment"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-23T15:25:31Z",
+      "collection_classification": "catch_up",
+      "source_record_id": "ai-news:metr:anthropic-control-assessment:2026-12-22",
+      "event_period": {
+        "start": "2026-10-08",
+        "end": "2026-12-11"
+      }
+    },
+    {
+      "id": "ai-news-anthropic-model8-waiting-period-results-2026-12-21",
+      "title": "Anthropic reports results from its first 14-day AI R&D waiting period",
+      "category": "governance",
+      "tags": [
+        "AI",
+        "Safety",
+        "Training",
+        "Governance"
+      ],
+      "summary": "Anthropic estimates 0.3% of measured Model 8 compute went to capabilities work during the pilot, compared with 12% for Model 7 during its initial fortnight.",
+      "why_it_matters": "A real operational trial of delaying the use of newly trained models in capabilities research.",
+      "caveat": "Self-reported classification estimates; evaluation and training compute excluded. Model 8 was trained December 3; policy took effect December 4. The company found violations and lifted a difficult-to-enforce restriction on later training from permitted work products.",
+      "release_status": "completed pilot",
+      "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "publication_date": "2026-12-21",
+      "event_date": "2026-12-03",
+      "discovered_at": "2026-12-23T14:44:31Z",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "publisher": "Anthropic",
+          "type": "first-party policy report"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-23T15:25:31Z",
+      "collection_classification": "catch_up",
+      "source_record_id": "ai-news:anthropic:model8-waiting-period-results:2026-12-21"
+    },
+    {
+      "id": "ai-news-moonshot-kimi-k3-2-flash-2026-12-22",
+      "title": "Moonshot rolls out Kimi K3.2 Flash for lower-cost multimodal work",
+      "category": "models",
+      "tags": [
+        "AI",
+        "LLM",
+        "Vision",
+        "Agents",
+        "Coding"
+      ],
+      "summary": "The model supports image and video input and a context window of approximately one million tokens; it is being rolled out across Kimi products. The developer says it trades some capability for efficiency relative to K3.1 Pro.",
+      "why_it_matters": "A potential lower-cost option for long-context coding and multimodal tasks.",
+      "caveat": "Weights and API access are promised for later, not verified available now; no independent benchmark or local hardware requirement established.",
+      "release_status": "product rollout; weights/API planned",
+      "source_url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "publication_date": "2026-12-22",
+      "event_date": "2026-12-21",
+      "discovered_at": "2026-12-23T14:44:31Z",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "sources": [
+        {
+          "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+          "publisher": "Moonshot AI",
+          "type": "developer announcement"
+        },
+        {
+          "url": "https://www.kimi.com/en/blog/",
+          "publisher": "Moonshot AI",
+          "type": "dated release index"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-23T15:25:31Z",
+      "collection_classification": "catch_up",
+      "source_record_id": "ai-news:moonshot:kimi-k3.2-flash:2026-12-22"
+    },
+    {
+      "id": "ai-news-openhands-micro1-acquisition-2026-12-21",
+      "title": "OpenHands announces it is joining micro1",
+      "category": "industry",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Open Source",
+        "Data"
+      ],
+      "summary": "The coding-agent platform says its team will join micro1 and continue work on its open-source harness and enterprise offerings; it describes a planned optional data-sharing arrangement for free tokens.",
+      "why_it_matters": "Connects agent tooling with training-data acquisition and raises questions about data governance.",
+      "caveat": "Company announcement, not independent assurance of future terms or project governance; free-token arrangement is planned, not verified generally available.",
+      "release_status": "announced acquisition",
+      "source_url": "https://hub.openhands.dev/blog/openhands-joins-micro1",
+      "publication_date": "2026-12-21",
+      "event_date": "2026-12-21",
+      "discovered_at": "2026-12-23T14:44:31Z",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "sources": [
+        {
+          "url": "https://hub.openhands.dev/blog/openhands-joins-micro1",
+          "publisher": "OpenHands",
+          "type": "company announcement"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-23T15:25:31Z",
+      "collection_classification": "catch_up",
+      "source_record_id": "ai-news:openhands:micro1-acquisition:2026-12-21"
+    },
+    {
+      "id": "ai-news-google-security-oversight-agent-2026-12-21",
+      "title": "Google begins rolling out an action-level agent security monitor",
+      "category": "security",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Safety",
+        "Security"
+      ],
+      "summary": "The system combines deterministic rules, environmental checks and selective AI reasoning before permitting agent actions. Google reports early use in internal workflows and initial rollout to Antigravity and Gemini code execution.",
+      "why_it_matters": "Separating enforcement from the acting model can reduce prompt-injection exposure while limiting unnecessary approvals.",
+      "caveat": "Early developer evaluation; no universal protection guarantee, and rollout scope is limited. Keep least privilege and human approval for sensitive actions.",
+      "release_status": "initial rollout",
+      "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "publication_date": "2026-12-21",
+      "event_date": "2026-12-21",
+      "discovered_at": "2026-12-23T14:44:31Z",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "sources": [
+        {
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "publisher": "Google DeepMind",
+          "type": "developer technical report"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-23T15:25:31Z",
+      "collection_classification": "catch_up",
+      "source_record_id": "ai-news:google:security-oversight-agent:2026-12-21"
+    },
+    {
+      "id": "ai-news-sglang-v1-0-1",
+      "title": "SGLang 1.0.1 adds inference-time layer looping and online dense NVFP4 quantization",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "SLM",
+        "Inference",
+        "Quantization"
+      ],
+      "summary": "The release adds a training-free middle-layer repetition option and on-the-fly NVFP4 quantization for dense models. Maintainers report a 7.6-point AIME 2025 gain for a gpt-oss-20b configuration with roughly 40% more reasoning tokens.",
+      "why_it_matters": "Makes it easier to test extra inference compute and reduced weight precision as alternatives to retraining.",
+      "caveat": "Model- and hardware-specific author-reported results; looping adds computation, and quantization can change accuracy. No independent install or benchmark.",
+      "release_status": "tagged release",
+      "source_url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+      "publication_date": "2026-12-22",
+      "event_date": "2026-12-22",
+      "discovered_at": "2026-12-23T14:44:31Z",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "sources": [
+        {
+          "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+          "publisher": "SGLang",
+          "type": "official tagged release"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-23T15:25:31Z",
+      "collection_classification": "catch_up",
+      "source_record_id": "ai-news:sglang:v1.0.1"
+    },
+    {
+      "id": "ai-news-ggml-org-llama-cpp-b13636",
+      "title": "llama.cpp prerelease adds Vulkan FP8 KV-cache attention support",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "SLM",
+        "Hardware",
+        "Inference"
+      ],
+      "summary": "The build adds a Flash Attention path for FP8 key/value cache data, including native FP8 matrix operations where supported.",
+      "why_it_matters": "May reduce memory pressure for longer local contexts on compatible Vulkan hardware.",
+      "caveat": "Prerelease; driver support, precision, memory savings and speed depend on device and configuration. No performance measurement verified.",
+      "release_status": "prerelease",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13636",
+      "publication_date": "2026-12-22",
+      "event_date": "2026-12-22",
+      "discovered_at": "2026-12-23T14:44:31Z",
+      "publication_date_precision": "day; exact public posting time unverified",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13636",
+          "publisher": "llama.cpp",
+          "type": "official prerelease"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-23T15:25:31Z",
+      "collection_classification": "catch_up",
+      "source_record_id": "ai-news:ggml-org:llama-cpp:b13636"
+    },
+    {
+      "id": "ai-news-arxiv-2612-37206",
+      "title": "World-model planning uses execution history to avoid repeated stalls",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Robotics",
+        "Planning"
+      ],
+      "summary": "Execution-conditioned planning tracks unsuccessful states and adjusts the existing action optimizer, without introducing learned parameters. Authors report frozen-world-model PushObj success moving from 43.7% to 72.3%.",
+      "why_it_matters": "Inference-time feedback may improve a controller even when model weights stay frozen.",
+      "caveat": "Preprint abstract only; benchmark-specific reported results, not independent robot validation or a safety guarantee.",
+      "release_status": "preprint v1",
+      "source_url": "https://arxiv.org/abs/2612.37206",
+      "publication_date": "2026-12-23",
+      "event_date": "2026-12-22",
+      "discovered_at": "2026-12-23T14:44:31Z",
+      "publication_date_precision": "day of public category listing; exact posting time unverified",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.37206",
+          "publisher": "Lin et al.",
+          "type": "primary preprint abstract"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.RO/recent",
+          "publisher": "arXiv",
+          "type": "dated public category listing"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-23T15:25:31Z",
+      "collection_classification": "same_day",
+      "source_record_id": "ai-news:arxiv:2612.37206",
+      "arxiv_id": "2612.37206",
+      "submission_time_utc": "2026-12-22T14:46:22Z",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news-arxiv-2612-35593",
+      "title": "MiniSkydive explores full-duplex desktop agents without additional training",
+      "category": "multimodal",
+      "tags": [
+        "AI",
+        "LLM",
+        "Audio",
+        "Vision",
+        "Agents"
+      ],
+      "summary": "The proposed harness separates continuous audio-visual perception from execution, combines rapid actions with deeper planning and retrieves older interaction history on demand. Authors report fewer steps on OSWorld-Verified than deliberative baselines.",
+      "why_it_matters": "Offers a route toward responsive spoken computer collaboration using existing models.",
+      "caveat": "Research benchmark results only; repository, license and actual runtime were not audited. Desktop actions need explicit permission boundaries.",
+      "release_status": "preprint v1",
+      "source_url": "https://arxiv.org/abs/2612.35593",
+      "publication_date": "2026-12-23",
+      "event_date": "2026-12-21",
+      "discovered_at": "2026-12-23T14:44:31Z",
+      "publication_date_precision": "day of public category listing; exact posting time unverified",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.35593",
+          "publisher": "Nie et al.",
+          "type": "primary preprint abstract"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.CL/recent?skip=50&show=50",
+          "publisher": "arXiv",
+          "type": "dated public category listing"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-23T15:25:31Z",
+      "collection_classification": "same_day",
+      "source_record_id": "ai-news:arxiv:2612.35593",
+      "arxiv_id": "2612.35593",
+      "submission_time_utc": "2026-12-21T18:59:32Z",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news-arxiv-2612-35664",
+      "title": "Document-adapter weight similarity can disagree with factual behavior",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Interpretability",
+        "LoRA"
+      ],
+      "summary": "A controlled study compares document-conditioned low-rank adapters using both parameter-space similarity and answer distributions. The authors find that adapters can be closer in weight space after a factual edit than after a paraphrase, even though the model's answers reflect the opposite relationship.",
+      "why_it_matters": "Shows why parameter similarity alone is an unreliable proxy for semantic equivalence.",
+      "caveat": "Controlled documents and specific adapter-generation methods; no general conclusion about every LoRA or weight-space metric.",
+      "release_status": "preprint v1",
+      "source_url": "https://arxiv.org/abs/2612.35664",
+      "publication_date": "2026-12-23",
+      "event_date": "2026-12-21",
+      "discovered_at": "2026-12-23T14:44:31Z",
+      "publication_date_precision": "day of public category listing; exact posting time unverified",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.35664",
+          "publisher": "Abel and Ullman",
+          "type": "primary preprint abstract"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.CL/recent?skip=50&show=50",
+          "publisher": "arXiv",
+          "type": "dated public category listing"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-23T15:25:31Z",
+      "collection_classification": "same_day",
+      "source_record_id": "ai-news:arxiv:2612.35664",
+      "arxiv_id": "2612.35664",
+      "submission_time_utc": "2026-12-21T19:02:19Z",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news-arxiv-2612-35814",
+      "title": "Low-resource neural audio codec challenge publishes baseline designs",
+      "category": "audio",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Audio",
+        "Compression",
+        "Edge"
+      ],
+      "summary": "LRAC 2.0 describes 24 kHz speech-codec baselines that combine bounded causal attention and residual vector quantization. One track caps models at 1.5 million parameters and penalizes memory bandwidth.",
+      "why_it_matters": "Explicit resource budgets support comparison of practical edge speech compression methods.",
+      "caveat": "Challenge baselines, not a speech synthesizer; transparency is an evaluation target, not established universal quality. Linked code and checkpoints not independently executed.",
+      "release_status": "preprint v1",
+      "source_url": "https://arxiv.org/abs/2612.35814",
+      "publication_date": "2026-12-23",
+      "event_date": "2026-12-21",
+      "discovered_at": "2026-12-23T14:44:31Z",
+      "publication_date_precision": "day of public category listing; exact posting time unverified",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.35814",
+          "publisher": "Isik et al.",
+          "type": "primary preprint abstract"
+        },
+        {
+          "url": "https://arxiv.org/list/cs.SD/recent",
+          "publisher": "arXiv",
+          "type": "dated public category listing"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-23T15:25:31Z",
+      "collection_classification": "same_day",
+      "source_record_id": "ai-news:arxiv:2612.35814",
+      "arxiv_id": "2612.35814",
+      "submission_time_utc": "2026-12-21T20:33:12Z",
+      "version": "v1"
+    }
+  ],
+  "technologies": [
+    {
+      "id": "TECH-0006",
+      "title": "Anthropic Claude API — Opus and Sonnet 5.6",
+      "summary": "Anthropic released hosted models claude-opus-5-6 and claude-sonnet-5-6 for coding, analysis and visual tasks. Evaluate Opus for longer complex work and Sonnet for higher-volume tasks. The provider reports improvements, not independently reproduced here.",
+      "category": "models",
+      "tags": [
+        "Atlas",
+        "API",
+        "Coding",
+        "Multimodal"
+      ],
+      "why_it_matters": "Thinking is always enabled; effort controls depth. Thinking summaries arrive as complete blocks rather than incremental streams. Structured output no longer guarantees schema conformance: validate JSON against your schema and handle failures. Opus requires 30-day retention unless eligible for zero data retention.",
+      "caveat": "Hosted service with no local weights in the announcement. Selected sensitive requests can be rerouted by safeguards. Compare task success, latency, schema validity and total cost on your own workloads; provider benchmarks are not independently reproduced.",
+      "review_status": "atlas_existing_technology_primary_sources_checked",
+      "release_status": "updated_existing_profile",
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "publication_date": "2026-12-21",
+      "event_date": "2026-12-21",
+      "discovered_at": "2026-12-22T14:39:20Z",
+      "added_to_atlas_at": "2026-12-23T07:31:00Z",
+      "catalog_path": "technology/TECH-0006-anthropic-claude-api.html",
+      "source_record_id": "tech-proposal:anthropic-claude-api:5.6:2026-12-21"
+    }
+  ],
+  "terms": [
+    {
+      "id": "MLD-1402",
+      "title": "Sequence-level score centering",
+      "summary": "A correction to sequence-weighted policy-gradient estimation that subtracts an expected weighted score contribution at each token to cancel reward-independent drift from sampler and trainer mismatch.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "RL",
+        "Training"
+      ],
+      "why_it_matters": "Helps reason about gradient drift between rollout and training engines when sequence-level importance weights are used.",
+      "caveat": "A specific research method, not reward normalization or a guarantee of unbiased task gradients, convergence, or robustness to every training failure. Its exact centering result assumes the stated common-support and prefix-stopping conditions.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/2612.02448",
+      "publication_date": "2026-12-01",
+      "discovered_at": "2026-12-02T14:58:05.705Z",
+      "added_to_atlas_at": "2026-12-23T11:26:17Z",
+      "catalog_path": "terms/MLD-1402-sequence-level-score-centering.html",
+      "source_record_id": "term-proposal:sequence-level-score-centering:2026-12-02"
+    },
+    {
+      "id": "MLD-1403",
+      "title": "Dynamic activation 8-bit, weight 4-bit quantization",
+      "summary": "An inference precision configuration that stores supported weights as four-bit integers and quantizes intermediate activations to eight-bit integers dynamically during execution.",
+      "category": "inference",
+      "tags": [
+        "Atlas",
+        "Quantization",
+        "Inference"
+      ],
+      "why_it_matters": "Distinguishes low-bit stored weights from dynamic activation precision and helps evaluate compatible inference kernels.",
+      "caveat": "The designation describes supported operations, not every tensor or accumulator. Runtime scaling, activation outliers, kernel availability and workload shape can change accuracy, memory use and speed.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/performance-qualified-fp16-inference-and-expanded-quantization-o.html",
+      "publication_date": "2026-12-03",
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-23T18:22:12Z",
+      "catalog_path": "terms/MLD-1403-dynamic-activation-8-bit-weight-4-bit-quantization.html",
+      "source_record_id": "term-proposal:da8w4:2026-12-06"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

@@ -1447,5 +1447,26 @@
     "url": "https://arxiv.org/abs/2612.02448",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-23; original abstract and method excerpts checked; no independent experimental replication"
+  },
+  {
+    "id": "DA8W4-AMD-2026",
+    "title": "AMD (2026) — ZenDNN 6.1 quantization technical article",
+    "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/performance-qualified-fp16-inference-and-expanded-quantization-o.html",
+    "kind": "First-party technical documentation",
+    "review_status": "Reviewed 2026-12-23; implementation documentation checked, no independent runtime or benchmark replication"
+  },
+  {
+    "id": "DA8W4-AMD-GUIDE",
+    "title": "AMD ZenDNN user guide — DA8W4",
+    "url": "https://docs.amd.com/r/en-US/57300-ZenDNN-user-guide/DA8W4",
+    "kind": "First-party technical documentation",
+    "review_status": "Reviewed 2026-12-23; implementation documentation checked, no independent runtime or benchmark replication"
+  },
+  {
+    "id": "DA8W4-AMD-W4A16",
+    "title": "AMD ZenDNN user guide — Weight-only quantization (W4A16)",
+    "url": "https://docs.amd.com/r/en-US/57300-ZenDNN-user-guide/Weight-Only-Quantization-W4A16",
+    "kind": "First-party technical documentation",
+    "review_status": "Reviewed 2026-12-23; implementation documentation checked, no independent runtime or benchmark replication"
   }
 ]
