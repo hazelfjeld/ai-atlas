@@ -993,9 +993,17 @@
       "bytes": 39873,
       "sha256": "586d33b20b478192e4d1898dc81f37de6e900c5d7db2f18848bb59c05622c656",
       "published_at": "2026-12-22T17:33:47Z"
+    },
+    {
+      "date": "2026-12-22",
+      "revision": 6,
+      "path": "data/daily/editions/2026-12-22-v6.json",
+      "bytes": 41643,
+      "sha256": "b66fe789af0c8612a4abc5ccf93da54591ea3576a01d22fd1831cb3c22a38962",
+      "published_at": "2026-12-23T02:25:17Z"
     }
   ],
   "last_successful_publish_at": "2026-12-22T19:18:18Z",
-  "status": "edition_revision_5_production_verified",
-  "coverage_note": "2026-12-22 v5: production-verified two deferred concepts integrated; 12 previously certified news reports retained. No new news collection."
+  "status": "edition_revision_6_pending_production_verification",
+  "coverage_note": "2026-12-22 v6: one deferred LFM3-DFlash2 technology profile prepared; 12 previously certified news reports and all prior terms retained. No new collection. Pending exact Cloudflare/GitHack/browser checks."
 }

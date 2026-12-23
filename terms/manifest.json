@@ -1691,7 +1691,7 @@
   },
   "MLD-0339": {
     "path": "terms/MLD-0339-draft-model.html",
-    "sha256": "438698eb0512e7051d5e4650bb44967e048283bcd718fb655b315204220fe363",
+    "sha256": "4b74a788da2d350062630e8bd7edfdbb2ce5bd241b5c40c7412a66efff9ac85f",
     "expanded": false
   },
   "MLD-0340": {
@@ -3021,7 +3021,7 @@
   },
   "MLD-0605": {
     "path": "terms/MLD-0605-key-value-cache.html",
-    "sha256": "1f918f136d665f3a20054ca8878f61c4eaea825e054a36a6a4977e735a58a98b",
+    "sha256": "0d73ce7c8860ffcdddc6b9436485ce11edf9a95e0e97e333172dc69a536f437d",
     "expanded": false
   },
   "MLD-0606": {
@@ -3616,7 +3616,7 @@
   },
   "MLD-0724": {
     "path": "terms/MLD-0724-memory-bandwidth.html",
-    "sha256": "6369dca0302bf561af1fd523f5938ae722ebf3410b045eae35642fac04a99c5a",
+    "sha256": "d7ad85086e1b6334508488b363e53057789ea2c2d95b3ca9bbfeed66327bea9c",
     "expanded": true
   },
   "MLD-0725": {
@@ -4861,7 +4861,7 @@
   },
   "MLD-0973": {
     "path": "terms/MLD-0973-quantization.html",
-    "sha256": "1ae40538f1620aa9ecfaedc5ea217cec03edab86ce516017934d6afb58ca8e69",
+    "sha256": "1032a6a62a4d01cfa6016eae6f01c7bdfb00f65ca4aad3c85d37770b9a556873",
     "expanded": false
   },
   "MLD-0974": {
@@ -5771,7 +5771,7 @@
   },
   "MLD-1155": {
     "path": "terms/MLD-1155-speculative-decoding.html",
-    "sha256": "cbf4f02464d0fa0be36c1f11ccb2510dc9b14db69916c8c7b3e8084d7fb0b712",
+    "sha256": "989e7ef4e57578aaa1f2e2a6534c89915248226a91ea8b349e36704cca6f4256",
     "expanded": false
   },
   "MLD-1156": {

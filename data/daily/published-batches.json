@@ -7303,6 +7303,53 @@
       "production_workflow_run_id": 51137897257,
       "githack_workflow_run_id": 51137896665,
       "verification_scope": "Exact main 4b51fca08ceb8c6fa7cdd3e4400cd39a112cd478 passed Cloudflare workflow 51137897257 (production job 157937755446), including actual production assets, caching, navigation, Quiz and Match. Catalog/GitHack workflow 51137896665 passed catalog and exact-commit GitHack checks including both new term pages. Independently matched revision 5 archive SHA-256 and size using the tested candidate whose Git blob matches main; reconciled all 47 staging index entries against original ledger IDs and hashes. Direct public retrieval unavailable; certification relies on exact-commit hosted verification."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "e22a844670f5182ecbec31bec14c151720438e12",
+      "source_batch_path": "daily-queue/batches/2026-12-22-atlas-daily-20261222-143920z-source-review-a.json",
+      "source_batch_sha256": "be32ce71f7a5cc174b1e2d4ae033c851fb9141108f56b97df6b43eae804c8301",
+      "source_batch_bytes": 41923,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261222-143920z-source-review-a",
+      "edition_date": "2026-12-22",
+      "validation_result": "independent_sha256_canonical_technology_alias_dedup_primary_source_review",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_term_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 1,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "batch_id": "catalog-publication-20261222-lfm3-dflash2",
+      "status": "one_technology_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-22-v6",
+      "resolved_catalog_proposal_ids": [
+        "tech-proposal:lfm3-dflash2:2026-12-21"
+      ],
+      "accepted_technology_ids": [
+        "TECH-0309"
+      ],
+      "review_notes": "Exact original source batch SHA-256 and 41,923 bytes independently matched; 308 technology names and aliases screened. Developer December 21 announcement, both model cards and runtime documentation reviewed. No independent execution or benchmark. Claude API update remains deferred; original baseline and prior archive unchanged.",
+      "publication_history": [
+        {
+          "edition": "2026-12-22-v6",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-23T02:25:17Z",
+          "note": "Candidate SHA-256 b66fe789af0c8612a4abc5ccf93da54591ea3576a01d22fd1831cb3c22a38962 (41643 UTF-8 bytes); prior editions and verified clock retained."
+        }
+      ]
     }
   ]
 }
