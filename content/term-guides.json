@@ -5560,5 +5560,46 @@
         "https://arxiv.org/abs/2612.35343"
       ]
     ]
+  },
+  "MLD-1402": {
+    "reviewed_on": "2026-12-23",
+    "prerequisites": [
+      "MLD-0542",
+      "MLD-0834",
+      "MLD-0900",
+      "MLD-1012"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "In LLM reinforcement learning, sampled responses can come from a different numerical policy than the one differentiated during training. SeqSC aims to remove the update component that persists even when every sampled response has the same advantage. It targets methods that weight responses using sequence-level probability ratios."
+      ],
+      [
+        "How it works",
+        "Let q be the rollout distribution and p the training policy. At each prefix, the score is the gradient of log p for a candidate token. Instead of applying a final sequence ratio and subtracting an unweighted mean, compute the conditional mean of the weighted score under q. The paper uses a mean-one running importance ratio and stops its evolution when a prefix-dependent bound is crossed, preserving computable conditional weights. Subtracting this expectation removes the constant-advantage drift term."
+      ],
+      [
+        "When to use it",
+        "Consider sequence-level RL when rollout and trainer differ because of quantization, numerical precision, stale parameters, or expert routing. The paper adapts Seq-TIS, GSPO and TOPR; for ordinary token-level weighting, the authors distinguish existing token-level score centering."
+      ],
+      [
+        "Worked example",
+        "In a two-engine experiment, log the sampler top-k next-token probabilities during rollout and compute the trainer probabilities for the same prefixes. Compare a baseline sequence-weighted loss, token-level centering, and SeqSC under the same rewards and compute budget. With constant advantages, check that the average centered gradient approaches zero as the number of sampled trajectories increases."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The formal result assumes common support and predictable ratio scale and stopping bounds, with bounded response length. In practice, estimating the conditional mean from top-k logs requires a tail approximation. The result removes a particular reward-independent drift, not all off-policy bias. Qwen3 experiments are author-reported and do not establish universal stability."
+      ],
+      [
+        "How to evaluate",
+        "Compare equal-budget runs across matched and deliberately mismatched engines, including a constant-advantage control, gradient drift, held-out task accuracy, collapse rate, and wall-clock cost. Log numerical precision, sampler staleness, probability coverage and multiple seeds. Evaluate any approximation against full-vocabulary centering on a small model."
+      ]
+    ],
+    "citations": [
+      [
+        "Zhang (2026) - Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+        "https://arxiv.org/abs/2612.02448"
+      ]
+    ]
   }
 }

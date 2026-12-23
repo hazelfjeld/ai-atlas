@@ -1,0 +1,44 @@
+[
+  {
+    "id": "MLD-1402",
+    "term": "Sequence-level score centering",
+    "definition": "A correction to sequence-weighted policy-gradient estimation that subtracts an expected weighted score contribution at each token to cancel reward-independent drift from sampler and trainer mismatch.",
+    "topic": "Reinforcement learning",
+    "example": "A quantized rollout engine generates responses while a higher-precision training engine updates the policy. Apply a prefix-stopped importance ratio and center the weighted token score using the sampler probabilities.",
+    "caveat": "A specific research method, not reward normalization or a guarantee of unbiased task gradients, convergence, or robustness to every training failure. Its exact centering result assumes the stated common-support and prefix-stopping conditions.",
+    "level": "Advanced",
+    "reference_url": "https://arxiv.org/abs/2612.02448",
+    "notes": "New to Atlas; preprint first submitted December 1, 2026. Reported experiments are not independently replicated.",
+    "aliases": [
+      "SeqSC"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "SLM",
+      "LLM",
+      "RL"
+    ],
+    "stages": [
+      "Training",
+      "Evaluation",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0542",
+      "MLD-0834",
+      "MLD-0900",
+      "MLD-1012"
+    ],
+    "related": [
+      "Importance sampling",
+      "Off-policy learning",
+      "Policy gradient",
+      "Reinforcement learning"
+    ],
+    "source_ids": [
+      "SEQSC-ZHANG-2026"
+    ]
+  }
+]
