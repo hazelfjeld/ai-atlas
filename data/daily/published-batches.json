@@ -7393,8 +7393,8 @@
         "technology_updated": 1
       },
       "batch_id": "catalog-publication-20261223-claude56",
-      "status": "one_technology_update_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "one_technology_update_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-23-v1",
       "resolved_catalog_proposal_ids": [
         "tech-proposal:anthropic-claude-api:5.6:2026-12-21"
@@ -7409,8 +7409,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-23T07:31:00Z",
           "note": "Candidate SHA-256 bd04b71f5b7e85480b2abb45852e51bf16eda9ea247f048b37f02b1d08a42529 (3525 UTF-8 bytes); prior editions and verified clock retained."
+        },
+        {
+          "edition": "2026-12-23-v1",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 668775c9617c66420fa51da3880c667b1007e30e passed Cloudflare workflow 51286359290 (production job 158436952841): 706 verified HTTP files on each of three hostnames and 9,304 PASS log lines including hosted navigation, calculator links, Quiz and Match. Catalog/GitHack workflow 51286359311 passed, with job 158426453103 explicitly verifying the immutable December 23 v1 edition and Claude profile. Direct public retrieval was unavailable; certification relies on exact-commit hosted HTTP and browser checks. No fresh news collection.",
+          "verified_at": "2026-12-23T09:01:49Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-23T09:01:49Z",
+      "production_verified_revision": 1,
+      "last_verified_at": "2026-12-23T09:01:49Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-23&revision=1",
+      "production_commit": "668775c9617c66420fa51da3880c667b1007e30e",
+      "production_workflow_run_id": 51286359290,
+      "githack_workflow_run_id": 51286359311,
+      "verification_scope": "Exact main 668775c9617c66420fa51da3880c667b1007e30e passed Cloudflare workflow 51286359290 (production job 158436952841): 706 verified HTTP files on each of three hostnames and 9,304 PASS log lines including hosted navigation, calculator links, Quiz and Match. Catalog/GitHack workflow 51286359311 passed, with job 158426453103 explicitly verifying the immutable December 23 v1 edition and Claude profile. Direct public retrieval was unavailable; certification relies on exact-commit hosted HTTP and browser checks. No fresh news collection."
     }
   ]
 }
