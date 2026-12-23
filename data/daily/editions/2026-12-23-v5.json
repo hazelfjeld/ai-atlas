@@ -230,8 +230,7 @@
   "tldr": [
     "Today's reviewed collection includes 11 reports: independent AI control assessment, a frontier research waiting-period pilot, coding and model-serving updates, and four research preprints.",
     "The previously verified Claude API profile and sequence-level score-centering guide are retained. Three December 23 catalog proposals remain pending; coverage remains partial.",
-    "Atlas adds a DA8W4 quantization guide from the December 6 deferred terminology queue. No new world-event reports were collected for this revision.",
-    "Atlas adds a guide to established jackknife resampling from the December 23 deferred terminology queue. No new world-event reports were collected for this revision."
+    "Atlas adds guides to DA8W4 quantization and established jackknife resampling from the deferred terminology queue. No new world-event reports were collected for this revision."
   ],
   "news": [
     {
@@ -709,12 +708,12 @@
         "Statistics",
         "Evaluation"
       ],
-      "why_it_matters": "Provides a way to estimate uncertainty and first-order bias in statistics using systematic deletions rather than random resamples.",
+      "why_it_matters": "Provides a way to estimate uncertainty and first-order bias in statistics using systematic deletions rather than random resamples. The referenced paper was published in January 1979; exact day is not established.",
       "caveat": "The standard delete-one formula assumes independent sampling and can perform poorly for nonsmooth statistics or dependent data. It is not the same goal as leave-one-out cross-validation, which estimates predictive performance.",
       "review_status": "atlas_new_term_primary_source_checked",
       "release_status": "new_to_atlas",
       "source_url": "https://doi.org/10.1214/aos/1176344552",
-      "publication_date": "1979-01-01",
+      "publication_date": null,
       "discovered_at": "2026-12-23T14:44:31Z",
       "added_to_atlas_at": "2026-12-23T22:30:39Z",
       "catalog_path": "terms/MLD-1404-jackknife-resampling.html",
