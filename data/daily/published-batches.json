@@ -7332,8 +7332,8 @@
         "technology_updated": 0
       },
       "batch_id": "catalog-publication-20261222-lfm3-dflash2",
-      "status": "one_technology_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "one_technology_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-22-v6",
       "resolved_catalog_proposal_ids": [
         "tech-proposal:lfm3-dflash2:2026-12-21"
@@ -7348,8 +7348,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-23T02:25:17Z",
           "note": "Candidate SHA-256 b66fe789af0c8612a4abc5ccf93da54591ea3576a01d22fd1831cb3c22a38962 (41643 UTF-8 bytes); prior editions and verified clock retained."
+        },
+        {
+          "edition": "2026-12-22-v6",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main f41e58dd9e95323999199c9a585c3b19f8fdaad2 passed Cloudflare workflow 51238441472 (production job 158277201896): three successful HTTP verifications of 705 files each and 9,303 PASS log lines, including hosted navigation, Quiz and Match. Catalog/GitHack workflow 51238441503 passed, with GitHack job 158269007341 explicitly verifying revision 6. Independently recomputed revision 6 SHA-256 b66fe789af0c8612a4abc5ccf93da54591ea3576a01d22fd1831cb3c22a38962 (41643 UTF-8 bytes) and original staged batch SHA-256 be32ce71f7a5cc174b1e2d4ae033c851fb9141108f56b97df6b43eae804c8301 (41923 bytes); all 47 staging index entries match original receipt IDs and hashes. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks. No fresh news collection.",
+          "verified_at": "2026-12-23T04:21:52Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-23T04:21:52Z",
+      "production_verified_revision": 6,
+      "last_verified_at": "2026-12-23T04:21:52Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-22&revision=6",
+      "production_commit": "f41e58dd9e95323999199c9a585c3b19f8fdaad2",
+      "production_workflow_run_id": 51238441472,
+      "githack_workflow_run_id": 51238441503,
+      "verification_scope": "Exact main f41e58dd9e95323999199c9a585c3b19f8fdaad2 passed Cloudflare workflow 51238441472 (production job 158277201896): three successful HTTP verifications of 705 files each and 9,303 PASS log lines, including hosted navigation, Quiz and Match. Catalog/GitHack workflow 51238441503 passed, with GitHack job 158269007341 explicitly verifying revision 6. Independently recomputed revision 6 SHA-256 b66fe789af0c8612a4abc5ccf93da54591ea3576a01d22fd1831cb3c22a38962 (41643 UTF-8 bytes) and original staged batch SHA-256 be32ce71f7a5cc174b1e2d4ae033c851fb9141108f56b97df6b43eae804c8301 (41923 bytes); all 47 staging index entries match original receipt IDs and hashes. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks. No fresh news collection."
     }
   ]
 }
