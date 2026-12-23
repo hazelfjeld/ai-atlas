@@ -1,0 +1,96 @@
+[
+  {
+    "id": "TECH-0309",
+    "name": "LFM3-DFlash2",
+    "section": "10 · Local and edge AI",
+    "kind": "Speculative-decoding draft models",
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "SLM",
+      "LLM",
+      "Inference",
+      "Vision"
+    ],
+    "stages": [
+      "Inference",
+      "Evaluate"
+    ],
+    "what": "Liquid AI’s auxiliary draft checkpoints for LFM3-1.7B and LFM3-VL-2B. A small model predicts a block of tokens and candidate branches; the matching target verifies a tree of proposals in one forward pass. It is not a standalone conversational model.",
+    "edge": "On memory-bandwidth-limited devices with spare arithmetic capacity, accepting several tokens per expensive target pass can reduce decoding latency. The benefit depends on acceptance, verification overhead and the hardware; correct sampling must preserve the target distribution.",
+    "best_for": "Batch-one local text or vision assistants using a supported LFM3 runtime. For example, compare the same 4-bit LFM3 target with and without its corresponding DFlash2 drafter using identical prompts and sampling settings.",
+    "watch_out": "The extra drafter and tree consume memory and compute; acceptance varies by prompt and sampling settings. Published results are vendor measurements, exclude prefill and use tuned device-specific trees. Do not infer equivalent speeds on arbitrary GPUs or CPUs.",
+    "alternatives": [
+      "Target-only decoding",
+      "LFM3-DSpark",
+      "Other compatible speculative drafters"
+    ],
+    "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "keywords": [
+      "Liquid AI",
+      "DFlash2",
+      "speculative decoding",
+      "draft tree",
+      "edge inference",
+      "quantized target"
+    ],
+    "aliases": [
+      "LFM3-1.7B-DFlash2",
+      "LFM3-VL-2B-DFlash2"
+    ],
+    "access": "Both native model cards identify the LFM 1.0 license. Check the actual terms and target/runtime licenses separately; no hosted pricing or commercial license eligibility independently audited.",
+    "runtime": "Each native drafter has 338.8M parameters and predicts up to 15 positions per block. The reference Metal 4 runtime requires an M5 Mac or newer, or an A19/A20 iPhone with iOS 27 or newer. Vendor Snapdragon NPU measurements use a device-specific engine. The native model cards say public inference-engine support is not available yet; do not assume CUDA or general GGUF compatibility.",
+    "concept_ids": [
+      "MLD-1155",
+      "MLD-0339",
+      "MLD-0724",
+      "MLD-0973",
+      "MLD-0605"
+    ],
+    "alternative_ids": [],
+    "initial_release_date": "2026-12-21",
+    "source_revision": "Liquid AI December 21 announcement, text and vision model cards and official runtime documentation reviewed December 22, 2026",
+    "notes": "Drafters are trained against BF16 target rollouts and selected using acceptance on the quantized target. The developer reports faster decode on Apple M5 Max and Galaxy S26 Ultra in batch-one tests; speed is not independently reproduced.",
+    "lifecycle": "Released draft checkpoints with Apple reference runtime and documented device-specific measurements; broader runtime availability must be checked. No independent installation or benchmark performed.",
+    "comparison_basis": "Developer model cards and technical announcement; conditional mechanism and documented constraints, not an independent speed ranking.",
+    "complexity": "Advanced",
+    "execution": "Paired target and auxiliary drafter in a compatible local inference runtime",
+    "test_before_choice": "Pin the same target weights, quantization, runtime, prompts and sampling. Compare draft-enabled versus target-only runs for accepted tokens per target pass, decode tokens per second, time to first token, peak memory and output agreement under greedy decoding. Measure latency separately from prefill and check sampling correctness before interpreting speedups.",
+    "primary_sources": [
+      {
+        "title": "Developer technical announcement",
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      },
+      {
+        "title": "Text drafter model card",
+        "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2"
+      },
+      {
+        "title": "Vision drafter model card",
+        "url": "https://huggingface.co/LiquidAI/LFM3-VL-2B-DFlash2"
+      },
+      {
+        "title": "Official speculative-decoding documentation",
+        "url": "https://docs.liquid.ai/lfm/key-concepts/speculative-decoding"
+      }
+    ],
+    "evidence_status": "First-party release, model cards and runtime documentation reviewed December 22; no independent installation, licensing audit or performance replication.",
+    "reviewed_on": "2026-12-22",
+    "catalog_added_on": "2026-12-22",
+    "concepts": [
+      "Speculative decoding",
+      "Draft model",
+      "Memory bandwidth",
+      "Quantization",
+      "Key-value cache"
+    ],
+    "linked_concepts": [
+      "Speculative decoding",
+      "Draft model",
+      "Memory bandwidth",
+      "Quantization",
+      "Key-value cache"
+    ]
+  }
+]
