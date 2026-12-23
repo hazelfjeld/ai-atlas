@@ -21,6 +21,25 @@
         "source_publisher": "vLLM",
         "site_addition_date": "2026-11-02"
       }
+    ],
+    "TECH-0006": [
+      {
+        "version": "Claude Opus 5.6 and Sonnet 5.6",
+        "published_at": "2026-12-21",
+        "reviewed_on": "2026-12-23",
+        "summary": "Anthropic released hosted models claude-opus-5-6 and claude-sonnet-5-6 for coding, analysis and visual tasks. Evaluate Opus for longer complex work and Sonnet for higher-volume tasks. The provider reports improvements, not independently reproduced here.",
+        "compatibility": "Thinking is always enabled; effort controls depth. Thinking summaries arrive as complete blocks rather than incremental streams. Structured output no longer guarantees schema conformance: validate JSON against your schema and handle failures. Opus requires 30-day retention unless eligible for zero data retention.",
+        "status_note": "Generally available on the Claude Platform and listed cloud partners. Direct API list prices per million input/output tokens: Opus $4/$20; Sonnet $2/$10. Account access, discounts and cloud pricing are not tested.",
+        "caveat": "Hosted service with no local weights in the announcement. Selected sensitive requests can be rerouted by safeguards. Compare task success, latency, schema validity and total cost on your own workloads; provider benchmarks are not independently reproduced.",
+        "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "evidence_level": "First-party release announcement and platform release notes reviewed; benchmark claims not reproduced",
+        "review_status": "primary_release_notes_reviewed_not_reproduced",
+        "publication_kind": "software_release",
+        "source_publisher": "Anthropic",
+        "site_addition_date": "2026-12-23",
+        "source_batch_id": "atlas-daily-20261222-143920z-source-review-a",
+        "source_batch_sha256": "be32ce71f7a5cc174b1e2d4ae033c851fb9141108f56b97df6b43eae804c8301"
+      }
     ]
   }
 }
