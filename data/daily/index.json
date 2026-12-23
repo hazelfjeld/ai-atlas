@@ -1029,5 +1029,5 @@
   ],
   "last_successful_publish_at": "2026-12-23T17:04:10Z",
   "status": "edition_revision_3_production_verified",
-  "coverage_note": "December 23 revision 3: 11 reviewed news reports; exact-commit Cloudflare HTTP, hosted browser and GitHack checks passed. Verified clock and script-free archive synchronized; coverage remains partial."
+  "coverage_note": "2026-12-23 v3: production verified by exact-commit Cloudflare HTTP, hosted browser and GitHack checks; 11 reviewed news reports; coverage remains partial."
 }
