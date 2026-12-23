@@ -1009,9 +1009,17 @@
       "sha256": "bd04b71f5b7e85480b2abb45852e51bf16eda9ea247f048b37f02b1d08a42529",
       "bytes": 3525,
       "published_at": "2026-12-23T07:31:00Z"
+    },
+    {
+      "date": "2026-12-23",
+      "revision": 2,
+      "path": "data/daily/editions/2026-12-23-v2.json",
+      "bytes": 5149,
+      "sha256": "9494223c7e4534a3fbf2cf01f61403efda102f1d121d4d26bf60edd23e78b27a",
+      "published_at": "2026-12-23T11:26:17Z"
     }
   ],
   "last_successful_publish_at": "2026-12-23T09:01:49Z",
-  "status": "edition_revision_1_production_verified",
-  "coverage_note": "2026-12-23 v1: existing Claude API release annotation production verified by exact Cloudflare HTTP/browser and GitHack checks; no fresh news collection."
+  "status": "edition_revision_2_pending_production_verification",
+  "coverage_note": "2026-12-23 v2: one deferred term prepared; no fresh news collection. Pending exact Cloudflare/GitHack/browser checks."
 }

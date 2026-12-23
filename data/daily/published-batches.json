@@ -7425,6 +7425,53 @@
       "production_workflow_run_id": 51286359290,
       "githack_workflow_run_id": 51286359311,
       "verification_scope": "Exact main 668775c9617c66420fa51da3880c667b1007e30e passed Cloudflare workflow 51286359290 (production job 158436952841): 706 verified HTTP files on each of three hostnames and 9,304 PASS log lines including hosted navigation, calculator links, Quiz and Match. Catalog/GitHack workflow 51286359311 passed, with job 158426453103 explicitly verifying the immutable December 23 v1 edition and Claude profile. Direct public retrieval was unavailable; certification relies on exact-commit hosted HTTP and browser checks. No fresh news collection."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "9c8389da2ba7611cd760cdaa4342b8e45e8bcba1",
+      "source_batch_path": "daily-queue/batches/2026-12-02-atlas-daily-20261202-145805z-source-review-a.json",
+      "source_batch_sha256": "f305c438f36c74436517919c6c9f470b86c4a288c5adbe26e6db77347bb24f26",
+      "source_batch_bytes": 48763,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261202-145805z-source-review-a",
+      "edition_date": "2026-12-23",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_technology_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "batch_id": "catalog-publication-20261223-seqsc",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-23-v2",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:sequence-level-score-centering:2026-12-02"
+      ],
+      "accepted_term_ids": [
+        "MLD-1402"
+      ],
+      "review_notes": "Original December 2 collector SHA-256 and 48,763 bytes independently matched; 1,401 canonical names and aliases screened. Primary preprint abstract and method excerpts checked. No independent experimental replication.",
+      "publication_history": [
+        {
+          "edition": "2026-12-23-v2",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-23T11:26:17Z",
+          "note": "Candidate SHA-256 9494223c7e4534a3fbf2cf01f61403efda102f1d121d4d26bf60edd23e78b27a (5149 UTF-8 bytes); prior editions and verified clock retained."
+        }
+      ]
     }
   ]
 }

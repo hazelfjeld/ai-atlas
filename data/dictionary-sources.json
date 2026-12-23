@@ -1440,5 +1440,12 @@
     "url": "https://arxiv.org/abs/2612.35343",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-22; original preprint abstract checked; no independent experimental replication"
+  },
+  {
+    "id": "SEQSC-ZHANG-2026",
+    "title": "Zhang (2026) - Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2612.02448",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-23; original abstract and method excerpts checked; no independent experimental replication"
   }
 ]

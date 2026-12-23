@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 309,
-    "terms": 1401,
+    "terms": 1402,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -719,6 +719,13 @@
         "sha256": "de491ed4abd2ab20a470b7757a0a6ebf91606bc8ac8077fb893b2d2e4fbbc42e",
         "kind": "terms",
         "count": 2
+      },
+      {
+        "path": "data/terms-76.json",
+        "bytes": 1543,
+        "sha256": "c300f60f18f96694549bd88f970ff3b5d1c9af4b4363cb546f081d93bbb0ff4a",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -730,8 +737,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 58838,
-      "sha256": "efc877ac748f86e913071cd5b31a555affce3505e83f8c8d51106b0d414d7759"
+      "bytes": 59207,
+      "sha256": "56f18cfbe12503c767c2535f023859b26379f624950f81341af4fab7520a03ee"
     },
     {
       "path": "data/technology-sources.json",
@@ -786,11 +793,11 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1401,
-    "linked_term_count": 1401,
-    "detailed_page_count": 113,
-    "editorially_reviewed_guide_count": 113,
-    "reviewed_on": "2026-12-22",
+    "imported_term_count": 1402,
+    "linked_term_count": 1402,
+    "detailed_page_count": 114,
+    "editorially_reviewed_guide_count": 114,
+    "reviewed_on": "2026-12-23",
     "page_manifest": "terms/manifest.json"
   },
   "legacy_imports": [
@@ -1263,6 +1270,13 @@
         "date_added": "2026-12-22",
         "source_checked_on": "2026-12-22",
         "review_scope": "Exact December 22 source batch SHA-256 and 41,923 bytes independently matched; all 1,399 canonical names and aliases screened. Original primary source checked; no independent experimental replication. Pending production verification."
+      },
+      {
+        "id": "MLD-1402",
+        "source_proposal_id": "term-proposal:sequence-level-score-centering:2026-12-02",
+        "date_added": "2026-12-23",
+        "source_checked_on": "2026-12-23",
+        "review_scope": "Original December 2 collector SHA-256 and 48,763 bytes independently matched; 1,401 canonical names and aliases screened. Primary preprint abstract and method excerpts checked; no independent experimental replication. Pending production verification."
       }
     ]
   }

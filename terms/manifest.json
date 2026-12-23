@@ -2706,7 +2706,7 @@
   },
   "MLD-0542": {
     "path": "terms/MLD-0542-importance-sampling.html",
-    "sha256": "07bff107c9c5d8ff0fdcb3d7be28c09a5e333d1631bcee8096edf4f9ec168ccb",
+    "sha256": "90a17a21ebe2809282f47d61558291020ae3b8930ef7a3b875a85d201d5b56d5",
     "expanded": false
   },
   "MLD-0543": {
@@ -4166,7 +4166,7 @@
   },
   "MLD-0834": {
     "path": "terms/MLD-0834-off-policy-learning.html",
-    "sha256": "d9561e1fb960af8a8eca90abccc114e584f7e3ea54907c7e04784d3b1abe4479",
+    "sha256": "f995fda40f37852dc2bfe476c5b3ed96ff9ea8498a969ccf0161dfdb049774d6",
     "expanded": false
   },
   "MLD-0835": {
@@ -4496,7 +4496,7 @@
   },
   "MLD-0900": {
     "path": "terms/MLD-0900-policy-gradient.html",
-    "sha256": "7e436e815b6e72258f63427ba3822ea24c2ccc6e7110d0d1b2cabd37aaa9f370",
+    "sha256": "437e80f6308906152b8bd5c281e5fc62b9738a121cdc8c8c631da6df30aa30b3",
     "expanded": false
   },
   "MLD-0901": {
@@ -5056,7 +5056,7 @@
   },
   "MLD-1012": {
     "path": "terms/MLD-1012-reinforcement-learning.html",
-    "sha256": "b40469782b68c6d3bb5b47c6db3e4583f5c7e68bc5c7eee36234084ac5472700",
+    "sha256": "263a5febafc0b7acb12b4c0a1cd060d7e771c2449635498b018f83f5259ee112",
     "expanded": false
   },
   "MLD-1013": {
@@ -7002,6 +7002,11 @@
   "MLD-1401": {
     "path": "terms/MLD-1401-activation-driven-neuron-pruning.html",
     "sha256": "44025fe96e6ced672d11d9f715394fee0924c166a07907aae355cf4f15ec2a89",
+    "expanded": true
+  },
+  "MLD-1402": {
+    "path": "terms/MLD-1402-sequence-level-score-centering.html",
+    "sha256": "d636255734b3a598c99e5cc7c1fc96682f6adb0411254e61f1aa24723ef17844",
     "expanded": true
   }
 }
