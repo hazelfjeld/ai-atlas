@@ -7496,8 +7496,8 @@
       "source_batch_bytes": 37758,
       "edition_date": "2026-12-23",
       "validation_result": "independent_sha256_receipt_reconciliation_immutable_archive_url_id_dedup_primary_source_review",
-      "status": "partially_published_11_news_4_catalog_deferred_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "partially_published_11_news_4_catalog_deferred_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-23-v3",
       "accepted_news_ids": [
         "ai-news-metr-anthropic-control-assessment-2026-12-22",
@@ -7554,8 +7554,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-23T15:25:31Z",
           "note": "Candidate SHA-256 7e3e2363c06fdf774b8c47d79852971c96198cdba49fe6a586a9947c3d1f74d2 (30631 UTF-8 bytes); 11 reviewed reports, previous catalog entries retained."
+        },
+        {
+          "edition": "2026-12-23-v3",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 6360b06647721289ef21594e1d032945487f18de passed Cloudflare workflow 51381083212 (production job 158763681416), including actual production asset, caching, navigation, Quiz and Match verification. Catalog/GitHack workflow 51381083284 passed (GitHack job 158751300900 explicitly verified the December 23 v3 edition). Direct public retrieval was unavailable; certification relies on exact-commit hosted HTTP and browser checks.",
+          "verified_at": "2026-12-23T17:04:10Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-23T17:04:10Z",
+      "production_verified_revision": 3,
+      "last_verified_at": "2026-12-23T17:04:10Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-23&revision=3",
+      "production_commit": "6360b06647721289ef21594e1d032945487f18de",
+      "production_workflow_run_id": 51381083212,
+      "githack_workflow_run_id": 51381083284,
+      "verification_scope": "Exact main 6360b06647721289ef21594e1d032945487f18de passed Cloudflare workflow 51381083212 (production job 158763681416), including actual production asset, caching, navigation, Quiz and Match verification. Catalog/GitHack workflow 51381083284 passed (GitHack job 158751300900 explicitly verified the December 23 v3 edition). Direct public retrieval was unavailable; certification relies on exact-commit hosted HTTP and browser checks."
     }
   ]
 }
