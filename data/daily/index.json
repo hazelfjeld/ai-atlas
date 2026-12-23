@@ -1011,7 +1011,7 @@
       "published_at": "2026-12-23T07:31:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-23T04:21:52Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-23 v1: existing Claude API release annotation prepared; no fresh news collection. Pending exact Cloudflare/GitHack/browser checks."
+  "last_successful_publish_at": "2026-12-23T09:01:49Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-23 v1: existing Claude API release annotation production verified by exact Cloudflare HTTP/browser and GitHack checks; no fresh news collection."
 }
