@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-23",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-23T07:31:00Z",
+  "coverage": {
+    "start": "2026-12-23T07:31:00Z",
+    "end": "2026-12-23T07:31:00Z",
+    "status": "partial",
+    "note": "Atlas-only catalog maintenance. No news collection was performed; the collector cutoff is unchanged. The existing Claude API profile has been updated with a previously deferred release annotation.",
+    "sources_checked": [
+      {
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "publisher": "Anthropic",
+        "type": "Primary technical source",
+        "status": "success",
+        "checked_at": "2026-12-23T07:31:00Z",
+        "method": "First-party documentation reviewed; no independent benchmark or API test."
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "publisher": "Anthropic",
+        "type": "Primary technical source",
+        "status": "success",
+        "checked_at": "2026-12-23T07:31:00Z",
+        "method": "First-party documentation reviewed; no independent benchmark or API test."
+      },
+      {
+        "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+        "publisher": "Anthropic",
+        "type": "Primary technical source",
+        "status": "success",
+        "checked_at": "2026-12-23T07:31:00Z",
+        "method": "First-party documentation reviewed; no independent benchmark or API test."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "The existing Claude API profile now includes Opus and Sonnet 5.6 migration considerations, pricing and evaluation caveats.",
+    "No new news collection was performed; the December 22 news edition remains available separately."
+  ],
+  "news": [],
+  "technologies": [
+    {
+      "id": "TECH-0006",
+      "title": "Anthropic Claude API — Opus and Sonnet 5.6",
+      "summary": "Anthropic released hosted models claude-opus-5-6 and claude-sonnet-5-6 for coding, analysis and visual tasks. Evaluate Opus for longer complex work and Sonnet for higher-volume tasks. The provider reports improvements, not independently reproduced here.",
+      "category": "models",
+      "tags": [
+        "Atlas",
+        "API",
+        "Coding",
+        "Multimodal"
+      ],
+      "why_it_matters": "Thinking is always enabled; effort controls depth. Thinking summaries arrive as complete blocks rather than incremental streams. Structured output no longer guarantees schema conformance: validate JSON against your schema and handle failures. Opus requires 30-day retention unless eligible for zero data retention.",
+      "caveat": "Hosted service with no local weights in the announcement. Selected sensitive requests can be rerouted by safeguards. Compare task success, latency, schema validity and total cost on your own workloads; provider benchmarks are not independently reproduced.",
+      "review_status": "atlas_existing_technology_primary_sources_checked",
+      "release_status": "updated_existing_profile",
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "publication_date": "2026-12-21",
+      "event_date": "2026-12-21",
+      "discovered_at": "2026-12-22T14:39:20Z",
+      "added_to_atlas_at": "2026-12-23T07:31:00Z",
+      "catalog_path": "technology/TECH-0006-anthropic-claude-api.html",
+      "source_record_id": "tech-proposal:anthropic-claude-api:5.6:2026-12-21"
+    }
+  ],
+  "terms": [],
+  "site_changes": [],
+  "corrections": []
+}

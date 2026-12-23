@@ -195,7 +195,7 @@ def validate() -> dict:
                         continue  # New records use separate checksummed chunks; legacy SQLite stays unchanged.
                     assert json.loads(db.execute('SELECT record_json FROM records WHERE id=?', (r['id'],)).fetchone()[0]) == r, r['id']
     overlay_blob = (ROOT / 'content/technology-release-updates.json').read_bytes()
-    assert len(overlay_blob) == 1984 and hashlib.sha256(overlay_blob).hexdigest() == 'bce8af000eb5b765177ebb62ca7b5be09b3931679152ee7d59cc5e0faebd4e2c', 'Technology release annotations failed byte integrity checks'
+    assert len(overlay_blob) == 3883 and hashlib.sha256(overlay_blob).hexdigest() == '96ec5c2d0d7aedc156a4e71252cdfe52997eeb39460f9c3c6a42399f8861342d', 'Technology release annotations failed byte integrity checks'
     overlay = json.loads(overlay_blob)
     assert overlay['schema'] == 1 and isinstance(overlay['updates'], dict)
     assert set(overlay['updates']) <= {r['id'] for r in catalogs['technologies']}, 'Release update links to nonexistent technology'
@@ -306,7 +306,7 @@ def check_remote(base: str, manifest: dict) -> dict:
     files = ['index.html', 'app.css', 'app.js', 'core.js', 'catalog-loader.js', 'checkpoint.css', 'checkpoint.js', 'research.html', 'demo.html', 'technologies.html', 'technologies.js', 'publication.json', 'downloads/Atlas_Demo_Offline.html'] + [f['path'] for f in manifest['files']]
     files += ['whats-new.html', 'whats-new.js', 'daily-core.js', 'data/daily/index.json', 'data/daily/published-batches.json']
     files += ['brand.css', 'discovery.js', 'about.html', 'favicon.svg', 'social-card.png', 'robots.txt', 'sitemap.xml', 'technology/index.html', 'technology/TECH-0216-pytorch.html']
-    files += ['content/technology-release-updates.json', 'technology/TECH-0288-vllm.html']
+    files += ['content/technology-release-updates.json', 'technology/TECH-0288-vllm.html', 'technology/TECH-0006-anthropic-claude-api.html']
     files += [item['path'] for item in json.loads((ROOT / 'data/daily/index.json').read_bytes())['editions']]
     if manifest.get('published_counts', {}).get('playbooks'):
         files += ['playbooks.html', 'playbooks.js'] + [f['path'] for f in manifest.get('extensions', {}).get('playbooks', [])]

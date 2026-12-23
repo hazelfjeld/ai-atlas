@@ -1001,9 +1001,17 @@
       "bytes": 41643,
       "sha256": "b66fe789af0c8612a4abc5ccf93da54591ea3576a01d22fd1831cb3c22a38962",
       "published_at": "2026-12-23T02:25:17Z"
+    },
+    {
+      "date": "2026-12-23",
+      "revision": 1,
+      "path": "data/daily/editions/2026-12-23-v1.json",
+      "sha256": "bd04b71f5b7e85480b2abb45852e51bf16eda9ea247f048b37f02b1d08a42529",
+      "bytes": 3525,
+      "published_at": "2026-12-23T07:31:00Z"
     }
   ],
   "last_successful_publish_at": "2026-12-23T04:21:52Z",
-  "status": "edition_revision_6_production_verified",
-  "coverage_note": "2026-12-22 v6 production-verified: one deferred LFM3-DFlash2 technology profile; 12 previously certified news reports and all prior terms retained. No new collection."
+  "status": "edition_revision_1_pending_production_verification",
+  "coverage_note": "2026-12-23 v1: existing Claude API release annotation prepared; no fresh news collection. Pending exact Cloudflare/GitHack/browser checks."
 }
