@@ -7486,6 +7486,76 @@
       "production_workflow_run_id": 51332715676,
       "githack_workflow_run_id": 51332715765,
       "verification_scope": "Exact main 70bfcd4e86f411a076f52b827b4cd37b6efa7001 passed Cloudflare workflow 51332715676 (production job 158591759617): 709 verified HTTP files on each of three hostnames and 9,305 PASS log lines. Catalog/GitHack workflow 51332715765 passed, with job 158584033185 explicitly verifying the immutable December 23 v2 edition and MLD-1402 concept page. Direct public retrieval was unavailable; certification relies on exact-commit hosted HTTP and browser checks. No fresh news collection."
+    },
+    {
+      "batch_id": "atlas-daily-20261223-144431z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "46c7b8dd8ee61430043f7cfde6e70ffd4e3f02eb",
+      "source_batch_path": "daily-queue/batches/2026-12-23-atlas-daily-20261223-144431z-source-review-a.json",
+      "source_batch_sha256": "81772c43bcef839eb11905dec4f21e5c9370a685297ac8006e7e29db211b77f3",
+      "source_batch_bytes": 37758,
+      "edition_date": "2026-12-23",
+      "validation_result": "independent_sha256_receipt_reconciliation_immutable_archive_url_id_dedup_primary_source_review",
+      "status": "partially_published_11_news_4_catalog_deferred_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-23-v3",
+      "accepted_news_ids": [
+        "ai-news-metr-anthropic-control-assessment-2026-12-22",
+        "ai-news-anthropic-model8-waiting-period-results-2026-12-21",
+        "ai-news-moonshot-kimi-k3-2-flash-2026-12-22",
+        "ai-news-openhands-micro1-acquisition-2026-12-21",
+        "ai-news-google-security-oversight-agent-2026-12-21",
+        "ai-news-sglang-v1-0-1",
+        "ai-news-ggml-org-llama-cpp-b13636",
+        "ai-news-arxiv-2612-37206",
+        "ai-news-arxiv-2612-35593",
+        "ai-news-arxiv-2612-35664",
+        "ai-news-arxiv-2612-35814"
+      ],
+      "source_news_ids": [
+        "ai-news:metr:anthropic-control-assessment:2026-12-22",
+        "ai-news:anthropic:model8-waiting-period-results:2026-12-21",
+        "ai-news:moonshot:kimi-k3.2-flash:2026-12-22",
+        "ai-news:openhands:micro1-acquisition:2026-12-21",
+        "ai-news:google:security-oversight-agent:2026-12-21",
+        "ai-news:sglang:v1.0.1",
+        "ai-news:ggml-org:llama-cpp:b13636",
+        "ai-news:arxiv:2612.37206",
+        "ai-news:arxiv:2612.35593",
+        "ai-news:arxiv:2612.35664",
+        "ai-news:arxiv:2612.35814"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:kimi-k3.2-flash:2026-12-22",
+        "tech-proposal:sglang:1.0.1:2026-12-22",
+        "term-proposal:jackknife-resampling",
+        "term-proposal:execution-conditioned-planning:2612.37206"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [],
+      "resolved_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 11,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 4,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact 37,758-byte source SHA-256 matched. All 127 immutable edition sizes and hashes checked from the exact main source artifact; no matching canonical URLs or source IDs. All 11 primary sources reopened; four arXiv public listing dates verified separately from submission dates, including ECP (previously unknown public date). Jackknife and execution-conditioned planning have no exact canonical name/alias match in the 1,402 existing terms and related IDs exist; still require canonical integration and generation. Kimi and SGLang proposals need canonical profile review and integration. No new catalog records promoted. Preserve verified clock and script-free shortcuts pending exact deployment.",
+      "publication_history": [
+        {
+          "edition": "2026-12-23-v3",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-23T15:25:31Z",
+          "note": "Candidate SHA-256 7e3e2363c06fdf774b8c47d79852971c96198cdba49fe6a586a9947c3d1f74d2 (30631 UTF-8 bytes); 11 reviewed reports, previous catalog entries retained."
+        }
+      ]
     }
   ]
 }

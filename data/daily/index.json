@@ -1017,9 +1017,17 @@
       "bytes": 5149,
       "sha256": "9494223c7e4534a3fbf2cf01f61403efda102f1d121d4d26bf60edd23e78b27a",
       "published_at": "2026-12-23T11:26:17Z"
+    },
+    {
+      "date": "2026-12-23",
+      "revision": 3,
+      "path": "data/daily/editions/2026-12-23-v3.json",
+      "bytes": 30631,
+      "sha256": "7e3e2363c06fdf774b8c47d79852971c96198cdba49fe6a586a9947c3d1f74d2",
+      "published_at": "2026-12-23T15:25:31Z"
     }
   ],
   "last_successful_publish_at": "2026-12-23T13:03:01Z",
-  "status": "edition_revision_2_production_verified",
-  "coverage_note": "2026-12-23 v2: one deferred term production verified by exact Cloudflare HTTP/browser and GitHack checks; no fresh news collection."
+  "status": "edition_revision_3_pending_production_verification",
+  "coverage_note": "December 23 reviewed news candidate; previous verified clock and script-free archive remain unchanged pending production verification."
 }
