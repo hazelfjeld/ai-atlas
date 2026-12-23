@@ -145,18 +145,18 @@ with sync_playwright() as p:
                             wordGap:word.left-icon.right, right:m.right, bottom:m.bottom,
                             overflow:document.documentElement.scrollWidth>innerWidth,
                             links:el.querySelectorAll('a[href]:not(.site-mobile-chrome__brand)').length,
-                            calculators:el.querySelectorAll('a[href="calculators.html"]').length};
+                            calculators:[...el.querySelectorAll('a.calculator-mobile-link')].map(a=>a.getAttribute('href'))};
                 }""")
-                # Discover ships its calculator link in HTML. Other menus add it
-                # when the shared navigation script runs.
-                calculator_links = 1 if route == 'index.html' else 0
+                # Every page now ships exactly one native calculator destination.
+                # Nested reference pages must use the correct relative URL.
+                calculator_href = '../calculators.html' if '/' in route else 'calculators.html'
+                check(f'{route} {width}px {theme} native calculator destination is unique and correct',
+                      metrics['calculators'] == [calculator_href] and metrics['links'] == 16)
                 check(f'{route} {width}px {theme} native dropdown and wordmark share toggle alignment',
                       drawer.count()==1 and metrics['open'] and menu.is_visible()
                       and abs(metrics['dx'])<=1 and abs(metrics['gap']-12)<=1
                       and abs(metrics['wordGap']-8)<=1 and metrics['right']<=width+1
-                      and metrics['bottom']<=845 and not metrics['overflow']
-                      and metrics['calculators'] == calculator_links
-                      and metrics['links'] == 15 + calculator_links)
+                      and metrics['bottom']<=845 and not metrics['overflow'])
                 if width==390 and theme=='dark' and route in ('index.html','whats-new.html','research.html','games.html'):
                     page.screenshot(path=str(out / f'native-dropdown-{route.replace("/", "-")}.png'))
                 toggle.press('Space')
