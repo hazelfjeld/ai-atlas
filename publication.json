@@ -8,7 +8,7 @@
   "published_counts": {
     "papers": 30,
     "alerts": 10,
-    "technologies": 308,
+    "technologies": 309,
     "terms": 1401,
     "playbooks": 20
   },
@@ -185,6 +185,13 @@
         "sha256": "07a4bcd6e0f0167e3672dfec51570789cf11500f6234e8ddf3a96f12c8b3d329",
         "kind": "technologies",
         "count": 1
+      },
+      {
+        "path": "data/technologies-12.json",
+        "kind": "technologies",
+        "count": 1,
+        "bytes": 5081,
+        "sha256": "69fdf98243a0c9c966a9678933b1acfa38fe5eafa6c252653e43eccca00b3be0"
       }
     ],
     "terms": [
@@ -855,6 +862,13 @@
         "date_added": "2026-12-21",
         "source_checked_on": "2026-12-21",
         "review_scope": "ModelScope repository, official v5 documentation, December 9 announcement and tagged-release registry reviewed; no independent install or performance replication."
+      },
+      {
+        "id": "TECH-0309",
+        "source_proposal_id": "tech-proposal:lfm3-dflash2:2026-12-21",
+        "date_added": "2026-12-22",
+        "source_checked_on": "2026-12-22",
+        "review_scope": "Exact December 22 collector SHA-256 and 41,923 bytes checked; all 308 existing technology names and aliases screened. Developer release, text and vision model cards and runtime documentation reviewed; no independent execution. Pending production verification."
       }
     ],
     "terms": [
@@ -933,7 +947,7 @@
         "source_proposal_id": "term-proposal:severity-aware-factuality-evaluation:2026-12-08",
         "date_added": "2026-12-15",
         "source_checked_on": "2026-12-15",
-        "review_scope": "Primary December 7 preprint and authors\u2019 annotation dataset card reviewed; no independent replication. Pending production verification."
+        "review_scope": "Primary December 7 preprint and authors’ annotation dataset card reviewed; no independent replication. Pending production verification."
       },
       {
         "id": "MLD-1357",
@@ -1199,7 +1213,7 @@
         "source_proposal_id": "term-proposal:sequential-calibration",
         "date_added": "2026-12-21",
         "source_checked_on": "2026-12-21",
-        "review_scope": "Exact December 21 staging SHA-256 independently matched; all 1,393 canonical names and aliases screened. Foster\u2013Vohra journal abstract and Noarov primary preprint abstract checked. No independent experiment. Pending production verification."
+        "review_scope": "Exact December 21 staging SHA-256 independently matched; all 1,393 canonical names and aliases screened. Foster–Vohra journal abstract and Noarov primary preprint abstract checked. No independent experiment. Pending production verification."
       },
       {
         "id": "MLD-1395",
