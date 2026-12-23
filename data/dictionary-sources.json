@@ -1468,5 +1468,19 @@
     "url": "https://docs.amd.com/r/en-US/57300-ZenDNN-user-guide/Weight-Only-Quantization-W4A16",
     "kind": "First-party technical documentation",
     "review_status": "Reviewed 2026-12-23; implementation documentation checked, no independent runtime or benchmark replication"
+  },
+  {
+    "id": "JACKKNIFE-EFRON-1979",
+    "title": "Efron (1979) — Bootstrap Methods: Another Look at the Jackknife",
+    "url": "https://doi.org/10.1214/aos/1176344552",
+    "kind": "Primary methodological paper",
+    "review_status": "Reviewed 2026-12-23; primary abstract and method discussion checked"
+  },
+  {
+    "id": "JACKKNIFE-EFRON-1982",
+    "title": "Efron (1982) — The Jackknife, the Bootstrap and Other Resampling Plans",
+    "url": "https://epubs.siam.org/doi/book/10.1137/1.9781611970319",
+    "kind": "Author methodological monograph",
+    "review_status": "Bibliographic and chapter listing checked 2026-12-23"
   }
 ]
