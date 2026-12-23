@@ -2136,3 +2136,23 @@ test('December 7 reviewed queue maps to a distinct immutable edition without pro
  assertNoScriptArchiveDiscovery(index,entry.path);
  assert.equal(index.last_successful_publish_at,verifiedPublicationClock());
 });
+
+// Deferred technology publication: canonical profile and immutable archive coverage.
+{
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto'),C=require('../core.js'),D=require('../daily-core.js');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),digest=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const id='TECH-0309',proposal='tech-proposal:lfm3-dflash2:2026-12-21';
+test('LFM3-DFlash2 is a distinct searchable paired drafter, with reciprocal concept routes and scoped compatibility',()=>{
+ const p=read('publication.json'),rows=p.extensions.technologies.flatMap(f=>read(f.path)),r=rows.find(x=>x.id===id),m=read('terms/manifest.json'),route=C.technologyPath(r),page=fs.readFileSync(route,'utf8');
+ for(const alias of [r.name,...r.aliases]){assert.ok(C.matches(r,alias));assert.equal(rows.filter(x=>[x.name,...(x.aliases||[])].some(a=>C.normalize(a)===C.normalize(alias))).length,1);}
+ assert.ok(p.catalog_additions.technologies.some(x=>x.id===id&&x.source_proposal_id===proposal));for(const term of r.concept_ids){assert.ok(page.includes('../'+m[term].path));assert.ok(fs.readFileSync(m[term].path,'utf8').includes('../'+route));}
+ assert.match(r.runtime,/338\.8M/);assert.match(r.runtime,/public inference-engine support is not available yet/);assert.match(r.access,/LFM 1\.0/);assert.match(r.watch_out,/vendor measurements/);assert.ok(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8').includes(id));assert.ok(fs.readFileSync('technology/index.html','utf8').includes(route.split('/').at(-1)));
+});
+test('December 22 revision 6 only integrates the deferred profile and retains earlier archive bytes and evidence',()=>{
+ const idx=read('data/daily/index.json'),before=idx.editions.find(e=>e.date==='2026-12-22'&&e.revision===5),after=idx.editions.find(e=>e.date==='2026-12-22'&&e.revision===6);
+ assert.equal(digest(before.path),'586d33b20b478192e4d1898dc81f37de6e900c5d7db2f18848bb59c05622c656');assert.equal(digest(after.path),after.sha256);assert.equal(fs.statSync(after.path).size,after.bytes);
+ const a=D.validateEdition(read(before.path),before),b=D.validateEdition(read(after.path),after);for(const k of ['news','terms','corrections','site_changes'])assert.deepEqual(b[k],a[k]);for(const k of ['start','end','status','sources_checked','sources_failed'])assert.deepEqual(b.coverage[k],a.coverage[k]);assert.deepEqual(b.technologies.map(x=>x.id),[id]);
+ const ledger=read('data/daily/published-batches.json').receipts,r=ledger.find(x=>x.batch_id==='catalog-publication-20261222-lfm3-dflash2'),s=ledger.find(x=>x.batch_id===r.source_batch_id);assert.equal(r.source_batch_sha256,s.source_batch_sha256);assert.equal(r.source_batch_sha256,'be32ce71f7a5cc174b1e2d4ae033c851fb9141108f56b97df6b43eae804c8301');assert.deepEqual(r.accepted_news_ids,[]);assert.deepEqual(r.accepted_technology_ids,[id]);assert.deepEqual(r.resolved_catalog_proposal_ids,[proposal]);assert.equal(ledger.filter(x=>x.resolved_catalog_proposal_ids?.includes(proposal)).length,1);assert.ok(s.deferred_catalog_proposal_ids.includes(proposal));if(!r.production_verified_at)assert.equal(idx.last_successful_publish_at,'2026-12-22T19:18:18Z');
+});
+}
