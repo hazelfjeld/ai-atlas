@@ -7454,8 +7454,8 @@
         "technology_updated": 0
       },
       "batch_id": "catalog-publication-20261223-seqsc",
-      "status": "one_term_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "one_term_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-23-v2",
       "resolved_catalog_proposal_ids": [
         "term-proposal:sequence-level-score-centering:2026-12-02"
@@ -7470,8 +7470,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-23T11:26:17Z",
           "note": "Candidate SHA-256 9494223c7e4534a3fbf2cf01f61403efda102f1d121d4d26bf60edd23e78b27a (5149 UTF-8 bytes); prior editions and verified clock retained."
+        },
+        {
+          "edition": "2026-12-23-v2",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 70bfcd4e86f411a076f52b827b4cd37b6efa7001 passed Cloudflare workflow 51332715676 (production job 158591759617): 709 verified HTTP files on each of three hostnames and 9,305 PASS log lines. Catalog/GitHack workflow 51332715765 passed, with job 158584033185 explicitly verifying the immutable December 23 v2 edition and MLD-1402 concept page. Direct public retrieval was unavailable; certification relies on exact-commit hosted HTTP and browser checks. No fresh news collection.",
+          "verified_at": "2026-12-23T13:03:01Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-23T13:03:01Z",
+      "production_verified_revision": 2,
+      "last_verified_at": "2026-12-23T13:03:01Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-23&revision=2",
+      "production_commit": "70bfcd4e86f411a076f52b827b4cd37b6efa7001",
+      "production_workflow_run_id": 51332715676,
+      "githack_workflow_run_id": 51332715765,
+      "verification_scope": "Exact main 70bfcd4e86f411a076f52b827b4cd37b6efa7001 passed Cloudflare workflow 51332715676 (production job 158591759617): 709 verified HTTP files on each of three hostnames and 9,305 PASS log lines. Catalog/GitHack workflow 51332715765 passed, with job 158584033185 explicitly verifying the immutable December 23 v2 edition and MLD-1402 concept page. Direct public retrieval was unavailable; certification relies on exact-commit hosted HTTP and browser checks. No fresh news collection."
     }
   ]
 }
