@@ -1019,7 +1019,7 @@
       "published_at": "2026-12-23T11:26:17Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-23T09:01:49Z",
-  "status": "edition_revision_2_pending_production_verification",
-  "coverage_note": "2026-12-23 v2: one deferred term prepared; no fresh news collection. Pending exact Cloudflare/GitHack/browser checks."
+  "last_successful_publish_at": "2026-12-23T13:03:01Z",
+  "status": "edition_revision_2_production_verified",
+  "coverage_note": "2026-12-23 v2: one deferred term production verified by exact Cloudflare HTTP/browser and GitHack checks; no fresh news collection."
 }
