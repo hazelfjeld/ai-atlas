@@ -7675,7 +7675,7 @@
           "edition": "2026-12-23-v5",
           "status": "pending_production_verification",
           "prepared_at": "2026-12-23T22:30:39Z",
-          "note": "Candidate SHA-256 bee4a957e057a636d882e2a82735fc6b8228471c939a422a3be0104a8e53cf56 (35162 UTF-8 bytes); all earlier news and catalog records retained."
+          "note": "Candidate SHA-256 e8a85b874b5919d4873c609cfb4472faa31931f747841fb4895031e0c0ecd677 (35092 UTF-8 bytes); all earlier news and catalog records retained. Unpublished candidate summary corrected to three sentences/entries and source date precision preserved."
         }
       ]
     }
