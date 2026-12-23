@@ -793,11 +793,11 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1401,
-    "linked_term_count": 1401,
-    "detailed_page_count": 113,
-    "editorially_reviewed_guide_count": 113,
-    "reviewed_on": "2026-12-22",
+    "imported_term_count": 1402,
+    "linked_term_count": 1402,
+    "detailed_page_count": 114,
+    "editorially_reviewed_guide_count": 114,
+    "reviewed_on": "2026-12-23",
     "page_manifest": "terms/manifest.json"
   },
   "legacy_imports": [
