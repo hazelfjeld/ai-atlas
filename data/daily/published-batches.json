@@ -7496,8 +7496,8 @@
       "source_batch_bytes": 37758,
       "edition_date": "2026-12-23",
       "validation_result": "independent_sha256_receipt_reconciliation_immutable_archive_url_id_dedup_primary_source_review",
-      "status": "partially_published_11_news_4_catalog_deferred_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "partially_published_11_news_4_catalog_deferred_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-23-v3",
       "accepted_news_ids": [
         "ai-news-metr-anthropic-control-assessment-2026-12-22",
@@ -7554,6 +7554,67 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-23T15:25:31Z",
           "note": "Candidate SHA-256 7e3e2363c06fdf774b8c47d79852971c96198cdba49fe6a586a9947c3d1f74d2 (30631 UTF-8 bytes); 11 reviewed reports, previous catalog entries retained."
+        },
+        {
+          "edition": "2026-12-23-v3",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 6360b06647721289ef21594e1d032945487f18de passed Cloudflare workflow 51381083212 (production job 158763681416), including actual production asset, caching, navigation, Quiz and Match verification. Catalog/GitHack workflow 51381083284 passed (GitHack job 158751300900 explicitly verified the December 23 v3 edition). Direct public retrieval was unavailable; certification relies on exact-commit hosted HTTP and browser checks.",
+          "verified_at": "2026-12-23T17:04:10Z"
+        }
+      ],
+      "production_verified_at": "2026-12-23T17:04:10Z",
+      "production_verified_revision": 3,
+      "last_verified_at": "2026-12-23T17:04:10Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-23&revision=3",
+      "production_commit": "6360b06647721289ef21594e1d032945487f18de",
+      "production_workflow_run_id": 51381083212,
+      "githack_workflow_run_id": 51381083284,
+      "verification_scope": "Exact main 6360b06647721289ef21594e1d032945487f18de passed Cloudflare workflow 51381083212 (production job 158763681416), including actual production asset, caching, navigation, Quiz and Match verification. Catalog/GitHack workflow 51381083284 passed (GitHack job 158751300900 explicitly verified the December 23 v3 edition). Direct public retrieval was unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "5a0fde31bb643b2db7a747965e780ea35e1af8b7",
+      "source_batch_path": "daily-queue/batches/2026-12-06-atlas-daily-20261206-140934z-source-review-a.json",
+      "source_batch_sha256": "b61c7dd1361f44088923f82ab0585f025a949c34b6d0a79474929edc51d79b71",
+      "source_batch_bytes": 47064,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261206-140934z-source-review-a",
+      "edition_date": "2026-12-23",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_technology_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "batch_id": "catalog-publication-20261223-da8w4",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-23-v4",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:da8w4:2026-12-06"
+      ],
+      "accepted_term_ids": [
+        "MLD-1403"
+      ],
+      "review_notes": "Exact December 6 source SHA-256 and 47,064 bytes matched. AMD primary documentation checked; canonical names and aliases screened. No independent performance replication.",
+      "publication_history": [
+        {
+          "edition": "2026-12-23-v4",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-23T18:22:12Z",
+          "note": "Candidate SHA-256 6941197c9a78bd8747e8d4a7321e6668b810f04581bf9b018f8938bb598b7699 (33476 UTF-8 bytes); all earlier news and catalog records retained."
         }
       ]
     }

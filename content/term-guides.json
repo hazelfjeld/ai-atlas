@@ -5601,5 +5601,54 @@
         "https://arxiv.org/abs/2612.02448"
       ]
     ]
+  },
+  "MLD-1403": {
+    "reviewed_on": "2026-12-23",
+    "prerequisites": [
+      "MLD-0015",
+      "MLD-0973",
+      "MLD-1328",
+      "MLD-0742"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "DA8W4 separates persistent model weight storage from the precision used for intermediate activations. In the documented ZenDNN implementation, compatible weights use symmetric per-group INT4 quantization, while runtime activations are quantized to INT8. The format does not specify the precision of every accumulator or other model tensor."
+      ],
+      [
+        "How it works",
+        "A supported kernel receives packed weights and their scale metadata. At runtime it selects activation scales from the input values, quantizes them, and performs the supported matrix operation before converting the result as required by the next operation. AMD documents reuse of a W4A16 checkpoint rather than requiring a second checkpoint for DA8W4."
+      ],
+      [
+        "When to use it",
+        "Consider DA8W4 when serving a compatible dense or mixture-of-experts model on a CPU inference stack with appropriate low-precision kernels. It is especially relevant when weight traffic dominates generation or when a supported fused expert kernel is available. The same precision notation is not proof that another runtime implements the same method."
+      ],
+      [
+        "Worked example",
+        "For an illustrative matrix containing one million weights, a packed four-bit representation requires about 0.5 MB of raw weight data versus 2 MB in BF16, excluding scale metadata and alignment. Quantizing one million activation values to INT8 would use about 1 MB instead of 2 MB in BF16 before overhead. Neither comparison predicts total model memory or a fourfold speedup."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Dynamic activation scaling adds work and can introduce quantization error, particularly around outliers. Kernel support, accumulator precision, group size, hardware, batch size and sequence length affect the outcome. AMD's documentation distinguishes DA8W4 from weight-only W4A16 and lists MoE support for DA8W4; do not assume every W4A16 checkpoint works on every backend."
+      ],
+      [
+        "How to evaluate",
+        "Hold model revision, prompts, context lengths, batch size and hardware fixed. Compare BF16, supported W4A16 and DA8W4 using quality metrics, peak resident memory, time to first token, decode throughput, and p95 latency. Include warm-up, long-context and outlier-sensitive examples, and report unsupported operations or fallbacks rather than claiming vendor results were reproduced."
+      ]
+    ],
+    "citations": [
+      [
+        "AMD ZenDNN 6.1 technical article",
+        "https://www.amd.com/en/developer/resources/technical-articles/2026/performance-qualified-fp16-inference-and-expanded-quantization-o.html"
+      ],
+      [
+        "AMD ZenDNN user guide: DA8W4",
+        "https://docs.amd.com/r/en-US/57300-ZenDNN-user-guide/DA8W4"
+      ],
+      [
+        "AMD ZenDNN user guide: Weight-only quantization (W4A16)",
+        "https://docs.amd.com/r/en-US/57300-ZenDNN-user-guide/Weight-Only-Quantization-W4A16"
+      ]
+    ]
   }
 }

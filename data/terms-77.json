@@ -1,0 +1,45 @@
+[
+  {
+    "id": "MLD-1403",
+    "term": "Dynamic activation 8-bit, weight 4-bit quantization",
+    "definition": "An inference precision configuration that stores supported weights as four-bit integers and quantizes intermediate activations to eight-bit integers dynamically during execution.",
+    "topic": "Distillation and model compression",
+    "example": "Run a compatible W4A16 checkpoint on an AMD EPYC inference server using DA8W4 kernels, then compare throughput and quality against the same weights with higher-precision activations.",
+    "caveat": "The designation describes supported operations, not every tensor or accumulator. Runtime scaling, activation outliers, kernel availability and workload shape can change accuracy, memory use and speed.",
+    "level": "Intermediate",
+    "reference_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/performance-qualified-fp16-inference-and-expanded-quantization-o.html",
+    "notes": "New to Atlas; ZenDNN 6.1 support documented by AMD on December 3, 2026. Vendor measurements are not independently replicated.",
+    "aliases": [
+      "DA8W4"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "SLM",
+      "LLM"
+    ],
+    "stages": [
+      "Inference",
+      "Deployment",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0015",
+      "MLD-0973",
+      "MLD-1328",
+      "MLD-0742"
+    ],
+    "related": [
+      "Activation quantization",
+      "Quantization",
+      "Weight-only quantization",
+      "Mixture of experts"
+    ],
+    "source_ids": [
+      "DA8W4-AMD-2026",
+      "DA8W4-AMD-GUIDE",
+      "DA8W4-AMD-W4A16"
+    ]
+  }
+]

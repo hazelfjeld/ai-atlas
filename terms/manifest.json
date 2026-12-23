@@ -71,7 +71,7 @@
   },
   "MLD-0015": {
     "path": "terms/MLD-0015-activation-quantization.html",
-    "sha256": "c2fcabbc01677898d7947d4b60c44558152b6afff522ea1a0131e0026360b2a9",
+    "sha256": "d2f5504169121f391e4372af7b00f601b72f4ea2e1655156791b280d1b30bc3d",
     "expanded": false
   },
   "MLD-0016": {
@@ -3706,7 +3706,7 @@
   },
   "MLD-0742": {
     "path": "terms/MLD-0742-mixture-of-experts.html",
-    "sha256": "b5008789e7ac2f64693dbefffdfd4e0a544cbb4e4e9faddb4ce9883a00a500f2",
+    "sha256": "3978fc7b4902accc406b601c3f9c2b8cf19f454b3f665f0792687c9e930f7133",
     "expanded": false
   },
   "MLD-0743": {
@@ -4861,7 +4861,7 @@
   },
   "MLD-0973": {
     "path": "terms/MLD-0973-quantization.html",
-    "sha256": "1032a6a62a4d01cfa6016eae6f01c7bdfb00f65ca4aad3c85d37770b9a556873",
+    "sha256": "af3c92323e786fbf7e330de21c2bf1d9d202d4ccd5497eee418537b14d4efa2b",
     "expanded": false
   },
   "MLD-0974": {
@@ -6636,7 +6636,7 @@
   },
   "MLD-1328": {
     "path": "terms/MLD-1328-weight-only-quantization.html",
-    "sha256": "dee7bfb4d0fa5f09f29921cf325d8c8ed83bc48817b66799e73a9fcce32c4dbf",
+    "sha256": "63416b2cb16d15e975b930aacc3b14eec64adf4e302977606009affa35a2b824",
     "expanded": false
   },
   "MLD-1329": {
@@ -7007,6 +7007,11 @@
   "MLD-1402": {
     "path": "terms/MLD-1402-sequence-level-score-centering.html",
     "sha256": "d636255734b3a598c99e5cc7c1fc96682f6adb0411254e61f1aa24723ef17844",
+    "expanded": true
+  },
+  "MLD-1403": {
+    "path": "terms/MLD-1403-dynamic-activation-8-bit-weight-4-bit-quantization.html",
+    "sha256": "0d6a1003c32b351a2d9b8cd423cb6b3a642361403e74a9186cfc7c35495544a7",
     "expanded": true
   }
 }
