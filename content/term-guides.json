@@ -5662,7 +5662,7 @@
     "sections": [
       [
         "What it is",
-        "The jackknife estimates sampling variability and first-order bias by recalculating a statistic after systematically omitting observations. It is a deterministic resampling method, unlike the usual random bootstrap. The ordinary delete-one version uses n subsamples of n−1 observations."
+        "The jackknife estimates sampling variability and first-order bias by recalculating a statistic after systematically omitting observations. It is a deterministic resampling method, unlike the usual random bootstrap. The ordinary delete-one version uses n subsamples of n−1 observations. Efron's January 1979 paper discusses the jackknife's relation to the bootstrap."
       ],
       [
         "How it works",
