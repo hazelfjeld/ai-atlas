@@ -19,3 +19,9 @@ test('December 24 v4 is a cumulative catalog-only publication with exactly two r
 });
 
 test('New terms reuse established dictionary topic labels',()=>{const p=read('publication.json'),rows=p.extensions.terms.flatMap(f=>read(f.path)),prior=new Set(rows.filter(x=>Number(x.id.slice(4))<=1408).map(x=>x.topic));for(const id of ['MLD-1409','MLD-1410'])assert.ok(prior.has(rows.find(x=>x.id===id).topic));});
+
+test('Certified RBPF and DESA revision retains news and advances the accessible archive shortcut',()=>{
+ const idx=read('data/daily/index.json'),r=read('data/daily/published-batches.json').receipts.find(x=>x.batch_id==='catalog-publication-20261224-rbpf-desa');
+ assert.equal(r.production_verified_revision,4);assert.equal(r.production_commit,'b57bfca5672f3197bc5888ab80da9265346bf077');assert.equal(r.production_workflow_run_id,51670306734);assert.equal(r.githack_workflow_run_id,51670306627);assert.ok(Date.parse(idx.last_successful_publish_at)>=Date.parse(r.production_verified_at));
+ if(idx.editions.at(-1).date==='2026-12-24'&&idx.editions.at(-1).revision===4){const html=fs.readFileSync('whats-new.html','utf8'),start=html.indexOf('id="scriptfree-daily-archive"'),fallback=html.slice(start,html.indexOf('</section>',start));assert.ok(start>=0);assert.ok(fallback.includes('data-edition-date="2026-12-24"'));assert.ok(fallback.includes('href="data/daily/editions/2026-12-24-v4.json"'));assert.ok(fallback.includes('edition (11 reports total).'));assert.equal(idx.last_successful_publish_at,r.production_verified_at);}
+});
