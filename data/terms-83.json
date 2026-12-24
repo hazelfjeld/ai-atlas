@@ -1,0 +1,42 @@
+[
+  {
+    "id": "MLD-1409",
+    "term": "Rao-Blackwellised particle filtering",
+    "definition": "A sequential Bayesian estimation method that samples only difficult latent variables and calculates tractable conditional distributions for the rest.",
+    "topic": "Statistics and experimental design",
+    "example": "In robot mapping, sample possible robot trajectories while updating conditional map estimates for each trajectory instead of sampling every map cell.",
+    "caveat": "Requires a suitable tractable conditional model; exact per-particle updates can be expensive and a poor proposal still causes weight degeneracy. Not a guarantee of lower total runtime.",
+    "level": "Intermediate",
+    "reference_url": "https://arxiv.org/abs/1301.3853",
+    "notes": "New to Atlas; established method presented at UAI 2000 (arXiv copy posted in 2013).",
+    "aliases": [
+      "Rao-Blackwellized particle filtering",
+      "RBPF",
+      "Rao-Blackwellised particle filter"
+    ],
+    "tags": [
+      "AI",
+      "ML"
+    ],
+    "stages": [
+      "Theory",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0770",
+      "MLD-0542",
+      "MLD-1298",
+      "MLD-1358"
+    ],
+    "related": [
+      "Monte Carlo estimation",
+      "Importance sampling",
+      "Variance",
+      "Control variate"
+    ],
+    "source_ids": [
+      "RBPF-DOUCET-2000",
+      "RBPF-OXFORD-2000"
+    ]
+  }
+]
