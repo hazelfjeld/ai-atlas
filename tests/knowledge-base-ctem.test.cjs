@@ -19,3 +19,12 @@ test('Entity-level recovery differs from strict recording success',()=>{
  const clips=[[true,true],[false],[true,false,true]],total=clips.flat().length,matched=clips.flat().filter(Boolean).length;
  assert.equal(matched/total,4/6);assert.equal(clips.filter(c=>c.every(Boolean)).length/clips.length,1/3);
 });
+
+test('CTEM source and collection boundaries survive archive revision and certification',()=>{
+ const idx=read('data/daily/index.json'),after=read('data/daily/editions/2026-12-24-v2.json'),ledger=read('data/daily/published-batches.json').receipts,prev=ledger.find(x=>x.batch_id==='catalog-publication-20261224-born-attention'),r=ledger.find(x=>x.batch_id==='catalog-publication-20261224-ctem');
+ assert.equal(r.source_batch_sha256,'1eb8af047f512c7b36c0760083219688a68a5ae1e602afc6cfad801a7334270f');assert.equal(r.source_batch_bytes,43029);
+ assert.equal(after.coverage.status,'partial');assert.match(after.coverage.note,/No December 24 news collection/);
+ for(const url of ['https://arxiv.org/abs/2608.28916','https://huggingface.co/blog/voice-code-bench'])assert.ok(after.coverage.sources_checked.some(s=>s.url===url&&s.status==='success'));
+ assert.equal(after.terms.at(-1).discovered_at,'2026-12-03T14:14:55Z');assert.ok(prev.production_verified_at);
+ if(idx.editions.at(-1).date==='2026-12-24'&&idx.editions.at(-1).revision===2&&!r.production_verified_at)assert.equal(idx.last_successful_publish_at,prev.production_verified_at);
+});
