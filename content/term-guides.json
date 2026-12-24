@@ -5760,7 +5760,7 @@
       ],
       [
         "Worked example",
-        "For a prespecified answer, suppose independent samples use an unchanged generator and the null says its probability is at most one half. An illustrative betting factor is 1.5 for a match and 0.5 otherwise: its conditional expected factor under the null is at most one. Starting at one, eight consecutive matches multiply evidence to about 25.63, exceeding the threshold 20 for a 5% error budget. This simple example tests one fixed candidate; choosing candidates adaptively requires a construction that also controls that selection."
+        "For a prespecified answer, suppose independent samples use an unchanged generator and the null says its probability is at most one half. An illustrative betting factor is 1.5 for a match and 0.5 otherwise: its conditional expected factor under the null is at most one. Starting at one, eight consecutive matches multiply evidence to about 25.63, exceeding the threshold 20 for a 5% error budget. This simple example tests one fixed candidate; choosing candidates adaptively requires a construction that also controls that selection. The 5% figure bounds false certification under the specified null; it is not a posterior probability that this answer is wrong."
       ],
       [
         "Tradeoffs and limitations",

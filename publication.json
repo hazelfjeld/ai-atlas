@@ -765,8 +765,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 61346,
-      "sha256": "d829d31b27ebc16eb66f657774d724a1825bbf39980a564f7d68e239c0ff60c8"
+      "bytes": 61710,
+      "sha256": "a904e8d038234b243997c168fb2ca0936f31aff44bb9ba799d34d14d8a42b90d"
     },
     {
       "path": "data/technology-sources.json",
