@@ -1083,7 +1083,7 @@
       "published_at": "2026-12-24T15:24:37Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-24T14:00:54Z",
-  "status": "edition_revision_3_pending_production_verification",
-  "coverage_note": "2026-12-24 v3: reviewed collector batch, 11 news reports and one material update; two previously certified concepts retained. One news item and four catalog proposals deferred. Verified clock and script-free fallback unchanged pending production verification."
+  "last_successful_publish_at": "2026-12-24T16:53:05Z",
+  "status": "edition_revision_3_production_verified",
+  "coverage_note": "2026-12-24 v3: production-verified reviewed collector batch, 11 news reports and one material update; two previously certified concepts retained. One news item and four catalog proposals deferred. Coverage remains partial."
 }

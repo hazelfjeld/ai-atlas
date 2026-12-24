@@ -12,3 +12,9 @@ test('December 24 editorial batch is cumulative, immutable and traceable',()=>{
  assert.ok(previous.some(x=>x.id===a.corrections[0].target_id));assert.equal(a.corrections[0].correction_type,'material_update_not_retraction');
  if(idx.editions.at(-1)===after&&!r.production_verified_at)assert.equal(idx.last_successful_publish_at,'2026-12-24T14:00:54Z');
 });
+
+ test('Certified December 24 news refresh has a matching script-free preview and exact deployment receipt',()=>{
+ const idx=read('data/daily/index.json'),r=read('data/daily/published-batches.json').receipts.find(x=>x.batch_id==='atlas-daily-20261224-145225z-source-review-a');
+ assert.ok(r.production_verified_at);assert.equal(r.production_verified_revision,3);assert.equal(r.production_commit,'27217580b10696898bed1b690b43b00274c18d8e');assert.ok(Date.parse(idx.last_successful_publish_at)>=Date.parse(r.production_verified_at));
+ if(idx.editions.at(-1).date==='2026-12-24'&&idx.editions.at(-1).revision===3){const html=fs.readFileSync('whats-new.html','utf8'),fallback=html.slice(html.indexOf('id="scriptfree-daily-archive"'),html.indexOf('</section>',html.indexOf('id="scriptfree-daily-archive"')));assert.ok(fallback.includes('data-edition-date="2026-12-24"'));assert.ok(fallback.includes('href="data/daily/editions/2026-12-24-v3.json"'));assert.ok(fallback.includes('edition (11 reports total).'));assert.equal(idx.last_successful_publish_at,r.production_verified_at);}
+ });
