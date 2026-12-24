@@ -1091,7 +1091,7 @@
       "published_at": "2026-12-24T20:35:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-24T16:53:05Z",
-  "status": "edition_revision_4_pending_production_verification",
-  "coverage_note": "December 24 v4: two source-reviewed catalog additions; retains all v3 news and prior terms. Last verified clock remains v3 pending exact production verification."
+  "last_successful_publish_at": "2026-12-24T22:02:05Z",
+  "status": "edition_revision_4_production_verified",
+  "coverage_note": "2026-12-24 v4: production-verified catalog-only revision retaining 11 news reports, one material update and two earlier catalog entries; RBPF and DESA added. Original collector coverage remains partial."
 }
