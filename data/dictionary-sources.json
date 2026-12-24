@@ -1503,5 +1503,19 @@
     "url": "https://arxiv.org/abs/2612.02459",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-24; primary abstract and method checked, empirical results not independently replicated; submission and manuscript date metadata differ"
+  },
+  {
+    "id": "VOICECODEBENCH-BAUMGARTNER-2026",
+    "title": "VoiceCodeBench: Evaluating Exact Structured-Token Recovery in Automatic Speech Recognition",
+    "url": "https://arxiv.org/abs/2608.28916",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-24; primary abstract and metric definition checked; reported results not independently replicated"
+  },
+  {
+    "id": "VOICECODEBENCH-HF-2026",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "url": "https://huggingface.co/blog/voice-code-bench",
+    "kind": "Official benchmark announcement",
+    "review_status": "Reviewed 2026-12-24; scoring description and pinned judge checked; results not independently replicated"
   }
 ]
