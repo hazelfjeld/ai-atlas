@@ -7753,6 +7753,53 @@
       "production_workflow_run_id": 51500302665,
       "githack_workflow_run_id": 51500302585,
       "verification_scope": "Exact main 38c5eeda566b0225bb3cb3746156f2f0c5ef4d74 passed Cloudflare workflow 51500302665 (production job 159165485342): 719 verified HTTP files per hostname on three hostnames and 9,303 PASS log entries. Catalog/GitHack workflow 51500302585 passed; job 159157241106 explicitly verified December 23 v6 and MLD-1405. Direct public retrieval was unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "e7a94043ba9d2237bb86300a330178a1d136bb1a",
+      "source_batch_path": "daily-queue/batches/2026-11-21-atlas-daily-20261121-20261121141437554-source-review-a.json",
+      "source_batch_sha256": "4cfd97f0d01165e5b291ed49b265d20e72fefe4652dee1f4024e6abb2b9cc5f5",
+      "source_batch_bytes": 54922,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261121-20261121141437554-source-review-a",
+      "edition_date": "2026-12-23",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_technology_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "batch_id": "catalog-publication-20261223-anytime-valid",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-23-v7",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:anytime-valid-answer-stopping:2026-11-21"
+      ],
+      "accepted_term_ids": [
+        "MLD-1406"
+      ],
+      "review_notes": "Exact source batch SHA-256 and bytes match original receipt and staging index. Primary preprint abstract checked; no independent replication. MLD-0078 is automatic speech recognition, not related; replaced with Best-of-N and self-consistency.",
+      "publication_history": [
+        {
+          "edition": "2026-12-23-v7",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-24T05:28:00Z",
+          "note": "Candidate SHA-256 ab80bbcbba58d2a783df264003a13d7470718ce1c6fae3c12ed4f63886cdc398 (37521 UTF-8 bytes); all earlier news and catalog records retained."
+        }
+      ]
     }
   ]
 }
