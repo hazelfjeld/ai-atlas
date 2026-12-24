@@ -7814,6 +7814,53 @@
       "production_workflow_run_id": 51526742402,
       "githack_workflow_run_id": 51526742177,
       "verification_scope": "Exact main a87c47f1bbafc7684f4d2695be3cd14b686c0be9 passed Cloudflare workflow 51526742402 (production job 159249264386): 722 verified HTTP files per hostname on three hostnames and 9,303 PASS log entries. Catalog/GitHack workflow 51526742177 passed; job 159243447759 explicitly verified December 23 v7 and MLD-1406. Direct public retrieval was unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "dabb8c7766e4966c0b094fd3badc876d1ac96a8e",
+      "source_batch_path": "daily-queue/batches/2026-12-03-atlas-daily-20261203-141455z-source-review-a.json",
+      "source_batch_sha256": "1eb8af047f512c7b36c0760083219688a68a5ae1e602afc6cfad801a7334270f",
+      "source_batch_bytes": 43029,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261203-141455z-source-review-a",
+      "edition_date": "2026-12-24",
+      "validation_result": "independent_sha256_primary_source_review_candidate_alias_test",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_technology_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "batch_id": "catalog-publication-20261224-born-attention",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-24-v1",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:born-rule-attention:2026-12-03"
+      ],
+      "accepted_term_ids": [
+        "MLD-1407"
+      ],
+      "review_notes": "Exact source batch SHA-256 and byte count matched the original receipt and queue index. Primary preprint method reviewed. Full canonical alias uniqueness is required by candidate regression. Original source metadata contains differing dates; no new-world release claim.",
+      "publication_history": [
+        {
+          "edition": "2026-12-24-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-24T08:25:38Z",
+          "note": "Candidate SHA-256 fcbbe34e1949d2675f7f00837cebe7c96566c4074306a34aa1931e2a66ffc488 (2528 UTF-8 bytes); previous editions unchanged."
+        }
+      ]
     }
   ]
 }

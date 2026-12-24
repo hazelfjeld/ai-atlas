@@ -1,0 +1,45 @@
+[
+  {
+    "id": "MLD-1407",
+    "term": "Born-rule attention",
+    "definition": "A causal attention rule using the squared magnitude of a complex query-key inner product as a nonnegative similarity score, then normalizing across visible keys. Its finite degree-two feature map permits exact recurrent evaluation of this rule.",
+    "topic": "Attention mechanisms",
+    "example": "For two real-valued special-case overlaps of 1 and 0.5, squared scores are 1 and 0.25; normalized weights are 0.8 and 0.2. A causal implementation can obtain the same weighted value from accumulated matrix features.",
+    "caveat": "This is not exact softmax attention or quantum computation. The recurrent state grows quadratically with complex key width and also scales with value width; long-context dilution, numerical stability and model quality must be measured.",
+    "level": "Advanced",
+    "reference_url": "https://arxiv.org/abs/2612.02459",
+    "notes": "New to Atlas; a research-specific complex degree-two polynomial kernel, not a newly invented linear-attention principle. Primary paper metadata has differing submission and manuscript dates; reported experiments are not independently replicated.",
+    "aliases": [
+      "Born attention"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "SLM",
+      "LLM"
+    ],
+    "stages": [
+      "Training",
+      "Inference",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0067",
+      "MLD-0649",
+      "MLD-0903",
+      "MLD-1060",
+      "MLD-1095"
+    ],
+    "related": [
+      "Attention",
+      "Linear attention",
+      "Polynomial kernel",
+      "Rotary position embedding",
+      "Self-attention"
+    ],
+    "source_ids": [
+      "BORN-ATTN-CRASMARU-2026"
+    ]
+  }
+]

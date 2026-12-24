@@ -5777,5 +5777,47 @@
         "https://arxiv.org/abs/2611.26413"
       ]
     ]
+  },
+  "MLD-1407": {
+    "reviewed_on": "2026-12-24",
+    "prerequisites": [
+      "MLD-0067",
+      "MLD-0649",
+      "MLD-0903",
+      "MLD-1060",
+      "MLD-1095"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Born-rule attention is a phase-sensitive variant of polynomial-kernel attention. It compares complex queries and keys using the magnitude squared of their inner product. The scores are nonnegative and are divided by their sum rather than passed through an exponential softmax."
+      ],
+      [
+        "How it works",
+        "Represent each vector x by the Hermitian outer product x x†. The squared overlap of a query and key equals the trace of the product of their two outer products. A causal decoder maintains a sum of key features and a sum of value-weighted key features. Contracting each sum with the query feature gives the denominator and numerator of the attention output. This is an algebraic identity for the Born kernel, not a softmax approximation."
+      ],
+      [
+        "When to use it",
+        "Investigate it for long-context causal models where a token-growing key-value cache is expensive and complex query-key representations are acceptable. Rotary positional phases can be included before computing the features. Hardware efficiency depends on head dimensions and implementation."
+      ],
+      [
+        "Worked example",
+        "For two real-valued special-case overlaps of 1 and 0.5, squared scores are 1 and 0.25; normalized weights are 0.8 and 0.2. A causal implementation can obtain the same weighted value from accumulated matrix features. If the scalar values are 10 and 20, the result is 12 (ignoring a small denominator stabilizer). The recurrent formulation must reproduce that same result, up to numerical precision, for the same prefix and features."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "With d complex channels and real value width v, a Hermitian feature has d² real degrees of freedom and a dense recurrent state has d²(v+1) real entries per head. For fixed widths it is independent of the number of prior tokens, but wider heads can make it expensive. Long histories can dilute useful matches; decay can reduce dilution while changing the attention rule. The author reports mixed small-model quality comparisons; a faster kernel alone does not imply a better language model."
+      ],
+      [
+        "How to evaluate",
+        "First compare recurrent outputs against a direct causal implementation of the same squared-overlap rule, including rotary positions and near-zero denominators. Then compare with softmax and gated linear attention at matched parameters, training budgets and hardware, measuring loss, recall, latency and peak memory separately over varied context lengths. The preprint does not establish universal superiority or require quantum hardware."
+      ]
+    ],
+    "citations": [
+      [
+        "Crasmaru (2026) — Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+        "https://arxiv.org/abs/2612.02459"
+      ]
+    ]
   }
 }

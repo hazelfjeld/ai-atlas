@@ -331,7 +331,7 @@
   },
   "MLD-0067": {
     "path": "terms/MLD-0067-attention.html",
-    "sha256": "a7d992057c775f57c63386d899e32b21023d931f9f989e4ca9f7009e7929abec",
+    "sha256": "7a7fb0f576b4364f4efa37344de7b48e4adfbef83976a4b49c4319cfa2278310",
     "expanded": false
   },
   "MLD-0068": {
@@ -3241,7 +3241,7 @@
   },
   "MLD-0649": {
     "path": "terms/MLD-0649-linear-attention.html",
-    "sha256": "bc202da1db0b552bf23f77d855124aeb90836dbf021ae377f2a355af7fb1134e",
+    "sha256": "5f0f31ae0e096335ef3f15780232acf2190a9a4480c713f433b2570e4e7e2070",
     "expanded": false
   },
   "MLD-0650": {
@@ -4511,7 +4511,7 @@
   },
   "MLD-0903": {
     "path": "terms/MLD-0903-polynomial-kernel.html",
-    "sha256": "05a8977d798d3feea672c7c6a3ab0fe4327f1f4dc8f47f1b15d11665a2558c07",
+    "sha256": "e687833bad9578927817002d63486671e2b6df7a226fdf76e2ee4a4d07b0e829",
     "expanded": false
   },
   "MLD-0904": {
@@ -5296,7 +5296,7 @@
   },
   "MLD-1060": {
     "path": "terms/MLD-1060-rotary-position-embedding.html",
-    "sha256": "43575a9aafe566482b3c52967d57d3a9112dcfd40bcca7e9038383bf831cc720",
+    "sha256": "eebb9382d7089fa02946563f91540d90998075865b3d7fe6d2984d71ff219c35",
     "expanded": false
   },
   "MLD-1061": {
@@ -5471,7 +5471,7 @@
   },
   "MLD-1095": {
     "path": "terms/MLD-1095-self-attention.html",
-    "sha256": "aaa48532f218630e099ec4e72467cff97789c56d10c4bdde06c470f9f4b0247a",
+    "sha256": "9efe8c9a7793c892d5de40dd42bd10715e93227d96e93eddbfe258f2917457bd",
     "expanded": true
   },
   "MLD-1096": {
@@ -7027,6 +7027,11 @@
   "MLD-1406": {
     "path": "terms/MLD-1406-anytime-valid-answer-certification.html",
     "sha256": "acf84af451fe484c9abf9cfeb857bf5779ac0262f4dd21d5120b42c3d82cf40a",
+    "expanded": true
+  },
+  "MLD-1407": {
+    "path": "terms/MLD-1407-born-rule-attention.html",
+    "sha256": "b5279b52a5e3beb3de53cc12ae2df17ff93d5ef1652ceb82fda0669407690f76",
     "expanded": true
   }
 }
