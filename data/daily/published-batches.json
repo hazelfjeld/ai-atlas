@@ -8026,6 +8026,55 @@
       "production_workflow_run_id": 51624023836,
       "githack_workflow_run_id": 51624023848,
       "verification_scope": "Exact main 27217580b10696898bed1b690b43b00274c18d8e passed Cloudflare workflow 51624023836 (production job 159573711695): 729 verified HTTP files per hostname on three hostnames and 9,303 PASS log entries. Catalog/GitHack workflow 51624023848 passed; job 159567038755 explicitly verified December 24 v3. Direct public retrieval was unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "1435d36a94d4e912113ce1c612aa01c95b48272f",
+      "source_batch_path": "daily-queue/batches/2026-12-24-atlas-daily-20261224-145225z-source-review-a.json",
+      "source_batch_sha256": "f2252f5233a8b6e56eef47f753b9ca0906b3b1b630747a8f56bda76eb63df77b",
+      "source_batch_bytes": 44627,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261224-145225z-source-review-a",
+      "edition_date": "2026-12-24",
+      "validation_result": "independent_sha256_canonical_alias_dedup_primary_source_review",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_technology_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 2,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "batch_id": "catalog-publication-20261224-rbpf-desa",
+      "status": "two_terms_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-24-v4",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:rao-blackwellised-particle-filtering",
+        "term-proposal:desa-spectral-merging:2612.39741"
+      ],
+      "accepted_term_ids": [
+        "MLD-1409",
+        "MLD-1410"
+      ],
+      "review_notes": "Exact source batch SHA-256 and bytes match staging index and original receipt. Alias screening against 1,408 existing records found no conflicts. Primary abstracts and UAI 2000 publication record reviewed. No independent replication.",
+      "publication_history": [
+        {
+          "edition": "2026-12-24-v4",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-24T20:35:00Z",
+          "note": "Candidate SHA-256 d967864560607c359caa3e6f5a219f3012b3067b96b5506e36148d01e6ea12d0 (41806 UTF-8 bytes); v3 news and historical editions unchanged."
+        }
+      ]
     }
   ]
 }

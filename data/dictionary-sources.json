@@ -1517,5 +1517,26 @@
     "url": "https://huggingface.co/blog/voice-code-bench",
     "kind": "Official benchmark announcement",
     "review_status": "Reviewed 2026-12-24; scoring description and pinned judge checked; results not independently replicated"
+  },
+  {
+    "id": "RBPF-DOUCET-2000",
+    "title": "Rao-Blackwellised Particle Filtering for Dynamic Bayesian Networks (UAI 2000)",
+    "url": "https://arxiv.org/abs/1301.3853",
+    "kind": "Primary research paper",
+    "review_status": "Reviewed 2026-12-24; primary abstract and method scope checked; no independent replication"
+  },
+  {
+    "id": "RBPF-OXFORD-2000",
+    "title": "University of Oxford publication record — Rao-Blackwellised Particle Filtering for Dynamic Bayesian Networks",
+    "url": "https://www.cs.ox.ac.uk/publications/publication7541-abstract.html",
+    "kind": "University publication record",
+    "review_status": "Reviewed 2026-12-24; original UAI 2000 publication date checked"
+  },
+  {
+    "id": "DESA-ZHAO-2026",
+    "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+    "url": "https://arxiv.org/abs/2612.39741",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-24; primary abstract and method scope checked; reported results not independently replicated"
   }
 ]

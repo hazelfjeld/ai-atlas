@@ -5863,5 +5863,91 @@
         "https://huggingface.co/blog/voice-code-bench"
       ]
     ]
+  },
+  "MLD-1409": {
+    "reviewed_on": "2026-12-24",
+    "prerequisites": [
+      "MLD-0770",
+      "MLD-0542",
+      "MLD-1298",
+      "MLD-1358"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "A Rao-Blackwellised particle filter represents some hidden variables by sampled hypotheses and others by conditional probability distributions. This hybrid avoids sampling dimensions that can be integrated exactly."
+      ],
+      [
+        "How it works",
+        "Choose a partition of the latent state. At each observation, propagate particles for the difficult component using a proposal distribution; update each particle's conditional distribution for the remaining component with an appropriate exact filter. Weight by the observation likelihood and the proposal correction, normalize and resample when needed."
+      ],
+      [
+        "When to use it",
+        "Use when part of a sequential model is conditionally linear Gaussian or has another tractable finite-dimensional filter, but the remaining state is nonlinear, discrete or otherwise difficult to integrate."
+      ],
+      [
+        "Worked example",
+        "Suppose two weighted trajectory particles have weights 0.25 and 0.75. Their conditional estimates of one map feature being occupied are 0.8 and 0.2. The marginal estimate is 0.25 × 0.8 + 0.75 × 0.2 = 0.35. Averaging conditional probabilities avoids drawing a single additional occupancy sample per particle."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Conditional integration reduces variance of the corresponding estimator under the Rao-Blackwell argument, not necessarily total runtime or the error of every finite-particle filtering procedure. Exact conditional updates can be costly; poor proposals and resampling can still cause particle degeneracy. A useful tractable partition is essential."
+      ],
+      [
+        "How to evaluate",
+        "Compare standard particle filtering and the hybrid under equal wall-clock and equal particle budgets. Measure estimation error against a known simulator, effective sample size, runtime and sensitivity to the state partition. Report failure cases and variability across random seeds."
+      ]
+    ],
+    "citations": [
+      [
+        "Rao-Blackwellised Particle Filtering for Dynamic Bayesian Networks (UAI 2000)",
+        "https://arxiv.org/abs/1301.3853"
+      ],
+      [
+        "University of Oxford publication record — Rao-Blackwellised Particle Filtering for Dynamic Bayesian Networks",
+        "https://www.cs.ox.ac.uk/publications/publication7541-abstract.html"
+      ]
+    ]
+  },
+  "MLD-1410": {
+    "reviewed_on": "2026-12-24",
+    "prerequisites": [
+      "MLD-0759",
+      "MLD-1210",
+      "MLD-1125",
+      "MLD-1047"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Delivered-energy spectral allocation (DESA) is a research method for merging expert models trained using reinforcement learning with verifiable rewards. It aims to retain useful expert capabilities without giving the largest update magnitude automatic dominance."
+      ],
+      [
+        "How it works",
+        "Compute expert parameter changes relative to a shared base model and use a common spectral representation. The proposed method adjusts how much delivered spectral energy each expert receives, balancing budgets while maintaining minimum retention for experts sensitive to losing update energy."
+      ],
+      [
+        "When to use it",
+        "Investigate DESA when separately reinforcement-trained variants share a compatible backbone and the objective is one merged checkpoint rather than an inference-time ensemble. Compare against task arithmetic and existing spectral methods."
+      ],
+      [
+        "Worked example",
+        "As an illustrative allocation, imagine two experts deliver energy units of 9 and 1 under a fixed total budget of 10. A controlled reallocation might target 6 and 4 instead. These are hypothetical units, not DESA's exact formula or experimental results. The goal is to avoid treating the original magnitude as the only allocation criterion."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Spectral energy is a proxy, not a direct measure of useful capability. Equal budgets may harm some experts; retention floors depend on the selected method and calibration. Compatible models and careful validation are required. The December 23 preprint reports improvements on its chosen language and vision-language pools, not universal gains or safety guarantees."
+      ],
+      [
+        "How to evaluate",
+        "Use held-out tasks from each expert plus cross-domain and safety evaluations. Compare with the base, original experts, task arithmetic and spectral baselines; inspect average performance and worst-expert recovery rather than only an aggregate score. Track merge time and sensitivity to allocation and retention choices."
+      ]
+    ],
+    "citations": [
+      [
+        "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+        "https://arxiv.org/abs/2612.39741"
+      ]
+    ]
   }
 }

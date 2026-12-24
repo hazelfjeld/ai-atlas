@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 309,
-    "terms": 1408,
+    "terms": 1410,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -768,6 +768,20 @@
         "sha256": "2caf77d574a7d8530fdb01375ed0093395c99452b266597138745bf4827b9478",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-83.json",
+        "bytes": 1392,
+        "sha256": "8ce3d4f17e678ac9507d88a129c40189bca43a356cd886b8ed6a92afd1b3c34f",
+        "kind": "terms",
+        "count": 1
+      },
+      {
+        "path": "data/terms-84.json",
+        "bytes": 1389,
+        "sha256": "0a41d8cc14e72d2dec1f40d1f717308e2c0f15d5d0178dff8d66ea9055dcf809",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -779,8 +793,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 62875,
-      "sha256": "df256aa24455fce0779e01c2e37a49cb56c3ad640ffaf4f10804f740226182a7"
+      "bytes": 63933,
+      "sha256": "9c8a6103d104fc15c1a08dfe1143f4165603d061a1e7a16bd8dd30ebf1d66cb6"
     },
     {
       "path": "data/technology-sources.json",
@@ -996,7 +1010,7 @@
         "source_proposal_id": "term-proposal:severity-aware-factuality-evaluation:2026-12-08",
         "date_added": "2026-12-15",
         "source_checked_on": "2026-12-15",
-        "review_scope": "Primary December 7 preprint and authors\u2019 annotation dataset card reviewed; no independent replication. Pending production verification."
+        "review_scope": "Primary December 7 preprint and authors’ annotation dataset card reviewed; no independent replication. Pending production verification."
       },
       {
         "id": "MLD-1357",
@@ -1262,7 +1276,7 @@
         "source_proposal_id": "term-proposal:sequential-calibration",
         "date_added": "2026-12-21",
         "source_checked_on": "2026-12-21",
-        "review_scope": "Exact December 21 staging SHA-256 independently matched; all 1,393 canonical names and aliases screened. Foster\u2013Vohra journal abstract and Noarov primary preprint abstract checked. No independent experiment. Pending production verification."
+        "review_scope": "Exact December 21 staging SHA-256 independently matched; all 1,393 canonical names and aliases screened. Foster–Vohra journal abstract and Noarov primary preprint abstract checked. No independent experiment. Pending production verification."
       },
       {
         "id": "MLD-1395",
@@ -1361,6 +1375,20 @@
         "date_added": "2026-12-24",
         "source_checked_on": "2026-12-24",
         "review_scope": "Exact December 3 source batch SHA-256 and 43,029 bytes matched; all 1,407 existing canonical names and aliases screened against the four proposed names in the exact pre-certification catalog snapshot (unchanged by certification). Primary paper and leaderboard reviewed; no independent empirical replication. Pending generated and production verification."
+      },
+      {
+        "id": "MLD-1409",
+        "source_proposal_id": "term-proposal:rao-blackwellised-particle-filtering",
+        "date_added": "2026-12-24",
+        "source_checked_on": "2026-12-24",
+        "review_scope": "Exact December 24 staging SHA-256 and 44,627 UTF-8 bytes matched. Canonical names and aliases screened against 1,408 existing terms in exact main source snapshot. Primary abstract and method scope checked; no independent empirical replication. Pending generated and production verification."
+      },
+      {
+        "id": "MLD-1410",
+        "source_proposal_id": "term-proposal:desa-spectral-merging:2612.39741",
+        "date_added": "2026-12-24",
+        "source_checked_on": "2026-12-24",
+        "review_scope": "Exact December 24 staging SHA-256 and 44,627 UTF-8 bytes matched. Canonical names and aliases screened against 1,408 existing terms in exact main source snapshot. Primary abstract and method scope checked; no independent empirical replication. Pending generated and production verification."
       }
     ]
   }

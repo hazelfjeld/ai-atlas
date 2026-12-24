@@ -1081,9 +1081,17 @@
       "sha256": "229b89364f640f20345dc3202f66946a885e5e068af63bf0e3fd3189b24c6e14",
       "bytes": 39207,
       "published_at": "2026-12-24T15:24:37Z"
+    },
+    {
+      "date": "2026-12-24",
+      "revision": 4,
+      "path": "data/daily/editions/2026-12-24-v4.json",
+      "bytes": 41806,
+      "sha256": "d967864560607c359caa3e6f5a219f3012b3067b96b5506e36148d01e6ea12d0",
+      "published_at": "2026-12-24T20:35:00Z"
     }
   ],
   "last_successful_publish_at": "2026-12-24T16:53:05Z",
-  "status": "edition_revision_3_production_verified",
-  "coverage_note": "2026-12-24 v3: production-verified reviewed collector batch, 11 news reports and one material update; two previously certified concepts retained. One news item and four catalog proposals deferred. Coverage remains partial."
+  "status": "edition_revision_4_pending_production_verification",
+  "coverage_note": "December 24 v4: two source-reviewed catalog additions; retains all v3 news and prior terms. Last verified clock remains v3 pending exact production verification."
 }

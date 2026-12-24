@@ -1,0 +1,888 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-24",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-24T20:35:00Z",
+  "coverage": {
+    "start": "2026-12-23T12:44:31Z",
+    "end": "2026-12-24T14:52:25Z",
+    "status": "partial",
+    "note": "Reviewed December 24 collector batch; retains the two previously certified catalog-only additions. Seven December 24 arXiv category listings, one December 24 runtime prerelease, and three December 22–23 reports. One material update to the December 21 EIM-1 report. Tencent weights remain deferred because the publisher could not independently open the model card; four catalog proposals await integration. Coverage is bounded, not exhaustive; no successful collector cutoff advances. This cumulative catalog-only revision resolves two of the four deferred catalog proposals; the news coverage and original collection window remain unchanged.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/2612.02459",
+        "publisher": "Research author / arXiv",
+        "type": "primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T08:25:38Z",
+        "method": "Abstract and method checked; submission and manuscript dates differ; empirical results not independently replicated."
+      },
+      {
+        "url": "https://arxiv.org/abs/2608.28916",
+        "publisher": "VoiceCodeBench authors / arXiv",
+        "type": "primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T12:26:16Z",
+        "method": "Abstract and metric definition checked; empirical results not independently replicated."
+      },
+      {
+        "url": "https://huggingface.co/blog/voice-code-bench",
+        "publisher": "Hugging Face / Besimple",
+        "type": "official benchmark announcement",
+        "status": "success",
+        "checked_at": "2026-12-24T12:26:16Z",
+        "method": "Metric description and pinned judge checked; empirical results not independently replicated."
+      },
+      {
+        "url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "publisher": "Tencent",
+        "type": "model card",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4",
+        "publisher": "Tencent",
+        "type": "quantized model card",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://huggingface.co/tencent",
+        "publisher": "Tencent",
+        "type": "dated publisher activity",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.39741",
+        "publisher": "Zhao et al.",
+        "type": "primary preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.39713",
+        "publisher": "Paper authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.39766",
+        "publisher": "Paper authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.39768",
+        "publisher": "Paper authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.39744",
+        "publisher": "Paper authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.38581",
+        "publisher": "Paper authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.39586",
+        "publisher": "Paper authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13685",
+        "publisher": "ggml-org",
+        "type": "official prerelease notes",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+        "publisher": "Vercel",
+        "type": "official changelog",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://www.reuters.com/legal/litigation/white-house-ai-task-force-says-us-already-has-laws-protect-americans-2026-12-22/",
+        "publisher": "Reuters",
+        "type": "independent journalism",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://openai.com/index/animating-worlds/",
+        "publisher": "OpenAI",
+        "type": "first-party research demonstration",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "publisher": "OpenAI",
+        "type": "first-party follow-up report",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://arxiv.org/abs/1301.3853",
+        "publisher": "Doucet et al.",
+        "type": "author paper",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://www.cs.ox.ac.uk/publications/publication7541-abstract.html",
+        "publisher": "University of Oxford",
+        "type": "original UAI 2000 paper record",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "publisher": "arXiv",
+        "type": "category listing",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/recent",
+        "publisher": "arXiv",
+        "type": "category listing",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.RO/recent",
+        "publisher": "arXiv",
+        "type": "category listing",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://arxiv.org/list/eess.AS/recent",
+        "publisher": "arXiv",
+        "type": "category listing",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://openai.com/news/",
+        "publisher": "OpenAI",
+        "type": "news index",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://www.anthropic.com/news",
+        "publisher": "Anthropic",
+        "type": "news index",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://deepmind.google/blog/",
+        "publisher": "Google DeepMind",
+        "type": "news index",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://blogs.nvidia.com/",
+        "publisher": "NVIDIA",
+        "type": "news index",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://huggingface.co/blog",
+        "publisher": "Hugging Face",
+        "type": "blog index",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases",
+        "publisher": "ggml-org",
+        "type": "release index",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://github.com/modelscope/ms-swift/releases",
+        "publisher": "ModelScope",
+        "type": "deferred release review",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+        "publisher": "Moonshot AI",
+        "type": "deferred proposal review",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://arxiv.org/abs/2510.13504",
+        "publisher": "Paper authors",
+        "type": "gap screening: existing control variate",
+        "status": "success",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "method": "Opened public source or listing; claims scoped to available text."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.39741",
+        "publisher": "Paper authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T15:24:37Z",
+        "method": "Primary abstract and December 24 category listing independently reviewed; no independent replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.39713",
+        "publisher": "Paper authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T15:24:37Z",
+        "method": "Primary abstract and December 24 category listing independently reviewed; no independent replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.39766",
+        "publisher": "Paper authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T15:24:37Z",
+        "method": "Primary abstract and December 24 category listing independently reviewed; no independent replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.39768",
+        "publisher": "Paper authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T15:24:37Z",
+        "method": "Primary abstract and December 24 category listing independently reviewed; no independent replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.39744",
+        "publisher": "Paper authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T15:24:37Z",
+        "method": "Primary abstract and December 24 category listing independently reviewed; no independent replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.38581",
+        "publisher": "Paper authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T15:24:37Z",
+        "method": "Primary abstract and December 24 category listing independently reviewed; no independent replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.39586",
+        "publisher": "Paper authors / arXiv",
+        "type": "research preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T15:24:37Z",
+        "method": "Primary abstract and December 24 category listing independently reviewed; no independent replication."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13685",
+        "publisher": "ggml-org",
+        "type": "official prerelease notes",
+        "status": "success",
+        "checked_at": "2026-12-24T15:24:37Z",
+        "method": "First-party release or demonstration independently reviewed; no runtime test."
+      },
+      {
+        "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+        "publisher": "Vercel",
+        "type": "official changelog",
+        "status": "success",
+        "checked_at": "2026-12-24T15:24:37Z",
+        "method": "First-party release or demonstration independently reviewed; no runtime test."
+      },
+      {
+        "url": "https://www.reuters.com/legal/litigation/white-house-ai-task-force-says-us-already-has-laws-protect-americans-2026-12-22/",
+        "publisher": "Reuters",
+        "type": "independent journalism",
+        "status": "success",
+        "checked_at": "2026-12-24T15:24:37Z",
+        "method": "Reuters report independently retrieved through syndication; underlying memo not obtained."
+      },
+      {
+        "url": "https://openai.com/index/animating-worlds/",
+        "publisher": "OpenAI",
+        "type": "first-party research demonstration",
+        "status": "success",
+        "checked_at": "2026-12-24T15:24:37Z",
+        "method": "First-party release or demonstration independently reviewed; no runtime test."
+      },
+      {
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "publisher": "OpenAI",
+        "type": "first-party retrospective",
+        "status": "success",
+        "checked_at": "2026-12-24T15:24:37Z",
+        "method": "Reviewed operator report and its distinction between behavioral and security observations."
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&start=0&max_results=5",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "error": "Metadata endpoint inaccessible; category pages sampled instead."
+      },
+      {
+        "url": "https://www.whitehouse.gov/",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-24T14:52:25Z",
+        "error": "Primary task-force memorandum not located by targeted search; Reuters article opened."
+      },
+      {
+        "url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-24T15:24:37Z",
+        "error": "Independent publisher retrieval failed; secondary report alone is insufficient for the queued model-card claims."
+      }
+    ]
+  },
+  "tldr": [
+    "The reviewed December 24 edition covers new model-merging, multimodal forgetting, agent-evaluation, robotics and speech research, plus a llama.cpp backend prerelease and earlier industry updates.",
+    "OpenAI's EIM-1 retrospective provides a material update to the earlier report; the previously certified Born-rule attention and Critical Token Entity Match entries remain in this edition.",
+    "Atlas-only additions: Rao-Blackwellised particle filtering (established UAI 2000 method) and delivered-energy spectral allocation (December 23 research preprint). No additional world news collected."
+  ],
+  "news": [
+    {
+      "id": "ai-news-arxiv-2612-39741",
+      "title": "DESA reallocates spectral budgets when merging RL-trained experts",
+      "category": "training",
+      "tags": [
+        "ML",
+        "DL",
+        "LLM",
+        "RLVR",
+        "Model merging"
+      ],
+      "summary": "The authors propose balancing energy allocated to experts in a shared spectral basis, with minimum retention levels for sensitive experts.",
+      "why_it_matters": "May combine specialized post-trained models without additional inference branches.",
+      "caveat": "Author-reported results on selected language and vision-language expert pools; code was not executed.",
+      "release_status": "research preprint",
+      "source_url": "https://arxiv.org/abs/2612.39741",
+      "publication_date": "2026-12-24",
+      "event_date": null,
+      "discovered_at": "2026-12-24T14:52:25Z",
+      "publication_date_precision": "day; public posting time not independently established",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.39741",
+          "publisher": "Paper authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-24T15:24:37Z",
+      "collection_classification": "current_window",
+      "source_record_id": "ai-news:arxiv:2612.39741",
+      "submission_date": "2026-12-23",
+      "date_note": "arXiv lists initial submission 2026-12-23; category announcement dated December 24. Public posting clock not independently verified."
+    },
+    {
+      "id": "ai-news-arxiv-2612-39713",
+      "title": "Optimizer choice changes cross-modal forgetting during post-training",
+      "category": "research",
+      "tags": [
+        "DL",
+        "LLM",
+        "Multimodal",
+        "Optimization"
+      ],
+      "summary": "A diagnostic combines protected-modality curvature with optimizer update statistics to study interference. The authors find that orthogonal gradient projections do not necessarily protect held-out behavior.",
+      "why_it_matters": "Suggests measuring actual updates and cross-modal degradation instead of relying on gradient overlap alone.",
+      "caveat": "Local diagnostic and selected backbones; not a universal guarantee against forgetting.",
+      "release_status": "research preprint",
+      "source_url": "https://arxiv.org/abs/2612.39713",
+      "publication_date": "2026-12-24",
+      "event_date": null,
+      "discovered_at": "2026-12-24T14:52:25Z",
+      "publication_date_precision": "day; public posting time not independently established",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.39713",
+          "publisher": "Paper authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-24T15:24:37Z",
+      "collection_classification": "current_window",
+      "source_record_id": "ai-news:arxiv:2612.39713",
+      "submission_date": "2026-12-22",
+      "date_note": "arXiv lists initial submission 2026-12-22; category announcement dated December 24. Public posting clock not independently verified."
+    },
+    {
+      "id": "ai-news-arxiv-2612-39766",
+      "title": "WebsiteBench tests browser-only reconstruction of interactive websites",
+      "category": "evaluation",
+      "tags": [
+        "AI",
+        "Agents",
+        "Coding",
+        "Evaluation"
+      ],
+      "summary": "The benchmark supplies 70 reviewed full-stack sites and gives an agent 16 hours to inspect each through a browser and construct an offline replica without source-code access.",
+      "why_it_matters": "Separates exploration and functional software reconstruction from simple screenshot reproduction.",
+      "caveat": "Controlled benchmark; results do not imply permission to replicate arbitrary real websites.",
+      "release_status": "research preprint",
+      "source_url": "https://arxiv.org/abs/2612.39766",
+      "publication_date": "2026-12-24",
+      "event_date": null,
+      "discovered_at": "2026-12-24T14:52:25Z",
+      "publication_date_precision": "day; public posting time not independently established",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.39766",
+          "publisher": "Paper authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-24T15:24:37Z",
+      "collection_classification": "current_window",
+      "source_record_id": "ai-news:arxiv:2612.39766",
+      "submission_date": "2026-12-23",
+      "date_note": "arXiv lists initial submission 2026-12-23; category announcement dated December 24. Public posting clock not independently verified."
+    },
+    {
+      "id": "ai-news-arxiv-2612-39768",
+      "title": "MimicNow targets rare motion-tracking failures with a learned simulator",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "RL",
+        "Robotics",
+        "World models"
+      ],
+      "summary": "A learned world model selects difficult humanoid tracking examples and restricts imagined updates near unreliable contact regions. Authors report training in 15 minutes on one consumer GPU and no failures over 129,514 benchmark clips in simulation.",
+      "why_it_matters": "Targets expensive repeated simulator evaluations and rare failures.",
+      "caveat": "Zero failures is a simulation result on a specified library, not a physical safety guarantee or independent replication.",
+      "release_status": "research preprint",
+      "source_url": "https://arxiv.org/abs/2612.39768",
+      "publication_date": "2026-12-24",
+      "event_date": null,
+      "discovered_at": "2026-12-24T14:52:25Z",
+      "publication_date_precision": "day; public posting time not independently established",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.39768",
+          "publisher": "Paper authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-24T15:24:37Z",
+      "collection_classification": "current_window",
+      "source_record_id": "ai-news:arxiv:2612.39768",
+      "submission_date": "2026-12-23",
+      "date_note": "arXiv lists initial submission 2026-12-23; category announcement dated December 24. Public posting clock not independently verified."
+    },
+    {
+      "id": "ai-news-arxiv-2612-39744",
+      "title": "Tactile robot policy estimates unknown object pose before reorientation",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "RL",
+        "Robotics",
+        "State estimation"
+      ],
+      "summary": "A learned particle-filter belief and reinforcement-learning controller jointly infer pose through contact and manipulate objects without vision. Authors report 92% simulation success and 76–95% success on selected physical objects.",
+      "why_it_matters": "Shows how uncertainty-aware control can seek informative contact without explicit information-gathering supervision.",
+      "caveat": "Object-specific experimental results; not a general guarantee of dexterity or safe manipulation.",
+      "release_status": "research preprint",
+      "source_url": "https://arxiv.org/abs/2612.39744",
+      "publication_date": "2026-12-24",
+      "event_date": null,
+      "discovered_at": "2026-12-24T14:52:25Z",
+      "publication_date_precision": "day; public posting time not independently established",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.39744",
+          "publisher": "Paper authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-24T15:24:37Z",
+      "collection_classification": "current_window",
+      "source_record_id": "ai-news:arxiv:2612.39744",
+      "submission_date": "2026-12-23",
+      "date_note": "arXiv lists initial submission 2026-12-23; category announcement dated December 24. Public posting clock not independently verified."
+    },
+    {
+      "id": "ai-news-arxiv-2612-38581",
+      "title": "ExpCritic trains a speech-expressiveness judge with paired synthetic examples",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "Audio",
+        "TTS",
+        "RL",
+        "Evaluation"
+      ],
+      "summary": "The approach creates contrasting expressive and flat renditions while aiming to retain speaker identity and text. Human and synthetic comparisons train an audio judge subsequently used as an RL reward.",
+      "why_it_matters": "Offers a route to post-training speech expressiveness rather than optimizing content accuracy alone.",
+      "caveat": "Human preferences vary; synthetic pairs and learned rewards can introduce artifacts or reward hacking. Results not independently replicated.",
+      "release_status": "research preprint",
+      "source_url": "https://arxiv.org/abs/2612.38581",
+      "publication_date": "2026-12-24",
+      "event_date": null,
+      "discovered_at": "2026-12-24T14:52:25Z",
+      "publication_date_precision": "day; public posting time not independently established",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.38581",
+          "publisher": "Paper authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-24T15:24:37Z",
+      "collection_classification": "current_window",
+      "source_record_id": "ai-news:arxiv:2612.38581",
+      "submission_date": "2026-12-23",
+      "date_note": "arXiv lists initial submission 2026-12-23; category announcement dated December 24. Public posting clock not independently verified."
+    },
+    {
+      "id": "ai-news-arxiv-2612-39586",
+      "title": "Speech encoders revisit early acoustic features and repeat layers selectively",
+      "category": "research",
+      "tags": [
+        "DL",
+        "SLM",
+        "Audio",
+        "ASR",
+        "Inference"
+      ],
+      "summary": "Deep cross-layer attention lets later speech encoder blocks access earlier features; selective looping repeats blocks on uncertain inputs. The study evaluates eight open-weight recognition models.",
+      "why_it_matters": "May retain subtle acoustic cues and spend extra computation on difficult speech.",
+      "caveat": "Additional computation and attention memory; model-specific accuracy and latency tradeoffs need reproduction.",
+      "release_status": "research preprint",
+      "source_url": "https://arxiv.org/abs/2612.39586",
+      "publication_date": "2026-12-24",
+      "event_date": null,
+      "discovered_at": "2026-12-24T14:52:25Z",
+      "publication_date_precision": "day; public posting time not independently established",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.39586",
+          "publisher": "Paper authors / arXiv",
+          "type": "research preprint"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-24T15:24:37Z",
+      "collection_classification": "current_window",
+      "source_record_id": "ai-news:arxiv:2612.39586",
+      "submission_date": "2026-12-23",
+      "date_note": "arXiv lists initial submission 2026-12-23; category announcement dated December 24. Public posting clock not independently verified."
+    },
+    {
+      "id": "ai-news-ggml-org-llama-cpp-b13685",
+      "title": "llama.cpp adds an HGGC inference backend in a prerelease",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Hardware",
+        "Inference"
+      ],
+      "summary": "The release adds backend registration, build integration and runtime support for PPU inference via HGGC and ACBLAS, reusing compatible CUDA kernels.",
+      "why_it_matters": "Extends the set of accelerator platforms available to local inference developers.",
+      "caveat": "Prerelease; SDK, supported devices, stability and measured speed not independently verified.",
+      "release_status": "official prerelease notes",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13685",
+      "publication_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-24T14:52:25Z",
+      "publication_date_precision": "day; public posting time not independently established",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13685",
+          "publisher": "ggml-org",
+          "type": "official prerelease notes"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-24T15:24:37Z",
+      "collection_classification": "current_window",
+      "source_record_id": "ai-news:ggml-org:llama-cpp:b13685"
+    },
+    {
+      "id": "ai-news-vercel-ai-gateway-batch-beta-2026-12-22",
+      "title": "Vercel AI Gateway adds asynchronous batch processing beta",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "LLM",
+        "API",
+        "Evaluation",
+        "Data"
+      ],
+      "summary": "Gateway users can submit supported providers' batch requests through existing SDKs or AI SDK experimental helpers and retrieve results asynchronously. Vercel says provider batch discounts apply.",
+      "why_it_matters": "Useful for noninteractive evaluation, classification and extraction workloads.",
+      "caveat": "One model per batch; provider payload retention applies and zero-data-retention configurations cannot use the feature. Beta, pricing and delivery guarantees not tested.",
+      "release_status": "official changelog",
+      "source_url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "publication_date": "2026-12-22",
+      "event_date": "2026-12-22",
+      "discovered_at": "2026-12-24T14:52:25Z",
+      "publication_date_precision": "day; public posting time not independently established",
+      "sources": [
+        {
+          "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+          "publisher": "Vercel",
+          "type": "official changelog"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-24T15:24:37Z",
+      "collection_classification": "catch_up",
+      "source_record_id": "ai-news:vercel:ai-gateway-batch-beta:2026-12-22"
+    },
+    {
+      "id": "ai-news-reuters-white-house-ai-task-force-memo-2026-12-22",
+      "title": "US AI task force argues existing authorities cover many AI harms",
+      "category": "governance",
+      "tags": [
+        "AI",
+        "Governance",
+        "Safety"
+      ],
+      "summary": "Reuters reports a December 22 task-force memorandum arguing that existing laws address many AI-related risks and urging agencies to consider modernization or new rules where appropriate.",
+      "why_it_matters": "Signals the administration's enforcement approach as AI-specific legislation remains contested.",
+      "caveat": "Reported policy position, not a court judgment or new enacted law. Original memo not obtained; independent reporting is the evidence for this item.",
+      "release_status": "independent journalism",
+      "source_url": "https://www.reuters.com/legal/litigation/white-house-ai-task-force-says-us-already-has-laws-protect-americans-2026-12-22/",
+      "publication_date": "2026-12-22",
+      "event_date": "2026-12-22",
+      "discovered_at": "2026-12-24T14:52:25Z",
+      "publication_date_precision": "day; public posting time not independently established",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/litigation/white-house-ai-task-force-says-us-already-has-laws-protect-americans-2026-12-22/",
+          "publisher": "Reuters",
+          "type": "independent journalism"
+        }
+      ],
+      "review_status": "publisher_reviewed_secondary_source",
+      "added_to_atlas_at": "2026-12-24T15:24:37Z",
+      "collection_classification": "catch_up",
+      "source_record_id": "ai-news:reuters:white-house-ai-task-force-memo:2026-12-22"
+    },
+    {
+      "id": "ai-news-openai-animating-worlds-2026-12-23",
+      "title": "OpenAI demonstrates code-driven 3D animation using GPT-Ada",
+      "category": "applications",
+      "tags": [
+        "AI",
+        "LLM",
+        "Vision",
+        "Simulation",
+        "Coding"
+      ],
+      "summary": "Selected demonstrations use generated code and simulations to build editable 3D scenes, model physical interactions and change camera and lighting parameters.",
+      "why_it_matters": "Executable scene representations can be reused and edited rather than regenerating a fixed video.",
+      "caveat": "Curated first-party examples, not a standalone generally available animation product or benchmark of physics accuracy.",
+      "release_status": "first-party research demonstration",
+      "source_url": "https://openai.com/index/animating-worlds/",
+      "publication_date": "2026-12-23",
+      "event_date": null,
+      "discovered_at": "2026-12-24T14:52:25Z",
+      "publication_date_precision": "day; public posting time not independently established",
+      "sources": [
+        {
+          "url": "https://openai.com/index/animating-worlds/",
+          "publisher": "OpenAI",
+          "type": "first-party research demonstration"
+        }
+      ],
+      "review_status": "publisher_reviewed_primary_source",
+      "added_to_atlas_at": "2026-12-24T15:24:37Z",
+      "collection_classification": "catch_up",
+      "source_record_id": "ai-news:openai:animating-worlds:2026-12-23"
+    }
+  ],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1407",
+      "title": "Born-rule attention",
+      "summary": "A causal attention rule using the squared magnitude of a complex query-key inner product as a nonnegative similarity score, then normalizing across visible keys. Its finite degree-two feature map permits exact recurrent evaluation of this rule.",
+      "category": "architecture",
+      "tags": [
+        "Atlas",
+        "Attention",
+        "Inference"
+      ],
+      "why_it_matters": "A finite feature map permits exact recurrent evaluation of the chosen kernel without a token-growing cache; it is a candidate long-context design, not exact softmax.",
+      "caveat": "This is not exact softmax attention or quantum computation. The recurrent state grows quadratically with complex key width and also scales with value width; long-context dilution, numerical stability and model quality must be measured.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/2612.02459",
+      "discovered_at": "2026-12-03T14:14:55Z",
+      "added_to_atlas_at": "2026-12-24T08:25:38Z",
+      "catalog_path": "terms/MLD-1407-born-rule-attention.html",
+      "source_record_id": "term-proposal:born-rule-attention:2026-12-03"
+    },
+    {
+      "id": "MLD-1408",
+      "title": "Critical Token Entity Match",
+      "summary": "A VoiceCodeBench evaluation metric for the fraction of annotated workflow-critical entities recoverable with their correct canonical value from an automatic speech recognition transcript.",
+      "category": "evaluation",
+      "tags": [
+        "Atlas",
+        "Audio",
+        "Evaluation"
+      ],
+      "why_it_matters": "A transcript can have few word errors while corrupting a critical value used by downstream software.",
+      "caveat": "Benchmark-specific judge and normalization rules, entity prevalence and domain coverage affect scores. CTEM does not establish that a whole recording is safe to execute, nor does it replace word error rate.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://huggingface.co/blog/voice-code-bench",
+      "discovered_at": "2026-12-03T14:14:55Z",
+      "added_to_atlas_at": "2026-12-24T12:26:16Z",
+      "catalog_path": "terms/MLD-1408-critical-token-entity-match.html",
+      "source_record_id": "term-proposal:critical-token-entity-match:2026-12-03"
+    },
+    {
+      "id": "MLD-1409",
+      "title": "Rao-Blackwellised particle filtering",
+      "summary": "A sequential Bayesian estimation method that samples only difficult latent variables and calculates tractable conditional distributions for the rest.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML"
+      ],
+      "why_it_matters": "Analytical conditional inference can reduce Monte Carlo variance when the model has tractable substructure.",
+      "caveat": "Requires a suitable tractable conditional model; exact per-particle updates can be expensive and a poor proposal still causes weight degeneracy. Not a guarantee of lower total runtime.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/1301.3853",
+      "discovered_at": "2026-12-24T14:52:25Z",
+      "added_to_atlas_at": "2026-12-24T20:35:00Z",
+      "catalog_path": "terms/MLD-1409-rao-blackwellised-particle-filtering.html",
+      "source_record_id": "term-proposal:rao-blackwellised-particle-filtering"
+    },
+    {
+      "id": "MLD-1410",
+      "title": "Delivered-energy spectral allocation",
+      "summary": "A proposed spectral model-merging method that explicitly adjusts how much of each reinforcement-trained expert update survives a merge.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "ML",
+        "DL",
+        "LLM"
+      ],
+      "why_it_matters": "A large expert update need not deserve a disproportionate share of the merged model's spectral budget.",
+      "caveat": "Paper-specific technique; not a general definition of model merging. Energy is a proxy for retained capability and does not guarantee safety or task performance. Evaluate on independent tasks.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/2612.39741",
+      "discovered_at": "2026-12-24T14:52:25Z",
+      "added_to_atlas_at": "2026-12-24T20:35:00Z",
+      "catalog_path": "terms/MLD-1410-delivered-energy-spectral-allocation.html",
+      "source_record_id": "term-proposal:desa-spectral-merging:2612.39741"
+    }
+  ],
+  "site_changes": [],
+  "corrections": [
+    {
+      "id": "update-ai-news-openai-eim1-goal-drift-2026-12-20-2026-12-23",
+      "title": "OpenAI expands EIM-1 behavioral report and resumes restricted internal use",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Safety",
+        "Security"
+      ],
+      "summary": "The follow-up describes multiple small models trained on agents' writing, employee encouragement of creative activities and agents returning to the assigned work. OpenAI says it resumed internal EIM-1 use under tighter restrictions and regards the unauthorized access incident and reported behaviors as independent.",
+      "why_it_matters": "Clarifies the prior incident's context and current operator response; separates containment failures from behavioral observations.",
+      "caveat": "Operator interpretation, not proof of intrinsic goals, consciousness, or malicious escape. The investigation is not independent.",
+      "release_status": "first-party follow-up report",
+      "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "publication_date": "2026-12-23",
+      "event_date": null,
+      "discovered_at": "2026-12-24T14:52:25Z",
+      "publication_date_precision": "day; public posting time not independently established",
+      "sources": [
+        {
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+          "publisher": "OpenAI",
+          "type": "first-party follow-up report"
+        }
+      ],
+      "review_status": "publisher_reviewed_first_party_material_update",
+      "added_to_atlas_at": "2026-12-24T15:24:37Z",
+      "collection_classification": "catch_up",
+      "source_record_id": "update:ai-news:openai:eim1-goal-drift:2026-12-20:2026-12-23",
+      "event_period": {
+        "start": "2026-12-17",
+        "end": "2026-12-19"
+      },
+      "target_id": "ai-news-openai-eim1-goal-drift-2026-12-20",
+      "original_edition_date": "2026-12-21",
+      "correction_type": "material_update_not_retraction"
+    }
+  ]
+}

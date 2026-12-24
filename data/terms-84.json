@@ -1,0 +1,40 @@
+[
+  {
+    "id": "MLD-1410",
+    "term": "Delivered-energy spectral allocation",
+    "definition": "A proposed spectral model-merging method that explicitly adjusts how much of each reinforcement-trained expert update survives a merge.",
+    "topic": "Model training and optimization",
+    "example": "Combine math and visual reasoning variants trained from a common backbone, balancing retained update energy so that one expert does not dominate simply because its parameter delta has larger magnitude.",
+    "caveat": "Paper-specific technique; not a general definition of model merging. Energy is a proxy for retained capability and does not guarantee safety or task performance. Evaluate on independent tasks.",
+    "level": "Intermediate",
+    "reference_url": "https://arxiv.org/abs/2612.39741",
+    "notes": "New to Atlas; paper-specific emerging method submitted December 23, 2026. Reported results have not been independently reproduced.",
+    "aliases": [
+      "DESA (model merging)"
+    ],
+    "tags": [
+      "ML",
+      "DL",
+      "LLM"
+    ],
+    "stages": [
+      "Training",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0759",
+      "MLD-1210",
+      "MLD-1125",
+      "MLD-1047"
+    ],
+    "related": [
+      "Model merging",
+      "Task vector",
+      "Singular value decomposition",
+      "RLVR"
+    ],
+    "source_ids": [
+      "DESA-ZHAO-2026"
+    ]
+  }
+]
