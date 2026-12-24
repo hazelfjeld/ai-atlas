@@ -5819,5 +5819,49 @@
         "https://arxiv.org/abs/2612.02459"
       ]
     ]
+  },
+  "MLD-1408": {
+    "reviewed_on": "2026-12-24",
+    "prerequisites": [
+      "MLD-0078",
+      "MLD-0386",
+      "MLD-1333"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "VoiceCodeBench measures whether a transcript preserves the values that downstream software must use, rather than giving every word equal importance. CTEM is the fraction of annotated target entities recovered with the correct canonical meaning. The original paper and the leaderboard use different expansions of the same acronym."
+      ],
+      [
+        "How it works",
+        "Run the speech recognizer on the audio and compare the resulting transcript against the annotated reference entities using a specified verifier and normalization policy. Each target receives one match or no match. Divide the total matches by the total target entities. Formatting variations can count if the same value is unambiguously recoverable; punctuation and case must be preserved when they change the value. The December 2 leaderboard uses a pinned Qwen3.8-27B judge."
+      ],
+      [
+        "When to use it",
+        "Use alongside word error rate when an ASR-backed workflow passes identifiers, file paths, numerical values, email addresses or commands to another system. The benchmark authors report 300 English workplace clips with 1,482 annotated values; these are a diagnostic evaluation, not a general training corpus."
+      ],
+      [
+        "Worked example",
+        "Suppose three clips have target entity counts of 2, 1 and 3. The recognizer recovers 2, 0 and 2, respectively. CTEM is (2+0+2)/(2+1+3) = 4/6 = 66.7%. Only the first clip has all its entities correct, so strict segment-level Task Success Rate is 1/3 = 33.3%. A low word error rate does not guarantee either result."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "A judge can incorrectly accept or reject recoverable values. Entity mix, recording conditions and normalization policies affect comparability. A value-level average weights recordings with more entities more heavily; report strict segment success and per-type breakdowns alongside CTEM. High CTEM is not a safety guarantee for tool execution. The paper and leaderboard are different evaluation releases; avoid combining their scores without matching the judge, dataset revision and protocol."
+      ],
+      [
+        "How to evaluate",
+        "Pin the dataset, recognizer configuration, judge model, rubric and normalization code. Audit a sample of judge decisions against humans, include separator-sensitive and ambiguous values, and report CTEM, word error rate and all-entity segment success separately. For deployment, add domain-specific tests and confirmation or validation for consequential tool arguments."
+      ]
+    ],
+    "citations": [
+      [
+        "Baumgartner et al. (2026) — VoiceCodeBench: Evaluating Exact Structured-Token Recovery in Automatic Speech Recognition",
+        "https://arxiv.org/abs/2608.28916"
+      ],
+      [
+        "Hugging Face / Besimple (December 2, 2026) — Voice Code Bench joins the Open ASR Leaderboard",
+        "https://huggingface.co/blog/voice-code-bench"
+      ]
+    ]
   }
 }

@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 309,
-    "terms": 1407,
+    "terms": 1408,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -761,6 +761,13 @@
         "sha256": "fdfea9e79d38c9dcec096f5a49bce510bea1b0ea143758e7f543ec889df8aa2e",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-82.json",
+        "bytes": 1626,
+        "sha256": "2caf77d574a7d8530fdb01375ed0093395c99452b266597138745bf4827b9478",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -772,8 +779,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 62146,
-      "sha256": "402013ba55d78053da267d87f1a4a074a5ab1b5a686a7499460069d33d220060"
+      "bytes": 62875,
+      "sha256": "df256aa24455fce0779e01c2e37a49cb56c3ad640ffaf4f10804f740226182a7"
     },
     {
       "path": "data/technology-sources.json",
@@ -828,10 +835,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1407,
-    "linked_term_count": 1407,
-    "detailed_page_count": 119,
-    "editorially_reviewed_guide_count": 119,
+    "imported_term_count": 1408,
+    "linked_term_count": 1408,
+    "detailed_page_count": 120,
+    "editorially_reviewed_guide_count": 120,
     "reviewed_on": "2026-12-24",
     "page_manifest": "terms/manifest.json"
   },
@@ -1347,6 +1354,13 @@
         "date_added": "2026-12-24",
         "source_checked_on": "2026-12-24",
         "review_scope": "Original December 3 staging SHA-256 and 43,029 bytes independently matched; primary preprint abstract and method reviewed. Candidate regression requires canonical and alias uniqueness across entire catalog; no independent empirical replication. Pending generated and production verification."
+      },
+      {
+        "id": "MLD-1408",
+        "source_proposal_id": "term-proposal:critical-token-entity-match:2026-12-03",
+        "date_added": "2026-12-24",
+        "source_checked_on": "2026-12-24",
+        "review_scope": "Exact December 3 source batch SHA-256 and 43,029 bytes matched; all 1,407 existing canonical names and aliases screened against the four proposed names in the exact pre-certification catalog snapshot (unchanged by certification). Primary paper and leaderboard reviewed; no independent empirical replication. Pending generated and production verification."
       }
     ]
   }

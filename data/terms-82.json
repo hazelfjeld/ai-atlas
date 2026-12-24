@@ -1,0 +1,43 @@
+[
+  {
+    "id": "MLD-1408",
+    "term": "Critical Token Entity Match",
+    "definition": "A VoiceCodeBench evaluation metric for the fraction of annotated workflow-critical entities recoverable with their correct canonical value from an automatic speech recognition transcript.",
+    "topic": "Evaluation metrics and uncertainty",
+    "example": "A transcript with three target values that preserves two, but changes a product code, has CTEM of 2/3 (66.7%); its word error rate may still be low.",
+    "caveat": "Benchmark-specific judge and normalization rules, entity prevalence and domain coverage affect scores. CTEM does not establish that a whole recording is safe to execute, nor does it replace word error rate.",
+    "level": "Intermediate",
+    "reference_url": "https://huggingface.co/blog/voice-code-bench",
+    "notes": "New to Atlas, not newly invented. The original paper calls it Canonical Token/Entity Match; the December leaderboard calls it Critical Token Entity Match. Compare results only under a documented scoring protocol and judge version.",
+    "aliases": [
+      "Canonical Token/Entity Match",
+      "CTEM",
+      "Entity Match (Voice Code Bench)"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "Audio",
+      "Multimodal"
+    ],
+    "stages": [
+      "Evaluation",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0078",
+      "MLD-0386",
+      "MLD-1333"
+    ],
+    "related": [
+      "Automatic speech recognition",
+      "Exact match",
+      "Word error rate"
+    ],
+    "source_ids": [
+      "VOICECODEBENCH-BAUMGARTNER-2026",
+      "VOICECODEBENCH-HF-2026"
+    ]
+  }
+]

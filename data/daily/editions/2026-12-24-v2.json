@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-24",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-24T12:26:16Z",
+  "coverage": {
+    "start": "2026-12-24T08:25:38Z",
+    "end": "2026-12-24T12:26:16Z",
+    "status": "partial",
+    "note": "Catalog-only editorial publication from deferred December 3 proposals. No December 24 news collection was performed; absence of news does not imply no developments.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/2612.02459",
+        "publisher": "Research author / arXiv",
+        "type": "primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T08:25:38Z",
+        "method": "Abstract and method checked; submission and manuscript dates differ; empirical results not independently replicated."
+      },
+      {
+        "url": "https://arxiv.org/abs/2608.28916",
+        "publisher": "VoiceCodeBench authors / arXiv",
+        "type": "primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-24T12:26:16Z",
+        "method": "Abstract and metric definition checked; empirical results not independently replicated."
+      },
+      {
+        "url": "https://huggingface.co/blog/voice-code-bench",
+        "publisher": "Hugging Face / Besimple",
+        "type": "official benchmark announcement",
+        "status": "success",
+        "checked_at": "2026-12-24T12:26:16Z",
+        "method": "Metric description and pinned judge checked; empirical results not independently replicated."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds Critical Token Entity Match, a measure of exact workflow-critical value recovery in speech recognition, alongside the earlier Born-rule attention guide.",
+    "This is a catalog-only update; the December 24 news collection remains pending."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1407",
+      "title": "Born-rule attention",
+      "summary": "A causal attention rule using the squared magnitude of a complex query-key inner product as a nonnegative similarity score, then normalizing across visible keys. Its finite degree-two feature map permits exact recurrent evaluation of this rule.",
+      "category": "architecture",
+      "tags": [
+        "Atlas",
+        "Attention",
+        "Inference"
+      ],
+      "why_it_matters": "A finite feature map permits exact recurrent evaluation of the chosen kernel without a token-growing cache; it is a candidate long-context design, not exact softmax.",
+      "caveat": "This is not exact softmax attention or quantum computation. The recurrent state grows quadratically with complex key width and also scales with value width; long-context dilution, numerical stability and model quality must be measured.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/2612.02459",
+      "discovered_at": "2026-12-03T14:14:55Z",
+      "added_to_atlas_at": "2026-12-24T08:25:38Z",
+      "catalog_path": "terms/MLD-1407-born-rule-attention.html",
+      "source_record_id": "term-proposal:born-rule-attention:2026-12-03"
+    },
+    {
+      "id": "MLD-1408",
+      "title": "Critical Token Entity Match",
+      "summary": "A VoiceCodeBench evaluation metric for the fraction of annotated workflow-critical entities recoverable with their correct canonical value from an automatic speech recognition transcript.",
+      "category": "evaluation",
+      "tags": [
+        "Atlas",
+        "Audio",
+        "Evaluation"
+      ],
+      "why_it_matters": "A transcript can have few word errors while corrupting a critical value used by downstream software.",
+      "caveat": "Benchmark-specific judge and normalization rules, entity prevalence and domain coverage affect scores. CTEM does not establish that a whole recording is safe to execute, nor does it replace word error rate.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://huggingface.co/blog/voice-code-bench",
+      "discovered_at": "2026-12-03T14:14:55Z",
+      "added_to_atlas_at": "2026-12-24T12:26:16Z",
+      "catalog_path": "terms/MLD-1408-critical-token-entity-match.html",
+      "source_record_id": "term-proposal:critical-token-entity-match:2026-12-03"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}
