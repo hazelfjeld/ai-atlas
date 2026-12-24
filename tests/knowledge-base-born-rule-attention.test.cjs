@@ -29,3 +29,10 @@ test('Born kernel matrix-feature recurrence reproduces a phase-sensitive causal 
  const contract=M=>q.flatMap((_,i)=>q.map((_,j)=>mul(rho(q)[i][j],M[j][i]))).reduce(add,[0,0]);
  assert.deepEqual(sum,[4,2,0]);assert.ok(Math.abs(contract(state(values))[0]/contract(state([1,1,1]))[0]-direct)<1e-12);
 });
+
+test('Certified catalog-only edition has a script-free shortcut without relabeling news',()=>{
+ const idx=read('data/daily/index.json'),r=read('data/daily/published-batches.json').receipts.find(x=>x.batch_id==='catalog-publication-20261224-born-attention'),html=fs.readFileSync('whats-new.html','utf8');
+ assert.ok(r.production_verified_at);assert.equal(r.production_verified_revision,1);assert.equal(r.production_commit,'5cc0a3529336b24bf8b3571d25ed5f71b2d68c0e');assert.ok(Date.parse(idx.last_successful_publish_at)>=Date.parse(r.production_verified_at));
+ const fallback=html.match(/<section class="site-static-fallback" id="scriptfree-daily-archive"[\s\S]*?<\/section>/)?.[0];assert.ok(fallback);assert.ok(fallback.includes('data/daily/editions/2026-12-24-v1.json')||Date.parse(idx.last_successful_publish_at)>Date.parse(r.production_verified_at));
+ if(idx.editions.at(-1).date==='2026-12-24'&&idx.editions.at(-1).revision===1){assert.match(fallback,/data-edition-date="2026-12-23"/);assert.ok(fallback.includes('href="data/daily/editions/2026-12-24-v1.json">December 24, 2026 · reviewed edition JSON</a>'));assert.deepEqual(read('data/daily/editions/2026-12-24-v1.json').news,[]);}
+});
