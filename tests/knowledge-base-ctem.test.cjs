@@ -28,3 +28,9 @@ test('CTEM source and collection boundaries survive archive revision and certifi
  assert.equal(after.terms.at(-1).discovered_at,'2026-12-03T14:14:55Z');assert.ok(prev.production_verified_at);
  if(idx.editions.at(-1).date==='2026-12-24'&&idx.editions.at(-1).revision===2&&!r.production_verified_at)assert.equal(idx.last_successful_publish_at,prev.production_verified_at);
 });
+
+test('Certified CTEM revision is reachable without JavaScript and preserves news dating',()=>{
+ const idx=read('data/daily/index.json'),r=read('data/daily/published-batches.json').receipts.find(x=>x.batch_id==='catalog-publication-20261224-ctem'),html=fs.readFileSync('whats-new.html','utf8');
+ assert.ok(r.production_verified_at);assert.equal(r.production_verified_revision,2);assert.equal(r.production_commit,'110e01e55fdd37618e1f6033cdbd88990c961cc7');assert.ok(Date.parse(idx.last_successful_publish_at)>=Date.parse(r.production_verified_at));
+ if(idx.editions.at(-1).date==='2026-12-24'&&idx.editions.at(-1).revision===2){const fallback=html.match(/<section class="site-static-fallback" id="scriptfree-daily-archive"[\s\S]*?<\/section>/)?.[0];assert.ok(fallback);assert.match(fallback,/data-edition-date="2026-12-23"/);assert.ok(fallback.includes('href="data/daily/editions/2026-12-24-v2.json">December 24, 2026 · reviewed edition JSON</a>'));assert.deepEqual(read('data/daily/editions/2026-12-24-v2.json').news,[]);}
+});
