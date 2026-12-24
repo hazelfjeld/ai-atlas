@@ -386,7 +386,7 @@
   },
   "MLD-0078": {
     "path": "terms/MLD-0078-automatic-speech-recognition.html",
-    "sha256": "968f496e75cffb1d63e6f05871a97104a3b52d927e14771921f5f324184b1df5",
+    "sha256": "13ed62d30a18cd872710cda2f39f2800751d6ad7fc268aa66e97d0330ffc4b06",
     "expanded": false
   },
   "MLD-0079": {
@@ -1926,7 +1926,7 @@
   },
   "MLD-0386": {
     "path": "terms/MLD-0386-exact-match.html",
-    "sha256": "dec1dad8ff5ef9d921215196612ab7253ea9857ab0031048666a4904168c3afb",
+    "sha256": "d495390e50c7b33ff23f4ad6023a7ee932498ea19a66a2b51751f33421b0bfdc",
     "expanded": true
   },
   "MLD-0387": {
@@ -6661,7 +6661,7 @@
   },
   "MLD-1333": {
     "path": "terms/MLD-1333-word-error-rate.html",
-    "sha256": "ea5161d478c52a10b699473e5c0e472f4a9f3a34a9f2593de24c7b99eb07ea02",
+    "sha256": "02318616d8572a24a96412dbfd0bc86c1b517a0ad70de2ab0e9ee1ffdda22f11",
     "expanded": false
   },
   "MLD-1334": {
@@ -7032,6 +7032,11 @@
   "MLD-1407": {
     "path": "terms/MLD-1407-born-rule-attention.html",
     "sha256": "b5279b52a5e3beb3de53cc12ae2df17ff93d5ef1652ceb82fda0669407690f76",
+    "expanded": true
+  },
+  "MLD-1408": {
+    "path": "terms/MLD-1408-critical-token-entity-match.html",
+    "sha256": "c1559b3a4625f5eae70a8c93ee9d24d04c0fcdf91faffe75951cb77a84d5f347",
     "expanded": true
   }
 }
