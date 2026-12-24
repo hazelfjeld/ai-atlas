@@ -1482,5 +1482,12 @@
     "url": "https://epubs.siam.org/doi/book/10.1137/1.9781611970319",
     "kind": "Author methodological monograph",
     "review_status": "Bibliographic and chapter listing checked 2026-12-23"
+  },
+  {
+    "id": "ECP-LIN-2026",
+    "title": "When World Models Stall: Execution-Conditioned Planning in Latent Space",
+    "url": "https://arxiv.org/abs/2612.37206",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-23; primary abstract checked, reported results not independently replicated"
   }
 ]
