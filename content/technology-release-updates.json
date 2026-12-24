@@ -40,6 +40,25 @@
         "source_batch_id": "atlas-daily-20261222-143920z-source-review-a",
         "source_batch_sha256": "be32ce71f7a5cc174b1e2d4ae033c851fb9141108f56b97df6b43eae804c8301"
       }
+    ],
+    "TECH-0148": [
+      {
+        "version": "b13685 — HGGC backend",
+        "published_at": "2026-12-24",
+        "reviewed_on": "2026-12-24",
+        "summary": "The llama.cpp prerelease adds a PPU inference backend using HGGC and ACBLAS. It reuses CUDA kernels with vendor-specific dispatch and fallback paths. This broadens potential accelerator choices, not guaranteed compatibility or speed.",
+        "compatibility": "Requires supported PPU hardware, the HGGC/ACBLAS SDK and an appropriate build configuration; the release notes require CMake 3.20 for HGGC. Verify driver and SDK versions and build on the target device.",
+        "status_note": "GitHub marks b13685 as a prerelease. A supported device or ready-made HGGC binary was not independently verified; check the project's current documentation and vendor SDK terms.",
+        "caveat": "No HGGC build, device run, benchmark or license audit was performed. Measure model compatibility, output agreement, memory, throughput and latency against a supported existing backend before adopting it.",
+        "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13685",
+        "evidence_level": "First-party GitHub prerelease notes reviewed; performance claims not reproduced",
+        "review_status": "primary_release_notes_reviewed_not_reproduced",
+        "publication_kind": "software_release",
+        "source_publisher": "ggml-org",
+        "site_addition_date": "2026-12-24",
+        "source_batch_id": "atlas-daily-20261224-145225z-source-review-a",
+        "source_batch_sha256": "f2252f5233a8b6e56eef47f753b9ca0906b3b1b630747a8f56bda76eb63df77b"
+      }
     ]
   }
 }

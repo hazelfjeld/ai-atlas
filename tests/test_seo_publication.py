@@ -137,12 +137,12 @@ class SEOPublication(unittest.TestCase):
         import hashlib
         from urllib.parse import urlsplit
         blob = (ROOT / 'content/technology-release-updates.json').read_bytes()
-        self.assertEqual(len(blob), 3883)
-        self.assertEqual(hashlib.sha256(blob).hexdigest(), '96ec5c2d0d7aedc156a4e71252cdfe52997eeb39460f9c3c6a42399f8861342d')
+        self.assertEqual(len(blob), 5533)
+        self.assertEqual(hashlib.sha256(blob).hexdigest(), '47e7186fe9e4127cb9ec581e56d72b896dd95a71bb8b8dcc98337e7a110c2d36')
         overlay = json.loads(blob)
         self.assertEqual(overlay['schema'], 1)
         original = {r['id'] for r in rows('technologies')}
-        self.assertEqual(set(overlay['updates']), {'TECH-0288', 'TECH-0006'})
+        self.assertEqual(set(overlay['updates']), {'TECH-0288', 'TECH-0006', 'TECH-0148'})
         self.assertLessEqual(set(overlay['updates']), original)
         for updates in overlay['updates'].values():
             versions = [u['version'] for u in updates]
