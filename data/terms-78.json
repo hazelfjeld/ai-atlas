@@ -1,0 +1,43 @@
+[
+  {
+    "id": "MLD-1404",
+    "term": "Jackknife resampling",
+    "definition": "A resampling method for estimating bias and variance of a statistic by systematically leaving observations out.",
+    "topic": "Statistics and experimental design",
+    "example": "For the sample [2,4,6], leave-one-out means are 5,4,3. The jackknife variance estimate for the mean is 4/3, giving standard error about 1.155.",
+    "caveat": "The standard delete-one formula assumes independent sampling and can perform poorly for nonsmooth statistics or dependent data. It is not the same goal as leave-one-out cross-validation, which estimates predictive performance.",
+    "level": "Intermediate",
+    "reference_url": "https://doi.org/10.1214/aos/1176344552",
+    "notes": "New to Atlas; established statistical method, not a December 2026 invention. The classic delete-one jackknife is distinct from predictive leave-one-out cross-validation.",
+    "aliases": [
+      "Jackknife",
+      "Delete-one jackknife",
+      "Quenouille–Tukey jackknife"
+    ],
+    "tags": [
+      "AI",
+      "ML"
+    ],
+    "stages": [
+      "Theory",
+      "Evaluation",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0132",
+      "MLD-0642",
+      "MLD-1026",
+      "MLD-1298"
+    ],
+    "related": [
+      "Bootstrap",
+      "Leave-one-out cross-validation",
+      "Resampling",
+      "Variance"
+    ],
+    "source_ids": [
+      "JACKKNIFE-EFRON-1979",
+      "JACKKNIFE-EFRON-1982"
+    ]
+  }
+]

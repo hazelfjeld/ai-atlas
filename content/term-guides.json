@@ -5650,5 +5650,50 @@
         "https://docs.amd.com/r/en-US/57300-ZenDNN-user-guide/Weight-Only-Quantization-W4A16"
       ]
     ]
+  },
+  "MLD-1404": {
+    "reviewed_on": "2026-12-23",
+    "prerequisites": [
+      "MLD-0132",
+      "MLD-0642",
+      "MLD-1026",
+      "MLD-1298"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "The jackknife estimates sampling variability and first-order bias by recalculating a statistic after systematically omitting observations. It is a deterministic resampling method, unlike the usual random bootstrap. The ordinary delete-one version uses n subsamples of n−1 observations. Efron's January 1979 paper discusses the jackknife's relation to the bootstrap."
+      ],
+      [
+        "How it works",
+        "Let t be the full-sample statistic, t_i the statistic with observation i removed, and tbar their average. The delete-one variance estimate is (n−1)/n times the sum of (t_i−tbar) squared. The estimated bias is (n−1)(tbar−t), so the bias-corrected estimate is t minus that estimated bias. These formulas assume an appropriate sampling unit."
+      ],
+      [
+        "When to use it",
+        "Use it to inspect how a smooth statistic changes when one independent sampling unit is omitted, estimate uncertainty when analytic derivatives are inconvenient, or check the influence of individual observations. For model evaluation, define the sampling unit carefully: multiple responses from one prompt or multiple measurements from one subject may be correlated."
+      ],
+      [
+        "Worked example",
+        "For observations 2, 4 and 6, the full mean is 4. The three delete-one means are 5, 4 and 3, with average 4. The variance estimate is (2/3)(1+0+1)=4/3, giving a standard error of about 1.155. Estimated bias is zero. This is an illustrative arithmetic example, not a model benchmark."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Naively computing n separate statistics can be expensive, especially if each involves training a model. Delete-one jackknife estimates can be inconsistent for nonsmooth statistics such as the sample median and misleading with dependent observations. Consider a suitable grouped or block method, an appropriate bootstrap, or analytic variance instead. Do not use the estimate as a universal confidence interval."
+      ],
+      [
+        "How to evaluate",
+        "Report the full-sample statistic, deletion unit, all replicate estimates or their dispersion, and the variance formula. Compare against an analytic standard error when available. Distinguish this uncertainty estimate from leave-one-out cross-validation, which normally measures predictive performance on held-out examples."
+      ]
+    ],
+    "citations": [
+      [
+        "Efron (1979) — primary methodological paper",
+        "https://doi.org/10.1214/aos/1176344552"
+      ],
+      [
+        "Efron (1982) — methodological monograph",
+        "https://epubs.siam.org/doi/book/10.1137/1.9781611970319"
+      ]
+    ]
   }
 }

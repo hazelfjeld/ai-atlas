@@ -656,7 +656,7 @@
   },
   "MLD-0132": {
     "path": "terms/MLD-0132-bootstrap.html",
-    "sha256": "485550bd02b207b49b0c191aec4bace4e78d921f9da1bd419fd484bc31eb73a0",
+    "sha256": "ab744920bb590ffcad0807e1fa228bc5657306b48e9f40f1d98228e95034b566",
     "expanded": false
   },
   "MLD-0133": {
@@ -3206,7 +3206,7 @@
   },
   "MLD-0642": {
     "path": "terms/MLD-0642-leave-one-out-cross-validation.html",
-    "sha256": "7065be1eb63726201c3edd6833807fdb199ae91edbc6c34b8a7a70e412e1d3f2",
+    "sha256": "76cdc563a41e86215b0c83059d1f36df0665f8034a9dda6dde3e5a8a7609b9c6",
     "expanded": false
   },
   "MLD-0643": {
@@ -5126,7 +5126,7 @@
   },
   "MLD-1026": {
     "path": "terms/MLD-1026-resampling.html",
-    "sha256": "523550fc78d386f363178539ce414687539cd9c54621a45e6eebdab03e3fbcad",
+    "sha256": "99e8bbac6fa9f20316c4d0528e94b186efb1c01692befae03bccd0fb7a1ea705",
     "expanded": false
   },
   "MLD-1027": {
@@ -6486,7 +6486,7 @@
   },
   "MLD-1298": {
     "path": "terms/MLD-1298-variance.html",
-    "sha256": "58679a2be691db039e323cec60cf6e8fd522fb1939e5bbe44eaa538dee6e9cf5",
+    "sha256": "e397feceadd27d7874d41dbcbbeae67985375ae3426f7f517f44188435a71115",
     "expanded": false
   },
   "MLD-1299": {
@@ -7012,6 +7012,11 @@
   "MLD-1403": {
     "path": "terms/MLD-1403-dynamic-activation-8-bit-weight-4-bit-quantization.html",
     "sha256": "0d6a1003c32b351a2d9b8cd423cb6b3a642361403e74a9186cfc7c35495544a7",
+    "expanded": true
+  },
+  "MLD-1404": {
+    "path": "terms/MLD-1404-jackknife-resampling.html",
+    "sha256": "92e7baef225fd9608dab27eb71d770a6e652919d8d5b1414a0f41f74d003a553",
     "expanded": true
   }
 }

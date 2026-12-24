@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 309,
-    "terms": 1403,
+    "terms": 1404,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -733,6 +733,13 @@
         "sha256": "50c269ec98acdf7377a25dc07dc89b3da70c00ef7e5387829b6fcabbdec4c546",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-78.json",
+        "bytes": 1471,
+        "sha256": "b35023a61779e846abc0e4c4f9faeff633dc201260efbb85bf30bb8ab3816733",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -744,8 +751,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 60381,
-      "sha256": "1459c4c8f702901791f93ed5388cd715f843f1054a08161ad01c8d47a5f87180"
+      "bytes": 61019,
+      "sha256": "aa42ad434cd320eb3173a3b221a2272ac79f792ca7516171b8728c16929b4112"
     },
     {
       "path": "data/technology-sources.json",
@@ -800,10 +807,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1403,
-    "linked_term_count": 1403,
-    "detailed_page_count": 115,
-    "editorially_reviewed_guide_count": 115,
+    "imported_term_count": 1404,
+    "linked_term_count": 1404,
+    "detailed_page_count": 116,
+    "editorially_reviewed_guide_count": 116,
     "reviewed_on": "2026-12-23",
     "page_manifest": "terms/manifest.json"
   },
@@ -1291,6 +1298,13 @@
         "date_added": "2026-12-23",
         "source_checked_on": "2026-12-23",
         "review_scope": "Exact December 6 staging SHA-256 and 47,064 bytes independently matched; 1,402 canonical names and aliases screened; AMD technical release and DA8W4/W4A16 documentation reviewed. No independent performance replication. Pending production verification."
+      },
+      {
+        "id": "MLD-1404",
+        "source_proposal_id": "term-proposal:jackknife-resampling",
+        "date_added": "2026-12-23",
+        "source_checked_on": "2026-12-23",
+        "review_scope": "Original December 23 staging SHA-256 and 37,758 bytes matched; canonical names and aliases screened in exact main source snapshot; Efron primary paper abstract and method discussion checked. Pending production verification."
       }
     ]
   }
