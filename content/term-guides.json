@@ -5695,5 +5695,46 @@
         "https://epubs.siam.org/doi/book/10.1137/1.9781611970319"
       ]
     ]
+  },
+  "MLD-1405": {
+    "reviewed_on": "2026-12-23",
+    "prerequisites": [
+      "MLD-0631",
+      "MLD-0893",
+      "MLD-1020",
+      "MLD-1338"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Execution-conditioned planning (ECP) modifies latent world-model planning using evidence from the current execution episode. A controller that repeatedly solves the same goal-distance optimization can fall into a cycle of unsuccessful actions when model predictions disagree with actual dynamics. ECP is a named approach to this problem, not a synonym for every kind of feedback control."
+      ],
+      [
+        "How it works",
+        "The December 22 preprint detects stalls by comparing recent movement in latent state with distance remaining to the goal. It retains stalled-state information to discourage revisits while protecting goal states from the penalty, and temporarily reweights unfinished proprioceptive goal components. The corrections operate through the existing action optimizer without introducing learned parameters."
+      ],
+      [
+        "When to use it",
+        "Consider this approach when an image-goal controller repeatedly replans but makes little actual progress, particularly when latent geometry, model error or differently scaled objective components can cause recurring failures. It complements receding-horizon control and can be applied with a frozen or online-adapted world model, subject to the method's assumptions."
+      ],
+      [
+        "Worked example",
+        "Imagine a pushing robot whose optimizer predicts that the same short push will approach an image goal, but actual execution repeatedly returns it to a stalled configuration. A history-aware objective penalizes revisiting that configuration while retaining the goal objective, permitting a different planned push. The example is illustrative; a penalty does not establish that a new path is physically feasible or safe."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The stall signal depends on the representation, recent observation window and thresholds. A state that looks stationary in latent space may have made relevant physical progress, and an avoidance penalty can rule out useful revisits. There are no additional learned parameters, but storing episode history and evaluating corrected costs still incur computation. Safety constraints, robust fallback behavior and independent evaluation remain necessary."
+      ],
+      [
+        "How to evaluate",
+        "Compare identical world models and action optimizers with and without the correction under fixed tasks, seeds, observation shifts and compute budgets. Record success, stall recurrence, control effort, time and constraint violations. The authors report frozen ResNet PushObj success increasing from 43.7% to 72.3%; these are task-specific preprint results, not independently replicated or a general convergence guarantee."
+      ]
+    ],
+    "citations": [
+      [
+        "Lin et al. (2026) — When World Models Stall: Execution-Conditioned Planning in Latent Space",
+        "https://arxiv.org/abs/2612.37206"
+      ]
+    ]
   }
 }

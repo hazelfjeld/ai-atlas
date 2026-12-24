@@ -1,0 +1,41 @@
+[
+  {
+    "id": "MLD-1405",
+    "term": "Execution-conditioned planning",
+    "definition": "A planning approach that uses an episode's executed actions and observed progress to modify subsequent optimization when repeated plans fail.",
+    "topic": "Reinforcement learning and control",
+    "example": "A simulated manipulation controller that repeatedly returns to the same unsuccessful configuration can use its recent execution history to change its next planned trajectory rather than repeating the same optimization.",
+    "caveat": "The proposed stall signal depends on latent geometry and thresholds; a changed trajectory is not necessarily safe or successful. Evidence is specific to the cited preprint; no claim of general convergence.",
+    "level": "Advanced",
+    "reference_url": "https://arxiv.org/abs/2612.37206",
+    "notes": "New to Atlas; named method introduced in a December 22, 2026 preprint. Publisher-reported experiments are not independently replicated. ECP changes the action optimization objective rather than adding learned model parameters.",
+    "aliases": [
+      "ECP (execution-conditioned planning)"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL"
+    ],
+    "stages": [
+      "Inference",
+      "Research",
+      "Deployment"
+    ],
+    "related_ids": [
+      "MLD-0631",
+      "MLD-0893",
+      "MLD-1020",
+      "MLD-1338"
+    ],
+    "related": [
+      "Latent space",
+      "Planning",
+      "Replanning",
+      "World model"
+    ],
+    "source_ids": [
+      "ECP-LIN-2026"
+    ]
+  }
+]

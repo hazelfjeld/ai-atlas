@@ -7692,6 +7692,53 @@
       "production_workflow_run_id": 51473332489,
       "githack_workflow_run_id": 51473332456,
       "verification_scope": "Exact main cc9d538e774ae4a07391186becd27fcb253cb370 passed Cloudflare workflow 51473332489 (production job 159074546518): 716 verified HTTP files per hostname on three hostnames and 9,303 PASS log entries. Catalog/GitHack workflow 51473332456 passed; job 159067952907 explicitly verified December 23 v5 and MLD-1404. Direct public retrieval was unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "46c7b8dd8ee61430043f7cfde6e70ffd4e3f02eb",
+      "source_batch_path": "daily-queue/batches/2026-12-23-atlas-daily-20261223-144431z-source-review-a.json",
+      "source_batch_sha256": "81772c43bcef839eb11905dec4f21e5c9370a685297ac8006e7e29db211b77f3",
+      "source_batch_bytes": 37758,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261223-144431z-source-review-a",
+      "edition_date": "2026-12-23",
+      "validation_result": "independent_sha256_canonical_term_alias_dedup_primary_source_review",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_technology_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "batch_id": "catalog-publication-20261223-ecp",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-23-v6",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:execution-conditioned-planning:2612.37206"
+      ],
+      "accepted_term_ids": [
+        "MLD-1405"
+      ],
+      "review_notes": "Original December 23 staging bytes matched the receipt and queue. Canonical names and aliases checked in exact source snapshot. Preprint abstract reviewed; no independent replication.",
+      "publication_history": [
+        {
+          "edition": "2026-12-23-v6",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-24T02:26:06Z",
+          "note": "Candidate SHA-256 34da1499a1c34d0e84ef267f4b175ae9a66cd70cd07849bdc7cf2cd635375a1f (36296 UTF-8 bytes); previous news and catalog records retained."
+        }
+      ]
     }
   ]
 }

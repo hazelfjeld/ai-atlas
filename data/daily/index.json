@@ -1041,9 +1041,17 @@
       "bytes": 35092,
       "sha256": "e8a85b874b5919d4873c609cfb4472faa31931f747841fb4895031e0c0ecd677",
       "published_at": "2026-12-23T22:30:39Z"
+    },
+    {
+      "date": "2026-12-23",
+      "revision": 6,
+      "path": "data/daily/editions/2026-12-23-v6.json",
+      "bytes": 36296,
+      "sha256": "34da1499a1c34d0e84ef267f4b175ae9a66cd70cd07849bdc7cf2cd635375a1f",
+      "published_at": "2026-12-24T02:26:06Z"
     }
   ],
   "last_successful_publish_at": "2026-12-24T01:04:23Z",
-  "status": "edition_revision_5_production_verified",
-  "coverage_note": "2026-12-23 v5: production-verified one source-reviewed encyclopedia definition; 11 prior news reports retained. Exact Cloudflare, GitHack and browser checks passed."
+  "status": "edition_revision_6_pending_production_verification",
+  "coverage_note": "2026-12-23 v6: one source-reviewed encyclopedia definition added, retaining 11 earlier reports. Pending exact Cloudflare/GitHack/browser checks; verified clock and script-free archive unchanged."
 }
