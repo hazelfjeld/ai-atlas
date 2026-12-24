@@ -1057,9 +1057,17 @@
       "bytes": 37521,
       "sha256": "ab80bbcbba58d2a783df264003a13d7470718ce1c6fae3c12ed4f63886cdc398",
       "published_at": "2026-12-24T05:28:00Z"
+    },
+    {
+      "date": "2026-12-24",
+      "revision": 1,
+      "path": "data/daily/editions/2026-12-24-v1.json",
+      "bytes": 2528,
+      "sha256": "fcbbe34e1949d2675f7f00837cebe7c96566c4074306a34aa1931e2a66ffc488",
+      "published_at": "2026-12-24T08:25:38Z"
     }
   ],
   "last_successful_publish_at": "2026-12-24T07:29:46Z",
-  "status": "edition_revision_7_production_verified",
-  "coverage_note": "2026-12-23 v7: production-verified one source-reviewed encyclopedia definition; 11 prior news reports retained. Exact Cloudflare, GitHack and browser checks passed."
+  "status": "edition_revision_1_pending_production_verification",
+  "coverage_note": "2026-12-24 v1: catalog-only Born-rule attention guide; no news collected. Pending exact production verification; verified clock and script-free archive unchanged."
 }

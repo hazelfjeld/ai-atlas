@@ -1496,5 +1496,12 @@
     "url": "https://arxiv.org/abs/2611.26413",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-23; primary abstract and stated statistical guarantee checked; experiments not independently replicated"
+  },
+  {
+    "id": "BORN-ATTN-CRASMARU-2026",
+    "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+    "url": "https://arxiv.org/abs/2612.02459",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-24; primary abstract and method checked, empirical results not independently replicated; submission and manuscript date metadata differ"
   }
 ]
