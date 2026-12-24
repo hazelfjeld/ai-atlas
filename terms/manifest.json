@@ -2706,7 +2706,7 @@
   },
   "MLD-0542": {
     "path": "terms/MLD-0542-importance-sampling.html",
-    "sha256": "90a17a21ebe2809282f47d61558291020ae3b8930ef7a3b875a85d201d5b56d5",
+    "sha256": "37ff28af55661f04d283ea091a63718f4a1aa6ae0f00a060b08698add1c2ca81",
     "expanded": false
   },
   "MLD-0543": {
@@ -3791,7 +3791,7 @@
   },
   "MLD-0759": {
     "path": "terms/MLD-0759-model-merging.html",
-    "sha256": "cf8c5e7dfd5776057880ce7cf87e881982af5744c08ef718dc5d2456bfc6f1bd",
+    "sha256": "c4406ab7e281edbe8a6ad483d31fb8dbb74a251885c8df375f84ec66ee07257f",
     "expanded": false
   },
   "MLD-0760": {
@@ -3846,7 +3846,7 @@
   },
   "MLD-0770": {
     "path": "terms/MLD-0770-monte-carlo-estimation.html",
-    "sha256": "058dcd8eef8e343af76776cdaa087b6bf801cab5889ed5bfd36eb4bb260f1304",
+    "sha256": "5df61caaded2f0641b28b4d0f35801ea5b828e73e353e70f496d97c9330aeeff",
     "expanded": false
   },
   "MLD-0771": {
@@ -5231,7 +5231,7 @@
   },
   "MLD-1047": {
     "path": "terms/MLD-1047-rlvr.html",
-    "sha256": "61ce260e973876eab189de25f49f0affa2c296a5b23c6a71bd8bc4b8ce4ed07a",
+    "sha256": "c02adcbc95325de819152b2d25801c48a11e3acc0c45e4831af793a7d10f9657",
     "expanded": false
   },
   "MLD-1048": {
@@ -5621,7 +5621,7 @@
   },
   "MLD-1125": {
     "path": "terms/MLD-1125-singular-value-decomposition.html",
-    "sha256": "18947f257c6e51dbf68964459f06f1778424507985233cf4a176bff19881922f",
+    "sha256": "1a3439843f62f06ad0325f599106da42a3a42021c1c1845021abc61e06fd280f",
     "expanded": false
   },
   "MLD-1126": {
@@ -6046,7 +6046,7 @@
   },
   "MLD-1210": {
     "path": "terms/MLD-1210-task-vector.html",
-    "sha256": "71b46e475d1bf1bab1fcc468514b77abd84a669e1ce61630693d0d73a11f8450",
+    "sha256": "b4ec08126cbceb80cfc75e85fc37ef694f1ce35abb6f050671c8b5b7a6639428",
     "expanded": false
   },
   "MLD-1211": {
@@ -6486,7 +6486,7 @@
   },
   "MLD-1298": {
     "path": "terms/MLD-1298-variance.html",
-    "sha256": "e397feceadd27d7874d41dbcbbeae67985375ae3426f7f517f44188435a71115",
+    "sha256": "b1991f8828bd6f0a96635ea7ac89960a91d20cf16563be43143a8e5ec6941e10",
     "expanded": false
   },
   "MLD-1299": {
@@ -6786,7 +6786,7 @@
   },
   "MLD-1358": {
     "path": "terms/MLD-1358-control-variate.html",
-    "sha256": "273b54d290b1a6e88cf9e1786752a14d4c041a6a57212d0dca2ddf065e8862b4",
+    "sha256": "9b5cb44fd31f69c38be5fc8ce3c47cbeaa5ad42729aec21a70b65b7983fa60cf",
     "expanded": true
   },
   "MLD-1359": {
@@ -7037,6 +7037,16 @@
   "MLD-1408": {
     "path": "terms/MLD-1408-critical-token-entity-match.html",
     "sha256": "c1559b3a4625f5eae70a8c93ee9d24d04c0fcdf91faffe75951cb77a84d5f347",
+    "expanded": true
+  },
+  "MLD-1409": {
+    "path": "terms/MLD-1409-rao-blackwellised-particle-filtering.html",
+    "sha256": "73df7fb38522d1ff5d107c6107e51d5781a7c5a0f9b3946930998facdd5e6db7",
+    "expanded": true
+  },
+  "MLD-1410": {
+    "path": "terms/MLD-1410-delivered-energy-spectral-allocation.html",
+    "sha256": "c4f53f6dfa265777b541717967fe0af80139e8190416e3c3cf53e8ee97ff27f0",
     "expanded": true
   }
 }
