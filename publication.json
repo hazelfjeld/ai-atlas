@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 309,
-    "terms": 1405,
+    "terms": 1406,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -747,6 +747,13 @@
         "sha256": "2edef457dc0e90c7f898599dc5684e61297ad5b067ceff116d97b9db7d6188bd",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-80.json",
+        "bytes": 1740,
+        "sha256": "77e82c6375453713259d0692d2ac845c3ce4aef05c7ab9fd28b4ad3c056935fb",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -758,8 +765,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 61346,
-      "sha256": "d829d31b27ebc16eb66f657774d724a1825bbf39980a564f7d68e239c0ff60c8"
+      "bytes": 61710,
+      "sha256": "a904e8d038234b243997c168fb2ca0936f31aff44bb9ba799d34d14d8a42b90d"
     },
     {
       "path": "data/technology-sources.json",
@@ -814,10 +821,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1405,
-    "linked_term_count": 1405,
-    "detailed_page_count": 117,
-    "editorially_reviewed_guide_count": 117,
+    "imported_term_count": 1406,
+    "linked_term_count": 1406,
+    "detailed_page_count": 118,
+    "editorially_reviewed_guide_count": 118,
     "reviewed_on": "2026-12-23",
     "page_manifest": "terms/manifest.json"
   },
@@ -1319,6 +1326,13 @@
         "date_added": "2026-12-23",
         "source_checked_on": "2026-12-23",
         "review_scope": "Exact December 23 staging SHA-256 and 37,758 bytes matched; 1,404 canonical names and aliases screened. Primary December 22 preprint abstract checked; reported results not independently replicated. Pending production verification."
+      },
+      {
+        "id": "MLD-1406",
+        "source_proposal_id": "term-proposal:anytime-valid-answer-stopping:2026-11-21",
+        "date_added": "2026-12-23",
+        "source_checked_on": "2026-12-23",
+        "review_scope": "Original November 21 staging SHA-256 and byte count independently matched; 1,405 canonical names and aliases screened; primary November 19 preprint abstract checked. Removed unrelated automatic speech recognition ID; linked Best-of-N and self-consistency. Pending production verification."
       }
     ]
   }

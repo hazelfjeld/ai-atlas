@@ -571,7 +571,7 @@
   },
   "MLD-0115": {
     "path": "terms/MLD-0115-best-of-n-sampling.html",
-    "sha256": "59781f98297d1c3575febb6a15abb94cff4c822c52b366c9e438bd79531610c1",
+    "sha256": "3731190016ce31a46c10f205bd57b8b0a8ddcceb77157776785185e5a1d306e2",
     "expanded": false
   },
   "MLD-0116": {
@@ -1721,7 +1721,7 @@
   },
   "MLD-0345": {
     "path": "terms/MLD-0345-early-stopping.html",
-    "sha256": "d1e3f6c604049579db9ca6db05430725faf1ab9ab026f64581b83d143df81486",
+    "sha256": "225ee024a65f0b4a0976adbf8c64e88698ffd9500a650827f08455fd9b3161e7",
     "expanded": false
   },
   "MLD-0346": {
@@ -2766,7 +2766,7 @@
   },
   "MLD-0554": {
     "path": "terms/MLD-0554-inference.html",
-    "sha256": "4d64474ee518f2b6709023a75035184fb9c8ec273f6b9426c9aeff562e16afce",
+    "sha256": "42231ff35fdae064416e6caa3623291ab5806c443c11722ce0fc7d2cb4a703be",
     "expanded": false
   },
   "MLD-0555": {
@@ -5476,7 +5476,7 @@
   },
   "MLD-1096": {
     "path": "terms/MLD-1096-self-consistency.html",
-    "sha256": "60918d7897e3a4444296b6871ceb8a40f432c02f5830c974b3126779960dcd48",
+    "sha256": "9f30265d5a98a9e07680183ef19ad5c70b4f4041084178acb04b5df3e1374673",
     "expanded": false
   },
   "MLD-1097": {
@@ -7022,6 +7022,11 @@
   "MLD-1405": {
     "path": "terms/MLD-1405-execution-conditioned-planning.html",
     "sha256": "1ea33beef3d4c32ccfc63375bbd69c325b8c3d9e1fea0a41b8a9a75a22dc7615",
+    "expanded": true
+  },
+  "MLD-1406": {
+    "path": "terms/MLD-1406-anytime-valid-answer-certification.html",
+    "sha256": "acf84af451fe484c9abf9cfeb857bf5779ac0262f4dd21d5120b42c3d82cf40a",
     "expanded": true
   }
 }

@@ -1489,5 +1489,12 @@
     "url": "https://arxiv.org/abs/2612.37206",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-23; primary abstract checked, reported results not independently replicated"
+  },
+  {
+    "id": "ANYTIME-RWSC-SINGH-2026",
+    "title": "Sequential Anytime Valid Tests for Efficient Inference-Time Alignment",
+    "url": "https://arxiv.org/abs/2611.26413",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-23; primary abstract and stated statistical guarantee checked; experiments not independently replicated"
   }
 ]

@@ -5736,5 +5736,46 @@
         "https://arxiv.org/abs/2612.37206"
       ]
     ]
+  },
+  "MLD-1406": {
+    "reviewed_on": "2026-12-23",
+    "prerequisites": [
+      "MLD-0115",
+      "MLD-0345",
+      "MLD-0554",
+      "MLD-1096"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Anytime-valid answer certification addresses an inference-time decision: when is there enough sequential evidence to stop drawing additional answers? Unlike an ordinary fixed-sample significance test reused after every draw, an anytime-valid test explicitly controls false certification across permitted stopping times."
+      ],
+      [
+        "How it works",
+        "Under the relevant null hypothesis, a valid nonnegative e-process starts at one and accumulates evidence from successive observations. A threshold of one divided by the allowed error probability controls the probability of ever crossing under the null. Singh and Chowdhury use answer-specific betting evidence and reward-weighted self-consistency to guide the bets; their construction addresses changing leading answers and continuous monitoring."
+      ],
+      [
+        "When to use it",
+        "Consider this when running multiple model rollouts is expensive and the target property is defined statistically, such as one answer having probability greater than one half under a fixed generator. Easy prompts may certify sooner than ambiguous ones. It is not a substitute for factual verification, a reference answer or a calibrated correctness score."
+      ],
+      [
+        "Worked example",
+        "For a prespecified answer, suppose independent samples use an unchanged generator and the null says its probability is at most one half. An illustrative betting factor is 1.5 for a match and 0.5 otherwise: its conditional expected factor under the null is at most one. Starting at one, eight consecutive matches multiply evidence to about 25.63, exceeding the threshold 20 for a 5% error budget. This simple example tests one fixed candidate; choosing candidates adaptively requires a construction that also controls that selection. The 5% figure bounds false certification under the specified null; it is not a posterior probability that this answer is wrong."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Near a tied distribution the required sample count can be large, or no answer may have a strict majority. The rule may reach a practical cap without certification; report that outcome rather than treating it as success. A wrong answer can dominate the generator. Dependence between rollouts or changes in the sampling distribution require the relevant validity conditions to be reassessed."
+      ],
+      [
+        "How to evaluate",
+        "Compare fixed Best-of-N, heuristic stopping and a valid sequential rule at matched generation settings. On synthetic distributions with known answer probabilities, measure the frequency of ever falsely certifying, the no-certificate rate, and sample cost; on real tasks also measure correctness separately against external labels. Do not use observed majority agreement as proof of factual accuracy."
+      ]
+    ],
+    "citations": [
+      [
+        "Singh and Chowdhury (2026) — Sequential Anytime Valid Tests for Efficient Inference-Time Alignment",
+        "https://arxiv.org/abs/2611.26413"
+      ]
+    ]
   }
 }

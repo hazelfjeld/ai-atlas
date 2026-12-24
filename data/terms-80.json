@@ -1,0 +1,41 @@
+[
+  {
+    "id": "MLD-1406",
+    "term": "Anytime-valid answer certification",
+    "definition": "A sequential inference-time testing method that permits data-dependent stopping while controlling the probability of falsely certifying a specified property of the model's sampled answers under the test assumptions.",
+    "topic": "Decoding and inference behavior",
+    "example": "For a fixed candidate answer and independent draws from an unchanged generator, accumulate valid sequential evidence that its probability exceeds one half; stop at the preassigned error threshold or report no certificate at the budget limit.",
+    "caveat": "The certificate concerns a property of the answer distribution, not factual correctness. Shared reasoning prefixes, changing sampling policies, dependence or improperly selected hypotheses can invalidate the intended guarantee; a finite budget may expire without certification.",
+    "level": "Advanced",
+    "reference_url": "https://arxiv.org/abs/2611.26413",
+    "notes": "New to Atlas, not a newly invented statistical principle. The November 19, 2026 preprint studies reward-weighted self-consistency with an anytime-valid e-process; its reported experiments are not independently replicated.",
+    "aliases": [
+      "E-process stopping",
+      "Sequential anytime-valid inference"
+    ],
+    "tags": [
+      "ML",
+      "LLM",
+      "Statistics"
+    ],
+    "stages": [
+      "Inference",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0115",
+      "MLD-0345",
+      "MLD-0554",
+      "MLD-1096"
+    ],
+    "related": [
+      "Best-of-N sampling",
+      "Early stopping",
+      "Inference",
+      "Self-consistency"
+    ],
+    "source_ids": [
+      "ANYTIME-RWSC-SINGH-2026"
+    ]
+  }
+]
