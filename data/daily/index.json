@@ -1073,9 +1073,17 @@
       "sha256": "7e28ec140053a242a57482cb9ac9da60dd4b4df24cc1ea61fe7782503456e9a9",
       "bytes": 4422,
       "published_at": "2026-12-24T12:26:16Z"
+    },
+    {
+      "date": "2026-12-24",
+      "revision": 3,
+      "path": "data/daily/editions/2026-12-24-v3.json",
+      "sha256": "229b89364f640f20345dc3202f66946a885e5e068af63bf0e3fd3189b24c6e14",
+      "bytes": 39207,
+      "published_at": "2026-12-24T15:24:37Z"
     }
   ],
   "last_successful_publish_at": "2026-12-24T14:00:54Z",
-  "status": "edition_revision_2_production_verified",
-  "coverage_note": "2026-12-24 v2: production-verified catalog-only Critical Token Entity Match guide; prior Born-rule attention retained. No news collected. Exact Cloudflare, GitHack and browser checks passed."
+  "status": "edition_revision_3_pending_production_verification",
+  "coverage_note": "2026-12-24 v3: reviewed collector batch, 11 news reports and one material update; two previously certified concepts retained. One news item and four catalog proposals deferred. Verified clock and script-free fallback unchanged pending production verification."
 }

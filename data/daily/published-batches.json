@@ -7936,6 +7936,82 @@
       "production_workflow_run_id": 51594573942,
       "githack_workflow_run_id": 51594573988,
       "verification_scope": "Exact main 110e01e55fdd37618e1f6033cdbd88990c961cc7 passed Cloudflare workflow 51594573942 (production job 159475713395): 728 verified HTTP files per hostname on three hostnames and 9,305 PASS log entries. Catalog/GitHack workflow 51594573988 passed; job 159468234460 explicitly verified December 24 v2 and MLD-1408. Direct public retrieval was unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "batch_id": "atlas-daily-20261224-145225z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "1435d36a94d4e912113ce1c612aa01c95b48272f",
+      "source_batch_path": "daily-queue/batches/2026-12-24-atlas-daily-20261224-145225z-source-review-a.json",
+      "source_batch_sha256": "f2252f5233a8b6e56eef47f753b9ca0906b3b1b630747a8f56bda76eb63df77b",
+      "source_batch_bytes": 44627,
+      "edition_date": "2026-12-24",
+      "validation_result": "independent_sha256_receipt_id_reconciliation_recent_archive_url_dedup_primary_and_secondary_source_review",
+      "status": "partially_published_11_news_1_material_update_4_catalog_deferred_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-24-v3",
+      "accepted_news_ids": [
+        "ai-news-arxiv-2612-39741",
+        "ai-news-arxiv-2612-39713",
+        "ai-news-arxiv-2612-39766",
+        "ai-news-arxiv-2612-39768",
+        "ai-news-arxiv-2612-39744",
+        "ai-news-arxiv-2612-38581",
+        "ai-news-arxiv-2612-39586",
+        "ai-news-ggml-org-llama-cpp-b13685",
+        "ai-news-vercel-ai-gateway-batch-beta-2026-12-22",
+        "ai-news-reuters-white-house-ai-task-force-memo-2026-12-22",
+        "ai-news-openai-animating-worlds-2026-12-23"
+      ],
+      "source_news_ids": [
+        "ai-news:arxiv:2612.39741",
+        "ai-news:arxiv:2612.39713",
+        "ai-news:arxiv:2612.39766",
+        "ai-news:arxiv:2612.39768",
+        "ai-news:arxiv:2612.39744",
+        "ai-news:arxiv:2612.38581",
+        "ai-news:arxiv:2612.39586",
+        "ai-news:ggml-org:llama-cpp:b13685",
+        "ai-news:vercel:ai-gateway-batch-beta:2026-12-22",
+        "ai-news:reuters:white-house-ai-task-force-memo:2026-12-22",
+        "ai-news:openai:animating-worlds:2026-12-23"
+      ],
+      "accepted_correction_ids": [
+        "update-ai-news-openai-eim1-goal-drift-2026-12-20-2026-12-23"
+      ],
+      "source_correction_ids": [
+        "update:ai-news:openai:eim1-goal-drift:2026-12-20:2026-12-23"
+      ],
+      "deferred_news_ids": [
+        "ai-news:tencent:hy4.1-flash:2026-12-24"
+      ],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:tencent-hy4.1-flash:2026-12-24",
+        "tech-proposal:llamacpp:hggc:b13685",
+        "term-proposal:rao-blackwellised-particle-filtering",
+        "term-proposal:desa-spectral-merging:2612.39741"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [],
+      "resolved_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 11,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 1,
+        "news_deferred": 1,
+        "catalog_deferred": 4,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact queue SHA-256 and byte count independently checked. Prior receipt IDs screened and latest immutable editions from December 20–24 hash-checked for duplicate URLs and target ID. Regression test screens all historical editions for duplicate news IDs/URLs. Primary abstracts and category listings verified; Reuters report independently retrieved via syndication; Tencent primary card unavailable. Rao-Blackwellised particle filtering and DESA primary papers verified, but full alias audit and generated catalog integration not completed. Tencent and llama.cpp profiles pending canonical comparison/integration. No catalog record newly promoted. Verified clock and script-free archive preserved pending exact deployment.",
+      "publication_history": [
+        {
+          "edition": "2026-12-24-v3",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-24T15:24:37Z",
+          "note": "Candidate SHA-256 229b89364f640f20345dc3202f66946a885e5e068af63bf0e3fd3189b24c6e14 (39207 UTF-8 bytes); both earlier catalog records retained."
+        }
+      ]
     }
   ]
 }
