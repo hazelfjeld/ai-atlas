@@ -16,3 +16,16 @@ test('December 24 catalog-only edition preserves the previous verified archive',
  const ledger=read('data/daily/published-batches.json').receipts,r=ledger.find(x=>x.batch_id==='catalog-publication-20261224-born-attention'),src=ledger.find(x=>x.batch_id===r.source_batch_id);
  assert.equal(r.source_batch_sha256,src.source_batch_sha256);assert.equal(r.source_batch_sha256,'1eb8af047f512c7b36c0760083219688a68a5ae1e602afc6cfad801a7334270f');assert.deepEqual(r.accepted_news_ids,[]);assert.deepEqual(r.accepted_term_ids,['MLD-1407']);assert.ok(src.deferred_catalog_proposal_ids.includes('term-proposal:born-rule-attention:2026-12-03'));assert.equal(ledger.filter(x=>x.resolved_catalog_proposal_ids?.includes('term-proposal:born-rule-attention:2026-12-03')).length,1);
 });
+
+test('Born kernel matrix-feature recurrence reproduces a phase-sensitive causal weighted sum',()=>{
+ // q=(1,i), k1=(1,i), k2=(1,1), k3=(1,-i); all complex two-vectors.
+ const q=[[1,0],[0,1]],keys=[[[1,0],[0,1]],[[1,0],[1,0]],[[1,0],[0,-1]]],values=[10,20,30];
+ const mul=([a,b],[c,d])=>[a*c-b*d,a*d+b*c],conj=([a,b])=>[a,-b],add=([a,b],[c,d])=>[a+c,b+d];
+ const inner=(x,y)=>x.map((v,i)=>mul(conj(v),y[i])).reduce(add,[0,0]);
+ const rho=x=>x.map(a=>x.map(b=>mul(a,conj(b))));
+ const score=k=>inner(q,k).reduce((s,x)=>s+x*x,0);
+ const sum=keys.map(score),direct=sum.reduce((s,w,i)=>s+w*values[i],0)/sum.reduce((s,w)=>s+w,0);
+ const state=weights=>q.map((_,i)=>q.map((_,j)=>keys.map((k,n)=>rho(k)[i][j].map(x=>x*weights[n])).reduce(add,[0,0])));
+ const contract=M=>q.flatMap((_,i)=>q.map((_,j)=>mul(rho(q)[i][j],M[j][i]))).reduce(add,[0,0]);
+ assert.deepEqual(sum,[4,2,0]);assert.ok(Math.abs(contract(state(values))[0]/contract(state([1,1,1]))[0]-direct)<1e-12);
+});
