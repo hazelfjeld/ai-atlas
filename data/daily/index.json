@@ -1075,7 +1075,7 @@
       "published_at": "2026-12-24T12:26:16Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-24T09:57:00Z",
-  "status": "edition_revision_2_pending_production_verification",
-  "coverage_note": "2026-12-24 v2: catalog-only Critical Token Entity Match guide; prior Born-rule attention retained. No news collected. Pending exact production verification; verified clock and script-free archive unchanged."
+  "last_successful_publish_at": "2026-12-24T14:00:54Z",
+  "status": "edition_revision_2_production_verified",
+  "coverage_note": "2026-12-24 v2: production-verified catalog-only Critical Token Entity Match guide; prior Born-rule attention retained. No news collected. Exact Cloudflare, GitHack and browser checks passed."
 }
