@@ -3151,7 +3151,7 @@
   },
   "MLD-0631": {
     "path": "terms/MLD-0631-latent-space.html",
-    "sha256": "32a3a170b70b1a3dbab09e75558627066bd7b1372ce0a0b5a4b1ad10a2e3cc9e",
+    "sha256": "401cb05db889b76b6087228c2c71ac502ea96a7ca01e1ee1c7f916827f7319ea",
     "expanded": false
   },
   "MLD-0632": {
@@ -4461,7 +4461,7 @@
   },
   "MLD-0893": {
     "path": "terms/MLD-0893-planning.html",
-    "sha256": "0a2d5c504dd52282cb13683c15cf383fc02d9c5c2dac19b789b9e3c914776b78",
+    "sha256": "65445892d029141a6b899c36320c508d60f7ded0ffd91acde6a6c68a03ffccc7",
     "expanded": false
   },
   "MLD-0894": {
@@ -5096,7 +5096,7 @@
   },
   "MLD-1020": {
     "path": "terms/MLD-1020-replanning.html",
-    "sha256": "83f42178affd11d774ae2ec4c2188ea7c396f2219c4ffde1a667e9f168f95f37",
+    "sha256": "4beb15c6021ede7646ddcd8ba33afc7564f91a9b52e2ba3b1469b4377b9ace75",
     "expanded": false
   },
   "MLD-1021": {
@@ -6686,7 +6686,7 @@
   },
   "MLD-1338": {
     "path": "terms/MLD-1338-world-model.html",
-    "sha256": "06643e099f37a2ee51c3737aca457cac75f3c5f755e121be2d905c0d2dc0d181",
+    "sha256": "9d33b86504f26f66dd62eaace7c0d3bf4db106f5e5656cf5d04bdedab2e2b18f",
     "expanded": false
   },
   "MLD-1339": {
@@ -7017,6 +7017,11 @@
   "MLD-1404": {
     "path": "terms/MLD-1404-jackknife-resampling.html",
     "sha256": "92e7baef225fd9608dab27eb71d770a6e652919d8d5b1414a0f41f74d003a553",
+    "expanded": true
+  },
+  "MLD-1405": {
+    "path": "terms/MLD-1405-execution-conditioned-planning.html",
+    "sha256": "1ea33beef3d4c32ccfc63375bbd69c325b8c3d9e1fea0a41b8a9a75a22dc7615",
     "expanded": true
   }
 }
