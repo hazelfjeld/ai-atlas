@@ -5924,7 +5924,7 @@
       ],
       [
         "How it works",
-        "Compute expert parameter changes relative to a shared base model and use a common spectral representation. The proposed method adjusts how much delivered spectral energy each expert receives, balancing budgets while maintaining minimum retention for experts sensitive to losing update energy."
+        "Compute each expert's parameter delta from the shared base. The paper uses singular-value decomposition to construct a common spectral representation, allocates a fixed total budget across experts subject to lower bounds, then rescales retained singular values to implement that allocation. This targets expert contribution rather than simply choosing individual large weights."
       ],
       [
         "When to use it",

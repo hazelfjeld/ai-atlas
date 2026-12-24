@@ -17,3 +17,5 @@ test('December 24 v4 is a cumulative catalog-only publication with exactly two r
  assert.equal(r.source_batch_sha256,src.source_batch_sha256);assert.equal(r.source_batch_bytes,44627);assert.deepEqual(r.accepted_news_ids,[]);assert.deepEqual(r.accepted_term_ids,['MLD-1409','MLD-1410']);for(const id of r.resolved_catalog_proposal_ids){assert.ok(src.deferred_catalog_proposal_ids.includes(id));assert.equal(l.filter(x=>x.resolved_catalog_proposal_ids?.includes(id)).length,1);}
  if(idx.editions.at(-1).revision===4&&!r.production_verified_at)assert.equal(idx.last_successful_publish_at,src.production_verified_at);
 });
+
+test('New terms reuse established dictionary topic labels',()=>{const p=read('publication.json'),rows=p.extensions.terms.flatMap(f=>read(f.path)),prior=new Set(rows.filter(x=>Number(x.id.slice(4))<=1408).map(x=>x.topic));for(const id of ['MLD-1409','MLD-1410'])assert.ok(prior.has(rows.find(x=>x.id===id).topic));});

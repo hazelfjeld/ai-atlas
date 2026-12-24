@@ -3,7 +3,7 @@
     "id": "MLD-1410",
     "term": "Delivered-energy spectral allocation",
     "definition": "A proposed spectral model-merging method that explicitly adjusts how much of each reinforcement-trained expert update survives a merge.",
-    "topic": "Model training and optimization",
+    "topic": "Language-model training and adaptation",
     "example": "Combine math and visual reasoning variants trained from a common backbone, balancing retained update energy so that one expert does not dominate simply because its parameter delta has larger magnitude.",
     "caveat": "Paper-specific technique; not a general definition of model merging. Energy is a proxy for retained capability and does not guarantee safety or task performance. Evaluate on independent tasks.",
     "level": "Intermediate",
