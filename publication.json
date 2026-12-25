@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 309,
-    "terms": 1414,
+    "terms": 1415,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -810,6 +810,13 @@
         "sha256": "bece057ecf136f663d0fbf79bff2230e21e1f0b80a79859d185e708b56f0b492",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-89.json",
+        "bytes": 1356,
+        "sha256": "7c4ea4bd2465f301028ad7db571f3e4c4f3b1bb9d8566f2ca4a39ffc62d0dc85",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -821,8 +828,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 65469,
-      "sha256": "e2060b08ef731e245fbb055d02876455f9a8191c01cbef11a608a857433543d7"
+      "bytes": 65850,
+      "sha256": "4ceb4be335a15687f6a4d8177f48f086d4b816c06ac914542adefe6702fef379"
     },
     {
       "path": "data/technology-sources.json",
@@ -1445,6 +1452,13 @@
         "date_added": "2026-12-25",
         "source_checked_on": "2026-12-25",
         "review_scope": "Exact original collector SHA-256 and 41159 UTF-8 bytes matched; primary research or specification checked. Candidate regression checks complete canonical/alias uniqueness. No independent empirical replication. Pending generation and production verification."
+      },
+      {
+        "id": "MLD-1415",
+        "source_proposal_id": "term-proposal:draft-calibration:2026-11-25",
+        "date_added": "2026-12-25",
+        "source_checked_on": "2026-12-25",
+        "review_scope": "Exact original collector SHA-256 and 41837 UTF-8 bytes independently matched; 1414 canonical names and aliases screened. Primary preprint abstract checked. No independent empirical replication. Pending generated and production verification."
       }
     ]
   }

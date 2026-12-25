@@ -1,0 +1,38 @@
+[
+  {
+    "id": "MLD-1415",
+    "term": "Draft calibration",
+    "definition": "Post-hoc adjustment of a speculative-decoding draft model’s token probabilities to better match the target model’s distribution.",
+    "topic": "Decoding and inference behavior",
+    "example": "A draft model underestimates the probability of its top token. A fitted temperature sharpens its distribution before sampling proposals and applying target verification.",
+    "caveat": "Calibration is not a replacement for target verification. Acceptance length gains need not translate into the same throughput gain; exact sampling requires using the calibrated proposal distribution consistently in acceptance and residual sampling.",
+    "level": "Advanced",
+    "reference_url": "https://arxiv.org/abs/2611.33111",
+    "notes": "New to Atlas; primary preprint submitted November 24, 2026 and checked December 25. No independent empirical replication.",
+    "aliases": [],
+    "tags": [
+      "ML",
+      "DL",
+      "SLM",
+      "LLM"
+    ],
+    "stages": [
+      "Inference",
+      "Evaluation",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-1155",
+      "MLD-1216",
+      "MLD-0142"
+    ],
+    "related": [
+      "Speculative decoding",
+      "Temperature scaling",
+      "Calibration"
+    ],
+    "source_ids": [
+      "DRAFT-CALIBRATION-LIU-2026"
+    ]
+  }
+]
