@@ -8347,8 +8347,8 @@
       "source_batch_bytes": 41837,
       "edition_date": "2026-12-25",
       "validation_result": "independent_sha256_primary_source_review_candidate_alias_regression",
-      "status": "one_term_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "one_term_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-25-v2",
       "resolved_catalog_proposal_ids": [
         "term-proposal:draft-calibration:2026-11-25"
@@ -8380,8 +8380,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-25T12:25:08Z",
           "note": "Candidate SHA-256 8a3bb02f83b056bd06b4b00e2386979dc53f72c5cd2652d691bb4e0b9a627c7d (5525 UTF-8 bytes); prior immutable editions and verified clock preserved."
+        },
+        {
+          "edition": "2026-12-25-v2",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main f1f558a4ddd3bcba0ee93900642db1fb19ccd1b8 passed Cloudflare workflow 51792302482 (production job 160123482286): 748 verified HTTP files per hostname on three hostnames and 9,305 PASS log entries. Catalog/GitHack workflow 51792302433 passed; job 160116392587 explicitly verified December 25 v2 and Draft calibration. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks.",
+          "verified_at": "2026-12-25T14:27:04Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-25T14:27:04Z",
+      "production_verified_revision": 2,
+      "last_verified_at": "2026-12-25T14:27:04Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-25&revision=2",
+      "production_commit": "f1f558a4ddd3bcba0ee93900642db1fb19ccd1b8",
+      "production_workflow_run_id": 51792302482,
+      "githack_workflow_run_id": 51792302433,
+      "verification_scope": "Exact main f1f558a4ddd3bcba0ee93900642db1fb19ccd1b8 passed Cloudflare workflow 51792302482 (production job 160123482286): 748 verified HTTP files per hostname on three hostnames and 9,305 PASS log entries. Catalog/GitHack workflow 51792302433 passed; job 160116392587 explicitly verified December 25 v2 and Draft calibration. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
     }
   ]
 }
