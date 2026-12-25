@@ -1105,9 +1105,17 @@
       "bytes": 45920,
       "sha256": "1e49e2758e1d73a0b5bdbbcf5d357cfb6a52a668968d0a973529ad22bf68903f",
       "published_at": "2026-12-25T03:25:27Z"
+    },
+    {
+      "date": "2026-12-25",
+      "revision": 1,
+      "path": "data/daily/editions/2026-12-25-v1.json",
+      "bytes": 4025,
+      "sha256": "482b0a00abb0439b99469f5c3a6d877cc0013e6523ad8e4bc271b13d3f3a08d8",
+      "published_at": "2026-12-25T06:21:44Z"
     }
   ],
   "last_successful_publish_at": "2026-12-25T04:58:16Z",
-  "status": "edition_revision_6_production_verified",
-  "coverage_note": "2026-12-24 v6: production-verified catalog-only revision retaining 11 news reports, one material update and all prior catalog entries; weight-space programming and Mixture-of-Value Attention added. Original collector coverage remains partial."
+  "status": "edition_revision_1_pending_production_verification",
+  "coverage_note": "December 25 Atlas-only candidate: two previously deferred terms. No news collected; verified publication clock unchanged."
 }
