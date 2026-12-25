@@ -15,3 +15,9 @@ test('December 24 v6 is cumulative and resolves two distinct deferred proposals'
  const l=read('data/daily/published-batches.json').receipts;
  for(const [name,id] of [['wsp','MLD-1411'],['mova','MLD-1412']]){const r=l.find(x=>x.batch_id==='catalog-publication-20261224-'+name),s=l.find(x=>x.batch_id===r.source_batch_id);assert.equal(r.source_batch_sha256,s.source_batch_sha256);assert.deepEqual(r.accepted_news_ids,[]);assert.deepEqual(r.accepted_term_ids,[id]);for(const q of r.resolved_catalog_proposal_ids){assert.ok(s.deferred_catalog_proposal_ids.includes(q));assert.equal(l.filter(x=>x.resolved_catalog_proposal_ids?.includes(q)).length,1);}}
 });
+
+test('Certified WSP and MoVA revision advances the verified clock and accessible archive shortcut',()=>{
+ const idx=read('data/daily/index.json'),ledger=read('data/daily/published-batches.json').receipts;
+ for(const name of ['wsp','mova']){const r=ledger.find(x=>x.batch_id==='catalog-publication-20261224-'+name);assert.equal(r.production_verified_revision,6);assert.equal(r.production_commit,'c1beda0c5060d9fc973f12bcb3008344dacc2567');assert.equal(r.production_workflow_run_id,51724715154);assert.equal(r.githack_workflow_run_id,51724715116);assert.equal(r.production_verified_at,'2026-12-25T04:58:16Z');assert.ok(Date.parse(idx.last_successful_publish_at)>=Date.parse(r.production_verified_at));}
+ if(idx.editions.at(-1).date==='2026-12-24'&&idx.editions.at(-1).revision===6){const html=fs.readFileSync('whats-new.html','utf8'),start=html.indexOf('id="scriptfree-daily-archive"'),fallback=html.slice(start,html.indexOf('</section>',start));assert.ok(start>=0);assert.ok(fallback.includes('data-edition-date="2026-12-24"'));assert.ok(fallback.includes('href="data/daily/editions/2026-12-24-v6.json"'));assert.ok(fallback.includes('edition (11 reports total).'));assert.equal(idx.last_successful_publish_at,'2026-12-25T04:58:16Z');}
+});
