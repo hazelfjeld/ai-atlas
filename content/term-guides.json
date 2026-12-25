@@ -5949,5 +5949,87 @@
         "https://arxiv.org/abs/2612.39741"
       ]
     ]
+  },
+  "MLD-1411": {
+    "reviewed_on": "2026-12-24",
+    "prerequisites": [
+      "MLD-0478",
+      "MLD-1143",
+      "MLD-1264",
+      "MLD-1365"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Weight-space programming asks a language model to construct the parameters of another model directly. Unlike weight-space learning, the defining operation is writing target weights, not training a model to represent collections of checkpoints."
+      ],
+      [
+        "How it works",
+        "A writer receives example tasks and a sandbox. It may fill an existing architecture or choose an architecture, build procedure and parameter representation. The November 17 preprint reports that writers with architectural freedom chose sparse fact tables with fixed matching rules. Parameters can then be revised using practice-task failures rather than target gradients."
+      ],
+      [
+        "When to use it",
+        "Investigate this approach for small, auditable, narrow memories or as an experimental alternative to fitting a target network. Compare it with ordinary retrieval, direct prompting and gradient-based training before deciding whether the additional construction step helps."
+      ],
+      [
+        "Worked example",
+        "For a toy science-question memory, store the fact that water freezes at zero degrees Celsius at standard pressure. Match question and answer tokens against fact rows, score candidate answers, and inspect the row responsible for an incorrect selection. This is an illustrative simplification, not the paper's implementation."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Local edits may be easier to audit but sparse lookup can fail on paraphrases and novel reasoning. The authors report up to 54.4% test accuracy in their setup; this is not evidence of general language-model replacement. Writer inference cost and possible overlap with training knowledge matter."
+      ],
+      [
+        "How to evaluate",
+        "Keep a held-out test set inaccessible to the writer, log writer tokens and wall-clock cost, compare with BM25 and a trained baseline, and measure both accuracy and how many unrelated predictions change after a single edit. Test paraphrases and unseen concepts separately."
+      ]
+    ],
+    "citations": [
+      [
+        "Weight-Space Programming Doesn't Need Transformers",
+        "https://arxiv.org/abs/2611.22055"
+      ]
+    ]
+  },
+  "MLD-1412": {
+    "reviewed_on": "2026-12-24",
+    "prerequisites": [
+      "MLD-0067",
+      "MLD-0742",
+      "MLD-1248",
+      "MLD-1390"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Mixture-of-Value Attention (MoVA) is a named architecture from the K2-Horizon technical report. It applies expert specialization to the value projection in attention rather than using experts only in feed-forward blocks."
+      ],
+      [
+        "How it works",
+        "Ordinary attention projects inputs into queries, keys and values and combines values using query-key-dependent scores. In MoVA the value mapping is expert-routed. Conceptually a router selects value experts for tokens, producing specialized value representations for the attention computation. Exact routing and cache implementation depend on the model."
+      ],
+      [
+        "When to use it",
+        "Study MoVA when experimenting with sparse transformer architectures or increasing representational capacity under a fixed active-parameter budget. Keep a standard attention model and a conventional feed-forward MoE as controls."
+      ],
+      [
+        "Worked example",
+        "Imagine four value-projection experts, with a router selecting one per token. A token uses that selected mapping to produce a value vector before attention aggregation. This is a simplified illustration, not a specification of K2-Horizon expert counts or routing."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Additional routing may introduce dispatch overhead, imbalanced utilization and implementation complexity. The authors' model comparison combines MoVA with softplus gating, so it cannot by itself establish MoVA's independent effect. Active parameters do not directly determine latency or memory."
+      ],
+      [
+        "How to evaluate",
+        "Train matched architectures with and without routed value projections under comparable data and compute. Separately ablate gating, record quality, active parameters, routing balance, KV-cache memory, throughput and latency, and report variability across seeds."
+      ]
+    ],
+    "citations": [
+      [
+        "K2-Horizon: A Frontier Fleet of Open Source Language Models",
+        "https://huggingface.co/papers/2611.21003"
+      ]
+    ]
   }
 }

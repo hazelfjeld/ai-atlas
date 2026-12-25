@@ -331,7 +331,7 @@
   },
   "MLD-0067": {
     "path": "terms/MLD-0067-attention.html",
-    "sha256": "7a7fb0f576b4364f4efa37344de7b48e4adfbef83976a4b49c4319cfa2278310",
+    "sha256": "44acea21faf4533d72cd6a6956bdd63b1689509560a4685ab72287ccf2c1988a",
     "expanded": false
   },
   "MLD-0068": {
@@ -2386,7 +2386,7 @@
   },
   "MLD-0478": {
     "path": "terms/MLD-0478-gradient-descent.html",
-    "sha256": "776b9cdb0402eb5ac80f011c15c8ae8bc33ed4c591d700065179c6e9c52d8356",
+    "sha256": "e631b11203b8fee6ee65a74a773f981db3f111d4c3a205cb60ed952b06e2b930",
     "expanded": true
   },
   "MLD-0479": {
@@ -3706,7 +3706,7 @@
   },
   "MLD-0742": {
     "path": "terms/MLD-0742-mixture-of-experts.html",
-    "sha256": "3978fc7b4902accc406b601c3f9c2b8cf19f454b3f665f0792687c9e930f7133",
+    "sha256": "d5b7dfca0a24b9a9cba4e5d90c985e2c9358c0a18a2df42af0d23395d28bfcd6",
     "expanded": false
   },
   "MLD-0743": {
@@ -5711,7 +5711,7 @@
   },
   "MLD-1143": {
     "path": "terms/MLD-1143-sparse-matrix.html",
-    "sha256": "71263c9cdccfaf6bafb58060f3bac22b85a2eccd7d23d9e4216192f6a9428ac8",
+    "sha256": "2360b6565bcd8b3cbbe5ed9c52dc0f94c3c1e15f05d733481f5ec912ead16008",
     "expanded": false
   },
   "MLD-1144": {
@@ -6236,7 +6236,7 @@
   },
   "MLD-1248": {
     "path": "terms/MLD-1248-top-k-routing.html",
-    "sha256": "1841671cbba2dea3d318f0083c59e3860a05bd2975aff7bce42279b36d539bbe",
+    "sha256": "4bb058ea373874b652c8b36fe618ce7ab476b33c85d40f17f525c293dc4a3487",
     "expanded": false
   },
   "MLD-1249": {
@@ -6316,7 +6316,7 @@
   },
   "MLD-1264": {
     "path": "terms/MLD-1264-transformer.html",
-    "sha256": "9c3b79ffa36bef4666e59549489b9b5682214ce05231cd5de20aceb7fb7555b4",
+    "sha256": "ea6ca710a9137a31c1cbc7c7c3d44df0760802c07610ff039f146b8dc0370c53",
     "expanded": true
   },
   "MLD-1265": {
@@ -6821,7 +6821,7 @@
   },
   "MLD-1365": {
     "path": "terms/MLD-1365-weight-space-learning.html",
-    "sha256": "a914f1684a9c2950ad0be7ab833901adf7134862322a017fb2fd8edec3a4b90e",
+    "sha256": "3db3f27606d18e5fd0a981d254ea102b1f3448d786a4d2368365aa562c363470",
     "expanded": true
   },
   "MLD-1366": {
@@ -6946,7 +6946,7 @@
   },
   "MLD-1390": {
     "path": "terms/MLD-1390-mixture-of-features-attention.html",
-    "sha256": "c354fe9baf448bd3a154edff7c647c2ef7f0d49f6ecef9c001d0b86adc4f5f67",
+    "sha256": "9bf3b4f1a8ecf47545f3e70feb8401fcabacd6bbddebc5b91d89140dc87ae891",
     "expanded": true
   },
   "MLD-1391": {
@@ -7047,6 +7047,16 @@
   "MLD-1410": {
     "path": "terms/MLD-1410-delivered-energy-spectral-allocation.html",
     "sha256": "6c8162a9d1d4f43671900bb9299f0d50d78f9ff70bd0792b5a646bd8d4ae98e5",
+    "expanded": true
+  },
+  "MLD-1411": {
+    "path": "terms/MLD-1411-weight-space-programming.html",
+    "sha256": "cfd171863abde331c2b5941680ac8e5843498a382993c20d64b69ccd02246f0f",
+    "expanded": true
+  },
+  "MLD-1412": {
+    "path": "terms/MLD-1412-mixture-of-value-attention.html",
+    "sha256": "2cde3008b72f1ecaa1d43ad9940717afd4427d068138108ec84f6cc0c776a08d",
     "expanded": true
   }
 }

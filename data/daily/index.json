@@ -1097,9 +1097,17 @@
       "bytes": 43468,
       "sha256": "a53300861d7646c35f155d59e49df0a9560b73bf8edef02dfebcb297252b9ff3",
       "published_at": "2026-12-24T23:24:06Z"
+    },
+    {
+      "date": "2026-12-24",
+      "revision": 6,
+      "path": "data/daily/editions/2026-12-24-v6.json",
+      "bytes": 45920,
+      "sha256": "1e49e2758e1d73a0b5bdbbcf5d357cfb6a52a668968d0a973529ad22bf68903f",
+      "published_at": "2026-12-25T03:25:27Z"
     }
   ],
   "last_successful_publish_at": "2026-12-25T01:29:37Z",
-  "status": "edition_revision_5_production_verified",
-  "coverage_note": "2026-12-24 v5: production-verified catalog-only revision retaining 11 news reports, one material update and all prior catalog entries; existing llama.cpp HGGC prerelease support annotation added. Original collector coverage remains partial."
+  "status": "edition_revision_6_pending_production_verification",
+  "coverage_note": "2026-12-24 v6 candidate: cumulative catalog-only addition of two deferred concepts. Original collection window, news, corrections and earlier catalog records retained; no new news collected. Last verified clock remains unchanged."
 }

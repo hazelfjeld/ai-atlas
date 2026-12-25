@@ -1538,5 +1538,19 @@
     "url": "https://arxiv.org/abs/2612.39741",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-24; primary abstract and method scope checked; reported results not independently replicated"
+  },
+  {
+    "id": "WSP-OK-LEE-2026",
+    "title": "Weight-Space Programming Doesn't Need Transformers",
+    "url": "https://arxiv.org/abs/2611.22055",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-24; primary research checked; reported results not independently replicated"
+  },
+  {
+    "id": "MOVA-K2-2026",
+    "title": "K2-Horizon: A Frontier Fleet of Open Source Language Models",
+    "url": "https://huggingface.co/papers/2611.21003",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-24; primary research checked; reported results not independently replicated"
   }
 ]

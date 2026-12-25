@@ -1,0 +1,43 @@
+[
+  {
+    "id": "MLD-1411",
+    "term": "Weight-space programming",
+    "definition": "Direct construction or modification of a target model's parameters by a language-model writer rather than by gradient-based fitting of the target.",
+    "topic": "Language-model training and adaptation",
+    "example": "A writer builds a sparse fact table from ten example questions and its own domain knowledge, uses a fixed lookup procedure to answer held-out questions, and edits the offending row after diagnosing an error.",
+    "caveat": "Early research primarily on multiple-choice questions; pretrained language models remain more accurate overall. A sparse table is not general language understanding, and test leakage and writer compute must be controlled.",
+    "level": "Advanced",
+    "reference_url": "https://arxiv.org/abs/2611.22055",
+    "notes": "New to Atlas; emerging research method. Primary source reviewed December 24, 2026. Reported results not independently reproduced.",
+    "aliases": [
+      "WSP (weight-space programming)",
+      "Model-written weights"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "LLM"
+    ],
+    "stages": [
+      "Research",
+      "Training",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0478",
+      "MLD-1143",
+      "MLD-1264",
+      "MLD-1365"
+    ],
+    "related": [
+      "Gradient descent",
+      "Sparse matrix",
+      "Transformer",
+      "Weight-space learning"
+    ],
+    "source_ids": [
+      "WSP-OK-LEE-2026"
+    ]
+  }
+]
