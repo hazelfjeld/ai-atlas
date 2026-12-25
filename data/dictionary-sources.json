@@ -1573,5 +1573,12 @@
     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
     "kind": "Primary model card",
     "review_status": "Reviewed 2026-12-25; source scope checked; no independent empirical replication"
+  },
+  {
+    "id": "DRAFT-CALIBRATION-LIU-2026",
+    "title": "Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching Draft and Target Distributions",
+    "url": "https://arxiv.org/abs/2611.33111",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-25; abstract and method scope checked; no independent empirical replication"
   }
 ]

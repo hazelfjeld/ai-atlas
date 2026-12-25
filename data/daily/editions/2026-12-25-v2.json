@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-25",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-25T12:25:08Z",
+  "coverage": {
+    "start": "2026-12-25T06:21:44Z",
+    "end": "2026-12-25T12:25:08Z",
+    "status": "partial",
+    "note": "Atlas-only maintenance of previously deferred December 1 and November 25 proposals (revision 2). No news collection was performed; the collector cutoff is unchanged. Prior news remains available under its actual December 24 date.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/2611.41874",
+        "publisher": "Ben Krause / arXiv",
+        "type": "primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-25T06:21:44Z",
+        "method": "Primary source independently checked; no independent empirical replication."
+      },
+      {
+        "url": "https://doclang.ai/",
+        "publisher": "DocLang",
+        "type": "official specification",
+        "status": "success",
+        "checked_at": "2026-12-25T06:21:44Z",
+        "method": "Primary source independently checked; no independent empirical replication."
+      },
+      {
+        "url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+        "publisher": "IBM Granite",
+        "type": "model card",
+        "status": "success",
+        "checked_at": "2026-12-25T06:21:44Z",
+        "method": "Primary source independently checked; no independent empirical replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.33111",
+        "publisher": "Liu et al. / arXiv",
+        "type": "primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-25T12:25:08Z",
+        "method": "Primary abstract independently checked; no independent empirical replication."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds three source-reviewed encyclopedia concepts: Residency-Biased Attention, DocLang and Draft calibration.",
+    "This is a cumulative catalog-only revision; no new world news collected. Prior news and immutable revision 1 remain unchanged."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1413",
+      "title": "Residency-Biased Attention",
+      "summary": "A research method for streaming attention history that prioritizes relevant key-value blocks already resident in fast memory when selecting blocks for sparse attention.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "DL",
+        "LLM"
+      ],
+      "why_it_matters": "Balances memory locality against context relevance during sparse long-context inference.",
+      "caveat": "The residency bonus changes selection and can disfavor relevant nonresident evidence. Reported Millie 2 throughput reflects the full system, not an isolated RBA speedup; quality, storage bandwidth and prefetch scheduling matter.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/2611.41874",
+      "discovered_at": "2026-12-01T14:43:09Z",
+      "added_to_atlas_at": "2026-12-25T06:21:44Z",
+      "catalog_path": "terms/MLD-1413-residency-biased-attention.html",
+      "source_record_id": "term-proposal:residency-biased-attention:2026-12-01"
+    },
+    {
+      "id": "MLD-1414",
+      "title": "DocLang",
+      "summary": "An open XML-based document markup vocabulary representing content, semantic element types, reading order and page geometry in a structured exchange format.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "DL",
+        "SLM"
+      ],
+      "why_it_matters": "Makes document layout and semantic structure available to downstream AI pipelines.",
+      "caveat": "DocLang is a representation, not a parser or proof of correct OCR or layout recognition. DocTags is a predecessor, not an alias; interoperability depends on spec and converter support.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://doclang.ai/",
+      "discovered_at": "2026-12-01T14:43:09Z",
+      "added_to_atlas_at": "2026-12-25T06:21:44Z",
+      "catalog_path": "terms/MLD-1414-doclang.html",
+      "source_record_id": "term-proposal:doclang:2026-12-01"
+    },
+    {
+      "id": "MLD-1415",
+      "title": "Draft calibration",
+      "summary": "Post-hoc adjustment of a speculative-decoding draft model’s token probabilities to better match the target model’s distribution.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM"
+      ],
+      "why_it_matters": "Can increase proposal acceptance without retraining the target model.",
+      "caveat": "Calibration is not a replacement for target verification. Acceptance length gains need not translate into the same throughput gain; exact sampling requires using the calibrated proposal distribution consistently in acceptance and residual sampling.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/2611.33111",
+      "discovered_at": "2026-11-25T14:42:15.229Z",
+      "added_to_atlas_at": "2026-12-25T12:25:08Z",
+      "catalog_path": "terms/MLD-1415-draft-calibration.html",
+      "source_record_id": "term-proposal:draft-calibration:2026-11-25"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

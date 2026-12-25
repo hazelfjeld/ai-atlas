@@ -6115,5 +6115,45 @@
         "https://huggingface.co/ibm-granite/granite-docling-v2-500m"
       ]
     ]
+  },
+  "MLD-1415": {
+    "reviewed_on": "2026-12-25",
+    "prerequisites": [
+      "MLD-1155",
+      "MLD-1216",
+      "MLD-0142"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Draft calibration changes the distribution used by a speculative-decoding proposer rather than retraining the target model. The objective is to increase agreement with the target probabilities, not just the top token."
+      ],
+      [
+        "How it works",
+        "For draft logits z, a positive temperature T produces q = softmax(z/T). A fitted T below one sharpens probabilities; T above one flattens them. In standard exact speculative sampling the verifier accepts a proposal x with probability min(1, p(x)/q(x)), using the actual calibrated q; rejection uses the normalized positive residual of p minus q."
+      ],
+      [
+        "When to use it",
+        "Consider when draft and target models already agree on likely tokens but have systematically different confidence. Fit on representative held-out prompts and compare against the uncalibrated draft on different tasks."
+      ],
+      [
+        "Worked example",
+        "Suppose the target distribution on two tokens is (0.8, 0.2) and the draft is (0.6, 0.4). The expected single-token acceptance is the sum of the smaller probability for each token, or 0.8. If calibration moves the draft to (0.75, 0.25), acceptance becomes 0.95. These probabilities are illustrative, not measured results."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "A fitted temperature can help one task and hurt another. The authors report up to roughly 10% longer acceptance in their experiments, not a universal throughput guarantee. Incorrect acceptance or residual sampling can change the output distribution."
+      ],
+      [
+        "How to evaluate",
+        "Hold target model, draft model, hardware, decoding settings and proposal length fixed. Compare accepted tokens per verification, wall-clock tokens per second, latency, and target-distribution agreement on held-out prompts. Measure calibration overhead and check exact-sampling correctness separately."
+      ]
+    ],
+    "citations": [
+      [
+        "Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching Draft and Target Distributions",
+        "https://arxiv.org/abs/2611.33111"
+      ]
+    ]
   }
 }

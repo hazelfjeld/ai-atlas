@@ -1113,9 +1113,17 @@
       "bytes": 4025,
       "sha256": "482b0a00abb0439b99469f5c3a6d877cc0013e6523ad8e4bc271b13d3f3a08d8",
       "published_at": "2026-12-25T06:21:44Z"
+    },
+    {
+      "date": "2026-12-25",
+      "revision": 2,
+      "path": "data/daily/editions/2026-12-25-v2.json",
+      "bytes": 5525,
+      "sha256": "8a3bb02f83b056bd06b4b00e2386979dc53f72c5cd2652d691bb4e0b9a627c7d",
+      "published_at": "2026-12-25T12:25:08Z"
     }
   ],
   "last_successful_publish_at": "2026-12-25T08:59:38Z",
-  "status": "edition_revision_1_production_verified",
-  "coverage_note": "2026-12-25 v1: production-verified Atlas-only edition resolving two previously deferred terms. No news collection performed; December 24 news-bearing edition remains available."
+  "status": "edition_revision_2_pending_production_verification",
+  "coverage_note": "2026-12-25 v2: candidate cumulative Atlas-only edition; no news collection performed. Revision 1 remains last production-verified."
 }
