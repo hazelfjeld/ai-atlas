@@ -163,7 +163,7 @@ async function start() {
   // Original source fields stay frozen. Show the additive review only after exact integrity verification.
   try {
     const payload=await bytes('content/technology-release-updates.json');
-    if(payload.byteLength!==3883 || await hash(payload)!=='96ec5c2d0d7aedc156a4e71252cdfe52997eeb39460f9c3c6a42399f8861342d') throw new Error('Release annotation checksum mismatch');
+    if(payload.byteLength!==5533 || await hash(payload)!=='47e7186fe9e4127cb9ec581e56d72b896dd95a71bb8b8dcc98337e7a110c2d36') throw new Error('Release annotation checksum mismatch');
     const overlay=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(payload));
     if(overlay.schema!==1 || !overlay.updates || Object.keys(overlay.updates).some(id=>!records.some(r=>r.id===id))) throw new Error('Invalid release annotation catalog IDs');
     for(const updates of Object.values(overlay.updates)) for(const u of updates) {

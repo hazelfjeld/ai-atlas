@@ -8089,6 +8089,53 @@
       "production_workflow_run_id": 51670306734,
       "githack_workflow_run_id": 51670306627,
       "verification_scope": "Exact main b57bfca5672f3197bc5888ab80da9265346bf077 passed Cloudflare workflow 51670306734 (production job 159726736801): 734 verified HTTP files per hostname on three hostnames and 9,303 PASS log entries. Catalog/GitHack workflow 51670306627 passed; job 159721020702 explicitly verified December 24 v4 and both new reference pages. Direct public retrieval was unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "1435d36a94d4e912113ce1c612aa01c95b48272f",
+      "source_batch_path": "daily-queue/batches/2026-12-24-atlas-daily-20261224-145225z-source-review-a.json",
+      "source_batch_sha256": "f2252f5233a8b6e56eef47f753b9ca0906b3b1b630747a8f56bda76eb63df77b",
+      "source_batch_bytes": 44627,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261224-145225z-source-review-a",
+      "edition_date": "2026-12-24",
+      "validation_result": "independent_sha256_canonical_technology_dedup_primary_source_review",
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "accepted_term_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 1
+      },
+      "batch_id": "catalog-publication-20261224-llamacpp-hggc",
+      "status": "one_technology_update_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-24-v5",
+      "resolved_catalog_proposal_ids": [
+        "tech-proposal:llamacpp:hggc:b13685"
+      ],
+      "accepted_technology_ids": [
+        "TECH-0148"
+      ],
+      "review_notes": "Exact source batch SHA-256 and 44627 bytes independently checked. Existing TECH-0148 profile updated using the established additive release annotation; prior catalog records, release annotations and immutable editions preserved. First-party b13685 release notes reviewed; no build, device run, independent benchmark or SDK license audit.",
+      "publication_history": [
+        {
+          "edition": "2026-12-24-v5",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-24T23:24:06Z",
+          "note": "Candidate SHA-256 a53300861d7646c35f155d59e49df0a9560b73bf8edef02dfebcb297252b9ff3 (43468 UTF-8 bytes); original news, terms and verified clock preserved."
+        }
+      ]
     }
   ]
 }

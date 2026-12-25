@@ -1089,9 +1089,17 @@
       "bytes": 41806,
       "sha256": "d967864560607c359caa3e6f5a219f3012b3067b96b5506e36148d01e6ea12d0",
       "published_at": "2026-12-24T20:35:00Z"
+    },
+    {
+      "date": "2026-12-24",
+      "revision": 5,
+      "path": "data/daily/editions/2026-12-24-v5.json",
+      "bytes": 43468,
+      "sha256": "a53300861d7646c35f155d59e49df0a9560b73bf8edef02dfebcb297252b9ff3",
+      "published_at": "2026-12-24T23:24:06Z"
     }
   ],
   "last_successful_publish_at": "2026-12-24T22:02:05Z",
-  "status": "edition_revision_4_production_verified",
-  "coverage_note": "2026-12-24 v4: production-verified catalog-only revision retaining 11 news reports, one material update and two earlier catalog entries; RBPF and DESA added. Original collector coverage remains partial."
+  "status": "edition_revision_5_pending_production_verification",
+  "coverage_note": "December 24 v5: one source-reviewed existing technology update, all v4 news and terms retained; last verified clock remains v4 pending exact production verification."
 }
