@@ -12,3 +12,9 @@ test('December 25 editorial batch is cumulative, source-reviewed and traceable',
  assert.ok(prior.some(x=>x.id===e.corrections[0].target_id));assert.equal(e.corrections[0].correction_type,'material_update_not_retraction');
  if(ix.editions.at(-1)===b&&!r.production_verified_at)assert.equal(ix.last_successful_publish_at,'2026-12-25T14:27:04Z');
 });
+
+test('December 25 v3 certification records exact hosted checks and updates native archive',()=>{
+ const ix=read('data/daily/index.json'),r=read('data/daily/published-batches.json').receipts.find(x=>x.batch_id==='atlas-daily-20261225-145541z-source-review-a');
+ assert.equal(r.production_commit,'2ed20c6080f06e6727bab6bc19dc79e76c9b45f7');assert.equal(r.production_verified_revision,3);assert.equal(r.production_workflow_run_id,51814973795);assert.equal(r.githack_workflow_run_id,51814973793);assert.equal(r.production_verified_at,'2026-12-25T17:03:54Z');assert.ok(Date.parse(ix.last_successful_publish_at)>=Date.parse(r.production_verified_at));
+ if(ix.editions.at(-1).path==='data/daily/editions/2026-12-25-v3.json'){const h=fs.readFileSync('whats-new.html','utf8'),start=h.indexOf('id="scriptfree-daily-archive"'),f=h.slice(start,h.indexOf('</section>',start));assert.ok(f.includes('data-edition-date="2026-12-25"'));assert.ok(f.includes('href="data/daily/editions/2026-12-25-v3.json"'));assert.equal((f.match(/href="data\/daily\/editions\//g)||[]).length,3);}
+});
