@@ -1129,9 +1129,17 @@
       "bytes": 37509,
       "sha256": "9bc2e46b97649ad5c2df2f6ae9368eb3ac331ee560637fd33497538f5ebbafb1",
       "published_at": "2026-12-25T15:27:00Z"
+    },
+    {
+      "date": "2026-12-25",
+      "revision": 4,
+      "path": "data/daily/editions/2026-12-25-v4.json",
+      "bytes": 40183,
+      "sha256": "6f636b1a64a8209865cf72dbe7c3410a2f2672609ce11072ae04cc2fa7198bea",
+      "published_at": "2026-12-25T16:42:32Z"
     }
   ],
   "last_successful_publish_at": "2026-12-25T17:03:54Z",
-  "status": "edition_revision_3_production_verified",
-  "coverage_note": "2026-12-25 v3: production-verified reviewed editorial edition (10 news, 1 material update); three catalog proposals remain deferred."
+  "status": "edition_revision_4_pending_production_verification",
+  "coverage_note": "2026-12-25 v4: candidate catalog edition (two deferred concepts); revision 3 news preserved and remains last production-verified."
 }

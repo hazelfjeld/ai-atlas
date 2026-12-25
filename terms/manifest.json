@@ -2741,7 +2741,7 @@
   },
   "MLD-0549": {
     "path": "terms/MLD-0549-indirect-prompt-injection.html",
-    "sha256": "20a2901956e6baf10dc83cc7ba8f9b1e6812675feb024b84865bc31147f476b8",
+    "sha256": "7c19d818b26c138b77317017e8f3a0b9180c40f47abcdf51cc2986d56fdcd9d9",
     "expanded": true
   },
   "MLD-0550": {
@@ -4781,7 +4781,7 @@
   },
   "MLD-0957": {
     "path": "terms/MLD-0957-prompt-injection.html",
-    "sha256": "bd740c5d9358f9a75be361c3a72897b4cb6a552e3987e4ccbb812fadb2ac0b22",
+    "sha256": "f30714b092b7466f2716f6b49aa27ffa6895ed7210ef6e00e8088c838a3c3f18",
     "expanded": true
   },
   "MLD-0958": {
@@ -5191,7 +5191,7 @@
   },
   "MLD-1039": {
     "path": "terms/MLD-1039-reward-hacking.html",
-    "sha256": "ecf821af3828f55b5d9f70d48f4efc90c1a88df8f42817915d68b6ed501f5baf",
+    "sha256": "32ff2a86f74420fe4e03b348d057e4c51f88ac58337caca3ac44b83d5ab1c9c9",
     "expanded": true
   },
   "MLD-1040": {
@@ -5201,7 +5201,7 @@
   },
   "MLD-1041": {
     "path": "terms/MLD-1041-reward-model-overoptimization.html",
-    "sha256": "8cc93164153aee61ecef894ec8083f5850592f61ceecf4e0bbbc0087d2fdaacf",
+    "sha256": "332cd774899e4e3bcdc5bbdaca4bf924a41502097c4c3efa9dd7d09055fc38ea",
     "expanded": true
   },
   "MLD-1042": {
@@ -5891,7 +5891,7 @@
   },
   "MLD-1179": {
     "path": "terms/MLD-1179-structured-output.html",
-    "sha256": "fff7c869a46001897f3e97420710c8cb6dd6d9b43708be6053b10c38e75016c3",
+    "sha256": "7addf7ee7b0b23ea8502352cb8059630d0510dfbbae21114c2facd29503b8838",
     "expanded": true
   },
   "MLD-1180": {
@@ -6536,7 +6536,7 @@
   },
   "MLD-1308": {
     "path": "terms/MLD-1308-verifier.html",
-    "sha256": "1893627cec2b13140555e87e430cd2a41dd7735dc8a939d3608d9e3f32f503e6",
+    "sha256": "b25aa26c672e69a2101256a871b156844142717f75f318bf4f483716700c0c0c",
     "expanded": true
   },
   "MLD-1309": {
@@ -7072,6 +7072,16 @@
   "MLD-1415": {
     "path": "terms/MLD-1415-draft-calibration.html",
     "sha256": "584a4948b9f9bcd9f526abb16319e7034c9a6d38d640b6fef8ecd0fef56dc895",
+    "expanded": true
+  },
+  "MLD-1416": {
+    "path": "terms/MLD-1416-one-sided-verifiability.html",
+    "sha256": "59347e4d47717179022b0c7c2937cb61c6f1de3fd7467fdb01450478a165bc29",
+    "expanded": true
+  },
+  "MLD-1417": {
+    "path": "terms/MLD-1417-llm-object-notation.html",
+    "sha256": "5d373042c05e62271c672dd09e1d1f1804ad2e4735faa8da27f52331c946daef",
     "expanded": true
   }
 }

@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 309,
-    "terms": 1415,
+    "terms": 1417,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -817,6 +817,13 @@
         "sha256": "7c4ea4bd2465f301028ad7db571f3e4c4f3b1bb9d8566f2ca4a39ffc62d0dc85",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-90.json",
+        "bytes": 2780,
+        "sha256": "9678ef18963f508f94b4f54f5d93286d1d29183f0ba29396fe7a0c0cff8fb996",
+        "kind": "terms",
+        "count": 2
       }
     ]
   },
@@ -828,8 +835,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 65850,
-      "sha256": "4ceb4be335a15687f6a4d8177f48f086d4b816c06ac914542adefe6702fef379"
+      "bytes": 66497,
+      "sha256": "71b150a9756c713cdc7dd460431e60463f7f341697946b4a99672654da1348be"
     },
     {
       "path": "data/technology-sources.json",
@@ -884,10 +891,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1415,
-    "linked_term_count": 1415,
-    "detailed_page_count": 127,
-    "editorially_reviewed_guide_count": 127,
+    "imported_term_count": 1417,
+    "linked_term_count": 1417,
+    "detailed_page_count": 129,
+    "editorially_reviewed_guide_count": 129,
     "reviewed_on": "2026-12-25",
     "page_manifest": "terms/manifest.json"
   },
@@ -1459,6 +1466,20 @@
         "date_added": "2026-12-25",
         "source_checked_on": "2026-12-25",
         "review_scope": "Exact original collector SHA-256 and 41837 UTF-8 bytes independently matched; 1414 canonical names and aliases screened. Primary preprint abstract checked. No independent empirical replication. Pending generated and production verification."
+      },
+      {
+        "id": "MLD-1416",
+        "source_proposal_id": "term-proposal:one-sided-verifiability-osv:2026-11-14",
+        "date_added": "2026-12-25",
+        "source_checked_on": "2026-12-25",
+        "review_scope": "Original collector batch SHA-256 and 37775 UTF-8 bytes matched; canonical names and aliases checked; primary source reviewed; pending production verification."
+      },
+      {
+        "id": "MLD-1417",
+        "source_proposal_id": "term-proposal:llmon-llm-object-notation:2026-11-14",
+        "date_added": "2026-12-25",
+        "source_checked_on": "2026-12-25",
+        "review_scope": "Original collector batch SHA-256 and 37775 UTF-8 bytes matched; canonical names and aliases checked; primary source reviewed; pending production verification."
       }
     ]
   }
