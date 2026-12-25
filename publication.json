@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 309,
-    "terms": 1412,
+    "terms": 1414,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -796,6 +796,20 @@
         "sha256": "e60a682a09671c30430674030bdd281b906121ca2c69a94d9fddd409212a04af",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-87.json",
+        "bytes": 1597,
+        "sha256": "5a4eb888f6d9044e15ef9f32b872d04bb22e0e781d3ec0138921d3041e4eb090",
+        "kind": "terms",
+        "count": 1
+      },
+      {
+        "path": "data/terms-88.json",
+        "bytes": 1514,
+        "sha256": "bece057ecf136f663d0fbf79bff2230e21e1f0b80a79859d185e708b56f0b492",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -807,8 +821,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 64565,
-      "sha256": "a0ead41749fee563b90805beabd867a51f1456204e6c409814561c5bc21c6c99"
+      "bytes": 65469,
+      "sha256": "e2060b08ef731e245fbb055d02876455f9a8191c01cbef11a608a857433543d7"
     },
     {
       "path": "data/technology-sources.json",
@@ -863,11 +877,11 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1412,
-    "linked_term_count": 1412,
-    "detailed_page_count": 124,
-    "editorially_reviewed_guide_count": 124,
-    "reviewed_on": "2026-12-24",
+    "imported_term_count": 1414,
+    "linked_term_count": 1414,
+    "detailed_page_count": 126,
+    "editorially_reviewed_guide_count": 126,
+    "reviewed_on": "2026-12-25",
     "page_manifest": "terms/manifest.json"
   },
   "legacy_imports": [
@@ -1417,6 +1431,20 @@
         "date_added": "2026-12-24",
         "source_checked_on": "2026-12-24",
         "review_scope": "Original collector SHA-256 and 53783 UTF-8 bytes independently matched; primary research checked. Candidate regression checks canonical names and aliases against the entire catalog. No independent experimental replication. Pending generation and production verification."
+      },
+      {
+        "id": "MLD-1413",
+        "source_proposal_id": "term-proposal:residency-biased-attention:2026-12-01",
+        "date_added": "2026-12-25",
+        "source_checked_on": "2026-12-25",
+        "review_scope": "Exact original collector SHA-256 and 41159 UTF-8 bytes matched; primary research or specification checked. Candidate regression checks complete canonical/alias uniqueness. No independent empirical replication. Pending generation and production verification."
+      },
+      {
+        "id": "MLD-1414",
+        "source_proposal_id": "term-proposal:doclang:2026-12-01",
+        "date_added": "2026-12-25",
+        "source_checked_on": "2026-12-25",
+        "review_scope": "Exact original collector SHA-256 and 41159 UTF-8 bytes matched; primary research or specification checked. Candidate regression checks complete canonical/alias uniqueness. No independent empirical replication. Pending generation and production verification."
       }
     ]
   }

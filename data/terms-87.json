@@ -1,0 +1,45 @@
+[
+  {
+    "id": "MLD-1413",
+    "term": "Residency-Biased Attention",
+    "definition": "A research method for streaming attention history that prioritizes relevant key-value blocks already resident in fast memory when selecting blocks for sparse attention.",
+    "topic": "Systems and efficient execution",
+    "example": "A phone with limited RAM scores a compact history index, gives a preference to cached blocks, and prefetches selected missing blocks while preceding layers compute.",
+    "caveat": "The residency bonus changes selection and can disfavor relevant nonresident evidence. Reported Millie 2 throughput reflects the full system, not an isolated RBA speedup; quality, storage bandwidth and prefetch scheduling matter.",
+    "level": "Advanced",
+    "reference_url": "https://arxiv.org/abs/2611.41874",
+    "notes": "New to Atlas; research method introduced in the Millie 2 preprint submitted November 30, 2026. Primary abstract and author method description checked December 25; no independent replication.",
+    "aliases": [
+      "RBA (attention)",
+      "Residency-biased KV block selection"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "LLM"
+    ],
+    "stages": [
+      "Research",
+      "Inference",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0067",
+      "MLD-0605",
+      "MLD-1138",
+      "MLD-0238",
+      "MLD-1393"
+    ],
+    "related": [
+      "Attention",
+      "Key-value cache",
+      "Sparse attention",
+      "CPU offloading",
+      "Agent-aware KV-cache retention"
+    ],
+    "source_ids": [
+      "RBA-KRAUSE-2026"
+    ]
+  }
+]

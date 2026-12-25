@@ -1552,5 +1552,26 @@
     "url": "https://huggingface.co/papers/2611.21003",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-24; primary research checked; reported results not independently replicated"
+  },
+  {
+    "id": "RBA-KRAUSE-2026",
+    "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+    "url": "https://arxiv.org/abs/2611.41874",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-25; source scope checked; no independent empirical replication"
+  },
+  {
+    "id": "DOCLANG-SPEC-2026",
+    "title": "DocLang specification",
+    "url": "https://doclang.ai/",
+    "kind": "Official specification site",
+    "review_status": "Reviewed 2026-12-25; source scope checked; no independent empirical replication"
+  },
+  {
+    "id": "DOCLANG-GRANITE-V2-2026",
+    "title": "Granite Docling V2 500M model card",
+    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+    "kind": "Primary model card",
+    "review_status": "Reviewed 2026-12-25; source scope checked; no independent empirical replication"
   }
 ]

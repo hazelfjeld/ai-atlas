@@ -8272,6 +8272,55 @@
       "production_workflow_run_id": 51724715154,
       "githack_workflow_run_id": 51724715116,
       "verification_scope": "Exact main c1beda0c5060d9fc973f12bcb3008344dacc2567 passed Cloudflare workflow 51724715154 (production job 159904423016): 740 verified HTTP files per hostname on three hostnames and 9,303 PASS log entries. Catalog/GitHack workflow 51724715116 passed; job 159899706036 explicitly verified December 24 v6 and both new reference pages. Direct public retrieval was unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "batch_id": "catalog-publication-20261225-rba-doclang",
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261201-144309z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "474a15fab2ab4b42cbeda5296b2f6a9aa6ad0ab3",
+      "source_batch_path": "daily-queue/batches/2026-12-01-atlas-daily-20261201-144309z-source-review-a.json",
+      "source_batch_sha256": "bc6ae80dc4b3ae313afaa59af27ae0a1f2d11484c200a21e0a1211697a062a17",
+      "source_batch_bytes": 41159,
+      "edition_date": "2026-12-25",
+      "validation_result": "independent_sha256_primary_source_review_candidate_alias_regression",
+      "status": "two_terms_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-25-v1",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:residency-biased-attention:2026-12-01",
+        "term-proposal:doclang:2026-12-01"
+      ],
+      "accepted_term_ids": [
+        "MLD-1413",
+        "MLD-1414"
+      ],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_technology_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 2,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact source batch SHA-256 and byte count matched staging index and original receipt. Primary research abstract, specification and model card checked. Full alias audit and generated output checks required before merge.",
+      "publication_history": [
+        {
+          "edition": "2026-12-25-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-25T06:21:44Z",
+          "note": "Candidate SHA-256 482b0a00abb0439b99469f5c3a6d877cc0013e6523ad8e4bc271b13d3f3a08d8 (4025 UTF-8 bytes); earlier immutable editions and verified clock preserved."
+        }
+      ]
     }
   ]
 }

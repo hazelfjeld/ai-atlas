@@ -6031,5 +6031,89 @@
         "https://huggingface.co/papers/2611.21003"
       ]
     ]
+  },
+  "MLD-1413": {
+    "reviewed_on": "2026-12-25",
+    "prerequisites": [
+      "MLD-0067",
+      "MLD-0605",
+      "MLD-1138"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Residency-Biased Attention (RBA) is a method for choosing attention history under a limited fast-memory budget. Unlike ordinary KV-cache eviction, it influences which context blocks the model attends to, not just where they are stored."
+      ],
+      [
+        "How it works",
+        "An earlier layer scores a compact index of past context and adds a preference for blocks whose detailed keys and values are already in RAM. Selected missing blocks can be fetched during preceding computation. The target layer uses the per-token keys and values of the selected blocks."
+      ],
+      [
+        "When to use it",
+        "Investigate for long-context inference on devices where the full KV cache exceeds RAM and storage reads dominate latency. Compare with sparse attention without a residency bonus and with conventional offloading."
+      ],
+      [
+        "Worked example",
+        "Suppose a resident block has relevance 0.70 and a nonresident block 0.75. An illustrative residency bonus of 0.10 moves the resident block ahead (0.80 vs 0.75). A highly relevant missing block can still win and be prefetched. These scores are hypothetical, not the paper's implementation."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Cache locality can reduce reads but may trade away evidence recall. The system must balance relevance, prefetch accuracy, transfer latency and available memory. Millie 2 combines multiple methods, so its reported system performance does not isolate RBA."
+      ],
+      [
+        "How to evaluate",
+        "Hold model weights, context, cache size and hardware fixed. Vary the residency bonus; measure storage bytes read, latency, quality on long-context retrieval and the rate of missed evidence. Include adversarial cases where the answer is in a cold block."
+      ]
+    ],
+    "citations": [
+      [
+        "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+        "https://arxiv.org/abs/2611.41874"
+      ]
+    ]
+  },
+  "MLD-1414": {
+    "reviewed_on": "2026-12-25",
+    "prerequisites": [
+      "MLD-1033",
+      "MLD-0559",
+      "MLD-0329"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "DocLang is a structured document exchange format, not an OCR engine or a model. It represents document elements and their relationships so downstream AI systems can consume more than a flat sequence of words. The specification working group was publicly announced June 9, 2026; inclusion in Atlas is a December catalog event, not a new standard launch."
+      ],
+      [
+        "How it works",
+        "A converter or document model emits typed markup for elements such as headings, paragraphs, captions and table cells, with page positions and reading order. The vocabulary can preserve table structure and relationships; a consumer can address an element or export supported representations."
+      ],
+      [
+        "When to use it",
+        "Use it when layout and semantic roles matter for retrieval, extraction or agent workflows, and when compatible tools are available. Markdown or plain text may be simpler for clean prose without layout-sensitive meaning."
+      ],
+      [
+        "Worked example",
+        "For an invoice with two columns and merged table headers, preserve the row and cell structure and page positions so a retrieval pipeline can find the quantity for the right product. Validate the extracted amounts against the source image before using them."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "A valid markup document can still contain incorrect text, geometry or reading order. Not every consumer supports the format. Do not assume conversion is lossless for arbitrary inputs or that a smaller representation always improves model accuracy."
+      ],
+      [
+        "How to evaluate",
+        "Compare plain text, Markdown and DocLang on the same documents and downstream tasks. Measure element and table fidelity, reading order, token count, extraction accuracy and traceable citations. Separate parser errors from downstream model errors."
+      ]
+    ],
+    "citations": [
+      [
+        "DocLang specification",
+        "https://doclang.ai/"
+      ],
+      [
+        "Granite Docling V2 500M model card",
+        "https://huggingface.co/ibm-granite/granite-docling-v2-500m"
+      ]
+    ]
   }
 }

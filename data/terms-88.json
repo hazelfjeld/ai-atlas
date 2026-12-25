@@ -1,0 +1,43 @@
+[
+  {
+    "id": "MLD-1414",
+    "term": "DocLang",
+    "definition": "An open XML-based document markup vocabulary representing content, semantic element types, reading order and page geometry in a structured exchange format.",
+    "topic": "Computer vision and multimodal learning",
+    "example": "A parser converts an invoice to typed headings, table cells and bounding boxes; an agent can then associate a line-item quantity with its row and refer back to the relevant page.",
+    "caveat": "DocLang is a representation, not a parser or proof of correct OCR or layout recognition. DocTags is a predecessor, not an alias; interoperability depends on spec and converter support.",
+    "level": "Intermediate",
+    "reference_url": "https://doclang.ai/",
+    "notes": "New to Atlas, not newly coined; official specification site and IBM Granite model card checked December 25, 2026. No independent extraction benchmark run.",
+    "aliases": [],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "SLM"
+    ],
+    "stages": [
+      "Data",
+      "Inference",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-1033",
+      "MLD-0559",
+      "MLD-0329",
+      "MLD-0847",
+      "MLD-1391"
+    ],
+    "related": [
+      "Retrieval-augmented generation",
+      "Information retrieval",
+      "Document understanding",
+      "Optical character recognition",
+      "Schema-directed document field extraction"
+    ],
+    "source_ids": [
+      "DOCLANG-SPEC-2026",
+      "DOCLANG-GRANITE-V2-2026"
+    ]
+  }
+]
