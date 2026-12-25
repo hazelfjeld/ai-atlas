@@ -1099,7 +1099,7 @@
       "published_at": "2026-12-24T23:24:06Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-24T22:02:05Z",
-  "status": "edition_revision_5_pending_production_verification",
-  "coverage_note": "December 24 v5: one source-reviewed existing technology update, all v4 news and terms retained; last verified clock remains v4 pending exact production verification."
+  "last_successful_publish_at": "2026-12-25T01:29:37Z",
+  "status": "edition_revision_5_production_verified",
+  "coverage_note": "2026-12-24 v5: production-verified catalog-only revision retaining 11 news reports, one material update and all prior catalog entries; existing llama.cpp HGGC prerelease support annotation added. Original collector coverage remains partial."
 }
