@@ -1121,9 +1121,17 @@
       "bytes": 5525,
       "sha256": "8a3bb02f83b056bd06b4b00e2386979dc53f72c5cd2652d691bb4e0b9a627c7d",
       "published_at": "2026-12-25T12:25:08Z"
+    },
+    {
+      "date": "2026-12-25",
+      "revision": 3,
+      "path": "data/daily/editions/2026-12-25-v3.json",
+      "bytes": 37509,
+      "sha256": "9bc2e46b97649ad5c2df2f6ae9368eb3ac331ee560637fd33497538f5ebbafb1",
+      "published_at": "2026-12-25T15:27:00Z"
     }
   ],
   "last_successful_publish_at": "2026-12-25T14:27:04Z",
-  "status": "edition_revision_2_production_verified",
-  "coverage_note": "2026-12-25 v2: production-verified cumulative Atlas-only edition resolving Draft calibration. No news collection performed; December 24 news-bearing edition remains available."
+  "status": "edition_revision_3_pending_production_verification",
+  "coverage_note": "2026-12-25 v3: candidate reviewed editorial edition (10 news, 1 material update); revision 2 remains last production-verified."
 }

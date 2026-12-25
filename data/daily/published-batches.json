@@ -8396,6 +8396,77 @@
       "production_workflow_run_id": 51792302482,
       "githack_workflow_run_id": 51792302433,
       "verification_scope": "Exact main f1f558a4ddd3bcba0ee93900642db1fb19ccd1b8 passed Cloudflare workflow 51792302482 (production job 160123482286): 748 verified HTTP files per hostname on three hostnames and 9,305 PASS log entries. Catalog/GitHack workflow 51792302433 passed; job 160116392587 explicitly verified December 25 v2 and Draft calibration. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "batch_id": "atlas-daily-20261225-145541z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "de0d5664f7387a1f9deaab221d3ac84b89845b13",
+      "source_batch_path": "daily-queue/batches/2026-12-25-atlas-daily-20261225-145541z-source-review-a.json",
+      "source_batch_sha256": "5011e85fd0ce7cf3632b37f2c1bc1e31fa87323f74cff08b655dd639ccc1e968",
+      "source_batch_bytes": 35091,
+      "edition_date": "2026-12-25",
+      "validation_result": "independent_sha256_receipt_id_and_archive_url_dedup_primary_source_and_syndicated_reuters_review",
+      "status": "partially_published_10_news_1_material_update_3_catalog_deferred_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-25-v3",
+      "accepted_news_ids": [
+        "ai-news-thinking-machines-taming-reward-seeking-2026-12-23",
+        "ai-news-microsoft-agentic-attacker-conversations-2026-12-23",
+        "ai-news-ny-responsible-data-center-development-act-2026-12-24",
+        "ai-news-ggml-org-llama-cpp-b13699",
+        "ai-news-openai-sound-generation-2026-12-23",
+        "ai-news-arxiv-2612-39772",
+        "ai-news-arxiv-2612-39779",
+        "ai-news-arxiv-2612-39825",
+        "ai-news-arxiv-2612-39819",
+        "ai-news-arxiv-2612-37771"
+      ],
+      "source_news_ids": [
+        "ai-news:thinking-machines:taming-reward-seeking:2026-12-23",
+        "ai-news:microsoft:agentic-attacker-conversations:2026-12-23",
+        "ai-news:ny:responsible-data-center-development-act:2026-12-24",
+        "ai-news:ggml-org:llama.cpp:b13699",
+        "ai-news:openai:sound-generation:2026-12-23",
+        "ai-news:arxiv:2612.39772",
+        "ai-news:arxiv:2612.39779",
+        "ai-news:arxiv:2612.39825",
+        "ai-news:arxiv:2612.39819",
+        "ai-news:arxiv:2612.37771"
+      ],
+      "accepted_correction_ids": [
+        "update-ai-news-us-senate-export-controls-modernization-2026-12-20-2026-12-24"
+      ],
+      "source_correction_ids": [
+        "update:ai-news:us-senate:export-controls-modernization:2026-12-20:2026-12-24"
+      ],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:llama.cpp:b13699",
+        "term-proposal:latin-hypercube-sampling",
+        "term-proposal:reader-outcome-rewards:2612.37771"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [],
+      "resolved_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 10,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 1,
+        "news_deferred": 0,
+        "catalog_deferred": 3,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact staging SHA-256, prior edition SHA-256, receipt IDs and archived source URLs checked; correction target exists. Ten primary sources checked, Reuters via syndication. LHS and Reader Outcome Rewards definitions independently reviewed and exact phrase checked against catalog; full alias and generated catalog integration pending. llama.cpp span pooling belongs to existing TECH-0148, not a new profile; update and rebuild pending. Prior verified clock and script-free news preserved until exact deployment.",
+      "publication_history": [
+        {
+          "edition": "2026-12-25-v3",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-25T15:27:00Z",
+          "note": "Candidate SHA-256 9bc2e46b97649ad5c2df2f6ae9368eb3ac331ee560637fd33497538f5ebbafb1 (37509 UTF-8 bytes); retains certified revision 2 concepts."
+        }
+      ]
     }
   ]
 }
