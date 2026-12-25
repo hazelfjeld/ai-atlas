@@ -706,7 +706,7 @@
   },
   "MLD-0142": {
     "path": "terms/MLD-0142-calibration.html",
-    "sha256": "8a37790211c5cacca01cbda22a95a1428f330aed553f456d7f9c88b784d04c1a",
+    "sha256": "759c66808baeded7536eef29bb743e700913448fd44e1af995e3e8765d1a6006",
     "expanded": true
   },
   "MLD-0143": {
@@ -5771,7 +5771,7 @@
   },
   "MLD-1155": {
     "path": "terms/MLD-1155-speculative-decoding.html",
-    "sha256": "989e7ef4e57578aaa1f2e2a6534c89915248226a91ea8b349e36704cca6f4256",
+    "sha256": "51c674daed1869f3fd9fa3fab481cad5b8d921e5a056e434a4f89af17231941f",
     "expanded": false
   },
   "MLD-1156": {
@@ -6076,7 +6076,7 @@
   },
   "MLD-1216": {
     "path": "terms/MLD-1216-temperature-scaling.html",
-    "sha256": "863295bc69a5ffbbdaab887ce0c82713ff6c86b814b5e0ab4511142e94333faf",
+    "sha256": "8bdd35ae7d9b70b128f19c8233622efaca2c72e943bf1b619393f5d1c9712a80",
     "expanded": false
   },
   "MLD-1217": {
@@ -7067,6 +7067,11 @@
   "MLD-1414": {
     "path": "terms/MLD-1414-doclang.html",
     "sha256": "0d529f4ec91f97ae66f847f1ef864693e0a2713653ef0c2f8e4b66c7fbb0f276",
+    "expanded": true
+  },
+  "MLD-1415": {
+    "path": "terms/MLD-1415-draft-calibration.html",
+    "sha256": "584a4948b9f9bcd9f526abb16319e7034c9a6d38d640b6fef8ecd0fef56dc895",
     "expanded": true
   }
 }
