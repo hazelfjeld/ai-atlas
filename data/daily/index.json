@@ -1131,7 +1131,7 @@
       "published_at": "2026-12-25T15:27:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-25T14:27:04Z",
-  "status": "edition_revision_3_pending_production_verification",
-  "coverage_note": "2026-12-25 v3: candidate reviewed editorial edition (10 news, 1 material update); revision 2 remains last production-verified."
+  "last_successful_publish_at": "2026-12-25T17:03:54Z",
+  "status": "edition_revision_3_production_verified",
+  "coverage_note": "2026-12-25 v3: production-verified reviewed editorial edition (10 news, 1 material update); three catalog proposals remain deferred."
 }
