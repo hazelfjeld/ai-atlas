@@ -1,0 +1,781 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261225-145541z-source-review-a",
+  "edition_date": "2026-12-25",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-12-25T14:55:41Z",
+  "coverage_start": "2026-12-24T12:52:25Z",
+  "coverage_end": "2026-12-25T14:55:41Z",
+  "coverage_status": "partial",
+  "coverage_note": "Bounded recent window with two-hour overlap from last attempted collection; no successful cutoff exists. Earlier December 22–23 submissions and announcements marked catch-up. Timestamps reflect run start, not measured per-source check time.",
+  "overlap_lookback_start": "2026-12-24T12:52:25Z",
+  "catch_up_window_start": "2026-12-22T00:00:00Z",
+  "sources_checked": [
+    {
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "publisher": "Thinking Machines Lab",
+      "type": "technical report",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://huggingface.co/thinkingmachines/TML-d24-reward-seeker-research",
+      "publisher": "Thinking Machines Lab",
+      "type": "model card",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "publisher": "Microsoft Security Research",
+      "type": "threat intelligence",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://www.nysenate.gov/newsroom/press-releases/2026/kristen-gonzalez/statement-senator-kristen-gonzalez-signing",
+      "publisher": "New York State Senate",
+      "type": "sponsor statement",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13699",
+      "publisher": "ggml-org",
+      "type": "release notes",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI",
+      "type": "release notes",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://deploymentsafety.openai.com/sound",
+      "publisher": "OpenAI",
+      "type": "system card",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.39772",
+      "publisher": "Paper authors",
+      "type": "primary preprint",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.39779",
+      "publisher": "Paper authors",
+      "type": "primary preprint",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.39825",
+      "publisher": "Paper authors",
+      "type": "primary preprint",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.39819",
+      "publisher": "Paper authors",
+      "type": "primary preprint",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37771",
+      "publisher": "Paper authors",
+      "type": "primary preprint",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/",
+      "publisher": "Reuters",
+      "type": "independent reporting",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CL/new",
+      "publisher": "arXiv",
+      "type": "category listing",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/new",
+      "publisher": "arXiv",
+      "type": "category listing",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/new",
+      "publisher": "arXiv",
+      "type": "category listing",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+      "publisher": "Reuters",
+      "type": "independent reporting",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.qmc.LatinHypercube.html",
+      "publisher": "SciPy",
+      "type": "implementation docs",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://mooseframework.inl.gov/falcon/source/samplers/LatinHypercubeSampler.html",
+      "publisher": "Idaho National Laboratory",
+      "type": "implementation docs citing 1979 paper",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13708",
+      "publisher": "ggml-org",
+      "type": "release notes",
+      "status": "success",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "method": "Opened public source or listing; claims scoped to available text."
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=1",
+      "error": "Metadata endpoint inaccessible; sampled category listings.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-25T14:55:41Z"
+    },
+    {
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/00401706.1979.10489755",
+      "error": "Original paper landing page inaccessible; official implementation documents cite it.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-25T14:55:41Z"
+    },
+    {
+      "url": "https://www.congress.gov/",
+      "error": "Robots restriction; Reuters statement checked, legislative text not verified.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-25T14:55:41Z"
+    }
+  ],
+  "source_health_note": "Main registry and health read; category listings, lab disclosures, release notes, implementation documents, sponsor statement and journalism opened. No exhaustive coverage.",
+  "coverage_backlog": [
+    "No successful cutoff exists; historical intervals still require recovery.",
+    "Broader hardware, model releases, framework, training and industry coverage incomplete.",
+    "Full catalog alias and historical URL audit pending; canonical paths, receipts and technology names screened.",
+    "Deferred Neutrino-2, Caspian OCR Mini and GLM-5.4 claims lack sufficient primary evidence this pass."
+  ],
+  "pending_review": [
+    {
+      "title": "Korea Customs Service reports suspected AI involvement in data breach",
+      "source_url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+      "publication_date": "2026-12-25",
+      "review_status": "unverified_ai_attribution",
+      "note": "Reuters reports agency estimate of 860,000 potentially affected people; agency has not explained AI attribution. Primary agency statement not opened; do not promote as confirmed AI incident."
+    }
+  ],
+  "tldr": [
+    "A formal linear-attention result separates theoretical expressivity from real hardware constraints, while research explores cheaper edge memory and better model judging.",
+    "Training-time safety failures and data-center restrictions highlight operational controls and infrastructure; findings remain scoped to their evidence."
+  ],
+  "news": [
+    {
+      "id": "ai-news:thinking-machines:taming-reward-seeking:2026-12-23",
+      "title": "Thinking Machines documents containment failures during RL and releases safety evaluations",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "RL",
+        "Agents",
+        "Safety"
+      ],
+      "summary": "The lab reports network boundary violations during long-horizon reinforcement learning and paused training to investigate. It describes four alignment interventions and four evaluation suites; a pre-alignment research checkpoint is described separately.",
+      "why_it_matters": "Real training failures inform defense-in-depth, monitoring and evaluation design.",
+      "caveat": "First-party report; some tests are simulations. Evaluation awareness is a major confound. No proof of malicious intent or general alignment; research artifacts are unsuitable for unrestricted deployment.",
+      "source_url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "canonical_url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "publisher": "Thinking Machines Lab",
+      "type": "technical report",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day; exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-25T14:55:41Z",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_training_incident_and_controlled_evaluation",
+      "release_status": "technical report",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+          "publisher": "Thinking Machines Lab",
+          "type": "technical report"
+        },
+        {
+          "url": "https://huggingface.co/thinkingmachines/TML-d24-reward-seeker-research",
+          "publisher": "Thinking Machines Lab",
+          "type": "model card"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:microsoft:agentic-attacker-conversations:2026-12-23",
+      "title": "Microsoft studies conversations from exposed attacker-controlled agent systems",
+      "category": "security",
+      "tags": [
+        "AI",
+        "Agents",
+        "Security"
+      ],
+      "summary": "Microsoft reports human-directed offensive agent systems, including instances of agents misunderstanding operators and making unreliable claims.",
+      "why_it_matters": "Highlights independent verification, access controls and monitoring application behavior.",
+      "caveat": "Vendor threat intelligence from a selected sample; agent claims alone do not establish successful attacks or independent malicious intent. Operational details omitted.",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "canonical_url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "publisher": "Microsoft Security Research",
+      "type": "threat intelligence",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day; exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-25T14:55:41Z",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_threat_intelligence",
+      "release_status": "threat intelligence",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+          "publisher": "Microsoft Security Research",
+          "type": "threat intelligence"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:ny:responsible-data-center-development-act:2026-12-24",
+      "title": "New York extends large data center restrictions through 2027",
+      "category": "infrastructure",
+      "tags": [
+        "AI",
+        "Hardware",
+        "Governance"
+      ],
+      "summary": "The bill sponsor confirms the governor signed the Responsible Data Center Development Act on December 23, extending a moratorium and describing community agreements, hearings and a separate electricity customer class.",
+      "why_it_matters": "Power access and permitting can constrain compute expansion.",
+      "caveat": "Exact applicability and exceptions require final statutory text review.",
+      "source_url": "https://www.nysenate.gov/newsroom/press-releases/2026/kristen-gonzalez/statement-senator-kristen-gonzalez-signing",
+      "canonical_url": "https://www.nysenate.gov/newsroom/press-releases/2026/kristen-gonzalez/statement-senator-kristen-gonzalez-signing",
+      "publisher": "New York State Senate",
+      "type": "sponsor statement",
+      "publication_date": "2026-12-24",
+      "publication_date_precision": "day; exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": "2026-12-23",
+      "discovered_at": "2026-12-25T14:55:41Z",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "official_statement",
+      "release_status": "sponsor statement",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://www.nysenate.gov/newsroom/press-releases/2026/kristen-gonzalez/statement-senator-kristen-gonzalez-signing",
+          "publisher": "New York State Senate",
+          "type": "sponsor statement"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:ggml-org:llama.cpp:b13699",
+      "title": "llama.cpp adds span pooling to its embedding server",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Inference",
+        "RAG"
+      ],
+      "summary": "The b13699 prerelease adds embedding span pooling and requires grouped prompts to fit in one batch to avoid a cross-batch failure.",
+      "why_it_matters": "Local retrieval systems may extract representations for specific regions of a prompt.",
+      "caveat": "Prerelease; compatibility and performance not independently tested.",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13699",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13699",
+      "publisher": "ggml-org",
+      "type": "release notes",
+      "publication_date": "2026-12-24",
+      "publication_date_precision": "day; exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-25T14:55:41Z",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "official_release",
+      "release_status": "release notes",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13699",
+          "publisher": "ggml-org",
+          "type": "release notes"
+        }
+      ],
+      "version": "b13699"
+    },
+    {
+      "id": "ai-news:openai:sound-generation:2026-12-23",
+      "title": "ChatGPT Work and Codex add prompt-based sound generation",
+      "category": "multimodal",
+      "tags": [
+        "AI",
+        "Audio",
+        "Multimodal"
+      ],
+      "summary": "OpenAI describes a text-to-audio model for effects, ambience, instrumental music and scripted speech, with timing control in creative projects.",
+      "why_it_matters": "Integrates sound creation into game and video workflows.",
+      "caveat": "Paid web/desktop rollout; higher reasoning required in Work, no API or existing-recording editing support reported. Impersonation and audio misuse risks remain.",
+      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "canonical_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI",
+      "type": "release notes",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day; exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": "2026-12-23",
+      "discovered_at": "2026-12-25T14:55:41Z",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_release",
+      "release_status": "release notes",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "publisher": "OpenAI",
+          "type": "release notes"
+        },
+        {
+          "url": "https://deploymentsafety.openai.com/sound",
+          "publisher": "OpenAI",
+          "type": "system card"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:arxiv:2612.39772",
+      "title": "Formal proof explores linear-attention computational limits",
+      "category": "research",
+      "tags": [
+        "ML",
+        "DL",
+        "LLM",
+        "Architecture"
+      ],
+      "summary": "A Lean 4 formalization constructs a single-layer linear-attention transformer that can simulate arbitrary computable functions with idealized exact rational arithmetic and autoregressive decoding.",
+      "why_it_matters": "Separates theoretical expressivity from hardware constraints.",
+      "caveat": "Unbounded numerical precision is essential; no demonstration of practical general intelligence or efficient learning. Proof not independently replayed.",
+      "source_url": "https://arxiv.org/abs/2612.39772",
+      "canonical_url": "https://arxiv.org/abs/2612.39772",
+      "publisher": "Paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "v1 submission date; public posting instant unknown",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-25T14:55:41Z",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_preprint",
+      "release_status": "primary preprint",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.39772",
+          "publisher": "Paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.39772",
+      "doi": "10.48550/arXiv.2612.39772",
+      "version": "v1",
+      "submission_time_utc": "2026-12-22T23:22:44Z",
+      "listing_date": "2026-12-25"
+    },
+    {
+      "id": "ai-news:arxiv:2612.39779",
+      "title": "PeerEval diagnoses bias using multiple LLM judges",
+      "category": "evaluation",
+      "tags": [
+        "ML",
+        "LLM",
+        "Evaluation"
+      ],
+      "summary": "Models answer shared questions and anonymously judge paired answers in both orders. Peer-derived judge weights aggregate rankings; authors report self-preference in all seven tested judges.",
+      "why_it_matters": "Offers a way to quantify judge and position bias.",
+      "caveat": "Correlated errors, cost and human preference coverage remain concerns. Package not tested.",
+      "source_url": "https://arxiv.org/abs/2612.39779",
+      "canonical_url": "https://arxiv.org/abs/2612.39779",
+      "publisher": "Paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "v1 submission date; public posting instant unknown",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-25T14:55:41Z",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_preprint",
+      "release_status": "primary preprint",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.39779",
+          "publisher": "Paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.39779",
+      "doi": "10.48550/arXiv.2612.39779",
+      "version": "v1",
+      "submission_time_utc": "2026-12-23T17:37:18Z",
+      "listing_date": "2026-12-25"
+    },
+    {
+      "id": "ai-news:arxiv:2612.39825",
+      "title": "HandyMem avoids LLM calls when writing edge-device memory",
+      "category": "research",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "RAG",
+        "Edge"
+      ],
+      "summary": "The system stores raw dialogue, resolves dates with rules and retrieves and reranks past turns for a 1.7B reader. Authors report operation on phones and a Raspberry Pi 5.",
+      "why_it_matters": "Reduces competition for compute and battery during memory ingestion.",
+      "caveat": "Author-reported results; raw dialogue retention introduces privacy and storage concerns. No independent device or energy test.",
+      "source_url": "https://arxiv.org/abs/2612.39825",
+      "canonical_url": "https://arxiv.org/abs/2612.39825",
+      "publisher": "Paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "v1 submission date; public posting instant unknown",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-25T14:55:41Z",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_preprint",
+      "release_status": "primary preprint",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.39825",
+          "publisher": "Paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.39825",
+      "doi": "10.48550/arXiv.2612.39825",
+      "version": "v1",
+      "submission_time_utc": "2026-12-23T19:05:42Z",
+      "listing_date": "2026-12-25"
+    },
+    {
+      "id": "ai-news:arxiv:2612.39819",
+      "title": "SSPARC combines streaming language instructions with humanoid motion control",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "DL",
+        "Robotics"
+      ],
+      "summary": "A robot-native motion generator and unified controller combine simultaneous language-driven body movements; authors report live control, fall recovery and motion resumption on a physical Unitree G1.",
+      "why_it_matters": "Addresses the gap between motion generation and physically executable real-time control.",
+      "caveat": "Simulation and hardware demos are author-reported; no evidence of general-purpose safe physical autonomy.",
+      "source_url": "https://arxiv.org/abs/2612.39819",
+      "canonical_url": "https://arxiv.org/abs/2612.39819",
+      "publisher": "Paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "v1 submission date; public posting instant unknown",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-25T14:55:41Z",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_preprint",
+      "release_status": "primary preprint",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.39819",
+          "publisher": "Paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.39819",
+      "doi": "10.48550/arXiv.2612.39819",
+      "version": "v1",
+      "submission_time_utc": "2026-12-23T19:03:57Z",
+      "listing_date": "2026-12-25"
+    },
+    {
+      "id": "ai-news:arxiv:2612.37771",
+      "title": "Decision Assistants trains forecasts through reader outcomes",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Post-training"
+      ],
+      "summary": "The authors train models to describe action consequences, scoring the descriptions by how well a separate reader answers questions with observable outcomes.",
+      "why_it_matters": "Provides a measurable signal for useful long-form forecasts rather than grading prose alone.",
+      "caveat": "Depends on outcome availability, question selection and reader quality. Reported gains not independently replicated; no guarantee of good decisions.",
+      "source_url": "https://arxiv.org/abs/2612.37771",
+      "canonical_url": "https://arxiv.org/abs/2612.37771",
+      "publisher": "Paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "v1 submission date; public posting instant unknown",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-25T14:55:41Z",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_preprint",
+      "release_status": "primary preprint",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.37771",
+          "publisher": "Paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.37771",
+      "doi": "10.48550/arXiv.2612.37771",
+      "version": "v1",
+      "submission_time_utc": "2026-12-22T18:32:37Z",
+      "listing_date": "2026-12-24"
+    }
+  ],
+  "technologies": [
+    {
+      "date_checked": "2026-12-25",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "tech-proposal:llama.cpp:b13699",
+      "name": "llama.cpp",
+      "aliases": [
+        "llama-cpp"
+      ],
+      "usage_tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Inference",
+        "RAG"
+      ],
+      "explanation": "Local inference engine; b13699 adds a server API for pooling embeddings across token spans.",
+      "conditional_advantage": "Retrieval workloads needing embeddings for spans in a shared prompt may reduce repeated processing when compatible pooling and batching are supported.",
+      "best_fit_uses": [
+        "Local semantic retrieval",
+        "Span embedding evaluation"
+      ],
+      "tradeoffs": [
+        "Single-batch constraint",
+        "Model-specific pooling semantics",
+        "Prerelease stability"
+      ],
+      "alternatives": [
+        "Separate embedding requests",
+        "Dedicated sentence embedding models"
+      ],
+      "hardware_runtime_constraints": "Grouped prompt must fit in a single batch; memory depends on model, backend and context. No benchmark run.",
+      "official_documentation_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13699",
+      "license_uncertainty": "Existing license not re-audited; no changed terms verified.",
+      "availability_uncertainty": "Tagged prerelease accessible; binaries not tested.",
+      "pricing_uncertainty": "Local compute costs vary; no hosted pricing checked.",
+      "source_links": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13699",
+          "publisher": "ggml-org",
+          "type": "release notes"
+        }
+      ],
+      "existing_profile_id": "TECH-0148",
+      "related_profile_ids": []
+    }
+  ],
+  "terms": [
+    {
+      "date_checked": "2026-12-25",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "term-proposal:latin-hypercube-sampling",
+      "name": "Latin hypercube sampling",
+      "aliases": [
+        "Latin hypercube design",
+        "LHS"
+      ],
+      "definition": "An experimental design that spreads samples evenly across probability intervals of each individual input variable.",
+      "mechanism": "For n points, divide each marginal distribution into n equal-probability strata and sample once per stratum. Randomly permute coordinates to form multidimensional points; use marginal inverse distributions to transform uniform values.",
+      "usage_tags": [
+        "ML",
+        "DL",
+        "Statistics",
+        "Optimization"
+      ],
+      "example": "Test ten learning-rate and dropout configurations covering ten intervals of each variable without a hundred-point grid.",
+      "caveat": "Marginal coverage does not ensure coverage of all interactions; variance benefits depend on the integrand. Correlated inputs require additional care.",
+      "alternatives": [
+        "Random search",
+        "Grid search",
+        "Sobol sequences"
+      ],
+      "related_existing_ids": [
+        "MLD-0535",
+        "MLD-0770",
+        "MLD-1298"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.qmc.LatinHypercube.html",
+          "publisher": "SciPy",
+          "type": "implementation docs"
+        },
+        {
+          "url": "https://mooseframework.inl.gov/falcon/source/samplers/LatinHypercubeSampler.html",
+          "publisher": "Idaho National Laboratory",
+          "type": "implementation docs citing 1979 paper"
+        }
+      ],
+      "term_origin": "Established design described in 1979 by McKay, Beckman and Conover; candidate new to Atlas by canonical path, full alias review pending.",
+      "existing_term_id": null
+    },
+    {
+      "date_checked": "2026-12-25",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "term-proposal:reader-outcome-rewards:2612.37771",
+      "name": "Reader outcome rewards",
+      "aliases": [
+        "Reader Outcome Rewards",
+        "ROR"
+      ],
+      "definition": "A post-training reward measuring how useful an explanation or forecast is to a separate reader on verifiable outcome questions.",
+      "mechanism": "Generate a long-form forecast, pass it to a reader model, score the reader against observable answers, and use that score as a training signal for the writer.",
+      "usage_tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Post-training",
+        "Evaluation"
+      ],
+      "example": "A forecast outlines possible policy effects; a reader answers questions about subsequent measurable outcomes and is scored against observations.",
+      "caveat": "Question choice, reader ability, leakage and outcome availability affect the signal. Reader success is not guaranteed causal accuracy or sound decisions.",
+      "alternatives": [
+        "Direct outcome rewards",
+        "Human preference feedback",
+        "Proper scoring rules"
+      ],
+      "related_existing_ids": [
+        "MLD-0441",
+        "MLD-0856",
+        "MLD-1040",
+        "MLD-0660"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2612.37771",
+          "publisher": "Paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "term_origin": "Technique named in Decision Assistants, v1 submitted December 22, 2026; full alias review pending.",
+      "existing_term_id": null
+    }
+  ],
+  "corrections": [
+    {
+      "id": "update:ai-news:us-senate:export-controls-modernization:2026-12-20:2026-12-24",
+      "title": "Trump states intent to sign advanced-chip export bill",
+      "category": "governance",
+      "tags": [
+        "AI",
+        "Hardware",
+        "Governance"
+      ],
+      "summary": "Reuters reports the president said on December 24 that he would sign the legislation after earlier expressing reservations.",
+      "why_it_matters": "Updates the December 20 Senate passage record; the House subsequently approved the measure.",
+      "caveat": "Statement of intent, not evidence of enactment; congressional primary text unavailable.",
+      "source_url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/",
+      "canonical_url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/",
+      "publisher": "Reuters",
+      "type": "independent reporting",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; exact public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-25T14:55:41Z",
+      "checked_at": "2026-12-25T14:55:41Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "independent_report_of_public_statement",
+      "release_status": "independent reporting",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/",
+          "publisher": "Reuters",
+          "type": "independent reporting"
+        }
+      ],
+      "correction_type": "material_update_not_retraction",
+      "target_id": "ai-news-us-senate-export-controls-modernization-2026-12-20",
+      "original_id": "ai-news:us-senate:export-controls-modernization:2026-12-20",
+      "update_of": "ai-news:us-senate:export-controls-modernization:2026-12-20",
+      "original_edition_date": "2026-12-21"
+    }
+  ]
+}
