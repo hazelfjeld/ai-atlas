@@ -6155,5 +6155,85 @@
         "https://arxiv.org/abs/2611.33111"
       ]
     ]
+  },
+  "MLD-1416": {
+    "reviewed_on": "2026-12-25",
+    "prerequisites": [
+      "MLD-1308",
+      "MLD-1039",
+      "MLD-1041"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "A one-sided verifier can rule out candidates with sound failure witnesses, but cannot certify every survivor. This distinguishes knowledge of failure from absence of observed failure."
+      ],
+      [
+        "How it works",
+        "Given a set of valid checks, mark candidates rejected by a sound check as negative and leave surviving candidates unlabeled. Xu et al. propose negative-only policy optimization (NOPO), which suppresses trustworthy failures without positively reinforcing all survivors."
+      ],
+      [
+        "When to use it",
+        "Use this framework when execution tests, necessary constraints or reliable counterexamples are cheap but full correctness labels are expensive. It is especially relevant to code, math and safety evaluation with incomplete checks."
+      ],
+      [
+        "Worked example",
+        "Suppose 100 generated programs include 40 that fail a sound test and 60 that pass it. The verifier establishes that the 40 are incorrect but cannot establish the actual accuracy of the remaining 60. A conventional binary reward of one for every survivor can reinforce shortcuts."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The guarantee depends on the negative check being sound. False negatives, ambiguous specifications or a faulty evaluator invalidate that premise. Suppressing known failures can still shift probability to untested failures; it does not prove global correctness."
+      ],
+      [
+        "How to evaluate",
+        "Compare full held-out oracle accuracy where available, pass@k, failure suppression and the rate of incorrect survivors. Keep candidate generation budgets and evaluator access matched. Report the reliability of the negative labels separately."
+      ]
+    ],
+    "citations": [
+      [
+        "Negative-Only Policy Optimization for One-Sided Verifiable Rewards",
+        "https://arxiv.org/abs/2611.17287"
+      ]
+    ]
+  },
+  "MLD-1417": {
+    "reviewed_on": "2026-12-25",
+    "prerequisites": [
+      "MLD-0957",
+      "MLD-0549",
+      "MLD-1179"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "LLMON makes context structure explicit to a compatible model. It marks meaningful spans as separately addressable blocks and represents the task’s dependencies, rather than relying only on the order of text in a chat message."
+      ],
+      [
+        "How it works",
+        "Reserved tokenizer delimiters identify block boundaries, while block identifiers allow an execution block to reference instructions, inputs and requirements. IBM trains compatible models on this representation, including examples containing unbound distractor spans."
+      ],
+      [
+        "When to use it",
+        "Consider a compatible model for retrieval and tool workflows where contextual text can contain misleading instructions or multiple independent tasks. The notation is not a general replacement for API validation or authorization."
+      ],
+      [
+        "Worked example",
+        "An illustrative retrieval pipeline binds instruction S (summarize) to data block D (retrieved passage), with a requirement to cite the passage. A second unbound passage should not contribute to the answer, and text inside D should remain data rather than authority."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Using reserved tokens requires compatible tokenization and model training; serializing ordinary text alone is not equivalent. IBM reports improved resistance to static indirect injections, not an enforced security guarantee against adaptive attacks."
+      ],
+      [
+        "How to evaluate",
+        "Compare a compatible LLMON model and conventional instruction-tuned baseline on matched clean tasks and adversarial retrieval inputs. Measure task quality, attack success, input length and latency; check application permissions independently."
+      ]
+    ],
+    "citations": [
+      [
+        "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+        "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite"
+      ]
+    ]
   }
 }

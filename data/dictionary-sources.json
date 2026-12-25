@@ -1580,5 +1580,19 @@
     "url": "https://arxiv.org/abs/2611.33111",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-25; abstract and method scope checked; no independent empirical replication"
+  },
+  {
+    "id": "OSV-XU-2026",
+    "title": "Negative-Only Policy Optimization for One-Sided Verifiable Rewards",
+    "url": "https://arxiv.org/abs/2611.17287",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-25; scope checked; no independent replication"
+  },
+  {
+    "id": "LLMON-IBM-2026",
+    "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+    "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+    "kind": "First-party technical release",
+    "review_status": "Reviewed 2026-12-25; scope checked; no independent replication"
   }
 ]

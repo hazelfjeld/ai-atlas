@@ -8481,6 +8481,55 @@
       "production_workflow_run_id": 51814973795,
       "githack_workflow_run_id": 51814973793,
       "verification_scope": "Exact main 2ed20c6080f06e6727bab6bc19dc79e76c9b45f7 passed Cloudflare workflow 51814973795 (production job 160193340683): 749 verified HTTP files per hostname on three hostnames and 9,305 PASS log entries. Catalog/GitHack workflow 51814973793 passed; job 160188601156 verified December 25 v3. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "batch_id": "catalog-publication-20261225-osv-llmon",
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261114-source-checked-20261114t144005781z",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "7c1f4d8c99ba806fee8c93b2a86e56a94bd7f00f",
+      "source_batch_path": "daily-queue/batches/2026-11-14-atlas-daily-20261114-source-checked-20261114t144005781z.json",
+      "source_batch_sha256": "03feac038e955b24f6e90edf0a2a5dd7f98d437c5962a288ca0db7b567d9fc5b",
+      "source_batch_bytes": 37775,
+      "edition_date": "2026-12-25",
+      "validation_result": "independent_sha256_primary_source_review_candidate_alias_regression",
+      "status": "two_terms_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-25-v4",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:one-sided-verifiability-osv:2026-11-14",
+        "term-proposal:llmon-llm-object-notation:2026-11-14"
+      ],
+      "accepted_term_ids": [
+        "MLD-1416",
+        "MLD-1417"
+      ],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_technology_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 2,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Original staging SHA-256 and 37775 bytes independently matched. Exact alias screen against 1415 records; broad descriptive aliases not registered as synonyms. OSV abstract and IBM technical release checked; LLMON secondary preprint unavailable. Retain prior immutable editions and verified clock; do not merge before revision 3 deployment certification and rebasing.",
+      "publication_history": [
+        {
+          "edition": "2026-12-25-v4",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-25T16:42:32Z",
+          "note": "Candidate SHA-256 6f636b1a64a8209865cf72dbe7c3410a2f2672609ce11072ae04cc2fa7198bea (40183 bytes)."
+        }
+      ]
     }
   ]
 }

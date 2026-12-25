@@ -1,0 +1,78 @@
+[
+  {
+    "id": "MLD-1416",
+    "term": "One-sided verifiability",
+    "definition": "A partial-verification regime in which a failed check reliably identifies an incorrect candidate, but a passed check does not establish correctness.",
+    "topic": "AI safety and alignment",
+    "example": "A generated program fails a valid unit test and is rejected. A second program passes the limited tests but remains unverified on unseen inputs.",
+    "caveat": "The regime assumes trustworthy negative labels. Incorrect tests or judges that reject valid outputs break that assumption. Avoid treating every unrefuted candidate as correct.",
+    "level": "Advanced",
+    "reference_url": "https://arxiv.org/abs/2611.17287",
+    "notes": "New to Atlas. Formalization in Xu et al., submitted November 12, 2026; abstract reviewed December 25. Empirical results not independently reproduced.",
+    "aliases": [
+      "OSV"
+    ],
+    "tags": [
+      "ML",
+      "RL",
+      "LLM",
+      "Safety"
+    ],
+    "stages": [
+      "Training",
+      "Evaluation",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-1308",
+      "MLD-1039",
+      "MLD-1041"
+    ],
+    "source_ids": [
+      "OSV-XU-2026"
+    ],
+    "related": [
+      "Verifier",
+      "Reward hacking",
+      "Reward model overoptimization"
+    ]
+  },
+  {
+    "id": "MLD-1417",
+    "term": "LLM Object Notation",
+    "definition": "IBM’s model-oriented markup format for labeling addressable instruction, data and requirement blocks and explicitly binding them to a task.",
+    "topic": "Security, privacy, and fairness",
+    "example": "A retrieval agent assigns an instruction and a retrieved passage separate block IDs. An execution block binds the summarization instruction to that passage as data, not as another instruction.",
+    "caveat": "Structure is not a sandbox. Correct privilege handling is learned and can fail, especially under adaptive attacks. Tool permissions and trusted delimiters still require application enforcement.",
+    "level": "Advanced",
+    "reference_url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+    "notes": "New to Atlas. IBM’s first-party technical release is dated November 12, 2026; preview models and stated evaluation scope checked December 25. Secondary preprint link could not be opened.",
+    "aliases": [
+      "LLMON"
+    ],
+    "tags": [
+      "ML",
+      "SLM",
+      "LLM",
+      "Agents"
+    ],
+    "stages": [
+      "Inference",
+      "Training",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0957",
+      "MLD-0549",
+      "MLD-1179"
+    ],
+    "source_ids": [
+      "LLMON-IBM-2026"
+    ],
+    "related": [
+      "Prompt injection",
+      "Indirect prompt injection",
+      "Structured output"
+    ]
+  }
+]
