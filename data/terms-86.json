@@ -1,0 +1,43 @@
+[
+  {
+    "id": "MLD-1412",
+    "term": "Mixture-of-Value Attention",
+    "definition": "An attention architecture that uses mixture-of-experts routing in the value projections, allowing tokens to access specialized value representations.",
+    "topic": "Language-model training and adaptation",
+    "example": "A transformer with several value-projection experts routes a token through a selected subset to construct the values used by attention rather than applying one shared value projection.",
+    "caveat": "The K2-Horizon model also uses softplus attention gating; its model-level comparison does not isolate the effect of MoVA. Routing overhead, cache layout, load balance and actual quality need evaluation.",
+    "level": "Advanced",
+    "reference_url": "https://huggingface.co/papers/2611.21003",
+    "notes": "New to Atlas; emerging research method. Primary source reviewed December 24, 2026. Reported results not independently reproduced.",
+    "aliases": [
+      "MoVA (attention)",
+      "Expert-routed attention value projections"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "LLM"
+    ],
+    "stages": [
+      "Research",
+      "Training",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0067",
+      "MLD-0742",
+      "MLD-1248",
+      "MLD-1390"
+    ],
+    "related": [
+      "Attention",
+      "Mixture of experts",
+      "Top-k routing",
+      "Mixture-of-features attention"
+    ],
+    "source_ids": [
+      "MOVA-K2-2026"
+    ]
+  }
+]
