@@ -1139,7 +1139,7 @@
       "published_at": "2026-12-25T16:42:32Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-25T17:03:54Z",
-  "status": "edition_revision_4_pending_production_verification",
-  "coverage_note": "2026-12-25 v4: candidate catalog edition (two deferred concepts); revision 3 news preserved and remains last production-verified."
+  "last_successful_publish_at": "2026-12-25T23:03:59Z",
+  "status": "edition_revision_4_production_verified",
+  "coverage_note": "2026-12-25 v4: production-verified catalog edition (two deferred concepts); revision 3 news and coverage preserved."
 }
