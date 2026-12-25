@@ -6082,7 +6082,7 @@
     "sections": [
       [
         "What it is",
-        "DocLang is a structured document exchange format, not an OCR engine or a model. It represents document elements and their relationships so downstream AI systems can consume more than a flat sequence of words."
+        "DocLang is a structured document exchange format, not an OCR engine or a model. It represents document elements and their relationships so downstream AI systems can consume more than a flat sequence of words. The specification working group was publicly announced June 9, 2026; inclusion in Atlas is a December catalog event, not a new standard launch."
       ],
       [
         "How it works",
