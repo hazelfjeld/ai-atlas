@@ -36,7 +36,7 @@ test('responsive keyboard focus respects a collapsed native secondary disclosure
     return { querySelector: key => key === ':scope > summary' ? summary : null };
   };
   run({
-    '.site-chrome__more a[aria-current]': link,
+    'nav.site-chrome a[aria-current], #sidebar a[aria-current]': link,
     '.site-chrome__brand': node('brand', seen),
   });
   assert.deepEqual(seen, ['visible-more-summary'],
@@ -46,7 +46,7 @@ test('responsive keyboard focus respects a collapsed native secondary disclosure
 test('responsive keyboard focus preserves expanded native secondary link', () => {
   const seen = [], link = node('active-current', seen);
   run({
-    '.site-chrome__more a[aria-current]': link,
+    'nav.site-chrome a[aria-current], #sidebar a[aria-current]': link,
     '.site-chrome__brand': node('brand', seen),
   });
   assert.deepEqual(seen, ['active-current']);
@@ -60,16 +60,27 @@ test('Discover secondary navigation follows the same collapsed focus policy', ()
     return { querySelector: () => summary };
   };
   run({
-    '#navigation a[aria-current]': link,
+    'nav.site-chrome a[aria-current], #sidebar a[aria-current]': link,
     '#sidebar .brand': node('discover-brand', seen),
   });
   assert.deepEqual(seen, ['discover-more-summary']);
 });
 
+test('responsive focus follows the current link outside the primary and More groups', () => {
+  const seen = [];
+  run({
+    'nav.site-chrome a[aria-current], #sidebar a[aria-current]': node('calculators', seen),
+    '.site-chrome__brand': node('brand', seen),
+  });
+  assert.deepEqual(seen, ['calculators']);
+  const html = read('calculators.html');
+  assert.match(html, /class="calculator-rail-link"[^>]*aria-current="page"/);
+});
+
 test('hidden or absent current rail link falls back to a visible brand', () => {
   const seen = [];
   run({
-    '.site-chrome__more a[aria-current]': node('hidden', seen, false),
+    'nav.site-chrome a[aria-current], #sidebar a[aria-current]': node('hidden', seen, false),
     '.site-chrome__brand': node('visible-brand', seen),
   });
   assert.deepEqual(seen, ['visible-brand']);

@@ -5253,6 +5253,7 @@ with sync_playwright() as p:
     for route, active_href, selector in (
         ('demo.html', 'demo.html', '.site-chrome__more a[aria-current="location"]'),
         ('terms/index.html', '../index.html#/dictionary', '.site-chrome__links a[aria-current="location"]'),
+        ('calculators.html', 'calculators.html', '.calculator-rail-link[aria-current="page"]'),
     ):
         secondary_resize.set_viewport_size({'width':390,'height':844})
         secondary_resize.goto(base + route)
