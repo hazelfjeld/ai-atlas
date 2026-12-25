@@ -15,3 +15,8 @@ test('December 25 catalog-only edition resolves two queued proposals without mod
  assert.equal(r.source_batch_sha256,s.source_batch_sha256);assert.equal(r.source_batch_bytes,41159);assert.deepEqual(r.accepted_news_ids,[]);for(const id of r.resolved_catalog_proposal_ids){assert.ok(s.deferred_catalog_proposal_ids.includes(id));assert.equal(l.filter(x=>x.resolved_catalog_proposal_ids?.includes(id)).length,1);}
  if(idx.editions.at(-1).path===b.path&&!r.production_verified_at)assert.equal(idx.last_successful_publish_at,'2026-12-25T04:58:16Z');
 });
+
+test('Certified December 25 catalog-only edition keeps news fallback separate and advances verified clock',()=>{
+ const idx=read('data/daily/index.json'),r=read('data/daily/published-batches.json').receipts.find(x=>x.batch_id==='catalog-publication-20261225-rba-doclang');assert.equal(r.production_commit,'600f32f55a111bfd4266383d881fe8bb92411758');assert.equal(r.production_verified_revision,1);assert.equal(r.production_workflow_run_id,51754977600);assert.equal(r.githack_workflow_run_id,51754977571);assert.equal(r.production_verified_at,'2026-12-25T08:59:38Z');assert.ok(Date.parse(idx.last_successful_publish_at)>=Date.parse(r.production_verified_at));
+ if(idx.editions.at(-1).path==='data/daily/editions/2026-12-25-v1.json'){const html=fs.readFileSync('whats-new.html','utf8'),start=html.indexOf('id="scriptfree-daily-archive"'),fallback=html.slice(start,html.indexOf('</section>',start));assert.ok(start>=0);assert.ok(fallback.includes('data-edition-date="2026-12-24"'));assert.ok(fallback.includes('href="data/daily/editions/2026-12-25-v1.json"'));assert.ok(fallback.includes('href="data/daily/editions/2026-12-24-v6.json"'));assert.equal(idx.last_successful_publish_at,'2026-12-25T08:59:38Z');}
+});
