@@ -331,7 +331,7 @@
   },
   "MLD-0067": {
     "path": "terms/MLD-0067-attention.html",
-    "sha256": "44acea21faf4533d72cd6a6956bdd63b1689509560a4685ab72287ccf2c1988a",
+    "sha256": "7bec7b9220ec423fbc3fa64260ab2cc823cc012d41bbcee11eded87ccfd620a1",
     "expanded": false
   },
   "MLD-0068": {
@@ -1186,7 +1186,7 @@
   },
   "MLD-0238": {
     "path": "terms/MLD-0238-cpu-offloading.html",
-    "sha256": "6e732481795e76b6bf245655cd00c84185bdcacb54393df9a60413bd66e9250f",
+    "sha256": "39f801841b7a09eeb2adc4a42a30614975419b71d7fb6530c9933694477834bd",
     "expanded": false
   },
   "MLD-0239": {
@@ -1641,7 +1641,7 @@
   },
   "MLD-0329": {
     "path": "terms/MLD-0329-document-understanding.html",
-    "sha256": "348e3cc04dd3900f8bc9c90a9d68ead7b99344ae04563843299df44fe645bc02",
+    "sha256": "0a2a1a05ed58592ba62d18d276de4bf6ac011e7b16b9c4111fe976dc733381e6",
     "expanded": false
   },
   "MLD-0330": {
@@ -2791,7 +2791,7 @@
   },
   "MLD-0559": {
     "path": "terms/MLD-0559-information-retrieval.html",
-    "sha256": "0ecc04c833d29041079df18def0901f438531e1b92a154859e5e6c450f9950f4",
+    "sha256": "5bdb89900eff45ace45354421c01a37a4ba74176fcbbb369faf4f11de31ea2c8",
     "expanded": false
   },
   "MLD-0560": {
@@ -3021,7 +3021,7 @@
   },
   "MLD-0605": {
     "path": "terms/MLD-0605-key-value-cache.html",
-    "sha256": "0d73ce7c8860ffcdddc6b9436485ce11edf9a95e0e97e333172dc69a536f437d",
+    "sha256": "d55a32b5ca5ab592d86099c10a97707e75e419f07b9bb14606615766d563c936",
     "expanded": false
   },
   "MLD-0606": {
@@ -4231,7 +4231,7 @@
   },
   "MLD-0847": {
     "path": "terms/MLD-0847-optical-character-recognition.html",
-    "sha256": "1af8696ad3714fc28a5a24f8f411577fc3f740da33e2b2f597760bca4ea46be3",
+    "sha256": "0bbbaeaab93c51f5e9364a934c5182ecfb85d2e0b0cd453bd8525497283ba188",
     "expanded": false
   },
   "MLD-0848": {
@@ -5161,7 +5161,7 @@
   },
   "MLD-1033": {
     "path": "terms/MLD-1033-retrieval-augmented-generation.html",
-    "sha256": "4edfc2a60c7df26ab43ff0f3eb10dc2b83613a96454070e73416160fbc6ac064",
+    "sha256": "3aeac8dbe2b10fe5c9e6c77aab78516435d81e47501958c173d4a4487813a034",
     "expanded": true
   },
   "MLD-1034": {
@@ -5686,7 +5686,7 @@
   },
   "MLD-1138": {
     "path": "terms/MLD-1138-sparse-attention.html",
-    "sha256": "8e6978200fd03479cf5ce72a7f73bd10a42a75b5bdb96a5e3121d2df194c7ea2",
+    "sha256": "1d2cb6d1e8851e040fc24611be7d5ec01f6dcf03e3b043da471fd929fc542f1d",
     "expanded": false
   },
   "MLD-1139": {
@@ -6951,7 +6951,7 @@
   },
   "MLD-1391": {
     "path": "terms/MLD-1391-schema-directed-document-field-extraction.html",
-    "sha256": "43d3cfb958599bd09c94d0be53ffee2281b788e099d5f2746bc8da3154fa6940",
+    "sha256": "60773d511f0861608ed563a9714351c0c79e6f21d020b936f080ba40ca5c7fed",
     "expanded": true
   },
   "MLD-1392": {
@@ -6961,7 +6961,7 @@
   },
   "MLD-1393": {
     "path": "terms/MLD-1393-agent-aware-kv-cache-retention.html",
-    "sha256": "357569f26146d0945bb830a0b39db402d7b302ae5a3a3f76d48267d373342a0e",
+    "sha256": "01933452e0887d921ad54715d444b4c9216cc9ef2325b3b46772aabd35a27066",
     "expanded": true
   },
   "MLD-1394": {
@@ -7057,6 +7057,16 @@
   "MLD-1412": {
     "path": "terms/MLD-1412-mixture-of-value-attention.html",
     "sha256": "2cde3008b72f1ecaa1d43ad9940717afd4427d068138108ec84f6cc0c776a08d",
+    "expanded": true
+  },
+  "MLD-1413": {
+    "path": "terms/MLD-1413-residency-biased-attention.html",
+    "sha256": "0c5b05d462c1da9bf62ab92b92008c34309a5fc4798c579f1aaf628740552c33",
+    "expanded": true
+  },
+  "MLD-1414": {
+    "path": "terms/MLD-1414-doclang.html",
+    "sha256": "0d529f4ec91f97ae66f847f1ef864693e0a2713653ef0c2f8e4b66c7fbb0f276",
     "expanded": true
   }
 }
