@@ -3151,26 +3151,6 @@ body:has(> .site-chrome.demo-site-chrome) > main > .quick-intro > p:not([class])
 }
 /* atlas-shared-comparison-reading:end */
 
-/* atlas-forced-current-navigation:begin */
-/* System high-contrast palettes can remove both selected fills and shadows.
-   Retain a non-color current-section cue without reusing the focus outline. */
-@media (forced-colors:active){
-  :is(#navigation a.nav-link,.site-chrome__links a,.site-chrome__more-links a,
-      .site-mobile-chrome__menu a)[aria-current],
-  html:not(:has(.nojs-primary-routes > .notice:target)) #navigation a.nav-link.active,
-  html:not(.atlas-enhanced):not(:has(.nojs-primary-routes > .notice:target)) .discover-mobile-chrome #discover-mobile-nav:not([data-atlas-selection-recovered]) .site-mobile-chrome__menu > a[href="#/overview"]:not(.site-mobile-chrome__brand),
-  :is(#navigation > details.nav-more,nav.site-chrome > details.site-chrome__more,.site-mobile-chrome__more):has(a[aria-current]) > summary{
-    --atlas-forced-current:underline;
-  }
-  :is(#navigation a.nav-link,.site-chrome__links a,.site-chrome__more-links a,
-      .site-mobile-chrome__menu a,#navigation > details.nav-more > summary,
-      nav.site-chrome > details.site-chrome__more > summary,.site-mobile-chrome__more > summary){
-    text-decoration-line:var(--atlas-forced-current,none)!important;
-    text-decoration-thickness:2px;
-    text-underline-offset:.2em;
-  }
-}
-/* atlas-forced-current-navigation:end */
 /* atlas-forced-rail-icons:begin */
 /* Masked rail icons otherwise become Canvas-colored in forced colors. Keep
    the mask painted with the user's system link color, not a brand color. */
@@ -3206,6 +3186,30 @@ body:has(> .site-chrome.demo-site-chrome) > main > .quick-intro > p:not([class])
 :is(.site-chrome,#sidebar) .calculator-nav-entry > a.calculator-rail-link[aria-current]{color:#fff!important;background:#ffffff13!important}
 :is(.site-chrome,#sidebar) .calculator-nav-entry > a.calculator-rail-link:focus-visible{outline:3px solid #edba87;outline-offset:2px}
 .site-mobile-chrome__menu .calculator-nav-entry > a.calculator-mobile-link{width:100%;box-sizing:border-box}
+
+/* atlas-forced-current-navigation:begin */
+/* System high-contrast palettes can remove both selected fills and shadows.
+   Retain a non-color current-section cue without reusing the focus outline.
+   Calculators is a primary destination in both rails, outside the older link
+   groups. Include it here and apply the shared rule after its base reset. */
+@media (forced-colors:active){
+  :is(#navigation a.nav-link,.site-chrome__links a,.site-chrome__more-links a,
+      .site-mobile-chrome__menu a,:is(#sidebar,nav.site-chrome) .calculator-nav-entry > a.calculator-rail-link)[aria-current],
+  html:not(:has(.nojs-primary-routes > .notice:target)) #navigation a.nav-link.active,
+  html:not(.atlas-enhanced):not(:has(.nojs-primary-routes > .notice:target)) .discover-mobile-chrome #discover-mobile-nav:not([data-atlas-selection-recovered]) .site-mobile-chrome__menu > a[href="#/overview"]:not(.site-mobile-chrome__brand),
+  :is(#navigation > details.nav-more,nav.site-chrome > details.site-chrome__more,.site-mobile-chrome__more):has(a[aria-current]) > summary{
+    --atlas-forced-current:underline;
+  }
+  :is(#navigation a.nav-link,.site-chrome__links a,.site-chrome__more-links a,
+      .site-mobile-chrome__menu a,:is(#sidebar,nav.site-chrome) .calculator-nav-entry > a.calculator-rail-link,
+      #navigation > details.nav-more > summary,
+      nav.site-chrome > details.site-chrome__more > summary,.site-mobile-chrome__more > summary){
+    text-decoration-line:var(--atlas-forced-current,none)!important;
+    text-decoration-thickness:2px;
+    text-underline-offset:.2em;
+  }
+}
+/* atlas-forced-current-navigation:end */
 </style><script>/* Enhance the native dropdown only when scripts can make its drawer modal.
    Without JavaScript, keep the accessible, nonmodal <details> fallback. */
 document.documentElement.classList?.add('atlas-enhanced');
