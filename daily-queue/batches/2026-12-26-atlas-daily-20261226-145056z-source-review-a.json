@@ -1,0 +1,910 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261226-145056z-source-review-a",
+  "edition_date": "2026-12-26",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-12-26T14:50:56Z",
+  "coverage_start": "2026-12-25T12:55:41Z",
+  "coverage_end": "2026-12-26T14:50:56Z",
+  "coverage_status": "partial",
+  "coverage_note": "Bounded 24-hour collection with overlap from last attempted collection; no successful cutoff exists. Dec 23-24 announcements marked catch-up; Dec 24 arXiv submissions listed Dec 25. Run-start timestamps, not individual request completion times.",
+  "overlap_lookback_start": "2026-12-25T12:55:41Z",
+  "catch_up_window_start": "2026-12-23T00:00:00Z",
+  "sources_checked": [
+    {
+      "url": "https://arxiv.org/abs/2612.41432",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41450",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://rsigym.org/",
+      "publisher": "RSIBench authors",
+      "type": "project documentation",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41435",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41434",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "publisher": "inclusionAI",
+      "type": "model card",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main",
+      "publisher": "inclusionAI",
+      "type": "repository history",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "publisher": "vLLM project",
+      "type": "release notes",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+      "publisher": "ggml-org",
+      "type": "release notes",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://github.com/gufo-org/gufo/releases/tag/v0.45.0",
+      "publisher": "Gufo project",
+      "type": "release notes",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://gufo.blog/docs/0.45.0/install",
+      "publisher": "Gufo project",
+      "type": "official documentation",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "publisher": "Cohere",
+      "type": "official announcement",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+      "publisher": "Z.ai",
+      "type": "repository history",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "publisher": "Z.ai",
+      "type": "model card",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://docs.z.ai/guides/llm/glm-5.4?check=20261124",
+      "publisher": "Z.ai",
+      "type": "official documentation",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.qmc.Sobol.html",
+      "publisher": "SciPy",
+      "type": "official implementation documentation",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://web.maths.unsw.edu.au/~fkuo/sobol/",
+      "publisher": "Joe and Kuo / UNSW",
+      "type": "author implementation and references",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "publisher": "arXiv",
+      "type": "category listing",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CL/recent",
+      "publisher": "arXiv",
+      "type": "category listing",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/recent",
+      "publisher": "arXiv",
+      "type": "category listing",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.SD/recent",
+      "publisher": "arXiv",
+      "type": "category listing",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CV/recent",
+      "publisher": "arXiv",
+      "type": "category listing",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://huggingface.co/blog",
+      "publisher": "Hugging Face",
+      "type": "blog index",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://openai.com/news/",
+      "publisher": "OpenAI",
+      "type": "news index",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://www.anthropic.com/news",
+      "publisher": "Anthropic",
+      "type": "news index",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://deepmind.google/blog/",
+      "publisher": "Google DeepMind",
+      "type": "news index",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "publisher": "The Guardian",
+      "type": "independent reporting",
+      "status": "success",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp."
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=1",
+      "error": "Metadata API inaccessible; category listings sampled instead.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-26T14:50:56Z"
+    },
+    {
+      "url": "https://github.com/hazelfjeld/ai-atlas/blob/main/data/daily/sources.json",
+      "error": "Guessed registry path returned 404; recovered actual data/sources.json and data/source-health.json.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-26T14:50:56Z"
+    }
+  ],
+  "source_health_note": "Main source registry, source health, dictionary/technology indexes, archive index and current catalog receipt ledger read. All 50 previously indexed batches reconciled against original receipts. 1424 term paths and 309 technology names screened; full alias audit and historical canonical URL comparison incomplete.",
+  "coverage_backlog": [
+    "Historical gaps remain: last_successful_coverage_end is null.",
+    "Review remaining recent arXiv category entries and specialist training, data, retrieval, infrastructure, policy and security sources.",
+    "Complete alias and historical URL audit; verify exact GLM release timestamp and license.",
+    "Revisit deferred Neutrino-2, Caspian OCR Mini and Korea customs AI-attribution claims; no new primary evidence checked this run."
+  ],
+  "pending_review": [
+    {
+      "title": "Public opinion survey on AI governance",
+      "source_url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "publication_date": "2026-12-26",
+      "review_status": "secondary_reporting_only",
+      "note": "Guardian reports six-country YouGov survey; primary questionnaire and sampling documentation not located this pass."
+    }
+  ],
+  "tldr": [
+    "Looped weight-space programming and RSIBench explore two different routes to improving AI systems: writing reusable neural computations and iterating on fixed-weight agent harnesses.",
+    "New multimodal weights and inference releases broaden hardware choices, while Gufo reports faster local speech; these developer and preprint findings remain unreplicated."
+  ],
+  "news": [
+    {
+      "id": "ai-news:arxiv:2612.41432",
+      "title": "LLM-written weights solve algorithmic tasks in a repeated transformer block",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Optimization",
+        "Architecture"
+      ],
+      "summary": "Authors use an LLM to program weights for a reusable computation step rather than train the block by gradient descent. Their 20,000-weight construction solved all Maze-Hard test cases while the trained comparison failed.",
+      "why_it_matters": "Provides known algorithmic solutions for studying optimization failures and length generalization.",
+      "caveat": "Constructed tasks with known algorithms, not general language-model pretraining; no independent replication.",
+      "source_url": "https://arxiv.org/abs/2612.41432",
+      "canonical_url": "https://arxiv.org/abs/2612.41432",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; Dec 25 category listing; submission Dec 24",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41432",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.41432"
+    },
+    {
+      "id": "ai-news:arxiv:2612.41450",
+      "title": "RSIBench measures whether agents improve their own harnesses",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Evaluation",
+        "Safety"
+      ],
+      "summary": "Agents edit their surrounding harness while model weights stay fixed. Changes are selected using training tasks and evaluated on sealed tasks. The authors report an 8.33 percentage-point held-out gain for Claude Opus 5 and 0.55 points for GPT-5.5 overall.",
+      "why_it_matters": "Separates improvements to orchestration from improvements to model weights, with a stronger generalization check.",
+      "caveat": "Controlled benchmark; gains vary by domain and some regressions occur. Not evidence of unrestricted recursive weight improvement or safe autonomous self-modification.",
+      "source_url": "https://arxiv.org/abs/2612.41450",
+      "canonical_url": "https://arxiv.org/abs/2612.41450",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; Dec 25 category listing; submission Dec 24",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41450",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        },
+        {
+          "url": "https://rsigym.org/",
+          "publisher": "RSIBench authors",
+          "type": "project documentation"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.41450"
+    },
+    {
+      "id": "ai-news:arxiv:2612.41435",
+      "title": "Ramulus preserves research progress in a persistent claim tree",
+      "category": "research",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Mathematics"
+      ],
+      "summary": "A multi-agent research system transfers claims between runs using an external tree. Authors report two proofs resolving the worst-case stretch factor of planar Delaunay triangulations.",
+      "why_it_matters": "Persistent structured research state may help work continue beyond one context window.",
+      "caveat": "Author-reported mathematical result; no independent proof audit in this collection.",
+      "source_url": "https://arxiv.org/abs/2612.41435",
+      "canonical_url": "https://arxiv.org/abs/2612.41435",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; Dec 25 category listing; submission Dec 24",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41435",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.41435"
+    },
+    {
+      "id": "ai-news:arxiv:2612.41434",
+      "title": "ProDigi tests language-model agents on dexterous manipulation",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "LLM",
+        "Robotics",
+        "Vision"
+      ],
+      "summary": "An agent prepares reusable perception and motion code, then plans movements for a 57-joint robot using observations. Authors report 110 of 120 simulated tasks solved and 12 of 15 physical trials successful.",
+      "why_it_matters": "Tests whether agentic policies can transfer beyond simple grippers.",
+      "caveat": "Limited real-world trial count; simulated benchmark differs from physical manipulation; independent validation absent.",
+      "source_url": "https://arxiv.org/abs/2612.41434",
+      "canonical_url": "https://arxiv.org/abs/2612.41434",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; Dec 25 category listing; submission Dec 24",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41434",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.41434"
+    },
+    {
+      "id": "ai-news:inclusionai:ling-3.3-flash:2026-12-24",
+      "title": "Ling-3.3-flash publishes multimodal MoE weights",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Multimodal",
+        "MoE"
+      ],
+      "summary": "The model card describes 560B total and 25B active parameters, a million-token context, and text, image and video inputs. Repository history shows weight upload on Dec 24.",
+      "why_it_matters": "Hybrid attention and sparse experts target long-context multimodal serving.",
+      "caveat": "Developer evaluations not replicated; full weights require substantial memory despite sparse activation. MIT label observed, legal terms not audited.",
+      "source_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "canonical_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "publisher": "inclusionAI",
+      "type": "model card",
+      "publication_date": "2026-12-24",
+      "publication_date_precision": "day; exact public posting time not established",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_model_release",
+      "release_status": "public model weights",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "publisher": "inclusionAI",
+          "type": "model card"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main",
+          "publisher": "inclusionAI",
+          "type": "repository history"
+        }
+      ],
+      "version": "3.3-flash"
+    },
+    {
+      "id": "ai-news:vllm:v0.36.0",
+      "title": "vLLM 0.36.0 expands accelerator and speculative-decoding support",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "LLM",
+        "SLM",
+        "Inference",
+        "Hardware"
+      ],
+      "summary": "The release adds Qwen4 MoE support across CUDA, ROCm and Intel XPU; native FP8 KV-cache attention on Hopper via FlashAttention 4; and new speculative decoding paths.",
+      "why_it_matters": "Broadens serving choices and memory optimization on compatible hardware.",
+      "caveat": "Release-note claims only; hardware and model combinations differ, and no throughput measurements reproduced.",
+      "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "canonical_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "publisher": "vLLM project",
+      "type": "release notes",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; exact public posting time not established",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_release_notes",
+      "release_status": "tagged release",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+          "publisher": "vLLM project",
+          "type": "release notes"
+        }
+      ],
+      "version": "v0.36.0"
+    },
+    {
+      "id": "ai-news:ggml-org:llama.cpp:b13721",
+      "title": "llama.cpp enables Intel XMX kernels for two GPU families",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Inference",
+        "Hardware"
+      ],
+      "summary": "The prerelease enables XMX ESIMD kernels in its SYCL backend on Panther Lake and Wildcat Lake.",
+      "why_it_matters": "May improve local inference on supported Intel accelerators.",
+      "caveat": "No speed measurements in the checked release note; hardware, drivers and build configuration matter.",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+      "publisher": "ggml-org",
+      "type": "release notes",
+      "publication_date": "2026-12-26",
+      "publication_date_precision": "day; exact public posting time not established",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_release_notes",
+      "release_status": "prerelease",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+          "publisher": "ggml-org",
+          "type": "release notes"
+        }
+      ],
+      "version": "b13721"
+    },
+    {
+      "id": "ai-news:gufo:v0.45.0",
+      "title": "Gufo adds lower-latency local speech and transcription paths",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Audio",
+        "Inference",
+        "Hardware"
+      ],
+      "summary": "Maintainer benchmarks on Strix Halo report Qwen3-TTS first audio falling from 88 to 18 ms, and faster Qwen3-ASR transcription. The release also adds model-ID-based serving.",
+      "why_it_matters": "A specialized runtime for local multimodal workloads on AMD unified-memory systems.",
+      "caveat": "Maintainer measurements on one platform, not end-to-end user latency. Breaking request and streaming behavior changes; other platforms untested.",
+      "source_url": "https://github.com/gufo-org/gufo/releases/tag/v0.45.0",
+      "canonical_url": "https://github.com/gufo-org/gufo/releases/tag/v0.45.0",
+      "publisher": "Gufo project",
+      "type": "release notes",
+      "publication_date": "2026-12-24",
+      "publication_date_precision": "day; exact public posting time not established",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_release_notes",
+      "release_status": "tagged release",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://github.com/gufo-org/gufo/releases/tag/v0.45.0",
+          "publisher": "Gufo project",
+          "type": "release notes"
+        },
+        {
+          "url": "https://gufo.blog/docs/0.45.0/install",
+          "publisher": "Gufo project",
+          "type": "official documentation"
+        }
+      ],
+      "version": "v0.45.0"
+    },
+    {
+      "id": "ai-news:cohere:aleph-alpha-combination:2026-12-23",
+      "title": "Cohere and Aleph Alpha complete their business combination",
+      "category": "industry",
+      "tags": [
+        "AI",
+        "LLM",
+        "Infrastructure",
+        "Governance"
+      ],
+      "summary": "Cohere reports regulatory approvals are complete and the combined company operates under its brand, with research and operations in Canada and Germany.",
+      "why_it_matters": "Enterprise customers may gain more sovereign deployment options.",
+      "caveat": "Company announcement; future product integration and deployment benefits are plans, not verified outcomes.",
+      "source_url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "canonical_url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "publisher": "Cohere",
+      "type": "official announcement",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day; exact public posting time not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-23",
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_company_announcement",
+      "release_status": "completed transaction",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+          "publisher": "Cohere",
+          "type": "official announcement"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:zai:glm-5.4-weights:2026-12-23",
+      "title": "GLM-5.4 public model repository resolves earlier weight-release uncertainty",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Architecture",
+        "Inference"
+      ],
+      "summary": "Z.ai's public model card identifies GLM-5.4 as a loop-transformer model, and repository history shows an initial commit and license update on Dec 23. Developer documentation describes reusing a 28-layer block over two iterations.",
+      "why_it_matters": "Reusing layers trades computation for depth without duplicating their stored parameters.",
+      "caveat": "Repository history is not proof of exact first public access time; license marked other, not assumed open source. No independent benchmarks or download tested.",
+      "source_url": "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+      "canonical_url": "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+      "publisher": "Z.ai",
+      "type": "repository history",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day; exact public posting time not established",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_model_repository",
+      "release_status": "public repository; release timing approximate",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+          "publisher": "Z.ai",
+          "type": "repository history"
+        },
+        {
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "publisher": "Z.ai",
+          "type": "model card"
+        },
+        {
+          "url": "https://docs.z.ai/guides/llm/glm-5.4?check=20261124",
+          "publisher": "Z.ai",
+          "type": "official documentation"
+        }
+      ],
+      "version": "5.4"
+    }
+  ],
+  "technologies": [
+    {
+      "date_checked": "2026-12-26",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "tech-proposal:vllm:0.36.0",
+      "name": "vLLM",
+      "aliases": [],
+      "usage_tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Inference"
+      ],
+      "explanation": "Serving engine with version 0.36.0 supporting additional models, FP8 cache attention and draft decoding.",
+      "conditional_advantage": "Compatible Hopper inference can reduce cache memory with FP8; broader accelerator support avoids some custom integrations.",
+      "best_fit_uses": [
+        "High-throughput model serving",
+        "Hardware-specific inference evaluation"
+      ],
+      "tradeoffs": [
+        "Backend constraints",
+        "Quantization accuracy",
+        "Upgrade regression risks"
+      ],
+      "alternatives": [
+        "SGLang",
+        "llama.cpp"
+      ],
+      "hardware_runtime_constraints": "Published packages target CUDA 13.2, ROCm 10.1, XPU and CPU; consult release-specific matrix.",
+      "official_documentation_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "license_uncertainty": "Existing project license not re-audited.",
+      "availability_uncertainty": "Tagged release and artifacts listed; installation untested.",
+      "pricing_uncertainty": "Compute and hosting costs vary.",
+      "source_links": [
+        {
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+          "publisher": "vLLM project",
+          "type": "release notes"
+        }
+      ],
+      "existing_profile_id": "TECH-0288",
+      "related_profile_ids": [
+        "TECH-0148"
+      ]
+    },
+    {
+      "date_checked": "2026-12-26",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "tech-proposal:ling-3.3-flash:2026-12-24",
+      "name": "Ling-3.3-flash",
+      "aliases": [
+        "Ling 3.3 Flash"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Multimodal"
+      ],
+      "explanation": "Multimodal 560B MoE with 25B active parameters and hybrid attention.",
+      "conditional_advantage": "Long multimodal context may reduce document chunking if sufficient memory and supported runtime are available.",
+      "best_fit_uses": [
+        "Long document analysis",
+        "Multimodal research"
+      ],
+      "tradeoffs": [
+        "Large weight storage",
+        "Context-dependent latency",
+        "Custom-code trust"
+      ],
+      "alternatives": [
+        "Tencent Hy4.1 Flash",
+        "Kimi K3.2 Flash"
+      ],
+      "hardware_runtime_constraints": "Official SGLang examples include 8 H200/B200 or 4 GB300 GPUs. Review custom code before use.",
+      "official_documentation_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "license_uncertainty": "Model card labels MIT; full legal terms not independently audited.",
+      "availability_uncertainty": "Public repository observed; no download or API access tested.",
+      "pricing_uncertainty": "No hosted pricing checked; infrastructure expensive.",
+      "source_links": [
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "publisher": "inclusionAI",
+          "type": "model card"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main",
+          "publisher": "inclusionAI",
+          "type": "repository history"
+        }
+      ],
+      "existing_profile_id": null,
+      "related_profile_ids": [
+        "TECH-0288"
+      ]
+    },
+    {
+      "date_checked": "2026-12-26",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "tech-proposal:gufo:0.45.0",
+      "name": "Gufo",
+      "aliases": [],
+      "usage_tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Audio",
+        "Inference"
+      ],
+      "explanation": "Local inference runtime specialized for AMD RDNA 3.5 unified-memory GPUs with streaming speech and model serving.",
+      "conditional_advantage": "When using supported AMD APUs, optimized audio paths may reduce first-audio and transcription latency.",
+      "best_fit_uses": [
+        "Local voice applications",
+        "Multimodal prototyping"
+      ],
+      "tradeoffs": [
+        "Hardware-specific support",
+        "Breaking API behavior",
+        "Limited independent benchmarks"
+      ],
+      "alternatives": [
+        "llama.cpp",
+        "vLLM",
+        "Dedicated speech runtimes"
+      ],
+      "hardware_runtime_constraints": "Documentation lists Linux x86-64, RDNA 3.5 and 32-192 GiB unified memory; Windows development target.",
+      "official_documentation_url": "https://gufo.blog/docs/0.45.0/install",
+      "license_uncertainty": "License not audited.",
+      "availability_uncertainty": "Tagged release and install documentation accessible; installation untested.",
+      "pricing_uncertainty": "Hardware costs vary; no hosted pricing verified.",
+      "source_links": [
+        {
+          "url": "https://github.com/gufo-org/gufo/releases/tag/v0.45.0",
+          "publisher": "Gufo project",
+          "type": "release notes"
+        },
+        {
+          "url": "https://gufo.blog/docs/0.45.0/install",
+          "publisher": "Gufo project",
+          "type": "official documentation"
+        }
+      ],
+      "existing_profile_id": null,
+      "related_profile_ids": [
+        "TECH-0148",
+        "TECH-0288"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "date_checked": "2026-12-26",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "term-proposal:sobol-sequence",
+      "name": "Sobol sequence",
+      "aliases": [
+        "Sobol' sequence",
+        "Sobol quasi-random sequence"
+      ],
+      "definition": "A low-discrepancy sequence that distributes sample points across a multidimensional unit cube more evenly than independent random draws typically do.",
+      "mechanism": "Binary direction numbers generate a digital sequence; optional scrambling randomizes the design while retaining balance. Draw powers of two to preserve the construction's balance properties.",
+      "usage_tags": [
+        "ML",
+        "DL",
+        "Statistics",
+        "Optimization"
+      ],
+      "example": "Evaluate 64 learning-rate, dropout and weight-decay combinations drawn from a scrambled three-dimensional Sobol design, transforming coordinates into the desired parameter ranges.",
+      "caveat": "Not independent random samples; avoid standard IID confidence intervals for a single unscrambled sequence. Performance depends on dimension and integrand; arbitrary truncation can harm balance.",
+      "alternatives": [
+        "Latin hypercube sampling",
+        "IID Monte Carlo",
+        "Grid search"
+      ],
+      "related_existing_ids": [
+        "MLD-0770",
+        "MLD-0535",
+        "MLD-1418"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.qmc.Sobol.html",
+          "publisher": "SciPy",
+          "type": "official implementation documentation"
+        },
+        {
+          "url": "https://web.maths.unsw.edu.au/~fkuo/sobol/",
+          "publisher": "Joe and Kuo / UNSW",
+          "type": "author implementation and references"
+        }
+      ],
+      "term_origin": "Established numerical sampling method; candidate new to Atlas, not a new invention. Canonical path and prior proposal screen only; full alias audit pending.",
+      "existing_term_id": null
+    },
+    {
+      "date_checked": "2026-12-26",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "term-proposal:rsi-lift:2612.41450",
+      "name": "RSI lift",
+      "aliases": [
+        "Recursive self-improvement lift"
+      ],
+      "definition": "In RSIBench, the difference in held-out task score between a final evolved agent harness and its original harness.",
+      "mechanism": "Freeze the language-model weights, select harness edits using training tasks, then evaluate initial and final harnesses on the same sealed task set and subtract their scores in percentage points.",
+      "usage_tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Evaluation",
+        "Safety"
+      ],
+      "example": "An unchanged model scores 40% using its original harness and 46% using an evolved harness: RSI lift is +6 percentage points.",
+      "caveat": "Metric is benchmark-specific and depends on task selection, sampling and the initial harness. Positive lift does not prove weight self-improvement, general intelligence growth or safety; repeated access to held-out tasks invalidates the test.",
+      "alternatives": [
+        "Held-out ablation",
+        "Cross-domain transfer evaluation",
+        "Cost-normalized score"
+      ],
+      "related_existing_ids": [
+        "MLD-1379",
+        "MLD-0041",
+        "MLD-0002"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2612.41450",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        },
+        {
+          "url": "https://rsigym.org/",
+          "publisher": "RSIBench authors",
+          "type": "project documentation"
+        }
+      ],
+      "term_origin": "Emerging benchmark-specific metric from December 2026; full alias audit pending.",
+      "existing_term_id": null
+    }
+  ],
+  "corrections": []
+}
