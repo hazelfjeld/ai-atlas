@@ -6,7 +6,7 @@
   },
   "MLD-0002": {
     "path": "terms/MLD-0002-ablation-study.html",
-    "sha256": "e1243b37a2ff5276bedcc8a76d231601e0cb0aca091280e3817c045959c5c3b1",
+    "sha256": "4e48e930847ff1e8763c2cc3a86480596134c3abe0b31d1ed3226397625dd178",
     "expanded": true
   },
   "MLD-0003": {
@@ -201,7 +201,7 @@
   },
   "MLD-0041": {
     "path": "terms/MLD-0041-agent-evaluation.html",
-    "sha256": "50f42aeec49ca2e2479c3ee6dfc2744201bca18de8421e3f6cf672c6589b6332",
+    "sha256": "0d7dc5c3869ef55d839b19af1a5b58a15131d6ffb59eb46fb8d781ae8e3888b3",
     "expanded": true
   },
   "MLD-0042": {
@@ -6891,7 +6891,7 @@
   },
   "MLD-1379": {
     "path": "terms/MLD-1379-agent-harness.html",
-    "sha256": "ee537685a00087b9b97861fb7a81b9784aa99556650cde3e2d76042252744cef",
+    "sha256": "a272ab84ef57ea358ab8378c45d320d88ad7601f796c6125227a088b9028ba6f",
     "expanded": true
   },
   "MLD-1380": {
@@ -7127,6 +7127,11 @@
   "MLD-1426": {
     "path": "terms/MLD-1426-sobol-sequence.html",
     "sha256": "5430809fc6ff903fdfba1401b9d2625d1ba2924cf686dd9170eb3c71b279c3e7",
+    "expanded": true
+  },
+  "MLD-1427": {
+    "path": "terms/MLD-1427-rsi-lift.html",
+    "sha256": "8c3ed5735183b871fe80eda6622c57f849aacf5d68183f02075435fc75f968eb",
     "expanded": true
   }
 }
