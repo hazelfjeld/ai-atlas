@@ -964,6 +964,20 @@ if (typeof window !== 'undefined' && window.addEventListener) {
 
 /* Use the existing canonical selected link as the standalone workspace
    breadcrumb, matching Discover without introducing duplicate navigation. */
+// One accessible count contract for the SPA's real badge and the native
+// rail's CSS badge. Keep the destination name separate from changing totals.
+function syncSharedRailCount(link, count, label, badge = null, unit = 'catalog records') {
+  const formatted = Number(count).toLocaleString('en-US');
+  if (badge) {
+    badge.textContent = formatted;
+    badge.setAttribute('aria-hidden', 'true');
+  } else {
+    link.setAttribute('data-atlas-catalog-count', formatted);
+  }
+  link.setAttribute('aria-label', label);
+  link.setAttribute('aria-description', formatted + ' ' + unit);
+}
+
 // Catalog totals come from the same validated rows as Discover's first-paint
 // rail. Native pages use them without fetching a manifest or changing labels.
 function syncSharedNativeCatalogCounts(primary) {
@@ -974,11 +988,7 @@ function syncSharedNativeCatalogCounts(primary) {
   for (const link of primary.querySelectorAll('a[href]')) {
     const route = link.getAttribute('href').replace(/^\.\.\//, '');
     if (!Object.hasOwn(counts, route)) continue;
-    const count = counts[route].toLocaleString('en-US');
-    link.setAttribute('data-atlas-catalog-count', count);
-    // Keep the destination name unchanged; expose the visual count separately.
-    link.setAttribute('aria-label', link.textContent.trim());
-    link.setAttribute('aria-description', count + ' catalog records');
+    syncSharedRailCount(link, counts[route], link.textContent.trim());
   }
 }
 

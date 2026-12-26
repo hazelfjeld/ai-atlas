@@ -75,7 +75,13 @@ function renderNav(){
     if(active)link.setAttribute('aria-current','page');
     else link.removeAttribute('aria-current');
     const counter=link.querySelector('.nav-count');
-    if(counter)counter.textContent=Number(key==='saved'?notebook.saved.length:(sets[key]?.length||0)).toLocaleString();
+    if(counter){
+      const count=key==='saved'?notebook.saved.length:(sets[key]?.length||0);
+      const label=link.querySelector('span:not(.nav-count)')?.textContent?.trim();
+      if(label && typeof window.syncSharedRailCount==='function'){
+        window.syncSharedRailCount(link,count,label,counter,key==='saved'?'saved records':'catalog records');
+      }else counter.textContent=Number(count).toLocaleString();
+    }
   });
   // Keep both primary AND secondary mobile destinations synchronized with the
   // canonical desktop rail. A deep-linked secondary section must not look like
