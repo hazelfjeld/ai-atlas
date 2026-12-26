@@ -1179,7 +1179,7 @@
       "published_at": "2026-12-26T15:22:36Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-26T11:58:23Z",
-  "status": "edition_revision_3_pending_production_verification",
-  "coverage_note": "2026-12-26 v3: partial source-reviewed daily edition pending production verification; ten reports and three previously certified concepts; prior verified publication clock preserved."
+  "last_successful_publish_at": "2026-12-26T17:08:15Z",
+  "status": "edition_revision_3_production_verified",
+  "coverage_note": "2026-12-26 v3: partial source-reviewed daily edition production-verified; ten reports and three previously certified concepts; collector cutoff preserved."
 }

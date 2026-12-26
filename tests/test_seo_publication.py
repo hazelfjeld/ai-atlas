@@ -80,6 +80,14 @@ class SEOPublication(unittest.TestCase):
         self.assertFalse(scriptfree_story_reviewed(dict(bill, review_status='publisher_checked_unresolved')))
         self.assertFalse(scriptfree_story_reviewed(dict(bill, review_status='pending')))
 
+    def test_primary_source_checked_preview_requires_a_certified_receipt_id(self):
+        from build_seo import scriptfree_story_reviewed
+        story = {'id': 'checked-story', 'review_status': 'primary_source_checked'}
+        self.assertFalse(scriptfree_story_reviewed(story))
+        self.assertFalse(scriptfree_story_reviewed(story, {'other-story'}))
+        self.assertTrue(scriptfree_story_reviewed(story, {'checked-story'}))
+        self.assertFalse(scriptfree_story_reviewed(dict(story, review_status='pending'), {'checked-story'}))
+
     def test_community_discussion_invite_is_crawlable_and_generator_owned(self):
         invite = 'https://discord.gg/mvRJjgdM4R'
         html = (ROOT/'about.html').read_text(encoding='utf-8')

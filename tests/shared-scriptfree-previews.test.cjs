@@ -21,7 +21,9 @@ const papers=JSON.parse(fs.readFileSync('data/papers-01.json','utf8'));
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
 // Match the generator's narrowly qualified introduced-bill exception, not
 // arbitrary publisher_checked_* labels. Preserve the official source and caveat.
-const previewReviewed=row=>row.review_status.startsWith('publisher_reviewed_')||
+const acceptedIds=new Set(certified.flatMap(r=>r.accepted_news_ids||[]));
+const previewReviewed=(row,ids=acceptedIds)=>row.review_status.startsWith('publisher_reviewed_')||
+ (row.review_status==='primary_source_checked'&&ids.has(row.id))||
  (row.review_status==='publisher_checked_introduced_bill_not_law'&&
   row.source_url.startsWith('https://www.govinfo.gov/content/pkg/BILLS-')&&
   row.caveat.toLowerCase().includes('not enacted law'));
@@ -35,6 +37,13 @@ test('native preview accepts only source-qualified legislative exceptions',()=>{
  assert.equal(previewReviewed({...bill,caveat:'Proposed requirements'}),false);
  assert.equal(previewReviewed({...bill,review_status:'publisher_checked_unresolved'}),false);
  assert.equal(previewReviewed({...bill,review_status:'pending'}),false);
+});
+test('checked source labels need matching production-certified acceptance',()=>{
+ const story={id:'checked-story',review_status:'primary_source_checked'};
+ assert.equal(previewReviewed(story,new Set()),false);
+ assert.equal(previewReviewed(story,new Set(['other-story'])),false);
+ assert.equal(previewReviewed(story,new Set(['checked-story'])),true);
+ assert.equal(previewReviewed({...story,review_status:'pending'},new Set(['checked-story'])),false);
 });
 test('script-free news headlines come from a verified immutable edition',()=>{
  assert.equal(raw.length,entry.bytes);assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),entry.sha256);

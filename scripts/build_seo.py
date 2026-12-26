@@ -29,8 +29,10 @@ PAGES = {
 
 
 
-def scriptfree_story_reviewed(row):
-    """Retain primary-source review, narrowly allowing verified introduced bills."""
+def scriptfree_story_reviewed(row, accepted_ids=()):
+    """Retain primary-source review, including receipt-backed checked reports."""
+    if row.get('review_status') == 'primary_source_checked':
+        return row.get('id') in accepted_ids
     if row.get('review_status', '').startswith('publisher_reviewed_'):
         return True
     return (
@@ -90,9 +92,14 @@ def sync_scriptfree_daily_archive(html):
         assert edition['news'], 'Latest certified edition needs actual reviewed reports'
         parsed_day = date.fromisoformat(newest_day)
         display_date = f"{parsed_day.strftime('%B')} {parsed_day.day}, {parsed_day.year}"
+        # Cumulative catalog revisions retain news accepted by earlier receipts.
+        accepted_ids = {item_id for receipt in ledger['receipts']
+                        if receipt.get('production_verified_at') and
+                        receipt.get('publication_outcome', '').endswith('_verified')
+                        for item_id in receipt.get('accepted_news_ids', [])}
         stories = []
         for row in edition['news'][:3]:
-            assert scriptfree_story_reviewed(row)
+            assert scriptfree_story_reviewed(row, accepted_ids)
             assert row['source_url'].startswith('https://')
             source_date = row.get('publication_date') or 'unreported'
             caveat = row.get('caveat') or 'Primary report reviewed; independent replication not established'
