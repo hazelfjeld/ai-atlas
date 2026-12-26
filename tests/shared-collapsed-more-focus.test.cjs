@@ -263,3 +263,25 @@ test('desktop-to-mobile focus follows the entire shared rail, not only Discover 
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(script),
     'offline standalone embeds the exact updated focus policy');
 });
+
+// An element in an overflowing rail has client rects even when clipped. The
+// common drawer handoff must reveal its focus without moving the article.
+test('responsive focus reveals clipped active links in either desktop rail', () => {
+  for (const [brandSelector, edge, bounds, expected] of [
+    ['.site-chrome__brand', 'below', {top:640,bottom:684}, 188],
+    ['#sidebar .brand', 'above', {top:10,bottom:54}, 66],
+    ['#sidebar .brand', 'inside', {top:200,bottom:244}, 100],
+  ]) {
+    const seen = [], link = node(edge, seen);
+    const rail = {scrollTop:100, clientTop:0, clientHeight:600,
+      getBoundingClientRect:()=>({top:0})};
+    // Above case tests a 40px top inset from a clipped/offset rail.
+    if (edge === 'above') rail.getBoundingClientRect=()=>({top:40});
+    link.getBoundingClientRect=()=>bounds;
+    link.closest=selector=>selector==='nav.site-chrome, #sidebar'?rail:null;
+    run({'nav.site-chrome a[aria-current], #sidebar a[aria-current]':link,
+      [brandSelector]:node('brand',seen)});
+    assert.deepEqual(seen,[edge]);
+    assert.equal(rail.scrollTop,expected);
+  }
+});

@@ -1,0 +1,77 @@
+[
+  {
+    "id": "MLD-1422",
+    "term": "Expert drift",
+    "definition": "A change over time in the accuracy or consistency of a human expert, which can affect whether a machine learning system should defer a decision to that expert.",
+    "topic": "AI safety and alignment",
+    "example": "An image-labeling workflow observes verified reviewer accuracy decline during a shift and routes difficult cases to a second reviewer rather than automatically assuming the first reviewer is always more reliable.",
+    "caveat": "Outcomes may be delayed, biased or missing because only deferred examples receive expert labels. Reliability estimates must not silently bypass mandatory human oversight.",
+    "aliases": [
+      "Temporal expert reliability drift",
+      "Human expert performance drift"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "Safety"
+    ],
+    "stages": [
+      "Evaluation",
+      "Deployment",
+      "Monitoring"
+    ],
+    "related_ids": [
+      "MLD-0191",
+      "MLD-0528",
+      "MLD-1283"
+    ],
+    "reference_url": "https://arxiv.org/abs/2611.26440",
+    "source_ids": [
+      "EDA-L2D-2026"
+    ],
+    "level": "Intermediate",
+    "notes": "Research concept new to Atlas; November 2026 preprint text reviewed via indexed copies on December 26. Direct arXiv retrieval unavailable; no independent replication.",
+    "related": [
+      "Concept drift",
+      "Human-in-the-loop",
+      "Uncertainty estimation"
+    ]
+  },
+  {
+    "id": "MLD-1423",
+    "term": "Tool-response simulation",
+    "definition": "Predicting a possible response to an agent tool call without executing the actual call, in order to compare candidate actions during planning.",
+    "topic": "Agents and tool use",
+    "example": "A research agent estimates the likely results of several search queries and executes the most promising query before using any retrieved evidence.",
+    "caveat": "A predicted response is not retrieved evidence. Errors may compound during simulated planning, and local simulation consumes compute and can add latency.",
+    "aliases": [
+      "Tool result simulation",
+      "Imagined tool outcomes"
+    ],
+    "tags": [
+      "AI",
+      "LLM",
+      "SLM"
+    ],
+    "stages": [
+      "Inference",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-1246",
+      "MLD-0234",
+      "MLD-1283"
+    ],
+    "reference_url": "https://arxiv.org/abs/2611.26423",
+    "source_ids": [
+      "SEER-2026"
+    ],
+    "level": "Intermediate",
+    "notes": "Research concept new to Atlas; November 2026 preprint text reviewed via indexed copies on December 26. Direct arXiv retrieval unavailable; no independent replication.",
+    "related": [
+      "Tool use",
+      "Counterfactual",
+      "Uncertainty estimation"
+    ]
+  }
+]

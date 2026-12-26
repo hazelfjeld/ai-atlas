@@ -951,7 +951,7 @@
   },
   "MLD-0191": {
     "path": "terms/MLD-0191-concept-drift.html",
-    "sha256": "86b9fcf991b1889b6792f341dd2f36ccf822c55399e42a747a8aee4ddb20000b",
+    "sha256": "94909828b7b895d8acd57012fb6b3ab8de33e19209145835a77f6ed89bd1eaf7",
     "expanded": true
   },
   "MLD-0192": {
@@ -1166,7 +1166,7 @@
   },
   "MLD-0234": {
     "path": "terms/MLD-0234-counterfactual.html",
-    "sha256": "cf229baea863c62eee809eceb83c778e690c68127a9d7803b60a38986abd9061",
+    "sha256": "01a4e126f9a02fb658bac33f3b4d8db4fc90b92323e76bd0304d2092e860c001",
     "expanded": false
   },
   "MLD-0235": {
@@ -2636,7 +2636,7 @@
   },
   "MLD-0528": {
     "path": "terms/MLD-0528-human-in-the-loop.html",
-    "sha256": "8e82778e526725314b98dd262773e5c85583e6ad55c554f236b2cada62c6eaf3",
+    "sha256": "f62cdacbc64440322fb45ace34267602416cf90bead968972527556e2491e1fe",
     "expanded": false
   },
   "MLD-0529": {
@@ -6226,7 +6226,7 @@
   },
   "MLD-1246": {
     "path": "terms/MLD-1246-tool-use.html",
-    "sha256": "28cfcab4144234929d86a898cdfdf19d20ce73ea3b5d7a5db76617077e016364",
+    "sha256": "8f127bfa6dc613d17dab92608cb7e9ab10f05019e570bae9130126169d863013",
     "expanded": false
   },
   "MLD-1247": {
@@ -6411,7 +6411,7 @@
   },
   "MLD-1283": {
     "path": "terms/MLD-1283-uncertainty-estimation.html",
-    "sha256": "b176650e1b9c04a67803d0a9629330eae2d6086ce9828eac4fd4e4191c5a08a1",
+    "sha256": "59efccb2932036532dfb58a494d3be38975ad8b6b7cb4c028319c13ee9f8ce89",
     "expanded": false
   },
   "MLD-1284": {
@@ -7102,6 +7102,16 @@
   "MLD-1421": {
     "path": "terms/MLD-1421-event-driven-agent-orchestration.html",
     "sha256": "63b38d8ae4dc36231bb6f50fcb3283119688b4a6b8a9fecd73d9e0f7bd0fc3c6",
+    "expanded": true
+  },
+  "MLD-1422": {
+    "path": "terms/MLD-1422-expert-drift.html",
+    "sha256": "a18e5dbf52f9337627ddfba77562d5d8698780b72f0de39c6538c01dbc1cd215",
+    "expanded": true
+  },
+  "MLD-1423": {
+    "path": "terms/MLD-1423-tool-response-simulation.html",
+    "sha256": "602b2f7b8c3ac6d49f4f0cce1debbe67d195fcfaf4aa368bc759c54dae9ea48f",
     "expanded": true
   }
 }

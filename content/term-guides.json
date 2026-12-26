@@ -6395,5 +6395,83 @@
         "https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli/"
       ]
     ]
+  },
+  "MLD-1422": {
+    "reviewed_on": "2026-12-26",
+    "prerequisites": [
+      "MLD-0191",
+      "MLD-0528"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Human reliability can vary with time, task mix and context. Expert drift describes nonstationarity in expert performance rather than a change in model parameters."
+      ],
+      [
+        "How it works",
+        "Learning-to-defer systems can condition their handoff policy on recent observed expert outcomes. The EDA-L2D paper uses a history-aware sequence model alongside a classifier. This can help distinguish changes in expert reliability from uncertainty in the model."
+      ],
+      [
+        "When to use it",
+        "Consider reliability-aware routing when expert outcomes can be measured with reasonable latency and handoffs are optional. Keep required approvals and escalation rules independent of the learned score."
+      ],
+      [
+        "Worked example",
+        "Suppose a validation sample of 40 reviewed images includes 36 correct judgments early in a shift and 29 later. A calibrated routing policy may ask for a second review on ambiguous cases. Such small samples are noisy and should not justify individual personnel judgments."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Only observing labels for deferred cases introduces selection bias. Changes in difficulty can resemble changes in expertise. The cited experiments include simulated drift; they do not establish safe autonomous clinical decision-making."
+      ],
+      [
+        "How to evaluate",
+        "Compare a fixed deferral policy with history-aware routing using time-separated data, matched difficulty, delayed labels and subgroup checks. Report combined error, handoff rates and uncertainty in reliability estimates."
+      ]
+    ],
+    "citations": [
+      [
+        "Learning to Defer under Expert Drift",
+        "https://arxiv.org/abs/2611.26440"
+      ]
+    ]
+  },
+  "MLD-1423": {
+    "reviewed_on": "2026-12-26",
+    "prerequisites": [
+      "MLD-1246",
+      "MLD-0234"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "A planning surrogate predicts hypothetical tool outputs. It is distinct from running a mocked tool in a deterministic unit test and from retrieving a real observation."
+      ],
+      [
+        "How it works",
+        "Train a conditional response model on actual call and response pairs. At inference, use its predicted outcomes to score candidate trajectories; execute the selected call against the real tool and replace hypothetical context with actual observations. Seer pairs the simulator with a learned value estimator."
+      ],
+      [
+        "When to use it",
+        "Consider the method when external tools are expensive or slow and many alternative calls could be considered. For cheap deterministic calls, direct execution may be simpler and more reliable."
+      ],
+      [
+        "Worked example",
+        "An agent imagines what three different research queries might return. A value model scores the hypothetical branches. The agent submits one actual query, verifies the returned sources, and uses only those observations for subsequent research."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Simulated outputs may be plausible but wrong, stale or adversarially misleading. Multi-step errors can alter action rankings. A simulator adds inference cost and memory pressure; no hypothetical output should be presented as a citation."
+      ],
+      [
+        "How to evaluate",
+        "On held-out tasks, compare direct tool use with simulated planning under matched time and tool budgets. Measure final answer quality, real call count, local computation, ranking accuracy and unsupported claims. Keep imagined outputs out of evidence logs."
+      ]
+    ],
+    "citations": [
+      [
+        "Seer: Guiding Small Deep-Research Agents with Shared Decision Models",
+        "https://arxiv.org/abs/2611.26423"
+      ]
+    ]
   }
 }

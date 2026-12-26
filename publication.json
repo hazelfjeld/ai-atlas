@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 309,
-    "terms": 1421,
+    "terms": 1423,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -838,6 +838,13 @@
         "sha256": "131e661fb8c6b1c1569448e5a7896251df0c5afee3fbea3a324c4b5651a4fa3b",
         "kind": "terms",
         "count": 2
+      },
+      {
+        "path": "data/terms-93.json",
+        "bytes": 2756,
+        "sha256": "0044533cb83ef0db52fc25e8f93b39289196ed0dd246c7c1c0b43a8f0137ac00",
+        "kind": "terms",
+        "count": 2
       }
     ]
   },
@@ -849,8 +856,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 67962,
-      "sha256": "f0fd24ef8f0998a6fd7af4935689df32d33bcfb074bf83f35c90e40f22ebbeb4"
+      "bytes": 68583,
+      "sha256": "5c9451471332e4c087ab7146e4b9d3c6dffee547c19a425ba4c6177e3382b371"
     },
     {
       "path": "data/technology-sources.json",
@@ -905,11 +912,11 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1421,
-    "linked_term_count": 1421,
-    "detailed_page_count": 133,
-    "editorially_reviewed_guide_count": 133,
-    "reviewed_on": "2026-12-25",
+    "imported_term_count": 1423,
+    "linked_term_count": 1423,
+    "detailed_page_count": 135,
+    "editorially_reviewed_guide_count": 135,
+    "reviewed_on": "2026-12-26",
     "page_manifest": "terms/manifest.json"
   },
   "legacy_imports": [
@@ -1522,6 +1529,20 @@
         "date_added": "2026-12-25",
         "source_checked_on": "2026-12-25",
         "review_scope": "Original November 19 collector SHA-256 and 47281 UTF-8 bytes independently matched; 1419 canonical names and aliases screened; primary implementation source checked; no independent empirical replication. Pending generated and production verification."
+      },
+      {
+        "id": "MLD-1422",
+        "source_proposal_id": "term-proposal:expert-drift:2026-11-22",
+        "date_added": "2026-12-26",
+        "source_checked_on": "2026-12-26",
+        "review_scope": "November 22 source batch independently matched 40859 bytes and SHA-256; canonical names and aliases screened; indexed primary paper text checked; direct arXiv unavailable; pending production verification."
+      },
+      {
+        "id": "MLD-1423",
+        "source_proposal_id": "term-proposal:tool-response-simulation:2026-11-22",
+        "date_added": "2026-12-26",
+        "source_checked_on": "2026-12-26",
+        "review_scope": "November 22 source batch independently matched 40859 bytes and SHA-256; canonical names and aliases screened; indexed primary paper text checked; direct arXiv unavailable; pending production verification."
       }
     ]
   }
