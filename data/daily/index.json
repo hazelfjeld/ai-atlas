@@ -1187,7 +1187,7 @@
       "published_at": "2026-12-26T18:28:27Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-26T17:08:15Z",
-  "status": "edition_revision_4_pending_production_verification",
-  "coverage_note": "2026-12-26 v4: cumulative source-reviewed daily edition plus two deferred methods pending production verification; ten reports and five concepts; prior verified publication clock preserved."
+  "last_successful_publish_at": "2026-12-26T21:26:34Z",
+  "status": "edition_revision_4_production_verified",
+  "coverage_note": "2026-12-26 v4: cumulative source-reviewed daily edition plus two deferred methods production-verified; ten reports and five concepts; original collection window and collector cutoff preserved."
 }
