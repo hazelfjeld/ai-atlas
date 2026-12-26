@@ -1,0 +1,76 @@
+[
+  {
+    "id": "MLD-1420",
+    "term": "Cross-region inference routing",
+    "definition": "Routing an inference request among authorized model-serving endpoints in different regions according to endpoint health, capacity and processing-location policy.",
+    "topic": "Deployment and MLOps",
+    "example": "A gateway sends eligible overflow traffic to a healthy secondary region but keeps a residency-restricted request on its approved regional endpoint.",
+    "caveat": "A router cannot create capacity, guarantee legal compliance or synchronize model versions. Cross-region latency, cascading overload and data residency must be handled explicitly.",
+    "aliases": [
+      "Regional inference overflow"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "LLM",
+      "MLOps"
+    ],
+    "stages": [
+      "Deployment",
+      "Inference",
+      "Monitoring"
+    ],
+    "related_ids": [
+      "MLD-0555",
+      "MLD-0554",
+      "MLD-0764"
+    ],
+    "level": "Intermediate",
+    "reference_url": "https://aws.amazon.com/blogs/machine-learning/how-salesforce-is-advancing-global-scale-model-serving-with-cross-region-inference-routing-in-amazon-sagemaker-ai/",
+    "notes": "Established pattern, new to Atlas. November 18, 2026 primary implementation announcement reviewed December 25; no independent empirical validation.",
+    "source_ids": [
+      "AWS-CROSS-REGION-2026"
+    ],
+    "related": [
+      "Inference endpoint",
+      "Inference",
+      "Model serving"
+    ]
+  },
+  {
+    "id": "MLD-1421",
+    "term": "Event-driven agent orchestration",
+    "definition": "An agent workflow that advances or resumes in response to subscribed external state-change events rather than repeatedly polling for progress.",
+    "topic": "Agents and tool use",
+    "example": "A coding agent waits for a review-submitted event, loads its durable task state and acts on the review only after verifying the current pull request.",
+    "caveat": "Notifications can be duplicated, delayed, reordered or lost. Authenticate events, reconcile state after interruptions, and make side-effecting actions idempotent.",
+    "aliases": [
+      "Event-triggered agent workflow"
+    ],
+    "tags": [
+      "AI",
+      "LLM",
+      "MLOps"
+    ],
+    "stages": [
+      "Deployment",
+      "Inference",
+      "Monitoring"
+    ],
+    "related_ids": [
+      "MLD-0043",
+      "MLD-0829"
+    ],
+    "level": "Intermediate",
+    "reference_url": "https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli/",
+    "notes": "Established pattern, new to Atlas. November 18, 2026 primary implementation announcement reviewed December 25; no independent empirical validation.",
+    "source_ids": [
+      "GH-EVENT-STREAMS-2026"
+    ],
+    "related": [
+      "Agentic workflow",
+      "Observability"
+    ]
+  }
+]

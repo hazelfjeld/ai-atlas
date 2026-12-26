@@ -1608,5 +1608,19 @@
     "url": "https://arxiv.org/abs/2612.37771",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-25; abstract and method scope checked; no independent replication"
+  },
+  {
+    "id": "AWS-CROSS-REGION-2026",
+    "title": "AWS and Salesforce cross-Region inference routing case study",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-salesforce-is-advancing-global-scale-model-serving-with-cross-region-inference-routing-in-amazon-sagemaker-ai/",
+    "kind": "Primary service architecture and customer case study",
+    "review_status": "Reviewed 2026-12-25; implementation scope and limitations checked; not independent replication"
+  },
+  {
+    "id": "GH-EVENT-STREAMS-2026",
+    "title": "GitHub CLI pull request event-stream announcement",
+    "url": "https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli/",
+    "kind": "Primary product release note",
+    "review_status": "Reviewed 2026-12-25; implementation scope and limitations checked; not independent replication"
   }
 ]
