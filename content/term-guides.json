@@ -6473,5 +6473,44 @@
         "https://arxiv.org/abs/2611.26423"
       ]
     ]
+  },
+  "MLD-1424": {
+    "reviewed_on": "2026-12-26",
+    "prerequisites": [
+      "MLD-0142",
+      "MLD-1093"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Risk-calibrated deferral sets a handoff rule using observed failures rather than choosing an arbitrary confidence cutoff. Unlike ordinary selective prediction, a deferral here invokes an expert who can take over the decision; a sequential system may target a whole-task failure bound."
+      ],
+      [
+        "How it works",
+        "R2-VLA adds an uncertainty predictor to a retrieval-augmented vision-language-action policy. For each candidate threshold, evaluate completed task episodes with the corresponding act-or-ask rule, estimate failure risk, and choose an admissible threshold that reduces expert requests. Model weights stay frozen during deployment in the cited method."
+      ],
+      [
+        "When to use it",
+        "Consider this method when human corrections are available, autonomous actions have measurable task outcomes, and an independent representative calibration set is feasible. Mandatory safety and approval rules still apply regardless of the learned threshold."
+      ],
+      [
+        "Worked example",
+        "Suppose a robot tests several handoff thresholds on a separate set of grasp-and-place episodes. A high threshold reduces expert interventions but increases observed failures. Choose a threshold whose statistically valid upper risk bound falls within the target, rather than simply accepting a low empirical failure fraction."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Conservative thresholds and uncertainty bounds can increase expert workload. Calibration episodes must reflect the deployment distribution. In R2-VLA, retrieval memory changes require fresh round-specific calibration; a per-round confidence allocation controls the chance that any round exceeds the target. The reported robot simulations do not demonstrate unrestricted physical safety."
+      ],
+      [
+        "How to evaluate",
+        "Compare against a fixed threshold and an always-defer baseline on independent episodes. Report task failure, confidence bounds, expert intervention rate, calibration cost, and performance after retrieval updates or distribution shift. Keep action-level uncertainty separate from task-level failure."
+      ]
+    ],
+    "citations": [
+      [
+        "Risk-Controlled Test-Time Adaptation for Vision-Language-Action Models",
+        "https://arxiv.org/abs/2611.26438"
+      ]
+    ]
   }
 }

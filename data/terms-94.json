@@ -1,0 +1,42 @@
+[
+  {
+    "id": "MLD-1424",
+    "term": "Risk-calibrated deferral",
+    "definition": "Choosing when to hand an action or decision to a human expert using a threshold calibrated on observed outcomes to target a specified risk limit under stated assumptions.",
+    "topic": "AI safety and alignment",
+    "example": "A retrieval-augmented robot asks an expert to correct uncertain actions; the threshold is selected on held-out task episodes to target a task-failure rate, not merely an individual action confidence.",
+    "caveat": "The risk guarantee depends on the calibration procedure, distribution, and expert behavior. Recalibrate after changing the retrieval memory or deployment conditions; a bound on simulated task failures is not a real-world safety guarantee.",
+    "aliases": [
+      "Risk-controlled expert handoff"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "Safety",
+      "Robotics"
+    ],
+    "stages": [
+      "Inference",
+      "Evaluation",
+      "Deployment"
+    ],
+    "related_ids": [
+      "MLD-0142",
+      "MLD-0528",
+      "MLD-1093",
+      "MLD-1283"
+    ],
+    "reference_url": "https://arxiv.org/abs/2611.26438",
+    "source_ids": [
+      "R2-VLA-2026"
+    ],
+    "level": "Intermediate",
+    "notes": "Research method new to Atlas; November 19, 2026 preprint text reviewed via indexed copies on December 26. Direct arXiv retrieval unavailable; no independent replication. Distinct from generic selective prediction because it calibrates an expert handoff policy against task-level outcomes.",
+    "related": [
+      "Calibration",
+      "Human-in-the-loop",
+      "Selective prediction",
+      "Uncertainty estimation"
+    ]
+  }
+]

@@ -217,3 +217,11 @@ test('tablet-native workspace title stays readable beside actual shared search',
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css),
     'offline demo retains the exact revised shared CSS');
 });
+
+test('one fixed vertical scrolling rail frame serves both desktop page families', () => {
+  const css = read('site-chrome.css');
+  const frame = css.split('/* atlas-unified-desktop-rail-frame:begin */')[1].split('/* atlas-unified-desktop-rail-frame:end */')[0];
+  const root = frame.match(/:is\(\.app-shell > \.sidebar, \.site-chrome\)\{([^}]+)\}/)[1];
+  for (const property of ['position:fixed!important','inset:0 auto 0 0','height:100dvh','display:flex!important','flex-direction:column!important','overflow-x:hidden','overflow-y:auto','overscroll-behavior-y:contain']) assert.ok(root.includes(property),property);
+  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css));
+});

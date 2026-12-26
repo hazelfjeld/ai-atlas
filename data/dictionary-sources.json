@@ -1636,5 +1636,12 @@
     "url": "https://arxiv.org/abs/2611.26423",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-26 via indexed paper text; direct arXiv unavailable; no independent replication"
+  },
+  {
+    "id": "R2-VLA-2026",
+    "title": "Risk-Controlled Test-Time Adaptation for Vision-Language-Action Models",
+    "url": "https://arxiv.org/abs/2611.26438",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-26 via indexed abstract and methods text; direct arXiv unavailable; no independent replication"
   }
 ]

@@ -8736,6 +8736,53 @@
       "production_workflow_run_id": 51921471838,
       "githack_workflow_run_id": 51921471851,
       "verification_scope": "Exact main aba5001ccc015b94fa092d85b59ce26a81b7157a passed Cloudflare workflow 51921471838 (production job 160533797842): 765 verified HTTP files per hostname on three hostnames and 9,308 PASS log entries. Catalog/GitHack workflow 51921471851 passed; job 160529641062 explicitly verified December 26 v1 and both concept pages. Source batch and edition SHA-256 independently matched. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "d9a02b055922263cd2623bc445366d6d44a9e277",
+      "source_batch_path": "daily-queue/batches/2026-11-22-atlas-daily-20261122-primary-reviewed-bounded-0820ct-a.json",
+      "source_batch_sha256": "1cb4ba6667df152a5bf91909fc619f377210516482a5e23e92d9f85656fcac63",
+      "source_batch_bytes": 40859,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261122-primary-reviewed-bounded-0820ct-a",
+      "edition_date": "2026-12-26",
+      "validation_result": "independent_sha256_indexed_primary_paper_text_canonical_alias_screen",
+      "batch_id": "catalog-publication-20261226-risk-calibrated-deferral",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-26-v2",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:risk-calibrated-deferral:2026-11-22"
+      ],
+      "accepted_term_ids": [
+        "MLD-1424"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "November 22 source batch independently matched 40859 UTF-8 bytes and SHA-256. Indexed primary paper methods reviewed; direct arXiv retrieval unavailable. Risk-calibrated expert handoff is distinct from generic selective prediction; broad alias Task-level uncertainty threshold omitted because it names a parameter, not a method. No independent replication.",
+      "publication_history": [
+        {
+          "edition": "2026-12-26-v2",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-26T09:29:05Z",
+          "note": "Candidate SHA-256 384efc3836ce078bbc4ae26e3f8ac96e5e4ee07ecee48eaa185ecc9741c2ecef"
+        }
+      ]
     }
   ]
 }

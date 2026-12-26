@@ -864,7 +864,12 @@ test('standalone tablets use Discover’s fixed left navigation rail', () => {
   assert.ok(css.includes('color:#fff!important;background:#ffffff13!important'), 'same active rail surface as Discover');
   assert.ok(css.includes('width:min(260px,calc(100vw - 48px))'), 'mobile drawer matches Discover width');
   assert.ok(css.includes('.site-chrome .site-chrome__name small{font-size:8px;letter-spacing:.04em;margin-top:7px;color:#9cab9e}'));
-  assert.ok(css.includes('position:fixed!important;inset:0 auto 0 0;width:224px'));
+  const frame = css.split('/* atlas-unified-desktop-rail-frame:begin */')[1].split('/* atlas-unified-desktop-rail-frame:end */')[0];
+  const sharedRail = frame.match(/:is\(\.app-shell > \.sidebar, \.site-chrome\)\{([^}]+)\}/)[1];
+  assert.ok(sharedRail.includes('position:fixed!important;inset:0 auto 0 0;'));
+  assert.ok(sharedRail.includes('width:var(--atlas-desktop-rail-width)!important'));
+  assert.match(frame,/--atlas-desktop-rail-width:242px/);
+  assert.match(frame,/--atlas-desktop-rail-width:215px/);
   assert.ok(!css.includes('grid-template-columns:repeat(7,minmax(0,1fr))'));
   for (const path of ['about.html','technologies.html','research.html','playbooks.html',
                       'games.html','whats-new.html','terms/index.html','technology/index.html']) {
@@ -1011,8 +1016,14 @@ test('all standalone page families share the Discover desktop sidebar frame', ()
   assert.ok(css.includes('padding-left:224px'));
   assert.ok(css.includes('padding-left:204px'));
   assert.ok(css.includes('background:var(--sidebar,#202b28)!important'), 'rail follows Discover dark theme');
-  assert.ok(css.includes('position:fixed!important;inset:0 auto 0 0;width:224px'));
-  assert.ok(css.includes('flex-direction:column!important;flex-wrap:nowrap!important'));
+  const frame = css.split('/* atlas-unified-desktop-rail-frame:begin */')[1].split('/* atlas-unified-desktop-rail-frame:end */')[0];
+  const sharedRail = frame.match(/:is\(\.app-shell > \.sidebar, \.site-chrome\)\{([^}]+)\}/)[1];
+  assert.ok(sharedRail.includes('position:fixed!important;inset:0 auto 0 0;'));
+  assert.ok(sharedRail.includes('width:var(--atlas-desktop-rail-width)!important'));
+  assert.match(frame,/--atlas-desktop-rail-width:242px/);
+  assert.match(frame,/--atlas-desktop-rail-width:215px/);
+  assert.ok(sharedRail.includes('flex-direction:column!important'));
+  assert.ok(sharedRail.includes('flex-wrap:nowrap!important'));
   assert.ok(css.includes('.site-chrome .site-chrome__links a[aria-current]'));
   assert.ok(css.includes('body:has(.site-chrome){padding-left:224px}'));
   assert.ok(css.includes('.games-header__inner{justify-content:flex-end}'));
