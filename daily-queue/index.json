@@ -801,6 +801,22 @@
         "terms": 2,
         "corrections": 1
       }
+    },
+    {
+      "path": "daily-queue/batches/2026-12-26-atlas-daily-20261226-145056z-source-review-a.json",
+      "sha256": "e757f69920d545b3856024aa67fd75115dbb48587cd936f67c8dcfe4d670004d",
+      "batch_id": "atlas-daily-20261226-145056z-source-review-a",
+      "local_date": "2026-12-26",
+      "collected_at": "2026-12-26T14:50:56Z",
+      "coverage_start": "2026-12-25T12:55:41Z",
+      "coverage_end": "2026-12-26T14:50:56Z",
+      "coverage_status": "partial",
+      "counts": {
+        "news": 10,
+        "technologies": 3,
+        "terms": 2,
+        "corrections": 0
+      }
     }
   ],
   "last_successful_coverage_end": null,
