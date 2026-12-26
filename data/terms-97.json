@@ -1,0 +1,41 @@
+[
+  {
+    "id": "MLD-1427",
+    "term": "RSI lift",
+    "definition": "In RSIBench, the final evolved agent harness score on held-out tasks minus the initial harness score on those same tasks, with model weights fixed.",
+    "topic": "Agent evaluation and safety",
+    "example": "An unchanged model scores 40% on a sealed task set using its original harness and 46% using the evolved harness: RSI lift is +6 percentage points.",
+    "caveat": "Benchmark-specific: depends on initial harness, task mix, sampling and compute budget. Positive lift is not evidence of weight self-improvement, unbounded intelligence growth or safety. Repeated access to held-out tasks compromises the test.",
+    "aliases": [
+      "Recursive self-improvement lift"
+    ],
+    "tags": [
+      "AI",
+      "LLM",
+      "Agents",
+      "Evaluation",
+      "Safety"
+    ],
+    "stages": [
+      "Research",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-1379",
+      "MLD-0041",
+      "MLD-0002"
+    ],
+    "reference_url": "https://arxiv.org/abs/2612.41450",
+    "source_ids": [
+      "RSIBENCH-ZHANG-2026",
+      "RSIBENCH-PROJECT-2026"
+    ],
+    "level": "Intermediate",
+    "notes": "Emerging metric defined in RSIBench, submitted December 24, 2026. Primary paper and project protocol reviewed December 26; no independent replication.",
+    "related": [
+      "Agent harness",
+      "Agent evaluation",
+      "Ablation study"
+    ]
+  }
+]

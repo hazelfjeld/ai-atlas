@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 309,
-    "terms": 1426,
+    "terms": 1427,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -866,6 +866,13 @@
         "sha256": "571d0e0a772da59f7124a26e73ca819ee9694cfd144eb2b48439497da15616f8",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-97.json",
+        "bytes": 1431,
+        "sha256": "c46e15570d36b6fc49b7a6ca9c37f830e92e9b6ca48c910089fe022bba7628f6",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -877,8 +884,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 69967,
-      "sha256": "0d564abc7239a31a2516cbd381503b648abfc110997f85151eb7fa9810742f5d"
+      "bytes": 70531,
+      "sha256": "00963d1e868815eb663c930f3a9513c55cea90a2193056170617abfb447cf6ce"
     },
     {
       "path": "data/technology-sources.json",
@@ -933,10 +940,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1426,
-    "linked_term_count": 1426,
-    "detailed_page_count": 138,
-    "editorially_reviewed_guide_count": 138,
+    "imported_term_count": 1427,
+    "linked_term_count": 1427,
+    "detailed_page_count": 139,
+    "editorially_reviewed_guide_count": 139,
     "reviewed_on": "2026-12-26",
     "page_manifest": "terms/manifest.json"
   },
@@ -1585,6 +1592,13 @@
         "date_added": "2026-12-26",
         "source_checked_on": "2026-12-26",
         "review_scope": "December 26 collector batch independently matched 39005 UTF-8 bytes and SHA-256. All 1425 canonical records and aliases screened. SciPy and Joe\u2013Kuo primary implementation references checked; established method, not new research. Pending production verification."
+      },
+      {
+        "id": "MLD-1427",
+        "source_proposal_id": "term-proposal:rsi-lift:2612.41450",
+        "date_added": "2026-12-26",
+        "source_checked_on": "2026-12-26",
+        "review_scope": "December 26 collector batch independently matched 39005 UTF-8 bytes and SHA-256; all 1426 canonical names and aliases screened. Primary preprint and author project protocol reviewed. Benchmark-specific metric; no independent replication. Pending production verification."
       }
     ]
   }

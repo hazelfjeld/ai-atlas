@@ -6594,5 +6594,48 @@
         "https://web.maths.unsw.edu.au/~fkuo/sobol/"
       ]
     ]
+  },
+  "MLD-1427": {
+    "reviewed_on": "2026-12-26",
+    "prerequisites": [
+      "MLD-1379",
+      "MLD-0041"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "RSI lift quantifies whether an evolved agent harness performs better than the original on tasks not used to select revisions. It measures system-level changes around a fixed model, not changes to its parameters."
+      ],
+      [
+        "How it works",
+        "Freeze model weights and baseline harness, reserve a sealed evaluation split, and select revisions only on training tasks. In RSIBench the final and initial harnesses are evaluated on the held-out set; subtract the initial task-weighted score from the final score."
+      ],
+      [
+        "When to use it",
+        "Use when investigating recursive harness improvement or comparing adaptation procedures. Keep task weighting and evaluation protocol comparable and report per-domain scores as well as the aggregate."
+      ],
+      [
+        "Worked example",
+        "Suppose both harnesses have the same task weights and evaluate the same held-out tasks. A baseline score of 0.40 and final score of 0.46 imply 100 × (0.46 − 0.40) = +6 percentage points, not a 6% relative increase. This is an illustrative calculation."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "A stronger initial harness may leave less room for gain. Reusing sealed tasks for selection causes leakage. Positive aggregate lift can coexist with domain regressions and higher costs. The metric cannot establish safety, unrestricted recursive improvement, or changes in model intelligence."
+      ],
+      [
+        "How to evaluate",
+        "Compare with a fixed harness and budget-matched alternatives. Keep sealed tasks inaccessible during revision; use repeated trials, paired task-level uncertainty estimates, per-domain outcomes, costs and separate safety evaluation. RSIBench uses three attempts per held-out task; this is a protocol choice, not a universal requirement."
+      ]
+    ],
+    "citations": [
+      [
+        "RSIBench primary preprint",
+        "https://arxiv.org/abs/2612.41450"
+      ],
+      [
+        "RSIBench project protocol",
+        "https://rsigym.org/"
+      ]
+    ]
   }
 }
