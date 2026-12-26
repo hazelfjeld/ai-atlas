@@ -1622,5 +1622,19 @@
     "url": "https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli/",
     "kind": "Primary product release note",
     "review_status": "Reviewed 2026-12-25; implementation scope and limitations checked; not independent replication"
+  },
+  {
+    "id": "EDA-L2D-2026",
+    "title": "Learning to Defer under Expert Drift",
+    "url": "https://arxiv.org/abs/2611.26440",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-26 via indexed paper text; direct arXiv unavailable; no independent replication"
+  },
+  {
+    "id": "SEER-2026",
+    "title": "Seer: Guiding Small Deep-Research Agents with Shared Decision Models",
+    "url": "https://arxiv.org/abs/2611.26423",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-26 via indexed paper text; direct arXiv unavailable; no independent replication"
   }
 ]

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-26",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-26T06:32:57Z",
+  "coverage": {
+    "start": "2026-12-26T06:32:57Z",
+    "end": "2026-12-26T06:32:57Z",
+    "status": "partial",
+    "note": "Catalog-only publication of two previously deferred November 22 concepts. No December 26 news collection was performed. No news does not establish that nothing happened.",
+    "sources_checked": [
+      {
+        "url": "https://aipod.dev/papers/2611-26440v1",
+        "publisher": "Indexed copy of research authors’ preprint",
+        "type": "primary research text via index",
+        "status": "success",
+        "checked_at": "2026-12-26T06:32:57Z",
+        "method": "Reviewed indexed abstract or method excerpts; no independent replication."
+      },
+      {
+        "url": "https://arxiv.cnoctave.top/pdf/2611.26423#page=5",
+        "publisher": "Indexed copy of research authors’ preprint",
+        "type": "primary research text via index",
+        "status": "success",
+        "checked_at": "2026-12-26T06:32:57Z",
+        "method": "Reviewed indexed abstract or method excerpts; no independent replication."
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://arxiv.org/abs/2611.26440",
+        "error": "Direct arXiv retrieval unavailable; indexed preprint text reviewed instead.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-26T06:32:57Z"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.26423",
+        "error": "Direct arXiv retrieval unavailable; indexed preprint text reviewed instead.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-26T06:32:57Z"
+      }
+    ]
+  },
+  "tldr": [
+    "Atlas adds expert drift and tool-response simulation, with examples, limitations and linked educational guides.",
+    "This catalog-only edition does not constitute a December 26 news collection."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1422",
+      "title": "Expert drift",
+      "summary": "A change over time in the accuracy or consistency of a human expert, which can affect whether a machine learning system should defer a decision to that expert.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "Safety"
+      ],
+      "why_it_matters": "An image-labeling workflow observes verified reviewer accuracy decline during a shift and routes difficult cases to a second reviewer rather than automatically assuming the first reviewer is always more reliable.",
+      "caveat": "Outcomes may be delayed, biased or missing because only deferred examples receive expert labels. Reliability estimates must not silently bypass mandatory human oversight.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/2611.26440",
+      "discovered_at": "2026-11-22T14:24:19.807Z",
+      "added_to_atlas_at": "2026-12-26T06:32:57Z",
+      "catalog_path": "terms/MLD-1422-expert-drift.html",
+      "source_record_id": "term-proposal:expert-drift:2026-11-22"
+    },
+    {
+      "id": "MLD-1423",
+      "title": "Tool-response simulation",
+      "summary": "Predicting a possible response to an agent tool call without executing the actual call, in order to compare candidate actions during planning.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "LLM",
+        "SLM"
+      ],
+      "why_it_matters": "A research agent estimates the likely results of several search queries and executes the most promising query before using any retrieved evidence.",
+      "caveat": "A predicted response is not retrieved evidence. Errors may compound during simulated planning, and local simulation consumes compute and can add latency.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/2611.26423",
+      "discovered_at": "2026-11-22T14:24:19.807Z",
+      "added_to_atlas_at": "2026-12-26T06:32:57Z",
+      "catalog_path": "terms/MLD-1423-tool-response-simulation.html",
+      "source_record_id": "term-proposal:tool-response-simulation:2026-11-22"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

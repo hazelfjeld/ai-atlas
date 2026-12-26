@@ -8673,6 +8673,55 @@
       "production_workflow_run_id": 51896851039,
       "githack_workflow_run_id": 51896851035,
       "verification_scope": "Exact main 7febc855ef2d9ceed0b6fd5a3c5f0f314fe220f8 passed Cloudflare workflow 51896851039 (production job 160454789151): 761 verified HTTP files per hostname on three hostnames and 9,305 PASS log entries. Catalog/GitHack workflow 51896851035 passed; job 160451070274 explicitly verified December 25 v6 and both concept pages. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "d9a02b055922263cd2623bc445366d6d44a9e277",
+      "source_batch_path": "daily-queue/batches/2026-11-22-atlas-daily-20261122-primary-reviewed-bounded-0820ct-a.json",
+      "source_batch_sha256": "1cb4ba6667df152a5bf91909fc619f377210516482a5e23e92d9f85656fcac63",
+      "source_batch_bytes": 40859,
+      "batch_id": "catalog-publication-20261226-expert-drift-tool-simulation",
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261122-primary-reviewed-bounded-0820ct-a",
+      "edition_date": "2026-12-26",
+      "validation_result": "independent_sha256_indexed_primary_paper_text_canonical_alias_screen",
+      "status": "two_terms_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-26-v1",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:expert-drift:2026-11-22",
+        "term-proposal:tool-response-simulation:2026-11-22"
+      ],
+      "accepted_term_ids": [
+        "MLD-1422",
+        "MLD-1423"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 2,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "November 22 source batch 40859 UTF-8 bytes and SHA-256 independently matched. Primary paper text available via indexed copies; direct arXiv retrieval failed. Distinct names and aliases screened across 1421 records. No independent replication. Risk-calibrated deferral and remaining proposals stay pending.",
+      "publication_history": [
+        {
+          "edition": "2026-12-26-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-26T06:32:57Z",
+          "note": "Candidate SHA-256 3b4c21bd3a26d82d8c4a144125dab7ecb045bad2f605b5be91502298145652e0"
+        }
+      ]
     }
   ]
 }

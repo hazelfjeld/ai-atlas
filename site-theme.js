@@ -495,8 +495,19 @@ function focusSharedDesktopRail() {
   const fallback = document.querySelector('.site-chrome__brand') ||
     document.querySelector('#sidebar .brand') ||
     document.querySelector('#navigation a');
-  [candidate, fallback].find(node => node?.getClientRects?.().length)
-    ?.focus({preventScroll:true});
+  const target = [candidate, fallback].find(node => node?.getClientRects?.().length);
+  if (!target) return;
+  target.focus({preventScroll:true});
+  // A visible element can still be clipped by a scrolled desktop rail. Reveal
+  // it in that rail only; never scroll the reading workspace on drawer handoff.
+  const rail = target.closest?.('nav.site-chrome, #sidebar');
+  if (!rail?.getBoundingClientRect || !target.getBoundingClientRect) return;
+  const frame = rail.getBoundingClientRect();
+  const bounds = target.getBoundingClientRect();
+  const top = frame.top + rail.clientTop + 4;
+  const bottom = frame.top + rail.clientTop + rail.clientHeight - 4;
+  if (bounds.top < top) rail.scrollTop += bounds.top - top;
+  else if (bounds.bottom > bottom) rail.scrollTop += bounds.bottom - bottom;
 }
 
 // Close a native shared drawer and release its background immediately, rather
@@ -983,7 +994,7 @@ function syncSharedRailCount(link, count, label, badge = null, unit = 'catalog r
 function syncSharedNativeCatalogCounts(primary) {
   if (!primary || typeof primary.querySelectorAll !== 'function') return;
   /* atlas-native-catalog-counts:begin */
-  const counts = {"index.html#/dictionary":1421,"index.html#/technologies":309,"index.html#/safety":10,"index.html#/papers":30,"research.html":30};
+  const counts = {"index.html#/dictionary":1423,"index.html#/technologies":309,"index.html#/safety":10,"index.html#/papers":30,"research.html":30};
   /* atlas-native-catalog-counts:end */
   for (const link of primary.querySelectorAll('a[href]')) {
     const route = link.getAttribute('href').replace(/^\.\.\//, '');
