@@ -8544,6 +8544,58 @@
       "production_workflow_run_id": 51857602156,
       "githack_workflow_run_id": 51857602087,
       "verification_scope": "Exact main d116d3ea304338df46a18800148995c554613ef2 passed Cloudflare workflow 51857602156 (production job 160330110324): 753 verified HTTP files per hostname on three hostnames and 9,305 PASS log entries. Catalog/GitHack workflow 51857602087 passed; job 160325031751 explicitly verified December 25 v4 and both concept pages. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "batch_id": "catalog-publication-20261225-lhs-ror-span-pooling",
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261225-145541z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "de0d5664f7387a1f9deaab221d3ac84b89845b13",
+      "source_batch_path": "daily-queue/batches/2026-12-25-atlas-daily-20261225-145541z-source-review-a.json",
+      "source_batch_sha256": "5011e85fd0ce7cf3632b37f2c1bc1e31fa87323f74cff08b655dd639ccc1e968",
+      "source_batch_bytes": 35091,
+      "edition_date": "2026-12-25",
+      "validation_result": "independent_sha256_primary_source_review_canonical_alias_screen",
+      "status": "two_terms_one_technology_update_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-25-v5",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:latin-hypercube-sampling",
+        "term-proposal:reader-outcome-rewards:2612.37771",
+        "tech-proposal:llama.cpp:b13699"
+      ],
+      "accepted_term_ids": [
+        "MLD-1418",
+        "MLD-1419"
+      ],
+      "accepted_technology_ids": [
+        "TECH-0148"
+      ],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 2,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 1
+      },
+      "review_notes": "Original December 25 batch SHA-256 and 35091 bytes matched. Full canonical alias screen across 1417 terms. Source evidence reviewed; no independent benchmark. Preserve existing TECHNOLOGY ID and additive release history. Rebase on revision 4 certification before merge.",
+      "publication_history": [
+        {
+          "edition": "2026-12-25-v5",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-25T20:29:06Z",
+          "note": "Candidate SHA-256 fc10678aa8b4824a438b66bf6c4fa85be44694037967b6c2fa5e9a48fcf4bced (44005 bytes)."
+        }
+      ]
     }
   ]
 }

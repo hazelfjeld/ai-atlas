@@ -85,7 +85,7 @@ test('hidden or absent current rail link falls back to a visible brand', () => {
   });
   assert.deepEqual(seen, ['visible-brand']);
   seen.length = 0;
-  run({ '#sidebar .brand': node('discover-brand', seen) });
+  run({ '#sidebar .brand': node('discover-brand', seen), '#navigation a': node('discover-first-link', seen) });
   assert.deepEqual(seen, ['discover-brand']);
 });
 

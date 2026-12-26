@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 309,
-    "terms": 1417,
+    "terms": 1419,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -824,6 +824,13 @@
         "sha256": "9678ef18963f508f94b4f54f5d93286d1d29183f0ba29396fe7a0c0cff8fb996",
         "kind": "terms",
         "count": 2
+      },
+      {
+        "path": "data/terms-91.json",
+        "bytes": 2806,
+        "sha256": "3901ec36a5e6dd7cc22c5b109e9c0a0594d7f1726dfe70df3dbbf509c4700ec4",
+        "kind": "terms",
+        "count": 2
       }
     ]
   },
@@ -835,8 +842,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 66497,
-      "sha256": "71b150a9756c713cdc7dd460431e60463f7f341697946b4a99672654da1348be"
+      "bytes": 67107,
+      "sha256": "adc22dd115deb11fed67954d94ecf8d9377b51f2ebfd5d2582099018e75398cf"
     },
     {
       "path": "data/technology-sources.json",
@@ -891,10 +898,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1417,
-    "linked_term_count": 1417,
-    "detailed_page_count": 129,
-    "editorially_reviewed_guide_count": 129,
+    "imported_term_count": 1419,
+    "linked_term_count": 1419,
+    "detailed_page_count": 131,
+    "editorially_reviewed_guide_count": 131,
     "reviewed_on": "2026-12-25",
     "page_manifest": "terms/manifest.json"
   },
@@ -1480,6 +1487,20 @@
         "date_added": "2026-12-25",
         "source_checked_on": "2026-12-25",
         "review_scope": "Original collector batch SHA-256 and 37775 UTF-8 bytes matched; canonical names and aliases checked; primary source reviewed; pending production verification."
+      },
+      {
+        "id": "MLD-1418",
+        "source_proposal_id": "term-proposal:latin-hypercube-sampling",
+        "date_added": "2026-12-25",
+        "source_checked_on": "2026-12-25",
+        "review_scope": "Original December 25 collector SHA-256 and 35091 UTF-8 bytes independently matched; 1417 canonical names and aliases screened. Primary source checked; no independent empirical replication. Pending generation and production verification."
+      },
+      {
+        "id": "MLD-1419",
+        "source_proposal_id": "term-proposal:reader-outcome-rewards:2612.37771",
+        "date_added": "2026-12-25",
+        "source_checked_on": "2026-12-25",
+        "review_scope": "Original December 25 collector SHA-256 and 35091 UTF-8 bytes independently matched; 1417 canonical names and aliases screened. Primary source checked; no independent empirical replication. Pending generation and production verification."
       }
     ]
   }

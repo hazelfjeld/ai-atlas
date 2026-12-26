@@ -483,6 +483,7 @@ function focusSharedDesktopRail() {
   // Query the shared navigation landmarks, not an incomplete list of groups.
   const destination = document.querySelector('nav.site-chrome a[aria-current], #sidebar a[aria-current]') ||
     document.querySelector('.site-chrome__brand') ||
+    document.querySelector('#sidebar .brand') ||
     document.querySelector('#navigation a');
   // A user may have collapsed More before rotating to mobile. The active link
   // retains aria-current but is not focusable inside a closed <details>.
@@ -968,7 +969,7 @@ if (typeof window !== 'undefined' && window.addEventListener) {
 function syncSharedNativeCatalogCounts(primary) {
   if (!primary || typeof primary.querySelectorAll !== 'function') return;
   /* atlas-native-catalog-counts:begin */
-  const counts = {"index.html#/dictionary":1417,"index.html#/technologies":309,"index.html#/safety":10,"index.html#/papers":30,"research.html":30};
+  const counts = {"index.html#/dictionary":1419,"index.html#/technologies":309,"index.html#/safety":10,"index.html#/papers":30,"research.html":30};
   /* atlas-native-catalog-counts:end */
   for (const link of primary.querySelectorAll('a[href]')) {
     const route = link.getAttribute('href').replace(/^\.\.\//, '');

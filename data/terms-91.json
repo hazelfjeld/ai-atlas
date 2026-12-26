@@ -1,0 +1,80 @@
+[
+  {
+    "id": "MLD-1418",
+    "term": "Latin hypercube sampling",
+    "definition": "An experimental design that covers equal-probability strata in every individual input dimension, using one sample per stratum.",
+    "topic": "Statistics and experimental design",
+    "example": "Choose ten learning-rate and dropout configurations with ten distinct strata per variable, instead of testing a hundred combinations on a 10 by 10 grid.",
+    "caveat": "Marginal stratification does not guarantee joint coverage or better downstream optimization. Correlated inputs and categorical choices need additional care.",
+    "level": "Intermediate",
+    "reference_url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.qmc.LatinHypercube.html",
+    "notes": "New to Atlas, not a new method. The SciPy documentation identifies the 1979 McKay, Beckman and Conover design. Source checked December 25, 2026.",
+    "aliases": [
+      "Latin hypercube design",
+      "LHS"
+    ],
+    "tags": [
+      "ML",
+      "DL",
+      "Statistics"
+    ],
+    "stages": [
+      "Research",
+      "Evaluation",
+      "Training"
+    ],
+    "related_ids": [
+      "MLD-0535",
+      "MLD-0770",
+      "MLD-1298"
+    ],
+    "source_ids": [
+      "LHS-SCIPY-2026"
+    ],
+    "related": [
+      "Hyperparameter optimization",
+      "Monte Carlo estimation",
+      "Variance"
+    ]
+  },
+  {
+    "id": "MLD-1419",
+    "term": "Reader outcome rewards",
+    "definition": "A post-training reward that measures whether a separate reader can use a long-form forecast or explanation to answer verifiable questions about outcomes.",
+    "topic": "Language-model training and adaptation",
+    "example": "A writer forecasts likely consequences of a policy choice. A reader answers measurable outcome questions using the forecast; agreement with observed outcomes supplies the writer reward.",
+    "caveat": "The signal depends on question selection, reader competence, access to outcome labels and prevention of information leakage. Correct reader answers do not establish causal accuracy or decision quality.",
+    "level": "Advanced",
+    "reference_url": "https://arxiv.org/abs/2612.37771",
+    "notes": "New to Atlas. Named in Decision Assistants, first submitted December 22, 2026. Abstract reviewed December 25; reported results not independently reproduced.",
+    "aliases": [
+      "ROR"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "LLM",
+      "Evaluation"
+    ],
+    "stages": [
+      "Training",
+      "Evaluation",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0441",
+      "MLD-0856",
+      "MLD-1040",
+      "MLD-0660"
+    ],
+    "source_ids": [
+      "ROR-GOEL-2026"
+    ],
+    "related": [
+      "Forecasting",
+      "Outcome reward model",
+      "Reward model",
+      "LLM-as-a-judge"
+    ]
+  }
+]

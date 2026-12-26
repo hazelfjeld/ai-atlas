@@ -6235,5 +6235,86 @@
         "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite"
       ]
     ]
+  },
+  "MLD-1418": {
+    "reviewed_on": "2026-12-25",
+    "prerequisites": [
+      "MLD-0535",
+      "MLD-0770",
+      "MLD-1298"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Latin hypercube sampling spreads a finite experimental budget across the marginal range of every input. Unlike a complete factorial grid, it does not enumerate every combination of intervals."
+      ],
+      [
+        "How it works",
+        "For n points and d variables, split each normalized coordinate into n equal-width intervals. Independently permute the n stratum indices for each coordinate, sample within each interval and pair the coordinates by row. An inverse marginal CDF maps uniform points to the desired marginal distribution."
+      ],
+      [
+        "When to use it",
+        "Use a Latin hypercube as an initial design for expensive black-box evaluations, sensitivity analysis or hyperparameter search when each continuous input should receive marginal coverage. Choose ranges and distributions before sampling."
+      ],
+      [
+        "Worked example",
+        "For four trials of two normalized variables, take x values 0.125, 0.375, 0.625, 0.875 and y values 0.625, 0.125, 0.875, 0.375. Each dimension covers four distinct quartiles using only four experiments; a full 4 by 4 grid would require sixteen. Scale learning rate in log space if appropriate."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Marginal balance can miss interactions or leave large holes in multidimensional space. The SciPy documentation describes strong integration benefits for nearly additive functions, not a universal optimization guarantee. Dependence constraints and categorical variables require adapted designs."
+      ],
+      [
+        "How to evaluate",
+        "Compare against equal-budget random and grid search or scrambled Sobol designs. Check marginal occupancy and joint discrepancy, record random seeds, and compare held-out performance or estimation error across repetitions rather than cherry-picking the best trial."
+      ]
+    ],
+    "citations": [
+      [
+        "SciPy LatinHypercube documentation",
+        "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.qmc.LatinHypercube.html"
+      ]
+    ]
+  },
+  "MLD-1419": {
+    "reviewed_on": "2026-12-25",
+    "prerequisites": [
+      "MLD-0441",
+      "MLD-0856",
+      "MLD-1040",
+      "MLD-0660"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Reader outcome rewards evaluate a writer indirectly through a reader. The writer produces a free-form forecast; the reader converts it into answers to specific forecasting questions whose outcomes can later be checked."
+      ],
+      [
+        "How it works",
+        "Supply a decision context and ask the writer to predict consequences. A separate reader model receives the prediction and answers outcome questions. Score those answers against known outcomes, then use the score as supervision for post-training the writer."
+      ],
+      [
+        "When to use it",
+        "Consider this approach when outcomes are measurable but the forecast itself has no unique correct wording. The December 22 Decision Assistants preprint uses this setup to train long-form consequence predictions."
+      ],
+      [
+        "Worked example",
+        "Suppose a writer forecasts three measurable consequences of a policy. A reader correctly answers two of three equally weighted outcome questions after reading the forecast. An illustrative reward is 2/3; this example is a simplified scoring rule, not a claim about the paper’s exact implementation."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The reader can be strong or weak for reasons unrelated to the forecast. Questions can omit important outcomes, reward shortcut cues, or leak future information. Retrospective predictive accuracy does not guarantee causal understanding or a wise decision."
+      ],
+      [
+        "How to evaluate",
+        "Separate training and held-out events by time, compare readers with and without the forecast, and test more than one reader model. Report outcome accuracy, calibration, forecast length and performance under changed question sets. Check for leakage and examine important outcomes the questions do not cover."
+      ]
+    ],
+    "citations": [
+      [
+        "Decision Assistants",
+        "https://arxiv.org/abs/2612.37771"
+      ]
+    ]
   }
 }

@@ -2201,7 +2201,7 @@
   },
   "MLD-0441": {
     "path": "terms/MLD-0441-forecasting.html",
-    "sha256": "e33c866ad433b845168fde6326c39aba40278036886a5fea10dde53510c86c86",
+    "sha256": "0c732d3448bd119a65cb015afd34a4bd3b725522969ef7df76dfdb47c712b322",
     "expanded": false
   },
   "MLD-0442": {
@@ -2671,7 +2671,7 @@
   },
   "MLD-0535": {
     "path": "terms/MLD-0535-hyperparameter-optimization.html",
-    "sha256": "986a51397f0f2e093acb7148ad3312f39249a0e1ab97e642b82390787054be74",
+    "sha256": "03c398bf3ce0a7c8155d64c3ea599f07f2284523ee4a73a45760c7155f33f6d5",
     "expanded": false
   },
   "MLD-0536": {
@@ -3296,7 +3296,7 @@
   },
   "MLD-0660": {
     "path": "terms/MLD-0660-llm-as-a-judge.html",
-    "sha256": "335035d910ddc53811e4bc7b073022556e8e1468b3ccd8fc6b0071ef5ef23dc5",
+    "sha256": "bfbd6bcd843b9ad6741ba8d5701880b15df8b3f1e11720fa8e4cf8b0035d09c1",
     "expanded": false
   },
   "MLD-0661": {
@@ -3846,7 +3846,7 @@
   },
   "MLD-0770": {
     "path": "terms/MLD-0770-monte-carlo-estimation.html",
-    "sha256": "5df61caaded2f0641b28b4d0f35801ea5b828e73e353e70f496d97c9330aeeff",
+    "sha256": "7090147d7585fbbdab6d7629687c6cef151183528598d83e747a1930d1768e91",
     "expanded": false
   },
   "MLD-0771": {
@@ -4276,7 +4276,7 @@
   },
   "MLD-0856": {
     "path": "terms/MLD-0856-outcome-reward-model.html",
-    "sha256": "2903bd62329cd86bbaebee664fc4461333e60122a203d521aa1cbd491fce79b6",
+    "sha256": "cfc6611aae3d8361f7c43382cbe84999ab6ba69e580a87d4f5fbbfd40fd56ad2",
     "expanded": false
   },
   "MLD-0857": {
@@ -5196,7 +5196,7 @@
   },
   "MLD-1040": {
     "path": "terms/MLD-1040-reward-model.html",
-    "sha256": "0ae88ddd5fdc6e378780094de4f0fe05899c1a817bf1fde1dd0f91793b5dffda",
+    "sha256": "abe8d4efb668a1f531e592de78aba45c6e33e031d6d26d104705d579a2dfcefc",
     "expanded": true
   },
   "MLD-1041": {
@@ -6486,7 +6486,7 @@
   },
   "MLD-1298": {
     "path": "terms/MLD-1298-variance.html",
-    "sha256": "b1991f8828bd6f0a96635ea7ac89960a91d20cf16563be43143a8e5ec6941e10",
+    "sha256": "9840a7edd75d705d492d5de53d77c22b1c0d441e7d5421b9aba4a137dc25f2b3",
     "expanded": false
   },
   "MLD-1299": {
@@ -7082,6 +7082,16 @@
   "MLD-1417": {
     "path": "terms/MLD-1417-llm-object-notation.html",
     "sha256": "5d373042c05e62271c672dd09e1d1f1804ad2e4735faa8da27f52331c946daef",
+    "expanded": true
+  },
+  "MLD-1418": {
+    "path": "terms/MLD-1418-latin-hypercube-sampling.html",
+    "sha256": "4002bbe9e5a37c2aa3ca1918869a5091368e02b74e930c1f29eee1eb48d0f82f",
+    "expanded": true
+  },
+  "MLD-1419": {
+    "path": "terms/MLD-1419-reader-outcome-rewards.html",
+    "sha256": "505eeaaffbfbb7fa56f14b54fd0ed6668205ff49204ccd3be7613c5704372654",
     "expanded": true
   }
 }
