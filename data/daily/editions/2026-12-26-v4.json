@@ -1,0 +1,850 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-26",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-26T18:28:27Z",
+  "coverage": {
+    "start": "2026-12-25T12:55:41Z",
+    "end": "2026-12-26T14:50:56Z",
+    "status": "partial",
+    "note": "Bounded 24-hour collection with overlap from last attempted collection; no successful cutoff exists. Dec 23-24 announcements marked catch-up; Dec 24 arXiv submissions listed Dec 25. Run-start timestamps, not individual request completion times. The ten story sources were independently checked; the four arXiv abstracts show Dec 24 submission and the collector recorded Dec 25 listing dates. Prior Atlas-only terms are preserved. The Guardian survey remains pending primary evidence. Catalog-only revision 4 integrates Corrective Prefix Attention from the previously reviewed November 24 queue; no new news collection or change to the coverage window. This unpublished candidate also integrates Sobol sequence from the December 26 queue.",
+    "sources_checked": [
+      {
+        "url": "https://aipod.dev/papers/2611-26440v1",
+        "publisher": "Indexed copy of research authors’ preprint",
+        "type": "primary research text via index",
+        "status": "success",
+        "checked_at": "2026-12-26T06:32:57Z",
+        "method": "Reviewed indexed abstract or method excerpts; no independent replication."
+      },
+      {
+        "url": "https://arxiv.cnoctave.top/pdf/2611.26423#page=5",
+        "publisher": "Indexed copy of research authors’ preprint",
+        "type": "primary research text via index",
+        "status": "success",
+        "checked_at": "2026-12-26T06:32:57Z",
+        "method": "Reviewed indexed abstract or method excerpts; no independent replication."
+      },
+      {
+        "url": "https://arxiv.cnoctave.top/pdf/2611.26438#page=6",
+        "publisher": "Indexed copy of research authors’ preprint",
+        "type": "primary research text via index",
+        "status": "success",
+        "checked_at": "2026-12-26T09:29:05Z",
+        "method": "Reviewed indexed abstract, act-or-ask mechanism and round-wise risk theorem; no independent replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.41432",
+        "publisher": "Research authors / arXiv",
+        "type": "primary preprint",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.41450",
+        "publisher": "Research authors / arXiv",
+        "type": "primary preprint",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://rsigym.org/",
+        "publisher": "RSIBench authors",
+        "type": "project documentation",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.41435",
+        "publisher": "Research authors / arXiv",
+        "type": "primary preprint",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.41434",
+        "publisher": "Research authors / arXiv",
+        "type": "primary preprint",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+        "publisher": "inclusionAI",
+        "type": "model card",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main",
+        "publisher": "inclusionAI",
+        "type": "repository history",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+        "publisher": "vLLM project",
+        "type": "release notes",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+        "publisher": "ggml-org",
+        "type": "release notes",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://github.com/gufo-org/gufo/releases/tag/v0.45.0",
+        "publisher": "Gufo project",
+        "type": "release notes",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://gufo.blog/docs/0.45.0/install",
+        "publisher": "Gufo project",
+        "type": "official documentation",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+        "publisher": "Cohere",
+        "type": "official announcement",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+        "publisher": "Z.ai",
+        "type": "repository history",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://huggingface.co/zai-org/GLM-5.4",
+        "publisher": "Z.ai",
+        "type": "model card",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://docs.z.ai/guides/llm/glm-5.4?check=20261124",
+        "publisher": "Z.ai",
+        "type": "official documentation",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.qmc.Sobol.html",
+        "publisher": "SciPy",
+        "type": "official implementation documentation",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://web.maths.unsw.edu.au/~fkuo/sobol/",
+        "publisher": "Joe and Kuo / UNSW",
+        "type": "author implementation and references",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "publisher": "arXiv",
+        "type": "category listing",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/recent",
+        "publisher": "arXiv",
+        "type": "category listing",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.RO/recent",
+        "publisher": "arXiv",
+        "type": "category listing",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.SD/recent",
+        "publisher": "arXiv",
+        "type": "category listing",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CV/recent",
+        "publisher": "arXiv",
+        "type": "category listing",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://huggingface.co/blog",
+        "publisher": "Hugging Face",
+        "type": "blog index",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://openai.com/news/",
+        "publisher": "OpenAI",
+        "type": "news index",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://www.anthropic.com/news",
+        "publisher": "Anthropic",
+        "type": "news index",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://deepmind.google/blog/",
+        "publisher": "Google DeepMind",
+        "type": "news index",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+        "publisher": "The Guardian",
+        "type": "independent reporting",
+        "status": "success",
+        "checked_at": "2026-12-26T14:50:56Z",
+        "method": "Opened public source or listing; claims limited to available evidence. Run-start timestamp. Collector evidence; publisher separately reviewed the ten primary story sources and model repository histories."
+      },
+      {
+        "url": "https://arxiv.cnoctave.top/pdf/2611.31112#page=2",
+        "publisher": "Indexed copy of research authors’ preprint",
+        "type": "primary research text via index",
+        "status": "success",
+        "checked_at": "2026-12-26T13:22:21Z",
+        "method": "Reviewed indexed abstract and method excerpt; no independent replication."
+      },
+      {
+        "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.qmc.Sobol.html",
+        "publisher": "SciPy",
+        "type": "official implementation documentation",
+        "status": "success",
+        "checked_at": "2026-12-26T18:28:27Z",
+        "method": "Reviewed implementation and limitations; established method."
+      },
+      {
+        "url": "https://web.maths.unsw.edu.au/~fkuo/sobol/",
+        "publisher": "Joe and Kuo / UNSW",
+        "type": "author implementation and references",
+        "status": "success",
+        "checked_at": "2026-12-26T18:28:27Z",
+        "method": "Reviewed implementation and limitations; established method."
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://arxiv.org/abs/2611.26440",
+        "error": "Direct arXiv retrieval unavailable; indexed preprint text reviewed instead.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-26T06:32:57Z"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.26423",
+        "error": "Direct arXiv retrieval unavailable; indexed preprint text reviewed instead.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-26T06:32:57Z"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.26438",
+        "error": "Direct arXiv retrieval unavailable; indexed preprint text reviewed instead.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-26T09:29:05Z"
+      },
+      {
+        "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=1",
+        "error": "Metadata API inaccessible; category listings sampled instead.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-26T14:50:56Z"
+      },
+      {
+        "url": "https://github.com/hazelfjeld/ai-atlas/blob/main/data/daily/sources.json",
+        "error": "Guessed registry path returned 404; recovered actual data/sources.json and data/source-health.json.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-26T14:50:56Z"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.31112",
+        "error": "Direct arXiv retrieval unavailable; indexed preprint text reviewed instead.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-26T13:22:21Z"
+      }
+    ]
+  },
+  "tldr": [
+    "Four new preprints cover written transformer weights, agent harness improvement, persistent research and dexterous robot policies; results are author-reported.",
+    "Serving and multimodal model updates, plus the completed Cohere–Aleph Alpha combination, round out this partial collection. Five Atlas concepts are included, adding Corrective Prefix Attention and Sobol sequence; no additional news was collected."
+  ],
+  "news": [
+    {
+      "id": "ai-news-arxiv-2612-41432",
+      "title": "LLM-written weights solve algorithmic tasks in a repeated transformer block",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Optimization",
+        "Architecture"
+      ],
+      "summary": "Researchers asked a language model to construct the parameters for one algorithm step, then reused that transformer block for as many iterations as the input required. On the authors' Maze-Hard tests the 20,000-weight construction solved every maze, versus none for the gradient-trained comparison.",
+      "why_it_matters": "Provides known algorithmic solutions for studying optimization failures and length generalization.",
+      "caveat": "Constructed tasks with known algorithms, not general language-model pretraining; no independent replication.",
+      "source_url": "https://arxiv.org/abs/2612.41432",
+      "canonical_url": "https://arxiv.org/abs/2612.41432",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; Dec 25 category listing; submission Dec 24",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "primary_source_checked",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41432",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.41432",
+      "source_record_id": "ai-news:arxiv:2612.41432",
+      "added_to_atlas_at": "2026-12-26T15:22:36Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-41450",
+      "title": "RSIBench measures whether agents improve their own harnesses",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Evaluation",
+        "Safety"
+      ],
+      "summary": "With model parameters fixed, agents revised their surrounding code and prompts. Harness edits were chosen on training tasks and evaluated separately on unseen tasks. The authors report held-out increases of 8.33 percentage points for Claude Opus 5 and 0.55 points for GPT-5.5 overall.",
+      "why_it_matters": "Separates improvements to orchestration from improvements to model weights, with a stronger generalization check.",
+      "caveat": "Controlled benchmark; gains vary by domain and some regressions occur. Not evidence of unrestricted recursive weight improvement or safe autonomous self-modification.",
+      "source_url": "https://arxiv.org/abs/2612.41450",
+      "canonical_url": "https://arxiv.org/abs/2612.41450",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; Dec 25 category listing; submission Dec 24",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "primary_source_checked",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41450",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        },
+        {
+          "url": "https://rsigym.org/",
+          "publisher": "RSIBench authors",
+          "type": "project documentation"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.41450",
+      "source_record_id": "ai-news:arxiv:2612.41450",
+      "added_to_atlas_at": "2026-12-26T15:22:36Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-41435",
+      "title": "Ramulus preserves research progress in a persistent claim tree",
+      "category": "research",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Mathematics"
+      ],
+      "summary": "An external tree stores claims and allows separate research-agent sessions to build on earlier results. The authors report two proofs of the exact worst-case stretch factor for planar Delaunay triangulations.",
+      "why_it_matters": "Persistent structured research state may help work continue beyond one context window.",
+      "caveat": "Author-reported mathematical result; no independent proof audit in this collection.",
+      "source_url": "https://arxiv.org/abs/2612.41435",
+      "canonical_url": "https://arxiv.org/abs/2612.41435",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; Dec 25 category listing; submission Dec 24",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "primary_source_checked",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41435",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.41435",
+      "source_record_id": "ai-news:arxiv:2612.41435",
+      "added_to_atlas_at": "2026-12-26T15:22:36Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-41434",
+      "title": "ProDigi tests language-model agents on dexterous manipulation",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "LLM",
+        "Robotics",
+        "Vision"
+      ],
+      "summary": "An agent develops reusable perception and planning code and then coordinates a 57-joint robot with visual feedback. Authors report 110 successes across 120 simulated tasks and 12 successes across 15 physical trials.",
+      "why_it_matters": "Tests whether agentic policies can transfer beyond simple grippers.",
+      "caveat": "Limited real-world trial count; simulated benchmark differs from physical manipulation; independent validation absent.",
+      "source_url": "https://arxiv.org/abs/2612.41434",
+      "canonical_url": "https://arxiv.org/abs/2612.41434",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; Dec 25 category listing; submission Dec 24",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "primary_source_checked",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41434",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.41434",
+      "source_record_id": "ai-news:arxiv:2612.41434",
+      "added_to_atlas_at": "2026-12-26T15:22:36Z"
+    },
+    {
+      "id": "ai-news-inclusionai-ling-3-3-flash-2026-12-24",
+      "title": "Ling-3.3-flash publishes multimodal MoE weights",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Multimodal",
+        "MoE"
+      ],
+      "summary": "The developer describes a multimodal mixture of experts with 560B parameters, 25B activated per token and up to one million context tokens for text, images and video. Repository history shows a December 24 upload.",
+      "why_it_matters": "Hybrid attention and sparse experts target long-context multimodal serving.",
+      "caveat": "Developer evaluations not replicated; full weights require substantial memory despite sparse activation. MIT label observed, legal terms not audited.",
+      "source_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "canonical_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "publisher": "inclusionAI",
+      "type": "model card",
+      "publication_date": "2026-12-24",
+      "publication_date_precision": "day; exact public posting time not established",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "primary_source_checked",
+      "evidence_type": "first_party_model_release",
+      "release_status": "public model weights",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "publisher": "inclusionAI",
+          "type": "model card"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main",
+          "publisher": "inclusionAI",
+          "type": "repository history"
+        }
+      ],
+      "version": "3.3-flash",
+      "source_record_id": "ai-news:inclusionai:ling-3.3-flash:2026-12-24",
+      "added_to_atlas_at": "2026-12-26T15:22:36Z"
+    },
+    {
+      "id": "ai-news-vllm-v0-36-0",
+      "title": "vLLM 0.36.0 expands accelerator and speculative-decoding support",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "LLM",
+        "SLM",
+        "Inference",
+        "Hardware"
+      ],
+      "summary": "The serving release supports Qwen4 MoE on CUDA, ROCm and Intel XPU, adds native Hopper FP8 key-value cache attention via FlashAttention 4 and introduces additional draft decoding paths.",
+      "why_it_matters": "Broadens serving choices and memory optimization on compatible hardware.",
+      "caveat": "Release-note claims only; hardware and model combinations differ, and no throughput measurements reproduced.",
+      "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "canonical_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "publisher": "vLLM project",
+      "type": "release notes",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; exact public posting time not established",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "primary_source_checked",
+      "evidence_type": "first_party_release_notes",
+      "release_status": "tagged release",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+          "publisher": "vLLM project",
+          "type": "release notes"
+        }
+      ],
+      "version": "v0.36.0",
+      "source_record_id": "ai-news:vllm:v0.36.0",
+      "added_to_atlas_at": "2026-12-26T15:22:36Z"
+    },
+    {
+      "id": "ai-news-ggml-org-llama-cpp-b13721",
+      "title": "llama.cpp enables Intel XMX kernels for two GPU families",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Inference",
+        "Hardware"
+      ],
+      "summary": "The b13721 prerelease enables XMX ESIMD kernels for Panther Lake and Wildcat Lake in the SYCL backend. The release does not quantify the speedup.",
+      "why_it_matters": "May improve local inference on supported Intel accelerators.",
+      "caveat": "No speed measurements in the checked release note; hardware, drivers and build configuration matter.",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+      "publisher": "ggml-org",
+      "type": "release notes",
+      "publication_date": "2026-12-26",
+      "publication_date_precision": "day; exact public posting time not established",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "primary_source_checked",
+      "evidence_type": "first_party_release_notes",
+      "release_status": "prerelease",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+          "publisher": "ggml-org",
+          "type": "release notes"
+        }
+      ],
+      "version": "b13721",
+      "source_record_id": "ai-news:ggml-org:llama.cpp:b13721",
+      "added_to_atlas_at": "2026-12-26T15:22:36Z"
+    },
+    {
+      "id": "ai-news-gufo-v0-45-0",
+      "title": "Gufo adds lower-latency local speech and transcription paths",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Audio",
+        "Inference",
+        "Hardware"
+      ],
+      "summary": "The maintainer reports Qwen3-TTS first-audio latency dropping from 88 to 18 milliseconds on Strix Halo, along with faster transcription and model-ID-based serving.",
+      "why_it_matters": "A specialized runtime for local multimodal workloads on AMD unified-memory systems.",
+      "caveat": "Maintainer measurements on one platform, not end-to-end user latency. Breaking request and streaming behavior changes; other platforms untested.",
+      "source_url": "https://github.com/gufo-org/gufo/releases/tag/v0.45.0",
+      "canonical_url": "https://github.com/gufo-org/gufo/releases/tag/v0.45.0",
+      "publisher": "Gufo project",
+      "type": "release notes",
+      "publication_date": "2026-12-24",
+      "publication_date_precision": "day; exact public posting time not established",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "primary_source_checked",
+      "evidence_type": "first_party_release_notes",
+      "release_status": "tagged release",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://github.com/gufo-org/gufo/releases/tag/v0.45.0",
+          "publisher": "Gufo project",
+          "type": "release notes"
+        },
+        {
+          "url": "https://gufo.blog/docs/0.45.0/install",
+          "publisher": "Gufo project",
+          "type": "official documentation"
+        }
+      ],
+      "version": "v0.45.0",
+      "source_record_id": "ai-news:gufo:v0.45.0",
+      "added_to_atlas_at": "2026-12-26T15:22:36Z"
+    },
+    {
+      "id": "ai-news-cohere-aleph-alpha-combination-2026-12-23",
+      "title": "Cohere and Aleph Alpha complete their business combination",
+      "category": "industry",
+      "tags": [
+        "AI",
+        "LLM",
+        "Infrastructure",
+        "Governance"
+      ],
+      "summary": "Cohere announced the completion of its transaction with Aleph Alpha after required regulatory approvals. The combined operation brings together teams in Canada and Germany under the Cohere brand.",
+      "why_it_matters": "Enterprise customers may gain more sovereign deployment options.",
+      "caveat": "Company announcement; future product integration and deployment benefits are plans, not verified outcomes.",
+      "source_url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "canonical_url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "publisher": "Cohere",
+      "type": "official announcement",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day; exact public posting time not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-23",
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "primary_source_checked",
+      "evidence_type": "first_party_company_announcement",
+      "release_status": "completed transaction",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+          "publisher": "Cohere",
+          "type": "official announcement"
+        }
+      ],
+      "source_record_id": "ai-news:cohere:aleph-alpha-combination:2026-12-23",
+      "added_to_atlas_at": "2026-12-26T15:22:36Z"
+    },
+    {
+      "id": "ai-news-zai-glm-5-4-weights-2026-12-23",
+      "title": "GLM-5.4 public model repository and loop architecture documented",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Architecture",
+        "Inference"
+      ],
+      "summary": "The model card identifies GLM-5.4 as a loop-transformer model and the public repository history shows an initial commit and license update on December 23. Developer documentation describes reusing 28 layers across two iterations.",
+      "why_it_matters": "Reusing layers trades computation for depth without duplicating their stored parameters.",
+      "caveat": "Repository history is not proof of exact first public access time; license marked other, not assumed open source. No independent benchmarks or download tested.",
+      "source_url": "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+      "canonical_url": "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+      "publisher": "Z.ai",
+      "type": "repository history",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day; exact public posting time not established",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "checked_at": "2026-12-26T14:50:56Z",
+      "review_status": "primary_source_checked",
+      "evidence_type": "first_party_model_repository",
+      "release_status": "public repository; first weight access not established",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+          "publisher": "Z.ai",
+          "type": "repository history"
+        },
+        {
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "publisher": "Z.ai",
+          "type": "model card"
+        },
+        {
+          "url": "https://docs.z.ai/guides/llm/glm-5.4?check=20261124",
+          "publisher": "Z.ai",
+          "type": "official documentation"
+        }
+      ],
+      "version": "5.4",
+      "source_record_id": "ai-news:zai:glm-5.4-weights:2026-12-23",
+      "added_to_atlas_at": "2026-12-26T15:22:36Z"
+    }
+  ],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1422",
+      "title": "Expert drift",
+      "summary": "A change over time in the accuracy or consistency of a human expert, which can affect whether a machine learning system should defer a decision to that expert.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "Safety"
+      ],
+      "why_it_matters": "An image-labeling workflow observes verified reviewer accuracy decline during a shift and routes difficult cases to a second reviewer rather than automatically assuming the first reviewer is always more reliable.",
+      "caveat": "Outcomes may be delayed, biased or missing because only deferred examples receive expert labels. Reliability estimates must not silently bypass mandatory human oversight.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/2611.26440",
+      "discovered_at": "2026-11-22T14:24:19.807Z",
+      "added_to_atlas_at": "2026-12-26T06:32:57Z",
+      "catalog_path": "terms/MLD-1422-expert-drift.html",
+      "source_record_id": "term-proposal:expert-drift:2026-11-22"
+    },
+    {
+      "id": "MLD-1423",
+      "title": "Tool-response simulation",
+      "summary": "Predicting a possible response to an agent tool call without executing the actual call, in order to compare candidate actions during planning.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "LLM",
+        "SLM"
+      ],
+      "why_it_matters": "A research agent estimates the likely results of several search queries and executes the most promising query before using any retrieved evidence.",
+      "caveat": "A predicted response is not retrieved evidence. Errors may compound during simulated planning, and local simulation consumes compute and can add latency.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/2611.26423",
+      "discovered_at": "2026-11-22T14:24:19.807Z",
+      "added_to_atlas_at": "2026-12-26T06:32:57Z",
+      "catalog_path": "terms/MLD-1423-tool-response-simulation.html",
+      "source_record_id": "term-proposal:tool-response-simulation:2026-11-22"
+    },
+    {
+      "id": "MLD-1424",
+      "title": "Risk-calibrated deferral",
+      "summary": "Choosing when to hand an action or decision to a human expert using a threshold calibrated on observed outcomes to target a specified risk limit under stated assumptions.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "Safety",
+        "Robotics"
+      ],
+      "why_it_matters": "A retrieval-augmented robot asks an expert to correct uncertain actions; the threshold is selected on held-out task episodes to target a task-failure rate, not merely an individual action confidence.",
+      "caveat": "The risk guarantee depends on the calibration procedure, distribution, and expert behavior. Recalibrate after changing the retrieval memory or deployment conditions; a bound on simulated task failures is not a real-world safety guarantee.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/2611.26438",
+      "discovered_at": "2026-11-22T14:24:19.807Z",
+      "added_to_atlas_at": "2026-12-26T09:29:05Z",
+      "catalog_path": "terms/MLD-1424-risk-calibrated-deferral.html",
+      "source_record_id": "term-proposal:risk-calibrated-deferral:2026-11-22"
+    },
+    {
+      "id": "MLD-1425",
+      "title": "Corrective Prefix Attention",
+      "summary": "A research drafting technique for parallel speculative decoding that uses earlier selected tokens within a proposed block to refine later candidate choices before target-model verification.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "DL",
+        "LLM",
+        "SLM"
+      ],
+      "why_it_matters": "If the draft selects a singular noun, the selector can raise the score of compatible singular verbs among later token candidates without rerunning the neural drafter.",
+      "caveat": "The fixed shortlist can exclude the right token; candidate-pair computation and sequential selection add overhead. Higher acceptance does not necessarily reduce wall-clock latency, and the target verifier is still required.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/2611.31112",
+      "discovered_at": "2026-11-24T14:16:44.729Z",
+      "added_to_atlas_at": "2026-12-26T16:35:14Z",
+      "catalog_path": "terms/MLD-1425-corrective-prefix-attention.html",
+      "source_record_id": "term-proposal:corrective-prefix-attention:2026-11-24"
+    },
+    {
+      "id": "MLD-1426",
+      "title": "Sobol sequence",
+      "summary": "A low-discrepancy digital sequence designed to distribute samples across a multidimensional unit cube, reducing gaps and clusters relative to typical independent random sampling.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "ML",
+        "DL",
+        "Statistics"
+      ],
+      "why_it_matters": "Use a scrambled three-dimensional Sobol design with 64 points to choose learning rate, dropout and weight decay configurations.",
+      "caveat": "Balance is best preserved using complete power-of-two blocks. Points are not independent; high-dimensional interactions, discrete transforms and noisy objectives can limit benefits.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.qmc.Sobol.html",
+      "discovered_at": "2026-12-26T14:50:56Z",
+      "added_to_atlas_at": "2026-12-26T18:28:27Z",
+      "catalog_path": "terms/MLD-1426-sobol-sequence.html",
+      "source_record_id": "term-proposal:sobol-sequence"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

@@ -8880,6 +8880,100 @@
       "production_workflow_run_id": 51975938979,
       "githack_workflow_run_id": 51975939116,
       "verification_scope": "Exact main 3681998fb28800a3181247e009d7af2ec1d899c0 passed Cloudflare workflow 51975938979 (production job 160706674152): 769 verified HTTP files per hostname on three hostnames and 9,305 PASS log entries. Catalog/GitHack workflow 51975939116 passed; job 160701475058 explicitly verified December 26 v3. Local edition SHA-256 matched. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "303b9e7a31e364d8d430e53d66affe936abffbc2",
+      "source_batch_path": "daily-queue/batches/2026-11-24-atlas-daily-20261124-20261124t141644729z-source-review-a.json",
+      "source_batch_sha256": "6d62a0c544907829fbde3919bbee80efc59621026f2c2c9f946736b6463d8903",
+      "source_batch_bytes": 43293,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261124-20261124t141644729z-source-review-a",
+      "edition_date": "2026-12-26",
+      "validation_result": "independent_sha256_indexed_primary_paper_text_canonical_alias_screen",
+      "batch_id": "catalog-publication-20261226-corrective-prefix-attention",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-26-v4",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:corrective-prefix-attention:2026-11-24"
+      ],
+      "accepted_term_ids": [
+        "MLD-1425"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "November 24 staging batch independently matched 43293 UTF-8 bytes and SHA-256. Indexed primary paper abstract and method excerpt reviewed; direct arXiv unavailable. CPA acronym not registered because ambiguous. Distinct shortlist-based causal selection method, not a synonym for general speculative decoding. No independent replication.",
+      "publication_history": [
+        {
+          "edition": "2026-12-26-v4",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-26T18:28:27Z",
+          "note": "Candidate SHA-256 6f50cd956689fa5f94e2d6f9a4e5d8c81c6adf9ad7782a4c4a968ad9c1d16789 (42424 UTF-8 bytes); two catalog additions retain ten reports and original collection window."
+        }
+      ]
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "8c1ec34a98e2ff9a7dea65b45acea6821e572fcd",
+      "source_batch_path": "daily-queue/batches/2026-12-26-atlas-daily-20261226-145056z-source-review-a.json",
+      "source_batch_sha256": "e757f69920d545b3856024aa67fd75115dbb48587cd936f67c8dcfe4d670004d",
+      "source_batch_bytes": 39005,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261226-145056z-source-review-a",
+      "edition_date": "2026-12-26",
+      "validation_result": "independent_sha256_primary_implementation_sources_canonical_alias_screen",
+      "batch_id": "catalog-publication-20261226-sobol-sequence",
+      "status": "one_term_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-26-v4",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:sobol-sequence"
+      ],
+      "accepted_term_ids": [
+        "MLD-1426"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "December 26 batch independently matched 39005 UTF-8 bytes and SHA-256. SciPy and Joe–Kuo documentation checked; canonical names and aliases screened. Established method new to Atlas only.",
+      "publication_history": [
+        {
+          "edition": "2026-12-26-v4",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-26T18:28:27Z",
+          "note": "Candidate SHA-256 6f50cd956689fa5f94e2d6f9a4e5d8c81c6adf9ad7782a4c4a968ad9c1d16789 (42424 UTF-8 bytes); two catalog additions retain ten reports and original collection window."
+        }
+      ]
     }
   ]
 }

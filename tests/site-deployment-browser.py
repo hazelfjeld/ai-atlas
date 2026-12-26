@@ -4405,6 +4405,7 @@ with sync_playwright() as p:
                     return {
                         width:document.querySelector('#sidebar').getBoundingClientRect().width,
                         firstTop:link.getBoundingClientRect().top,
+                        labelTop:document.querySelector('#sidebar > .nav-label').getBoundingClientRect().top,
                         linkFont:getComputedStyle(link).fontSize,
                         brandFont:getComputedStyle(document.querySelector('.brand')).fontSize,
                         activeBg:getComputedStyle(link).backgroundColor
@@ -4436,7 +4437,11 @@ with sync_playwright() as p:
                           const rail=document.querySelector('.site-chrome');
                           const first=rail.querySelector('.site-chrome__links a');
                           const active=rail.querySelector('[aria-current]');
-                          return Math.abs(rail.getBoundingClientRect().width-expected.width)<=1
+                          const label=rail.querySelector(':scope > .nav-label');
+                          return label && label.textContent==='EXPLORE'
+                              && rail.querySelectorAll(':scope > .nav-label').length===1
+                              && Math.abs(label.getBoundingClientRect().top-expected.labelTop)<=4
+                              && Math.abs(rail.getBoundingClientRect().width-expected.width)<=1
                               && Math.abs(first.getBoundingClientRect().top-expected.firstTop)<=12
                               && getComputedStyle(first).fontSize===expected.linkFont
                               && getComputedStyle(rail.querySelector('.site-chrome__name')).fontSize===expected.brandFont
