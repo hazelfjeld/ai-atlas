@@ -1,0 +1,22 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const crypto=require('node:crypto');
+const D=require('../daily-core.js');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+test('December 26 editorial batch adds ten reviewed stories without dropping certified concepts',()=>{
+ const idx=D.validateIndex(read('data/daily/index.json'));
+ const entry=idx.editions.find(e=>e.path==='data/daily/editions/2026-12-26-v3.json');
+ const bytes=fs.readFileSync(entry.path);
+ assert.equal(bytes.length,entry.bytes);
+ assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),entry.sha256);
+ const e=D.validateEdition(JSON.parse(bytes),entry),p=read('data/daily/editions/2026-12-26-v2.json');
+ assert.deepEqual(e.terms,p.terms);assert.deepEqual(e.corrections,p.corrections);assert.equal(e.news.length,10);
+ assert.equal(e.coverage.status,'partial');assert.ok(e.coverage.sources_failed.length);
+ const r=read('data/daily/published-batches.json').receipts.find(r=>r.batch_id==='atlas-daily-20261226-145056z-source-review-a');
+ assert.equal(r.source_batch_sha256,'e757f69920d545b3856024aa67fd75115dbb48587cd936f67c8dcfe4d670004d');assert.equal(r.source_batch_bytes,39005);
+ assert.deepEqual(e.news.map(n=>n.id),r.accepted_news_ids);assert.equal(r.deferred_catalog_proposal_ids.length,5);
+ assert.deepEqual(r.accepted_term_ids,[]);assert.deepEqual(r.accepted_technology_ids,[]);
+ if(!r.production_verified_at)assert.equal(idx.last_successful_publish_at,'2026-12-26T11:58:23Z');
+ assert.equal(D.editionSnapshot(e).publishedOnEditionDate,1);
+});

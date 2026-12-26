@@ -8797,6 +8797,75 @@
       "production_workflow_run_id": 51941251271,
       "githack_workflow_run_id": 51941251064,
       "verification_scope": "Exact main 0ed3bf0d0391a9d06d0f32d52a568406930e8d17 passed Cloudflare workflow 51941251271 (production job 160596451287): 768 verified HTTP files per hostname on three hostnames and 9,307 PASS log entries. Catalog/GitHack workflow 51941251064 passed; job 160592306261 explicitly verified December 26 v2 and MLD-1424. Edition SHA-256 matched independently. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "batch_id": "atlas-daily-20261226-145056z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "8c1ec34a98e2ff9a7dea65b45acea6821e572fcd",
+      "source_batch_path": "daily-queue/batches/2026-12-26-atlas-daily-20261226-145056z-source-review-a.json",
+      "source_batch_sha256": "e757f69920d545b3856024aa67fd75115dbb48587cd936f67c8dcfe4d670004d",
+      "source_batch_bytes": 39005,
+      "edition_date": "2026-12-26",
+      "validation_result": "independent_sha256_receipt_id_and_archive_url_dedup_primary_source_review",
+      "status": "partially_published_10_news_5_catalog_deferred_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-26-v3",
+      "accepted_news_ids": [
+        "ai-news-arxiv-2612-41432",
+        "ai-news-arxiv-2612-41450",
+        "ai-news-arxiv-2612-41435",
+        "ai-news-arxiv-2612-41434",
+        "ai-news-inclusionai-ling-3-3-flash-2026-12-24",
+        "ai-news-vllm-v0-36-0",
+        "ai-news-ggml-org-llama-cpp-b13721",
+        "ai-news-gufo-v0-45-0",
+        "ai-news-cohere-aleph-alpha-combination-2026-12-23",
+        "ai-news-zai-glm-5-4-weights-2026-12-23"
+      ],
+      "source_news_ids": [
+        "ai-news:arxiv:2612.41432",
+        "ai-news:arxiv:2612.41450",
+        "ai-news:arxiv:2612.41435",
+        "ai-news:arxiv:2612.41434",
+        "ai-news:inclusionai:ling-3.3-flash:2026-12-24",
+        "ai-news:vllm:v0.36.0",
+        "ai-news:ggml-org:llama.cpp:b13721",
+        "ai-news:gufo:v0.45.0",
+        "ai-news:cohere:aleph-alpha-combination:2026-12-23",
+        "ai-news:zai:glm-5.4-weights:2026-12-23"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:vllm:0.36.0",
+        "tech-proposal:ling-3.3-flash:2026-12-24",
+        "tech-proposal:gufo:0.45.0",
+        "term-proposal:sobol-sequence",
+        "term-proposal:rsi-lift:2612.41450"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [],
+      "resolved_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 10,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 5,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact source and previous edition hashes checked; all ten primary sources reviewed. Historical edition records screened locally by IDs, versions and names. Prior verified clock and script-free headlines retained. vLLM must update TECH-0288 rather than create duplicate; Ling and Gufo require full profile integration; Sobol and RSI lift independently confirmed absent in existing catalog text but require canonical ID/alias and generated catalog integration. Survey remains secondary-only in collector pending review. GLM repository history is not proof of precise weight access. No independent replication.",
+      "publication_history": [
+        {
+          "edition": "2026-12-26-v3",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-26T15:22:36Z",
+          "note": "Candidate SHA-256 12796d971f85c6338d05dd5ceaa206696930af43ad8b2ada3689cbf642568746 (38354 UTF-8 bytes); retains three certified terms."
+        }
+      ]
     }
   ]
 }
