@@ -1137,9 +1137,17 @@
       "bytes": 40183,
       "sha256": "6f636b1a64a8209865cf72dbe7c3410a2f2672609ce11072ae04cc2fa7198bea",
       "published_at": "2026-12-25T16:42:32Z"
+    },
+    {
+      "date": "2026-12-25",
+      "revision": 5,
+      "path": "data/daily/editions/2026-12-25-v5.json",
+      "bytes": 44005,
+      "sha256": "fc10678aa8b4824a438b66bf6c4fa85be44694037967b6c2fa5e9a48fcf4bced",
+      "published_at": "2026-12-25T20:29:06Z"
     }
   ],
   "last_successful_publish_at": "2026-12-25T23:03:59Z",
-  "status": "edition_revision_4_production_verified",
-  "coverage_note": "2026-12-25 v4: production-verified catalog edition (two deferred concepts); revision 3 news and coverage preserved."
+  "status": "edition_revision_5_pending_production_verification",
+  "coverage_note": "2026-12-25 v5: candidate two concepts and one existing profile update; previous verified clock unchanged."
 }

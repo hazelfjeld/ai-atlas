@@ -58,6 +58,23 @@
         "site_addition_date": "2026-12-24",
         "source_batch_id": "atlas-daily-20261224-145225z-source-review-a",
         "source_batch_sha256": "f2252f5233a8b6e56eef47f753b9ca0906b3b1b630747a8f56bda76eb63df77b"
+      },
+      {
+        "version": "b13699 — span pooling API",
+        "published_at": "2026-12-24",
+        "reviewed_on": "2026-12-25",
+        "summary": "The llama.cpp server prerelease adds an embeddings API for pooling token spans. Compatible retrieval workloads may be able to request multiple span embeddings from one shared prompt. No speed improvement is established.",
+        "compatibility": "Grouped pooling requests require the entire prompt to fit in one batch; the release notes describe failures when a causal-model prompt was split across batches with last-token pooling. Check model pooling support and context/batch limits.",
+        "status_note": "GitHub marks b13699 as a prerelease; published binaries and runtime behavior were not independently tested.",
+        "caveat": "No build, embedding equivalence test, throughput benchmark or license audit was performed. Compare span results with separate requests and measure memory and latency on the target model.",
+        "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13699",
+        "evidence_level": "First-party GitHub prerelease notes reviewed; performance claims not reproduced",
+        "review_status": "primary_release_notes_reviewed_not_reproduced",
+        "publication_kind": "software_release",
+        "source_publisher": "ggml-org",
+        "site_addition_date": "2026-12-25",
+        "source_batch_id": "atlas-daily-20261225-145541z-source-review-a",
+        "source_batch_sha256": "5011e85fd0ce7cf3632b37f2c1bc1e31fa87323f74cff08b655dd639ccc1e968"
       }
     ]
   }

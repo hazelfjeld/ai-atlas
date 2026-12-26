@@ -1594,5 +1594,19 @@
     "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
     "kind": "First-party technical release",
     "review_status": "Reviewed 2026-12-25; scope checked; no independent replication"
+  },
+  {
+    "id": "LHS-SCIPY-2026",
+    "title": "SciPy LatinHypercube documentation",
+    "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.qmc.LatinHypercube.html",
+    "kind": "Primary implementation documentation",
+    "review_status": "Reviewed 2026-12-25; marginal stratification and variance limitations checked"
+  },
+  {
+    "id": "ROR-GOEL-2026",
+    "title": "Decision Assistants",
+    "url": "https://arxiv.org/abs/2612.37771",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-25; abstract and method scope checked; no independent replication"
   }
 ]
