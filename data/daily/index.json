@@ -1171,7 +1171,7 @@
       "published_at": "2026-12-26T09:29:05Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-26T09:24:03Z",
-  "status": "edition_revision_2_pending_production_verification",
-  "coverage_note": "2026-12-26 v2: cumulative catalog-only edition pending production verification; last verified publication clock and prior news preserved."
+  "last_successful_publish_at": "2026-12-26T11:58:23Z",
+  "status": "edition_revision_2_production_verified",
+  "coverage_note": "2026-12-26 v2: cumulative catalog-only edition production-verified; prior news and collector cutoff preserved."
 }
