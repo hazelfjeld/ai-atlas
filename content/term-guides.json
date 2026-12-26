@@ -6512,5 +6512,87 @@
         "https://arxiv.org/abs/2611.26438"
       ]
     ]
+  },
+  "MLD-1425": {
+    "reviewed_on": "2026-12-26",
+    "prerequisites": [
+      "MLD-0339",
+      "MLD-1155"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "Parallel speculative decoding proposes several positions at once. Corrective Prefix Attention changes how a draft block is selected so a later token can depend on the candidates selected earlier in that same block. The target model still verifies the resulting sequence."
+      ],
+      [
+        "How it works",
+        "The parallel backbone produces candidate shortlists. In the compiled single-layer selector, pairwise interactions between shortlist entries are computed ahead of selection. A causal walk through the block then gathers those scores from tables rather than repeatedly running the backbone. Training also uses an auxiliary next-token loss on unmasked prefixes with shared backbone parameters; that additional pass is training-only."
+      ],
+      [
+        "When to use it",
+        "Consider it when a parallel drafter frequently loses a long suffix because of early mismatches, target verification is expensive, and candidate selection can be kept cheap. Compare with ordinary parallel drafts and sequential drafters for the intended batch size and device."
+      ],
+      [
+        "Worked example",
+        "Suppose a draft proposes \"the cat run\" and \"the cats runs\" as combinations of shortlist tokens. Once \"cat\" is chosen, a learned pairwise interaction can favor \"runs\" at the next position. This is illustrative, not a guarantee of grammatical or factual correctness. The verifier may still reject that choice."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Shortlists limit the selectable vocabulary. More candidates or wider blocks enlarge the interaction tables and may increase memory traffic; causal selection introduces sequential work. Exact fixed-pair table compilation applies to the single-layer selector with fixed block features; the stacked variant has prefix-dependent intermediate queries and does not share that guarantee. The authors evaluate Qwen3-4B and Qwen3-8B targets on Ascend NPUs; these measurements are not general hardware guarantees."
+      ],
+      [
+        "How to evaluate",
+        "Hold the target model, sampling policy and workload fixed. Measure committed tokens per verification round, time per round, end-to-end tokens per second, peak memory and output-distribution fidelity. Ablate prefix selection and the extra training loss separately; a higher acceptance rate alone is insufficient evidence of lower latency."
+      ]
+    ],
+    "citations": [
+      [
+        "Look Back, Draft Ahead: Corrective Prefix Attention for Parallel Speculative Decoding",
+        "https://arxiv.org/abs/2611.31112"
+      ]
+    ]
+  },
+  "MLD-1426": {
+    "reviewed_on": "2026-12-26",
+    "prerequisites": [
+      "MLD-0535",
+      "MLD-0770"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "A Sobol sequence is a deterministic quasi-random design: it aims to fill a unit cube with balanced points rather than emulate independent draws. Scrambling introduces randomization while retaining the digital design structure."
+      ],
+      [
+        "How it works",
+        "Binary direction numbers specify how each coordinate is formed from the bits of a sequence index. Gray-code order allows successive points to be computed efficiently using bitwise XOR. Different direction-number tables affect the quality of projections."
+      ],
+      [
+        "When to use it",
+        "Consider Sobol designs for numerical integration, sensitivity analysis or an initial hyperparameter search over continuous bounded inputs. It is especially useful when a small fixed evaluation budget makes clusters and gaps undesirable."
+      ],
+      [
+        "Worked example",
+        "Draw 2^6 = 64 points (u, v, w) from a scrambled three-dimensional sequence. Map learning rate to 10^(-5 + 3u), dropout to 0.5v and weight decay to 10^(-6 + 4w). Evaluate each configuration on the same validation split; these ranges are illustrative, not recommendations."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Use complete power-of-two blocks and avoid thinning or dropping the first point. Unlike IID sampling, individual points are dependent. Discrete rounding and conditional parameters may distort coverage. In high dimensions, direction-number choices and effective dimension matter; space filling does not guarantee the best validation score."
+      ],
+      [
+        "How to evaluate",
+        "Compare equal-budget Sobol, Latin hypercube and IID random search using the same parameter ranges and validation protocol. Use several independently scrambled designs to estimate variation, not an IID standard error over points from one design. Keep a separate test set to avoid reporting selection bias."
+      ]
+    ],
+    "citations": [
+      [
+        "SciPy Sobol implementation",
+        "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.qmc.Sobol.html"
+      ],
+      [
+        "Joe–Kuo generator and direction numbers",
+        "https://web.maths.unsw.edu.au/~fkuo/sobol/"
+      ]
+    ]
   }
 }

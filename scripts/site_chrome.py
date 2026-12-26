@@ -373,7 +373,8 @@ def render_desktop_rail(prefix, links, secondary, *, desktop_classes="site-chrom
     classes = "sidebar" if discover else desktop_classes
     attrs = ' id="sidebar"' if discover else ''
     brand = render_discover_brand() if discover else render_brand(prefix)
-    context = '<div class="nav-label">EXPLORE</div><div id="navigation">' if discover else ''
+    # One actual section label in both rails, rather than generated CSS text.
+    context = '<div class="nav-label">EXPLORE</div>' + ('<div id="navigation">' if discover else '')
     primary = '<div class="site-chrome__links">' + links + '</div>'
     bottom = (render_rail_bottom(discover=True) if discover else
               render_static_rail_bottom(prefix) if rail_bottom else '')

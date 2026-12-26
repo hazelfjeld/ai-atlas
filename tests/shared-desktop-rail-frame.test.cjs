@@ -24,7 +24,7 @@ test('Discover and native families share a desktop rail layout source of truth',
   assert.match(frame, /font-size:13px!important/);
   assert.match(frame, /\.site-chrome \.site-chrome__name\{font-size:22px\}/);
   assert.match(frame, /\.site-chrome \.site-chrome__links a\{font-size:12px!important\}/);
-  assert.match(frame, /\.site-chrome \.site-chrome__links::before\{[^}]*font-size:9px/s);
+  assert.match(css, /:is\(\.app-shell > \.sidebar, \.site-chrome\) > \.nav-label\{[^}]*font-size:10px/s);
 });
 
 test('one shared frame preserves native navigation and the offline standalone', () => {

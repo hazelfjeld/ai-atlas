@@ -1643,5 +1643,26 @@
     "url": "https://arxiv.org/abs/2611.26438",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-26 via indexed abstract and methods text; direct arXiv unavailable; no independent replication"
+  },
+  {
+    "id": "CPA-MORADI-2026",
+    "title": "Look Back, Draft Ahead: Corrective Prefix Attention for Parallel Speculative Decoding",
+    "url": "https://arxiv.org/abs/2611.31112",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-26 via indexed abstract and methods excerpt; direct arXiv unavailable; no independent replication"
+  },
+  {
+    "id": "SOBOL-SCIPY-2026",
+    "title": "SciPy Sobol sequence generator",
+    "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.qmc.Sobol.html",
+    "kind": "Official implementation documentation",
+    "review_status": "Reviewed 2026-12-26; balance, scrambling and sampling limitations checked"
+  },
+  {
+    "id": "SOBOL-JOE-KUO",
+    "title": "Joe–Kuo Sobol sequence generator and direction numbers",
+    "url": "https://web.maths.unsw.edu.au/~fkuo/sobol/",
+    "kind": "Primary author implementation and research references",
+    "review_status": "Reviewed 2026-12-26; direction-number construction and projection limitations checked"
   }
 ]

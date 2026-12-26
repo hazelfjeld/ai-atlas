@@ -1,0 +1,43 @@
+[
+  {
+    "id": "MLD-1426",
+    "term": "Sobol sequence",
+    "definition": "A low-discrepancy digital sequence designed to distribute samples across a multidimensional unit cube, reducing gaps and clusters relative to typical independent random sampling.",
+    "topic": "Statistics and experimental design",
+    "example": "Use a scrambled three-dimensional Sobol design with 64 points to choose learning rate, dropout and weight decay configurations.",
+    "caveat": "Balance is best preserved using complete power-of-two blocks. Points are not independent; high-dimensional interactions, discrete transforms and noisy objectives can limit benefits.",
+    "aliases": [
+      "Sobol' sequence",
+      "Sobol quasi-random sequence"
+    ],
+    "tags": [
+      "ML",
+      "DL",
+      "Statistics"
+    ],
+    "stages": [
+      "Research",
+      "Evaluation",
+      "Training"
+    ],
+    "related_ids": [
+      "MLD-0535",
+      "MLD-0770",
+      "MLD-1418",
+      "MLD-0984"
+    ],
+    "reference_url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.qmc.Sobol.html",
+    "source_ids": [
+      "SOBOL-SCIPY-2026",
+      "SOBOL-JOE-KUO"
+    ],
+    "level": "Intermediate",
+    "notes": "Established numerical method dating to 1967, new to Atlas only. SciPy documentation and Joe–Kuo direction-number project reviewed December 26, 2026.",
+    "related": [
+      "Hyperparameter optimization",
+      "Monte Carlo estimation",
+      "Latin hypercube sampling",
+      "Random search"
+    ]
+  }
+]

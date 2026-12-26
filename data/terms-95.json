@@ -1,0 +1,40 @@
+[
+  {
+    "id": "MLD-1425",
+    "term": "Corrective Prefix Attention",
+    "definition": "A research drafting technique for parallel speculative decoding that uses earlier selected tokens within a proposed block to refine later candidate choices before target-model verification.",
+    "topic": "Decoding and inference behavior",
+    "example": "If the draft selects a singular noun, the selector can raise the score of compatible singular verbs among later token candidates without rerunning the neural drafter.",
+    "caveat": "The fixed shortlist can exclude the right token; candidate-pair computation and sequential selection add overhead. Higher acceptance does not necessarily reduce wall-clock latency, and the target verifier is still required.",
+    "aliases": [],
+    "tags": [
+      "AI",
+      "DL",
+      "LLM",
+      "SLM"
+    ],
+    "stages": [
+      "Inference",
+      "Training",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0152",
+      "MLD-0339",
+      "MLD-1155",
+      "MLD-1415"
+    ],
+    "reference_url": "https://arxiv.org/abs/2611.31112",
+    "source_ids": [
+      "CPA-MORADI-2026"
+    ],
+    "level": "Advanced",
+    "notes": "New to Atlas; proposed in the November 23, 2026 preprint. Indexed abstract and method excerpt checked December 26; direct arXiv unavailable. Reported speedups are hardware- and workload-specific and not independently replicated. CPA is an ambiguous acronym and is not registered as an alias.",
+    "related": [
+      "Causal attention",
+      "Draft model",
+      "Speculative decoding",
+      "Draft calibration"
+    ]
+  }
+]

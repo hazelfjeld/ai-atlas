@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 309,
-    "terms": 1424,
+    "terms": 1426,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -852,6 +852,20 @@
         "sha256": "b45d07f89f21cef6c69cf169a8ee7a9dd9786c79e1c1d15f911d785eea2e36ab",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-95.json",
+        "bytes": 1596,
+        "sha256": "49c7f275577b1d2d16d6ca319558547f625e41e902227276b96bc9809340bc39",
+        "kind": "terms",
+        "count": 1
+      },
+      {
+        "path": "data/terms-96.json",
+        "bytes": 1509,
+        "sha256": "571d0e0a772da59f7124a26e73ca819ee9694cfd144eb2b48439497da15616f8",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -863,8 +877,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 68927,
-      "sha256": "4f93155258460b2d0a66ce8bf4b38e5e6b93310869ba884964da17e4689490df"
+      "bytes": 69967,
+      "sha256": "0d564abc7239a31a2516cbd381503b648abfc110997f85151eb7fa9810742f5d"
     },
     {
       "path": "data/technology-sources.json",
@@ -919,10 +933,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1424,
-    "linked_term_count": 1424,
-    "detailed_page_count": 136,
-    "editorially_reviewed_guide_count": 136,
+    "imported_term_count": 1426,
+    "linked_term_count": 1426,
+    "detailed_page_count": 138,
+    "editorially_reviewed_guide_count": 138,
     "reviewed_on": "2026-12-26",
     "page_manifest": "terms/manifest.json"
   },
@@ -1557,6 +1571,20 @@
         "date_added": "2026-12-26",
         "source_checked_on": "2026-12-26",
         "review_scope": "November 22 source batch independently matched 40859 bytes and SHA-256; 1423 canonical names and aliases screened. Indexed primary paper text checked; direct arXiv unavailable. Distinct task-level expert handoff method, not a generic selective prediction alias; pending production verification."
+      },
+      {
+        "id": "MLD-1425",
+        "source_proposal_id": "term-proposal:corrective-prefix-attention:2026-11-24",
+        "date_added": "2026-12-26",
+        "source_checked_on": "2026-12-26",
+        "review_scope": "November 24 collector batch independently matched 43293 UTF-8 bytes and SHA-256; screened all 1424 canonical names and aliases. Indexed primary abstract and method excerpt checked; direct arXiv unavailable. Ambiguous CPA acronym omitted. Pending production verification."
+      },
+      {
+        "id": "MLD-1426",
+        "source_proposal_id": "term-proposal:sobol-sequence",
+        "date_added": "2026-12-26",
+        "source_checked_on": "2026-12-26",
+        "review_scope": "December 26 collector batch independently matched 39005 UTF-8 bytes and SHA-256. All 1425 canonical records and aliases screened. SciPy and Joe\u2013Kuo primary implementation references checked; established method, not new research. Pending production verification."
       }
     ]
   }
