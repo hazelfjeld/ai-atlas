@@ -50,6 +50,8 @@
 .site-mobile-chrome__toggle{display:grid;place-items:center;list-style:none;width:44px;min-height:44px;cursor:pointer;background:var(--surface,#fff);border:1px solid var(--line,#dce1d7);border-radius:9px;color:var(--ink,#202b28);font-size:20px;line-height:1}
 .site-mobile-chrome__toggle::-webkit-details-marker{display:none}
 .site-mobile-chrome__menu{position:absolute;top:calc(100% - 2px);left:0;width:min(310px,calc(100vw - 36px));max-height:calc(100dvh - 96px);display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:0;overflow-x:hidden;overflow-y:auto;padding:9px;background:var(--surface,#fff);border:1px solid var(--line,#dce1d7);border-radius:10px;box-shadow:0 12px 26px #0002;z-index:10}
+/* Keep navigation typography independent of the article body line height. */
+.site-mobile-chrome__menu{line-height:1.6}
 .site-mobile-chrome__menu a{display:flex;align-items:center;min-height:44px;padding:10px 12px;border-radius:6px;color:var(--ink,#202b28);white-space:normal;overflow-wrap:anywhere;text-decoration:none;font-size:15px;font-weight:600}
 /* Without JavaScript, the home workspace has no dynamically assigned
    aria-current on its mobile link. Use the native current-link surface only
@@ -1586,7 +1588,7 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
     content:attr(data-atlas-catalog-count);
   }
   /* atlas-native-count-content:begin */
-  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/dictionary'],[href='../index.html#/dictionary'])::after{content:"1,426" / "";}
+  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/dictionary'],[href='../index.html#/dictionary'])::after{content:"1,427" / "";}
   :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/technologies'],[href='../index.html#/technologies'])::after{content:"309" / "";}
   :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/safety'],[href='../index.html#/safety'])::after{content:"10" / "";}
   :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/papers'],[href='../index.html#/papers'])::after{content:"30" / "";}

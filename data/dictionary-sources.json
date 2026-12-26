@@ -1664,5 +1664,19 @@
     "url": "https://web.maths.unsw.edu.au/~fkuo/sobol/",
     "kind": "Primary author implementation and research references",
     "review_status": "Reviewed 2026-12-26; direction-number construction and projection limitations checked"
+  },
+  {
+    "id": "RSIBENCH-ZHANG-2026",
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "url": "https://arxiv.org/abs/2612.41450",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-26; benchmark protocol and metric checked; no independent replication"
+  },
+  {
+    "id": "RSIBENCH-PROJECT-2026",
+    "title": "RSIBench project protocol",
+    "url": "https://rsigym.org/",
+    "kind": "Author project documentation",
+    "review_status": "Reviewed 2026-12-26; held-out evaluation and task weighting checked"
   }
 ]

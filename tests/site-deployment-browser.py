@@ -4777,6 +4777,29 @@ with sync_playwright() as p:
                           active_desktop.is_visible())
         recovery.close()
 
+    # The common drawer must not inherit the archive/editorial body leading.
+    # Compare all real primary/utility/secondary links with the Discover contract.
+    for drawer_scheme in ('light', 'dark'):
+        drawer_type = browser.new_page(java_script_enabled=False, color_scheme=drawer_scheme)
+        for drawer_width in (320, 390):
+            drawer_type.set_viewport_size({'width': drawer_width, 'height': 850})
+            for drawer_route in ('index.html', 'whats-new.html', 'catalog-review.html',
+                                 'research.html', 'playbooks.html', 'games.html',
+                                 'terms/MLD-0002-ablation-study.html', 'technology/TECH-0216-pytorch.html'):
+                drawer_type.goto(base + drawer_route)
+                drawer_type.locator('details.site-mobile-chrome__nav > summary').click()
+                secondary = drawer_type.locator('details.site-mobile-chrome__more')
+                if secondary.get_attribute('open') is None:
+                    secondary.locator('summary').click()
+                links = drawer_type.locator('.site-mobile-chrome__menu a:not(.site-mobile-chrome__brand)')
+                check(f'Shared script-free drawer typography {drawer_route} {drawer_scheme} {drawer_width}',
+                      links.count() == 16 and links.evaluate_all("""els => els.every(el => {
+                          const style = getComputedStyle(el);
+                          return style.fontSize === '15px' && style.lineHeight === '24px'
+                              && el.getBoundingClientRect().height >= 44;
+                      })"""))
+        drawer_type.close()
+
     script_free = browser.new_page(viewport={'width': 320, 'height': 720},
                                    java_script_enabled=False)
     script_free.goto(base + 'terms/index.html')
