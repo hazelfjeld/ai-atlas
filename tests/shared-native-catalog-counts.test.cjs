@@ -30,7 +30,7 @@ test('native rail counts are generated from the published catalog and bundled of
 });
 
 test('shared native enhancement preserves destination labels, routes and active state', () => {
-  const fn = script.slice(script.indexOf('function syncSharedNativeCatalogCounts('),
+  const fn = script.slice(script.indexOf('function syncSharedRailCount('),
     script.indexOf("document.addEventListener('DOMContentLoaded', () => {\n  // Discover has no native"));
   const make = (href, label) => {
     const attrs = {href, 'aria-current': 'page'};
@@ -92,4 +92,29 @@ test('native catalog destination counts agree with the manifest before JavaScrip
       assert.ok(section.includes('Explore all ' + counts.terms.toLocaleString('en-US') + ' existing concepts'), file + ': ' + route);
     }
   }
+});
+
+
+test('Discover and native rails share stable accessible destination names and current count descriptions', () => {
+  const fn = script.slice(script.indexOf('function syncSharedRailCount('),
+    script.indexOf("document.addEventListener('DOMContentLoaded', () => {\n  // Discover has no native"));
+  const make = () => ({attrs:{'aria-current':'page'},setAttribute(k,v){this.attrs[k]=v;}});
+  const native = make(), spa = make(), badge = make();
+  vm.runInNewContext(fn + `
+    syncSharedRailCount(native, 1421, 'Concept dictionary');
+    syncSharedRailCount(spa, 1421, 'Concept dictionary', badge);
+    syncSharedRailCount(spa, 1422, 'Concept dictionary', badge);
+    syncSharedRailCount(spa, 0, 'Your notebook', badge, 'saved records');
+  `, {native,spa,badge});
+  assert.equal(native.attrs['aria-label'],'Concept dictionary');
+  assert.equal(native.attrs['aria-description'],'1,421 catalog records');
+  assert.equal(native.attrs['data-atlas-catalog-count'],'1,421');
+  assert.equal(spa.attrs['aria-label'],'Your notebook');
+  assert.equal(spa.attrs['aria-description'],'0 saved records');
+  assert.equal(badge.textContent,'0');
+  assert.equal(badge.attrs['aria-hidden'],'true');
+  assert.equal(spa.attrs['aria-current'],'page');
+  assert.equal(native.attrs['aria-current'],'page');
+  assert.match(read('app.js'), /window\.syncSharedRailCount\(link,count,label,counter/);
+  assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(fn));
 });
