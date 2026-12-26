@@ -1155,7 +1155,7 @@
       "published_at": "2026-12-26T02:33:40Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-26T02:00:48Z",
-  "status": "edition_revision_6_pending_production_verification",
-  "coverage_note": "2026-12-25 v6: candidate two established concepts; no new news; verified clock unchanged."
+  "last_successful_publish_at": "2026-12-26T04:57:38Z",
+  "status": "edition_revision_6_production_verified",
+  "coverage_note": "2026-12-25 v6: production-verified catalog edition (two deferred concepts); prior news and coverage preserved."
 }
