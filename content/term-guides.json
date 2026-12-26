@@ -6316,5 +6316,84 @@
         "https://arxiv.org/abs/2612.37771"
       ]
     ]
+  },
+  "MLD-1420": {
+    "reviewed_on": "2026-12-25",
+    "prerequisites": [
+      "MLD-0555",
+      "MLD-0554",
+      "MLD-0764"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "A serving-layer pattern that lets a logical model be available through multiple authorized endpoints. It separates regional routing decisions from the model itself."
+      ],
+      [
+        "How it works",
+        "A gateway first determines where the request may be processed. The router chooses among eligible deployed endpoints using health and capacity signals, with bounded retries and gradual recovery. A response can identify the selected endpoint and routing reason."
+      ],
+      [
+        "When to use it",
+        "Use it when demand peaks vary across regions and spare compatible capacity exists elsewhere. Keep strictly localized workloads on eligible targets only."
+      ],
+      [
+        "Worked example",
+        "Suppose two approved endpoints can each serve 100 requests per second and one receives 130 while the other receives 40. Up to 30 eligible requests per second could be shifted to the second endpoint, subject to actual health and latency. Restricted requests must not cross their authorized boundary."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The AWS example prefers local serving and moves traffic when persistent errors indicate unhealthy capacity; model latency alone is not a failover trigger. Extra network latency, retry amplification, model-version drift, and shared dependencies can undermine resilience. Routing is not a substitute for legal or capacity review."
+      ],
+      [
+        "How to evaluate",
+        "Replay realistic bursts and regional outages. Track tail latency, errors, routing reasons, retry counts, saturation and residency violations. Verify destination authorization and equivalent model behavior before enabling fallback."
+      ]
+    ],
+    "citations": [
+      [
+        "AWS and Salesforce cross-Region inference routing case study",
+        "https://aws.amazon.com/blogs/machine-learning/how-salesforce-is-advancing-global-scale-model-serving-with-cross-region-inference-routing-in-amazon-sagemaker-ai/"
+      ]
+    ]
+  },
+  "MLD-1421": {
+    "reviewed_on": "2026-12-25",
+    "prerequisites": [
+      "MLD-0043",
+      "MLD-0829"
+    ],
+    "sections": [
+      [
+        "What it is",
+        "An orchestration pattern in which an external event marks a meaningful transition in an agent task. It complements durable task state rather than replacing it."
+      ],
+      [
+        "How it works",
+        "Subscribe to relevant events, persist the correlation identifier and expected state, receive a notification, then read authoritative state before selecting the next action. Acknowledgement, retries and deduplication are application responsibilities."
+      ],
+      [
+        "When to use it",
+        "Choose this for asynchronous workflows with long waits or unpredictable changes, such as review, approval, job-completion and queue notifications. Prefer direct synchronous calls for simple immediate steps."
+      ],
+      [
+        "Worked example",
+        "A review agent records the pull request and head revision, then waits for a review notification. On receipt it checks that the head is still the expected revision, reads the review, and marks the event identifier processed before any idempotent follow-up."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Events are not a complete source of truth. A duplicate or stale notification can cause repeated actions or races. Timeouts, reconnect reconciliation, authentication and bounded retry policies matter. The cited GitHub CLI commands were announced as a preview, not guaranteed universally available."
+      ],
+      [
+        "How to evaluate",
+        "Simulate duplicate, late and missing events, reconnects and concurrent updates. Measure missed transitions, duplicate side effects, recovery latency and unnecessary requests relative to polling. Test the no-event timeout path."
+      ]
+    ],
+    "citations": [
+      [
+        "GitHub CLI pull request event-stream announcement",
+        "https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli/"
+      ]
+    ]
   }
 }

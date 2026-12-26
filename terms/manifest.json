@@ -211,7 +211,7 @@
   },
   "MLD-0043": {
     "path": "terms/MLD-0043-agentic-workflow.html",
-    "sha256": "78abb0e4e547d6b8f73a475b6f6d71fc73c4a7349d62d758a5c4a2523daaa4e0",
+    "sha256": "d79dc61a988c4fa94aef7e368b74e384d82bec1752d1afb99da73332076289f7",
     "expanded": true
   },
   "MLD-0044": {
@@ -2766,12 +2766,12 @@
   },
   "MLD-0554": {
     "path": "terms/MLD-0554-inference.html",
-    "sha256": "42231ff35fdae064416e6caa3623291ab5806c443c11722ce0fc7d2cb4a703be",
+    "sha256": "8962622727d9b2b166b8b277270aac7a69caa6f43bbce0e01b66eaffe7bae2d5",
     "expanded": false
   },
   "MLD-0555": {
     "path": "terms/MLD-0555-inference-endpoint.html",
-    "sha256": "d8d776570c74c0fbe9b03f52feecf6456992ba13b43bafc3afa04c3daed1b197",
+    "sha256": "a3af498971d092f31569de74569b655ec8f9e4658425f9b9bc3346c0325f141d",
     "expanded": false
   },
   "MLD-0556": {
@@ -3816,7 +3816,7 @@
   },
   "MLD-0764": {
     "path": "terms/MLD-0764-model-serving.html",
-    "sha256": "6f342cfaff41369b4672dbb7d76c9d3608fb5dc51b904d63042de5bc1582718b",
+    "sha256": "2d7d947cd5f6145544228e64dadf0147cc47e79d32b92880475ac439c98f4ab7",
     "expanded": false
   },
   "MLD-0765": {
@@ -4141,7 +4141,7 @@
   },
   "MLD-0829": {
     "path": "terms/MLD-0829-observability.html",
-    "sha256": "b06cac95d40eff508ca16d4c1972701e374c69452b70efc66c55e764c97172f3",
+    "sha256": "9733ba0428df8f6345b3bcf2b652a8b2b70162f378e74ddb04e19e8b21314083",
     "expanded": false
   },
   "MLD-0830": {
@@ -7092,6 +7092,16 @@
   "MLD-1419": {
     "path": "terms/MLD-1419-reader-outcome-rewards.html",
     "sha256": "505eeaaffbfbb7fa56f14b54fd0ed6668205ff49204ccd3be7613c5704372654",
+    "expanded": true
+  },
+  "MLD-1420": {
+    "path": "terms/MLD-1420-cross-region-inference-routing.html",
+    "sha256": "f3d10fc9a345da74d5dbd9124e6a3ae379d9946232c815845922be5f3becf359",
+    "expanded": true
+  },
+  "MLD-1421": {
+    "path": "terms/MLD-1421-event-driven-agent-orchestration.html",
+    "sha256": "63b38d8ae4dc36231bb6f50fcb3283119688b4a6b8a9fecd73d9e0f7bd0fc3c6",
     "expanded": true
   }
 }

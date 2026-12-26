@@ -8610,6 +8610,55 @@
       "production_workflow_run_id": 51876979575,
       "githack_workflow_run_id": 51876979620,
       "verification_scope": "Exact main 37fd34d1ebe729c27b675e850a4fe3b179c6e65d passed Cloudflare workflow 51876979575 (production job 160393744968): 757 verified HTTP files per hostname on three hostnames and 9,305 PASS log entries. Catalog/GitHack workflow 51876979620 passed; job 160387271730 explicitly verified December 25 v5 and both concept pages. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "batch_id": "catalog-publication-20261225-cross-region-event-driven",
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261119-20261119t145814545z-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "e9e4ad0008634d9ad3fedea1be6c53e2c2081df8",
+      "source_batch_path": "daily-queue/batches/2026-11-19-atlas-daily-20261119-20261119t145814545z-review-a.json",
+      "source_batch_sha256": "b9e61406e081f130f556a17cec2b4668b9dc5afdad3c0ca5fd2e1984ee69086f",
+      "source_batch_bytes": 47281,
+      "edition_date": "2026-12-25",
+      "validation_result": "independent_sha256_primary_source_review_canonical_alias_screen",
+      "status": "two_terms_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-25-v6",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:cross-region-inference-routing:2026-11-19",
+        "term-proposal:event-driven-agent-orchestration:2026-11-19"
+      ],
+      "accepted_term_ids": [
+        "MLD-1420",
+        "MLD-1421"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 2,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Original November 19 source bytes and checksum matched. Source evidence reviewed. Broader alias Multi-region inference router not registered because it names a component, not the method. Event-driven workflow linked to Agentic workflow and Observability rather than unrelated Inference endpoint. No independent benchmark. Pending hosted verification.",
+      "publication_history": [
+        {
+          "edition": "2026-12-25-v6",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-26T02:33:40Z",
+          "note": "Candidate SHA-256 ae01ba498da2f3070d1d492ce29d4ea2e3287dfbfaaffaa223e6e31199d88e46 (46622 bytes)."
+        }
+      ]
     }
   ]
 }
