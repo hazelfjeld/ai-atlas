@@ -1161,9 +1161,17 @@
       "bytes": 4334,
       "sha256": "3b4c21bd3a26d82d8c4a144125dab7ecb045bad2f605b5be91502298145652e0",
       "published_at": "2026-12-26T06:32:57Z"
+    },
+    {
+      "date": "2026-12-26",
+      "revision": 2,
+      "path": "data/daily/editions/2026-12-26-v2.json",
+      "bytes": 6278,
+      "sha256": "384efc3836ce078bbc4ae26e3f8ac96e5e4ee07ecee48eaa185ecc9741c2ecef",
+      "published_at": "2026-12-26T09:29:05Z"
     }
   ],
   "last_successful_publish_at": "2026-12-26T09:24:03Z",
-  "status": "edition_revision_1_production_verified",
-  "coverage_note": "2026-12-26 v1: production-verified catalog-only edition (two deferred concepts); prior news, coverage and collector cutoff preserved."
+  "status": "edition_revision_2_pending_production_verification",
+  "coverage_note": "2026-12-26 v2: cumulative catalog-only edition pending production verification; last verified publication clock and prior news preserved."
 }

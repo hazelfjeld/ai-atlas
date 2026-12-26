@@ -706,7 +706,7 @@
   },
   "MLD-0142": {
     "path": "terms/MLD-0142-calibration.html",
-    "sha256": "759c66808baeded7536eef29bb743e700913448fd44e1af995e3e8765d1a6006",
+    "sha256": "c1f7d62e8f6d80d13653730f08802905beaf0c34a33e8e15c56016add2e4b554",
     "expanded": true
   },
   "MLD-0143": {
@@ -2636,7 +2636,7 @@
   },
   "MLD-0528": {
     "path": "terms/MLD-0528-human-in-the-loop.html",
-    "sha256": "f62cdacbc64440322fb45ace34267602416cf90bead968972527556e2491e1fe",
+    "sha256": "00840b5f14f5765bfa3a39d8528718bb4e1ba100f62319b781e0e7f78971aafc",
     "expanded": false
   },
   "MLD-0529": {
@@ -5461,7 +5461,7 @@
   },
   "MLD-1093": {
     "path": "terms/MLD-1093-selective-prediction.html",
-    "sha256": "609e7cf80950510feeb89aa4177e662192e94ab0832549931de01ca2f1023194",
+    "sha256": "d8d01df5dcc7942586dfee21d3fed698f67f5001830c15630de602499b879bfa",
     "expanded": false
   },
   "MLD-1094": {
@@ -6411,7 +6411,7 @@
   },
   "MLD-1283": {
     "path": "terms/MLD-1283-uncertainty-estimation.html",
-    "sha256": "59efccb2932036532dfb58a494d3be38975ad8b6b7cb4c028319c13ee9f8ce89",
+    "sha256": "64be81458aa43abb354be076cc41f123c3499c8621726ccd06c71f03a03424d0",
     "expanded": false
   },
   "MLD-1284": {
@@ -7112,6 +7112,11 @@
   "MLD-1423": {
     "path": "terms/MLD-1423-tool-response-simulation.html",
     "sha256": "602b2f7b8c3ac6d49f4f0cce1debbe67d195fcfaf4aa368bc759c54dae9ea48f",
+    "expanded": true
+  },
+  "MLD-1424": {
+    "path": "terms/MLD-1424-risk-calibrated-deferral.html",
+    "sha256": "6f99d93ac8c42aed5190357dd71b7c9be840e00020c5ec2d7c47d1f2f1b9cf70",
     "expanded": true
   }
 }
