@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-27",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-27T12:29:07Z",
+  "coverage": {
+    "start": "2026-12-27T12:29:07Z",
+    "end": "2026-12-27T12:29:07Z",
+    "status": "partial",
+    "note": "Catalog-only editorial publication from a deferred November 23 proposal. No December 27 news collection was performed; absence of news in this edition does not imply no developments.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/2611.27106",
+        "publisher": "Research authors / arXiv",
+        "type": "primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-27T12:29:07Z",
+        "method": "Author abstract, submission date and benchmark evidence boundaries checked; empirical results not independently replicated."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas expands the existing Structured output guide with separate structural and task-success measures and practical evaluation guidance.",
+    "This is a catalog-only update; the December 27 news collection remains pending."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [],
+  "site_changes": [
+    {
+      "id": "guide-update-MLD-1179",
+      "title": "Structured output — structural validity versus task correctness",
+      "summary": "The existing guide now explains how to report schema pass rate, joint task success and correctness among valid outputs, with a synthetic receipt example and a research-backed discussion of implementation comparison and independent task oracles. No new concept ID is added.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "LLM",
+        "Evaluation",
+        "Agents"
+      ],
+      "review_status": "atlas_existing_guide_primary_source_checked",
+      "release_status": "updated_existing_guide",
+      "source_url": "https://arxiv.org/abs/2611.27106",
+      "publication_date": "2026-11-20",
+      "discovered_at": "2026-11-23T14:45:37.778Z",
+      "added_to_atlas_at": "2026-12-27T12:29:07Z",
+      "catalog_path": "terms/MLD-1179-structured-output.html",
+      "source_record_id": "term-proposal:structural-validity-task-correctness:2026-11-23"
+    }
+  ],
+  "corrections": []
+}
