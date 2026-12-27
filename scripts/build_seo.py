@@ -221,7 +221,7 @@ def main():
     release_path = ROOT / 'content/technology-release-updates.json'
     release_bytes = release_path.read_bytes()
     from hashlib import sha256
-    assert len(release_bytes) == 7097 and sha256(release_bytes).hexdigest() == '7d791b1dfeb627fd1db5dc5a98a2cea153ded375424832b73325e1cf344feaf4', 'Release evidence digest mismatch'
+    assert len(release_bytes) == 8814 and sha256(release_bytes).hexdigest() == 'dfe8906f7a79341ef8f232a9947624b976ea384fecd545532541ea19dc12f144', 'Release evidence digest mismatch'
     review_data = json.loads(release_bytes)
     assert review_data['schema'] == 1
     release_updates = review_data['updates']

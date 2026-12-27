@@ -2172,3 +2172,7 @@ test('December 22 revision 6 only integrates the deferred profile and retains ea
   const ledger=read('data/daily/published-batches.json').receipts,r=ledger.find(x=>x.batch_id==='catalog-publication-20261226-vllm-0360'),s=ledger.find(x=>x.batch_id===r.source_batch_id),proposal='tech-proposal:vllm:0.36.0';assert.ok(s.deferred_catalog_proposal_ids.includes(proposal));assert.equal(r.source_batch_sha256,'e757f69920d545b3856024aa67fd75115dbb48587cd936f67c8dcfe4d670004d');assert.equal(r.source_batch_sha256,s.source_batch_sha256);assert.equal(ledger.filter(x=>x.resolved_catalog_proposal_ids?.includes(proposal)).length,1);assert.deepEqual(r.accepted_news_ids,[]);assert.deepEqual(r.accepted_technology_ids,['TECH-0288']);assert.equal(r.counts.technology_added,0);assert.equal(r.counts.technology_updated,1);if(!r.production_verified_at&&ix.editions.at(-1).path===b.path)assert.ok(Date.parse(ix.last_successful_publish_at)<Date.parse(b.published_at));
  });
 }
+
+test('Reviewed vLLM release overlay retains pinned exact UTF-8 evidence bytes',()=>{
+ const blob=fs.readFileSync('content/technology-release-updates.json');assert.equal(blob.length,8814);assert.equal(require('node:crypto').createHash('sha256').update(blob).digest('hex'),'dfe8906f7a79341ef8f232a9947624b976ea384fecd545532541ea19dc12f144');
+});
