@@ -6653,5 +6653,50 @@
         "https://rsigym.org/"
       ]
     ]
+  },
+  "MLD-1253": {
+    "reviewed_on": "2026-12-27",
+    "prerequisites": [
+      "MLD-0041",
+      "MLD-0829",
+      "MLD-0270",
+      "MLD-0384"
+    ],
+    "sections": [
+      [
+        "What an agent tool-call trace records",
+        "An agent tool-call trace (also called a tool-use trace or agent execution log) is an execution trace focused on the boundary between the model, its harness and external tools. It records observable requests and outcomes, not the model’s private reasoning or intent. Use it to diagnose multi-step tasks, evaluate compliance with tool constraints and investigate unexpected side effects."
+      ],
+      [
+        "How to join events across a run",
+        "Assign a run ID and a unique call ID to each proposed invocation. Link child calls to their parent, and record the tool name, sanitized arguments, permission decision, execution status and sanitized result or error. Distinguish proposed, blocked, started and completed events. For asynchronous calls, preserve causal relationships rather than assuming wall-clock order is sufficient."
+      ],
+      [
+        "Worked example: a claimed test run",
+        "In a synthetic coding sandbox an agent reports that tests passed. The trace shows a test command started and then exited with code 2, while a second invocation was blocked by the harness. Neither event supports the success claim. Check the captured result, the test report and the final workspace state independently. A tool call recorded as successful may still have tested the wrong files."
+      ],
+      [
+        "Turn logs into a repeatable evaluation",
+        "Freeze the initial environment and permitted tool schema. For each held-out task, compare the expected actions with the actual call IDs, verify result provenance and score final state separately from policy compliance. For example, count unauthorized executed calls separately from blocked proposals and report missing-event rates as a limitation. GitHub’s Copilot Evals release illustrates repeated behavior checks across customized tools and agents; it does not certify every deployment."
+      ],
+      [
+        "Privacy and reliability tradeoffs",
+        "Full arguments and outputs can include credentials, private prompts, source code or personal data. Redact at collection, restrict access, set retention limits and preserve enough metadata to correlate events. Sampling and dropped events reduce completeness; duplicated or out-of-order events can mislead. A missing call is not proof it never happened, and a recorded call is not proof of authorization."
+      ],
+      [
+        "Distinguish telemetry from evidence of intent",
+        "Use a trace alongside an independent state checker and an authorization policy. Compare a baseline with a changed harness under identical tasks. A suspicious sequence can motivate a controlled follow-up, but it does not establish a hidden objective. GitHub’s November 17 enterprise announcement describes streaming Copilot session and tool-call activity to Microsoft Agent 365; this is an example of audit infrastructure, not an independent safety benchmark."
+      ]
+    ],
+    "citations": [
+      [
+        "GitHub, Copilot Evals public preview (November 17, 2026; repeatable agent behavior evaluation)",
+        "https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview/"
+      ],
+      [
+        "GitHub, Copilot activity through Microsoft Agent 365 (November 17, 2026; enterprise audit integration)",
+        "https://github.blog/changelog/2026-11-17-monitor-github-copilot-activity-through-microsoft-agent-365/"
+      ]
+    ]
   }
 }

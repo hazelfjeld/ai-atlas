@@ -1209,9 +1209,17 @@
       "bytes": 49181,
       "sha256": "fb5a9d53b3e2be8236d19635c15db3b07b2931e3d5b72d78b71fbe6e05236218",
       "published_at": "2026-12-27T05:29:00Z"
+    },
+    {
+      "date": "2026-12-26",
+      "revision": 8,
+      "path": "data/daily/editions/2026-12-26-v8.json",
+      "bytes": 50478,
+      "sha256": "107c472b88ae6740fb8acf9ed17ec84e211fccef97ad3fd7e96647082d0abd9e",
+      "published_at": "2026-12-27T08:29:00Z"
     }
   ],
   "last_successful_publish_at": "2026-12-27T07:06:03Z",
-  "status": "edition_revision_7_production_verified",
-  "coverage_note": "2026-12-26 v7: two existing guide enrichments production verified; ten reports, six new concepts and original collection window preserved. No new news collection."
+  "status": "edition_revision_8_pending_production_verification",
+  "coverage_note": "2026-12-26 v8: existing Trace guide enrichment pending exact Cloudflare/GitHack/browser checks. Ten reports, six new concepts and original collection window preserved. No new news collection."
 }

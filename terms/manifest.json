@@ -6261,8 +6261,8 @@
   },
   "MLD-1253": {
     "path": "terms/MLD-1253-trace.html",
-    "sha256": "28816efc5980b5ea7501abc910c905499d601026269560410501cee8bc4f4103",
-    "expanded": false
+    "sha256": "4a6f7d1235982ed6a787faa98fc15106cfd1f7079ecf33a6451021fdea0db3b5",
+    "expanded": true
   },
   "MLD-1254": {
     "path": "terms/MLD-1254-train-test-contamination.html",
