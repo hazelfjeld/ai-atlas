@@ -1227,7 +1227,7 @@
       "published_at": "2026-12-27T12:29:07Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-27T09:57:28Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-27 v1: existing Structured output guide enrichment; catalog-only update pending exact Cloudflare/GitHack/browser checks. No new news collection; prior verified clock retained."
+  "last_successful_publish_at": "2026-12-27T14:01:47Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-27 v1: existing Structured output guide enrichment production-verified through exact Cloudflare HTTP, hosted browser and GitHack checks. Catalog-only update; no new news collection."
 }
