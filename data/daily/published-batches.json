@@ -9014,8 +9014,8 @@
       "edition_date": "2026-12-26",
       "validation_result": "independent_sha256_primary_preprint_and_project_protocol_canonical_alias_screen",
       "batch_id": "catalog-publication-20261226-rsi-lift",
-      "status": "one_term_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "one_term_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-26-v5",
       "resolved_catalog_proposal_ids": [
         "term-proposal:rsi-lift:2612.41450"
@@ -9047,8 +9047,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-26T22:30:57Z",
           "note": "Candidate SHA-256 654bd5c753b4d84bcee9abbdd2061e48af40e886b317567c4c28eba51c02faa9 (43836 UTF-8 bytes); retains original ten news items and collection window."
+        },
+        {
+          "edition": "2026-12-26-v5",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 4b25dd9f5c8907c3f858c978736190b8b6e8ba25 passed Cloudflare workflow 52025250661 (production job 160863202553): 777 verified HTTP files per hostname on three hostnames and 9,337 PASS log entries. Catalog/GitHack workflow 52025250788 passed; job 160858843625 explicitly verified December 26 v5 and MLD-1427. Edition v4/v5 and original source batch SHA-256 hashes matched independently; ten news items and original collection window retained. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks.",
+          "verified_at": "2026-12-27T00:30:00Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-27T00:30:00Z",
+      "production_verified_revision": 5,
+      "last_verified_at": "2026-12-27T00:30:00Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-26&revision=5",
+      "production_commit": "4b25dd9f5c8907c3f858c978736190b8b6e8ba25",
+      "production_workflow_run_id": 52025250661,
+      "githack_workflow_run_id": 52025250788,
+      "verification_scope": "Exact main 4b25dd9f5c8907c3f858c978736190b8b6e8ba25 passed Cloudflare workflow 52025250661 (production job 160863202553): 777 verified HTTP files per hostname on three hostnames and 9,337 PASS log entries. Catalog/GitHack workflow 52025250788 passed; job 160858843625 explicitly verified December 26 v5 and MLD-1427. Edition v4/v5 and original source batch SHA-256 hashes matched independently; ten news items and original collection window retained. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
     }
   ]
 }

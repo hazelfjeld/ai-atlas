@@ -1195,7 +1195,7 @@
       "published_at": "2026-12-26T22:30:57Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-26T21:26:34Z",
-  "status": "edition_revision_5_pending_production_verification",
-  "coverage_note": "2026-12-26 v5 candidate: cumulative daily edition plus RSI lift; ten original reports, six concepts; original collection window, collector cutoff and last verified clock preserved."
+  "last_successful_publish_at": "2026-12-27T00:30:00Z",
+  "status": "edition_revision_5_production_verified",
+  "coverage_note": "2026-12-26 v5: cumulative daily edition plus RSI lift production-verified; ten reports and six concepts; original collection window and collector cutoff preserved."
 }
