@@ -20,6 +20,23 @@
         "publication_kind": "software_release",
         "source_publisher": "vLLM",
         "site_addition_date": "2026-11-02"
+      },
+      {
+        "version": "v0.36.0",
+        "published_at": "2026-12-25",
+        "reviewed_on": "2026-12-26",
+        "summary": "The release adds supported models including Qwen4 MoE and Molmo3, native FP8 key-value cache attention on Hopper, and additional speculative decoding paths. These are implementation changes, not an Atlas throughput measurement.",
+        "compatibility": "Release artifacts list CUDA 13.2, ROCm 10.1, Intel XPU and CPU variants. The native FP8 cache attention path is specific to Hopper SM90; other quantization and drafting paths depend on the model and backend. Check the target accelerator, driver and model support before upgrading.",
+        "status_note": "The project publishes a v0.36.0 tagged release with installation instructions and package/container listings. Atlas has not installed or run these artifacts.",
+        "caveat": "No deployment, model-output equivalence test, independent benchmark or license audit was performed. Compare p50/p95 latency, tokens per second, cache memory and output quality at representative concurrency on the intended hardware before adopting the update.",
+        "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+        "evidence_level": "First-party GitHub release notes reviewed; performance claims not reproduced",
+        "review_status": "primary_release_notes_reviewed_not_reproduced",
+        "publication_kind": "software_release",
+        "source_publisher": "vLLM project",
+        "site_addition_date": "2026-12-26",
+        "source_batch_id": "atlas-daily-20261226-145056z-source-review-a",
+        "source_batch_sha256": "e757f69920d545b3856024aa67fd75115dbb48587cd936f67c8dcfe4d670004d"
       }
     ],
     "TECH-0006": [

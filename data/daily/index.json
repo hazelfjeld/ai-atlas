@@ -1193,9 +1193,17 @@
       "bytes": 43836,
       "sha256": "654bd5c753b4d84bcee9abbdd2061e48af40e886b317567c4c28eba51c02faa9",
       "published_at": "2026-12-26T22:30:57Z"
+    },
+    {
+      "date": "2026-12-26",
+      "revision": 6,
+      "path": "data/daily/editions/2026-12-26-v6.json",
+      "bytes": 45651,
+      "sha256": "229ba05c4f46cf48ecacb1fca2c90f1c24cc878e7dc366cc0daaf966b9f2c024",
+      "published_at": "2026-12-27T00:30:01Z"
     }
   ],
   "last_successful_publish_at": "2026-12-27T00:30:00Z",
-  "status": "edition_revision_5_production_verified",
-  "coverage_note": "2026-12-26 v5: cumulative daily edition plus RSI lift production-verified; ten reports and six concepts; original collection window and collector cutoff preserved."
+  "status": "edition_revision_6_pending_production_verification",
+  "coverage_note": "2026-12-26 v6 candidate: cumulative daily edition plus source-reviewed vLLM update; ten original reports and six concepts; original collection window, collector cutoff and last verified clock preserved."
 }
