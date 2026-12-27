@@ -1211,7 +1211,7 @@
       "published_at": "2026-12-27T05:29:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-27T03:26:40Z",
-  "status": "edition_revision_7_pending_production_verification",
-  "coverage_note": "2026-12-26 v7: two existing guide enrichments, pending exact Cloudflare/GitHack/browser checks; ten reports, six new concepts, original collection window and verified v6 clock preserved."
+  "last_successful_publish_at": "2026-12-27T07:06:03Z",
+  "status": "edition_revision_7_production_verified",
+  "coverage_note": "2026-12-26 v7: two existing guide enrichments production verified; ten reports, six new concepts and original collection window preserved. No new news collection."
 }
