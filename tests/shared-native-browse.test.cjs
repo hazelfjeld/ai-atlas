@@ -29,7 +29,7 @@ function hydrate(route,{focus=true,visible=true}={}){
  const link={dataset:{searchRoute:route},className:'site-mobile-chrome__search',getAttribute:()=> 'terms/index.html',querySelector:()=>null,replaceWith(form){replacement=form;active=null;}};
  const other={};active=focus?link:other;
  if(!focus)link.replaceWith=form=>{replacement=form;};
- const document={get activeElement(){return active;},addEventListener(_,cb){callback=cb;},querySelector(selector){assert.equal(selector,'#global-search');return null;},querySelectorAll:()=>[link],createElement(tag){return{tag,dataset:{},children:[],setAttribute(){},append(...c){this.children.push(...c);},getClientRects(){return visible?[1]:[];},focus(opts){active=this;focusOptions=opts;}};}};
+ const document={get activeElement(){return active;},addEventListener(_,cb){callback=cb;},querySelector(selector){assert.equal(selector,'#global-search');return null;},querySelectorAll:()=>[link],createElement(tag){return{tag,dataset:{},children:[],classList:{add(){}},setAttribute(){},append(...c){this.children.push(...c);},getClientRects(){return visible?[1]:[];},focus(opts){active=this;focusOptions=opts;}};}};
  vm.runInNewContext(hydration,{document});callback();
  return {replacement,active,other,focusOptions};
 }

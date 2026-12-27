@@ -842,7 +842,7 @@ body:has(.site-chrome) .tech-actions > div{
 .site-mobile-chrome__search-submit{
   flex:none;display:grid;place-items:center;min-width:34px;min-height:36px;
   padding:0 4px;margin:0;border:0;border-radius:6px;background:transparent;
-  color:var(--muted,#627067);font:inherit;font-size:22px;cursor:pointer
+  color:var(--muted,#627067);font:inherit;font-size:22px;line-height:1;cursor:pointer
 }
 .site-mobile-chrome__search-submit:hover{color:var(--ink,#202b28);background:var(--soft,#eaf1ea)}
 .topbar .global-search:focus-within,
@@ -2927,3 +2927,15 @@ body:has(> .site-chrome.demo-site-chrome) > main > .quick-intro > p:not([class])
   }
 }
 /* atlas-forced-current-navigation:end */
+
+/* atlas-shared-live-search-chrome:begin */
+/* The common enhanced search component owns its adornment geometry. Keep the
+   native browse link untouched and preserve the original form/route hooks. */
+form.atlas-shared-search-form > .site-mobile-chrome__search-icon{
+  flex:none;font-size:22px;line-height:1;
+}
+@media (min-width:651px){
+  form.atlas-shared-search-form{gap:9px}
+  form.atlas-shared-search-form > .site-mobile-chrome__search-icon{font-size:20px}
+}
+/* atlas-shared-live-search-chrome:end */

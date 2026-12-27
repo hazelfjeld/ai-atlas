@@ -22,10 +22,13 @@ function hydrate({focused = true, visible = true, route = '../index.html#/search
     }
   };
   active = focused ? link : other;
-  const discoverField = {attributes: {}, setAttribute(key, value) { this.attributes[key] = value; }};
+  const node = () => ({attributes: {}, classList: {values: [], add(value) { this.values.push(value); }},
+    setAttribute(key, value) { this.attributes[key] = value; }});
+  const discoverField = node(), discoverIcon = node(), discoverHint = node(), discoverSubmit = node();
   const discoverForm = {
-    attributes: {}, setAttribute(key, value) { this.attributes[key] = value; },
-    querySelector(selector) { assert.equal(selector, 'input[type="search"]'); return discoverField; }
+    ...node(),
+    querySelector(selector) { return {'input[type="search"]':discoverField, ':scope > span':discoverIcon,
+      ':scope > kbd':discoverHint, ':scope > button[type="submit"]':discoverSubmit}[selector]; }
   };
   const document = {
     get activeElement() { return active; },
@@ -34,8 +37,7 @@ function hydrate({focused = true, visible = true, route = '../index.html#/search
     querySelectorAll: () => discover ? [] : [link],
     createElement(tag) {
       return {
-        tag, dataset: {}, children: [], attributes: {},
-        setAttribute(key, value) { this.attributes[key] = value; },
+        ...node(), tag, dataset: {}, children: [],
         append(...children) { this.children.push(...children); },
         getClientRects() { return visible ? [1] : []; },
         focus(options) { active = this; focusOptions = options; }
@@ -45,7 +47,7 @@ function hydrate({focused = true, visible = true, route = '../index.html#/search
   vm.runInNewContext(block, {document});
   handler();
   const field = discover ? discoverField : replacement.children.find(child => child.tag === 'input');
-  return {field, active, other, body, replacement, focusOptions, discoverForm};
+  return {field, active, other, body, replacement, focusOptions, discoverForm, discoverIcon, discoverHint, discoverSubmit};
 }
 
 test('native search hydration retains keyboard focus at root and nested routes', () => {
@@ -75,8 +77,24 @@ test('Discover hydration configures its existing search field without replacing 
   assert.equal(result.field.autocomplete, 'off');
   assert.equal(result.field.attributes['aria-label'], 'Search AI Updates');
   assert.equal(result.discoverForm.attributes.role, 'search');
+  assert.ok(result.discoverForm.classList.values.includes('atlas-shared-search-form'));
+  assert.ok(result.discoverIcon.classList.values.includes('site-mobile-chrome__search-icon'));
+  assert.equal(result.discoverHint.attributes['aria-hidden'], 'true');
+  assert.equal(result.discoverSubmit.attributes['aria-label'], 'Submit search');
 });
 
 test('offline application embeds the exact shared search hydration behavior', () => {
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(block));
+});
+
+test('native and Discover form adornments use the same enhanced component', () => {
+  const native = hydrate(), discover = hydrate({discover:true});
+  assert.ok(native.replacement.classList.values.includes('atlas-shared-search-form'));
+  const hint = native.replacement.children.find(child => child.tag === 'kbd');
+  const submit = native.replacement.children.find(child => child.tag === 'button');
+  assert.equal(hint.className, discover.discoverHint.className);
+  assert.equal(hint.attributes['aria-hidden'], discover.discoverHint.attributes['aria-hidden']);
+  assert.equal(submit.className, discover.discoverSubmit.className);
+  assert.equal(submit.type, discover.discoverSubmit.type);
+  assert.equal(submit.attributes['aria-label'], discover.discoverSubmit.attributes['aria-label']);
 });

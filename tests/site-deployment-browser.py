@@ -680,6 +680,18 @@ with sync_playwright() as p:
             discover_font = search_page.locator('#global-query').evaluate(
                 'el => getComputedStyle(el).fontSize')
             discover_search_frame = search_page.locator('#global-search').bounding_box()
+            def search_chrome(form):
+                return form.evaluate("""el => {
+                    const icon = el.querySelector('.site-mobile-chrome__search-icon');
+                    const hint = el.querySelector('kbd.site-mobile-chrome__search-hint');
+                    const submit = el.querySelector('button[type=submit]');
+                    return {shared:el.classList.contains('atlas-shared-search-form'),
+                        gap:getComputedStyle(el).gap, icon:getComputedStyle(icon).fontSize,
+                        hintHidden:hint.getAttribute('aria-hidden'),
+                        submitHeight:submit.getBoundingClientRect().height,
+                        submitLabel:submit.getAttribute('aria-label')};
+                }""")
+            discover_chrome = search_chrome(search_page.locator('#global-search'))
             for search_route in ('whats-new.html', 'research.html',
                                  'playbooks.html', 'games.html',
                                  'technology/index.html', 'terms/index.html',
@@ -700,6 +712,14 @@ with sync_playwright() as p:
                       ' ' + search_scheme + ' ' + str(search_width),
                       native_font == discover_font and
                       native_font == ('16px' if search_width <= 650 else '12px'))
+                native_chrome = search_chrome(search_page.locator('form.site-mobile-chrome__search-form'))
+                check('shared search adornment semantics and geometry ' + search_route +
+                      ' ' + search_scheme + ' ' + str(search_width),
+                      native_chrome == discover_chrome and native_chrome['shared']
+                      and native_chrome['hintHidden'] == 'true'
+                      and native_chrome['submitLabel'] == 'Submit search'
+                      and native_chrome['icon'] == ('22px' if search_width <= 650 else '20px')
+                      and native_chrome['submitHeight'] == 36)
                 if search_width >= 651:
                     native_search_frame = search_page.locator('form.site-mobile-chrome__search-form').bounding_box()
                     check('Shared desktop search right edge, width and height ' + search_route +

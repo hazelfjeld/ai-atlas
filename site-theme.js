@@ -408,6 +408,28 @@ function configureSharedSearchField(form, field) {
   field.maxLength = 200;
 }
 
+/* Normalize the existing search adornments once, regardless of which shell
+   provided the form. Keep Discover's actual nodes and native link enhancement;
+   neither needs a second form, an independent keyboard hint, or page CSS. */
+function configureSharedSearchChrome(form, icon, hint, submit) {
+  form.classList.add('atlas-shared-search-form');
+  if (icon) {
+    icon.classList.add('site-mobile-chrome__search-icon');
+    icon.setAttribute('aria-hidden', 'true');
+  }
+  if (hint) {
+    hint.className = 'site-mobile-chrome__search-hint';
+    hint.textContent = '/';
+    hint.setAttribute('aria-hidden', 'true');
+  }
+  if (submit) {
+    submit.type = 'submit';
+    submit.className = 'site-mobile-chrome__search-submit';
+    submit.setAttribute('aria-label', 'Submit search');
+    submit.textContent = '↵';
+  }
+}
+
 // Rehydrate only the native entry's last submitted query. No autofocus:
 // a Back traversal must not unexpectedly open a phone's keyboard.
 function restoreNativeSearchQuery(field) {
@@ -423,6 +445,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const discoverForm = document.querySelector('#global-search');
   const discoverField = discoverForm?.querySelector('input[type="search"]');
   if (discoverField) configureSharedSearchField(discoverForm, discoverField);
+  if (discoverField) configureSharedSearchChrome(discoverForm,
+    discoverForm.querySelector(':scope > span'), discoverForm.querySelector(':scope > kbd'),
+    discoverForm.querySelector(':scope > button[type="submit"]'));
   document.querySelectorAll('a.site-mobile-chrome__search[href]').forEach(link => {
     const route = link.dataset?.searchRoute || link.getAttribute('href') || '';
     if (!/^(?:\.\.\/)*index\.html#\/search$/.test(route)) return;
@@ -431,24 +456,15 @@ document.addEventListener('DOMContentLoaded', () => {
     // Retain the original, build-time navigation destination even when this
     // mobile-only form is hidden by the shared desktop breakpoint.
     form.dataset.searchRoute = route;
-    const icon = link.querySelector('.site-mobile-chrome__search-icon');
-    if (icon) form.append(icon.cloneNode(true));
+    const icon = link.querySelector('.site-mobile-chrome__search-icon')?.cloneNode(true);
+    if (icon) form.append(icon);
     const field = document.createElement('input');
     field.className = 'site-mobile-chrome__search-input';
     configureSharedSearchField(form, field);
     restoreNativeSearchQuery(field);
     const submit = document.createElement('button');
-    submit.type = 'submit';
-    submit.className = 'site-mobile-chrome__search-submit';
-    submit.setAttribute('aria-label', 'Submit search');
-    submit.textContent = '↵';
-    // Discover labels the working desktop / shortcut alongside its search.
-    // Reuse that same key hint across native page families; CSS suppresses it
-    // on phones where the real 36px submit action is more useful.
     const hint = document.createElement('kbd');
-    hint.className = 'site-mobile-chrome__search-hint';
-    hint.textContent = '/';
-    hint.setAttribute('aria-hidden', 'true');
+    configureSharedSearchChrome(form, icon, hint, submit);
     form.append(field, hint, submit);
     const hadSearchFocus = document.activeElement === link;
     link.replaceWith(form);
