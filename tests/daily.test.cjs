@@ -2162,7 +2162,7 @@ test('December 22 revision 6 only integrates the deferred profile and retains ea
  const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
  test('December 26 vLLM release is a source-reviewed update of the existing stable profile',()=>{
   const id='TECH-0288',p=read('publication.json'),rows=p.extensions.technologies.flatMap(x=>read(x.path)),updates=read('content/technology-release-updates.json').updates[id],u=updates.find(x=>x.version==='v0.36.0');
-  assert.equal(rows.filter(x=>x.id===id&&x.name==='vLLM').length,1);assert.ok(updates[0].version.includes('v0.33.0rc3'));assert.ok(u);assert.match(u.compatibility,/CUDA 13\\.2/);assert.match(u.compatibility,/Hopper SM90/);assert.match(u.caveat,/No deployment/);
+  assert.equal(rows.filter(x=>x.id===id&&x.name==='vLLM').length,1);assert.ok(updates[0].version.includes('v0.33.0rc3'));assert.ok(u);assert.match(u.compatibility,/CUDA 13\.2/);assert.match(u.compatibility,/Hopper SM90/);assert.match(u.caveat,/No deployment/);
   const html=fs.readFileSync('technology/TECH-0288-vllm.html','utf8');assert.ok(html.includes(u.version));assert.ok(html.includes(u.source_url));
  });
  test('December 26 v6 retains verified v5 evidence and resolves one deferred technology update',()=>{
