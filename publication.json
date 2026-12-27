@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 309,
-    "terms": 1427,
+    "terms": 1429,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -873,6 +873,13 @@
         "sha256": "c46e15570d36b6fc49b7a6ca9c37f830e92e9b6ca48c910089fe022bba7628f6",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-98.json",
+        "bytes": 2844,
+        "sha256": "5d53808dfbfd953884a63b0fd5b473df7ea7fdc7c70a9997e5b526bcbb419468",
+        "kind": "terms",
+        "count": 2
       }
     ]
   },
@@ -884,8 +891,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 70531,
-      "sha256": "00963d1e868815eb663c930f3a9513c55cea90a2193056170617abfb447cf6ce"
+      "bytes": 71547,
+      "sha256": "a8d5a44bdd9a6a74575e175e726fcba96776557f97057a6ee0750e2c418a5e90"
     },
     {
       "path": "data/technology-sources.json",
@@ -940,10 +947,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1427,
-    "linked_term_count": 1427,
-    "detailed_page_count": 140,
-    "editorially_reviewed_guide_count": 140,
+    "imported_term_count": 1429,
+    "linked_term_count": 1429,
+    "detailed_page_count": 142,
+    "editorially_reviewed_guide_count": 142,
     "reviewed_on": "2026-12-27",
     "page_manifest": "terms/manifest.json"
   },
@@ -1599,6 +1606,20 @@
         "date_added": "2026-12-26",
         "source_checked_on": "2026-12-26",
         "review_scope": "December 26 collector batch independently matched 39005 UTF-8 bytes and SHA-256; all 1426 canonical names and aliases screened. Primary preprint and author project protocol reviewed. Benchmark-specific metric; no independent replication. Pending production verification."
+      },
+      {
+        "id": "MLD-1428",
+        "source_proposal_id": "term-proposal:stein-variational-gradient-descent",
+        "date_added": "2026-12-27",
+        "source_checked_on": "2026-12-27",
+        "review_scope": "December 27 collector batch independently matched SHA-256 and 38235 UTF-8 bytes. All 1427 canonical names and aliases screened; primary references checked. Pending production verification."
+      },
+      {
+        "id": "MLD-1429",
+        "source_proposal_id": "term-proposal:cdlm-solver:2612.41338",
+        "date_added": "2026-12-27",
+        "source_checked_on": "2026-12-27",
+        "review_scope": "December 27 collector batch independently matched SHA-256 and 38235 UTF-8 bytes. All 1427 canonical names and aliases screened; primary references checked. Pending production verification."
       }
     ]
   }

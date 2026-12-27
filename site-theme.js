@@ -1007,7 +1007,7 @@ function syncSharedRailCount(link, count, label, badge = null, unit = 'catalog r
 function syncSharedNativeCatalogCounts(primary) {
   if (!primary || typeof primary.querySelectorAll !== 'function') return;
   /* atlas-native-catalog-counts:begin */
-  const counts = {"index.html#/dictionary":1427,"index.html#/technologies":309,"index.html#/safety":10,"index.html#/papers":30,"research.html":30};
+  const counts = {"index.html#/dictionary":1429,"index.html#/technologies":309,"index.html#/safety":10,"index.html#/papers":30,"research.html":30};
   /* atlas-native-catalog-counts:end */
   for (const link of primary.querySelectorAll('a[href]')) {
     const route = link.getAttribute('href').replace(/^\.\.\//, '');

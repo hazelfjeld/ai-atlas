@@ -1678,5 +1678,26 @@
     "url": "https://rsigym.org/",
     "kind": "Author project documentation",
     "review_status": "Reviewed 2026-12-26; held-out evaluation and task weighting checked"
+  },
+  {
+    "id": "SVGD-LIU-WANG-2016",
+    "title": "Stein Variational Gradient Descent: A General Purpose Bayesian Inference Algorithm",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2016/hash/b3ba8f1bee1238a2f37603d90b58898d-Abstract.html",
+    "kind": "Primary conference paper",
+    "review_status": "Reviewed 2026-12-27; method and evidence scope checked"
+  },
+  {
+    "id": "SVGD-LIU-OVERVIEW",
+    "title": "Stein Variational Inference",
+    "url": "https://www.cs.utexas.edu/~lqiang/stein_variational.html",
+    "kind": "Author method overview",
+    "review_status": "Reviewed 2026-12-27; interacting particle interpretation checked"
+  },
+  {
+    "id": "CDLM-SOLVER-ZHANG-2026",
+    "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+    "url": "https://arxiv.org/abs/2612.41338",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-27; abstract and experimental claims checked; no independent replication"
   }
 ]
