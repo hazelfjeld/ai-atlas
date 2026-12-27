@@ -8,7 +8,7 @@
   "published_counts": {
     "papers": 30,
     "alerts": 10,
-    "technologies": 309,
+    "technologies": 311,
     "terms": 1429,
     "playbooks": 20
   },
@@ -192,6 +192,13 @@
         "count": 1,
         "bytes": 5081,
         "sha256": "69fdf98243a0c9c966a9678933b1acfa38fe5eafa6c252653e43eccca00b3be0"
+      },
+      {
+        "path": "data/technologies-13.json",
+        "kind": "technologies",
+        "count": 2,
+        "bytes": 7620,
+        "sha256": "b5d91cf14ec9452582c0f34e9a058d558acfa42ae4e2ce0275cf62e871d10e87"
       }
     ],
     "terms": [
@@ -1030,6 +1037,20 @@
         "date_added": "2026-12-22",
         "source_checked_on": "2026-12-22",
         "review_scope": "Exact December 22 collector SHA-256 and 41,923 bytes checked; all 308 existing technology names and aliases screened. Developer release, text and vision model cards and runtime documentation reviewed; no independent execution. Pending production verification."
+      },
+      {
+        "id": "TECH-0310",
+        "source_proposal_id": "tech-proposal:cinnamon:2612.41309",
+        "date_added": "2026-12-27",
+        "source_checked_on": "2026-12-27",
+        "review_scope": "Author preprint and project documentation reviewed December 27; no independent execution or benchmark."
+      },
+      {
+        "id": "TECH-0311",
+        "source_proposal_id": "tech-proposal:sk-hynix:hbm4e-8-high:2026-12-27",
+        "date_added": "2026-12-27",
+        "source_checked_on": "2026-12-27",
+        "review_scope": "Manufacturer announcement reviewed December 27; no independent performance, pricing or system availability verification."
       }
     ],
     "terms": [

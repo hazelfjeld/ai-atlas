@@ -1,0 +1,153 @@
+[
+  {
+    "id": "TECH-0310",
+    "name": "cinnamon",
+    "section": "30 · Development and reproducibility",
+    "kind": "Experiment configuration library",
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "Training",
+      "Tooling"
+    ],
+    "stages": [
+      "Build",
+      "Test",
+      "Reproduce"
+    ],
+    "what": "Open-source Python configuration library for declaring the space of an experiment separately from its component implementations. Typed parameters declare alternatives and constraints; reusable keys link configurations to components. It expands combinations and checks conditions before constructing components.",
+    "edge": "For constrained experiment sweeps, early validation can avoid constructing invalid configurations. Reusable registrations can also reduce repeated setup across projects. The benefit depends on the size and structure of the configuration space.",
+    "best_for": "Research pipelines with interdependent model and data choices. For example, declare two model families, three learning rates and a condition restricting one family to one rate: enumerate six combinations, reject two, and launch the four valid configurations.",
+    "watch_out": "Eager enumeration can grow combinatorially. Configuration code must be trusted, and valid configurations are not necessarily scientifically meaningful. No independent package installation, performance or dependency audit was performed.",
+    "alternatives": [
+      "Hydra",
+      "Fiddle",
+      "Gin"
+    ],
+    "source_url": "https://github.com/nlp-unibo/cinnamon",
+    "keywords": [
+      "experiment configuration",
+      "constraint validation",
+      "parameter sweep",
+      "reproducibility"
+    ],
+    "aliases": [
+      "cinnamon-core"
+    ],
+    "access": "The project repository declares MIT; check dependencies and distribution terms independently. No paid software price verified.",
+    "runtime": "Python 3.10+ according to the project documentation; configuration checking itself needs no accelerator. Training hardware depends on the registered components.",
+    "concept_ids": [
+      "MLD-0492",
+      "MLD-0534",
+      "MLD-0535",
+      "MLD-0391"
+    ],
+    "alternative_ids": [
+      "TECH-0115"
+    ],
+    "initial_release_date": "2026-12-24",
+    "source_revision": "December 24 preprint and project repository reviewed December 27, 2026",
+    "notes": "The date refers to the paper submission, not a verified first software release. The example is illustrative. The library validates configurations, rather than optimizing hyperparameters or supplying a distributed job scheduler.",
+    "lifecycle": "Public source repository and research preprint; package installation not independently tested.",
+    "comparison_basis": "First-party documentation and author preprint, not independent benchmark rankings.",
+    "complexity": "Intermediate",
+    "execution": "Python configuration declaration and validation before experiment launch",
+    "test_before_choice": "Declare a small sweep with a known invalid combination; compare expected valid counts, diagnostic quality, time to enumerate, and reproducibility with your existing configuration workflow. Keep model and training code fixed.",
+    "primary_sources": [
+      {
+        "title": "Project repository",
+        "url": "https://github.com/nlp-unibo/cinnamon"
+      },
+      {
+        "title": "Author preprint",
+        "url": "https://arxiv.org/abs/2612.41309"
+      }
+    ],
+    "evidence_status": "Author preprint and project documentation reviewed December 27; no independent execution or benchmark.",
+    "reviewed_on": "2026-12-27",
+    "catalog_added_on": "2026-12-27",
+    "concepts": [
+      "Grid search",
+      "Hyperparameter",
+      "Hyperparameter optimization",
+      "Experiment tracking"
+    ],
+    "linked_concepts": [
+      "Grid search",
+      "Hyperparameter",
+      "Hyperparameter optimization",
+      "Experiment tracking"
+    ]
+  },
+  {
+    "id": "TECH-0311",
+    "name": "SK hynix 8-High HBM4E",
+    "section": "23 · Compute and deployment platforms",
+    "kind": "Stacked accelerator DRAM",
+    "tags": [
+      "AI",
+      "DL",
+      "LLM",
+      "Hardware",
+      "Infrastructure"
+    ],
+    "stages": [
+      "Inference",
+      "Training",
+      "Evaluate"
+    ],
+    "what": "High-bandwidth memory stack for compatible AI accelerators, using eight 32-gigabit DRAM dies for 32 GB capacity. The manufacturer describes a 12 nm base die and advanced molded underfill packaging.",
+    "edge": "Higher memory throughput can benefit bandwidth-limited model decoding and training when the accelerator and controller can use it. The manufacturer reports more than 16 Gbps per pin and more than 20% better power efficiency than previous-generation HBM4; system-level performance is not independently established.",
+    "best_for": "Accelerator system design for bandwidth-sensitive AI workloads. For example, compare delivered tokens per second at fixed model, batch and power budget across compatible accelerator systems rather than treating per-pin speed as application throughput.",
+    "watch_out": "Requires compatible memory controllers and specialized advanced packaging; it is not interchangeable with a DIMM or a GPU upgrade. Thermals, controller design, stack count and workload bottlenecks determine realized performance. Vendor claims are not independent measurements.",
+    "alternatives": [
+      "HBM4",
+      "HBM3E",
+      "Other compatible accelerator memory systems"
+    ],
+    "source_url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+    "keywords": [
+      "HBM4E",
+      "high bandwidth memory",
+      "stacked DRAM",
+      "accelerator memory",
+      "memory bandwidth"
+    ],
+    "aliases": [
+      "SK hynix 32 GB HBM4E"
+    ],
+    "access": "Proprietary hardware. No public component pricing or open design license verified.",
+    "runtime": "Requires an accelerator designed for HBM4E, compatible memory controller and integrated advanced packaging. Eight 32 Gb dies correspond to 32 GB nominal capacity per stack; no retail end-system availability verified.",
+    "concept_ids": [
+      "MLD-0724",
+      "MLD-0062"
+    ],
+    "alternative_ids": [],
+    "initial_release_date": "2026-12-27",
+    "source_revision": "Manufacturer announcement dated December 27, 2026",
+    "notes": "Early production is for customer qualification. The vendor also describes a separate 12-High 48 GB configuration sampled earlier; do not conflate them.",
+    "lifecycle": "Early mass production announced; customer qualification and end-system shipping are separate milestones.",
+    "comparison_basis": "Manufacturer specifications and announcement; no independent measurements or delivery verification.",
+    "complexity": "Advanced",
+    "execution": "Integrated accelerator memory subsystem",
+    "test_before_choice": "On actual compatible hardware, measure sustained bandwidth, power and thermals with representative access patterns, then compare end-to-end prefill, decode and training performance at matched precision and batch size.",
+    "primary_sources": [
+      {
+        "title": "Manufacturer announcement",
+        "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+      }
+    ],
+    "evidence_status": "Manufacturer announcement reviewed December 27; no independent performance, pricing or system availability verification.",
+    "reviewed_on": "2026-12-27",
+    "catalog_added_on": "2026-12-27",
+    "concepts": [
+      "Memory bandwidth",
+      "Arithmetic intensity"
+    ],
+    "linked_concepts": [
+      "Memory bandwidth",
+      "Arithmetic intensity"
+    ]
+  }
+]
