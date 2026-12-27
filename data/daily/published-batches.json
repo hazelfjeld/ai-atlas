@@ -9124,6 +9124,55 @@
       "production_workflow_run_id": 52044712916,
       "githack_workflow_run_id": 52044712943,
       "verification_scope": "Exact main 8f33b384e6bd3872471152fadb4dade712776e9d passed Cloudflare workflow 52044712916 (production job 160927019308): 778 verified HTTP files per hostname on three hostnames and 9,337 PASS log entries. Catalog/GitHack workflow 52044712943 passed; job 160921633180 explicitly verified December 26 v6 and TECH-0288. Edition v5/v6 and original source batch SHA-256 hashes matched independently; ten news items and original collection window retained. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "303b9e7a31e364d8d430e53d66affe936abffbc2",
+      "source_batch_path": "daily-queue/batches/2026-11-24-atlas-daily-20261124-20261124t141644729z-source-review-a.json",
+      "source_batch_sha256": "6d62a0c544907829fbde3919bbee80efc59621026f2c2c9f946736b6463d8903",
+      "source_batch_bytes": 43293,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261124-20261124t141644729z-source-review-a",
+      "edition_date": "2026-12-26",
+      "batch_id": "catalog-publication-20261226-risk-controlled-text-to-sql",
+      "validation_result": "source_batch_sha256_bytes_verified_primary_abstract_mirror_canonical_existing_guides",
+      "status": "existing_guides_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-26-v7",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:risk-controlled-text-to-sql:2026-11-24"
+      ],
+      "accepted_term_ids": [
+        "MLD-0198",
+        "MLD-0142"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0,
+        "existing_guides_updated": 2
+      },
+      "review_notes": "Exact staged batch SHA-256 and 43293 bytes matched. Author abstract mirrored by RePEc and arXiv-indexed sources; direct arXiv retrieval unavailable. Existing canonical guides enriched; no new IDs or independent benchmark replication.",
+      "publication_history": [
+        {
+          "edition": "2026-12-26-v7",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-27T05:29:00Z",
+          "note": "Candidate SHA-256 fb5a9d53b3e2be8236d19635c15db3b07b2931e3d5b72d78b71fbe6e05236218 (49181 bytes); previous immutable edition retained."
+        }
+      ]
     }
   ]
 }

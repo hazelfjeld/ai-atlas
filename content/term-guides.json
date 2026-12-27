@@ -1113,7 +1113,7 @@
     ]
   },
   "MLD-0142": {
-    "reviewed_on": "2026-11-02",
+    "reviewed_on": "2026-12-26",
     "prerequisites": [
       "MLD-0691",
       "MLD-0137",
@@ -1156,6 +1156,10 @@
       [
         "Limitations, misconceptions and evidence boundary",
         "Measured calibration depends on which event, population, time window and prediction interface are defined. No finite test establishes perfect calibration everywhere; post-hoc correction can conceal underlying model weaknesses and fail after deployment shifts. The cited work studies measured classifier behavior and calibration estimators; this guide presents mechanisms and a proposed synthetic audit, not a newly reported AI incident or a guarantee of safe operation."
+      ],
+      [
+        "Calibrate a text-to-SQL acceptance decision",
+        "A confidence score ranks generated SQL by estimated correctness, but good ranking or successful execution is not a certified probability of correctness. In the November 2026 preprint by Singh and colleagues, a separate critic judges the query and result, and a random forest combines those signals with generator uncertainty and structural features. Use held-out labeled queries to choose and certify a selective acceptance threshold, then report both the accepted fraction and error among accepted queries. For an invented example, accepting 40 of 100 queries with two errors gives 40% coverage and 5% empirical selective error; it does not prove a population risk bound. More abstention reduces usefulness, and a second model call adds latency. Distribution shift or critic errors can invalidate the intended reliability; do not transfer a certified threshold without fresh calibration evidence."
       ]
     ],
     "citations": [
@@ -1174,11 +1178,15 @@
       [
         "Kuleshov, Fenner and Ermon, Accurate Uncertainties for Deep Learning Using Calibrated Regression (ICML 2018; related regression setting)",
         "https://proceedings.mlr.press/v80/kuleshov18a.html"
+      ],
+      [
+        "Singh, Sarmah and Pasquali, Know When to Abstain: Conformal Confidence Estimation for Text-to-SQL (2026 preprint)",
+        "https://arxiv.org/abs/2611.31190"
       ]
     ]
   },
   "MLD-0198": {
-    "reviewed_on": "2026-11-02",
+    "reviewed_on": "2026-12-26",
     "prerequisites": [
       "MLD-0691",
       "MLD-0931",
@@ -1225,6 +1233,10 @@
       [
         "Primary evidence and review boundary",
         "Lei and colleagues establish distribution-free regression inference under appropriate sampling assumptions; Angelopoulos and Bates explain practical constructions and extensions; Romano, Patterson and Candes study quantile-adaptive regression intervals. These are cited methodological results and the numeric exercise above is synthetic. Always review the actual assumptions and data-generation process before claiming that a conformal guarantee applies to a deployment."
+      ],
+      [
+        "Risk-controlled abstention for text-to-SQL",
+        "A query can execute successfully and still answer the wrong question. Singh, Sarmah and Pasquali propose a generator and separate critic, then combine their signals in a random forest. A Learn-then-Test acceptance threshold controls the error rate among accepted queries with high probability under the calibration assumptions; a conformal p-value addresses false abstention separately. For an illustrative deployment, if 50 of 100 queries are accepted and four are wrong, empirical selective error is 4/50 = 8%, while coverage is 50%. Neither number alone certifies a 15% risk budget. Use labeled gold-query execution for calibration, keep test labels untouched, and recalibrate after a schema or workload shift. The authors report that the risk guarantee did not transfer from Spider to BIRD; the preprint is not independent production evidence."
       ]
     ],
     "citations": [
@@ -1239,6 +1251,10 @@
       [
         "Romano, Patterson and Candes, Conformalized Quantile Regression (NeurIPS 2019; adaptive-width intervals)",
         "https://arxiv.org/abs/1905.03222"
+      ],
+      [
+        "Singh, Sarmah and Pasquali, Know When to Abstain: Conformal Confidence Estimation for Text-to-SQL (2026 preprint)",
+        "https://arxiv.org/abs/2611.31190"
       ]
     ]
   },

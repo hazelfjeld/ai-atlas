@@ -115,7 +115,7 @@ test('Calibration and conformal prediction guides expose their assumptions, work
   for (const [id, patterns] of Object.entries(required)) {
     const g = guides[id];
     assert.ok(g && termManifest[id], 'Missing direct guide page '+id);
-    assert.equal(g.reviewed_on, '2026-11-02');
+    assert.equal(g.reviewed_on, '2026-12-26');
     assert.ok(g.sections.length >= 9);
     assert.ok(g.sections.every(([heading, text]) => heading.length >= 8 && text.length >= 120));
     assert.equal(new Set(g.sections.map(([heading]) => heading)).size, g.sections.length);
