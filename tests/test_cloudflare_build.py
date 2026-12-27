@@ -172,6 +172,34 @@ class Packaging(unittest.TestCase):
         self.assertEqual(len(attempts), 3)
         self.assertTrue(all(response.closed for response in responses))
 
+    def test_homepage_alias_retries_stale_revision_and_requires_exact_bytes(self):
+        calls, responses, pauses = [], [], []
+
+        class EdgeResponse(io.BytesIO):
+            status = 200
+
+            def __init__(self, revision, body):
+                super().__init__(body)
+                self.headers = {'X-Atlas-Revision': revision}
+
+        def request(path, extra=None):
+            calls.append((path, extra))
+            response = EdgeResponse('old', b'old-home') if len(calls) == 1 else EdgeResponse('new', b'new-home')
+            responses.append(response)
+            return response
+
+        with tempfile.TemporaryDirectory() as folder:
+            directory = Path(folder)
+            (directory / 'index.html').write_bytes(b'new-home')
+            verifier.verify_homepage_rewrite(request, directory, 'new', attempts=3, interval=0, pause=pauses.append)
+            self.assertEqual(calls, [('', None), ('', {'Cache-Control': 'no-cache'})])
+            self.assertTrue(all(response.closed for response in responses))
+            self.assertEqual(pauses, [0])
+            with self.assertRaisesRegex(AssertionError, 'Homepage rewrite failed'):
+                verifier.verify_homepage_rewrite(lambda *_: EdgeResponse('new', b'wrong-home'), directory, 'new')
+            with self.assertRaisesRegex(AssertionError, 'Asset revision still stale'):
+                verifier.verify_homepage_rewrite(lambda *_: EdgeResponse('old', b'new-home'), directory, 'new', attempts=2, interval=0, pause=lambda _: None)
+
     def test_transient_disconnects_retry_without_skipping_byte_verification(self):
         calls, sleeps = [], []
         def flaky(request, timeout):
