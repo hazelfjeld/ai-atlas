@@ -9311,6 +9311,76 @@
       "production_workflow_run_id": 52115870617,
       "githack_workflow_run_id": 52115870666,
       "verification_scope": "Exact main aef85bd47f4fb5c13b4c46b1787be7d777760250 passed Cloudflare workflow 52115870617 (production job 161153953428): HTTP verification on three hostnames and 9,442 PASS log entries. Catalog/GitHack workflow 52115870666 passed; job 161149436671 verified December 27 v1 and MLD-1179. The edition SHA-256 matched independently against the hosted source snapshot. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "batch_id": "atlas-daily-20261227-141222z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "f4a2e44e9117dae8730f0128631b5bbb5eb5c50f",
+      "source_batch_path": "daily-queue/batches/2026-12-27-atlas-daily-20261227-141222z-source-review-a.json",
+      "source_batch_sha256": "abc017413b44daa49fefb9a4ff0bf458c4842467b41b9ad5f7c7a723e86d5bf9",
+      "source_batch_bytes": 38235,
+      "edition_date": "2026-12-27",
+      "validation_result": "independent_sha256_receipt_id_and_archive_url_dedup_primary_and_institutional_source_review",
+      "status": "partially_published_10_news_4_catalog_deferred_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-27-v2",
+      "accepted_news_ids": [
+        "ai-news-sk-hynix-hbm4e-8-high-mass-production-2026-12-27",
+        "ai-news-arxiv-2612-41338",
+        "ai-news-arxiv-2612-41309",
+        "ai-news-arxiv-2612-41298",
+        "ai-news-arxiv-2612-41191",
+        "ai-news-arxiv-2612-41454",
+        "ai-news-arxiv-2612-41400",
+        "ai-news-ggml-org-llama-cpp-b13729",
+        "ai-news-science-10-1126-science-ael6556",
+        "ai-news-final-bench-egnium-backprop-free-challenge-2026-12-26"
+      ],
+      "source_news_ids": [
+        "ai-news:sk-hynix:hbm4e-8-high-mass-production:2026-12-27",
+        "ai-news:arxiv:2612.41338",
+        "ai-news:arxiv:2612.41309",
+        "ai-news:arxiv:2612.41298",
+        "ai-news:arxiv:2612.41191",
+        "ai-news:arxiv:2612.41454",
+        "ai-news:arxiv:2612.41400",
+        "ai-news:ggml-org:llama.cpp:b13729",
+        "ai-news:science:10.1126-science.ael6556",
+        "ai-news:final-bench:egnium-backprop-free-challenge:2026-12-26"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [
+        "ai-news:caixin:china-payment-firms:2026-12-24"
+      ],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:cinnamon:2612.41309",
+        "tech-proposal:sk-hynix:hbm4e-8-high:2026-12-27",
+        "term-proposal:stein-variational-gradient-descent",
+        "term-proposal:cdlm-solver:2612.41338"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [],
+      "resolved_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 10,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 1,
+        "catalog_deferred": 4,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact staging SHA-256 and original v1 edition hash verified. Historical archive records screened by DOI, version, name, IDs and URLs; no matching news records found. Ten reports independently source-checked. Payment-firm attack AI attribution remains unverified despite Reuters coverage. SVGD and CDLM-Solver primary sources reviewed; no exact catalog name/alias matches found, but canonical related-ID, prior proposal and generated index/detail integration remain pending. cinnamon and SK hynix 8-High HBM4E primary sources reviewed; profile differentiation and generated integration remain pending. No collector cutoff advance; previous certified clock and script-free news preserved.",
+      "publication_history": [
+        {
+          "edition": "2026-12-27-v2",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-27T14:30:00Z",
+          "note": "Candidate SHA-256 591209925a27ed33f2b8713da564b0e2ba40323f4abd2078a0a92571e22a412b (33072 UTF-8 bytes); preserves the certified Structured output guide site change and all previous revisions."
+        }
+      ]
     }
   ]
 }
