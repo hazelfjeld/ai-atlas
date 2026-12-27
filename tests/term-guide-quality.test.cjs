@@ -393,7 +393,7 @@ test('Exact match and structured output guides distinguish structural validity f
   for (const [id, patterns] of Object.entries(expectations)) {
     const guide = guides[id];
     assert.ok(guide && termManifest[id], 'Missing canonical term guide: ' + id);
-    assert.equal(guide.reviewed_on, '2026-11-03');
+    assert.equal(guide.reviewed_on, id === 'MLD-1179' ? '2026-12-27' : '2026-11-03');
     assert.ok(guide.sections.length >= 9, 'Incomplete teaching sections for ' + id);
     assert.ok(guide.sections.every(([heading, body]) => heading.length >= 8 && body.length >= 120));
     assert.equal(new Set(guide.sections.map(([heading]) => heading)).size, guide.sections.length);

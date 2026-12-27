@@ -3087,7 +3087,7 @@
     ]
   },
   "MLD-1179": {
-    "reviewed_on": "2026-11-03",
+    "reviewed_on": "2026-12-27",
     "prerequisites": [
       "MLD-0203",
       "MLD-1245",
@@ -3133,6 +3133,18 @@
       [
         "Decision criteria and common misconceptions",
         "Choose structured generation when downstream tools need typed, predictable arguments or machine-readable extraction; choose a deterministic parser when the input grammar is known and stable. Always check that the chosen inference backend supports the exact schema subset you rely on. JSON mode does not imply schema adherence; schema adherence does not imply semantic truth; a synthetic benchmark score does not imply field safety, security or general deployment readiness."
+      ],
+      [
+        "Measure success on two independent axes",
+        "Use the same denominator of attempted tasks for schema validity and end-to-end task success. Also report task correctness among schema-valid outputs, and separately count invalid responses, refusals and timeouts. In a synthetic 100-receipt evaluation, 90 outputs pass the schema but only 72 are both schema-valid and factually correct. The structural pass rate is 90%, joint success is 72%, and conditional correctness is 72/90 = 80%. The remaining 18 valid objects still contain wrong values. Conditioning alone hides the ten invalid attempts."
+      ],
+      [
+        "Compare implementations without attributing causality to a framework",
+        "A November 20, 2026 preprint by Shapiro and colleagues evaluates six Python implementation conditions across five business workflows under a shared model and common contract. The authors report a 5,400-row confirmatory evaluation and distinct structural and task-quality outcomes, including errors among schema-valid rows. These are author-reported system-configuration comparisons, not a controlled isolation of the effect of each library feature. Keep task instances, scoring rules, retry budgets and model versions comparable, and record all attempts when evaluating your own stack."
+      ],
+      [
+        "Choose a task oracle that matches the consequence",
+        "For receipts, compare amounts, currency and line-item totals to independent annotations and arithmetic checks. For SQL, evaluate results in a read-only test database and verify authorization separately; matching types or successful execution cannot establish that the query answers the right question. For policy questions, use evidence and a rubric with human adjudication of uncertain cases. Retain task-specific scores alongside the schema check rather than replacing one with the other. A benchmark pass is not a deployment safety guarantee."
       ]
     ],
     "citations": [
@@ -3151,6 +3163,10 @@
       [
         "Muse Research original IFParse v2.0 author announcement, not an independently audited benchmark",
         "https://discuss.huggingface.co/t/ifparse-2-0-release/191309"
+      ],
+      [
+        "Shapiro et al., Schema-Validated LLM Workflows: benchmark protocol and six Python implementation conditions (November 2026 preprint)",
+        "https://arxiv.org/abs/2611.27106"
       ]
     ]
   },
