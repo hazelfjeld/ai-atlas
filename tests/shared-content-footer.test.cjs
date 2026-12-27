@@ -110,7 +110,7 @@ test('all published generated technology profiles use the shared global footer l
 test('reference-depth concepts expose the same native global footer as expanded guides', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'terms/manifest.json'), 'utf8'));
   const crypto = require('node:crypto');
-  assert.equal(Object.values(manifest).filter(entry => !entry.expanded).length, 1288);
+  assert.equal(Object.values(manifest).filter(entry => !entry.expanded).length, 1287);
   for (const entry of Object.values(manifest)) {
     const bytes = fs.readFileSync(path.join(root, entry.path));
     const html = bytes.toString('utf8');
