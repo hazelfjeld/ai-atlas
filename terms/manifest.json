@@ -501,7 +501,7 @@
   },
   "MLD-0101": {
     "path": "terms/MLD-0101-bayesian-inference.html",
-    "sha256": "e9c1aa2a1ea40a1f1d97f1d9c85519f873b9d2ee0754bf90548edaf2aceb1821",
+    "sha256": "b668ad62cac1f6ac0cf50cca98233650d04c3625484ef9a36e16c865ec9a7423",
     "expanded": false
   },
   "MLD-0102": {
@@ -1466,7 +1466,7 @@
   },
   "MLD-0294": {
     "path": "terms/MLD-0294-denoising.html",
-    "sha256": "c6a97dc18c3fea57593b9b3df1cfc7133621ee4392de2e572416632e95f0262e",
+    "sha256": "5bffc001b3f9435123cc8ee9b766634795c0040f8ef88ef5cb393e0e2d4ac3a0",
     "expanded": false
   },
   "MLD-0295": {
@@ -1551,12 +1551,12 @@
   },
   "MLD-0311": {
     "path": "terms/MLD-0311-diffusion-model.html",
-    "sha256": "fd75acd49ac08f0f6912ac2b630346c94761cad5f6bb444ad7d8bc3286df0a37",
+    "sha256": "9f26befa46c172734cc56a839d687bb2e4670345b33dad277efacac42ad96898",
     "expanded": false
   },
   "MLD-0312": {
     "path": "terms/MLD-0312-diffusion-sampler.html",
-    "sha256": "a757ecba627adba98c657466af737cef1b8985f806f17146456bd1f93671859a",
+    "sha256": "c968696a0abd5d88ec14d917fec1bb7b85e0bd783c973ffa9b68bfff50c6aac5",
     "expanded": false
   },
   "MLD-0313": {
@@ -3046,7 +3046,7 @@
   },
   "MLD-0610": {
     "path": "terms/MLD-0610-kullback-leibler-divergence.html",
-    "sha256": "a8664d3718f8443234fef1da7625a114caf1fa956582eeece837a83044791628",
+    "sha256": "8111c15092843cdf4ebcd66e7aba523b98a3b1047b8cca4856b65448369588f6",
     "expanded": false
   },
   "MLD-0611": {
@@ -3491,7 +3491,7 @@
   },
   "MLD-0699": {
     "path": "terms/MLD-0699-markov-chain-monte-carlo.html",
-    "sha256": "94ef61bc7f4dd872b46104a04ec365cda31f10846df75f95176cc0496510fdbd",
+    "sha256": "c4c79e25d52f187eac409b389d0656b6c493aaef36d30ff7dd7c1eb984124ee8",
     "expanded": false
   },
   "MLD-0700": {
@@ -4901,7 +4901,7 @@
   },
   "MLD-0981": {
     "path": "terms/MLD-0981-radial-basis-function-kernel.html",
-    "sha256": "b788afc61959ed2d92657a95d9bf984cbdb869aeeb0ae64b40c15032fb8a3a87",
+    "sha256": "241468f28dab085fc7ec81717b06c17e9ffa550cd0c6f1478df43e8c317182dc",
     "expanded": false
   },
   "MLD-0982": {
@@ -6496,7 +6496,7 @@
   },
   "MLD-1300": {
     "path": "terms/MLD-1300-variational-inference.html",
-    "sha256": "9927bf6d79bd55a26d6be0964c296f558faae04a319e23f8c0766904e862fcaf",
+    "sha256": "4c5b37f2b2867da11ac5f068e85963853a348d02ac843426bf9a614ca78dd4d8",
     "expanded": false
   },
   "MLD-1301": {
@@ -6926,7 +6926,7 @@
   },
   "MLD-1386": {
     "path": "terms/MLD-1386-joint-discrete-diffusion.html",
-    "sha256": "c6e02b48aa8f76d0cf47eff8887e67f92afcee416aa0873cd270004c246d78f5",
+    "sha256": "0c11324f0916cb723bbe01cab99d23668a51a310c081e0d689c7fa2ab5b3545d",
     "expanded": true
   },
   "MLD-1387": {
@@ -7132,6 +7132,16 @@
   "MLD-1427": {
     "path": "terms/MLD-1427-rsi-lift.html",
     "sha256": "8c3ed5735183b871fe80eda6622c57f849aacf5d68183f02075435fc75f968eb",
+    "expanded": true
+  },
+  "MLD-1428": {
+    "path": "terms/MLD-1428-stein-variational-gradient-descent.html",
+    "sha256": "a6688e643cfc6a30182ddc494ca0043edd276e16419de36af6297b59bdd64749",
+    "expanded": true
+  },
+  "MLD-1429": {
+    "path": "terms/MLD-1429-cdlm-solver.html",
+    "sha256": "fef7bfd59223995ae4eae7832091ae0e4b7782f1683653e9671e6773bd1e9a98",
     "expanded": true
   }
 }
