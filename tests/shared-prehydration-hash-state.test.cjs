@@ -89,7 +89,7 @@ function exercise(hash, failedResource) {
     querySelector(selector){return selector==='.discover-mobile-chrome'?header:null;},
   };
   assert.ok(recovery,'locate actual Discover script recovery block');
-  vm.runInNewContext(recovery+'\n'+block,{window,document,URLSearchParams});
+  vm.runInNewContext(recovery+'\n'+source.split('/* atlas-shared-workspace-context:begin */')[1].split('/* atlas-shared-workspace-context:end */')[0]+'\n'+block,{window,document,URLSearchParams});
   assert.equal(typeof resourceError,'function');
   if (failedResource) resourceError({target:failedResource});
   assert.equal(typeof callback,'function');

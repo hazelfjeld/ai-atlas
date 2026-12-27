@@ -160,15 +160,19 @@ function renderNav(){
   // the same selected canonical rail label, as the standalone shared chrome.
   const selectedName=nav.querySelector('a.nav-link[aria-current="page"] span:not(.nav-count)');
   const currentName=selectedName?.textContent?.trim()||labels[view];
-  if(mobileHeading){
-    mobileHeading.dataset.pageLabel=currentName;
-    // The breadcrumb is hidden on phones to leave room for working search.
-    // Announce its current section on the visible menu trigger instead.
-    mobileHeading.setAttribute('aria-label','AI Updates mobile header · '+currentName);
-    mobileHeading.querySelector('#discover-mobile-nav > summary')?.setAttribute('aria-label','Toggle navigation · '+currentName);
+  if(window.atlasSyncSharedWorkspaceContext){
+    window.atlasSyncSharedWorkspaceContext(mobileHeading,currentName,$('breadcrumb'),
+      mobileHeading?.querySelector('#discover-mobile-nav > summary'));
+  }else{
+    // Recovery when the shared chrome script itself fails: keep real labels.
+    if(mobileHeading){
+      mobileHeading.dataset.pageLabel=currentName;
+      mobileHeading.setAttribute('aria-label','AI Updates mobile header · '+currentName);
+      mobileHeading.querySelector('#discover-mobile-nav > summary')?.setAttribute('aria-label','Toggle navigation · '+currentName);
+    }
+    $('breadcrumb').textContent=currentName;
   }
-  $('breadcrumb').textContent=currentName;
-  document.title=view==='overview'?'AI Updates — AI research, tools & concepts':labels[view]+' · AI Updates';
+  document.title=view==='overview'?'AI Updates — AI research, tools & concepts':currentName+' · AI Updates';
   $('snapshot-date').textContent=date(D.meta.research_checked_on);
   renderDock();
 }

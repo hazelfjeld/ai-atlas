@@ -156,6 +156,21 @@ function showDiscoverScriptRecovery() {
 }
 /* atlas-discover-script-recovery:end */
 
+/* atlas-shared-workspace-context:begin */
+// Keep the visible workspace identity, header name and menu trigger in step.
+// Callers supply their existing nodes: native pages and Discover have different
+// title slots, but should never maintain independent naming behavior.
+function syncSharedWorkspaceContext(chrome, label, title, mobileToggle) {
+  if (!label) return;
+  if (title) title.textContent = label;
+  if (!chrome) return;
+  chrome.dataset.pageLabel = label;
+  chrome.setAttribute('aria-label', 'AI Updates mobile header · ' + label);
+  if (mobileToggle) mobileToggle.setAttribute('aria-label', 'Toggle navigation · ' + label);
+}
+if (typeof window !== 'undefined') window.atlasSyncSharedWorkspaceContext = syncSharedWorkspaceContext;
+/* atlas-shared-workspace-context:end */
+
 /* atlas-prehydration-section-state:begin */
 
 // A native page may become the canonical destination for an existing hash
@@ -279,16 +294,10 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   const name = current?.querySelector('span:not(.nav-count)')?.textContent?.trim() || untabbedLabel;
   const breadcrumb = document.getElementById('breadcrumb');
-  if (name && breadcrumb) breadcrumb.textContent = name;
   if (name) document.title = current?.dataset.view === 'overview'
     ? 'AI Updates — AI research, tools & concepts' : name + ' · AI Updates';
   const header = document.querySelector('.discover-mobile-chrome');
-  if (name && header) {
-    header.dataset.pageLabel = name;
-    header.setAttribute('aria-label', 'AI Updates mobile header · ' + name);
-    mobileNav.querySelector(':scope > summary')
-      ?.setAttribute('aria-label', 'Toggle navigation · ' + name);
-  }
+  syncSharedWorkspaceContext(header, name, breadcrumb, mobileNav.querySelector(':scope > summary'));
   // A direct secondary hash must not show the hard-coded Discover teaser while
   // its requested section is pending. Keep the real loading status visible;
   // only remove the original teaser, never an already-rendered view or error.
@@ -343,14 +352,9 @@ function syncResearchNavigation(hashView) {
     if (link === selected) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
-  document.title = label + ' | AI Updates';
-  chrome.dataset.pageLabel = label;
-  // The mobile header and its visible title must announce the same Research hash view.
-  chrome.setAttribute('aria-label', 'AI Updates mobile header · ' + label);
-  const title = chrome.querySelector('.site-mobile-chrome__title');
-  if (title) title.textContent = label;
-  chrome.querySelector('details.site-mobile-chrome__nav > summary')
-    ?.setAttribute('aria-label', 'Toggle navigation · ' + label);
+  document.title = label + ' · AI Updates';
+  syncSharedWorkspaceContext(chrome, label, chrome.querySelector('.site-mobile-chrome__title'),
+    chrome.querySelector('details.site-mobile-chrome__nav > summary'));
 }
 if (typeof window !== 'undefined') window.atlasSyncResearchNavigation = syncResearchNavigation;
 document.addEventListener('DOMContentLoaded', () => {
@@ -1007,7 +1011,7 @@ function syncSharedRailCount(link, count, label, badge = null, unit = 'catalog r
 function syncSharedNativeCatalogCounts(primary) {
   if (!primary || typeof primary.querySelectorAll !== 'function') return;
   /* atlas-native-catalog-counts:begin */
-  const counts = {"index.html#/dictionary":1429,"index.html#/technologies":309,"index.html#/safety":10,"index.html#/papers":30,"research.html":30};
+  const counts = {"index.html#/dictionary":1429,"index.html#/technologies":311,"index.html#/safety":10,"index.html#/papers":30,"research.html":30};
   /* atlas-native-catalog-counts:end */
   for (const link of primary.querySelectorAll('a[href]')) {
     const route = link.getAttribute('href').replace(/^\.\.\//, '');
@@ -1029,18 +1033,10 @@ document.addEventListener('DOMContentLoaded', () => {
   // A selected primary section is not the identity of an editorial subpage.
   // Respect the server-rendered page label on first paint and after hydration.
   const label = chrome.dataset.pageLabel || active?.textContent?.trim() || heading?.textContent?.trim() || document.title.split('·')[0].trim();
-  chrome.dataset.pageLabel = label;
-  // Discover already names its mobile header; give every native page the same
-  // accessible workspace identity from its existing canonical title source.
-  chrome.setAttribute('aria-label', 'AI Updates mobile header · ' + label);
+  const mobileToggle = chrome.querySelector(':scope > details.site-mobile-chrome__nav > summary');
+  syncSharedWorkspaceContext(chrome, label, null, mobileToggle);
   ensureSharedWorkspaceTitle(chrome, label);
   syncReferenceParentSelection(chrome);
-  // Every shared mobile menu should announce the same current workspace as
-  // its visible header. Native reference pages still carry a generic
-  // script-free summary label; normalize it centrally after hydration instead
-  // of duplicating a screen-reader-only label in every page template.
-  const mobileToggle = chrome.querySelector(':scope > details.site-mobile-chrome__nav > summary');
-  if (mobileToggle && label) mobileToggle.setAttribute('aria-label', 'Toggle navigation · ' + label);
   // Reuse the canonical desktop brand in the native mobile drawer. Never
   // maintain a second logo template; no-JS <details> navigation still works.
   const menu = chrome.querySelector('.site-mobile-chrome__menu');

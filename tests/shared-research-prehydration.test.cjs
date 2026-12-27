@@ -63,7 +63,7 @@ function run(initialHash) {
     }
   };
   assert.ok(block, 'shared research prehydration block must exist');
-  vm.runInNewContext(block, {document, window});
+  vm.runInNewContext(script.split('/* atlas-shared-workspace-context:begin */')[1].split('/* atlas-shared-workspace-context:end */')[0]+'\n'+block, {document, window});
   assert.equal(typeof ready, 'function');
   ready();
   return {views, rails, title, toggle, chrome, window, document,
@@ -71,7 +71,7 @@ function run(initialHash) {
 }
 function check(state, title, selected, parent) {
   assert.equal(state.title.textContent, title);
-  assert.equal(state.document.title, title + ' | AI Updates');
+  assert.equal(state.document.title, title + ' · AI Updates');
   assert.deepEqual(state.views.filter(v => v.classes.has('active')).map(v => v.dataset.nav), [selected]);
   assert.equal(state.chrome.dataset.pageLabel, title);
   assert.equal(state.chrome.attributes.get('aria-label'), 'AI Updates mobile header · ' + title);
@@ -108,8 +108,9 @@ test('first-paint fix reuses native routes, survives offline and adds no header'
   assert.ok(offline.includes('/* atlas-native-research-prehydration:begin */' +
     block + '/* atlas-native-research-prehydration:end */'));
   assert.equal(script.split('/* atlas-native-research-prehydration:begin */').length - 1, 1);
-  assert.equal(script.split("chrome.setAttribute('aria-label', 'AI Updates mobile header · ' + label);").length - 1, 2,
-    'Research and all native page families must share contextual mobile header labels');
+  assert.equal(script.split("chrome.setAttribute('aria-label', 'AI Updates mobile header · ' + label);").length - 1, 1,
+    'Research, native pages and Discover share one contextual mobile header implementation');
+  assert.match(block, /syncSharedWorkspaceContext\(chrome, label, chrome\.querySelector/);
   assert.equal((research.match(/class="research-mobile-topbar site-mobile-chrome"/g) || []).length, 1);
   assert.equal((research.match(/class="site-chrome research-site-chrome"/g) || []).length, 1);
   for (const key of ['papers', 'alerts', 'coverage'])

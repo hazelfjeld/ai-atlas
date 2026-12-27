@@ -1198,10 +1198,11 @@ test('Research hash views update both shared navigation landmarks and the real w
     'Do not leave two active secondary destinations');
   assert.ok(script.includes("link.classList.toggle('active', link === selected)"),
     'Visible local view selection must follow the same current link');
-  assert.ok(script.includes('chrome.dataset.pageLabel = label'));
+  assert.ok(script.includes('syncSharedWorkspaceContext(chrome, label, chrome.querySelector'));
+  assert.ok(shared.includes('chrome.dataset.pageLabel = label'));
   assert.ok(script.includes("chrome.querySelector('.site-mobile-chrome__title')") &&
-    script.includes('if (title) title.textContent = label'));
-  assert.ok(script.includes("document.title = label + ' | AI Updates'"),
+    shared.includes('if (title) title.textContent = label'));
+  assert.ok(script.includes("document.title = label + ' · AI Updates'"),
     'Research route changes must keep the AI Updates site identity');
   assert.ok(html.includes('class="site-chrome__more-links"') &&
     html.includes('class="site-mobile-chrome__more-links"'), 'Shared navigation landmarks are present');

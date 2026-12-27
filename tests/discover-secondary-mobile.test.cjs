@@ -38,6 +38,7 @@ test('Discover nested mobile More reflects the selected secondary workspace',()=
   const disclosureEnd=shared.indexOf("\nif (typeof window !== 'undefined') window.atlasSyncAutomaticDisclosure",disclosureStart);
   assert.ok(disclosureStart>=0&&disclosureEnd>disclosureStart,'use real shared disclosure ownership');
   const syncDisclosure=vm.runInNewContext('('+shared.slice(disclosureStart,disclosureEnd)+')');
+  const syncContext=vm.runInNewContext(shared.split('/* atlas-shared-workspace-context:begin */')[1].split('/* atlas-shared-workspace-context:end */')[0]+'\nsyncSharedWorkspaceContext');
   const more={open:false,dataset:{},querySelector:()=>mobile.slice(4).find(a=>a.current())||null};
   const desktopMore={open:false,dataset:{},querySelector:()=>desktop.slice(4).find(a=>a.current())||null};
   const rail={querySelectorAll:()=>desktop,querySelector:selector=>{
@@ -58,7 +59,7 @@ test('Discover nested mobile More reflects the selected secondary workspace',()=
   const context={document:{title:'',querySelectorAll:()=>mobile,
       getElementById:id=>elements[id]||null,
       querySelector:selector=>selector==='.discover-mobile-chrome'?mobileHeading:more},
-    window:{ATLAS_OFFLINE:false,atlasSyncDiscoverMobileSelection:sync,atlasSyncAutomaticDisclosure:syncDisclosure},$:name=>elements[name],
+    window:{ATLAS_OFFLINE:false,atlasSyncDiscoverMobileSelection:sync,atlasSyncAutomaticDisclosure:syncDisclosure,atlasSyncSharedWorkspaceContext:syncContext},$:name=>elements[name],
     sets:{},notebook:{saved:[]},labels:Object.fromEntries(sections.map(s=>[s,s])),
     view:'overview',D:{meta:{research_checked_on:'2026-11-01'}},date:x=>x,renderDock(){}};
   vm.runInNewContext(app.slice(start,end),context);
@@ -72,6 +73,7 @@ test('Discover nested mobile More reflects the selected secondary workspace',()=
     assert.equal(desktopMore.open,true,section+' is visible in desktop More');
     assert.equal(mobileHeading.dataset.pageLabel,sectionNames[section]);
     assert.equal(elements.breadcrumb.textContent,sectionNames[section], 'visible shared topbar follows SPA routing');
+    assert.equal(context.document.title,sectionNames[section]+' · AI Updates','browser title uses the same canonical name');
     assert.equal(mobileHeading.getAttribute('aria-label'),'AI Updates mobile header · '+sectionNames[section]);
     assert.equal(menuToggle.getAttribute('aria-label'),'Toggle navigation · '+sectionNames[section]);
   }
