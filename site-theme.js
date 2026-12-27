@@ -495,28 +495,25 @@ function rememberSearchFocus() {
 // desktop transition, not its primary parent or the brand. The shared native
 // markup already exposes aria-current before JavaScript; do not infer routes.
 function focusSharedDesktopRail() {
-  // The current destination may be in any rail group (including Calculators).
-  // Query the shared navigation landmarks, not an incomplete list of groups.
-  const destination = document.querySelector('nav.site-chrome a[aria-current], #sidebar a[aria-current]') ||
-    document.querySelector('.site-chrome__brand') ||
-    document.querySelector('#sidebar .brand') ||
-    document.querySelector('#navigation a');
+  // The generated desktop landmark is the same in every family. Keep the
+  // workspace-specific CSS and hydration hooks out of keyboard navigation.
+  const railSelector = 'nav[aria-label="AI Updates primary navigation"]';
+  const destination = document.querySelector(railSelector + ' a[aria-current]');
   // A user may have collapsed More before rotating to mobile. The active link
   // retains aria-current but is not focusable inside a closed <details>.
   // Preserve their disclosure choice; put focus on its visible summary rather
   // than reopening the menu or silently stranding keyboard focus on <body>.
   const collapsedMore = destination?.closest?.(
-    'details.site-chrome__more:not([open]), details#additional-navigation:not([open])');
+    'details:not([open])');
   const candidate = collapsedMore?.querySelector(':scope > summary') || destination;
-  const fallback = document.querySelector('.site-chrome__brand') ||
-    document.querySelector('#sidebar .brand') ||
-    document.querySelector('#navigation a');
-  const target = [candidate, fallback].find(node => node?.getClientRects?.().length);
+  const brand = document.querySelector(railSelector + ' a[aria-label="AI Updates home"]');
+  const firstLink = document.querySelector(railSelector + ' .site-chrome__links a');
+  const target = [candidate, brand, firstLink].find(node => node?.getClientRects?.().length);
   if (!target) return;
   target.focus({preventScroll:true});
   // A visible element can still be clipped by a scrolled desktop rail. Reveal
   // it in that rail only; never scroll the reading workspace on drawer handoff.
-  const rail = target.closest?.('nav.site-chrome, #sidebar');
+  const rail = target.closest?.(railSelector);
   if (!rail?.getBoundingClientRect || !target.getBoundingClientRect) return;
   const frame = rail.getBoundingClientRect();
   const bounds = target.getBoundingClientRect();
@@ -811,7 +808,7 @@ let lastMobileToggleFocus = null;
 let lastSharedSearchFocus = null;
 document.addEventListener('focusin', event => {
   normalizeResearchEarlyLink(event);
-  lastDesktopRailFocus = event.target?.closest?.('.site-chrome,#sidebar') ? event.target : null;
+  lastDesktopRailFocus = event.target?.closest?.('nav[aria-label="AI Updates primary navigation"]') ? event.target : null;
   lastMobileToggleFocus = event.target?.matches?.('details.site-mobile-chrome__nav summary')
     ? event.target : null;
   // Keyboard wrap to the fixed outer toggle also restores the top of the rail.
