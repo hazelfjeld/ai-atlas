@@ -1225,9 +1225,17 @@
       "bytes": 2258,
       "sha256": "e699e140105e6a3ecc542459fa9f5141c61fa566b29eac5d883f05b874827cc8",
       "published_at": "2026-12-27T12:29:07Z"
+    },
+    {
+      "date": "2026-12-27",
+      "revision": 2,
+      "path": "data/daily/editions/2026-12-27-v2.json",
+      "bytes": 33072,
+      "sha256": "591209925a27ed33f2b8713da564b0e2ba40323f4abd2078a0a92571e22a412b",
+      "published_at": "2026-12-27T14:30:00Z"
     }
   ],
   "last_successful_publish_at": "2026-12-27T14:01:47Z",
-  "status": "edition_revision_1_production_verified",
-  "coverage_note": "2026-12-27 v1: existing Structured output guide enrichment production-verified through exact Cloudflare HTTP, hosted browser and GitHack checks. Catalog-only update; no new news collection."
+  "status": "edition_revision_2_pending_production_verification",
+  "coverage_note": "2026-12-27 v2: ten source-reviewed reports and retained Structured output guide enrichment pending exact Cloudflare/GitHack/browser checks. Prior verified clock retained."
 }
