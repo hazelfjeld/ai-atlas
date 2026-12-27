@@ -378,7 +378,7 @@ test('shared mobile drawer makes background inert without leaving hidden control
     addEventListener:(type,handler,capture) => {events[type] = handler; if(type==='toggle') assert.equal(capture,true);},
     querySelector:(selector) => selector === 'details.site-mobile-chrome__nav[open]'
       ? (drawer.open ? drawer : null)
-      : selector === 'nav.site-chrome a[aria-current], #sidebar a[aria-current]' ? desktopLink : null,
+      : selector === 'nav[aria-label="AI Updates primary navigation"] a[aria-current]' ? desktopLink : null,
     querySelectorAll:(selector) => selector === 'details.site-mobile-chrome__nav[open]' && drawer.open ? [drawer] : []
   };
   const window = {innerWidth:390, addEventListener:(name,fn)=>{events[name]=fn;}};
@@ -404,7 +404,7 @@ test('shared mobile drawer makes background inert without leaving hidden control
   assert.equal(main.inert,false, 'tablet resize clears mobile-only background isolation');
   assert.equal(document.activeElement,desktopLink,
     'keyboard focus returns to the selected desktop section, not the earlier brand or hidden toggle');
-  assert.ok(script.includes("document.querySelector('nav.site-chrome a[aria-current], #sidebar a[aria-current]') ||"),
+  assert.ok(script.includes("document.querySelector(railSelector + ' a[aria-current]')"),
     'active section must take priority over DOM-earlier brand link');
   assert.equal(preInert.inert,true);
   window.innerWidth = 390;
@@ -1700,10 +1700,10 @@ test('closed shared mobile toggle restores focus to the selected desktop rail', 
       if(selector==='details.site-mobile-chrome__nav[open]')return null;
       if(selector==='details.site-mobile-chrome__nav summary')return summary;
       // The current destination is selected from either shared rail landmark.
-      if(selector==='nav.site-chrome a[aria-current], #sidebar a[aria-current]')return railLink;
+      if(selector==='nav[aria-label="AI Updates primary navigation"] a[aria-current]')return railLink;
       // The shared focus routine also checks the real DOM's absent brand/
       // fallback nodes; querySelector returns null for those selectors.
-      if(['.site-chrome__brand','#sidebar .brand','#navigation a'].includes(selector))return null;
+      if(['nav[aria-label="AI Updates primary navigation"] a[aria-label="AI Updates home"]','nav[aria-label="AI Updates primary navigation"] .site-chrome__links a'].includes(selector))return null;
       throw new Error('Unexpected selector '+selector);
     }
   };
@@ -1736,7 +1736,7 @@ test('shared rail restores keyboard focus to visible mobile toggle after respons
   const summary = {focus() { document.activeElement = summary; }};
   const railLink = {
     getClientRects() { return []; },
-    closest(selector) { return selector.includes('.site-chrome') ? {} : null; }
+    closest(selector) { return selector === 'nav[aria-label="AI Updates primary navigation"]' ? {} : null; }
   };
   const contentInput = {closest() { return null; }};
   const document = {

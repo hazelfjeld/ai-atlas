@@ -32,12 +32,12 @@ test('responsive keyboard focus respects a collapsed native secondary disclosure
   const seen = [], link = node('hidden-current', seen, false);
   const summary = node('visible-more-summary', seen);
   link.closest = selector => {
-    assert.match(selector, /site-chrome__more:not\(\[open\]\)/);
+    assert.equal(selector, 'details:not([open])');
     return { querySelector: key => key === ':scope > summary' ? summary : null };
   };
   run({
-    'nav.site-chrome a[aria-current], #sidebar a[aria-current]': link,
-    '.site-chrome__brand': node('brand', seen),
+    'nav[aria-label="AI Updates primary navigation"] a[aria-current]': link,
+    'nav[aria-label="AI Updates primary navigation"] a[aria-label="AI Updates home"]': node('brand', seen),
   });
   assert.deepEqual(seen, ['visible-more-summary'],
     'do not focus an invisible aria-current link or reopen user-collapsed More');
@@ -46,8 +46,8 @@ test('responsive keyboard focus respects a collapsed native secondary disclosure
 test('responsive keyboard focus preserves expanded native secondary link', () => {
   const seen = [], link = node('active-current', seen);
   run({
-    'nav.site-chrome a[aria-current], #sidebar a[aria-current]': link,
-    '.site-chrome__brand': node('brand', seen),
+    'nav[aria-label="AI Updates primary navigation"] a[aria-current]': link,
+    'nav[aria-label="AI Updates primary navigation"] a[aria-label="AI Updates home"]': node('brand', seen),
   });
   assert.deepEqual(seen, ['active-current']);
 });
@@ -56,12 +56,12 @@ test('Discover secondary navigation follows the same collapsed focus policy', ()
   const seen = [], link = node('hidden-discover-current', seen, false);
   const summary = node('discover-more-summary', seen);
   link.closest = selector => {
-    assert.match(selector, /additional-navigation:not\(\[open\]\)/);
+    assert.equal(selector, 'details:not([open])');
     return { querySelector: () => summary };
   };
   run({
-    'nav.site-chrome a[aria-current], #sidebar a[aria-current]': link,
-    '#sidebar .brand': node('discover-brand', seen),
+    'nav[aria-label="AI Updates primary navigation"] a[aria-current]': link,
+    'nav[aria-label="AI Updates primary navigation"] a[aria-label="AI Updates home"]': node('discover-brand', seen),
   });
   assert.deepEqual(seen, ['discover-more-summary']);
 });
@@ -69,8 +69,8 @@ test('Discover secondary navigation follows the same collapsed focus policy', ()
 test('responsive focus follows the current link outside the primary and More groups', () => {
   const seen = [];
   run({
-    'nav.site-chrome a[aria-current], #sidebar a[aria-current]': node('calculators', seen),
-    '.site-chrome__brand': node('brand', seen),
+    'nav[aria-label="AI Updates primary navigation"] a[aria-current]': node('calculators', seen),
+    'nav[aria-label="AI Updates primary navigation"] a[aria-label="AI Updates home"]': node('brand', seen),
   });
   assert.deepEqual(seen, ['calculators']);
   const html = read('calculators.html');
@@ -80,12 +80,12 @@ test('responsive focus follows the current link outside the primary and More gro
 test('hidden or absent current rail link falls back to a visible brand', () => {
   const seen = [];
   run({
-    'nav.site-chrome a[aria-current], #sidebar a[aria-current]': node('hidden', seen, false),
-    '.site-chrome__brand': node('visible-brand', seen),
+    'nav[aria-label="AI Updates primary navigation"] a[aria-current]': node('hidden', seen, false),
+    'nav[aria-label="AI Updates primary navigation"] a[aria-label="AI Updates home"]': node('visible-brand', seen),
   });
   assert.deepEqual(seen, ['visible-brand']);
   seen.length = 0;
-  run({ '#sidebar .brand': node('discover-brand', seen), '#navigation a': node('discover-first-link', seen) });
+  run({ 'nav[aria-label="AI Updates primary navigation"] a[aria-label="AI Updates home"]': node('discover-brand', seen), 'nav[aria-label="AI Updates primary navigation"] .site-chrome__links a': node('discover-first-link', seen) });
   assert.deepEqual(seen, ['discover-brand']);
 });
 
@@ -228,10 +228,7 @@ test('desktop-to-mobile focus follows the entire shared rail, not only Discover 
       let focused = 0;
       const target = {
         closest(selector) {
-          const scopes = selector.split(',');
-          return control !== 'content' && (family === 'native'
-            ? scopes.includes('.site-chrome')
-            : scopes.includes('#sidebar') || (control === 'section' && scopes.includes('#navigation'))) ? {} : null;
+          return control !== 'content' && selector === 'nav[aria-label="AI Updates primary navigation"]' ? {} : null;
         },
         matches: () => false,
         getClientRects: () => [],
@@ -268,9 +265,9 @@ test('desktop-to-mobile focus follows the entire shared rail, not only Discover 
 // common drawer handoff must reveal its focus without moving the article.
 test('responsive focus reveals clipped active links in either desktop rail', () => {
   for (const [brandSelector, edge, bounds, expected] of [
-    ['.site-chrome__brand', 'below', {top:640,bottom:684}, 188],
-    ['#sidebar .brand', 'above', {top:10,bottom:54}, 66],
-    ['#sidebar .brand', 'inside', {top:200,bottom:244}, 100],
+    ['nav[aria-label="AI Updates primary navigation"] a[aria-label="AI Updates home"]', 'below', {top:640,bottom:684}, 188],
+    ['nav[aria-label="AI Updates primary navigation"] a[aria-label="AI Updates home"]', 'above', {top:10,bottom:54}, 66],
+    ['nav[aria-label="AI Updates primary navigation"] a[aria-label="AI Updates home"]', 'inside', {top:200,bottom:244}, 100],
   ]) {
     const seen = [], link = node(edge, seen);
     const rail = {scrollTop:100, clientTop:0, clientHeight:600,
@@ -278,10 +275,34 @@ test('responsive focus reveals clipped active links in either desktop rail', () 
     // Above case tests a 40px top inset from a clipped/offset rail.
     if (edge === 'above') rail.getBoundingClientRect=()=>({top:40});
     link.getBoundingClientRect=()=>bounds;
-    link.closest=selector=>selector==='nav.site-chrome, #sidebar'?rail:null;
-    run({'nav.site-chrome a[aria-current], #sidebar a[aria-current]':link,
+    link.closest=selector=>selector==='nav[aria-label="AI Updates primary navigation"]'?rail:null;
+    run({'nav[aria-label="AI Updates primary navigation"] a[aria-current]':link,
       [brandSelector]:node('brand',seen)});
     assert.deepEqual(seen,[edge]);
     assert.equal(rail.scrollTop,expected);
   }
+});
+
+// The same landmark must identify the rail before hydration on every family.
+test('shared desktop keyboard landmark is unique and contains the brand and primary links', () => {
+  const paths = ['index.html','whats-new.html','research.html','games.html','playbooks.html',
+    'about.html','hardware-review.html','catalog-review.html','demo.html','calculators.html',
+    'technologies.html','terms/index.html','terms/MLD-1253-trace.html','technology/TECH-0288-vllm.html'];
+  for (const page of paths) {
+    const html = read(page);
+    const rails = [...html.matchAll(/<nav[^>]*aria-label="AI Updates primary navigation"[^>]*>([\s\S]*?)<\/nav>/g)];
+    assert.equal(rails.length, 1, page);
+    assert.match(rails[0][1], /<a[^>]*aria-label="AI Updates home"/);
+    assert.match(rails[0][1], /class="site-chrome__links"/);
+  }
+});
+test('if the brand and active link are not rendered, focus the visible first rail destination', () => {
+  const seen = [];
+  run({
+    'nav[aria-label="AI Updates primary navigation"] a[aria-current]': node('hidden-current', seen, false),
+    'nav[aria-label="AI Updates primary navigation"] a[aria-label="AI Updates home"]': node('hidden-brand', seen, false),
+    'nav[aria-label="AI Updates primary navigation"] .site-chrome__links a': node('visible-first', seen),
+    '.site-chrome__brand': node('unrelated-brand', seen),
+  });
+  assert.deepEqual(seen, ['visible-first']);
 });
