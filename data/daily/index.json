@@ -1203,7 +1203,7 @@
       "published_at": "2026-12-27T00:30:01Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-27T00:30:00Z",
-  "status": "edition_revision_6_pending_production_verification",
-  "coverage_note": "2026-12-26 v6 candidate: cumulative daily edition plus source-reviewed vLLM update; ten original reports and six concepts; original collection window, collector cutoff and last verified clock preserved."
+  "last_successful_publish_at": "2026-12-27T03:26:40Z",
+  "status": "edition_revision_6_production_verified",
+  "coverage_note": "2026-12-26 v6: cumulative daily edition plus source-reviewed vLLM update production-verified; ten reports and six concepts; original collection window and collector cutoff preserved."
 }
