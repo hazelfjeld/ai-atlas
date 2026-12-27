@@ -2156,3 +2156,19 @@ test('December 22 revision 6 only integrates the deferred profile and retains ea
  const ledger=read('data/daily/published-batches.json').receipts,r=ledger.find(x=>x.batch_id==='catalog-publication-20261222-lfm3-dflash2'),s=ledger.find(x=>x.batch_id===r.source_batch_id);assert.equal(r.source_batch_sha256,s.source_batch_sha256);assert.equal(r.source_batch_sha256,'be32ce71f7a5cc174b1e2d4ae033c851fb9141108f56b97df6b43eae804c8301');assert.deepEqual(r.accepted_news_ids,[]);assert.deepEqual(r.accepted_technology_ids,[id]);assert.deepEqual(r.resolved_catalog_proposal_ids,[proposal]);assert.equal(ledger.filter(x=>x.resolved_catalog_proposal_ids?.includes(proposal)).length,1);assert.ok(s.deferred_catalog_proposal_ids.includes(proposal));if(!r.production_verified_at)assert.equal(idx.last_successful_publish_at,'2026-12-22T19:18:18Z');
 });
 }
+
+{
+ const crypto=require('node:crypto');
+ const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+ test('December 26 vLLM release is a source-reviewed update of the existing stable profile',()=>{
+  const id='TECH-0288',p=read('publication.json'),rows=p.extensions.technologies.flatMap(x=>read(x.path)),updates=read('content/technology-release-updates.json').updates[id],u=updates.find(x=>x.version==='v0.36.0');
+  assert.equal(rows.filter(x=>x.id===id&&x.name==='vLLM').length,1);assert.ok(updates[0].version.includes('v0.33.0rc3'));assert.ok(u);assert.match(u.compatibility,/CUDA 13\\.2/);assert.match(u.compatibility,/Hopper SM90/);assert.match(u.caveat,/No deployment/);
+  const html=fs.readFileSync('technology/TECH-0288-vllm.html','utf8');assert.ok(html.includes(u.version));assert.ok(html.includes(u.source_url));
+ });
+ test('December 26 v6 retains verified v5 evidence and resolves one deferred technology update',()=>{
+  const ix=read('data/daily/index.json'),a=ix.editions.find(x=>x.date==='2026-12-26'&&x.revision===5),b=ix.editions.find(x=>x.date==='2026-12-26'&&x.revision===6),old=read(a.path),next=D.validateEdition(read(b.path),b),digest=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+  assert.equal(digest(a.path),'654bd5c753b4d84bcee9abbdd2061e48af40e886b317567c4c28eba51c02faa9');assert.equal(digest(b.path),b.sha256);assert.equal(fs.statSync(b.path).size,b.bytes);
+  for(const k of ['news','terms','site_changes','corrections'])assert.deepEqual(next[k],old[k]);for(const k of ['start','end','status','sources_checked','sources_failed'])assert.deepEqual(next.coverage[k],old.coverage[k]);assert.deepEqual(next.technologies.map(x=>x.id),['TECH-0288']);
+  const ledger=read('data/daily/published-batches.json').receipts,r=ledger.find(x=>x.batch_id==='catalog-publication-20261226-vllm-0360'),s=ledger.find(x=>x.batch_id===r.source_batch_id),proposal='tech-proposal:vllm:0.36.0';assert.ok(s.deferred_catalog_proposal_ids.includes(proposal));assert.equal(r.source_batch_sha256,'e757f69920d545b3856024aa67fd75115dbb48587cd936f67c8dcfe4d670004d');assert.equal(r.source_batch_sha256,s.source_batch_sha256);assert.equal(ledger.filter(x=>x.resolved_catalog_proposal_ids?.includes(proposal)).length,1);assert.deepEqual(r.accepted_news_ids,[]);assert.deepEqual(r.accepted_technology_ids,['TECH-0288']);assert.equal(r.counts.technology_added,0);assert.equal(r.counts.technology_updated,1);if(!r.production_verified_at&&ix.editions.at(-1).path===b.path)assert.ok(Date.parse(ix.last_successful_publish_at)<Date.parse(b.published_at));
+ });
+}
