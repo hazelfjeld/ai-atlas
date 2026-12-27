@@ -3060,7 +3060,12 @@ with sync_playwright() as p:
                 early_research.locator('.research-local-nav a[data-nav="' + section + '"]').click()
                 early_research.wait_for_function("""([section, label]) => {
                     const links = [...document.querySelectorAll('.research-local-nav a[data-nav]')];
+                    const chrome = document.querySelector('.research-mobile-topbar');
+                    const toggle = chrome?.querySelector('details.site-mobile-chrome__nav > summary');
                     return document.title === label + ' | AI Updates' &&
+                      chrome?.dataset.pageLabel === label &&
+                      chrome?.getAttribute('aria-label') === 'AI Updates mobile header · ' + label &&
+                      toggle?.getAttribute('aria-label') === 'Toggle navigation · ' + label &&
                       links.filter(a => a.classList.contains('active')).length === 1 &&
                       links.find(a => a.classList.contains('active'))?.dataset.nav === section &&
                       links.find(a => a.getAttribute('aria-current') === 'page')?.dataset.nav === section;

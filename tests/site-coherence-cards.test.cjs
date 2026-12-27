@@ -1202,7 +1202,7 @@ test('Research hash views update both shared navigation landmarks and the real w
   assert.ok(shared.includes('chrome.dataset.pageLabel = label'));
   assert.ok(script.includes("chrome.querySelector('.site-mobile-chrome__title')") &&
     shared.includes('if (title) title.textContent = label'));
-  assert.ok(script.includes("document.title = label + ' · AI Updates'"),
+  assert.ok(script.includes("document.title = label + ' | AI Updates'"),
     'Research route changes must keep the AI Updates site identity');
   assert.ok(html.includes('class="site-chrome__more-links"') &&
     html.includes('class="site-mobile-chrome__more-links"'), 'Shared navigation landmarks are present');

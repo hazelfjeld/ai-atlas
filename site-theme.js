@@ -352,7 +352,7 @@ function syncResearchNavigation(hashView) {
     if (link === selected) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
-  document.title = label + ' · AI Updates';
+  document.title = label + ' | AI Updates';
   syncSharedWorkspaceContext(chrome, label, chrome.querySelector('.site-mobile-chrome__title'),
     chrome.querySelector('details.site-mobile-chrome__nav > summary'));
 }

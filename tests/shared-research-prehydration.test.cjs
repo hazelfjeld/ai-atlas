@@ -71,7 +71,7 @@ function run(initialHash) {
 }
 function check(state, title, selected, parent) {
   assert.equal(state.title.textContent, title);
-  assert.equal(state.document.title, title + ' · AI Updates');
+  assert.equal(state.document.title, title + ' | AI Updates');
   assert.deepEqual(state.views.filter(v => v.classes.has('active')).map(v => v.dataset.nav), [selected]);
   assert.equal(state.chrome.dataset.pageLabel, title);
   assert.equal(state.chrome.attributes.get('aria-label'), 'AI Updates mobile header · ' + title);
