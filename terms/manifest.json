@@ -706,7 +706,7 @@
   },
   "MLD-0142": {
     "path": "terms/MLD-0142-calibration.html",
-    "sha256": "5048cdb8a9d5f42d66440620c1daef1f4b67fdeb7709cb13f4148e5fd9d59446",
+    "sha256": "3994cea322989d6a169e4e87d27228dc6aa317644eb326a7afe28fc1c7d51e4e",
     "expanded": true
   },
   "MLD-0143": {
@@ -986,7 +986,7 @@
   },
   "MLD-0198": {
     "path": "terms/MLD-0198-conformal-prediction.html",
-    "sha256": "a25837a35f7bca5180f281e256b881b751ee18eae5edfb4d44e74eae8e79346f",
+    "sha256": "e2c44d9a6d6ccc49227bcc8465ee42eb8d3295e945b8fbb82960a3a6ed2c2f4f",
     "expanded": true
   },
   "MLD-0199": {
