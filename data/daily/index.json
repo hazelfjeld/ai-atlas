@@ -1219,7 +1219,7 @@
       "published_at": "2026-12-27T08:29:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-27T07:06:03Z",
-  "status": "edition_revision_8_pending_production_verification",
-  "coverage_note": "2026-12-26 v8: existing Trace guide enrichment pending exact Cloudflare/GitHack/browser checks. Ten reports, six new concepts and original collection window preserved. No new news collection."
+  "last_successful_publish_at": "2026-12-27T09:57:28Z",
+  "status": "edition_revision_8_production_verified",
+  "coverage_note": "2026-12-26 v8: existing Trace guide enrichment production-verified through exact Cloudflare HTTP, hosted browser and GitHack checks. Ten reports, six new concepts and original collection window preserved. No new news collection."
 }
