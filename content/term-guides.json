@@ -6714,5 +6714,74 @@
         "https://github.blog/changelog/2026-11-17-monitor-github-copilot-activity-through-microsoft-agent-365/"
       ]
     ]
+  },
+  "MLD-1428": {
+    "reviewed_on": "2026-12-27",
+    "prerequisites": [
+      "MLD-0101",
+      "MLD-1300",
+      "MLD-0610",
+      "MLD-0981"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "Instead of choosing a fixed parametric posterior family, maintain a collection of parameter particles. Move each particle using a kernel-weighted average of target log-density gradients and a kernel-derivative repulsion term. The first attracts particles toward probable regions; the second helps prevent them from all following the same trajectory. The population update approximates a functional descent direction for KL divergence."
+      ],
+      [
+        "When to use it",
+        "Use when an unnormalized differentiable posterior is available and a particle approximation is useful for expectations or uncertainty. Compare against Markov chain Monte Carlo and parametric variational inference rather than assuming SVGD is always more accurate."
+      ],
+      [
+        "Worked example",
+        "For 64 regression parameter particles, compute each particle’s prediction for a new input. Approximate the posterior predictive mean by averaging the 64 predictions and inspect their spread. The observations are interacting, not independent posterior samples; include observation noise separately when estimating predictive uncertainty. This is an illustrative procedure, not a benchmark."
+      ],
+      [
+        "Tradeoffs and checks",
+        "A naive update evaluates 64 squared = 4,096 kernel pairs each step. Kernel bandwidth, initialization and dimensionality matter; inspect predictive calibration and convergence sensitivity. The method requires target gradients, unlike a generic black-box sampler."
+      ]
+    ],
+    "citations": [
+      [
+        "Liu and Wang, NeurIPS 2016",
+        "https://proceedings.neurips.cc/paper_files/paper/2016/hash/b3ba8f1bee1238a2f37603d90b58898d-Abstract.html"
+      ],
+      [
+        "Author method overview",
+        "https://www.cs.utexas.edu/~lqiang/stein_variational.html"
+      ]
+    ]
+  },
+  "MLD-1429": {
+    "reviewed_on": "2026-12-27",
+    "prerequisites": [
+      "MLD-0311",
+      "MLD-0312",
+      "MLD-0294"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "Continuous diffusion language models generate text by repeatedly denoising a continuous representation. Their predicted token choices can be individually plausible but jointly inconsistent. CDLM-Solver extrapolates changes in successive model predictions, amplifying feedback between positions, and allocates model evaluations around noise levels where interactions are strong. It changes inference, not pretrained weights."
+      ],
+      [
+        "When to use it",
+        "Consider for a compatible continuous diffusion language model where iterative denoising is expensive. Compare the native probability-flow ODE sampler under matched output lengths, quality measures and hardware; the method is not an autoregressive decoding plug-in."
+      ],
+      [
+        "Worked example",
+        "Suppose two uncertain positions independently favor a mismatched token pair. Updating predictions in response to one another can strengthen a compatible pair instead. In the paper’s LangFlow-OpenWebText experiment the authors report 1,024 tokens in 16 network evaluations; this does not mean 64 tokens are independently emitted at every evaluation."
+      ],
+      [
+        "Tradeoffs and checks",
+        "Fewer model evaluations do not guarantee proportional wall-clock speed. The authors report a 45-fold speedup against their 1,024-step native baseline, not against all language models. Evaluate compatibility, latency, diversity and semantic quality on your own tasks; no independent replication is claimed."
+      ]
+    ],
+    "citations": [
+      [
+        "Zhang et al., CDLM-Solver preprint",
+        "https://arxiv.org/abs/2612.41338"
+      ]
+    ]
   }
 }

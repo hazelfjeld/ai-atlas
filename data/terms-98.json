@@ -1,0 +1,83 @@
+[
+  {
+    "id": "MLD-1428",
+    "term": "Stein variational gradient descent",
+    "definition": "A particle-based approximate Bayesian inference algorithm that moves interacting particles to approximate a target probability distribution.",
+    "topic": "Bayesian inference",
+    "example": "Use 64 parameter particles for Bayesian regression and estimate predictive uncertainty from their predictions.",
+    "caveat": "Requires a differentiable log-density and a suitable kernel. Particles are dependent; high-dimensional kernels can degrade and naive pairwise updates cost quadratically in the particle count.",
+    "aliases": [
+      "SVGD"
+    ],
+    "tags": [
+      "ML",
+      "DL",
+      "Statistics",
+      "Bayesian inference"
+    ],
+    "stages": [
+      "Research",
+      "Training"
+    ],
+    "related_ids": [
+      "MLD-0101",
+      "MLD-1300",
+      "MLD-0610",
+      "MLD-0699",
+      "MLD-0981"
+    ],
+    "reference_url": "https://proceedings.neurips.cc/paper_files/paper/2016/hash/b3ba8f1bee1238a2f37603d90b58898d-Abstract.html",
+    "source_ids": [
+      "SVGD-LIU-WANG-2016",
+      "SVGD-LIU-OVERVIEW"
+    ],
+    "level": "Advanced",
+    "notes": "Established method introduced in 2016. New to Atlas, not a newly coined term.",
+    "related": [
+      "Bayesian inference",
+      "Variational inference",
+      "Kullback-Leibler divergence",
+      "Markov chain Monte Carlo",
+      "Radial basis function kernel"
+    ]
+  },
+  {
+    "id": "MLD-1429",
+    "term": "CDLM-Solver",
+    "definition": "A training-free inference sampler for continuous diffusion language models that extrapolates prediction changes to reinforce dependencies among token positions during denoising.",
+    "topic": "Diffusion language model inference",
+    "example": "The authors report generating a 1,024-token passage with 16 network evaluations on LangFlow-OpenWebText.",
+    "caveat": "Requires a compatible pretrained continuous diffusion language model; not a general autoregressive or discrete diffusion sampler. Reported speed and perplexity depend on baseline and model; independent replication not established.",
+    "aliases": [
+      "Continuous diffusion language model solver"
+    ],
+    "tags": [
+      "AI",
+      "DL",
+      "LLM",
+      "Inference"
+    ],
+    "stages": [
+      "Research",
+      "Inference"
+    ],
+    "related_ids": [
+      "MLD-0311",
+      "MLD-0312",
+      "MLD-0294",
+      "MLD-1386"
+    ],
+    "reference_url": "https://arxiv.org/abs/2612.41338",
+    "source_ids": [
+      "CDLM-SOLVER-ZHANG-2026"
+    ],
+    "level": "Advanced",
+    "notes": "Emerging named research technique submitted December 24, 2026. Author-reported preprint results, not a universal speed guarantee.",
+    "related": [
+      "Diffusion model",
+      "Diffusion sampler",
+      "Denoising",
+      "Joint discrete diffusion"
+    ]
+  }
+]
