@@ -9321,8 +9321,8 @@
       "source_batch_bytes": 38235,
       "edition_date": "2026-12-27",
       "validation_result": "independent_sha256_receipt_id_and_archive_url_dedup_primary_and_institutional_source_review",
-      "status": "partially_published_10_news_4_catalog_deferred_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "partially_published_10_news_4_catalog_deferred_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-27-v2",
       "accepted_news_ids": [
         "ai-news-sk-hynix-hbm4e-8-high-mass-production-2026-12-27",
@@ -9379,8 +9379,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-27T14:30:00Z",
           "note": "Candidate SHA-256 591209925a27ed33f2b8713da564b0e2ba40323f4abd2078a0a92571e22a412b (33072 UTF-8 bytes); preserves the certified Structured output guide site change and all previous revisions."
+        },
+        {
+          "edition": "2026-12-27-v2",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main c2fdc5d805bd71159bb6bc37a8c5d25fb01322a4 passed Cloudflare workflow 52129721409 (production job 161200790949): 783 verified HTTP files per hostname on three hostnames and 9,441 PASS log entries. Catalog/GitHack workflow 52129721477 passed. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks.",
+          "verified_at": "2026-12-27T15:59:31Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-27T15:59:31Z",
+      "production_verified_revision": 2,
+      "last_verified_at": "2026-12-27T15:59:31Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-27&revision=2",
+      "production_commit": "c2fdc5d805bd71159bb6bc37a8c5d25fb01322a4",
+      "production_workflow_run_id": 52129721409,
+      "githack_workflow_run_id": 52129721477,
+      "verification_scope": "Exact main c2fdc5d805bd71159bb6bc37a8c5d25fb01322a4 passed Cloudflare workflow 52129721409 (production job 161200790949): 783 verified HTTP files per hostname on three hostnames and 9,441 PASS log entries. Catalog/GitHack workflow 52129721477 passed. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
     }
   ]
 }
