@@ -1,0 +1,854 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261227-141222z-source-review-a",
+  "edition_date": "2026-12-27",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-12-27T14:12:22Z",
+  "coverage_start": "2026-12-25T12:50:56Z",
+  "coverage_end": "2026-12-27T14:12:22Z",
+  "coverage_status": "partial",
+  "coverage_note": "Last successful cutoff remains null. Bounded overlapping recent interval uses previous partial end minus 26 hours; older selected Dec 24-25 discoveries marked catch-up; incomplete historical recovery. Dates use source publication calendar and distinguish preprint submission from listing.",
+  "overlap_lookback_start": "2026-12-25T12:50:56Z",
+  "catch_up_window_start": "2026-12-24T00:00:00Z",
+  "sources_checked": [
+    {
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "publisher": "SK hynix",
+      "type": "manufacturer announcement",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41338",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41309",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://github.com/nlp-unibo/cinnamon",
+      "publisher": "cinnamon authors",
+      "type": "project documentation",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41298",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41191",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41454",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41400",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13729",
+      "publisher": "llama.cpp maintainers",
+      "type": "release notes",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+      "publisher": "Harvard Medical School",
+      "type": "research institution report",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "publisher": "TechCrunch",
+      "type": "independent reporting",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on",
+      "publisher": "FINAL-Bench / VIDRAFT",
+      "type": "organizer announcement",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+      "publisher": "Reuters",
+      "type": "independent reporting citing Caixin",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2016/hash/b3ba8f1bee1238a2f37603d90b58898d-Abstract.html",
+      "publisher": "Liu and Wang / NeurIPS",
+      "type": "primary paper",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://www.cs.utexas.edu/~lqiang/stein_variational.html",
+      "publisher": "Qiang Liu",
+      "type": "author method overview",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "publisher": "arXiv",
+      "type": "category listing",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/recent",
+      "publisher": "arXiv",
+      "type": "category listing",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CL/recent",
+      "publisher": "arXiv",
+      "type": "category listing",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://huggingface.co/blog",
+      "publisher": "Hugging Face",
+      "type": "community registry",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://openai.com/news/",
+      "publisher": "OpenAI",
+      "type": "official news listing",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+      "publisher": "OpenAI",
+      "type": "engineering report",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://huggingface.co/blog/lerobot/streaming-dataloader",
+      "publisher": "LeRobot",
+      "type": "project technical article",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases",
+      "publisher": "llama.cpp",
+      "type": "release registry",
+      "status": "success",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "method": "Opened public source or listing; evidence limited to accessible text; run-start timestamp."
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=1",
+      "error": "Metadata API inaccessible; category listings sampled.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-27T14:12:22Z"
+    },
+    {
+      "url": "https://www.science.org/doi/10.1126/science.ael6556",
+      "error": "Journal redirected to cookie page; institutional report and journalism accessible.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-27T14:12:22Z"
+    },
+    {
+      "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+      "error": "Direct institutional page unavailable; Harvard report accessible.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2026-12-27T14:12:22Z"
+    }
+  ],
+  "source_health_note": "Public listings sampled and selected primary documents opened. Registry is not exhaustive; search results alone were not used for detailed claims.",
+  "coverage_backlog": [
+    "Historical gaps remain; successful cutoff null.",
+    "Complete alias audits and all historical URL checks; broaden model, audio, retrieval, governance and agent source coverage.",
+    "Review deferred MS-SWIFT, Tencent Hy4.1 Flash, and Unitree records; no material new evidence resolved in this run.",
+    "LeRobot Dec 22 streaming announcement opened; defer pending prior record matching and version review."
+  ],
+  "pending_review": [
+    {
+      "id": "ai-news:caixin:china-payment-firms:2026-12-24",
+      "note": "Original Caixin reporting and technical evidence unavailable; keep off confirmed alerts."
+    },
+    {
+      "id": "science:10.1126/science.ael6556",
+      "note": "Direct journal unavailable; institution and independent report reviewed."
+    },
+    {
+      "id": "openai:intelligent-ui",
+      "note": "Primary engineering article dated Dec 18, not Dec 27; avoid relabeling syndicated story as new."
+    }
+  ],
+  "tldr": [
+    "Memory hardware and diffusion decoding offer different paths toward more efficient AI: SK hynix announced HBM4E production and a preprint reports much faster continuous diffusion sampling.",
+    "New work on experiment configuration, robust offline RL and robot policies adds useful engineering ideas, while a medical chatbot study highlights why safety must be evaluated across multiple turns."
+  ],
+  "news": [
+    {
+      "id": "ai-news:sk-hynix:hbm4e-8-high-mass-production:2026-12-27",
+      "title": "SK hynix begins production of 32 GB HBM4E stacks",
+      "category": "hardware",
+      "tags": [
+        "AI",
+        "DL",
+        "Hardware",
+        "Infrastructure"
+      ],
+      "summary": "SK hynix announced early mass production of eight-die HBM4E stacks, reporting more than 16 Gbps per pin and over 20% better power efficiency than HBM4.",
+      "why_it_matters": "Potentially increases memory bandwidth and efficiency for compatible accelerators.",
+      "caveat": "Manufacturer claims; production units are intended for customer qualification, not confirmation of available accelerator cards or independent workload benchmarks.",
+      "source_url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "canonical_url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "publisher": "SK hynix",
+      "type": "manufacturer announcement",
+      "publication_date": "2026-12-27",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-27",
+      "discovered_at": "2026-12-27T14:12:22Z",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "manufacturer_report",
+      "release_status": "mass_production_announced",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "publisher": "SK hynix",
+          "type": "manufacturer announcement"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:arxiv:2612.41338",
+      "title": "Continuous diffusion sampler generates 1,024 tokens with 16 model evaluations",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Inference"
+      ],
+      "summary": "CDLM-Solver extrapolates changes in model predictions and concentrates evaluations in informative noise ranges. Authors report 45-fold faster sampling than a 1,024-step baseline on LangFlow-OpenWebText.",
+      "why_it_matters": "Improves parallel generation without retraining the underlying continuous diffusion model.",
+      "caveat": "Comparison is against a specific native sampler, not an autoregressive production model; author-reported speed and quality.",
+      "source_url": "https://arxiv.org/abs/2612.41338",
+      "canonical_url": "https://arxiv.org/abs/2612.41338",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; Dec 25 category listing; submitted Dec 24",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-27T14:12:22Z",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41338",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.41338",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news:arxiv:2612.41309",
+      "title": "cinnamon checks constrained experiment configurations before training",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "Tooling",
+        "Training"
+      ],
+      "summary": "The library resolves reusable component configurations and rejects combinations violating parameter constraints before constructing components.",
+      "why_it_matters": "Can avoid wasted runs and duplicated experiment configuration logic across projects.",
+      "caveat": "Enumerates combinations up front, executes trusted Python configuration code, and does not provide a parallel launcher. The paper date is not necessarily the initial software release.",
+      "source_url": "https://arxiv.org/abs/2612.41309",
+      "canonical_url": "https://arxiv.org/abs/2612.41309",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; Dec 25 category listing; submitted Dec 24",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-27T14:12:22Z",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41309",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        },
+        {
+          "url": "https://github.com/nlp-unibo/cinnamon",
+          "publisher": "cinnamon authors",
+          "type": "project documentation"
+        }
+      ],
+      "arxiv_id": "2612.41309",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news:arxiv:2612.41298",
+      "title": "Flow models represent coupled uncertainty in offline reinforcement learning",
+      "category": "research",
+      "tags": [
+        "ML",
+        "DL",
+        "RL",
+        "Robustness"
+      ],
+      "summary": "GURO-RL models plausible environment shifts with shared generative dynamics parameters rather than independently combining worst-case transitions.",
+      "why_it_matters": "May reduce overconservative policy optimization when deployment shifts are temporally correlated.",
+      "caveat": "Robustness depends on the uncertainty set and finite offline data; results are author-reported.",
+      "source_url": "https://arxiv.org/abs/2612.41298",
+      "canonical_url": "https://arxiv.org/abs/2612.41298",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; Dec 25 category listing; submitted Dec 24",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-27T14:12:22Z",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41298",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.41298",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news:arxiv:2612.41191",
+      "title": "Orthogonal weight transformations target loss of plasticity in continual RL",
+      "category": "research",
+      "tags": [
+        "ML",
+        "DL",
+        "RL",
+        "Optimization"
+      ],
+      "summary": "COET rotates hidden weight matrices on both sides to preserve their initial singular values, using efficient approximations to orthogonal maps.",
+      "why_it_matters": "Attempts to retain adaptation capacity without imposing a separate spectral loss penalty.",
+      "caveat": "Preserving singular values does not guarantee continual learning success; approximations and benchmark-specific results need independent evaluation.",
+      "source_url": "https://arxiv.org/abs/2612.41191",
+      "canonical_url": "https://arxiv.org/abs/2612.41191",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; Dec 25 category listing; submitted Dec 24",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-27T14:12:22Z",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41191",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.41191",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news:arxiv:2612.41454",
+      "title": "Controlled robot-policy comparison tests world-action versus vision-language-action models",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "Robotics",
+        "Vision"
+      ],
+      "summary": "Authors report their world-action model won 62 of 114 benchmark tasks with 20 ties; video supervision was important to the result.",
+      "why_it_matters": "Highlights the potential role of predictive video training for action policies.",
+      "caveat": "Specific compared architectures and data; not a universal ranking of all WAMs and VLAs.",
+      "source_url": "https://arxiv.org/abs/2612.41454",
+      "canonical_url": "https://arxiv.org/abs/2612.41454",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; Dec 25 category listing; submitted Dec 24",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-27T14:12:22Z",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41454",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.41454",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news:arxiv:2612.41400",
+      "title": "Analysis extends convergence guarantees for Stein variational gradient descent",
+      "category": "research",
+      "tags": [
+        "ML",
+        "Statistics",
+        "Optimization"
+      ],
+      "summary": "The authors report weaker assumptions and stronger convergence results for both mean-field and finite-particle SVGD.",
+      "why_it_matters": "Brings theoretical guarantees closer to practical Bayesian inference problems.",
+      "caveat": "Theorem conditions still matter; no general guarantee of efficient inference on arbitrary distributions.",
+      "source_url": "https://arxiv.org/abs/2612.41400",
+      "canonical_url": "https://arxiv.org/abs/2612.41400",
+      "publisher": "Research authors / arXiv",
+      "type": "primary preprint",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; Dec 25 category listing; submitted Dec 24",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-27T14:12:22Z",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41400",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.41400",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news:ggml-org:llama.cpp:b13729",
+      "title": "llama.cpp expands Vulkan low-bit matrix-vector kernels",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Quantization"
+      ],
+      "summary": "Pre-release b13729 adds Vulkan matrix-vector implementations for several IQ2, IQ3 and IQ4 formats, while retaining an alternate single-token path for some AMD cases.",
+      "why_it_matters": "May improve quantized inference on supported Vulkan devices when kernel selection is appropriate.",
+      "caveat": "Maintainers report a regression on one AMD setup that motivated a fallback; no general speedup or installation verified.",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13729",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13729",
+      "publisher": "llama.cpp maintainers",
+      "type": "release notes",
+      "publication_date": "2026-12-27",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-27",
+      "discovered_at": "2026-12-27T14:12:22Z",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "release_notes",
+      "release_status": "pre-release",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13729",
+          "publisher": "llama.cpp maintainers",
+          "type": "release notes"
+        }
+      ],
+      "version": "b13729"
+    },
+    {
+      "id": "ai-news:science:10.1126-science.ael6556",
+      "title": "Medical chatbot safety weakens over repeated patient disagreement",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "Evaluation",
+        "Healthcare",
+        "Safety"
+      ],
+      "summary": "Researchers reported that only about 17% of 360 scripted conversations with three leading models stayed within minimum safety guidelines after repeated pushback; ten additional models showed similar patterns.",
+      "why_it_matters": "Shows why single-turn medical safety evaluation can miss failures in conversation.",
+      "caveat": "Simulated scenarios and model/API versions tested in May and June; not clinical outcomes or a measurement of every deployed product. Journal page redirected; institutional report and independent coverage reviewed.",
+      "source_url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+      "canonical_url": "https://www.science.org/doi/10.1126/science.ael6556",
+      "publisher": "Harvard Medical School",
+      "type": "research institution report",
+      "publication_date": "2026-12-24",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-27T14:12:22Z",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "controlled_evaluation",
+      "release_status": "published_study",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+          "publisher": "Harvard Medical School",
+          "type": "research institution report"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "publisher": "TechCrunch",
+          "type": "independent reporting"
+        }
+      ],
+      "doi": "10.1126/science.ael6556"
+    },
+    {
+      "id": "ai-news:final-bench:egnium-backprop-free-challenge:2026-12-26",
+      "title": "Organizers open CPU-based backpropagation-free data challenge",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Training",
+        "Data"
+      ],
+      "summary": "FINAL-Bench announced a competition in which entrants submit datasets and the organizers train domain models using their EGNIUM engine; the article dates the season start to Dec 25.",
+      "why_it_matters": "Offers a way to compare domain training datasets while holding the organizer's engine fixed.",
+      "caveat": "Architecture and speed comparisons are organizer claims, not independently reproduced; no evidence here of general-purpose parity with gradient-trained LLMs.",
+      "source_url": "https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on",
+      "canonical_url": "https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on",
+      "publisher": "FINAL-Bench / VIDRAFT",
+      "type": "organizer announcement",
+      "publication_date": "2026-12-26",
+      "publication_date_precision": "day",
+      "publication_time_utc": null,
+      "event_date": "2026-12-25",
+      "discovered_at": "2026-12-27T14:12:22Z",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "organizer_announcement",
+      "release_status": "challenge_announced",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on",
+          "publisher": "FINAL-Bench / VIDRAFT",
+          "type": "organizer announcement"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:caixin:china-payment-firms:2026-12-24",
+      "title": "Reports allege AI-assisted breaches of Chinese payment firms",
+      "category": "security",
+      "tags": [
+        "AI",
+        "Security",
+        "Industry"
+      ],
+      "summary": "Reuters reports that Caixin attributed breaches affecting settlement accounts at more than 50 payment firms to attackers using AI.",
+      "why_it_matters": "Highlights the need for strong independent authorization and monitoring of financial transactions.",
+      "caveat": "Caixin cited industry sources; original report and independent technical evidence of AI involvement were not obtained. Not an autonomous AI incident or confirmed AI attribution.",
+      "source_url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+      "canonical_url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+      "publisher": "Reuters",
+      "type": "independent reporting citing Caixin",
+      "publication_date": "2026-12-26",
+      "publication_date_precision": "day; Caixin report dated Dec 26 per Reuters Dec 27",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-27T14:12:22Z",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "review_status": "unverified_pending_primary_evidence",
+      "evidence_type": "reported_allegation",
+      "release_status": "unverified",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+          "publisher": "Reuters",
+          "type": "independent reporting citing Caixin"
+        }
+      ]
+    }
+  ],
+  "technologies": [
+    {
+      "date_checked": "2026-12-27",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "tech-proposal:cinnamon:2612.41309",
+      "name": "cinnamon",
+      "aliases": [
+        "cinnamon-core"
+      ],
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Training",
+        "Tooling"
+      ],
+      "explanation": "Python experiment configuration library that registers components with reusable keys, variants and cross-parameter conditions.",
+      "conditional_advantage": "Avoids launching invalid combinations when experiments share constrained component configurations.",
+      "best_fit_uses": [
+        "Constrained architecture sweeps",
+        "Reusable multi-project research pipelines"
+      ],
+      "tradeoffs": [
+        "Eager combination enumeration",
+        "Requires trusted configuration scripts",
+        "No integrated parallel launcher"
+      ],
+      "alternatives": [
+        "Hydra",
+        "Fiddle",
+        "Gin"
+      ],
+      "hardware_runtime_constraints": "Python 3.10+; no special accelerator needed for configuration resolution; actual training depends on components.",
+      "official_documentation_url": "https://github.com/nlp-unibo/cinnamon",
+      "license_uncertainty": "Repository declares MIT; dependencies not audited.",
+      "availability_uncertainty": "Repository documents cinnamon-core installation; package version and install not tested.",
+      "pricing_uncertainty": "No software price listed; training costs separate.",
+      "source_links": [
+        {
+          "url": "https://github.com/nlp-unibo/cinnamon",
+          "publisher": "cinnamon authors",
+          "type": "project documentation"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.41309",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        }
+      ],
+      "existing_profile_id": null,
+      "related_profile_ids": [
+        "TECH-0115"
+      ]
+    },
+    {
+      "date_checked": "2026-12-27",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "tech-proposal:sk-hynix:hbm4e-8-high:2026-12-27",
+      "name": "SK hynix 8-High HBM4E",
+      "aliases": [
+        "SK hynix 32 GB HBM4E"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Hardware",
+        "Infrastructure"
+      ],
+      "explanation": "Stacked DRAM for accelerator integration, using eight 32-gigabit dies for 32 GB capacity.",
+      "conditional_advantage": "Higher manufacturer-reported per-pin bandwidth and efficiency can benefit memory-bound workloads if accelerator and packaging support it.",
+      "best_fit_uses": [
+        "Next-generation accelerator memory systems",
+        "Bandwidth-sensitive inference and training"
+      ],
+      "tradeoffs": [
+        "Specialized packaging and controller design",
+        "Capacity and thermal limits",
+        "Not interchangeable with consumer RAM"
+      ],
+      "alternatives": [
+        "HBM4",
+        "HBM3E",
+        "Other compatible accelerator memory designs"
+      ],
+      "hardware_runtime_constraints": "Requires compatible accelerator controller and advanced packaging; cannot be installed in an ordinary GPU or DIMM slot.",
+      "official_documentation_url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "license_uncertainty": "Proprietary hardware; no open design license established.",
+      "availability_uncertainty": "Mass production announced for qualification; end-system shipping dates unverified.",
+      "pricing_uncertainty": "No public component pricing verified.",
+      "source_links": [
+        {
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "publisher": "SK hynix",
+          "type": "manufacturer announcement"
+        }
+      ],
+      "existing_profile_id": null,
+      "related_profile_ids": []
+    }
+  ],
+  "terms": [
+    {
+      "date_checked": "2026-12-27",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "term-proposal:stein-variational-gradient-descent",
+      "name": "Stein variational gradient descent",
+      "aliases": [
+        "SVGD"
+      ],
+      "definition": "A particle-based approximate Bayesian inference method that moves interacting samples toward a target probability distribution.",
+      "mechanism": "Each particle receives an update combining kernel-weighted target log-density gradients with a kernel-gradient repulsion term. Together these approximate a functional descent direction for KL divergence; the target need only be known up to normalization.",
+      "usage_tags": [
+        "ML",
+        "DL",
+        "Statistics",
+        "Bayesian inference"
+      ],
+      "example": "Use 64 parameter particles to approximate a small Bayesian regression posterior, and estimate predictive uncertainty from their predictions.",
+      "caveat": "Requires differentiable log-density and a suitable kernel. Particles are dependent, high-dimensional kernels can degrade, and naive all-pairs updates cost quadratically in particle count. Not ordinary SGD training.",
+      "alternatives": [
+        "Markov chain Monte Carlo",
+        "Parametric variational inference",
+        "Importance sampling"
+      ],
+      "related_existing_ids": [
+        "MLD-0101",
+        "MLD-1300",
+        "MLD-0610",
+        "MLD-0699",
+        "MLD-0981"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2016/hash/b3ba8f1bee1238a2f37603d90b58898d-Abstract.html",
+          "publisher": "Liu and Wang / NeurIPS",
+          "type": "primary paper"
+        },
+        {
+          "url": "https://www.cs.utexas.edu/~lqiang/stein_variational.html",
+          "publisher": "Qiang Liu",
+          "type": "author method overview"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.41400",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        }
+      ],
+      "term_origin": "Established method introduced in 2016; candidate new to Atlas, not newly coined. Canonical path and prior proposal screen; full alias audit pending.",
+      "existing_term_id": null
+    },
+    {
+      "date_checked": "2026-12-27",
+      "checked_at": "2026-12-27T14:12:22Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "term-proposal:cdlm-solver:2612.41338",
+      "name": "CDLM-Solver",
+      "aliases": [
+        "Continuous diffusion language model solver"
+      ],
+      "definition": "A training-free sampler for continuous diffusion language models that uses extrapolated prediction changes to reinforce dependencies among token positions during denoising.",
+      "mechanism": "Adjust the probability-flow integration schedule toward noise levels where positions interact strongly and extrapolate model predictions to improve joint token compatibility.",
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Inference"
+      ],
+      "example": "Generate a 1,024-token passage with 16 network evaluations in a compatible continuous diffusion model, as in the authors' experiment.",
+      "caveat": "Requires compatible pretrained continuous diffusion models; not a generic sampler for autoregressive or discrete diffusion models. Reported speed and perplexity results depend on baseline and model.",
+      "alternatives": [
+        "Native probability-flow ODE sampling",
+        "Other diffusion solvers",
+        "Autoregressive generation"
+      ],
+      "related_existing_ids": [
+        "MLD-0311",
+        "MLD-0312",
+        "MLD-0294",
+        "MLD-1386"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2612.41338",
+          "publisher": "Research authors / arXiv",
+          "type": "primary preprint"
+        }
+      ],
+      "term_origin": "Emerging named research technique from Dec 24 submission / Dec 25 listing; canonical path and prior proposal screen; alias audit pending.",
+      "existing_term_id": null
+    }
+  ],
+  "corrections": []
+}
