@@ -976,6 +976,18 @@ if (typeof window !== 'undefined' && window.addEventListener) {
   });
 }
 
+// Back/Forward can change a native hash view without restoring a document.
+// Close the same modal drawer on a real history transition across both shells;
+// synthetic hashchange notifications and initial hydration must not dismiss it.
+function dismissSharedDrawerOnHashChange(event) {
+  if (!event.oldURL || !event.newURL || event.oldURL === event.newURL ||
+      !document.querySelector('details.site-mobile-chrome__nav[open]')) return;
+  closeSharedDrawers({restoreFocus:true});
+}
+if (typeof window !== 'undefined' && window.addEventListener) {
+  window.addEventListener('hashchange', dismissSharedDrawerOnHashChange);
+}
+
 // Restoring a page from the back/forward cache must not resurrect a modal
 // drawer with stale inert siblings or hidden keyboard focus.
 if (typeof window !== 'undefined' && window.addEventListener) {
