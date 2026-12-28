@@ -201,7 +201,7 @@
   },
   "MLD-0041": {
     "path": "terms/MLD-0041-agent-evaluation.html",
-    "sha256": "0d7dc5c3869ef55d839b19af1a5b58a15131d6ffb59eb46fb8d781ae8e3888b3",
+    "sha256": "777e7f8f39afa3a03a82ec1ed83cfba4d6515c902e443c85778275a54d5d2bbc",
     "expanded": true
   },
   "MLD-0042": {
@@ -1281,7 +1281,7 @@
   },
   "MLD-0257": {
     "path": "terms/MLD-0257-data-curation.html",
-    "sha256": "1b1900db050339a203c0f84988cbbcc397ca90dec157eb691d64a3c6887a1307",
+    "sha256": "f6f400235db82040ecbbe1eb8750e5f8e0ddef6c6c399c4c962dc723d460ce3e",
     "expanded": false
   },
   "MLD-0258": {
@@ -2466,7 +2466,7 @@
   },
   "MLD-0494": {
     "path": "terms/MLD-0494-grounding.html",
-    "sha256": "68bfef0bfb1fac9ed731e59c9198f633cdeb53cf11cd3bdf88a4362b4fe4d4e8",
+    "sha256": "7ce9535bed941a11a7ca96cb2083e777137ce2726d29227dd56b18ac81c02b3b",
     "expanded": false
   },
   "MLD-0495": {
@@ -2626,7 +2626,7 @@
   },
   "MLD-0526": {
     "path": "terms/MLD-0526-human-evaluation.html",
-    "sha256": "5ab7fd1e673c221d70cf9e93964ba48e1eb2bb6b86fb77d10f45f2d4422095e7",
+    "sha256": "19e3d1997488ebafb02108c89f50cd0b96249853c858635efdc64c50a009a1e0",
     "expanded": false
   },
   "MLD-0527": {
@@ -3031,7 +3031,7 @@
   },
   "MLD-0607": {
     "path": "terms/MLD-0607-knowledge-distillation.html",
-    "sha256": "d7316fa27608aa0bd94fa3983e3a386b171e0f242c1c1acd73f90906dada7985",
+    "sha256": "6be7512ef92f8fca1b7efb8e5a9d86ae3afbcd6e17870cb0b299cbcbf2fd35bd",
     "expanded": false
   },
   "MLD-0608": {
@@ -3136,7 +3136,7 @@
   },
   "MLD-0628": {
     "path": "terms/MLD-0628-latency.html",
-    "sha256": "35a2bef207f57f4fce6207c642c8883dafc45a08ed175448fbac03d8d04bacc3",
+    "sha256": "8c753863bcaee3f61060bd9d5112d16ce17513d95fd0c102162460841328b94c",
     "expanded": false
   },
   "MLD-0629": {
@@ -4691,7 +4691,7 @@
   },
   "MLD-0939": {
     "path": "terms/MLD-0939-pretraining.html",
-    "sha256": "8ac893b06b112602a922aab85fae886049359b4b22f2648f20445d4634f40c42",
+    "sha256": "ec91590aba67a9f0e008835d9fcb26100eac8cf9273f82ddca4b6c0c073f413f",
     "expanded": false
   },
   "MLD-0940": {
@@ -7142,6 +7142,16 @@
   "MLD-1429": {
     "path": "terms/MLD-1429-cdlm-solver.html",
     "sha256": "fef7bfd59223995ae4eae7832091ae0e4b7782f1683653e9671e6773bd1e9a98",
+    "expanded": true
+  },
+  "MLD-1430": {
+    "path": "terms/MLD-1430-generative-curation.html",
+    "sha256": "7249dcb9c052ce17f12f246ff5558a02c4d5f09e5a71622e1964bc499ddbc336",
+    "expanded": true
+  },
+  "MLD-1431": {
+    "path": "terms/MLD-1431-human-referenced-grounding-accuracy-time-efficiency.html",
+    "sha256": "bed193e2be4d11bbc61ddaa7dbae8416b750c5406af96add5d36b1b6ad151ee3",
     "expanded": true
   }
 }
