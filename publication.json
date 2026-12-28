@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 311,
-    "terms": 1429,
+    "terms": 1431,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -887,6 +887,13 @@
         "sha256": "5d53808dfbfd953884a63b0fd5b473df7ea7fdc7c70a9997e5b526bcbb419468",
         "kind": "terms",
         "count": 2
+      },
+      {
+        "path": "data/terms-99.json",
+        "bytes": 2580,
+        "sha256": "bb431243d60727df11b5db54b408aa7133fe88961224c7398dc511a88e50ff75",
+        "kind": "terms",
+        "count": 2
       }
     ]
   },
@@ -898,8 +905,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 71547,
-      "sha256": "a8d5a44bdd9a6a74575e175e726fcba96776557f97057a6ee0750e2c418a5e90"
+      "bytes": 72487,
+      "sha256": "e8a3c053be8fba676eacd650a584e47d01ba91e11a98ca8361ee9f78f68f468c"
     },
     {
       "path": "data/technology-sources.json",
@@ -954,10 +961,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1429,
-    "linked_term_count": 1429,
-    "detailed_page_count": 142,
-    "editorially_reviewed_guide_count": 142,
+    "imported_term_count": 1431,
+    "linked_term_count": 1431,
+    "detailed_page_count": 144,
+    "editorially_reviewed_guide_count": 144,
     "reviewed_on": "2026-12-27",
     "page_manifest": "terms/manifest.json"
   },
@@ -1641,6 +1648,20 @@
         "date_added": "2026-12-27",
         "source_checked_on": "2026-12-27",
         "review_scope": "December 27 collector batch independently matched SHA-256 and 38235 UTF-8 bytes. All 1427 canonical names and aliases screened; primary references checked. Pending production verification."
+      },
+      {
+        "id": "MLD-1430",
+        "source_proposal_id": "term-proposal:generative-curation:2026-12-05",
+        "date_added": "2026-12-27",
+        "source_checked_on": "2026-12-27",
+        "review_scope": "Original December 5 collector SHA-256 and 39510 UTF-8 bytes independently matched. All 1429 canonical names and aliases screened. Primary preprint abstract or author project metric checked; no independent replication. Pending production verification."
+      },
+      {
+        "id": "MLD-1431",
+        "source_proposal_id": "term-proposal:human-referenced-grounding-accuracy-time-efficiency:2026-12-05",
+        "date_added": "2026-12-27",
+        "source_checked_on": "2026-12-27",
+        "review_scope": "Original December 5 collector SHA-256 and 39510 UTF-8 bytes independently matched. All 1429 canonical names and aliases screened. Primary preprint abstract or author project metric checked; no independent replication. Pending production verification."
       }
     ]
   }

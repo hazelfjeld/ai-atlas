@@ -1699,5 +1699,26 @@
     "url": "https://arxiv.org/abs/2612.41338",
     "kind": "Primary research preprint",
     "review_status": "Reviewed 2026-12-27; abstract and experimental claims checked; no independent replication"
+  },
+  {
+    "id": "GC-RYAN-2026",
+    "title": "Generative Curation Yields Bigger and Better Data for Pretraining LLMs",
+    "url": "https://arxiv.org/abs/2612.02061",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-27; abstract and curator mechanism checked; no independent replication"
+  },
+  {
+    "id": "HGATE-DANG-2026",
+    "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+    "url": "https://arxiv.org/abs/2611.41659",
+    "kind": "Primary research preprint",
+    "review_status": "Reviewed 2026-12-27 via author paper summary and project; direct arXiv access unavailable"
+  },
+  {
+    "id": "HGATE-PROJECT-2026",
+    "title": "ScreenSpot-Efficiency: H-GATE metric",
+    "url": "https://dang-ai.github.io/ScreenSpot-Efficiency/",
+    "kind": "Author project documentation",
+    "review_status": "Reviewed 2026-12-27; formula and metric scope checked; no independent replication"
   }
 ]

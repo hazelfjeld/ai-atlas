@@ -6783,5 +6783,74 @@
         "https://arxiv.org/abs/2612.41338"
       ]
     ]
+  },
+  "MLD-1430": {
+    "reviewed_on": "2026-12-27",
+    "prerequisites": [
+      "MLD-0257",
+      "MLD-0939",
+      "MLD-0607"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "Replace separate heuristic HTML extraction and document filtering with a model that reads a quality specification. It emits useful training text or rejects the document. The authors also distill the decisions into a cascade of smaller models to reduce web-scale cost."
+      ],
+      [
+        "When to use it",
+        "Consider when rules discard valuable content or retain boilerplate and a human-readable quality policy can be defined. Compare retained data volume, domain coverage, training quality at equal compute and curator cost against a conventional extraction pipeline."
+      ],
+      [
+        "Worked example",
+        "For a raw article page, instruct the curator to keep the article and meaningful captions, omit menus and ads, and reject pages with no substantive text. Compare its output to the original HTML and an independent human sample. This is an illustrative workflow, not an experimental result."
+      ],
+      [
+        "Tradeoffs and checks",
+        "A generative curator may silently rewrite facts or introduce unsupported text. Preserve provenance, audit extracted text against the raw source, screen for privacy and licensing separately, and check subgroup and language coverage. The paper reports gains at 157M, 1B and 2.9B parameters; this does not establish gains for every dataset or scale."
+      ]
+    ],
+    "citations": [
+      [
+        "Ryan et al., Generative Curation Yields Bigger and Better Data for Pretraining LLMs",
+        "https://arxiv.org/abs/2612.02061"
+      ]
+    ]
+  },
+  "MLD-1431": {
+    "reviewed_on": "2026-12-27",
+    "prerequisites": [
+      "MLD-0494",
+      "MLD-0628",
+      "MLD-0041",
+      "MLD-0526"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "The benchmark assigns each attempted GUI grounding task a binary correctness indicator c, a model latency t and a positive human reference time h. The intermediate utility is c + (c*h - t)/(h + t). H-GATE averages (utility + 1) across all attempts and scales by 100/3. Incorrect or late attempts can therefore lose credit rather than disappear from the denominator."
+      ],
+      [
+        "When to use it",
+        "Use to compare GUI grounding models or inference configurations when both target accuracy and responsiveness matter. Measure latency under the same hardware, contention and timing assumptions, and report accuracy and latency separately too."
+      ],
+      [
+        "Worked example",
+        "For one correct task with h = 2 seconds and t = 2 seconds, utility is 1 and H-GATE is 66.67. With t = 6 seconds utility is 0.5 and the score is 50. An incorrect response at t = 2 seconds has utility -0.5 and scores 16.67. These are synthetic single-task calculations, not observed model performance."
+      ],
+      [
+        "Tradeoffs and checks",
+        "Time-sensitive tasks require correct grounding inside an annotated action window; human references and interface complexity vary. The score is not raw accuracy and does not measure full task completion, authorization, or safe action selection. Report protocol and hardware with the score."
+      ]
+    ],
+    "citations": [
+      [
+        "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+        "https://arxiv.org/abs/2611.41659"
+      ],
+      [
+        "ScreenSpot-Efficiency author metric and project",
+        "https://dang-ai.github.io/ScreenSpot-Efficiency/"
+      ]
+    ]
   }
 }
