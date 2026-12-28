@@ -1259,7 +1259,7 @@
       "published_at": "2026-12-28T14:32:29Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-28T00:08:45Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-28 v1 candidate: seven independently reviewed reports and one material update; partial collection. Previously verified publication clock unchanged until exact deployment verification."
+  "last_successful_publish_at": "2026-12-28T16:04:34Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-28 v1: seven source-reviewed reports and one material update; partial collection, four catalog proposals deferred. Production verified on exact main 832a154."
 }

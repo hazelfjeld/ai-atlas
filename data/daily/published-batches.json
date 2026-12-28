@@ -9531,8 +9531,8 @@
       "source_batch_bytes": 37187,
       "edition_date": "2026-12-28",
       "validation_result": "independent_sha256_receipt_id_archive_url_version_primary_and_syndicated_source_review",
-      "status": "seven_news_one_material_update_four_catalog_deferred_pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "seven_news_one_material_update_four_catalog_deferred_production_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-28-v1",
       "accepted_news_ids": [
         "ai-news-google-deepmind-gemini-cryptanalysis-safeguards-2026-12-27",
@@ -9585,8 +9585,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-28T14:32:29Z",
           "note": "Candidate SHA-256 a49bdb216eba9bee3f9e9c59de76c78e4c4714633021c951498fdc52ebcb7d25 (30988 UTF-8 bytes); no prior archive revision altered."
+        },
+        {
+          "edition": "2026-12-28-v1",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 832a1549cdeb7cf3d3e55f0fea3e4f22c5acb0c5 passed Cloudflare workflow 52325921444 (production job 161841441156): 792 verified HTTP files per hostname on three hostnames and 9,484 PASS log entries. Catalog/GitHack workflow 52325921430 passed; job 161832503194 verified v1. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks.",
+          "verified_at": "2026-12-28T16:04:34Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-28T16:04:34Z",
+      "production_verified_revision": 1,
+      "last_verified_at": "2026-12-28T16:04:34Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-28&revision=1",
+      "production_commit": "832a1549cdeb7cf3d3e55f0fea3e4f22c5acb0c5",
+      "production_workflow_run_id": 52325921444,
+      "githack_workflow_run_id": 52325921430,
+      "verification_scope": "Exact main 832a1549cdeb7cf3d3e55f0fea3e4f22c5acb0c5 passed Cloudflare workflow 52325921444 (production job 161841441156): 792 verified HTTP files per hostname on three hostnames and 9,484 PASS log entries. Catalog/GitHack workflow 52325921430 passed; job 161832503194 verified v1. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
     }
   ]
 }
