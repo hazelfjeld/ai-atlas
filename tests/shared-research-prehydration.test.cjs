@@ -39,13 +39,18 @@ function run(initialHash) {
       if (selector === 'details.site-mobile-chrome__nav > summary') return toggle;
       assert.fail('Unexpected mobile query: ' + selector);
     }};
-  const local = {querySelectorAll(selector) {
+  const local = {clientWidth: 280, scrollWidth: 280,
+    querySelector(selector) {
+      assert.equal(selector, 'a[aria-current="page"]');
+      return views.find(view => view.attributes.get('aria-current') === 'page');
+    }, querySelectorAll(selector) {
     assert.equal(selector, 'a[data-nav]');
     return views;
   }};
   let ready;
-  let onHash;
-  const window = {location: {hash: initialHash}, addEventListener(event, fn) {
+  let onHash, onResize;
+  const window = {innerWidth: 280, location: {hash: initialHash}, addEventListener(event, fn) {
+    if (event === 'resize') { onResize = fn; return; }
     assert.equal(event, 'hashchange');
     onHash = fn;
   }};
@@ -63,8 +68,9 @@ function run(initialHash) {
     }
   };
   assert.ok(block, 'shared research prehydration block must exist');
-  vm.runInNewContext(script.split('/* atlas-shared-workspace-context:begin */')[1].split('/* atlas-shared-workspace-context:end */')[0]+'\n'+block, {document, window});
+  vm.runInNewContext(script.split('/* atlas-shared-workspace-context:begin */')[1].split('/* atlas-shared-workspace-context:end */')[0]+'\n'+script.split('/* atlas-shared-topic-reveal:begin */')[1].split('/* atlas-shared-topic-reveal:end */')[0]+'\n'+block, {document, window});
   assert.equal(typeof ready, 'function');
+  assert.equal(typeof onResize, 'function');
   ready();
   return {views, rails, title, toggle, chrome, window, document,
     next(hash) { window.location.hash = hash; onHash(); }};

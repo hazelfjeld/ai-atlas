@@ -297,7 +297,11 @@ function route(){
   // do not close it or steal focus; only actual section changes dismiss it.
   const navigatedFromMobileNav = routeInitialized && fromMobileNav && changedSection;
   if (!fromMobileNav || navigatedFromMobileNav) closeMobileNavigation();
-  if(view==='overview')page.innerHTML=overview();
+  if(view==='overview'){
+    page.innerHTML=overview();
+    if(typeof window.atlasRevealSelectedTopic==='function')
+      window.atlasRevealSelectedTopic(page.querySelector('.discovery-topics'));
+  }
   else if(view==='games'){page.innerHTML=window.AtlasGamesTab.html();disposeGames=window.AtlasGamesTab.mount(page.querySelector('.atlas-games'),D,{openConcept:openRecord});}
   else if(view==='compare')page.innerHTML=comparePage();
   else if(view==='saved')page.innerHTML=notebookPage();
