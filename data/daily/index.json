@@ -1251,7 +1251,7 @@
       "published_at": "2026-12-27T21:30:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-27T19:23:53Z",
-  "status": "edition_revision_4_pending_production_verification",
-  "coverage_note": "2026-12-27 v4: two source-reviewed technology additions retain ten reviewed news reports, both canonical concepts and original collection window; pending production verification. Collection remains partial."
+  "last_successful_publish_at": "2026-12-28T00:08:45Z",
+  "status": "edition_revision_4_production_verified",
+  "coverage_note": "2026-12-27 v4: two source-reviewed technology additions retain ten reviewed news reports, both canonical concepts and original collection window; production-verified by exact Cloudflare/GitHack/browser checks. Collection remains partial."
 }
