@@ -9521,6 +9521,72 @@
       "production_workflow_run_id": 52188600208,
       "githack_workflow_run_id": 52188600116,
       "verification_scope": "Exact main 5b52065666ba405f613cd01b00fa8a0aced78904 passed Cloudflare workflow 52188600208 (production job 161387280648): 791 verified HTTP files per hostname on three hostnames and 9,441 PASS log entries. Catalog/GitHack workflow 52188600116 passed; job 161382894279 verified v4. Source batch and edition SHA-256 and byte counts independently recalculated. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "batch_id": "atlas-daily-20261228-140955z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "b1440e5e0b0702ea345bb9d56643437e7619fde4",
+      "source_batch_path": "daily-queue/batches/2026-12-28-atlas-daily-20261228-140955z-source-review-a.json",
+      "source_batch_sha256": "40f1acf7251710f16d51c24f5475e4defbcb7d0ed034ccef87a3de146d955079",
+      "source_batch_bytes": 37187,
+      "edition_date": "2026-12-28",
+      "validation_result": "independent_sha256_receipt_id_archive_url_version_primary_and_syndicated_source_review",
+      "status": "seven_news_one_material_update_four_catalog_deferred_pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-28-v1",
+      "accepted_news_ids": [
+        "ai-news-google-deepmind-gemini-cryptanalysis-safeguards-2026-12-27",
+        "ai-news-china-draft-ai-law-first-review-2026-12-28",
+        "ai-news-deepseek-search-api-image-search-2026-12-25",
+        "ai-news-ggml-org-llama-cpp-b13735",
+        "ai-news-ggml-org-llama-cpp-b13740",
+        "ai-news-arxiv-2612-41301",
+        "ai-news-arxiv-2612-41307"
+      ],
+      "source_news_ids": [
+        "ai-news:google-deepmind:gemini-cryptanalysis-safeguards:2026-12-27",
+        "ai-news:china:draft-ai-law-first-review:2026-12-28",
+        "ai-news:deepseek:search-api-image-search:2026-12-25",
+        "ai-news:ggml-org:llama.cpp:b13735",
+        "ai-news:ggml-org:llama.cpp:b13740",
+        "ai-news:arxiv:2612.41301",
+        "ai-news:arxiv:2612.41307"
+      ],
+      "accepted_correction_ids": [
+        "update-ai-news-us-senate-export-controls-modernization-2026-12-20-2026-12-27"
+      ],
+      "source_correction_ids": [
+        "update:ai-news:us-senate:export-controls-modernization:2026-12-20:2026-12-27"
+      ],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:deepseek:search-api-image-search:2026-12-25",
+        "tech-proposal:llamacpp:b13735-b13740:2026-12-28",
+        "term-proposal:randomized-svd",
+        "term-proposal:fisher-informed-neural-operator:2612.41307"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [],
+      "resolved_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 7,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 1,
+        "news_deferred": 0,
+        "catalog_deferred": 4,
+        "technology_updated": 0
+      },
+      "review_notes": "Original batch SHA-256 and 37,187 UTF-8 bytes verified. Original collector ledger IDs and newest revision of all 53 archive dates screened by IDs, URLs, title, DOI/arXiv and release version. Seven report sources reviewed, including Xinhua indexed text and corroboration; Reuters update corroborated by syndicated report. Four catalog records remain deferred pending canonical integration and alias audit; no new collection or cutoff change. Candidate only.",
+      "publication_history": [
+        {
+          "edition": "2026-12-28-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-28T14:32:29Z",
+          "note": "Candidate SHA-256 a49bdb216eba9bee3f9e9c59de76c78e4c4714633021c951498fdc52ebcb7d25 (30988 UTF-8 bytes); no prior archive revision altered."
+        }
+      ]
     }
   ]
 }

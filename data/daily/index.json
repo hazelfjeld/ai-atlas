@@ -1249,9 +1249,17 @@
       "bytes": 38902,
       "sha256": "a34fc45c09ec96f16de8c428aa6a326948606db3c2a71e5586a47b40a75532cb",
       "published_at": "2026-12-27T21:30:00Z"
+    },
+    {
+      "date": "2026-12-28",
+      "revision": 1,
+      "path": "data/daily/editions/2026-12-28-v1.json",
+      "bytes": 30988,
+      "sha256": "a49bdb216eba9bee3f9e9c59de76c78e4c4714633021c951498fdc52ebcb7d25",
+      "published_at": "2026-12-28T14:32:29Z"
     }
   ],
   "last_successful_publish_at": "2026-12-28T00:08:45Z",
-  "status": "edition_revision_4_production_verified",
-  "coverage_note": "2026-12-27 v4: two source-reviewed technology additions retain ten reviewed news reports, both canonical concepts and original collection window; production-verified by exact Cloudflare/GitHack/browser checks. Collection remains partial."
+  "status": "edition_revision_1_pending_production_verification",
+  "coverage_note": "2026-12-28 v1 candidate: seven independently reviewed reports and one material update; partial collection. Previously verified publication clock unchanged until exact deployment verification."
 }
