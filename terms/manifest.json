@@ -886,7 +886,7 @@
   },
   "MLD-0178": {
     "path": "terms/MLD-0178-clip.html",
-    "sha256": "2f38be8096857247a8cf33a9f24930613c5d525d362a33b770738d1c63e6b4a0",
+    "sha256": "c08776448d199acd7d05d655066e6f292be85eed5280dd4204d68fc57998b2d0",
     "expanded": false
   },
   "MLD-0179": {
@@ -2791,7 +2791,7 @@
   },
   "MLD-0559": {
     "path": "terms/MLD-0559-information-retrieval.html",
-    "sha256": "f6f415bca57cbd3a9c0fae327d8b4105fe79e98f4f8d6fac53ee520ef0c570d1",
+    "sha256": "ffbf5c95fd88893a82c821ff73eab41b4eb2103438c7cef418972796eca1ceb6",
     "expanded": false
   },
   "MLD-0560": {
@@ -4781,7 +4781,7 @@
   },
   "MLD-0957": {
     "path": "terms/MLD-0957-prompt-injection.html",
-    "sha256": "51d6ff898abf97bab0bd79e05b6202d4e2638c544a52b46f4acc381b07b0a315",
+    "sha256": "6ad0275981499cf5d13265a205b45f5cb3de38fb5b0c2fa38503a3a9a89134b8",
     "expanded": true
   },
   "MLD-0958": {
@@ -5161,7 +5161,7 @@
   },
   "MLD-1033": {
     "path": "terms/MLD-1033-retrieval-augmented-generation.html",
-    "sha256": "5317de9350f84ba9c048262021d9028018c251d9f6048ce2c28c9a4362dbe8a3",
+    "sha256": "b88095d117ee9f189655ede386397d5d06625136c21d166b4964004a713a6d07",
     "expanded": true
   },
   "MLD-1034": {

@@ -145,8 +145,8 @@ class SEOPublication(unittest.TestCase):
         import hashlib
         from urllib.parse import urlsplit
         blob = (ROOT / 'content/technology-release-updates.json').read_bytes()
-        self.assertEqual(len(blob), 8814)
-        self.assertEqual(hashlib.sha256(blob).hexdigest(), 'dfe8906f7a79341ef8f232a9947624b976ea384fecd545532541ea19dc12f144')
+        self.assertEqual(len(blob), 11268)
+        self.assertEqual(hashlib.sha256(blob).hexdigest(), 'e3dec6dd35467ae40c3426e2a9c5c54a68343a955a35786427ed365a3ce269e4')
         overlay = json.loads(blob)
         self.assertEqual(overlay['schema'], 1)
         original = {r['id'] for r in rows('technologies')}
