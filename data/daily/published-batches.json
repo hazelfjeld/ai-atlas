@@ -9601,6 +9601,104 @@
       "production_workflow_run_id": 52325921444,
       "githack_workflow_run_id": 52325921430,
       "verification_scope": "Exact main 832a1549cdeb7cf3d3e55f0fea3e4f22c5acb0c5 passed Cloudflare workflow 52325921444 (production job 161841441156): 792 verified HTTP files per hostname on three hostnames and 9,484 PASS log entries. Catalog/GitHack workflow 52325921430 passed; job 161832503194 verified v1. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "4c800d1d37845140f2936b48a13575b0a487d375",
+      "source_batch_path": "daily-queue/batches/2026-12-05-atlas-daily-20261205-source-review-a.json",
+      "source_batch_sha256": "98210cfb337f8e084f216502f781ba187ee01e6c07f1503f68c8e7301bb8c9df",
+      "source_batch_bytes": 39510,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261205-source-review-a",
+      "edition_date": "2026-12-28",
+      "batch_id": "catalog-publication-20261228-generative-curation-hgate",
+      "validation_result": "independent_sha256_primary_sources_canonical_alias_screen",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-28-v2",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:generative-curation:2026-12-05",
+        "term-proposal:human-referenced-grounding-accuracy-time-efficiency:2026-12-05"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1430",
+        "MLD-1431"
+      ],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 2,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Reconciled against current main. Source byte count and checksum independently matched; no independent replication. Candidate only.",
+      "publication_history": [
+        {
+          "edition": "2026-12-28-v2",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-28T15:33:25Z",
+          "note": "Candidate SHA-256 065d4f7e75e46675d0c937d4a15161702bbcd2c5696f39012b389e4b2921a50c (36415 UTF-8 bytes); v1 and every earlier edition preserved."
+        }
+      ]
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "c0e135e08c874b7d6dc0df103c02e23f19fa5453",
+      "source_batch_path": "daily-queue/batches/2026-11-20-atlas-daily-20261120-20261120t144529290z-primary-review-a.json",
+      "source_batch_sha256": "e8f6ae539c87d7b7a02f2b4ecc2cac6ef5657f524c999c3a2ac6154705896e63",
+      "source_batch_bytes": 51634,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261120-20261120t144529290z-primary-review-a",
+      "edition_date": "2026-12-28",
+      "batch_id": "catalog-publication-20261228-eel-transformer-branching",
+      "validation_result": "independent_sha256_primary_sources_canonical_alias_screen",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-28-v2",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:environment-evolution-loop:2026-11-20",
+        "term-proposal:transformer-branching:2026-11-20"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1432",
+        "MLD-1433"
+      ],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 2,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Reconciled against current main. Source byte count and checksum independently matched; no independent replication. Candidate only.",
+      "publication_history": [
+        {
+          "edition": "2026-12-28-v2",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-28T15:33:25Z",
+          "note": "Candidate SHA-256 065d4f7e75e46675d0c937d4a15161702bbcd2c5696f39012b389e4b2921a50c (36415 UTF-8 bytes); v1 and every earlier edition preserved."
+        }
+      ]
     }
   ]
 }
