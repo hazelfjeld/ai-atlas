@@ -1267,7 +1267,7 @@
       "published_at": "2026-12-28T15:33:25Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-28T16:04:34Z",
-  "status": "edition_revision_2_pending_production_verification",
-  "coverage_note": "2026-12-28 v2 candidate: four previously deferred terms; retains v1 news, coverage, correction and certified clock. No new collector cutoff."
+  "last_successful_publish_at": "2026-12-28T18:26:48Z",
+  "status": "edition_revision_2_production_verified",
+  "coverage_note": "2026-12-28 v2 production-verified: four previously deferred terms; retains v1 news, coverage and correction. No new collector cutoff."
 }
