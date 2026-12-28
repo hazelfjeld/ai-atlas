@@ -3534,6 +3534,37 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 /* atlas-prehydration-section-state:end */
 
+/* atlas-shared-topic-reveal:begin */
+// Discover and Research use the same horizontally scrolling topic strip.
+// Reveal the selected link after rendering or native hash navigation without
+// scrolling the document, moving focus or animating the strip.
+function revealSelectedTopic(nav, target = null) {
+  const selected = target || nav?.querySelector('a[aria-current="page"]');
+  if (!selected || nav.clientWidth === 0 || nav.scrollWidth <= nav.clientWidth) return;
+  const bounds = nav.getBoundingClientRect();
+  const left = bounds.left + nav.clientLeft;
+  const right = left + nav.clientWidth;
+  const item = selected.getBoundingClientRect();
+  if (item.left < left) nav.scrollLeft += item.left - left;
+  else if (item.right > right) nav.scrollLeft += item.right - right;
+}
+if (typeof window !== 'undefined') {
+  window.atlasRevealSelectedTopic = revealSelectedTopic;
+  // The selected topic may become clipped when a desktop window is narrowed
+  // or a phone rotates. Ignore height-only changes (including mobile browser
+  // chrome) and prioritize the keyboard user's focused topic when resizing.
+  let topicViewportWidth = window.innerWidth;
+  window.addEventListener?.('resize', () => {
+    if (window.innerWidth === topicViewportWidth) return;
+    topicViewportWidth = window.innerWidth;
+    const nav = document.querySelector('.discovery-topics');
+    const focused = document.activeElement;
+    const focusedTopic = nav?.contains(focused) && focused.matches?.('a[href]') ? focused : null;
+    revealSelectedTopic(nav, focusedTopic);
+  });
+}
+/* atlas-shared-topic-reveal:end */
+
 /* atlas-native-research-prehydration:begin */
 /* Research has three native hash views, but its shared desktop/mobile rails
    used to announce "Research library" until the catalog finished loading.
@@ -3573,6 +3604,7 @@ function syncResearchNavigation(hashView) {
     if (link === selected) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
+  revealSelectedTopic(nav);
   document.title = label + ' | AI Updates';
   syncSharedWorkspaceContext(chrome, label, chrome.querySelector('.site-mobile-chrome__title'),
     chrome.querySelector('details.site-mobile-chrome__nav > summary'));
@@ -5332,7 +5364,11 @@ function route(){
   // do not close it or steal focus; only actual section changes dismiss it.
   const navigatedFromMobileNav = routeInitialized && fromMobileNav && changedSection;
   if (!fromMobileNav || navigatedFromMobileNav) closeMobileNavigation();
-  if(view==='overview')page.innerHTML=overview();
+  if(view==='overview'){
+    page.innerHTML=overview();
+    if(typeof window.atlasRevealSelectedTopic==='function')
+      window.atlasRevealSelectedTopic(page.querySelector('.discovery-topics'));
+  }
   else if(view==='games'){page.innerHTML=window.AtlasGamesTab.html();disposeGames=window.AtlasGamesTab.mount(page.querySelector('.atlas-games'),D,{openConcept:openRecord});}
   else if(view==='compare')page.innerHTML=comparePage();
   else if(view==='saved')page.innerHTML=notebookPage();

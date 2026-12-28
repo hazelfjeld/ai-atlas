@@ -3149,6 +3149,57 @@ with sync_playwright() as p:
               new Set(links.map(a => Math.round(a.getBoundingClientRect().top))).size === 1 &&
               links.every(a => a.getBoundingClientRect().height >= 44);
           }"""))
+    # Deep-linked views must remain visible inside the same single-row strip.
+    # Changing the selection must not scroll the whole document horizontally.
+    visible_selected_topic = """() => {
+        const nav = document.querySelector('.discovery-topics');
+        const selected = nav?.querySelector('a[aria-current="page"]');
+        if (!selected || !nav.clientWidth) return false;
+        const item = selected.getBoundingClientRect();
+        const left = nav.getBoundingClientRect().left + nav.clientLeft;
+        return item.left >= left - 1 && item.right <= left + nav.clientWidth + 1
+          && window.scrollX === 0;
+    }"""
+    for width in (320, 390, 768, 1280):
+        mobile_research.set_viewport_size({'width': width, 'height': 900})
+        for scheme in ('light', 'dark'):
+            mobile_research.emulate_media(color_scheme=scheme)
+            for route, selected_href in (('index.html#/overview?topic=concepts', '#/overview?topic=concepts'),
+                                         ('research.html#coverage', '#coverage')):
+                mobile_research.goto(base + route)
+                mobile_research.wait_for_function("""href => {
+                    const nav = document.querySelector('.discovery-topics');
+                    return nav?.querySelector('a[aria-current="page"]')?.getAttribute('href') === href
+                      && nav.clientWidth > 0;
+                }""", arg=selected_href)
+                mobile_research.wait_for_function(visible_selected_topic)
+                check(f'selected topic is visible at {width}px {scheme}: {route}',
+                      mobile_research.evaluate(visible_selected_topic))
+                if width == 320:
+                    check(f'overflowing topic strip scrolled at 320px {scheme}: {route}',
+                          mobile_research.locator('.discovery-topics').evaluate('(nav) => nav.scrollLeft > 0'))
+            # Exercise actual browser history between the two page families.
+            mobile_research.go_back()
+            mobile_research.wait_for_function("""() => location.hash === '#/overview?topic=concepts'
+                && document.querySelector('.discovery-topics a[aria-current="page"]')?.getAttribute('href') === '#/overview?topic=concepts'""")
+            mobile_research.wait_for_function(visible_selected_topic)
+            check(f'Discover selected topic restored after Research Back at {width}px {scheme}',
+                  mobile_research.evaluate(visible_selected_topic))
+    # Resize an already-rendered deep link rather than navigating anew.
+    for scheme in ('light', 'dark'):
+        mobile_research.emulate_media(color_scheme=scheme)
+        for route in ('index.html#/overview?topic=concepts', 'research.html#coverage'):
+            mobile_research.set_viewport_size({'width': 1280, 'height': 900})
+            mobile_research.goto(base + route)
+            mobile_research.wait_for_function(visible_selected_topic)
+            for width in (768, 390, 320):
+                mobile_research.set_viewport_size({'width': width, 'height': 900})
+                mobile_research.wait_for_function(visible_selected_topic)
+                check(f'selected topic stays visible after resize to {width}px {scheme}: {route}',
+                      mobile_research.evaluate(visible_selected_topic))
+    mobile_research.set_viewport_size({'width': 320, 'height': 720})
+    mobile_research.emulate_media(color_scheme='light')
+    mobile_research.goto(base + 'research.html')
     check('research primary mobile menu matches the other standalone pages',
           mobile_research.locator('.site-mobile-chrome__menu > a:not(.site-mobile-chrome__brand)').all_text_contents()
           == ['Discover', 'What’s New Today', 'Concept dictionary', 'Technology profiles',
