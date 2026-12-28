@@ -6491,6 +6491,25 @@ with sync_playwright() as p:
         calc.screenshot(path=str(out / f'calculators-{width}.png'))
         calc.close()
 
+    # Same-document history must release an open modal drawer on both shells.
+    for route, next_hash in (('research.html#/papers', '#/alerts'),
+                             ('index.html#/overview', '#/dictionary')):
+        history_page = browser.new_page(viewport={'width':390,'height':850})
+        history_page.on('pageerror', lambda error: errors.append(str(error)))
+        history_page.goto(base + route)
+        history_page.evaluate('(hash) => { location.hash = hash; }', next_hash)
+        history_page.wait_for_url('**/' + route.split('#')[0] + next_hash)
+        drawer = history_page.locator('details.site-mobile-chrome__nav')
+        drawer.locator(':scope > summary').click()
+        history_page.wait_for_function("() => document.querySelector('main').inert || document.querySelector('main').closest('[inert]') !== null")
+        history_page.go_back()
+        history_page.wait_for_url(base + route)
+        expect(drawer).not_to_have_attribute('open', '')
+        history_page.wait_for_function("() => !document.querySelector('main').closest('[inert]')")
+        check('Same-document Back releases shared drawer '+route,
+              not drawer.evaluate('(el) => el.open'))
+        history_page.close()
+
     check('no application runtime exceptions', not errors)
     browser.close()
 (out / 'report.json').write_text(json.dumps({'base':base, 'checks':checks, 'checks_passed':len(checks), 'errors':errors}, indent=2), encoding='utf-8')

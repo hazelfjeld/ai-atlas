@@ -31,3 +31,35 @@ test('different URLs, modified clicks, downloads and closed drawers retain navig
     assert.deepEqual(click({current,...options}), {prevented:0,closed:0});
   assert.ok(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8').includes(shared));
 });
+
+test('workspace history transitions release the shared drawer, not filter changes or synthetic rerenders', () => {
+  const start = shared.indexOf('function dismissSharedDrawerOnHashChange(');
+  const end = shared.indexOf('// Restoring a page from the back/forward cache', start);
+  assert.ok(start >= 0 && end > start);
+  let listener, open = true, closed = 0;
+  vm.runInNewContext(shared.slice(start, end), {
+    document: {querySelector: () => open ? {} : null},
+    window: {addEventListener(type, callback) { assert.equal(type, 'hashchange'); listener = callback; }},
+    closeSharedDrawers(options) { assert.equal(options.restoreFocus, true); open = false; closed++; }
+  });
+  const oldURL = 'https://aiupdates.app/research.html#/alerts';
+  listener({}); listener({oldURL, newURL: oldURL});
+  assert.equal(closed, 0);
+  listener({oldURL, newURL: 'https://aiupdates.app/research.html#/papers'});
+  assert.equal(closed, 1);
+  listener({oldURL, newURL: 'https://aiupdates.app/research.html#/coverage'});
+  assert.equal(closed, 1);
+  open = true;
+  listener({oldURL: 'https://aiupdates.app/index.html#/dictionary?q=agent',
+    newURL: 'https://aiupdates.app/index.html#/dictionary'});
+  assert.equal(closed, 1);
+  assert.equal(open, true);
+  listener({oldURL: 'https://aiupdates.app/index.html#/dictionary',
+    newURL: 'https://aiupdates.app/index.html#/overview'});
+  assert.equal(closed, 2);
+  open = true;
+  listener({oldURL: 'https://aiupdates.app/research.html#/papers?q=agent',
+    newURL: 'https://aiupdates.app/research.html#/papers'});
+  assert.equal(closed, 2);
+  assert.equal(open, true);
+});

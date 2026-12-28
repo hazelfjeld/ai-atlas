@@ -976,6 +976,20 @@ if (typeof window !== 'undefined' && window.addEventListener) {
   });
 }
 
+// Back/Forward can change a native hash view without restoring a document.
+// Close the shared drawer on a workspace transition, not an in-place filter
+// change: nested More disclosure choices and keyboard focus must survive those.
+function dismissSharedDrawerOnHashChange(event) {
+  if (!event.oldURL || !event.newURL || event.oldURL === event.newURL ||
+      !document.querySelector('details.site-mobile-chrome__nav[open]')) return;
+  const section = url => (url.split('#')[1] || '').replace(/^\/?/, '').split('?')[0];
+  if (section(event.oldURL) === section(event.newURL)) return;
+  closeSharedDrawers({restoreFocus:true});
+}
+if (typeof window !== 'undefined' && window.addEventListener) {
+  window.addEventListener('hashchange', dismissSharedDrawerOnHashChange);
+}
+
 // Restoring a page from the back/forward cache must not resurrect a modal
 // drawer with stale inert siblings or hidden keyboard focus.
 if (typeof window !== 'undefined' && window.addEventListener) {
