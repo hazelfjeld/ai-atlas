@@ -3175,6 +3175,15 @@ with sync_playwright() as p:
                 mobile_research.wait_for_function(visible_selected_topic)
                 check(f'selected topic is visible at {width}px {scheme}: {route}',
                       mobile_research.evaluate(visible_selected_topic))
+                topic = mobile_research.locator('.discovery-topics a[aria-current="page"]')
+                # Keyboard focus must remain visible inside the clipped scrolling surface.
+                mobile_research.keyboard.press('Tab')
+                topic.focus()
+                check(f'shared topic control sizing and inset keyboard focus at {width}px {scheme}: {route}',
+                      topic.evaluate("""el => el.getBoundingClientRect().height >= 44
+                          && el.matches(':focus-visible')
+                          && getComputedStyle(el).outlineStyle !== 'none'
+                          && parseFloat(getComputedStyle(el).outlineOffset) <= -3"""))
                 if width == 320:
                     check(f'overflowing topic strip scrolled at 320px {scheme}: {route}',
                           mobile_research.locator('.discovery-topics').evaluate('(nav) => nav.scrollLeft > 0'))
