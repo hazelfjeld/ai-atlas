@@ -1761,7 +1761,7 @@
   },
   "MLD-0353": {
     "path": "terms/MLD-0353-eigenvector.html",
-    "sha256": "9d3a393293922230b835f0ae0915b787d106303fb7e018c29eee8513860a21d1",
+    "sha256": "955540efdedcbe20db592185e49003f9172ec01d9e8a9264279404ad2453acf5",
     "expanded": false
   },
   "MLD-0354": {
@@ -2156,7 +2156,7 @@
   },
   "MLD-0432": {
     "path": "terms/MLD-0432-fisher-information.html",
-    "sha256": "2a2640fd15a811e00666dda44255ae8608812d53c5b5fd38bf42919926ec2848",
+    "sha256": "a1e39869cc4f2256458c573581c8335ca3e64de191d858b15d13853ab507c8f0",
     "expanded": false
   },
   "MLD-0433": {
@@ -2926,12 +2926,12 @@
   },
   "MLD-0586": {
     "path": "terms/MLD-0586-jacobian.html",
-    "sha256": "bcfc1a13caa040ccfe33a6912ec04ecbeeb7970c33e9a62d353e50eadabd8080",
+    "sha256": "233b3d2c7a516782e64aacf5842b28559224ab230e2f925dcb4c3e5d9c0d6bca",
     "expanded": false
   },
   "MLD-0587": {
     "path": "terms/MLD-0587-jacobian-vector-product.html",
-    "sha256": "924a610647c7e80f4b74ec580a46239aae5c121de1d56ecb2000837ee7284b05",
+    "sha256": "93cac5e705fef4c3a4895b38cefbd96cfa56ec146c266dce87f9878e96bfaeae",
     "expanded": false
   },
   "MLD-0588": {
@@ -3441,7 +3441,7 @@
   },
   "MLD-0689": {
     "path": "terms/MLD-0689-low-rank-approximation.html",
-    "sha256": "7fc18c7fbb7379c2692c52848f235a01e1d96721803da33fedb52b089d642c25",
+    "sha256": "df0d001ef28811898705ba6bb7df3a5f253b84c7eb7dae4801e116043f32fe39",
     "expanded": false
   },
   "MLD-0690": {
@@ -5621,7 +5621,7 @@
   },
   "MLD-1125": {
     "path": "terms/MLD-1125-singular-value-decomposition.html",
-    "sha256": "b11513b7fddd532c3451b690491e399e9503250e1e9997ac465c87d3261ce240",
+    "sha256": "3d949b8f22e5572237c7f82cecd32f9ca2bfac0a20e35043c75b93b4cedf4ae1",
     "expanded": false
   },
   "MLD-1126": {
@@ -7162,6 +7162,16 @@
   "MLD-1433": {
     "path": "terms/MLD-1433-transformer-block-branching.html",
     "sha256": "4ab01280414e8fd9280ce4aa41f777dfad187f8722e983b10545796f6084eba2",
+    "expanded": true
+  },
+  "MLD-1434": {
+    "path": "terms/MLD-1434-randomized-singular-value-decomposition.html",
+    "sha256": "52fee1be57a7b61b34a7153474ef55ee0e812fa6775ffd923e4e3ba1185f3975",
+    "expanded": true
+  },
+  "MLD-1435": {
+    "path": "terms/MLD-1435-fisher-informed-neural-operator.html",
+    "sha256": "6f5220733ed008d53379c9d6fa9fccf59466726d86fcd41727227bddb4706e6b",
     "expanded": true
   }
 }
