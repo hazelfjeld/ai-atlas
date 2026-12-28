@@ -1,0 +1,168 @@
+[
+  {
+    "id": "MLD-1430",
+    "term": "Generative curation",
+    "definition": "A data preparation method in which a generative language model interprets a natural-language quality specification to extract, transform or reject raw documents before pretraining.",
+    "topic": "Training data curation",
+    "example": "An LLM extracts article text from raw HTML, removes navigation boilerplate, and rejects a page with no useful content.",
+    "caveat": "A curator can hallucinate, remove useful minority-domain material or retain sensitive or copyrighted text; model filtering is not a license or privacy audit.",
+    "aliases": [
+      "GC-LLM"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "LLM",
+      "Data"
+    ],
+    "stages": [
+      "Research",
+      "Training"
+    ],
+    "related_ids": [
+      "MLD-0257",
+      "MLD-0939",
+      "MLD-0607"
+    ],
+    "reference_url": "https://arxiv.org/abs/2612.02061",
+    "source_ids": [
+      "GC-RYAN-2026"
+    ],
+    "level": "Advanced",
+    "notes": "Named research method introduced December 1, 2026. Reported pretraining gains are specific to the authors’ experimental comparisons.",
+    "related": [
+      "Data curation",
+      "Pretraining",
+      "Knowledge distillation"
+    ]
+  },
+  {
+    "id": "MLD-1431",
+    "term": "Human-referenced Grounding Accuracy-Time Efficiency",
+    "definition": "H-GATE is a benchmark metric that jointly scores GUI target-localization correctness and response latency against per-task human reference times, including failed attempts.",
+    "topic": "GUI agent evaluation",
+    "example": "For a single correct target with a 2-second human reference, a 2-second response scores 66.67 while a 6-second response scores 50 under the published formula.",
+    "caveat": "Scores depend on the task set, timing protocol, human references and hardware. They do not establish complete task success or agent safety.",
+    "aliases": [
+      "H-GATE"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "Agents",
+      "Vision",
+      "Evaluation"
+    ],
+    "stages": [
+      "Research",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0494",
+      "MLD-0628",
+      "MLD-0041",
+      "MLD-0526"
+    ],
+    "reference_url": "https://arxiv.org/abs/2611.41659",
+    "source_ids": [
+      "HGATE-DANG-2026",
+      "HGATE-PROJECT-2026"
+    ],
+    "level": "Advanced",
+    "notes": "Research-specific metric from ScreenSpot-Efficiency; not a percentage accuracy score.",
+    "related": [
+      "Grounding",
+      "Latency",
+      "Agent evaluation",
+      "Human evaluation"
+    ]
+  },
+  {
+    "id": "MLD-1432",
+    "term": "Environment Evolution Loop",
+    "definition": "A research method for iteratively improving generated agent-training environments with inexpensive proxy feedback before undertaking costly policy training and downstream evaluation.",
+    "topic": "Reinforcement learning",
+    "level": "Advanced",
+    "example": "An environment-construction agent revises task instructions, reference code and tests, then requires the reference solution to receive full reward and the unchanged workspace to receive zero reward.",
+    "caveat": "The code-structure metrics are proxies, not measured learning value. The authors focus on Python projects; these metrics do not resolve which specific capabilities a task exercises. The public 200-environment release precedes evolution.",
+    "aliases": [
+      "RepoFactory EEL"
+    ],
+    "tags": [
+      "AI",
+      "ML",
+      "LLM",
+      "Agents"
+    ],
+    "stages": [
+      "Research",
+      "Training",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0041",
+      "MLD-0371",
+      "MLD-0828",
+      "MLD-1012",
+      "MLD-1398"
+    ],
+    "reference_url": "https://arxiv.org/html/2611.21152v2",
+    "source_ids": [
+      "REPOFACTORY-EEL-2026",
+      "REPOFACTORY-DATASET-2026"
+    ],
+    "notes": "Paper-specific research method. Version 2 dated November 17, 2026. Sections 3.1–3.2 and 7 checked directly against the full-text preprint on December 28; no independent reproduction.",
+    "related": [
+      "Agent evaluation",
+      "Environment",
+      "Objective function",
+      "Reinforcement learning",
+      "Programmatic benchmark verification"
+    ]
+  },
+  {
+    "id": "MLD-1433",
+    "term": "Transformer block branching",
+    "definition": "An architecture pattern that runs several independently parameterized sequences of complete Transformer blocks in parallel between shared initial and final layers and fuses their outputs.",
+    "topic": "Sequence architectures and attention",
+    "level": "Advanced",
+    "example": "A shared input stack feeds two independent three-block branches. Normalize and concatenate their outputs and project back to the shared residual width before final blocks.",
+    "caveat": "All tokens visit all branches; it is not sparse expert routing. Actual latency depends on branch grouping, memory traffic and hardware. The cited experiments cover 0.8B–2.1B total-parameter MoE models, not all scales.",
+    "aliases": [
+      "Multi-Branch Transformer",
+      "Multi-Branch Transformer design",
+      "Parallel full-block branches"
+    ],
+    "tags": [
+      "AI",
+      "DL",
+      "LLM",
+      "Architecture"
+    ],
+    "stages": [
+      "Research",
+      "Training",
+      "Inference"
+    ],
+    "related_ids": [
+      "MLD-1264",
+      "MLD-1265",
+      "MLD-0761",
+      "MLD-0742",
+      "MLD-0605"
+    ],
+    "reference_url": "https://arxiv.org/html/2611.19800v1",
+    "source_ids": [
+      "MBT-PREPRINT-2026",
+      "MBT-PROJECT-2026"
+    ],
+    "notes": "Named research architecture, November 15, 2026 preprint. Full-text v1 methods, experiments and author project documentation checked on December 28; no independent replication.",
+    "related": [
+      "Transformer",
+      "Transformer block",
+      "Model parallelism",
+      "Mixture of experts",
+      "Key-value cache"
+    ]
+  }
+]
