@@ -9727,6 +9727,55 @@
       "production_workflow_run_id": 52348157654,
       "githack_workflow_run_id": 52348157586,
       "verification_scope": "Exact main 15f4a515233859b0020c1aa0331411a2cf7ba43a passed Cloudflare workflow 52348157654 (production job 161918290724): 798 verified HTTP files per hostname on three hostnames and 9,483 PASS log entries. Catalog/GitHack workflow 52348157586 passed; job 161908802336 verified v2 and all four new term pages. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "b1440e5e0b0702ea345bb9d56643437e7619fde4",
+      "source_batch_path": "daily-queue/batches/2026-12-28-atlas-daily-20261228-140955z-source-review-a.json",
+      "source_batch_sha256": "40f1acf7251710f16d51c24f5475e4defbcb7d0ed034ccef87a3de146d955079",
+      "source_batch_bytes": 37187,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261228-140955z-source-review-a",
+      "edition_date": "2026-12-28",
+      "batch_id": "catalog-publication-20261228-randomized-svd-fino",
+      "validation_result": "independent_sha256_primary_sources_canonical_alias_screen",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-28-v3",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:randomized-svd",
+        "term-proposal:fisher-informed-neural-operator:2612.41307"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1434",
+        "MLD-1435"
+      ],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 2,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Original collector checksum and byte count matched. Catalog aliases screened. Primary sources reviewed; no independent replication. Candidate only.",
+      "publication_history": [
+        {
+          "edition": "2026-12-28-v3",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-28T19:27:18Z",
+          "note": "Candidate SHA-256 f1dba373f486714f9a8d67af2335f816d88583c3b9caea9960ff8e19eb87b753 (39145 UTF-8 bytes); v1 and v2 preserved."
+        }
+      ]
     }
   ]
 }

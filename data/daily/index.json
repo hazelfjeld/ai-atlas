@@ -1265,9 +1265,17 @@
       "bytes": 36415,
       "sha256": "065d4f7e75e46675d0c937d4a15161702bbcd2c5696f39012b389e4b2921a50c",
       "published_at": "2026-12-28T15:33:25Z"
+    },
+    {
+      "date": "2026-12-28",
+      "revision": 3,
+      "path": "data/daily/editions/2026-12-28-v3.json",
+      "bytes": 39145,
+      "sha256": "f1dba373f486714f9a8d67af2335f816d88583c3b9caea9960ff8e19eb87b753",
+      "published_at": "2026-12-28T19:27:18Z"
     }
   ],
   "last_successful_publish_at": "2026-12-28T18:26:48Z",
-  "status": "edition_revision_2_production_verified",
-  "coverage_note": "2026-12-28 v2 production-verified: four previously deferred terms; retains v1 news, coverage and correction. No new collector cutoff."
+  "status": "edition_revision_3_pending_production_verification",
+  "coverage_note": "2026-12-28 v3 candidate: two previously deferred terms added; retains v2 news, terms, coverage and correction. No new collector cutoff."
 }

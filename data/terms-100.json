@@ -1,0 +1,85 @@
+[
+  {
+    "id": "MLD-1434",
+    "term": "Randomized singular value decomposition",
+    "aliases": [
+      "Randomized SVD",
+      "Randomised SVD",
+      "Randomized truncated SVD"
+    ],
+    "definition": "An approximate low-rank matrix factorization that uses random projections to estimate a subspace containing the dominant singular directions, then computes a smaller deterministic SVD.",
+    "topic": "Numerical linear algebra",
+    "example": "Approximate the top 64 singular components of a large weight-update matrix; compare reconstruction error with an exact truncated SVD.",
+    "caveat": "Accuracy depends on spectral decay, oversampling and power iterations; extra passes and orthogonalization cost time and memory. Exact methods may be preferable for small matrices or high target rank.",
+    "tags": [
+      "ML",
+      "DL",
+      "Mathematics",
+      "Compression"
+    ],
+    "stages": [
+      "Research",
+      "Training"
+    ],
+    "related_ids": [
+      "MLD-1125",
+      "MLD-0689",
+      "MLD-0353"
+    ],
+    "reference_url": "https://arxiv.org/abs/0909.4061",
+    "source_ids": [
+      "RAND-SVD-HALKOTROPP-2009",
+      "RAND-SVD-SKLEARN"
+    ],
+    "level": "Advanced",
+    "notes": "Established technique documented in 2009, revised in 2010 and published in 2011; newly cataloged, not newly invented.",
+    "related": [
+      "Singular value decomposition",
+      "Low-rank approximation",
+      "Eigenvector"
+    ]
+  },
+  {
+    "id": "MLD-1435",
+    "term": "Fisher-informed neural operator",
+    "aliases": [
+      "FINO"
+    ],
+    "definition": "A derivative-supervised neural surrogate for inverse problems that learns forward-model sensitivity along dominant Fisher-information directions rather than every input direction.",
+    "topic": "Scientific machine learning",
+    "example": "Infer unknown fluid-flow parameters from observations with a learned forward surrogate; supervise its directional derivatives during training so its inversion gradients better reflect the numerical model.",
+    "caveat": "Depends on the observation operator, noise model, parameter distribution and retained rank; truncated directions can miss important sensitivities. Preprint results are not a universal performance guarantee.",
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "Scientific ML",
+      "Optimization"
+    ],
+    "stages": [
+      "Research",
+      "Training",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0432",
+      "MLD-0586",
+      "MLD-0587",
+      "MLD-1125",
+      "MLD-1434"
+    ],
+    "reference_url": "https://arxiv.org/abs/2612.41307",
+    "source_ids": [
+      "FINO-PARK-2026"
+    ],
+    "level": "Advanced",
+    "notes": "Named method in a December 24, 2026 preprint; author experiments have not been independently replicated.",
+    "related": [
+      "Fisher information",
+      "Jacobian",
+      "Jacobian-vector product",
+      "Singular value decomposition",
+      "Randomized singular value decomposition"
+    ]
+  }
+]

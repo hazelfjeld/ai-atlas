@@ -1748,5 +1748,26 @@
     "url": "https://gaotangli.github.io/project_page/Multi-Branch-Transformer/",
     "kind": "Author project documentation",
     "review_status": "Reviewed 2026-12-28; fusion, branch allocation, Joint-KV and experiment boundaries checked"
+  },
+  {
+    "id": "RAND-SVD-HALKOTROPP-2009",
+    "title": "Halko, Martinsson and Tropp: Finding structure with randomness",
+    "url": "https://arxiv.org/abs/0909.4061",
+    "kind": "Primary numerical methods paper",
+    "review_status": "Primary abstract reviewed 2026-12-28; established low-rank factorization method"
+  },
+  {
+    "id": "RAND-SVD-SKLEARN",
+    "title": "scikit-learn randomized_svd implementation",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.utils.extmath.randomized_svd.html",
+    "kind": "Implementation documentation",
+    "review_status": "Official documentation retrieved 2026-12-28"
+  },
+  {
+    "id": "FINO-PARK-2026",
+    "title": "Park et al.: Fisher-Informed Neural Operators for PDE-Constrained Inversion",
+    "url": "https://arxiv.org/abs/2612.41307",
+    "kind": "Primary research preprint",
+    "review_status": "Abstract and full-text methods reviewed 2026-12-28; not independently replicated"
   }
 ]
