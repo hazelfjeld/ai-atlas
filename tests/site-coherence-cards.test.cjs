@@ -1168,8 +1168,10 @@ test('research contextual views reuse Discover horizontal topic navigation', () 
   assert.ok(research.includes('<nav class="research-local-nav discovery-topics" aria-label="Research views">'),
     'Research should share the actual Discover topic-strip component');
   assert.match(brand, /\.discovery-topics\{[^}]*overflow:auto/);
-  assert.match(research, /\.research-local-nav a\{[^}]*flex:0 0 auto/);
-  assert.match(research, /\.research-local-nav a\{[^}]*min-height:44px/);
+  assert.match(brand, /\.discovery-topics a\{[^}]*flex:0 0 auto/);
+  assert.match(brand, /\.discovery-topics a\{[^}]*min-height:44px/);
+  assert.match(brand, /\.discovery-topics a:focus-visible\{[^}]*outline:3px solid var\(--orange\);outline-offset:-3px/);
+  assert.doesNotMatch(research, /\.research-local-nav a:focus-visible/);
   assert.ok(!research.includes('flex-wrap:wrap;gap:8px;margin:16px 0 24px;overflow:visible'),
     'Avoid a separate multirow Research navigation design');
   for (const href of ['#papers', '#alerts', '#coverage']) {
