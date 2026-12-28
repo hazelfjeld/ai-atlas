@@ -119,7 +119,7 @@ test('flashcards work with one term and all filtered terms, with clear boundarie
 
 test('Techniques filters Quiz, Match, Flashcards and combined fields against canonical IDs',()=>{
   const fs=require('node:fs'),path=require('node:path'),root=path.join(__dirname,'../data');
-  const raw=fs.readdirSync(root).filter(name=>/^terms-\d{2}\.json$/.test(name)).sort().flatMap(name=>JSON.parse(fs.readFileSync(path.join(root,name),'utf8')));
+  const raw=fs.readdirSync(root).filter(name=>/^terms-(?:[0-9]{2}|[1-9][0-9]{2,})\.json$/.test(name)).sort().flatMap(name=>JSON.parse(fs.readFileSync(path.join(root,name),'utf8')));
   const playable=G.prepareTerms(raw);
   const pool=G.filterTerms(playable,{topic:'Techniques'});
   assert.deepEqual(pool.map(r=>r.id),playable.filter(G.isTechnique).map(r=>r.id));

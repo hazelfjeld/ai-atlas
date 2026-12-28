@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 311,
-    "terms": 1433,
+    "terms": 1435,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -894,6 +894,13 @@
         "sha256": "e5b6cc23427a2f5a1cd8f7511cd878a9fbc7463a3b868a617cd46e4075c7ba04",
         "kind": "terms",
         "count": 4
+      },
+      {
+        "path": "data/terms-100.json",
+        "bytes": 2993,
+        "sha256": "54f3ae0f3a1427c9a2b5be6178e4a93b217fa7d656e1dbade60f7cf259f3acb1",
+        "kind": "terms",
+        "count": 2
       }
     ]
   },
@@ -905,8 +912,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 73821,
-      "sha256": "06283ee3b96e9a6b94b931896638e4587f3957bfd37ca1b980f26d5af38f3b81"
+      "bytes": 74779,
+      "sha256": "616f226245a56110740e5b202d9be00e8d9354cacb33d8dadbf21afbd332341b"
     },
     {
       "path": "data/technology-sources.json",
@@ -961,10 +968,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1433,
-    "linked_term_count": 1433,
-    "detailed_page_count": 146,
-    "editorially_reviewed_guide_count": 146,
+    "imported_term_count": 1435,
+    "linked_term_count": 1435,
+    "detailed_page_count": 148,
+    "editorially_reviewed_guide_count": 148,
     "reviewed_on": "2026-12-28",
     "page_manifest": "terms/manifest.json"
   },
@@ -1676,6 +1683,20 @@
         "date_added": "2026-12-28",
         "source_checked_on": "2026-12-28",
         "review_scope": "Original collector checksum and byte count matched; canonical aliases screened; primary research checked. Pending production verification; no independent replication."
+      },
+      {
+        "id": "MLD-1434",
+        "source_proposal_id": "term-proposal:randomized-svd",
+        "date_added": "2026-12-28",
+        "source_checked_on": "2026-12-28",
+        "review_scope": "Original collector SHA-256 and UTF-8 byte count matched; full catalog alias audit and primary source review; pending production verification. No independent replication."
+      },
+      {
+        "id": "MLD-1435",
+        "source_proposal_id": "term-proposal:fisher-informed-neural-operator:2612.41307",
+        "date_added": "2026-12-28",
+        "source_checked_on": "2026-12-28",
+        "review_scope": "Original collector SHA-256 and UTF-8 byte count matched; full catalog alias audit and primary source review; pending production verification. No independent replication."
       }
     ]
   }

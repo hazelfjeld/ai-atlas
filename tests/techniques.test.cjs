@@ -8,7 +8,7 @@ const root=path.join(__dirname,'..');
 const app=fs.readFileSync(path.join(root,'app.js'),'utf8');
 const G=require('../games-core.js');
 const terms=fs.readdirSync(path.join(root,'data'))
-  .filter(name=>/^terms-\d{2}\.json$/.test(name)).sort()
+  .filter(name=>/^terms-(?:[0-9]{2}|[1-9][0-9]{2,})\.json$/.test(name)).sort()
   .flatMap(name=>JSON.parse(fs.readFileSync(path.join(root,'data',name),'utf8')));
 
 test('Techniques is a real, curated Primary topic selection with deep links',()=>{

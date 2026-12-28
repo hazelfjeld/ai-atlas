@@ -1,0 +1,11 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto'),D=require('../daily-core.js');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+test('The 100th term shard is tracked and both source-reviewed proposals preserve the earlier edition',()=>{
+ const ix=D.validateIndex(read('data/daily/index.json')),a=ix.editions.find(x=>x.path==='data/daily/editions/2026-12-28-v2.json'),b=ix.editions.find(x=>x.path==='data/daily/editions/2026-12-28-v3.json');
+ assert.equal(hash(a.path),'065d4f7e75e46675d0c937d4a15161702bbcd2c5696f39012b389e4b2921a50c');assert.equal(hash(b.path),b.sha256);assert.equal(fs.statSync(b.path).size,b.bytes);
+ const old=read(a.path),e=D.validateEdition(read(b.path),b);for(const k of ['news','technologies','site_changes','corrections','coverage'])assert.deepEqual(e[k],old[k]);assert.deepEqual(e.terms.slice(0,4),old.terms);
+ const pub=read('publication.json'),m=read('terms/manifest.json'),g=read('content/term-guides.json'),l=read('data/daily/published-batches.json').receipts,shard=pub.extensions.terms.find(f=>f.path==='data/terms-100.json');assert.equal(hash(shard.path),shard.sha256);assert.equal(shard.count,2);
+ const rows=read(shard.path),all=pub.extensions.terms.flatMap(f=>read(f.path));assert.equal(all.length,pub.published_counts.terms);assert.deepEqual(rows.map(t=>t.id),['MLD-1434','MLD-1435']);
+ for(const t of rows){const item=e.terms.find(x=>x.id===t.id);assert.equal(m[t.id].path,item.catalog_path);assert.equal(hash(item.catalog_path),m[t.id].sha256);assert.ok(m[t.id].expanded);assert.ok(g[t.id].prerequisites.every(id=>m[id]));for(const name of [t.term,...t.aliases])assert.equal(all.filter(x=>[x.term,...x.aliases].some(n=>n.normalize('NFKC').toLowerCase().trim()===name.normalize('NFKC').toLowerCase().trim())).length,1);const rr=l.filter(x=>x.resolved_catalog_proposal_ids?.includes(item.source_record_id));assert.equal(rr.length,1);const s=l.find(x=>x.batch_id===rr[0].source_batch_id);assert.ok(s.deferred_catalog_proposal_ids.includes(item.source_record_id));assert.equal(rr[0].source_batch_sha256,s.source_batch_sha256);assert.deepEqual(rr[0].accepted_news_ids,[]);assert.ok(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8').includes(t.id));}
+});

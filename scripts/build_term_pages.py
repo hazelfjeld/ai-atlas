@@ -16,7 +16,9 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def rows(kind):
-    return [r for p in sorted((ROOT / 'data').glob(kind + '-*.json')) for r in json.loads(p.read_bytes())]
+    # Numeric shard order preserves the existing catalog order across 99 → 100.
+    paths = sorted((ROOT / 'data').glob(kind + '-*.json'), key=lambda p: int(p.stem.rsplit('-', 1)[1]))
+    return [r for p in paths for r in json.loads(p.read_bytes())]
 
 
 def term_path(r):

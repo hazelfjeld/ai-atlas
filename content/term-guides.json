@@ -6924,5 +6924,74 @@
         "https://gaotangli.github.io/project_page/Multi-Branch-Transformer/"
       ]
     ]
+  },
+  "MLD-1434": {
+    "reviewed_on": "2026-12-28",
+    "prerequisites": [
+      "MLD-1125",
+      "MLD-0689",
+      "MLD-0353"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "For an m × n matrix A and target rank k, draw a random n × (k+p) test matrix Ω, with p extra columns. Form Y=AΩ and orthonormalize Y into Q. Compute the SVD of B=QᵀA and map the left singular vectors back with Q. Return only k components. Power iterations using A and Aᵀ can improve separation of dominant directions when singular values decay slowly."
+      ],
+      [
+        "When to use it",
+        "Consider randomized SVD when you need only a small fraction of singular components and matrix passes dominate cost. Compression, PCA-like embeddings and approximation of low-rank weight updates are examples. It is not itself a neural network training algorithm."
+      ],
+      [
+        "Worked example",
+        "For an illustrative 4,096 × 4,096 matrix with k=64 and p=16, the initial sketch has shape 4,096 × 80 and the reduced matrix B has shape 80 × 4,096. The final factors use 64 directions. These shapes describe intermediate work, not a measured speedup or compression accuracy."
+      ],
+      [
+        "Tradeoffs and checks",
+        "Compare wall-clock time, peak memory and relative reconstruction error ||A−UΣVᵀ||F/||A||F against exact or iterative truncated SVD. Repeat with several random seeds, vary oversampling and power iterations, and inspect downstream quality. Extra passes can erase speed benefits, and small or nearly full-rank problems may favor exact methods."
+      ]
+    ],
+    "citations": [
+      [
+        "Halko, Martinsson and Tropp, primary paper and algorithm framework",
+        "https://arxiv.org/abs/0909.4061"
+      ],
+      [
+        "scikit-learn, randomized_svd implementation and parameter guidance",
+        "https://scikit-learn.org/stable/modules/generated/sklearn.utils.extmath.randomized_svd.html"
+      ]
+    ]
+  },
+  "MLD-1435": {
+    "reviewed_on": "2026-12-28",
+    "prerequisites": [
+      "MLD-0432",
+      "MLD-0586",
+      "MLD-0587",
+      "MLD-1434"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "A forward PDE solver maps unknown parameters to a physical field; an observation operator maps the field to measurements. Under Gaussian measurement noise with fixed covariance Γ, the local Fisher matrix is JᵀΓ⁻¹J, where J is the measurement Jacobian. Average this information over representative parameter samples and estimate dominant directions using randomized linear algebra. Train the neural operator on forward values and on Jacobian-vector products along these directions, then use it in observation-error minimization."
+      ],
+      [
+        "When to use it",
+        "A surrogate can match forward fields while producing incorrect derivatives and therefore poor parameter estimates. FINO targets repeated gradient-based inversions with a common observation/noise model, where the up-front derivative-label cost may be amortized. Compare against a value-only neural operator, full derivative supervision or a numerical solver with adjoints."
+      ],
+      [
+        "Worked example",
+        "Imagine estimating two parameter directions with Fisher eigenvalues 100 and 1. If derivative-label cost permits only one direction, the first is more measurement-informative under the assumed model. A surrogate can prioritize its directional derivative, but the second remains relevant if observations or parameters change. This is illustrative arithmetic, not a reported experiment."
+      ],
+      [
+        "Tradeoffs and checks",
+        "Measure held-out parameter recovery, observation error, derivative alignment and total offline plus repeated-inversion cost. The preprint reports experiments on seven inverse problems, with gains dependent on effective Fisher rank. Low-rank truncation may discard useful directions, and the basis depends on the measurement model and sampling distribution. Author results are not independently replicated or a guarantee for other PDEs."
+      ]
+    ],
+    "citations": [
+      [
+        "Park et al., preprint v1, sections 2–5 and appendix B.5",
+        "https://arxiv.org/html/2612.41307v1"
+      ]
+    ]
   }
 }

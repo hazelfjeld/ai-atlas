@@ -52,7 +52,8 @@ window.ATLAS_READY = (async () => {
   }
  }
  const batches = await mapLimit(jobs, async ({kind, file}) => {
-  if (file.kind !== kind || !new RegExp(`^data/${kind}-\\d{2}\\.json$`).test(file.path)) throw new Error('Invalid catalog manifest.');
+  const shard = kind === 'terms' ? '(?:[0-9]{2}|[1-9][0-9]{2,})' : '[0-9]{2}';
+  if (file.kind !== kind || !new RegExp(`^data/${kind}-${shard}\\.json$`).test(file.path)) throw new Error('Invalid catalog manifest.');
   const rows = await checked(file);
   if (!Array.isArray(rows) || rows.length !== file.count) throw new Error(`Count mismatch: ${file.path}`);
   return rows;

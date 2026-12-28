@@ -25,7 +25,8 @@ BASE_KINDS = ('papers', 'alerts')
 
 def read_batch(item: dict, kind: str, ids: set[str], paths: set[str]) -> list[dict]:
     path = item['path']
-    assert re.fullmatch(rf'data/{kind}-[0-9]{{2}}\.json', path), path
+    shard = r'(?:[0-9]{2}|[1-9][0-9]{2,})' if kind == 'terms' else r'[0-9]{2}'
+    assert re.fullmatch(rf'data/{kind}-{shard}\.json', path), path
     assert path not in paths, f'Duplicate path: {path}'
     assert item['kind'] == kind, f'Unexpected catalog kind: {path}'
     paths.add(path)

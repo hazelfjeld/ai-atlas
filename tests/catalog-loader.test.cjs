@@ -84,7 +84,7 @@ test('a stalled term shard does not block other catalog families or exceed four 
 test('all browser-generated term URLs exactly match generated static pages', () => {
   const C = require('../core.js');
   const pages = JSON.parse(fs.readFileSync(path.join(root, 'terms/manifest.json')));
-  for (const name of fs.readdirSync(path.join(root, 'data')).filter(p => /^terms-\d\d.json$/.test(p))) {
+  for (const name of fs.readdirSync(path.join(root, 'data')).filter(p => /^terms-(?:[0-9]{2}|[1-9][0-9]{2,})\.json$/.test(p))) {
     for (const r of JSON.parse(fs.readFileSync(path.join(root, 'data', name)))) assert.equal(C.termPath(r), pages[r.id].path);
   }
 });
@@ -106,4 +106,14 @@ test('offline fallback embeds all records and valid JavaScript without external 
     const original = files.flatMap(f => JSON.parse(fs.readFileSync(path.join(root, f.path))));
     assert.deepEqual(d[kind], original);
   }
+});
+
+test('three-digit term shards retain integrity checks and reject ambiguous leading-zero paths', async () => {
+ const {promise,window}=await load((p,b)=>{
+  if(p==='data/terms-100.json')return b.subarray(0,b.length-1);
+  return b;
+ });
+ await assert.rejects(promise,/Integrity mismatch: data\/terms-100\.json/);assert.equal(window.OBSERVATORY_DATA,undefined);
+ const invalid=await load((p,b)=>{if(p!=='publication.json')return b;const m=JSON.parse(b);m.extensions.terms.find(f=>f.path==='data/terms-100.json').path='data/terms-0100.json';return Buffer.from(JSON.stringify(m));});
+ await assert.rejects(invalid.promise,/Invalid catalog manifest/);assert.equal(invalid.window.OBSERVATORY_DATA,undefined);
 });
