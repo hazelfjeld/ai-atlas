@@ -32,7 +32,7 @@ test('different URLs, modified clicks, downloads and closed drawers retain navig
   assert.ok(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8').includes(shared));
 });
 
-test('real same-document history transitions release the shared drawer, not synthetic rerenders', () => {
+test('workspace history transitions release the shared drawer, not filter changes or synthetic rerenders', () => {
   const start = shared.indexOf('function dismissSharedDrawerOnHashChange(');
   const end = shared.indexOf('// Restoring a page from the back/forward cache', start);
   assert.ok(start >= 0 && end > start);
@@ -52,5 +52,14 @@ test('real same-document history transitions release the shared drawer, not synt
   open = true;
   listener({oldURL: 'https://aiupdates.app/index.html#/dictionary?q=agent',
     newURL: 'https://aiupdates.app/index.html#/dictionary'});
+  assert.equal(closed, 1);
+  assert.equal(open, true);
+  listener({oldURL: 'https://aiupdates.app/index.html#/dictionary',
+    newURL: 'https://aiupdates.app/index.html#/overview'});
   assert.equal(closed, 2);
+  open = true;
+  listener({oldURL: 'https://aiupdates.app/research.html#/papers?q=agent',
+    newURL: 'https://aiupdates.app/research.html#/papers'});
+  assert.equal(closed, 2);
+  assert.equal(open, true);
 });
