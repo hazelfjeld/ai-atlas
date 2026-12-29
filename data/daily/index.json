@@ -1307,7 +1307,7 @@
       "published_at": "2026-12-29T10:29:16Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-29T07:03:07Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-29 v1 catalog-only candidate: one deferred concept integrated, no new collector cutoff; pending exact production verification."
+  "last_successful_publish_at": "2026-12-29T12:25:12Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-29 v1 production verified: one deferred concept integrated, no new collector cutoff. Catalog-only integration; no new news collection."
 }
