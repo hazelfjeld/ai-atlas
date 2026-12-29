@@ -5046,6 +5046,14 @@ with sync_playwright() as p:
             for width in (320, 390, 768, 1280):
                 reference_nav.set_viewport_size({'width':width, 'height':844})
                 reference_nav.goto(base + route)
+                if route in ('terms/index.html', 'terms/MLD-0001-a-b-test.html',
+                             'technology/index.html', 'technology/TECH-0216-pytorch.html'):
+                    gap = reference_nav.locator('main > header.hero').evaluate("""el => {
+                        const lead = el.querySelector(':scope > p:not(.eyebrow)');
+                        return el.nextElementSibling.getBoundingClientRect().top - lead.getBoundingClientRect().bottom;
+                    }""")
+                    check('Shared reference introduction gap '+route+' '+theme+' '+str(width)+' '+str(gap),
+                          abs(gap-24)<=1 and reference_nav.evaluate('document.documentElement.scrollWidth <= innerWidth'))
                 rail = reference_nav.locator('nav.site-chrome')
                 more = rail.locator('details.site-chrome__more')
                 mobile = reference_nav.locator('#directory-mobile-nav')
@@ -5649,6 +5657,7 @@ with sync_playwright() as p:
         ('whats-new.html', '.shell > main > header .lead'),
         ('catalog-review.html', '.shell > main > header > p.lead'),
         ('hardware-review.html', '.review-shell > header > p.lead'),
+        ('about.html', '.term-shell > header.hero > p.lead'),
     )
     for scheme in ('light','dark'):
         lead_context = browser.new_context(java_script_enabled=False, color_scheme=scheme)
@@ -5720,6 +5729,10 @@ with sync_playwright() as p:
                     }""", note_selector)
                     check('Shared collection evidence gap '+route+' '+scheme+' '+str(width)+' '+str(gap),
                           abs(gap-24)<=1)
+                if route == 'about.html':
+                    gap = paragraph.evaluate("""el => el.parentElement.nextElementSibling.getBoundingClientRect().top - el.getBoundingClientRect().bottom""")
+                    check('Shared reference introduction gap '+route+' '+scheme+' '+str(width)+' '+str(gap),
+                          abs(gap-24)<=1 and lead_page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
                 if width in (390,1280) or route in ('technologies.html','playbooks.html'):
                     lead_page.screenshot(path=str(out/('intro-'+route.split('.')[0]+'-'+scheme+'-'+str(width)+'.png')))
         # On phones, the archive and Catalog Review must share the same
