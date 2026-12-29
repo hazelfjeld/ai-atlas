@@ -1291,7 +1291,7 @@
       "published_at": "2026-12-29T02:29:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-29T01:23:00Z",
-  "status": "edition_revision_5_pending_production_verification",
-  "coverage_note": "2026-12-28 v5 candidate: one deferred concept added. Prior news, technology profiles, terms, corrections and coverage retained; no new collector cutoff."
+  "last_successful_publish_at": "2026-12-29T04:25:32Z",
+  "status": "edition_revision_5_production_verified",
+  "coverage_note": "2026-12-28 v5 production verified: one deferred concept added. Prior news, technology profiles, terms, corrections and coverage retained; no new collector cutoff."
 }
