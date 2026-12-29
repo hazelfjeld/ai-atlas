@@ -10036,6 +10036,77 @@
       "production_workflow_run_id": 52510129238,
       "githack_workflow_run_id": 52510129324,
       "verification_scope": "Exact main 7bdf566b2f8c608b37950f8700cec3fc91f27129 passed Cloudflare workflow 52510129238 (production job 162460912107), including actual production asset, navigation, cache and game verification on three hostnames and 9,614 PASS log entries. GitHack workflow 52510129324 (job 162453818549) verified December 29 v1 and MLD-1438 exact bytes. Source batch and edition SHA-256 and byte counts independently recalculated; all 53 collector batches reconciled. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
+    },
+    {
+      "batch_id": "atlas-daily-20261229-144000z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "380ef3710b973d942f7b6848bb03e73da2c45d9f",
+      "source_batch_path": "daily-queue/batches/2026-12-29-atlas-daily-20261229-144000z-source-review-a.json",
+      "source_batch_sha256": "e52111c3bed57db735df1a26857ab9734b0ae54433e6b941c5fdd8725691904b",
+      "source_batch_bytes": 40309,
+      "edition_date": "2026-12-29",
+      "validation_result": "independent_sha256_receipt_id_recent_archive_url_version_primary_and_secondary_source_review",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-29-v2",
+      "accepted_news_ids": [
+        "ai-news-arxiv-2612-45376",
+        "ai-news-arxiv-2612-45385",
+        "ai-news-arxiv-2612-45354",
+        "ai-news-arxiv-2612-45343",
+        "ai-news-arxiv-2612-45373",
+        "ai-news-arxiv-2612-45387",
+        "ai-news-arxiv-2612-45392",
+        "ai-news-anthropic-claude-device-check-removal-2026-12-29",
+        "ai-news-fca-personal-agent-financial-permissions-2026-12-29",
+        "ai-news-singapore-police-megaspeed-charges-2026-12-28",
+        "ai-news-mistral-vibe-sandbox-incident-2026-12-24",
+        "ai-news-ggml-org-llama-cpp-b13801"
+      ],
+      "source_news_ids": [
+        "ai-news:arxiv:2612.45376",
+        "ai-news:arxiv:2612.45385",
+        "ai-news:arxiv:2612.45354",
+        "ai-news:arxiv:2612.45343",
+        "ai-news:arxiv:2612.45373",
+        "ai-news:arxiv:2612.45387",
+        "ai-news:arxiv:2612.45392",
+        "ai-news:anthropic:claude-device-check-removal:2026-12-29",
+        "ai-news:fca:personal-agent-financial-permissions:2026-12-29",
+        "ai-news:singapore-police:megaspeed-charges:2026-12-28",
+        "ai-news:mistral:vibe-sandbox-incident:2026-12-24",
+        "ai-news:ggml-org:llama.cpp:b13801"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:lexa:2612.45385",
+        "term-proposal:woodbury-matrix-identity",
+        "term-proposal:dsparse:2612.45354"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [],
+      "resolved_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 12,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 3,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact source batch SHA-256 and 40,309 UTF-8 bytes match staging index. Existing receipt IDs/URLs and newest eight dated editions screened for matching source, title and version. Seven primary preprint abstracts, official release, official police statement, indexed first-party Anthropic and FCA pages, and secondary reporting quoting Mistral reviewed. Catalog blockers: Woodbury and DSparse full alias/relationship integration and LexA license/runtime/profile integration; deferred Post-deployment model improvement loop remains eligible but requires generation. Existing v1 archive bytes and term preserved. Candidate only; no new successful collection cutoff.",
+      "publication_history": [
+        {
+          "edition": "2026-12-29-v2",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-29T15:30:00Z",
+          "note": "Candidate edition SHA-256 798265c35938404d0a9d12e0a18914d1d9a1166b6548f2f81dc7ee90d9c06c6a; retains v1 concept and existing certified clock. No new catalog ID or successful collector cutoff."
+        }
+      ]
     }
   ]
 }

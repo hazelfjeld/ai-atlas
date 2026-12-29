@@ -2176,3 +2176,22 @@ test('December 22 revision 6 only integrates the deferred profile and retains ea
 test('Reviewed vLLM release overlay retains pinned exact UTF-8 evidence bytes',()=>{
  const blob=fs.readFileSync('content/technology-release-updates.json');assert.equal(blob.length,11268);assert.equal(require('node:crypto').createHash('sha256').update(blob).digest('hex'),'e3dec6dd35467ae40c3426e2a9c5c54a68343a955a35786427ed365a3ce269e4');
 });
+
+test('December 29 revision 2 preserves certified v1 and records the new editorial batch once',()=>{
+ const read=p=>JSON.parse(fs.readFileSync(p,'utf8')), crypto=require('node:crypto'), ix=read('data/daily/index.json'), ledger=read('data/daily/published-batches.json').receipts;
+ const before=ix.editions.find(e=>e.date==='2026-12-29'&&e.revision===1), after=ix.editions.find(e=>e.date==='2026-12-29'&&e.revision===2), receipt=ledger.find(r=>r.batch_id==='atlas-daily-20261229-144000z-source-review-a');
+ assert.ok(before&&after&&receipt);
+ assert.equal(crypto.createHash('sha256').update(fs.readFileSync(before.path)).digest('hex'),'aae7a111df40f5529eac2d9be99f0a5e550599841092e10541cd74fc40ef715a');
+ assert.equal(crypto.createHash('sha256').update(fs.readFileSync(after.path)).digest('hex'),after.sha256);
+ assert.equal(fs.statSync(after.path).size,after.bytes);
+ const a=read(before.path),b=D.validateEdition(read(after.path),after);
+ assert.deepEqual(b.terms,a.terms);assert.deepEqual(b.technologies,a.technologies);
+ assert.equal(b.news.length,12);assert.equal(b.coverage.status,'partial');
+ assert.equal(receipt.source_batch_sha256,'e52111c3bed57db735df1a26857ab9734b0ae54433e6b941c5fdd8725691904b');assert.equal(receipt.source_batch_bytes,40309);
+ assert.equal(ledger.filter(r=>r.batch_id===receipt.batch_id).length,1);
+ assert.deepEqual(b.news.map(n=>n.id),receipt.accepted_news_ids);
+ assert.deepEqual(b.news.map(n=>n.source_record_id),receipt.source_news_ids);
+ assert.equal(receipt.deferred_catalog_proposal_ids.length,3);
+ assert.equal(ix.last_successful_publish_at,verifiedPublicationClock());
+ assertNoScriptArchiveDiscovery(ix,after.path);
+});

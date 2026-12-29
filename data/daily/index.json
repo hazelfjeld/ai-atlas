@@ -1305,9 +1305,17 @@
       "bytes": 2931,
       "sha256": "aae7a111df40f5529eac2d9be99f0a5e550599841092e10541cd74fc40ef715a",
       "published_at": "2026-12-29T10:29:16Z"
+    },
+    {
+      "date": "2026-12-29",
+      "revision": 2,
+      "path": "data/daily/editions/2026-12-29-v2.json",
+      "bytes": 38907,
+      "sha256": "798265c35938404d0a9d12e0a18914d1d9a1166b6548f2f81dc7ee90d9c06c6a",
+      "published_at": "2026-12-29T15:30:00Z"
     }
   ],
   "last_successful_publish_at": "2026-12-29T12:25:12Z",
-  "status": "edition_revision_1_production_verified",
-  "coverage_note": "2026-12-29 v1 production verified: one deferred concept integrated, no new collector cutoff. Catalog-only integration; no new news collection."
+  "status": "edition_revision_2_pending_production_verification",
+  "coverage_note": "December 29 v2 candidate: 12 source-reviewed reports; retains v1 catalog addition. No successful collector cutoff advanced. Verification pending."
 }
