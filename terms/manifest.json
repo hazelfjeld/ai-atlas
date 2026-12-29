@@ -421,7 +421,7 @@
   },
   "MLD-0085": {
     "path": "terms/MLD-0085-backdoor.html",
-    "sha256": "734a3f90c7d34b8cd01abf967024a97ea2b14149ecb384fc7c225094338bc9c5",
+    "sha256": "388c76af53bbefaf347e0c3ea42a3bc8e0ad78b279b5683a124ae9c0b98493d6",
     "expanded": true
   },
   "MLD-0086": {
@@ -1346,7 +1346,7 @@
   },
   "MLD-0270": {
     "path": "terms/MLD-0270-data-provenance.html",
-    "sha256": "5007d6a6464a145c4cee1a3021947a2a714cf7dbfd1ce170257ae4a8b97d2dba",
+    "sha256": "0c7671a743bf3cf739a44723b27124e6ed50bb12d44a4b9956ebeb84a86ab4fb",
     "expanded": false
   },
   "MLD-0271": {
@@ -5641,7 +5641,7 @@
   },
   "MLD-1129": {
     "path": "terms/MLD-1129-sleeper-agent-model.html",
-    "sha256": "8717cf369fc70214d6bf134ab21b8fe7ce149bc7acc41758c8302dddba848841",
+    "sha256": "7493b3e9a1bb8d1540403221b6a963bce162dfca2b64db9bb55ca81eb9bb95bb",
     "expanded": false
   },
   "MLD-1130": {
@@ -7182,6 +7182,11 @@
   "MLD-1437": {
     "path": "terms/MLD-1437-use-time-memory-hallucination.html",
     "sha256": "2d21c5a6a61a40faf8fdd2c01d11b43af39bc772a6349d57351543713dc1c007",
+    "expanded": true
+  },
+  "MLD-1438": {
+    "path": "terms/MLD-1438-weight-space-backdoor.html",
+    "sha256": "49855ca2bcb340efa55c08ef2f8b5dc6f9f78fb2cf1ab4adaf8047c696a87fd1",
     "expanded": true
   }
 }
