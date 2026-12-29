@@ -7028,5 +7028,40 @@
         "https://arxiv.org/html/2611.34920v1"
       ]
     ]
+  },
+  "MLD-1437": {
+    "reviewed_on": "2026-12-28",
+    "prerequisites": [
+      "MLD-0503",
+      "MLD-0016"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "The model must decide whether the retrieved fact is relevant and should override its prior knowledge. TASK Memory distinguishes three errors: ignoring an applicable update, incorrectly transferring it to another entity, and choosing an outdated version. Improving retrieval alone cannot guarantee correct use."
+      ],
+      [
+        "When to use it",
+        "Evaluate agents with persistent or retrieved memory by first controlling what evidence is present. Include relevant queries, near-neighbour queries about different entities, and revisions to the same fact. Measure correct adoption and restraint separately."
+      ],
+      [
+        "Worked example",
+        "Suppose a note moves Alice’s meeting to Room B. The assistant should answer Room B for Alice, preserve Bob’s actual location, and use Room C if a later authorized update supersedes Room B. An error despite the applicable note being available is a use-time failure; a missing note is a retrieval or storage problem."
+      ],
+      [
+        "Tradeoffs and checks",
+        "Always verify provenance, scope and recency before forcing an answer to follow a memory. Stronger conditioning can improve adoption but harm restraint. The authors investigate gated activation steering and removable knowledge edits on selected open models; this is not proof of a universal cure. Audit retrieval traces and compare with no-memory controls."
+      ]
+    ],
+    "citations": [
+      [
+        "Zhao et al., TASK Memory, revised preprint",
+        "https://arxiv.org/abs/2611.34762"
+      ],
+      [
+        "Full text, sections 3.1 and 6",
+        "https://arxiv.org/html/2611.34762v2"
+      ]
+    ]
   }
 }

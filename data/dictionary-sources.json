@@ -1776,5 +1776,12 @@
     "url": "https://arxiv.org/abs/2611.34920",
     "kind": "Primary research preprint",
     "review_status": "Abstract and evaluation protocol reviewed 2026-12-28; not independently replicated"
+  },
+  {
+    "id": "TASK-MEMORY-ZHAO-2026",
+    "title": "Zhao et al.: TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination",
+    "url": "https://arxiv.org/abs/2611.34762",
+    "kind": "Primary research preprint",
+    "review_status": "Abstract and v2 methods reviewed 2026-12-28; not independently replicated"
   }
 ]
