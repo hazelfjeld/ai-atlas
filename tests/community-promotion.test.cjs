@@ -30,5 +30,10 @@ test('Community invitation remains available in the dynamic and offline Discover
     'The offline file includes the pre-rendered HTML and the embedded Discover renderer');
   assert.equal(occurrences(offline, 'class="discover-community" id="community"'), 2);
   assert.match(offline, /<meta name="robots" content="noindex,follow">/);
-  assert.match(read('brand.css'), /\.discover-community a:focus-visible/);
+  const shared = read('site-chrome.css');
+  const calloutFocus = shared.match(/:is\([^)]*\.app-shell \.discover-community[^)]*\) a:focus-visible\s*\{([^}]+)\}/);
+  assert.ok(calloutFocus, 'Community participates in the shared callout focus selector');
+  assert.match(calloutFocus[1], /outline:3px solid/);
+  assert.match(calloutFocus[1], /outline-offset:3px/);
+  assert.ok(offline.includes(calloutFocus[0]), 'Offline must retain the exact shared focus rule');
 });
