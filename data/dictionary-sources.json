@@ -1804,5 +1804,19 @@
     "url": "https://aws.amazon.com/blogs/machine-learning/build-a-model-improvement-flywheel-with-amazon-sagemaker-hyperpod-data-capture/",
     "kind": "First-party technical walkthrough",
     "review_status": "Technical walkthrough reviewed 2026-12-29; synthetic demonstration, not independently replicated."
+  },
+  {
+    "id": "HIGHAM-SMW-2020",
+    "title": "Nick Higham: What Is the Sherman–Morrison–Woodbury Formula?",
+    "url": "https://nhigham.com/2020/09/29/what-is-the-sherman-morrison-woodbury-formula/",
+    "kind": "Mathematical derivation",
+    "review_status": "Full derivation reviewed 2026-12-29."
+  },
+  {
+    "id": "HENDERSON-SEARLE-1981",
+    "title": "Henderson and Searle: On Deriving the Inverse of a Sum of Matrices",
+    "url": "https://epubs.siam.org/doi/abs/10.1137/1023004",
+    "kind": "Primary mathematical paper",
+    "review_status": "Publisher abstract reviewed 2026-12-29; full paper access restricted."
   }
 ]

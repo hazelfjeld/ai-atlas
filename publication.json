@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 312,
-    "terms": 1439,
+    "terms": 1440,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -936,6 +936,13 @@
         "sha256": "2d2cc76b8e4cd4734f404a8b2df617f3ea0122717a81b10daf0da7c318077be1",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-105.json",
+        "bytes": 1657,
+        "sha256": "b904f651d9c00112018ebc2de67045c1b2d952c4b3c28621168907ffcaf696dd",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -947,8 +954,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 76752,
-      "sha256": "e205187911c32bc48ae3f69c6e56ed2e91d41b9ea3be3dca26ec059b1cb4554f"
+      "bytes": 77384,
+      "sha256": "8d442521c06f66f02478d47106a2a24e67695114e3eda233eabcefa6c0e67282"
     },
     {
       "path": "data/technology-sources.json",
@@ -1003,10 +1010,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1439,
-    "linked_term_count": 1439,
-    "detailed_page_count": 152,
-    "editorially_reviewed_guide_count": 152,
+    "imported_term_count": 1440,
+    "linked_term_count": 1440,
+    "detailed_page_count": 153,
+    "editorially_reviewed_guide_count": 153,
     "reviewed_on": "2026-12-29",
     "page_manifest": "terms/manifest.json"
   },
@@ -1767,6 +1774,13 @@
         "date_added": "2026-12-29",
         "source_checked_on": "2026-12-29",
         "review_scope": "Original collector SHA-256 319891bfe962cf21138b56beea89bffef3c8e83d5de692a43a0faa3649057982 and 34,541 UTF-8 bytes matched; all canonical names and aliases screened. AWS first-party walkthrough reviewed; local integration candidate, not production verified."
+      },
+      {
+        "id": "MLD-1440",
+        "source_proposal_id": "term-proposal:woodbury-matrix-identity",
+        "date_added": "2026-12-29",
+        "source_checked_on": "2026-12-29",
+        "review_scope": "Collector exact SHA-256 e52111c3bed57db735df1a26857ab9734b0ae54433e6b941c5fdd8725691904b and 40,309 UTF-8 bytes matched. All 1,439 existing names and aliases screened; Higham full derivation and Henderson\u2013Searle publisher abstract reviewed. Local candidate, production verification pending."
       }
     ]
   }

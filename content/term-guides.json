@@ -7131,5 +7131,41 @@
         "https://aws.amazon.com/blogs/machine-learning/build-a-model-improvement-flywheel-with-amazon-sagemaker-hyperpod-data-capture/"
       ]
     ]
+  },
+  "MLD-1440": {
+    "reviewed_on": "2026-12-29",
+    "prerequisites": [
+      "MLD-0655",
+      "MLD-0192",
+      "MLD-0689"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "Let A be n × n, U be n × k, V be k × n, and C be k × k. If A, C and S = C⁻¹ + VA⁻¹U are nonsingular, then (A + UCV)⁻¹ = A⁻¹ − A⁻¹U S⁻¹ VA⁻¹. To solve for a right-hand side b, obtain y = solve(A, b) and Z = solve(A, U), solve S t = Vy, then return y − Zt. A reusable factorization of A avoids forming A⁻¹."
+      ],
+      [
+        "When and why to use it",
+        "Choose the identity when a base matrix is easy to solve with or already factored and the update rank k is small relative to n. Diagonal-plus-low-rank covariance, kernel approximations and repeated updates to a linear system are useful settings. Constructing the inner system and solving for k columns still costs work; a dense base solve is not free."
+      ],
+      [
+        "Worked example",
+        "Take A = diag(2, 3), U = (1, 1)ᵀ, V = Uᵀ and C = 1. Then Z = (1/2, 1/3)ᵀ, S = 11/6. The formula gives the inverse of [[3, 1], [1, 4]] as [[4, −1], [−1, 3]] / 11. This is a rank-one illustration; for a 10,000-dimensional diagonal-plus-rank-32 covariance the inner system is 32 × 32, not 10,000 × 10,000."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The identity is exact in algebra, not a promise of stable floating-point computation. Check conditioning and residuals, avoid explicitly forming inverses, and consider a direct factorization or Cholesky update when the rank is not small or the inner system is nearly singular. The rank-one case is Sherman–Morrison."
+      ]
+    ],
+    "citations": [
+      [
+        "Higham: full Sherman–Morrison–Woodbury derivation",
+        "https://nhigham.com/2020/09/29/what-is-the-sherman-morrison-woodbury-formula/"
+      ],
+      [
+        "Henderson and Searle (1981): inverse of a sum of matrices (publisher abstract)",
+        "https://epubs.siam.org/doi/abs/10.1137/1023004"
+      ]
+    ]
   }
 }

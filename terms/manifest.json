@@ -956,7 +956,7 @@
   },
   "MLD-0192": {
     "path": "terms/MLD-0192-condition-number.html",
-    "sha256": "7884683c44caf8ec17933d9e0d178889c35b943f135880f0fa52453fd28386d2",
+    "sha256": "ea5cc2bba14747c7272e7aea3119889d3c862ebfa5129e973c6e526acb24adf4",
     "expanded": false
   },
   "MLD-0193": {
@@ -1176,7 +1176,7 @@
   },
   "MLD-0236": {
     "path": "terms/MLD-0236-covariance.html",
-    "sha256": "c244a2366ed4de4a930f48a610ad97e464c2a9a40c4a9c2e387c38cc53895181",
+    "sha256": "529e7d27ac6420592dc631c3817331a576d4a8f8b0f8d988c99a4f72807cdb90",
     "expanded": false
   },
   "MLD-0237": {
@@ -3271,7 +3271,7 @@
   },
   "MLD-0655": {
     "path": "terms/MLD-0655-linear-system.html",
-    "sha256": "5a6083b4e105df871b76e17456b2b19783772845c8405af3bac7cd76f4011365",
+    "sha256": "11261666ba7b962c0741b335d5ff38ecb04fbbce672ce2bb4f5bbc44b9f39ecf",
     "expanded": false
   },
   "MLD-0656": {
@@ -3441,7 +3441,7 @@
   },
   "MLD-0689": {
     "path": "terms/MLD-0689-low-rank-approximation.html",
-    "sha256": "df0d001ef28811898705ba6bb7df3a5f253b84c7eb7dae4801e116043f32fe39",
+    "sha256": "c03f42cd343c7cd86019e35d8bfd9787b7ba6af361c3c8d25238e7f57eecdc28",
     "expanded": false
   },
   "MLD-0690": {
@@ -4126,7 +4126,7 @@
   },
   "MLD-0826": {
     "path": "terms/MLD-0826-nystrom-approximation.html",
-    "sha256": "96a234de69e10f70c504d76deb7920c4edbcdd5450d83e4fe0e3e3541dbbe89f",
+    "sha256": "8933f207a3fcac3d7bcc0e3aff348a830c92583e882de622784b3f837562c67b",
     "expanded": false
   },
   "MLD-0827": {
@@ -7192,6 +7192,11 @@
   "MLD-1439": {
     "path": "terms/MLD-1439-post-deployment-model-improvement-loop.html",
     "sha256": "01c0a4bfae44333513bc773a1f5262f0262cfc2595cec420eb0587d411a238e6",
+    "expanded": true
+  },
+  "MLD-1440": {
+    "path": "terms/MLD-1440-woodbury-matrix-identity.html",
+    "sha256": "ca84b2c9b8ebb4917aeab323d7e49fbc687bba677455bd89cd73ae85f275522f",
     "expanded": true
   }
 }

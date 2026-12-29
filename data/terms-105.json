@@ -1,0 +1,46 @@
+[
+  {
+    "id": "MLD-1440",
+    "term": "Woodbury matrix identity",
+    "aliases": [
+      "Matrix inversion lemma",
+      "Sherman-Morrison-Woodbury formula",
+      "Woodbury formula"
+    ],
+    "definition": "An exact matrix identity that reduces the inverse of a nonsingular matrix plus a low-rank update to solves with the original matrix and a smaller inner system.",
+    "topic": "Mathematics and probability",
+    "example": "A covariance matrix D + UUᵀ with diagonal positive D and 32 feature directions can be solved using diagonal operations and a 32 × 32 inner system rather than factoring the full dense covariance.",
+    "caveat": "The required matrices must be nonsingular and sufficiently well conditioned for the chosen computation. Prefer factorization-based solves over explicit inverses; a high-rank update or poorly conditioned inner system can erase the advantage.",
+    "tags": [
+      "ML",
+      "DL"
+    ],
+    "stages": [
+      "Theory",
+      "Training",
+      "Inference",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0192",
+      "MLD-0689",
+      "MLD-0826",
+      "MLD-0236",
+      "MLD-0655"
+    ],
+    "reference_url": "https://nhigham.com/2020/09/29/what-is-the-sherman-morrison-woodbury-formula/",
+    "source_ids": [
+      "HIGHAM-SMW-2020",
+      "HENDERSON-SEARLE-1981"
+    ],
+    "level": "Advanced",
+    "notes": "Established identity, new to Atlas rather than newly invented. The Sherman–Morrison formula is the rank-one special case.",
+    "related": [
+      "Condition number",
+      "Low-rank approximation",
+      "Nyström approximation",
+      "Covariance",
+      "Linear system"
+    ]
+  }
+]
