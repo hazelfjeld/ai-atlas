@@ -336,8 +336,8 @@ body{font-size:15px;line-height:1.6}h1,h2,h3{color:var(--ink)}a{text-underline-o
 /* Without JavaScript, the home workspace has no dynamically assigned
    aria-current on its mobile link. Use the native current-link surface only
    while no route-specific fallback is targeted; never select the wordmark. */
-.site-mobile-chrome__menu a:hover,.site-mobile-chrome__menu a[aria-current=page],.site-mobile-chrome__menu a[aria-current=location],
-html:not(.atlas-enhanced):not(:has(.nojs-primary-routes > .notice:target)) .discover-mobile-chrome #discover-mobile-nav:not([data-atlas-selection-recovered]) .site-mobile-chrome__menu > a[href="#/overview"]:not(.site-mobile-chrome__brand){background:var(--soft,#eaf1ea);color:var(--green,#28664f)}
+.site-mobile-chrome__menu a[aria-current=page],.site-mobile-chrome__menu a[aria-current=location],
+html:not(.atlas-enhanced):not(:has(.nojs-primary-routes > .notice:target)) .discover-mobile-chrome #discover-mobile-nav:not([data-atlas-selection-recovered]) .site-mobile-chrome__menu > a[href="#/overview"]:not(.site-mobile-chrome__brand){background:var(--soft,#eaf1ea);color:var(--green,#28664f);text-decoration:none}
 /* The same eight desktop secondary routes remain discoverable in the mobile
    drawer as one nested disclosure, rather than growing another primary list. */
 .site-mobile-chrome__more{min-width:0;margin:7px 0 2px;padding-top:6px;border-top:1px solid var(--line,#dce1d7)}
@@ -459,9 +459,8 @@ html.atlas-enhanced .site-mobile-chrome .site-mobile-chrome__menu{
 html.atlas-enhanced .site-mobile-chrome .site-mobile-chrome__menu a{
  flex:none;border-radius:8px;color:#c5cfc6;font-size:14px
 }
-html.atlas-enhanced .site-mobile-chrome .site-mobile-chrome__menu a:hover,
 html.atlas-enhanced .site-mobile-chrome .site-mobile-chrome__menu a[aria-current]{
- background:#374b3c;color:#f5f7ef
+ background:#374b3c;color:#f5f7ef;text-decoration:none
 }
 }
 /* Reuse the exact desktop wordmark inside the shared native mobile drawer.
@@ -2035,6 +2034,24 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
     text-decoration-color:#d9a16f!important;
     text-decoration-thickness:2px!important;
     text-underline-offset:4px;
+  }
+}
+/* The same distinction applies to the shared mobile menu, including the
+   native script-free disclosure. A pointer over a different destination
+   must not create a second selected-looking row. Keep the real current
+   fill and keyboard focus treatment intact, and do not style the brand. */
+@media (max-width:650px){
+  .site-mobile-chrome__menu a:not(.site-mobile-chrome__brand):hover:not([aria-current]){
+    background:transparent;
+    color:var(--ink,#202b28);
+    text-decoration:underline;
+    text-decoration-color:var(--orange,#b77833);
+    text-decoration-thickness:2px;
+    text-underline-offset:4px;
+  }
+  html.atlas-enhanced .site-mobile-chrome .site-mobile-chrome__menu a:not(.site-mobile-chrome__brand):hover:not([aria-current]){
+    color:#f5f7ef;
+    text-decoration-color:#d9a16f;
   }
 }
 /* atlas-rail-hover-not-current:end */

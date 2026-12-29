@@ -21,3 +21,20 @@ test('shared desktop hover cannot impersonate the current navigation section', (
   // The offline single-file build must carry exactly the same shared rule.
   assert.equal(offline.split(rule).length, 2);
 });
+
+
+test('shared mobile hover does not reuse the active row fill in either drawer mode', () => {
+  const rule = css.split('/* atlas-rail-hover-not-current:begin */')[1]
+    .split('/* atlas-rail-hover-not-current:end */')[0];
+  const selector = '.site-mobile-chrome__menu a:not(.site-mobile-chrome__brand):hover:not([aria-current])';
+  assert.ok(rule.includes('@media (max-width:650px)'));
+  const hover = rule.split(selector+'{')[1].split('}')[0];
+  assert.match(hover, /background:transparent;/);
+  assert.match(hover, /text-decoration:underline;/);
+  assert.match(hover, /color:var\(--ink/);
+  assert.ok(rule.includes('html.atlas-enhanced .site-mobile-chrome '+selector));
+  assert.ok(!css.includes('.site-mobile-chrome__menu a:hover,'));
+  assert.match(css, /\.site-mobile-chrome__menu a\[aria-current=page\]/);
+  assert.match(css, /\.site-mobile-chrome__menu a\[aria-current\]\{\s*background:#374b3c/);
+  assert.ok(offline.includes(css), 'offline fallback embeds the same mobile and desktop hover rules');
+});
