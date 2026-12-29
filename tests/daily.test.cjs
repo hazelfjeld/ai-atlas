@@ -2174,5 +2174,5 @@ test('December 22 revision 6 only integrates the deferred profile and retains ea
 }
 
 test('Reviewed vLLM release overlay retains pinned exact UTF-8 evidence bytes',()=>{
- const blob=fs.readFileSync('content/technology-release-updates.json');assert.equal(blob.length,8814);assert.equal(require('node:crypto').createHash('sha256').update(blob).digest('hex'),'dfe8906f7a79341ef8f232a9947624b976ea384fecd545532541ea19dc12f144');
+ const blob=fs.readFileSync('content/technology-release-updates.json');assert.equal(blob.length,11268);assert.equal(require('node:crypto').createHash('sha256').update(blob).digest('hex'),'e3dec6dd35467ae40c3426e2a9c5c54a68343a955a35786427ed365a3ce269e4');
 });

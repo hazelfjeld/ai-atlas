@@ -196,7 +196,7 @@ def validate() -> dict:
                         continue  # New records use separate checksummed chunks; legacy SQLite stays unchanged.
                     assert json.loads(db.execute('SELECT record_json FROM records WHERE id=?', (r['id'],)).fetchone()[0]) == r, r['id']
     overlay_blob = (ROOT / 'content/technology-release-updates.json').read_bytes()
-    assert len(overlay_blob) == 8814 and hashlib.sha256(overlay_blob).hexdigest() == 'dfe8906f7a79341ef8f232a9947624b976ea384fecd545532541ea19dc12f144', 'Technology release annotations failed byte integrity checks'
+    assert len(overlay_blob) == 11268 and hashlib.sha256(overlay_blob).hexdigest() == 'e3dec6dd35467ae40c3426e2a9c5c54a68343a955a35786427ed365a3ce269e4', 'Technology release annotations failed byte integrity checks'
     overlay = json.loads(overlay_blob)
     assert overlay['schema'] == 1 and isinstance(overlay['updates'], dict)
     assert set(overlay['updates']) <= {r['id'] for r in catalogs['technologies']}, 'Release update links to nonexistent technology'

@@ -1,0 +1,85 @@
+[
+  {
+    "id": "TECH-0312",
+    "name": "DeepSeek Search API",
+    "section": "12 · Retrieval and speech APIs",
+    "kind": "Hosted search and retrieval API",
+    "tags": [
+      "AI",
+      "LLM",
+      "Vision",
+      "Retrieval",
+      "Agents"
+    ],
+    "stages": [
+      "Build",
+      "Inference",
+      "Deploy"
+    ],
+    "what": "A separately callable authenticated search endpoint returning structured web or image results. It accepts text for web or image retrieval and can find visually related results from an input image with optional text guidance or a selected region.",
+    "edge": "A hosted search engine lets a multimodal research agent request public visual references without maintaining its own image corpus or vector index. Its value depends on the returned results and target geography.",
+    "best_for": "Visual-reference discovery, multimodal research and retrieval workflows. For example, search by a crop of an object, inspect returned source URLs, then verify the matches before passing evidence to a model.",
+    "watch_out": "Network and provider dependency, account quotas, rights to returned images, query-image privacy, and untrusted retrieved text. Retrieval quality and endpoint availability were not independently tested. This is search, not image synthesis.",
+    "alternatives": [
+      "Brave Search API",
+      "Custom CLIP-based vector retrieval",
+      "Other hosted search APIs"
+    ],
+    "source_url": "https://api-docs.deepseek.com/guides/search/",
+    "keywords": [
+      "web search",
+      "image search",
+      "text-to-image retrieval",
+      "image-to-image retrieval",
+      "search API"
+    ],
+    "aliases": [
+      "DeepSeek Web Search API"
+    ],
+    "access": "Hosted authenticated API; provider pricing, regional availability and usage terms may change. No paid API calls were made.",
+    "runtime": "HTTPS JSON client and API key; provider-hosted execution needs no local GPU.",
+    "concept_ids": [
+      "MLD-0559",
+      "MLD-0178",
+      "MLD-0957",
+      "MLD-1033"
+    ],
+    "alternative_ids": [
+      "TECH-0025",
+      "TECH-0186"
+    ],
+    "initial_release_date": "2026-10-17",
+    "source_revision": "October 17 API launch and December 25 image-search changelog; API guide checked December 28, 2026",
+    "notes": "The standalone search API opened to developers on October 17, 2026. Image search was added on December 25, 2026. Keep untrusted result contents separate from instructions.",
+    "lifecycle": "First-party documentation describes the endpoint; account access and actual query behavior not independently exercised.",
+    "comparison_basis": "First-party API documentation and changelog; no independent relevance or performance benchmark.",
+    "complexity": "Intermediate",
+    "execution": "Hosted web and image retrieval through authenticated JSON API",
+    "test_before_choice": "Use a consented non-sensitive query image and a small manually labeled result set; measure retrieval relevance, latency, empty results and per-query cost. Inspect source attribution and rights before reuse.",
+    "primary_sources": [
+      {
+        "title": "API guide",
+        "url": "https://api-docs.deepseek.com/guides/search/"
+      },
+      {
+        "title": "October 17 launch and December 25 image-search changelog",
+        "url": "https://api-docs.deepseek.com/updates/"
+      }
+    ],
+    "evidence_status": "Official documentation and December 25 changelog reviewed December 28; endpoint not independently tested.",
+    "reviewed_on": "2026-12-28",
+    "catalog_added_on": "2026-12-28",
+    "concepts": [
+      "Information retrieval",
+      "CLIP",
+      "Prompt injection",
+      "Retrieval-augmented generation"
+    ],
+    "linked_concepts": [
+      "Information retrieval",
+      "CLIP",
+      "Prompt injection",
+      "Retrieval-augmented generation"
+    ]
+  }
+]

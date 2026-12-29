@@ -1273,9 +1273,17 @@
       "bytes": 39145,
       "sha256": "f1dba373f486714f9a8d67af2335f816d88583c3b9caea9960ff8e19eb87b753",
       "published_at": "2026-12-28T19:27:18Z"
+    },
+    {
+      "date": "2026-12-28",
+      "revision": 4,
+      "path": "data/daily/editions/2026-12-28-v4.json",
+      "bytes": 41901,
+      "sha256": "8b725bb48faad9b1bac6bdb0439a1dfb4bf5e4ab736ddffc1b516b59a98dc943",
+      "published_at": "2026-12-28T21:29:00Z"
     }
   ],
   "last_successful_publish_at": "2026-12-28T21:10:45Z",
-  "status": "edition_revision_3_production_verified",
-  "coverage_note": "2026-12-28 v3 production-verified: two previously deferred terms added; retains v2 news, terms, coverage and correction. No new collector cutoff."
+  "status": "edition_revision_4_pending_production_verification",
+  "coverage_note": "2026-12-28 v4 candidate: one new technology profile and one existing-profile update. Prior news, terms, correction and coverage retained; no new collector cutoff."
 }

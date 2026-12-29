@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "editorial_date": "2026-11-02",
-  "source_batch_id": "atlas-daily-20261102-first-0850ct-a",
-  "source_batch_sha256": "2dcb25af14b960f9989527170fd88daf8ba2fb5f42dcff3b72f512b08ddb57d7",
-  "note": "Additive, evidence-checked technology release annotations. Original 300 prepared catalog records and downloadable SQLite/offline snapshot remain unchanged. This is new information in Atlas, not a claim that vLLM was newly invented.",
+  "editorial_date": "2026-12-28",
+  "source_batch_id": "atlas-daily-20261228-140955z-source-review-a",
+  "source_batch_sha256": "40f1acf7251710f16d51c24f5475e4defbcb7d0ed034ccef87a3de146d955079",
+  "note": "Additive source-reviewed release annotations; original catalog records and legacy SQLite remain intact. Release observations are not independent benchmarks.",
   "updates": {
     "TECH-0288": [
       {
@@ -92,6 +92,40 @@
         "site_addition_date": "2026-12-25",
         "source_batch_id": "atlas-daily-20261225-145541z-source-review-a",
         "source_batch_sha256": "5011e85fd0ce7cf3632b37f2c1bc1e31fa87323f74cff08b655dd639ccc1e968"
+      },
+      {
+        "version": "b13735 — direct top-k extraction",
+        "published_at": "2026-12-27",
+        "reviewed_on": "2026-12-28",
+        "summary": "The prerelease can take top-k candidates directly from logits where the sampling pipeline permits it. This may reduce extra candidate-processing work.",
+        "compatibility": "Applicability depends on sampling settings and backend; compare the exact configuration on the target device.",
+        "status_note": "GitHub marks the tag as a prerelease; binaries and runtime behavior were not independently tested.",
+        "caveat": "No benchmark or output-equivalence test was performed.",
+        "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735",
+        "evidence_level": "First-party GitHub prerelease notes reviewed; performance claims not reproduced",
+        "review_status": "primary_release_notes_reviewed_not_reproduced",
+        "publication_kind": "software_release",
+        "source_publisher": "ggml-org",
+        "site_addition_date": "2026-12-28",
+        "source_batch_id": "atlas-daily-20261228-140955z-source-review-a",
+        "source_batch_sha256": "40f1acf7251710f16d51c24f5475e4defbcb7d0ed034ccef87a3de146d955079"
+      },
+      {
+        "version": "b13740 — oneDNN deterministic matmul",
+        "published_at": "2026-12-28",
+        "reviewed_on": "2026-12-28",
+        "summary": "The SYCL prerelease adds an option requesting deterministic matrix multiplication from oneDNN.",
+        "compatibility": "Requires a compatible SYCL/oneDNN build and the GGML_SYCL_DNN_DETERMINISTIC setting; other kernels and sampling can still introduce variation.",
+        "status_note": "GitHub marks the tag as a prerelease; binaries and runtime behavior were not independently tested.",
+        "caveat": "A deterministic matmul request does not guarantee end-to-end reproducibility. No build or repeatability experiment was performed.",
+        "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+        "evidence_level": "First-party GitHub prerelease notes reviewed; performance claims not reproduced",
+        "review_status": "primary_release_notes_reviewed_not_reproduced",
+        "publication_kind": "software_release",
+        "source_publisher": "ggml-org",
+        "site_addition_date": "2026-12-28",
+        "source_batch_id": "atlas-daily-20261228-140955z-source-review-a",
+        "source_batch_sha256": "40f1acf7251710f16d51c24f5475e4defbcb7d0ed034ccef87a3de146d955079"
       }
     ]
   }
