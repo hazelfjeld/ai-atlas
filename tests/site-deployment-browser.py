@@ -6331,14 +6331,29 @@ with sync_playwright() as p:
                 expect(section).to_be_visible()
                 subsection = section.locator('h2').first
                 expect(subsection).to_be_visible()
+                # The first reference section may share the introductory gap
+                # with its header divider. Subsequent reading sections must
+                # still use the full feed cadence, not that split margin.
+                follows_intro = section.evaluate("""el => el.matches(
+                    '.term-shell > header.hero:has(> p:not(.eyebrow)) + :is(.profile-section,.detail-block)'
+                )""")
+                expected_top = '12px' if follows_intro else feed_spacing[0]
+                if follows_intro:
+                    check('Shared reading intro transition ' + route + ' ' + scheme + ' ' + str(width),
+                          section.evaluate("""el => {
+                              const lead = el.previousElementSibling.querySelector(':scope > p:not(.eyebrow)');
+                              return lead && Math.abs(el.getBoundingClientRect().top -
+                                  lead.getBoundingClientRect().bottom - 24) <= 1;
+                          }"""))
                 check('Shared reading-section rhythm ' + route + ' ' + scheme + ' ' + str(width),
-                      section.evaluate(spacing) == [feed_spacing[0], '0px']
+                      section.evaluate(spacing) == [expected_top, '0px']
                       and subsection.evaluate(spacing) == ['0px', '12px']
-                      and section.evaluate("""el => {
+                      and section.evaluate("""(el, expected) => {
                           const next = el.nextElementSibling;
-                          return next && Math.round(next.getBoundingClientRect().top -
-                              el.getBoundingClientRect().bottom) === parseInt(getComputedStyle(el).marginTop);
-                      }"""))
+                          return next && getComputedStyle(next).marginTop === expected &&
+                              Math.round(next.getBoundingClientRect().top -
+                                  el.getBoundingClientRect().bottom) === parseInt(expected);
+                      }""", feed_spacing[0]))
                 section.scroll_into_view_if_needed()
                 heading_page.screenshot(path=str(out / (
                     'shared-reading-rhythm-' + route.replace('/', '-') + '-' +
