@@ -5664,6 +5664,20 @@ with sync_playwright() as p:
             heading_reference = lead_page.locator('main .discover-heading').first.evaluate(heading_geometry)
             discover_origin = lead_page.locator('h1').first.evaluate(
                 'el => el.getBoundingClientRect().left')
+            callout_geometry = """el => {
+                const s=getComputedStyle(el);
+                return [s.fontSize,s.lineHeight,s.paddingTop,s.paddingLeft,
+                        s.borderLeftWidth,s.borderTopLeftRadius];
+            }"""
+            community = lead_page.locator('.discover-community')
+            expect(community).to_be_visible()
+            callout_reference = community.evaluate(callout_geometry)
+            check('Discover contextual callout readable '+scheme+' '+str(width),
+                  community.locator('span').evaluate(
+                      'el => getComputedStyle(el).fontSize === getComputedStyle(el.closest(".discover-community")).fontSize')
+                  and community.locator('a').evaluate('el => el.getBoundingClientRect().height >= 44')
+                  and float(callout_reference[0].replace('px','')) >= 14
+                  and lead_page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
             lead_page.screenshot(path=str(out/('intro-discover-'+scheme+'-'+str(width)+'.png')))
             if width <= 650:
                 lead_page.locator('#discover-mobile-nav > summary').click()
@@ -5698,6 +5712,8 @@ with sync_playwright() as p:
                           and lead_page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
                 if route in ('technologies.html','playbooks.html'):
                     note_selector = '.tech-warning' if route == 'technologies.html' else '.playbook-note'
+                    check('Shared contextual callout '+route+' '+scheme+' '+str(width),
+                          lead_page.locator(note_selector).evaluate(callout_geometry) == callout_reference)
                     gap = paragraph.evaluate("""(el, selector) => {
                         const note=document.querySelector(selector);
                         return note.getBoundingClientRect().top-el.getBoundingClientRect().bottom;
