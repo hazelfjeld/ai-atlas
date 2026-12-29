@@ -1315,7 +1315,7 @@
       "published_at": "2026-12-29T15:30:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-29T12:25:12Z",
-  "status": "edition_revision_2_pending_production_verification",
-  "coverage_note": "December 29 v2 candidate: 12 source-reviewed reports; retains v1 catalog addition. No successful collector cutoff advanced. Verification pending."
+  "last_successful_publish_at": "2026-12-29T17:30:14Z",
+  "status": "edition_revision_2_production_verified",
+  "coverage_note": "December 29 v2: 12 source-reviewed reports; retains v1 catalog addition. Production HTTP/browser and GitHack verification passed. Partial source coverage; no collector cutoff changed by certification."
 }
