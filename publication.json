@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 312,
-    "terms": 1437,
+    "terms": 1438,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -922,6 +922,13 @@
         "sha256": "c61ab8f53a749f4285de66210417175291cd2ff953b4efcd603f213539dfc948",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-103.json",
+        "bytes": 1550,
+        "sha256": "56e34b619a0028b709619e7275c94f23d240d5c3b7396575f025c852b28da98f",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -933,8 +940,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 75500,
-      "sha256": "64fd191d5e42b33a5bf939050e8952b0bf869d188616af6e9188e9bb30cd1141"
+      "bytes": 76293,
+      "sha256": "9aa0057ed5b6be0ee67d8dd3793f6498f36ff85e03b1ff133e477b11612c1dcd"
     },
     {
       "path": "data/technology-sources.json",
@@ -1171,7 +1178,7 @@
         "source_proposal_id": "term-proposal:severity-aware-factuality-evaluation:2026-12-08",
         "date_added": "2026-12-15",
         "source_checked_on": "2026-12-15",
-        "review_scope": "Primary December 7 preprint and authors\u2019 annotation dataset card reviewed; no independent replication. Pending production verification."
+        "review_scope": "Primary December 7 preprint and authors’ annotation dataset card reviewed; no independent replication. Pending production verification."
       },
       {
         "id": "MLD-1357",
@@ -1437,7 +1444,7 @@
         "source_proposal_id": "term-proposal:sequential-calibration",
         "date_added": "2026-12-21",
         "source_checked_on": "2026-12-21",
-        "review_scope": "Exact December 21 staging SHA-256 independently matched; all 1,393 canonical names and aliases screened. Foster\u2013Vohra journal abstract and Noarov primary preprint abstract checked. No independent experiment. Pending production verification."
+        "review_scope": "Exact December 21 staging SHA-256 independently matched; all 1,393 canonical names and aliases screened. Foster–Vohra journal abstract and Noarov primary preprint abstract checked. No independent experiment. Pending production verification."
       },
       {
         "id": "MLD-1395",
@@ -1661,7 +1668,7 @@
         "source_proposal_id": "term-proposal:sobol-sequence",
         "date_added": "2026-12-26",
         "source_checked_on": "2026-12-26",
-        "review_scope": "December 26 collector batch independently matched 39005 UTF-8 bytes and SHA-256. All 1425 canonical records and aliases screened. SciPy and Joe\u2013Kuo primary implementation references checked; established method, not new research. Pending production verification."
+        "review_scope": "December 26 collector batch independently matched 39005 UTF-8 bytes and SHA-256. All 1425 canonical records and aliases screened. SciPy and Joe–Kuo primary implementation references checked; established method, not new research. Pending production verification."
       },
       {
         "id": "MLD-1427",
@@ -1731,7 +1738,7 @@
         "source_proposal_id": "term-proposal:joint-task-success:2026-11-26",
         "date_added": "2026-12-28",
         "source_checked_on": "2026-12-28",
-        "review_scope": "Original collector SHA-256 and 43,060 UTF-8 bytes independently matched; all 1,435 canonical names and aliases screened. Primary \u03bc-Bench abstract and evaluation protocol checked. Pending production verification."
+        "review_scope": "Original collector SHA-256 and 43,060 UTF-8 bytes independently matched; all 1,435 canonical names and aliases screened. Primary μ-Bench abstract and evaluation protocol checked. Pending production verification."
       },
       {
         "id": "MLD-1437",
@@ -1739,6 +1746,13 @@
         "date_added": "2026-12-28",
         "source_checked_on": "2026-12-28",
         "review_scope": "Original collector SHA-256 and 43,060 UTF-8 bytes independently matched; canonical names and aliases screened; revised primary preprint and methods reviewed. Pending production verification."
+      },
+      {
+        "id": "MLD-1438",
+        "source_proposal_id": "term-proposal:weight-space-backdoor:2026-11-16",
+        "date_added": "2026-12-29",
+        "source_checked_on": "2026-12-29",
+        "review_scope": "Original collector SHA-256 and UTF-8 byte count matched; all canonical names and aliases screened. Primary preprint abstract and first-party security report reviewed. Controlled results not independently replicated; pending production verification."
       }
     ]
   }

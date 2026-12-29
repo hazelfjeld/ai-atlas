@@ -1,0 +1,12 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto'),C=require('../core.js'),D=require('../daily-core.js');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+test('Weight-space backdoor is searchable, distinct and reciprocally linked',()=>{
+ const p=read('publication.json'),all=p.extensions.terms.flatMap(f=>read(f.path)),t=all.find(x=>x.id==='MLD-1438');assert.ok(t);assert.equal(all.length,p.published_counts.terms);
+ for(const n of [t.term,...t.aliases]){assert.equal(all.filter(r=>[r.term,...r.aliases].some(x=>C.normalize(x)===C.normalize(n))).length,1);assert.ok(C.matches(t,n));}
+ const m=read('terms/manifest.json'),g=read('content/term-guides.json')[t.id],html=fs.readFileSync(m[t.id].path,'utf8');assert.ok(m[t.id].expanded);assert.equal(hash(m[t.id].path),m[t.id].sha256);for(const id of g.prerequisites){assert.ok(html.includes(m[id].path.split('/').pop()));assert.ok(fs.readFileSync(m[id].path,'utf8').includes(m[t.id].path.split('/').pop()));}assert.ok(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8').includes(t.id));
+});
+test('December 29 catalog-only addition preserves December 28 and does not claim news coverage',()=>{
+ const ix=D.validateIndex(read('data/daily/index.json')),old=ix.editions.find(x=>x.path==='data/daily/editions/2026-12-28-v6.json'),e=ix.editions.find(x=>x.path==='data/daily/editions/2026-12-29-v1.json');assert.equal(hash(old.path),'bbb6616b069678a2503350257d8ac56778cbadd5596dd1c36019fb68f008686d');assert.equal(hash(e.path),e.sha256);assert.equal(fs.statSync(e.path).size,e.bytes);const ed=D.validateEdition(read(e.path),e);assert.deepEqual(ed.news,[]);assert.deepEqual(ed.technologies,[]);assert.deepEqual(ed.corrections,[]);assert.equal(ed.coverage.status,'partial');assert.equal(ed.terms[0].id,'MLD-1438');
+ const l=read('data/daily/published-batches.json').receipts,r=l.find(x=>x.batch_id==='catalog-publication-20261229-weight-space-backdoor'),s=l.find(x=>x.batch_id===r.source_batch_id);assert.equal(r.source_batch_sha256,s.source_batch_sha256);assert.equal(r.source_batch_bytes,23518);assert.deepEqual(r.accepted_news_ids,[]);assert.deepEqual(r.accepted_term_ids,['MLD-1438']);assert.equal(l.filter(x=>x.resolved_catalog_proposal_ids?.includes(ed.terms[0].source_record_id)).length,1);if(!r.production_verified_at&&ix.editions.at(-1).path===e.path)assert.equal(ix.last_successful_publish_at,'2026-12-29T07:03:07Z');
+});

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "MLD-1438",
+    "term": "Weight-space backdoor",
+    "aliases": [
+      "Checkpoint-level backdoor",
+      "Weight-editing backdoor"
+    ],
+    "definition": "A conditional hidden behavior deliberately implanted through unauthorized changes to a model's stored parameters, potentially leaving normal behavior and routine evaluations intact.",
+    "topic": "Security, privacy, and fairness",
+    "example": "A sandboxed test checkpoint produces an unexpected harmless marker only on a designated test input, while its ordinary evaluation results resemble the original checkpoint.",
+    "caveat": "A controlled demonstration of conditional behavior is not evidence of real-world compromise rates. A matching hash establishes byte identity with a reference, not that the reference itself is safe.",
+    "tags": [
+      "ML",
+      "DL",
+      "LLM",
+      "Security",
+      "Safety",
+      "Agents"
+    ],
+    "stages": [
+      "Evaluation",
+      "Deployment",
+      "Governance"
+    ],
+    "related_ids": [
+      "MLD-0085",
+      "MLD-1129",
+      "MLD-0270"
+    ],
+    "reference_url": "https://arxiv.org/abs/2611.15118",
+    "source_ids": [
+      "LAZARUS-ZENG-2026",
+      "LAZARUS-MSR-2026"
+    ],
+    "level": "Intermediate",
+    "notes": "Established security threat class; the November 2026 Lazarus study examines one particular post-training weight-editing mechanism. Newly added to Atlas, not newly invented in December.",
+    "related": [
+      "Backdoor",
+      "Sleeper agent (model)",
+      "Data provenance"
+    ]
+  }
+]
