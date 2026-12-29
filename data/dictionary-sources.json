@@ -1797,5 +1797,12 @@
     "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
     "kind": "First-party security research",
     "review_status": "First-party November 10 report reviewed 2026-12-29; defensive recommendations and evidence boundaries checked."
+  },
+  {
+    "id": "AWS-HYPERPOD-FLYWHEEL-2026",
+    "title": "AWS: Build a model improvement flywheel with Amazon SageMaker HyperPod Data Capture",
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-a-model-improvement-flywheel-with-amazon-sagemaker-hyperpod-data-capture/",
+    "kind": "First-party technical walkthrough",
+    "review_status": "Technical walkthrough reviewed 2026-12-29; synthetic demonstration, not independently replicated."
   }
 ]

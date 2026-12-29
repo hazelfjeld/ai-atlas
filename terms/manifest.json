@@ -6,7 +6,7 @@
   },
   "MLD-0002": {
     "path": "terms/MLD-0002-ablation-study.html",
-    "sha256": "4e48e930847ff1e8763c2cc3a86480596134c3abe0b31d1ed3226397625dd178",
+    "sha256": "8cd77d2b3d800ee11c474a87c4db088c659fe2b7c4f2033517be4cf3d9a39841",
     "expanded": true
   },
   "MLD-0003": {
@@ -951,7 +951,7 @@
   },
   "MLD-0191": {
     "path": "terms/MLD-0191-concept-drift.html",
-    "sha256": "944706490bf522310efcab18c13dcb06df6b810a7dde3f1a83a8d9ac07ead773",
+    "sha256": "c4920a141ab47aee2d03148bf546c67aeefa92796080b13dc124c1c3dcc04d71",
     "expanded": true
   },
   "MLD-0192": {
@@ -1061,7 +1061,7 @@
   },
   "MLD-0213": {
     "path": "terms/MLD-0213-continual-learning.html",
-    "sha256": "02bbb95dbe26d9a1f153a877148676d572a57212b9e0a77ddc023483cb1eb046",
+    "sha256": "df951556453c35821aa072c3e9593ac36d5a2a7d4bef3c63dfbbf96faabf1fd6",
     "expanded": false
   },
   "MLD-0214": {
@@ -1296,7 +1296,7 @@
   },
   "MLD-0260": {
     "path": "terms/MLD-0260-data-drift.html",
-    "sha256": "20b1a8c87f355417b310eae8cb256f6ad430f82ea31d0c100b2a9d03ff4ee11e",
+    "sha256": "ed02145ad58bfd9466cb7ed1ca776ff74e449c629e20838f0fdbd960e5c2f6df",
     "expanded": true
   },
   "MLD-0261": {
@@ -3731,7 +3731,7 @@
   },
   "MLD-0747": {
     "path": "terms/MLD-0747-mlops.html",
-    "sha256": "025afd660773d42754462762916de5c479251a544db5bbf00be30f964f271dd5",
+    "sha256": "1565765fb0d99f1ef213568cb068f21aed06a51f3329134bbf3dafd3090e5cd0",
     "expanded": false
   },
   "MLD-0748": {
@@ -7187,6 +7187,11 @@
   "MLD-1438": {
     "path": "terms/MLD-1438-weight-space-backdoor.html",
     "sha256": "49855ca2bcb340efa55c08ef2f8b5dc6f9f78fb2cf1ab4adaf8047c696a87fd1",
+    "expanded": true
+  },
+  "MLD-1439": {
+    "path": "terms/MLD-1439-post-deployment-model-improvement-loop.html",
+    "sha256": "01c0a4bfae44333513bc773a1f5262f0262cfc2595cec420eb0587d411a238e6",
     "expanded": true
   }
 }
