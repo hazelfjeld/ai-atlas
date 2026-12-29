@@ -10182,6 +10182,53 @@
       "production_workflow_run_id": 52597089107,
       "githack_workflow_run_id": 52597089019,
       "verification_scope": "Exact main 6e4cb084fffd71559acf37693d7254ceeb04a153 passed Cloudflare workflow 52597089107 (production job 162760454669): production HTTP checks on three hostnames and 9,635 PASS log entries. GitHack workflow 52597089019 (job 162753384321) verified revision 3 and MLD-1439 exact bytes. All 165 indexed archive checksums independently matched; all 54 collector batches reconciled. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "380ef3710b973d942f7b6848bb03e73da2c45d9f",
+      "source_batch_path": "daily-queue/batches/2026-12-29-atlas-daily-20261229-144000z-source-review-a.json",
+      "source_batch_sha256": "e52111c3bed57db735df1a26857ab9734b0ae54433e6b941c5fdd8725691904b",
+      "source_batch_bytes": 40309,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261229-144000z-source-review-a",
+      "edition_date": "2026-12-29",
+      "batch_id": "catalog-publication-20261229-woodbury-matrix-identity",
+      "validation_result": "independent_sha256_canonical_alias_screen_full_derivation_local_catalog_validation",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-29-v4",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:woodbury-matrix-identity"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1440"
+      ],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact collector bytes independently verified; Higham full derivation and SIAM publisher abstract reviewed, canonical names and aliases screened. Local candidate only; preserves all v3 news, sources and coverage. No new collector cutoff.",
+      "publication_history": [
+        {
+          "edition": "2026-12-29-v4",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-29T20:35:00Z",
+          "note": "Candidate SHA-256 0d89312001b1d6ca6e5bdc2ebabb5d81e4b739a78b60557681b4e8bb5f5736a9 (41798 bytes). No new collector cutoff."
+        }
+      ]
     }
   ]
 }
