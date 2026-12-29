@@ -1283,7 +1283,7 @@
       "published_at": "2026-12-28T21:29:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-28T21:10:45Z",
-  "status": "edition_revision_4_pending_production_verification",
-  "coverage_note": "2026-12-28 v4 candidate: one new technology profile and one existing-profile update. Prior news, terms, correction and coverage retained; no new collector cutoff."
+  "last_successful_publish_at": "2026-12-29T01:23:00Z",
+  "status": "edition_revision_4_production_verified",
+  "coverage_note": "2026-12-28 v4 production-verified: one new technology profile and one existing-profile update. Prior news, terms, correction and coverage retained; no new collector cutoff."
 }
