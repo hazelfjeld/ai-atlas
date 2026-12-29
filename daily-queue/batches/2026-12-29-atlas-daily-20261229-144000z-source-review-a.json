@@ -1,0 +1,818 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261229-144000z-source-review-a",
+  "edition_date": "2026-12-29",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-12-29T14:40:00Z",
+  "coverage_start": "2026-12-27T12:09:55Z",
+  "coverage_end": "2026-12-29T14:40:00Z",
+  "coverage_status": "partial",
+  "coverage_note": "No successful cutoff has been established. Previous partial end used as recovery cursor with 26-hour overlap; December 24 notification investigated as catch-up. December 29 arXiv category listing distinguished from December 28 submissions. Bounded source review, not full historical recovery.",
+  "overlap_lookback_start": "2026-12-27T12:09:55Z",
+  "catch_up_window_start": "2026-12-24T00:00:00Z",
+  "sources_checked": [
+    {
+      "url": "https://arxiv.org/abs/2612.45376",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.45385",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.45354",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.45343",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.45373",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.45387",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.45392",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://apnews.com/article/98d10c6a918aaebd940a7efabb7768c2",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13801",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://woominsong.github.io/lexa/",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://github.com/woominsong/LexA",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://epubs.siam.org/doi/abs/10.1137/1023004",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://nhigham.com/2020/09/29/what-is-the-sherman-morrison-woodbury-formula/",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CL/recent",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/recent",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CV/recent",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm/releases",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://github.com/sgl-project/sglang/releases",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://huggingface.co/models?sort=trending",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    },
+    {
+      "url": "https://openai.com/news/",
+      "status": "success",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "method": "Accessible article, abstract, documentation, or listing; listing access is not exhaustive. SIAM abstract and AP indexed full summary checked."
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=1",
+      "status": "failed_or_incomplete",
+      "error": "Metadata endpoint inaccessible; category pages and individual preprints accessible.",
+      "checked_at": "2026-12-29T14:40:00Z"
+    },
+    {
+      "url": "https://mistral.ai/",
+      "status": "failed_or_incomplete",
+      "error": "Targeted public advisory search did not locate a standalone first-party notice; company statements available via BleepingComputer.",
+      "checked_at": "2026-12-29T14:40:00Z"
+    }
+  ],
+  "source_health_note": "Main baseline source-health and registry reviewed; current source checks recorded here. Searches for model releases, hardware, privacy, policy and research; not every publisher or source checked.",
+  "coverage_backlog": [
+    "Recover earlier intervals in bounded batches; null successful cutoff preserved.",
+    "Full alias check and old deferred proposal reconciliation require further review; 1438 canonical paths and 300 detailed term records screened.",
+    "Broader audio, hardware vendor releases, model cards, data/retrieval tools and independent corroboration remain incomplete."
+  ],
+  "pending_review": [
+    "Mistral public advisory not independently located; preserve reported disclosure evidence scope.",
+    "Mathematics breakthrough claims not accepted without primary and independent mathematical review.",
+    "Moore Threads hardware announcement not validated against accessible first-party release."
+  ],
+  "tldr": [
+    "New research explores CPU-backed fine-tuning, sparse retrieval for faster speculative decoding, online small-model distillation and auditing reinforcement learning through checkpoints.",
+    "Regulatory and vendor disclosures reinforce the need for explicit agent permissions, privacy safeguards and isolation of hosted workspaces."
+  ],
+  "news": [
+    {
+      "id": "ai-news:arxiv:2612.45376",
+      "title": "Checkpoint comparisons offer a second record of RL rewards",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Safety",
+        "Interpretability"
+      ],
+      "summary": "The author compares saved checkpoints with training trajectories to infer which behaviors received reinforcement. Controlled tests distinguished deliberately inconsistent reward logs in several settings.",
+      "why_it_matters": "Independent checks on training records could help investigate reward specification and alignment failures.",
+      "caveat": "The method fails in some optimizer settings and unguided searches; matching a log is not proof of correctness. Author-reported results, not an incident.",
+      "source_url": "https://arxiv.org/abs/2612.45376",
+      "canonical_url": "https://arxiv.org/abs/2612.45376",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "public category listing date; exact initial public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": "2026-12-28",
+      "submitted_at": "2026-12-28T18:56:44Z",
+      "version": "v1",
+      "arxiv_id": "2612.45376",
+      "discovered_at": "2026-12-29T14:40:00Z",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.45376",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:arxiv:2612.45385",
+      "title": "LexA expands adapter capacity into host memory",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM",
+        "Post-training"
+      ],
+      "summary": "A lexical embedding bank resides in CPU RAM, while a compact GPU module combines retrieved embeddings with a frozen model. The authors report 26.65% to 88.76% biography QA accuracy as the bank grew from 4K to 128K entries with 10.10M GPU adapter parameters fixed.",
+      "why_it_matters": "Could improve knowledge-focused adaptation on memory-constrained accelerators.",
+      "caveat": "Synthetic benchmark and author measurements; backbone and activations still need memory, and host transfers may bottleneck other workloads.",
+      "source_url": "https://arxiv.org/abs/2612.45385",
+      "canonical_url": "https://arxiv.org/abs/2612.45385",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "public category listing date; exact initial public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": "2026-12-28",
+      "submitted_at": "2026-12-28T18:59:05Z",
+      "version": "v1",
+      "arxiv_id": "2612.45385",
+      "discovered_at": "2026-12-29T14:40:00Z",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.45385",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:arxiv:2612.45354",
+      "title": "DSparse retrieves distant context for speculative drafting",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Inference"
+      ],
+      "summary": "Selected target attention heads locate useful earlier KV spans to supplement a local drafting window. The authors report 11.5–19.2% improvement in single-request decoding speedup over DFlash 2 across three target models.",
+      "why_it_matters": "May improve long-context inference without giving the drafter the full history.",
+      "caveat": "Greedy and single-request tests; gains depend on recurrence, cache access and implementation. Not a universal throughput improvement.",
+      "source_url": "https://arxiv.org/abs/2612.45354",
+      "canonical_url": "https://arxiv.org/abs/2612.45354",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "public category listing date; exact initial public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": "2026-12-28",
+      "submitted_at": "2026-12-28T18:48:13Z",
+      "version": "v1",
+      "arxiv_id": "2612.45354",
+      "discovered_at": "2026-12-29T14:40:00Z",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.45354",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:arxiv:2612.45343",
+      "title": "Study allocates compute between agent improvement and deployment",
+      "category": "research",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Optimization"
+      ],
+      "summary": "The paper analyzes fixed compute budgets for self-modifying prompts and agent harnesses. A fixed improvement share calibrated on separate runs outperformed several stopping baselines in the authors' experiments.",
+      "why_it_matters": "Highlights that improving an agent can consume more resources than its later performance gains justify.",
+      "caveat": "The 4% experimental share is not universal; assumptions include equal call costs and a particular candidate-order model. Does not demonstrate autonomous weight improvement.",
+      "source_url": "https://arxiv.org/abs/2612.45343",
+      "canonical_url": "https://arxiv.org/abs/2612.45343",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "public category listing date; exact initial public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": "2026-12-28",
+      "submitted_at": "2026-12-28T18:43:47Z",
+      "version": "v1",
+      "arxiv_id": "2612.45343",
+      "discovered_at": "2026-12-29T14:40:00Z",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.45343",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:arxiv:2612.45373",
+      "title": "Adaptive cascades distill from teachers during deployment",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "SLM",
+        "LLM",
+        "Distillation"
+      ],
+      "summary": "A router selects when a larger model is needed, while a smaller student and the router update from incoming queries. Routing is modeled as a contextual bandit and teacher logits are not required.",
+      "why_it_matters": "Could reduce dependence on remote models as a small model learns domain tasks.",
+      "caveat": "Nonstationary experiments, not production evidence. Remote calls can still disclose information; local autonomy is not a formal privacy guarantee.",
+      "source_url": "https://arxiv.org/abs/2612.45373",
+      "canonical_url": "https://arxiv.org/abs/2612.45373",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "public category listing date; exact initial public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": "2026-12-28",
+      "submitted_at": "2026-12-28T18:56:11Z",
+      "version": "v1",
+      "arxiv_id": "2612.45373",
+      "discovered_at": "2026-12-29T14:40:00Z",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.45373",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:arxiv:2612.45387",
+      "title": "Shared predictive model coordinates modular robot policies",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Robotics"
+      ],
+      "summary": "A frozen shared predictive component informs separately adapted robot controllers. Authors report average success of 86.8% on RoboFactory and 73.5% on bimanual RoboTwin 2.0 tasks.",
+      "why_it_matters": "Separating shared coordination from local control may simplify replacing individual robot policies.",
+      "caveat": "Benchmark results do not establish physical deployment safety or generalization to arbitrary robot teams.",
+      "source_url": "https://arxiv.org/abs/2612.45387",
+      "canonical_url": "https://arxiv.org/abs/2612.45387",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "public category listing date; exact initial public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": "2026-12-28",
+      "submitted_at": "2026-12-28T18:59:09Z",
+      "version": "v1",
+      "arxiv_id": "2612.45387",
+      "discovered_at": "2026-12-29T14:40:00Z",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.45387",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:arxiv:2612.45392",
+      "title": "Evo4D uses executable scenes to maintain off-screen motion",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "Vision",
+        "Video",
+        "Agents"
+      ],
+      "summary": "The framework represents a changing scene as a Blender program, renders camera-specific proxy footage and translates it through a video model. The paper introduces GloMo-Bench for evaluating off-screen dynamics.",
+      "why_it_matters": "A shared explicit scene may improve temporal and cross-camera consistency.",
+      "caveat": "Author-reported benchmark findings; depends on scene construction and rendering assumptions, not general world understanding.",
+      "source_url": "https://arxiv.org/abs/2612.45392",
+      "canonical_url": "https://arxiv.org/abs/2612.45392",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "public category listing date; exact initial public posting time unknown",
+      "publication_time_utc": null,
+      "event_date": "2026-12-28",
+      "submitted_at": "2026-12-28T18:59:52Z",
+      "version": "v1",
+      "arxiv_id": "2612.45392",
+      "discovered_at": "2026-12-29T14:40:00Z",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.45392",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:anthropic:claude-device-check-removal:2026-12-29",
+      "title": "Anthropic ends Claude device-information test",
+      "summary": "Anthropic reports disabling a fraud-detection experiment that collected device and configuration information on a subset of consumer accounts; it says deletion is underway.",
+      "why_it_matters": "Illustrates privacy and transparency risks in AI client software beyond model inference.",
+      "caveat": "Company account of collection scope and deletion; not independently audited. The help page was updated December 29; exact first publication date unverified.",
+      "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "canonical_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "publisher": "Anthropic",
+      "type": "first-party support disclosure",
+      "publication_date": null,
+      "publication_date_precision": "first publication unknown; updated 2026-12-29",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-29T14:40:00Z",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "first_party_disclosure",
+      "release_status": "test_disabled",
+      "collection_classification": "current_window",
+      "tags": [
+        "AI",
+        "LLM",
+        "Privacy",
+        "Security"
+      ],
+      "category": "safety",
+      "sources": [
+        {
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "publisher": "Anthropic",
+          "type": "first-party support disclosure"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "publisher": "The Verge",
+          "type": "independent reporting"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:fca:personal-agent-financial-permissions:2026-12-29",
+      "title": "UK regulator emphasizes limits on financial agents",
+      "summary": "A December survey of 667 UK adults commissioned by the FCA found 12% comfortable with an agent investing a hypothetical £100 without per-trade approval. The regulator urged users to limit permissions and avoid sharing bank passwords.",
+      "why_it_matters": "Agent actions need execution-layer controls and clear consent, not just conversational instructions.",
+      "caveat": "Hypothetical survey, not measured adoption or incident frequency. Guidance is not a new statutory prohibition.",
+      "source_url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+      "canonical_url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+      "publisher": "Financial Conduct Authority",
+      "type": "official press release",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "day; initial public posting time not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-29",
+      "discovered_at": "2026-12-29T14:40:00Z",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "regulator_survey_and_guidance",
+      "release_status": "published",
+      "collection_classification": "current_window",
+      "tags": [
+        "AI",
+        "Agents",
+        "Governance",
+        "Security"
+      ],
+      "category": "governance",
+      "sources": [
+        {
+          "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+          "publisher": "Financial Conduct Authority",
+          "type": "official press release"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:singapore-police:megaspeed-charges:2026-12-28",
+      "title": "Singapore files charges over alleged server transfers",
+      "summary": "Singapore police announced two charges against Megaspeed involving alleged conspiracy to illegally transfer 576 Nvidia-equipped servers valued at approximately US$161.84 million.",
+      "why_it_matters": "Shows legal scrutiny of accelerator supply chains and transaction provenance.",
+      "caveat": "Charges are allegations, not convictions. The announcement does not establish chip destinations or a violation of US export law.",
+      "source_url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+      "canonical_url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+      "publisher": "Singapore Police Force",
+      "type": "official charging announcement",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "minute; Singapore local time 10:20",
+      "publication_time_utc": "2026-12-28T02:20:00Z",
+      "event_date": "2026-12-28",
+      "discovered_at": "2026-12-29T14:40:00Z",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "official_charges_allegations",
+      "release_status": "charges_filed",
+      "collection_classification": "current_window",
+      "tags": [
+        "AI",
+        "Hardware",
+        "Governance"
+      ],
+      "category": "governance",
+      "sources": [
+        {
+          "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+          "publisher": "Singapore Police Force",
+          "type": "official charging announcement"
+        },
+        {
+          "url": "https://apnews.com/article/98d10c6a918aaebd940a7efabb7768c2",
+          "publisher": "Associated Press",
+          "type": "independent reporting"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:mistral:vibe-sandbox-incident:2026-12-24",
+      "title": "Mistral notifies users of earlier sandbox access",
+      "summary": "BleepingComputer reports customer notices beginning December 24 and quotes Mistral confirming unauthorized third-party access to a limited set of active temporary workspaces created November 3–4. Affected users were advised to rotate exposed credentials.",
+      "why_it_matters": "Hosted agent environments may hold source files and sensitive credentials; isolation and revocable access matter.",
+      "caveat": "No public first-party advisory located. Company statements reported by journalism; actual copied data and affected count unknown. Not evidence of autonomous AI escape.",
+      "source_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "publisher": "BleepingComputer",
+      "type": "independent reporting with direct company statement",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "day; initial public posting time not established",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-29T14:40:00Z",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "reported_company_confirmed_third_party_access",
+      "release_status": "disclosed",
+      "collection_classification": "catch_up_disclosure",
+      "tags": [
+        "AI",
+        "Agents",
+        "Security"
+      ],
+      "category": "safety",
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "publisher": "BleepingComputer",
+          "type": "independent reporting with direct company statement"
+        }
+      ],
+      "event_date_precision": "early November; affected sandbox creation dates November 3–4; exact access date unknown",
+      "notification_date": "2026-12-24"
+    },
+    {
+      "id": "ai-news:ggml-org:llama.cpp:b13801",
+      "title": "llama.cpp adds Spark-X2.6 prompt formatting",
+      "summary": "Pre-release b13801 adds a chat template and parser for Spark-X2.6, including reasoning-effort settings and tool-call formatting, plus a label for its 4B checkpoint type.",
+      "why_it_matters": "Local serving compatibility depends on correct model-specific prompt and tool formatting.",
+      "caveat": "Pre-release notes only; no independent compatibility or performance testing. Not a new model release.",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13801",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13801",
+      "publisher": "ggml-org",
+      "type": "official release notes",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "day; initial public posting time not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-29",
+      "discovered_at": "2026-12-29T14:40:00Z",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "maintainer_release_notes",
+      "release_status": "pre_release",
+      "collection_classification": "current_window",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Inference"
+      ],
+      "category": "technology",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13801",
+          "publisher": "ggml-org",
+          "type": "official release notes"
+        }
+      ],
+      "version": "b13801"
+    }
+  ],
+  "technologies": [
+    {
+      "date_checked": "2026-12-29",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "tech-proposal:lexa:2612.45385",
+      "name": "LexA",
+      "aliases": [
+        "LexA lexical adapter"
+      ],
+      "usage_tags": [
+        "AI",
+        "ML",
+        "DL",
+        "SLM",
+        "LLM",
+        "Post-training"
+      ],
+      "explanation": "Research implementation of a CPU-backed embedding bank keyed by lexical patterns, plus a compact GPU adapter that gates retrieved vectors into a frozen backbone.",
+      "conditional_advantage": "If adaptation is constrained by GPU adapter capacity and host RAM is available, predictable sparse lookups allow prefetch and a larger bank without proportional GPU parameter growth.",
+      "best_fit_uses": [
+        "Knowledge-focused post-training",
+        "Memory-constrained PEFT experiments"
+      ],
+      "tradeoffs": [
+        "CPU RAM and transfer bandwidth",
+        "Vocabulary and corpus dependence",
+        "Experimental integration overhead"
+      ],
+      "alternatives": [
+        "LoRA",
+        "BoRA",
+        "Engram Adapter",
+        "CPU offloading"
+      ],
+      "hardware_runtime_constraints": "CPU memory for lexical bank, GPU for backbone and adapter, bandwidth for sparse row transfer; minimum hardware and general throughput not independently validated.",
+      "official_documentation_url": "https://woominsong.github.io/lexa/",
+      "license_uncertainty": "Public research repository visible; explicit redistribution license not verified.",
+      "availability_uncertainty": "Author code accessible; production readiness and installation not tested.",
+      "pricing_uncertainty": "No hosted pricing verified; compute costs depend on configuration.",
+      "source_links": [
+        {
+          "url": "https://arxiv.org/abs/2612.45385",
+          "publisher": "Song et al.",
+          "type": "primary preprint"
+        },
+        {
+          "url": "https://woominsong.github.io/lexa/",
+          "publisher": "LexA authors",
+          "type": "project documentation"
+        },
+        {
+          "url": "https://github.com/woominsong/LexA",
+          "publisher": "LexA authors",
+          "type": "official code"
+        }
+      ],
+      "existing_profile_id": null,
+      "related_profile_ids": []
+    }
+  ],
+  "terms": [
+    {
+      "date_checked": "2026-12-29",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "term-proposal:woodbury-matrix-identity",
+      "name": "Woodbury matrix identity",
+      "aliases": [
+        "Matrix inversion lemma",
+        "Sherman-Morrison-Woodbury formula",
+        "Woodbury formula"
+      ],
+      "definition": "An exact identity expressing the inverse of a matrix after a low-rank update in terms of the original matrix and a smaller system.",
+      "mechanism": "For invertible A and C and compatible U,V, (A+UCV)^(-1)=A^(-1)-A^(-1)U(C^(-1)+VA^(-1)U)^(-1)VA^(-1), provided the inner matrix is nonsingular. With rank k much smaller than dimension n, reuse a factorization of A and solve a k-dimensional system.",
+      "usage_tags": [
+        "ML",
+        "DL",
+        "Mathematics",
+        "Numerical linear algebra"
+      ],
+      "example": "A covariance represented by a diagonal noise matrix plus 32 feature directions can use a 32-dimensional inner system rather than factoring the entire dense covariance.",
+      "caveat": "Requires suitable invertibility and conditioning. Prefer factorization-based solves to explicit inverses; benefit depends on rank, structure and numerical stability. Sherman-Morrison is the rank-one special case.",
+      "alternatives": [
+        "Direct factorization",
+        "Cholesky update",
+        "Iterative linear solves"
+      ],
+      "related_existing_ids": [
+        "MLD-0192",
+        "MLD-0689",
+        "MLD-0826"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://epubs.siam.org/doi/abs/10.1137/1023004",
+          "publisher": "Henderson and Searle / SIAM",
+          "type": "primary derivation paper, 1981"
+        },
+        {
+          "url": "https://nhigham.com/2020/09/29/what-is-the-sherman-morrison-woodbury-formula/",
+          "publisher": "Nick Higham",
+          "type": "mathematical derivation"
+        }
+      ],
+      "term_origin": "Established mathematical identity; new-to-Atlas candidate, not new research. Canonical paths and partial alias sample checked; full alias review pending.",
+      "existing_term_id": null
+    },
+    {
+      "date_checked": "2026-12-29",
+      "checked_at": "2026-12-29T14:40:00Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "term-proposal:dsparse:2612.45354",
+      "name": "DSparse",
+      "aliases": [
+        "DSparse long-context KV retrieval"
+      ],
+      "definition": "A speculative drafting technique that augments a local context window with a small set of earlier key-value entries retrieved from the target model.",
+      "mechanism": "Offline-selected target attention heads locate earlier contiguous spans, and rotary positions are aligned with upcoming draft slots. Draft layers combine local hidden states with up to 32 retrieved entries per round in the reported implementation.",
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Inference"
+      ],
+      "example": "For a long coding session that repeats an earlier function signature, retrieve relevant earlier cache entries to help draft multiple tokens before target verification.",
+      "caveat": "Depends on compatible target and drafter architecture, access to cached states and recurrence. Reported gains are for greedy single-request benchmarks; batched serving and other workloads are not established.",
+      "alternatives": [
+        "Local-window speculative drafting",
+        "Full-history drafting",
+        "Autoregressive decoding"
+      ],
+      "related_existing_ids": [
+        "MLD-1155",
+        "MLD-1060",
+        "MLD-1355",
+        "MLD-1393"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2612.45354",
+          "publisher": "Fan et al.",
+          "type": "primary preprint"
+        }
+      ],
+      "term_origin": "Emerging research technique; submitted December 28 and publicly listed December 29, 2026.",
+      "existing_term_id": null
+    }
+  ],
+  "corrections": []
+}
