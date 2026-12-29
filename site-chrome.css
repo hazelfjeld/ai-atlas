@@ -1127,16 +1127,17 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
 
 
 /* atlas-shared-evidence-callouts:begin */
-/* The same evidence-first note component across Research, Technology,
-   Playbooks, editorial reviews, dated news and the static reference directories.
-   Preserve existing text, real links and page-specific spacing while
-   replacing light-only tan boxes and isolated border treatments. */
+/* One contextual callout surface for Discover community information and
+   Research, Technology, Playbooks, editorial, news and reference notices.
+   The content and layout of each notice remain independent; shared reading
+   typography, padding, borders and link focus belong to this component. */
 :is(.shell .notice,
     .tech-shell .tech-warning,
     .playbook-shell .playbook-note,
     .review-shell .review-callout,
     .site-info-callout,
     .term-shell .notice,
+    .app-shell .discover-community,
     #record-dialog .record-evidence-notice){
   background:var(--accent-soft,var(--soft,#e9eee7));
   color:var(--ink,#18211e);
@@ -1154,6 +1155,7 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
     .review-shell .review-callout,
     .site-info-callout,
     .term-shell .notice,
+    .app-shell .discover-community,
     #record-dialog .record-evidence-notice) a{
   color:var(--atlas-info-accent);
   white-space:normal;
@@ -1166,6 +1168,7 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
     .review-shell .review-callout,
     .site-info-callout,
     .term-shell .notice,
+    .app-shell .discover-community,
     #record-dialog .record-evidence-notice) a:focus-visible{
   outline:3px solid var(--orange,#b76d32);
   outline-offset:3px;
@@ -1177,6 +1180,7 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
       .review-shell .review-callout,
       .site-info-callout,
       .term-shell .notice,
+    .app-shell .discover-community,
     #record-dialog .record-evidence-notice){padding:14px 16px}
 }
 /* Long evidence belongs in the scrollable reading body, not a sticky badge. */
