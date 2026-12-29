@@ -10121,6 +10121,53 @@
       "production_workflow_run_id": 52563686918,
       "githack_workflow_run_id": 52563686903,
       "verification_scope": "Exact main 8c8ea7950171cd1d9fef346c793e5a2ec6d80b91 passed Cloudflare workflow 52563686918 (production job 162649634396): production HTTP checks on three hostnames and 9,635 PASS log entries. GitHack workflow 52563686903 (job 162637729768) verified revision 2 exact bytes. All 164 indexed archive checksums independently matched; all 54 collector batches reconciled. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "3ff7ce3b39a213be45b6ecc7ba2735f07725f2d4",
+      "source_batch_path": "daily-queue/batches/2026-11-15-atlas-daily-20261115-bounded-0816ct-a.json",
+      "source_batch_sha256": "319891bfe962cf21138b56beea89bffef3c8e83d5de692a43a0faa3649057982",
+      "source_batch_bytes": 34541,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261115-bounded-0816ct-a",
+      "edition_date": "2026-12-29",
+      "batch_id": "catalog-publication-20261229-post-deployment-model-improvement-loop",
+      "validation_result": "primary_source_canonical_alias_screen_local_catalog_validation",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-29-v3",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:post-deployment-model-feedback-loop:2026-11-15"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1439"
+      ],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Previously verified source batch and canonical alias screen; AWS primary walkthrough rechecked December 29. Local candidate only; preserves all revision 2 records, sources, coverage and original immutable bytes. Update provisional timestamps when integrated and verify exact production before certification.",
+      "publication_history": [
+        {
+          "edition": "2026-12-29-v3",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-29T18:30:00Z",
+          "note": "Candidate SHA-256 bbc06add69f7c52adbe3a6f63db758610f982425c8032db94ca23ee9a1445ec4 (40457 bytes). No new collector cutoff."
+        }
+      ]
     }
   ]
 }

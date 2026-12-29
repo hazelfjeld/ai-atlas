@@ -1313,9 +1313,17 @@
       "bytes": 38907,
       "sha256": "798265c35938404d0a9d12e0a18914d1d9a1166b6548f2f81dc7ee90d9c06c6a",
       "published_at": "2026-12-29T15:30:00Z"
+    },
+    {
+      "date": "2026-12-29",
+      "revision": 3,
+      "path": "data/daily/editions/2026-12-29-v3.json",
+      "bytes": 40457,
+      "sha256": "bbc06add69f7c52adbe3a6f63db758610f982425c8032db94ca23ee9a1445ec4",
+      "published_at": "2026-12-29T18:30:00Z"
     }
   ],
   "last_successful_publish_at": "2026-12-29T17:30:14Z",
-  "status": "edition_revision_2_production_verified",
-  "coverage_note": "2026-12-29 v2 production verified: 12 source-reviewed reports; retains v1 catalog addition. Production HTTP/browser and GitHack checks passed. Partial source coverage; no collector cutoff changed by certification."
+  "status": "edition_revision_3_pending_production_verification",
+  "coverage_note": "December 29 v3 candidate: Atlas-only concept addition; retains v2 news, sources, coverage and prior catalog record. No new collector cutoff advanced. Verification pending."
 }

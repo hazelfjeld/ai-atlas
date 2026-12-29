@@ -1,0 +1,48 @@
+[
+  {
+    "id": "MLD-1439",
+    "term": "Post-deployment model improvement loop",
+    "aliases": [
+      "Inference-to-training feedback loop",
+      "Model improvement flywheel"
+    ],
+    "definition": "A governed cycle that uses permitted production inference data to diagnose weaknesses, curate examples, adapt a model, evaluate it, and deploy an improved version with monitoring and rollback.",
+    "topic": "Deployment and MLOps",
+    "example": "A support classifier misses a new product category. Approved examples of the errors become a small adaptation dataset, and the revised classifier must pass both old-product and new-product holdout evaluations before a staged rollout.",
+    "caveat": "Capturing a request is not permission to train on it. Sensitive information, feedback bias, leakage, drift, regression and approval requirements must be addressed before adaptation or redeployment.",
+    "tags": [
+      "ML",
+      "DL",
+      "SLM",
+      "LLM",
+      "MLOps"
+    ],
+    "stages": [
+      "Training",
+      "Evaluation",
+      "Deployment",
+      "Monitoring",
+      "Governance"
+    ],
+    "related_ids": [
+      "MLD-0191",
+      "MLD-0260",
+      "MLD-0002",
+      "MLD-0747",
+      "MLD-0213"
+    ],
+    "reference_url": "https://aws.amazon.com/blogs/machine-learning/build-a-model-improvement-flywheel-with-amazon-sagemaker-hyperpod-data-capture/",
+    "source_ids": [
+      "AWS-HYPERPOD-FLYWHEEL-2026"
+    ],
+    "level": "Intermediate",
+    "notes": "Established workflow; newly cataloged, not newly invented. The cited AWS walkthrough uses synthetic inference data and is an illustrative implementation rather than evidence of general production benefit.",
+    "related": [
+      "Concept drift",
+      "Data drift",
+      "Ablation study",
+      "MLOps",
+      "Continual learning"
+    ]
+  }
+]

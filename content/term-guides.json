@@ -7099,5 +7099,37 @@
         "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/"
       ]
     ]
+  },
+  "MLD-1439": {
+    "reviewed_on": "2026-12-29",
+    "prerequisites": [
+      "MLD-0747",
+      "MLD-0191",
+      "MLD-0260"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "Capture only permitted production examples, identify recurrent failures or drift, and separate training examples from independent evaluation sets. Curate and label data, adapt a versioned model, evaluate it against the incumbent, then deploy gradually with monitoring and a rollback path. The cycle repeats only when evidence justifies a change."
+      ],
+      [
+        "When and why to use it",
+        "Use a governed feedback loop when the deployed model encounters new categories, changing user needs or repeated errors that offline training data missed. It is a narrower workflow within MLOps, not synonymous with continual learning: updates can be periodic, human-reviewed and separately deployed."
+      ],
+      [
+        "Worked example",
+        "A support classifier repeatedly confuses a new product with an older product. With permission, sample and de-identify relevant examples, have reviewers label them, then train a small adapter. Compare the candidate on distinct new-product examples and representative old-product examples. Roll out only if both the new capability and regression criteria pass."
+      ],
+      [
+        "Tradeoffs and safeguards",
+        "Feedback is not automatically ground truth. A loop can amplify its own errors, overfit recent traffic, leak private content or degrade capabilities not represented in new examples. Apply retention and consent rules, access controls, deduplication and independent holdouts; preserve version lineage and stop or roll back a regression. The AWS example uses synthetic data and does not establish universal cost or performance gains."
+      ]
+    ],
+    "citations": [
+      [
+        "AWS, first-party SageMaker HyperPod data capture walkthrough",
+        "https://aws.amazon.com/blogs/machine-learning/build-a-model-improvement-flywheel-with-amazon-sagemaker-hyperpod-data-capture/"
+      ]
+    ]
   }
 }
