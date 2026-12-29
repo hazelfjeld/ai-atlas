@@ -4638,6 +4638,50 @@ with sync_playwright() as p:
                     page.screenshot(path=str(out / ('secondary-hover-' + route.split('.')[0] + '-' + theme + '.png')),
                                     full_page=False)
 
+    # A narrow hover-capable viewport still uses the shared mobile drawer.
+    # Its inactive hovered link must not look like a second current section,
+    # in both the native script-free menu and the enhanced dark rail.
+    for scripted in (False, True):
+        mode = 'enhanced' if scripted else 'native'
+        for scheme in ('light', 'dark'):
+            context = browser.new_context(java_script_enabled=scripted,
+                                          color_scheme=scheme, reduced_motion='reduce')
+            mobile_hover = context.new_page()
+            for width in (320, 390):
+                mobile_hover.set_viewport_size({'width': width, 'height': 844})
+                for route in ('index.html', 'whats-new.html', 'technology/index.html', 'games.html'):
+                    mobile_hover.goto(base + route, wait_until='load')
+                    if scripted:
+                        mobile_hover.locator('html.atlas-enhanced').wait_for(state='attached')
+                    drawer = mobile_hover.locator('details.site-mobile-chrome__nav')
+                    drawer.locator(':scope > summary').click()
+                    menu = drawer.locator('.site-mobile-chrome__menu')
+                    current = (menu.locator(':scope > a[href="#/overview"]:not(.site-mobile-chrome__brand)')
+                               if not scripted and route == 'index.html'
+                               else menu.locator('a[aria-current]'))
+                    expect(current).to_have_count(1)
+                    expect(current).to_be_visible()
+                    hovered = menu.locator(':scope > a[href$="about.html"]')
+                    expect(hovered).to_have_count(1)
+                    hovered.hover()
+                    current_fill = current.evaluate('el => getComputedStyle(el).backgroundColor')
+                    hover_state = hovered.evaluate("""el => {
+                        const style = getComputedStyle(el);
+                        return {hovered:el.matches(':hover'), fill:style.backgroundColor,
+                                decoration:style.textDecorationLine, current:el.hasAttribute('aria-current')};
+                    }""")
+                    label = f'{route} {mode} {scheme} {width}'
+                    if width == 390:
+                        mobile_hover.screenshot(path=str(out / ('mobile-hover-' +
+                            route.replace('/', '-').replace('.html', '') +
+                            '-' + mode + '-' + scheme + '.png')))
+                    check('Mobile hover distinct from current ' + label,
+                          hover_state['hovered'] and not hover_state['current']
+                          and hover_state['fill'] == 'rgba(0, 0, 0, 0)'
+                          and 'underline' in hover_state['decoration']
+                          and current_fill != hover_state['fill'])
+            context.close()
+
     # Exercise a real Discover -> archive -> About transition at tablet size.
     # Match rail geometry and theme across page families, not only on reload.
     for theme in ('light', 'dark'):
