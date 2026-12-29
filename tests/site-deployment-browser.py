@@ -5662,6 +5662,9 @@ with sync_playwright() as p:
                 return {top:label.top, gap:title.top-label.bottom};
             }"""
             heading_reference = lead_page.locator('main .discover-heading').first.evaluate(heading_geometry)
+            discover_origin = lead_page.locator('h1').first.evaluate(
+                'el => el.getBoundingClientRect().left')
+            lead_page.screenshot(path=str(out/('intro-discover-'+scheme+'-'+str(width)+'.png')))
             if width <= 650:
                 lead_page.locator('#discover-mobile-nav > summary').click()
                 lead_page.locator('#discover-mobile-nav a[href="playbooks.html"]').click()
@@ -5687,7 +5690,13 @@ with sync_playwright() as p:
                 check('Shared heading label baseline '+route+' '+scheme+' '+str(width)+' '+str(frame),
                       abs(frame['top']-heading_reference['top'])<=1
                       and abs(frame['gap']-heading_reference['gap'])<=1)
-                if width in (390,1280):
+                if route in ('technologies.html','playbooks.html'):
+                    origin = lead_page.locator('h1').first.evaluate(
+                        'el => el.getBoundingClientRect().left')
+                    check('Matched reading origin '+route+' '+scheme+' '+str(width),
+                          abs(origin-discover_origin)<=2
+                          and lead_page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
+                if width in (390,1280) or route in ('technologies.html','playbooks.html'):
                     lead_page.screenshot(path=str(out/('intro-'+route.split('.')[0]+'-'+scheme+'-'+str(width)+'.png')))
         # On phones, the archive and Catalog Review must share the same
         # shell-owned gutter. Exercise the actual links before measuring.
