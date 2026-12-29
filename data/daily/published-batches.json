@@ -9914,6 +9914,53 @@
       "production_workflow_run_id": 52441617377,
       "githack_workflow_run_id": 52441617450,
       "verification_scope": "Exact main f2b7001b14d8b8355d8e8e0d29e9fe4e298a3a81 passed Cloudflare workflow 52441617377 (production job 162233766177): 808 exact HTTP assets per hostname across three hostnames and 9,499 PASS log entries. GitHack workflow 52441617450 (job 162225954223) verified revision 5 and MLD-1436 exact bytes. Source batch and v4/v5 SHA-256 and byte counts independently recalculated; prior news, technologies, terms, site changes, corrections and coverage retained. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "7f79d2c6da6964b5f865f241a61dc2f160637b46",
+      "source_batch_path": "daily-queue/batches/2026-11-26-atlas-daily-20261126-142823z-source-review-a.json",
+      "source_batch_sha256": "af1e1e0ddffd505bfae1ef4d68bc70228eb419d4ca2c897c9ae50d870f6ba757",
+      "source_batch_bytes": 43060,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261126-142823z-source-review-a",
+      "edition_date": "2026-12-28",
+      "batch_id": "catalog-publication-20261228-use-time-memory-hallucination",
+      "validation_result": "independent_sha256_primary_sources_canonical_alias_screen",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-28-v6",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:use-time-memory-hallucination:2026-11-26"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1437"
+      ],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Original batch checksum and byte count matched; all canonical names and aliases screened; revised preprint reviewed. Pending production verification.",
+      "publication_history": [
+        {
+          "edition": "2026-12-28-v6",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-29T05:32:00Z",
+          "note": "Candidate SHA-256 bbb6616b069678a2503350257d8ac56778cbadd5596dd1c36019fb68f008686d (44507 bytes); retains prior records and coverage."
+        }
+      ]
     }
   ]
 }

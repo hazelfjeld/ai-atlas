@@ -1,0 +1,35 @@
+[
+  {
+    "id": "MLD-1437",
+    "term": "Use-time memory hallucination",
+    "aliases": [],
+    "definition": "An agent-memory failure in which a correct stored memory is available during generation but the model ignores it, applies it to the wrong entity, or uses a superseded version.",
+    "topic": "Agent memory",
+    "example": "An assistant retrieves the corrected location of a meeting but answers with its earlier location; or assigns the corrected location to a different meeting.",
+    "caveat": "A research-defined subtype of context-conflicting hallucination, not a universal diagnosis. Verify the correct memory was stored and available before attributing the error to use time.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Memory",
+      "Evaluation"
+    ],
+    "stages": [
+      "Research",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0503",
+      "MLD-0016"
+    ],
+    "reference_url": "https://arxiv.org/abs/2611.34762",
+    "source_ids": [
+      "TASK-MEMORY-ZHAO-2026"
+    ],
+    "level": "Intermediate",
+    "notes": "Defined in the TASK Memory preprint first posted November 25, 2026, revised November 30. The authors distinguish ignoring, misapplying and version confusion.",
+    "related": [
+      "Hallucination",
+      "Activation steering"
+    ]
+  }
+]

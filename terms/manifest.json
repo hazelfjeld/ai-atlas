@@ -76,7 +76,7 @@
   },
   "MLD-0016": {
     "path": "terms/MLD-0016-activation-steering.html",
-    "sha256": "d91df1769236893d055960961e722fddc1465daf8e35504b1e5db3a1472b00ff",
+    "sha256": "08ba695d335455013acc4b57ebafe847611f587707f0b59704759dc6f2c2bdc2",
     "expanded": false
   },
   "MLD-0017": {
@@ -2511,7 +2511,7 @@
   },
   "MLD-0503": {
     "path": "terms/MLD-0503-hallucination.html",
-    "sha256": "a6a41ec50a51bd030c4e2b6cd107b901ab122cd1540d320f036e1610353aff1b",
+    "sha256": "2b239ca3b4d4ad79ec19c6bb74d602e4b5ba1e631d65153766928f84532c547e",
     "expanded": false
   },
   "MLD-0504": {
@@ -7177,6 +7177,11 @@
   "MLD-1436": {
     "path": "terms/MLD-1436-joint-task-success.html",
     "sha256": "d232e7d24aea81ee53fb27879f0586f43017347fc2f3e06d4a4a816a8ea1f636",
+    "expanded": true
+  },
+  "MLD-1437": {
+    "path": "terms/MLD-1437-use-time-memory-hallucination.html",
+    "sha256": "2d21c5a6a61a40faf8fdd2c01d11b43af39bc772a6349d57351543713dc1c007",
     "expanded": true
   }
 }
