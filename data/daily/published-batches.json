@@ -9853,6 +9853,53 @@
       "production_workflow_run_id": 52416760036,
       "githack_workflow_run_id": 52416760080,
       "verification_scope": "Exact main 7525316eb0279e09ca169ba287c815410b6fe372 passed Cloudflare workflow 52416760036 (production job 162149210399): 805 verified HTTP files per hostname on three hostnames and 9,499 PASS log entries. GitHack workflow 52416760080 initially returned HTTP 503 Backend.max_conn reached; retry job 162168751566 passed exact revision 4 bytes. Catalog retry job 162168813022 passed. Source batch and v3/v4 SHA-256 and UTF-8 byte counts independently recalculated; news, terms, site changes, corrections and coverage unchanged. Direct public retrieval unavailable; certification relies on exact-commit hosted HTTP and browser checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "7f79d2c6da6964b5f865f241a61dc2f160637b46",
+      "source_batch_path": "daily-queue/batches/2026-11-26-atlas-daily-20261126-142823z-source-review-a.json",
+      "source_batch_sha256": "af1e1e0ddffd505bfae1ef4d68bc70228eb419d4ca2c897c9ae50d870f6ba757",
+      "source_batch_bytes": 43060,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261126-142823z-source-review-a",
+      "edition_date": "2026-12-28",
+      "batch_id": "catalog-publication-20261228-joint-task-success",
+      "validation_result": "independent_sha256_primary_sources_canonical_alias_screen",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-28-v5",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:joint-task-success:2026-11-26"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1436"
+      ],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Original November 26 collector checksum and byte count matched. Full canonical name and alias audit. μ-Bench primary abstract and methods checked; benchmark-specific, not independently replicated. Pending production verification.",
+      "publication_history": [
+        {
+          "edition": "2026-12-28-v5",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-29T02:29:00Z",
+          "note": "Candidate SHA-256 969d2029f2957d9d573d5744fa4e4a98d3ff3d5a85efaf0172425d498383b9b5 (43210 UTF-8 bytes); prior news, technologies, terms, site changes, corrections and coverage retained."
+        }
+      ]
     }
   ]
 }

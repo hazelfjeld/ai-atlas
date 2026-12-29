@@ -1,0 +1,37 @@
+[
+  {
+    "id": "MLD-1436",
+    "term": "Joint task success",
+    "aliases": [
+      "JTS"
+    ],
+    "definition": "A session-level binary evaluation metric in μ-Bench that requires all participants’ task goals, privacy boundaries and specified terminal states to hold together.",
+    "topic": "Agent evaluation",
+    "example": "A shared voice assistant must complete both users’ authorized requests without disclosing either user’s private information or leaving an incorrect terminal state.",
+    "caveat": "Benchmark-specific operational definition; success depends on scenario contracts and reliable evaluation. Pure JTS additionally rules out unauthorized tool calls. A binary score alone does not identify which constraint failed.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Audio",
+      "Evaluation"
+    ],
+    "stages": [
+      "Research",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0041",
+      "MLD-0110"
+    ],
+    "reference_url": "https://arxiv.org/abs/2611.34920",
+    "source_ids": [
+      "JTS-MUBENCH-LIN-2026"
+    ],
+    "level": "Intermediate",
+    "notes": "Defined in the November 25, 2026 μ-Bench preprint; added to Atlas on December 28. Not a universal definition for all multi-agent benchmarks.",
+    "related": [
+      "Agent evaluation",
+      "Benchmark"
+    ]
+  }
+]

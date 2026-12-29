@@ -1,0 +1,821 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-28",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-29T02:29:00Z",
+  "coverage": {
+    "start": "2026-12-26T12:12:22Z",
+    "end": "2026-12-28T14:09:55Z",
+    "status": "partial",
+    "note": "Bounded overlapping collector window, including December 25 catch-up; no successful collector cutoff advanced. Seven reports and one material update independently source-reviewed. Xinhua and Reuters direct retrieval failed; source-indexed Xinhua text, corroborating reports and syndicated Reuters text were accessible. Author/maintainer results are not independently replicated. Four catalog proposals remain deferred until alias and integration checks complete. Collector source checks are not exhaustive.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "publisher": "arXiv",
+        "type": "listing or additional source check",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/recent",
+        "publisher": "arXiv",
+        "type": "listing or additional source check",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.RO/recent",
+        "publisher": "arXiv",
+        "type": "listing or additional source check",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.AI/recent",
+        "publisher": "arXiv",
+        "type": "listing or additional source check",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://huggingface.co/blog",
+        "publisher": "Hugging Face",
+        "type": "listing or additional source check",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://openai.com/news/",
+        "publisher": "OpenAI",
+        "type": "listing or additional source check",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://www.anthropic.com/news",
+        "publisher": "Anthropic",
+        "type": "listing or additional source check",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://metr.org/blog/",
+        "publisher": "METR",
+        "type": "listing or additional source check",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://developer.nvidia.com/blog/",
+        "publisher": "NVIDIA",
+        "type": "listing or additional source check",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://api-docs.deepseek.com/",
+        "publisher": "DeepSeek",
+        "type": "listing or additional source check",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases",
+        "publisher": "llama.cpp",
+        "type": "listing or additional source check",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://github.com/gufo-org/gufo",
+        "publisher": "Gufo",
+        "type": "listing or additional source check",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://gufo.blog/docs/0.45.0/install",
+        "publisher": "Gufo",
+        "type": "listing or additional source check",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.41116",
+        "publisher": "arXiv",
+        "type": "listing or additional source check",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.41120",
+        "publisher": "arXiv",
+        "type": "listing or additional source check",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "publisher": "Google DeepMind",
+        "type": "first-party policy announcement",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence; publisher independently reviewed accessible primary text or source-indexed/syndicated reporting on Dec 28."
+      },
+      {
+        "url": "https://www.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+        "publisher": "Xinhua",
+        "type": "state news agency legislative report",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence; publisher independently reviewed accessible primary text or source-indexed/syndicated reporting on Dec 28."
+      },
+      {
+        "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/",
+        "publisher": "Reuters",
+        "type": "independent reporting",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://api-docs.deepseek.com/updates/",
+        "publisher": "DeepSeek",
+        "type": "official changelog",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence; publisher independently reviewed accessible primary text or source-indexed/syndicated reporting on Dec 28."
+      },
+      {
+        "url": "https://api-docs.deepseek.com/guides/search/",
+        "publisher": "DeepSeek",
+        "type": "API documentation",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735",
+        "publisher": "llama.cpp maintainers",
+        "type": "release notes",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence; publisher independently reviewed accessible primary text or source-indexed/syndicated reporting on Dec 28."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+        "publisher": "llama.cpp maintainers",
+        "type": "release notes",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence; publisher independently reviewed accessible primary text or source-indexed/syndicated reporting on Dec 28."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.41301",
+        "publisher": "Yan et al. / arXiv",
+        "type": "primary preprint",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence; publisher independently reviewed accessible primary text or source-indexed/syndicated reporting on Dec 28."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.41307",
+        "publisher": "Park et al. / arXiv",
+        "type": "primary preprint",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence; publisher independently reviewed accessible primary text or source-indexed/syndicated reporting on Dec 28."
+      },
+      {
+        "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+        "publisher": "Reuters",
+        "type": "independent reporting",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence; publisher independently reviewed accessible primary text or source-indexed/syndicated reporting on Dec 28."
+      },
+      {
+        "url": "https://arxiv.org/abs/0909.4061",
+        "publisher": "Halko et al. / arXiv",
+        "type": "primary paper",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.utils.extmath.randomized_svd.html",
+        "publisher": "scikit-learn",
+        "type": "implementation documentation",
+        "status": "success",
+        "checked_at": "2026-12-28T14:09:55Z",
+        "method": "Opened public source/listing or accessible full documentation; run-start timestamp. Listing access is not exhaustive coverage. Collector evidence."
+      },
+      {
+        "url": "https://www.investing.com/news/politics-news/trump-says-he-will-let-exportcontrol-bill-become-law-without-his-signature-5104212",
+        "publisher": "Reuters via Investing.com",
+        "type": "syndicated independent reporting",
+        "status": "success",
+        "checked_at": "2026-12-28T14:32:29Z",
+        "method": "Publisher independently verified original Dec 27 statement and distinction from enactment."
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=1",
+        "status": "failed_or_incomplete",
+        "error": "Metadata API inaccessible; sampled individual preprints and category listings instead.",
+        "checked_at": "2026-12-28T14:09:55Z"
+      },
+      {
+        "url": "https://github.com/hazelfjeld/ai-atlas/blob/main/data/daily/sources.json",
+        "status": "failed_or_incomplete",
+        "error": "Path not found; resolved to data/sources.json and data/source-health.json on main.",
+        "checked_at": "2026-12-28T14:09:55Z"
+      },
+      {
+        "url": "https://www.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+        "status": "failed_or_incomplete",
+        "error": "Direct publisher retrieval failed; source-indexed or syndicated evidence reviewed.",
+        "checked_at": "2026-12-28T14:32:29Z"
+      },
+      {
+        "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+        "status": "failed_or_incomplete",
+        "error": "Direct publisher retrieval failed; source-indexed or syndicated evidence reviewed.",
+        "checked_at": "2026-12-28T14:32:29Z"
+      }
+    ]
+  },
+  "tldr": [
+    "DeepMind began rolling out cryptanalysis-specific safeguards, and China's draft AI law entered its first legislative review. DeepSeek documented image retrieval and llama.cpp shipped two inference pre-releases.",
+    "Two research preprints address visual reasoning and inverse-problem derivatives; the US export-control bill update records a changed statement of intent, not confirmed enactment.",
+    "Atlas adds seven concepts, a DeepSeek Search API profile, and an update to the existing llama.cpp profile; these are catalog changes, not additional breaking news."
+  ],
+  "news": [
+    {
+      "id": "ai-news-google-deepmind-gemini-cryptanalysis-safeguards-2026-12-27",
+      "title": "DeepMind begins rolling out cryptanalysis restrictions",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "Safety",
+        "Security"
+      ],
+      "summary": "Google DeepMind says it is deploying safeguards on Gemini Carbon and Neon intended to block requests that weaken established cryptographic protections. It says defensive migration and educational work remain supported.",
+      "why_it_matters": "A concrete example of dual-use model access controls affecting security and mathematical research.",
+      "caveat": "First-party policy description, not a measured demonstration of safeguard effectiveness or evidence of a successful real-world attack. False refusals are possible.",
+      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "canonical_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "publisher": "Google DeepMind",
+      "type": "first-party policy announcement",
+      "publication_date": "2026-12-27",
+      "publication_date_precision": "day; exact initial public posting time not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-27",
+      "discovered_at": "2026-12-28T14:09:55Z",
+      "checked_at": "2026-12-28T14:32:29Z",
+      "review_status": "primary_source_checked",
+      "evidence_type": "first_party_policy_report",
+      "release_status": "rollout_announced",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "publisher": "Google DeepMind",
+          "type": "first-party policy announcement"
+        }
+      ],
+      "source_record_id": "ai-news:google-deepmind:gemini-cryptanalysis-safeguards:2026-12-27",
+      "added_to_atlas_at": "2026-12-28T14:32:29Z"
+    },
+    {
+      "id": "ai-news-china-draft-ai-law-first-review-2026-12-28",
+      "title": "China's comprehensive draft AI law enters legislative review",
+      "category": "governance",
+      "tags": [
+        "AI",
+        "Governance",
+        "Safety"
+      ],
+      "summary": "Xinhua reports that the draft submitted to the legislature contains 81 articles across six chapters, including risk-tiered governance and legal responsibility for safety obligations.",
+      "why_it_matters": "A potential framework for AI development and oversight across sectors.",
+      "caveat": "First reading only, not enacted law; full draft text and implementation details have not been independently examined.",
+      "source_url": "https://www.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+      "canonical_url": "https://www.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+      "publisher": "Xinhua",
+      "type": "state news agency legislative report",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "day; Xinhua displays 10:09:09 local time",
+      "publication_time_utc": null,
+      "event_date": "2026-12-28",
+      "discovered_at": "2026-12-28T14:09:55Z",
+      "checked_at": "2026-12-28T14:32:29Z",
+      "review_status": "publisher_reviewed_state_media_report",
+      "evidence_type": "state_media_legislative_report",
+      "release_status": "draft_under_review",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://www.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+          "publisher": "Xinhua",
+          "type": "state news agency legislative report"
+        },
+        {
+          "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/",
+          "publisher": "Reuters",
+          "type": "independent reporting"
+        }
+      ],
+      "source_record_id": "ai-news:china:draft-ai-law-first-review:2026-12-28",
+      "added_to_atlas_at": "2026-12-28T14:32:29Z"
+    },
+    {
+      "id": "ai-news-deepseek-search-api-image-search-2026-12-25",
+      "title": "DeepSeek adds image-based retrieval to its Search API",
+      "category": "tooling",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Vision",
+        "Retrieval",
+        "API"
+      ],
+      "summary": "The December 25 changelog adds image retrieval using text or a reference image, with optional region selection and textual guidance for image queries.",
+      "why_it_matters": "Agents can retrieve visual evidence through the same search interface they use for text, without building an image index themselves.",
+      "caveat": "Hosted search is not image generation. Retrieval relevance, provenance and endpoint behavior have not been independently tested; query images may contain sensitive information.",
+      "source_url": "https://api-docs.deepseek.com/updates/",
+      "canonical_url": "https://api-docs.deepseek.com/updates/",
+      "publisher": "DeepSeek",
+      "type": "official changelog",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day; exact initial public posting time not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-25",
+      "discovered_at": "2026-12-28T14:09:55Z",
+      "checked_at": "2026-12-28T14:32:29Z",
+      "review_status": "primary_source_checked",
+      "evidence_type": "official_documentation",
+      "release_status": "documented_available",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://api-docs.deepseek.com/updates/",
+          "publisher": "DeepSeek",
+          "type": "official changelog"
+        },
+        {
+          "url": "https://api-docs.deepseek.com/guides/search/",
+          "publisher": "DeepSeek",
+          "type": "API documentation"
+        }
+      ],
+      "source_record_id": "ai-news:deepseek:search-api-image-search:2026-12-25",
+      "added_to_atlas_at": "2026-12-28T14:32:29Z"
+    },
+    {
+      "id": "ai-news-ggml-org-llama-cpp-b13735",
+      "title": "llama.cpp adds a direct top-k candidate path",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Inference"
+      ],
+      "summary": "The b13735 pre-release adds a faster route from logits to top-k candidates when applicable. Its notes report 486 to 105 microseconds per position in a specific Gemma 3 270M sampling test.",
+      "why_it_matters": "Reduces sampling overhead that can become material when running very small models.",
+      "caveat": "Maintainer microbenchmark with k=40 and FP16-rounded logits, not an end-to-end throughput result. Pre-release; no independent run.",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735",
+      "publisher": "llama.cpp maintainers",
+      "type": "release notes",
+      "publication_date": "2026-12-27",
+      "publication_date_precision": "day; exact initial public posting time not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-27",
+      "discovered_at": "2026-12-28T14:09:55Z",
+      "checked_at": "2026-12-28T14:32:29Z",
+      "review_status": "primary_source_checked",
+      "evidence_type": "official_release_notes",
+      "release_status": "pre_release",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735",
+          "publisher": "llama.cpp maintainers",
+          "type": "release notes"
+        }
+      ],
+      "version": "b13735",
+      "source_record_id": "ai-news:ggml-org:llama.cpp:b13735",
+      "added_to_atlas_at": "2026-12-28T14:32:29Z"
+    },
+    {
+      "id": "ai-news-ggml-org-llama-cpp-b13740",
+      "title": "llama.cpp exposes a deterministic oneDNN matmul option",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "ML",
+        "SLM",
+        "LLM",
+        "Inference",
+        "Evaluation"
+      ],
+      "summary": "The b13740 pre-release introduces an environment setting to request deterministic matrix multiplication from oneDNN on the SYCL backend.",
+      "why_it_matters": "Useful for controlled inference comparisons on supported accelerators.",
+      "caveat": "The option requests deterministic matmul only; it does not guarantee bitwise identical outputs across hardware or all kernels. No runtime benchmark performed.",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+      "publisher": "llama.cpp maintainers",
+      "type": "release notes",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "day; exact initial public posting time not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-28",
+      "discovered_at": "2026-12-28T14:09:55Z",
+      "checked_at": "2026-12-28T14:32:29Z",
+      "review_status": "primary_source_checked",
+      "evidence_type": "official_release_notes",
+      "release_status": "pre_release",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+          "publisher": "llama.cpp maintainers",
+          "type": "release notes"
+        }
+      ],
+      "version": "b13740",
+      "source_record_id": "ai-news:ggml-org:llama.cpp:b13740",
+      "added_to_atlas_at": "2026-12-28T14:32:29Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-41301",
+      "title": "MurdokuBench separates visual perception from logical reasoning",
+      "category": "research",
+      "tags": [
+        "AI",
+        "LLM",
+        "Vision",
+        "Evaluation",
+        "Agents"
+      ],
+      "summary": "A benchmark pairs textual and screenshot puzzle interfaces. Across three tested models, reported solve rates were 98.1-98.7% on text versus 47.3-71.0% on screenshots; supplying an accurate description improved selected visual tasks.",
+      "why_it_matters": "Highlights the need to distinguish visual information extraction errors from reasoning failures in computer-use agents.",
+      "caveat": "Preprint; selected puzzles, models and interfaces. Self-generated transcriptions did not show a reliable aggregate improvement in the reported subset.",
+      "source_url": "https://arxiv.org/abs/2612.41301",
+      "canonical_url": "https://arxiv.org/abs/2612.41301",
+      "publisher": "Yan et al. / arXiv",
+      "type": "primary preprint",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "arXiv listing date Dec 25; v1 submitted Dec 24 17:33:01 UTC",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-28T14:09:55Z",
+      "checked_at": "2026-12-28T14:32:29Z",
+      "review_status": "primary_source_checked",
+      "evidence_type": "author_reported_controlled_evaluation",
+      "release_status": "preprint",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41301",
+          "publisher": "Yan et al. / arXiv",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.41301",
+      "version": "v1",
+      "source_record_id": "ai-news:arxiv:2612.41301",
+      "added_to_atlas_at": "2026-12-28T14:32:29Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-41307",
+      "title": "Fisher-informed neural operators target useful inverse-problem derivatives",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL",
+        "Scientific ML",
+        "Optimization"
+      ],
+      "summary": "The authors train a forward-model surrogate to match derivatives along informative directions of a Fisher matrix, using randomized SVD to reduce dimensionality. One Navier-Stokes setting reports 42.8% lower parameter RMSE than an L2-only Fourier neural operator.",
+      "why_it_matters": "Accurate forward predictions alone may not suffice when a model is used inside gradient-based inverse optimization.",
+      "caveat": "Author-reported preprint; results depend on the physical problem, noise assumptions, available derivative supervision and baseline. No replication.",
+      "source_url": "https://arxiv.org/abs/2612.41307",
+      "canonical_url": "https://arxiv.org/abs/2612.41307",
+      "publisher": "Park et al. / arXiv",
+      "type": "primary preprint",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "arXiv listing date Dec 25; v1 submitted Dec 24 17:36:52 UTC",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-28T14:09:55Z",
+      "checked_at": "2026-12-28T14:32:29Z",
+      "review_status": "primary_source_checked",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "catch_up",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41307",
+          "publisher": "Park et al. / arXiv",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.41307",
+      "version": "v1",
+      "source_record_id": "ai-news:arxiv:2612.41307",
+      "added_to_atlas_at": "2026-12-28T14:32:29Z"
+    }
+  ],
+  "technologies": [
+    {
+      "id": "TECH-0312",
+      "title": "DeepSeek Search API",
+      "summary": "A separately callable authenticated search endpoint returning structured web or image results. It accepts text for web or image retrieval and can find visually related results from an input image with optional text guidance or a selected region. The standalone API opened on October 17, 2026; image search was added December 25, 2026.",
+      "category": "technology",
+      "tags": [
+        "AI",
+        "LLM",
+        "Vision",
+        "Retrieval",
+        "Agents"
+      ],
+      "why_it_matters": "A hosted search engine lets a multimodal research agent request public visual references without maintaining its own image corpus or vector index. Its value depends on the returned results and target geography.",
+      "caveat": "Network and provider dependency, account quotas, rights to returned images, query-image privacy, and untrusted retrieved text. Retrieval quality and endpoint availability were not independently tested. This is search, not image synthesis.",
+      "review_status": "atlas_canonical_technology_primary_sources_checked",
+      "release_status": "new_to_atlas_existing_technology",
+      "source_url": "https://api-docs.deepseek.com/updates/",
+      "publication_date": "2026-12-25",
+      "event_date": "2026-12-25",
+      "discovered_at": "2026-12-28T14:09:55Z",
+      "added_to_atlas_at": "2026-12-28T21:29:00Z",
+      "catalog_path": "technology/TECH-0312-deepseek-search-api.html",
+      "source_record_id": "tech-proposal:deepseek:search-api-image-search:2026-12-25"
+    },
+    {
+      "id": "TECH-0148",
+      "title": "llama.cpp — b13735 and b13740 release updates",
+      "summary": "Two prereleases add direct top-k candidate extraction where possible and a SYCL option to request deterministic oneDNN matmul.",
+      "category": "technology",
+      "tags": [
+        "Atlas",
+        "Inference",
+        "SLM",
+        "LLM"
+      ],
+      "why_it_matters": "Potential reduction in sampling overhead and better control of reproducibility experiments on compatible systems.",
+      "caveat": "Prereleases not installed or benchmarked; a deterministic kernel request does not guarantee deterministic generation.",
+      "review_status": "atlas_existing_technology_primary_sources_checked",
+      "release_status": "updated_existing_profile",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+      "publication_date": "2026-12-28",
+      "event_date": null,
+      "discovered_at": "2026-12-28T14:09:55Z",
+      "added_to_atlas_at": "2026-12-28T21:29:00Z",
+      "catalog_path": "technology/TECH-0148-llama-cpp.html",
+      "source_record_id": "tech-proposal:llamacpp:b13735-b13740:2026-12-28"
+    }
+  ],
+  "terms": [
+    {
+      "id": "MLD-1430",
+      "title": "Generative curation",
+      "summary": "A data preparation method in which a generative language model interprets a natural-language quality specification to extract, transform or reject raw documents before pretraining.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "LLM",
+        "Data"
+      ],
+      "why_it_matters": "An LLM extracts article text from raw HTML, removes navigation boilerplate, and rejects a page with no useful content.",
+      "caveat": "A curator can hallucinate, remove useful minority-domain material or retain sensitive or copyrighted text; model filtering is not a license or privacy audit.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/2612.02061",
+      "publication_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "discovered_at": "2026-12-05T14:26:50.239Z",
+      "added_to_atlas_at": "2026-12-28T15:33:25Z",
+      "catalog_path": "terms/MLD-1430-generative-curation.html",
+      "source_record_id": "term-proposal:generative-curation:2026-12-05"
+    },
+    {
+      "id": "MLD-1431",
+      "title": "Human-referenced Grounding Accuracy-Time Efficiency",
+      "summary": "H-GATE is a benchmark metric that jointly scores GUI target-localization correctness and response latency against per-task human reference times, including failed attempts.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "Agents",
+        "Vision",
+        "Evaluation"
+      ],
+      "why_it_matters": "For a single correct target with a 2-second human reference, a 2-second response scores 66.67 while a 6-second response scores 50 under the published formula.",
+      "caveat": "Scores depend on the task set, timing protocol, human references and hardware. They do not establish complete task success or agent safety.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/2611.41659",
+      "publication_date": "2026-11-30",
+      "event_date": "2026-11-30",
+      "discovered_at": "2026-12-05T14:26:50.239Z",
+      "added_to_atlas_at": "2026-12-28T15:33:25Z",
+      "catalog_path": "terms/MLD-1431-human-referenced-grounding-accuracy-time-efficiency.html",
+      "source_record_id": "term-proposal:human-referenced-grounding-accuracy-time-efficiency:2026-12-05"
+    },
+    {
+      "id": "MLD-1432",
+      "title": "Environment Evolution Loop",
+      "summary": "A research method for iteratively improving generated agent-training environments with inexpensive proxy feedback before undertaking costly policy training and downstream evaluation.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "LLM",
+        "Agents"
+      ],
+      "why_it_matters": "An environment-construction agent revises task instructions, reference code and tests, then requires the reference solution to receive full reward and the unchanged workspace to receive zero reward.",
+      "caveat": "The code-structure metrics are proxies, not measured learning value. The authors focus on Python projects; these metrics do not resolve which specific capabilities a task exercises. The public 200-environment release precedes evolution.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/html/2611.21152v2",
+      "publication_date": "2026-11-17",
+      "event_date": "2026-11-17",
+      "discovered_at": "2026-11-20T14:45:29.290Z",
+      "added_to_atlas_at": "2026-12-28T15:33:25Z",
+      "catalog_path": "terms/MLD-1432-environment-evolution-loop.html",
+      "source_record_id": "term-proposal:environment-evolution-loop:2026-11-20"
+    },
+    {
+      "id": "MLD-1433",
+      "title": "Transformer block branching",
+      "summary": "An architecture pattern that runs several independently parameterized sequences of complete Transformer blocks in parallel between shared initial and final layers and fuses their outputs.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "DL",
+        "LLM",
+        "Architecture"
+      ],
+      "why_it_matters": "A shared input stack feeds two independent three-block branches. Normalize and concatenate their outputs and project back to the shared residual width before final blocks.",
+      "caveat": "All tokens visit all branches; it is not sparse expert routing. Actual latency depends on branch grouping, memory traffic and hardware. The cited experiments cover 0.8B–2.1B total-parameter MoE models, not all scales.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/html/2611.19800v1",
+      "publication_date": "2026-11-15",
+      "event_date": "2026-11-15",
+      "discovered_at": "2026-11-20T14:45:29.290Z",
+      "added_to_atlas_at": "2026-12-28T15:33:25Z",
+      "catalog_path": "terms/MLD-1433-transformer-block-branching.html",
+      "source_record_id": "term-proposal:transformer-branching:2026-11-20"
+    },
+    {
+      "id": "MLD-1434",
+      "title": "Randomized singular value decomposition",
+      "summary": "An approximate low-rank matrix factorization that uses random projections to estimate a subspace containing the dominant singular directions, then computes a smaller deterministic SVD.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "ML",
+        "DL",
+        "Mathematics",
+        "Compression"
+      ],
+      "why_it_matters": "Approximate the top 64 singular components of a large weight-update matrix; compare reconstruction error with an exact truncated SVD.",
+      "caveat": "Accuracy depends on spectral decay, oversampling and power iterations; extra passes and orthogonalization cost time and memory. Exact methods may be preferable for small matrices or high target rank.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/0909.4061",
+      "publication_date": "2009-09-22",
+      "event_date": "2009-09-22",
+      "discovered_at": "2026-12-28T14:09:55Z",
+      "added_to_atlas_at": "2026-12-28T19:27:18Z",
+      "catalog_path": "terms/MLD-1434-randomized-singular-value-decomposition.html",
+      "source_record_id": "term-proposal:randomized-svd"
+    },
+    {
+      "id": "MLD-1435",
+      "title": "Fisher-informed neural operator",
+      "summary": "A derivative-supervised neural surrogate for inverse problems that learns forward-model sensitivity along dominant Fisher-information directions rather than every input direction.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "DL",
+        "Scientific ML",
+        "Optimization"
+      ],
+      "why_it_matters": "Infer unknown fluid-flow parameters from observations with a learned forward surrogate; supervise its directional derivatives during training so its inversion gradients better reflect the numerical model.",
+      "caveat": "Depends on the observation operator, noise model, parameter distribution and retained rank; truncated directions can miss important sensitivities. Preprint results are not a universal performance guarantee.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/2612.41307",
+      "publication_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-28T14:09:55Z",
+      "added_to_atlas_at": "2026-12-28T19:27:18Z",
+      "catalog_path": "terms/MLD-1435-fisher-informed-neural-operator.html",
+      "source_record_id": "term-proposal:fisher-informed-neural-operator:2612.41307"
+    },
+    {
+      "id": "MLD-1436",
+      "title": "Joint task success",
+      "summary": "A session-level binary evaluation metric in μ-Bench that requires all participants’ task goals, privacy boundaries and specified terminal states to hold together.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "LLM",
+        "Audio",
+        "Evaluation"
+      ],
+      "why_it_matters": "A shared voice assistant must complete both users’ authorized requests without disclosing either user’s private information or leaving an incorrect terminal state.",
+      "caveat": "Benchmark-specific operational definition; success depends on scenario contracts and reliable evaluation. Pure JTS additionally rules out unauthorized tool calls. A binary score alone does not identify which constraint failed.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas",
+      "source_url": "https://arxiv.org/abs/2611.34920",
+      "publication_date": "2026-11-25",
+      "event_date": "2026-11-25",
+      "discovered_at": "2026-11-26T14:28:23Z",
+      "added_to_atlas_at": "2026-12-29T02:29:00Z",
+      "catalog_path": "terms/MLD-1436-joint-task-success.html",
+      "source_record_id": "term-proposal:joint-task-success:2026-11-26"
+    }
+  ],
+  "site_changes": [],
+  "corrections": [
+    {
+      "id": "update-ai-news-us-senate-export-controls-modernization-2026-12-20-2026-12-27",
+      "title": "Trump reverses stated intent to sign advanced-chip export bill",
+      "category": "governance",
+      "tags": [
+        "AI",
+        "Hardware",
+        "Governance"
+      ],
+      "summary": "Reuters reports that on December 27 the president said he would let the bill become law without signing it, reversing his December 24 statement.",
+      "why_it_matters": "Updates the existing Senate passage and subsequent presidential-intent record, not a separate enactment.",
+      "caveat": "Reported intention only; enactment, final statutory text and implementation remain to be verified.",
+      "source_url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "canonical_url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "publisher": "Reuters",
+      "type": "independent reporting",
+      "publication_date": "2026-12-27",
+      "publication_date_precision": "day; exact initial public posting time not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-27",
+      "discovered_at": "2026-12-28T14:09:55Z",
+      "checked_at": "2026-12-28T14:32:29Z",
+      "review_status": "publisher_reviewed_independent_material_update",
+      "evidence_type": "independent_report_of_public_statement",
+      "release_status": "independent reporting",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+          "publisher": "Reuters",
+          "type": "independent reporting"
+        },
+        {
+          "url": "https://www.investing.com/news/politics-news/trump-says-he-will-let-exportcontrol-bill-become-law-without-his-signature-5104212",
+          "publisher": "Reuters via Investing.com",
+          "type": "syndicated independent reporting"
+        }
+      ],
+      "correction_type": "material_update_not_retraction",
+      "target_id": "ai-news-us-senate-export-controls-modernization-2026-12-20",
+      "original_id": "ai-news:us-senate:export-controls-modernization:2026-12-20",
+      "update_of": "ai-news:us-senate:export-controls-modernization:2026-12-20",
+      "original_edition_date": "2026-12-21",
+      "source_record_id": "update:ai-news:us-senate:export-controls-modernization:2026-12-20:2026-12-27",
+      "added_to_atlas_at": "2026-12-28T14:32:29Z"
+    }
+  ]
+}

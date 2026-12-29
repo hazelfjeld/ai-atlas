@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 312,
-    "terms": 1435,
+    "terms": 1436,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -908,6 +908,13 @@
         "sha256": "54f3ae0f3a1427c9a2b5be6178e4a93b217fa7d656e1dbade60f7cf259f3acb1",
         "kind": "terms",
         "count": 2
+      },
+      {
+        "path": "data/terms-101.json",
+        "bytes": 1324,
+        "sha256": "742d19a2b80eb7c5cce2939b9f7327e2a38e736ca46d5d5fc5bfad038af1ac1c",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -919,8 +926,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 74779,
-      "sha256": "616f226245a56110740e5b202d9be00e8d9354cacb33d8dadbf21afbd332341b"
+      "bytes": 75129,
+      "sha256": "37c5bff8188f6684af92278bc06e754650edd381c72249049d6568a90a4b49e0"
     },
     {
       "path": "data/technology-sources.json",
@@ -975,10 +982,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1435,
-    "linked_term_count": 1435,
-    "detailed_page_count": 148,
-    "editorially_reviewed_guide_count": 148,
+    "imported_term_count": 1436,
+    "linked_term_count": 1436,
+    "detailed_page_count": 149,
+    "editorially_reviewed_guide_count": 149,
     "reviewed_on": "2026-12-28",
     "page_manifest": "terms/manifest.json"
   },
@@ -1711,6 +1718,13 @@
         "date_added": "2026-12-28",
         "source_checked_on": "2026-12-28",
         "review_scope": "Original collector SHA-256 and UTF-8 byte count matched; full catalog alias audit and primary source review; pending production verification. No independent replication."
+      },
+      {
+        "id": "MLD-1436",
+        "source_proposal_id": "term-proposal:joint-task-success:2026-11-26",
+        "date_added": "2026-12-28",
+        "source_checked_on": "2026-12-28",
+        "review_scope": "Original collector SHA-256 and 43,060 UTF-8 bytes independently matched; all 1,435 canonical names and aliases screened. Primary \u03bc-Bench abstract and evaluation protocol checked. Pending production verification."
       }
     ]
   }
