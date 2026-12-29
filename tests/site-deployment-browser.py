@@ -4605,6 +4605,38 @@ with sync_playwright() as p:
                         route.split('.')[0].replace('/', '-') + '-' + theme + '.png')),
                         full_page=False)
 
+                # The separately inserted Calculators destination belongs to the
+                # same rail and must not restore the old selected-looking hover.
+                calculator = page.locator(root + ' .calculator-rail-link')
+                expect(calculator).to_have_count(1)
+                calculator.hover()
+                check(f'{route} {theme} {width} calculator hover distinct from current',
+                      page.evaluate("""(rootSelector) => {
+                          const rail = document.querySelector(rootSelector);
+                          const utility = rail.querySelector('.calculator-rail-link');
+                          const selected = rail.querySelector('a[aria-current]');
+                          if (!utility || !selected || utility === selected || !utility.matches(':hover')) return false;
+                          const hover = getComputedStyle(utility), active = getComputedStyle(selected);
+                          return hover.backgroundColor === 'rgba(0, 0, 0, 0)'
+                              && hover.textDecorationLine.includes('underline')
+                              && active.backgroundColor !== hover.backgroundColor;
+                      }""", root))
+                if width == 1280:
+                    page.screenshot(path=str(out / ('calculator-rail-hover-' +
+                        route.split('.')[0] + '-' + theme + '.png')), full_page=False)
+                if route == 'whats-new.html':
+                    calculator.click()
+                    page.wait_for_url('**/calculators.html')
+                    active_calculator = page.locator('.site-chrome .calculator-rail-link')
+                    expect(active_calculator).to_have_attribute('aria-current', 'page')
+                    active_calculator.hover()
+                    check(f'Calculators stays visibly current {theme} {width}',
+                          active_calculator.evaluate("""el => {
+                              const style = getComputedStyle(el);
+                              return style.backgroundColor !== 'rgba(0, 0, 0, 0)'
+                                  && !style.textDecorationLine.includes('underline');
+                          }"""))
+
     # The secondary disclosure must distinguish a hovered destination from the
     # selected section just as the primary rail does. Test actual native and
     # hash-routed destinations, not an artificial second current marker.
@@ -4680,6 +4712,18 @@ with sync_playwright() as p:
                           and hover_state['fill'] == 'rgba(0, 0, 0, 0)'
                           and 'underline' in hover_state['decoration']
                           and current_fill != hover_state['fill'])
+                    # The calculator link is nested outside the other primary
+                    # anchors, but must use the identical mobile interaction.
+                    utility = menu.locator('.calculator-mobile-link')
+                    expect(utility).to_have_count(1)
+                    utility.hover()
+                    check('Mobile calculator hover distinct from current ' + label,
+                          utility.evaluate("""el => {
+                              const style = getComputedStyle(el);
+                              return el.matches(':hover') && !el.hasAttribute('aria-current')
+                                  && style.backgroundColor === 'rgba(0, 0, 0, 0)'
+                                  && style.textDecorationLine.includes('underline');
+                          }""") and current_fill != 'rgba(0, 0, 0, 0)')
             context.close()
 
     # Exercise a real Discover -> archive -> About transition at tablet size.
