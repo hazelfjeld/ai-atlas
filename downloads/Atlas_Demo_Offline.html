@@ -271,13 +271,11 @@ body{font-size:15px;line-height:1.6}h1,h2,h3{color:var(--ink)}a{text-underline-o
 .term-shell a{color:var(--accent)}
 
 /* Discover: show the community invitation above the feed, not deep in the rail. */
-.discover-community{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin:-8px 0 20px;padding:12px 16px;border:1px solid var(--line);border-radius:9px;background:var(--accent-soft)}
+.discover-community{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin:-8px 0 20px;min-width:0}
 .discover-community div{display:flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap;min-width:0}
-.discover-community strong{font-size:13px;font-weight:700;color:var(--ink)}
-.discover-community span{font-size:12px;line-height:1.5;color:var(--muted)}
-.discover-community a{display:inline-flex;align-items:center;min-height:44px;font-size:13px;font-weight:700;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
-.discover-community a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-@media(max-width:650px){.discover-community{margin:-6px 0 17px;padding:10px 14px;gap:3px}.discover-community div{display:block;flex-basis:100%}.discover-community strong,.discover-community span{display:block}.discover-community span{margin-top:2px}.discover-community a{min-height:44px}}
+.discover-community strong{font-weight:700}
+.discover-community a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:underline}
+@media(max-width:650px){.discover-community{margin:-6px 0 17px;gap:3px}.discover-community div{display:block;flex-basis:100%}.discover-community strong,.discover-community span{display:block}.discover-community span{margin-top:2px}.discover-community a{min-height:44px}}
 </style><style>/* Native controls and scrollbars must follow the live theme, including after a toggle. */
 :root[data-theme="light"]{color-scheme:light}
 :root[data-theme="dark"]{color-scheme:dark}
@@ -1407,16 +1405,17 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
 
 
 /* atlas-shared-evidence-callouts:begin */
-/* The same evidence-first note component across Research, Technology,
-   Playbooks, editorial reviews, dated news and the static reference directories.
-   Preserve existing text, real links and page-specific spacing while
-   replacing light-only tan boxes and isolated border treatments. */
+/* One contextual callout surface for Discover community information and
+   Research, Technology, Playbooks, editorial, news and reference notices.
+   The content and layout of each notice remain independent; shared reading
+   typography, padding, borders and link focus belong to this component. */
 :is(.shell .notice,
     .tech-shell .tech-warning,
     .playbook-shell .playbook-note,
     .review-shell .review-callout,
     .site-info-callout,
     .term-shell .notice,
+    .app-shell .discover-community,
     #record-dialog .record-evidence-notice){
   background:var(--accent-soft,var(--soft,#e9eee7));
   color:var(--ink,#18211e);
@@ -1434,6 +1433,7 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
     .review-shell .review-callout,
     .site-info-callout,
     .term-shell .notice,
+    .app-shell .discover-community,
     #record-dialog .record-evidence-notice) a{
   color:var(--atlas-info-accent);
   white-space:normal;
@@ -1446,6 +1446,7 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
     .review-shell .review-callout,
     .site-info-callout,
     .term-shell .notice,
+    .app-shell .discover-community,
     #record-dialog .record-evidence-notice) a:focus-visible{
   outline:3px solid var(--orange,#b76d32);
   outline-offset:3px;
@@ -1457,6 +1458,7 @@ html.atlas-enhanced #main:has(> #page:empty) > #catalog-loading{
       .review-shell .review-callout,
       .site-info-callout,
       .term-shell .notice,
+    .app-shell .discover-community,
     #record-dialog .record-evidence-notice){padding:14px 16px}
 }
 /* Long evidence belongs in the scrollable reading body, not a sticky badge. */
