@@ -1769,5 +1769,12 @@
     "url": "https://arxiv.org/abs/2612.41307",
     "kind": "Primary research preprint",
     "review_status": "Abstract and full-text methods reviewed 2026-12-28; not independently replicated"
+  },
+  {
+    "id": "JTS-MUBENCH-LIN-2026",
+    "title": "Lin et al.: μ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+    "url": "https://arxiv.org/abs/2611.34920",
+    "kind": "Primary research preprint",
+    "review_status": "Abstract and evaluation protocol reviewed 2026-12-28; not independently replicated"
   }
 ]

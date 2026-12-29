@@ -201,7 +201,7 @@
   },
   "MLD-0041": {
     "path": "terms/MLD-0041-agent-evaluation.html",
-    "sha256": "745e7320b45befa4ee6f92b3d2c57c471495d288039e64269604d853c0e9b2e4",
+    "sha256": "41792a8fd5687c1b03e51ec87bd6e286202cd52a1c32ca71c3aaf37a6279e5be",
     "expanded": true
   },
   "MLD-0042": {
@@ -546,7 +546,7 @@
   },
   "MLD-0110": {
     "path": "terms/MLD-0110-benchmark.html",
-    "sha256": "77ef1bc759a5deddf3674169d13dd646095f611b45981aa76daae284deaf14bf",
+    "sha256": "379090e3787aa1985339248a23772037b3f9284b6d2c91196aa99b3d235d63bb",
     "expanded": true
   },
   "MLD-0111": {
@@ -7172,6 +7172,11 @@
   "MLD-1435": {
     "path": "terms/MLD-1435-fisher-informed-neural-operator.html",
     "sha256": "6f5220733ed008d53379c9d6fa9fccf59466726d86fcd41727227bddb4706e6b",
+    "expanded": true
+  },
+  "MLD-1436": {
+    "path": "terms/MLD-1436-joint-task-success.html",
+    "sha256": "d232e7d24aea81ee53fb27879f0586f43017347fc2f3e06d4a4a816a8ea1f636",
     "expanded": true
   }
 }

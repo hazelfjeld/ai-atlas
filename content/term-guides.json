@@ -6993,5 +6993,40 @@
         "https://arxiv.org/html/2612.41307v1"
       ]
     ]
+  },
+  "MLD-1436": {
+    "reviewed_on": "2026-12-28",
+    "prerequisites": [
+      "MLD-0041",
+      "MLD-0110"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "Define a contract for each session: each participant’s required task outcomes, the privacy constraints and the required terminal state. Score the session as one only if all required predicates pass; otherwise score zero. Average these binary outcomes over evaluated sessions. The μ-Bench protocol combines evidence-based semantic review with deterministic checks. Pure JTS adds the requirement that no unauthorized tool call occurred."
+      ],
+      [
+        "When to use it",
+        "Use an all-constraints metric for shared assistants where one participant’s success cannot compensate for a privacy breach or an unmet obligation to another participant. Compare with per-user completion rates and the attribution, threading and coordination diagnostics rather than treating one number as a complete safety evaluation."
+      ],
+      [
+        "Worked example",
+        "Imagine ten two-user sessions. Both users complete their authorized goals in eight, but one of those eight exposes private information and another ends in the wrong state. Joint task success is 6/10 = 60%. If one of the six successful sessions also included an unauthorized tool call, Pure JTS is 5/10 = 50%. These are illustrative numbers, not reported benchmark results."
+      ],
+      [
+        "Tradeoffs and checks",
+        "Binary scoring is strict and easy to interpret but conceals partial progress and failure severity. Define permissions before evaluation, inspect transcript and tool traces, and audit ambiguous semantic judgments. Report scenario mix and group size; more required conditions can make scores harder to compare. The paper’s results depend on its simulator, contracts and judge protocol, and are not independently replicated."
+      ]
+    ],
+    "citations": [
+      [
+        "Lin et al., μ-Bench, abstract and evaluation protocol",
+        "https://arxiv.org/abs/2611.34920"
+      ],
+      [
+        "Full-text methods, §3.4 and Appendix B",
+        "https://arxiv.org/html/2611.34920v1"
+      ]
+    ]
   }
 }

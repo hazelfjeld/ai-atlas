@@ -1,0 +1,13 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto'),C=require('../core.js'),D=require('../daily-core.js');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+test('JTS is one canonical benchmark-specific term with searchable alias and reciprocal prerequisites',()=>{
+ const p=read('publication.json'),all=p.extensions.terms.flatMap(f=>read(f.path)),t=all.find(t=>t.id==='MLD-1436');assert.equal(all.length,p.published_counts.terms);assert.equal(new Set(all.map(t=>t.id)).size,all.length);
+ for(const n of [t.term,...t.aliases]){assert.equal(all.filter(r=>[r.term,...r.aliases].some(x=>C.normalize(x)===C.normalize(n))).length,1);assert.ok(C.matches(t,n));}
+ const m=read('terms/manifest.json'),g=read('content/term-guides.json')[t.id];assert.ok(m[t.id].expanded);assert.equal(hash(m[t.id].path),m[t.id].sha256);const html=fs.readFileSync(m[t.id].path,'utf8');assert.ok(html.includes('Pure JTS'));assert.ok(html.includes('https://arxiv.org/html/2611.34920v1'));for(const id of g.prerequisites){assert.ok(html.includes(m[id].path.split('/').pop()));assert.ok(fs.readFileSync(m[id].path,'utf8').includes(m[t.id].path.split('/').pop()));}assert.ok(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8').includes(t.id));
+});
+test('Revision 5 only appends the approved November 26 term and does not advance the verified clock',()=>{
+ const ix=D.validateIndex(read('data/daily/index.json')),a=ix.editions.find(x=>x.path==='data/daily/editions/2026-12-28-v4.json'),b=ix.editions.find(x=>x.path==='data/daily/editions/2026-12-28-v5.json');assert.equal(hash(a.path),'8b725bb48faad9b1bac6bdb0439a1dfb4bf5e4ab736ddffc1b516b59a98dc943');assert.equal(hash(b.path),b.sha256);assert.equal(fs.statSync(b.path).size,b.bytes);
+ const old=read(a.path),next=D.validateEdition(read(b.path),b);for(const k of ['news','technologies','site_changes','corrections','coverage'])assert.deepEqual(next[k],old[k]);assert.deepEqual(next.terms.slice(0,-1),old.terms);assert.equal(next.terms.at(-1).id,'MLD-1436');
+ const l=read('data/daily/published-batches.json').receipts,r=l.find(x=>x.batch_id==='catalog-publication-20261228-joint-task-success'),s=l.find(x=>x.batch_id===r.source_batch_id);assert.equal(r.source_batch_sha256,s.source_batch_sha256);assert.equal(r.source_batch_bytes,43060);assert.deepEqual(r.accepted_news_ids,[]);assert.deepEqual(r.accepted_term_ids,['MLD-1436']);assert.equal(l.filter(x=>x.resolved_catalog_proposal_ids?.includes(next.terms.at(-1).source_record_id)).length,1);if(!r.production_verified_at&&ix.editions.at(-1).path===b.path)assert.equal(ix.last_successful_publish_at,'2026-12-29T01:23:00Z');
+});
