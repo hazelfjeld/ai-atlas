@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-29",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-29T10:29:16Z",
+  "coverage": {
+    "start": "2026-12-29T10:29:16Z",
+    "end": "2026-12-29T10:29:16Z",
+    "status": "partial",
+    "note": "Atlas-only catalog integration from the November 16 deferred queue. No December 29 news collection was performed; the separate collector remains responsible for news coverage. No news is not evidence of no developments.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/2611.15118",
+        "publisher": "Zeng et al. / arXiv",
+        "type": "primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-29T10:29:16Z",
+        "method": "Abstract and publication metadata opened; controlled findings not independently replicated."
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+        "publisher": "Microsoft Research",
+        "type": "first-party security research",
+        "status": "success",
+        "checked_at": "2026-12-29T10:29:16Z",
+        "method": "First-party explanation and defensive guidance reviewed."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds Weight-space backdoor, an established checkpoint-integrity security concept with defensive checks and an illustrative example.",
+    "This is a catalog-only integration from a previously deferred proposal, not a new news collection."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1438",
+      "title": "Weight-space backdoor",
+      "summary": "A conditional hidden behavior deliberately implanted through unauthorized changes to a model's stored parameters, potentially leaving normal behavior and routine evaluations intact.",
+      "category": "security",
+      "tags": [
+        "Atlas",
+        "ML",
+        "DL",
+        "LLM",
+        "Security",
+        "Safety",
+        "Agents"
+      ],
+      "why_it_matters": "Connects hidden conditional model behavior to artifact provenance and independent authorization controls.",
+      "caveat": "A controlled demonstration of conditional behavior is not evidence of real-world compromise rates. A matching hash establishes byte identity with a reference, not that the reference itself is safe.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas_existing_concept",
+      "source_url": "https://arxiv.org/abs/2611.15118",
+      "publication_date": "2026-11-11",
+      "event_date": "2026-11-10",
+      "discovered_at": "2026-11-16T14:17:06.808Z",
+      "added_to_atlas_at": "2026-12-29T10:29:16Z",
+      "catalog_path": "terms/MLD-1438-weight-space-backdoor.html",
+      "source_record_id": "term-proposal:weight-space-backdoor:2026-11-16"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

@@ -5696,6 +5696,14 @@ with sync_playwright() as p:
                     check('Matched reading origin '+route+' '+scheme+' '+str(width),
                           abs(origin-discover_origin)<=2
                           and lead_page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
+                if route in ('technologies.html','playbooks.html'):
+                    note_selector = '.tech-warning' if route == 'technologies.html' else '.playbook-note'
+                    gap = paragraph.evaluate("""(el, selector) => {
+                        const note=document.querySelector(selector);
+                        return note.getBoundingClientRect().top-el.getBoundingClientRect().bottom;
+                    }""", note_selector)
+                    check('Shared collection evidence gap '+route+' '+scheme+' '+str(width)+' '+str(gap),
+                          abs(gap-24)<=1)
                 if width in (390,1280) or route in ('technologies.html','playbooks.html'):
                     lead_page.screenshot(path=str(out/('intro-'+route.split('.')[0]+'-'+scheme+'-'+str(width)+'.png')))
         # On phones, the archive and Catalog Review must share the same

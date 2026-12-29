@@ -1323,6 +1323,19 @@ main .discover-heading + p,
 .page-head > div:first-child{min-width:0}
 .page-head > div:first-child > p{margin-top:16px}
 .page-head h1{overflow-wrap:break-word}
+/* Collection landings previously stacked local hero padding, paragraph
+   margins and warning margins independently. Own the complete lead-to-evidence
+   transition in one shared rule; do not change the top inset or card grids. */
+:is(.tech-shell > main > .tech-hero,
+    .playbook-shell > main > .playbook-hero){
+  display:flow-root;
+  padding-block-end:0;
+  margin-block-end:0;
+}
+:is(.tech-shell > main > .tech-hero,
+    .playbook-shell > main > .playbook-hero) > p:last-child{margin-block-end:0}
+:is(.tech-shell > main > .tech-warning,
+    .playbook-shell > main > .playbook-note){margin-block:24px 20px}
 /* atlas-shared-introduction-copy:end */
 
 
@@ -1587,7 +1600,7 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
     content:attr(data-atlas-catalog-count);
   }
   /* atlas-native-count-content:begin */
-  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/dictionary'],[href='../index.html#/dictionary'])::after{content:"1,437" / "";}
+  :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/dictionary'],[href='../index.html#/dictionary'])::after{content:"1,438" / "";}
   :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/technologies'],[href='../index.html#/technologies'])::after{content:"312" / "";}
   :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/safety'],[href='../index.html#/safety'])::after{content:"10" / "";}
   :is(.site-chrome .site-chrome__links,.site-chrome .site-chrome__more-links) a:not([data-atlas-catalog-count]):is([href='index.html#/papers'],[href='../index.html#/papers'])::after{content:"30" / "";}

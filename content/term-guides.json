@@ -7063,5 +7063,41 @@
         "https://arxiv.org/html/2611.34762v2"
       ]
     ]
+  },
+  "MLD-1438": {
+    "reviewed_on": "2026-12-29",
+    "prerequisites": [
+      "MLD-0085",
+      "MLD-1129",
+      "MLD-0270"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "A weight-space backdoor changes the model artifact itself rather than only manipulating a prompt at inference time. An implanted condition can alter behavior while leaving many ordinary outputs unchanged. The Lazarus preprint studies one example involving model-internal modifications without full retraining. The security concern is checkpoint integrity, not a claim that every model edit is malicious."
+      ],
+      [
+        "When to use this distinction",
+        "Use this threat model when reviewing imported or internally distributed checkpoints, model merges, adapters, and agents with consequential tool access. Separate the trusted model artifact, the surrounding runtime, and authorization policy. A prompt-only defense cannot establish that the underlying checkpoint is trustworthy."
+      ],
+      [
+        "Worked example",
+        "Imagine a sandboxed audit compares a known checkpoint with a candidate from the same declared release. Ordinary prompts produce similar outputs, but a test condition causes the candidate to emit an unexpected harmless marker. The audit should investigate the artifact and its lineage, not infer a universal attack rate from this illustrative result."
+      ],
+      [
+        "Tradeoffs and defensive checks",
+        "Verify signed releases or hashes against trusted references, retain provenance for authorized transformations, and investigate unexpected changes. Red-team within an isolated test environment and restrict agent permissions independently of model behavior. Audits may miss a hidden condition, and integrity checks cannot prove that the original publisher's checkpoint is safe. The cited controlled experiments are not independently replicated here."
+      ]
+    ],
+    "citations": [
+      [
+        "Zeng et al., Lazarus research preprint and reported evaluation",
+        "https://arxiv.org/abs/2611.15118"
+      ],
+      [
+        "Microsoft Research, first-party security explanation and defensive guidance",
+        "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/"
+      ]
+    ]
   }
 }

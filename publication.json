@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 312,
-    "terms": 1437,
+    "terms": 1438,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -922,6 +922,13 @@
         "sha256": "c61ab8f53a749f4285de66210417175291cd2ff953b4efcd603f213539dfc948",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-103.json",
+        "bytes": 1550,
+        "sha256": "56e34b619a0028b709619e7275c94f23d240d5c3b7396575f025c852b28da98f",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -933,8 +940,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 75500,
-      "sha256": "64fd191d5e42b33a5bf939050e8952b0bf869d188616af6e9188e9bb30cd1141"
+      "bytes": 76293,
+      "sha256": "9aa0057ed5b6be0ee67d8dd3793f6498f36ff85e03b1ff133e477b11612c1dcd"
     },
     {
       "path": "data/technology-sources.json",
@@ -989,11 +996,11 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1437,
-    "linked_term_count": 1437,
-    "detailed_page_count": 150,
-    "editorially_reviewed_guide_count": 150,
-    "reviewed_on": "2026-12-28",
+    "imported_term_count": 1438,
+    "linked_term_count": 1438,
+    "detailed_page_count": 151,
+    "editorially_reviewed_guide_count": 151,
+    "reviewed_on": "2026-12-29",
     "page_manifest": "terms/manifest.json"
   },
   "legacy_imports": [
@@ -1739,6 +1746,13 @@
         "date_added": "2026-12-28",
         "source_checked_on": "2026-12-28",
         "review_scope": "Original collector SHA-256 and 43,060 UTF-8 bytes independently matched; canonical names and aliases screened; revised primary preprint and methods reviewed. Pending production verification."
+      },
+      {
+        "id": "MLD-1438",
+        "source_proposal_id": "term-proposal:weight-space-backdoor:2026-11-16",
+        "date_added": "2026-12-29",
+        "source_checked_on": "2026-12-29",
+        "review_scope": "Original collector SHA-256 and UTF-8 byte count matched; all canonical names and aliases screened. Primary preprint abstract and first-party security report reviewed. Controlled results not independently replicated; pending production verification."
       }
     ]
   }

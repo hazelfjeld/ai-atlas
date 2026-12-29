@@ -1783,5 +1783,19 @@
     "url": "https://arxiv.org/abs/2611.34762",
     "kind": "Primary research preprint",
     "review_status": "Abstract and v2 methods reviewed 2026-12-28; not independently replicated"
+  },
+  {
+    "id": "LAZARUS-ZENG-2026",
+    "title": "Zeng et al.: Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
+    "url": "https://arxiv.org/abs/2611.15118",
+    "kind": "Primary research preprint",
+    "review_status": "Abstract and publication metadata reviewed 2026-12-29; controlled demonstration, not independently replicated."
+  },
+  {
+    "id": "LAZARUS-MSR-2026",
+    "title": "Microsoft Research: Lazarus threat model and mitigation guidance",
+    "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+    "kind": "First-party security research",
+    "review_status": "First-party November 10 report reviewed 2026-12-29; defensive recommendations and evidence boundaries checked."
   }
 ]
