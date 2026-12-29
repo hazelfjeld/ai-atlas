@@ -1747,7 +1747,8 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
   :is(#navigation > .site-chrome__links a.nav-link,
       .site-chrome .site-chrome__links a,
       #navigation > details.nav-more .nav-more-links a.nav-link,
-      nav.site-chrome > details.site-chrome__more .site-chrome__more-links a):hover:not([aria-current]):not(.active){
+      nav.site-chrome > details.site-chrome__more .site-chrome__more-links a,
+      :is(#sidebar,nav.site-chrome) .calculator-nav-entry > a.calculator-rail-link):hover:not([aria-current]):not(.active){
     background:transparent!important;
     color:#fff!important;
     text-decoration:underline!important;
@@ -2916,9 +2917,7 @@ body:has(> .site-chrome.demo-site-chrome) > main > .quick-intro > p:not([class])
   min-height:44px;padding:11px 12px!important;border-radius:8px;font-size:13px!important;font-weight:540;line-height:1.55;box-sizing:border-box
 }
 :is(.site-chrome,#sidebar) .calculator-nav-entry > a.calculator-rail-link svg{flex:0 0 17px;width:17px;height:17px}
-:is(.site-chrome,#sidebar) .calculator-nav-entry > a.calculator-rail-link:hover{color:#fff!important;background:#ffffff0c!important}
 :is(.site-chrome,#sidebar) .calculator-nav-entry > a.calculator-rail-link[aria-current]{color:#fff!important;background:#ffffff13!important}
-:is(.site-chrome,#sidebar) .calculator-nav-entry > a.calculator-rail-link:focus-visible{outline:3px solid #edba87;outline-offset:2px}
 .site-mobile-chrome__menu .calculator-nav-entry > a.calculator-mobile-link{width:100%;box-sizing:border-box}
 
 /* atlas-forced-current-navigation:begin */
