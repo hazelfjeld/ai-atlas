@@ -1605,19 +1605,29 @@ main .discover-heading + p,
 .page-head > div:first-child{min-width:0}
 .page-head > div:first-child > p{margin-top:16px}
 .page-head h1{overflow-wrap:break-word}
-/* Collection landings previously stacked local hero padding, paragraph
-   margins and warning margins independently. Own the complete lead-to-evidence
-   transition in one shared rule; do not change the top inset or card grids. */
+/* One introduction-to-content transition for collections and reference desks.
+   Reference headers formerly stacked the lead margin, 28px divider padding,
+   and a separate 24–26px section margin. Keep their reading divider midway
+   through the same 24px gap used by Technology and Playbooks. */
+:root{--atlas-intro-content-gap:24px}
 :is(.tech-shell > main > .tech-hero,
-    .playbook-shell > main > .playbook-hero){
+    .playbook-shell > main > .playbook-hero,
+    .term-shell > header.hero:has(> p:not(.eyebrow))){
   display:flow-root;
   padding-block-end:0;
   margin-block-end:0;
 }
 :is(.tech-shell > main > .tech-hero,
-    .playbook-shell > main > .playbook-hero) > p:last-child{margin-block-end:0}
+    .playbook-shell > main > .playbook-hero,
+    .term-shell > header.hero:has(> p:not(.eyebrow))) > p:last-child{margin-block-end:0}
 :is(.tech-shell > main > .tech-warning,
-    .playbook-shell > main > .playbook-note){margin-block:24px 20px}
+    .playbook-shell > main > .playbook-note){margin-block:var(--atlas-intro-content-gap) 20px}
+.term-shell > header.hero:has(> p:not(.eyebrow)){
+  padding-block-end:calc(var(--atlas-intro-content-gap) / 2 - 1px);
+}
+.term-shell > header.hero:has(> p:not(.eyebrow)) + :is(.notice,.profile-section,.detail-block,.reference-grid){
+  margin-block-start:calc(var(--atlas-intro-content-gap) / 2);
+}
 /* atlas-shared-introduction-copy:end */
 
 

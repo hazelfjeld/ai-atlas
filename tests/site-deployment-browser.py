@@ -5046,6 +5046,14 @@ with sync_playwright() as p:
             for width in (320, 390, 768, 1280):
                 reference_nav.set_viewport_size({'width':width, 'height':844})
                 reference_nav.goto(base + route)
+                if route in ('terms/index.html', 'terms/MLD-0001-a-b-test.html',
+                             'technology/index.html', 'technology/TECH-0216-pytorch.html'):
+                    gap = reference_nav.locator('main > header.hero').evaluate("""el => {
+                        const lead = el.querySelector(':scope > p:not(.eyebrow)');
+                        return el.nextElementSibling.getBoundingClientRect().top - lead.getBoundingClientRect().bottom;
+                    }""")
+                    check('Shared reference introduction gap '+route+' '+theme+' '+str(width)+' '+str(gap),
+                          abs(gap-24)<=1 and reference_nav.evaluate('document.documentElement.scrollWidth <= innerWidth'))
                 rail = reference_nav.locator('nav.site-chrome')
                 more = rail.locator('details.site-chrome__more')
                 mobile = reference_nav.locator('#directory-mobile-nav')
@@ -5649,6 +5657,7 @@ with sync_playwright() as p:
         ('whats-new.html', '.shell > main > header .lead'),
         ('catalog-review.html', '.shell > main > header > p.lead'),
         ('hardware-review.html', '.review-shell > header > p.lead'),
+        ('about.html', '.term-shell > header.hero > p.lead'),
     )
     for scheme in ('light','dark'):
         lead_context = browser.new_context(java_script_enabled=False, color_scheme=scheme)
@@ -5720,6 +5729,10 @@ with sync_playwright() as p:
                     }""", note_selector)
                     check('Shared collection evidence gap '+route+' '+scheme+' '+str(width)+' '+str(gap),
                           abs(gap-24)<=1)
+                if route == 'about.html':
+                    gap = paragraph.evaluate("""el => el.parentElement.nextElementSibling.getBoundingClientRect().top - el.getBoundingClientRect().bottom""")
+                    check('Shared reference introduction gap '+route+' '+scheme+' '+str(width)+' '+str(gap),
+                          abs(gap-24)<=1 and lead_page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
                 if width in (390,1280) or route in ('technologies.html','playbooks.html'):
                     lead_page.screenshot(path=str(out/('intro-'+route.split('.')[0]+'-'+scheme+'-'+str(width)+'.png')))
         # On phones, the archive and Catalog Review must share the same
@@ -6318,14 +6331,29 @@ with sync_playwright() as p:
                 expect(section).to_be_visible()
                 subsection = section.locator('h2').first
                 expect(subsection).to_be_visible()
+                # The first reference section may share the introductory gap
+                # with its header divider. Subsequent reading sections must
+                # still use the full feed cadence, not that split margin.
+                follows_intro = section.evaluate("""el => el.matches(
+                    '.term-shell > header.hero:has(> p:not(.eyebrow)) + :is(.profile-section,.detail-block)'
+                )""")
+                expected_top = '12px' if follows_intro else feed_spacing[0]
+                if follows_intro:
+                    check('Shared reading intro transition ' + route + ' ' + scheme + ' ' + str(width),
+                          section.evaluate("""el => {
+                              const lead = el.previousElementSibling.querySelector(':scope > p:not(.eyebrow)');
+                              return lead && Math.abs(el.getBoundingClientRect().top -
+                                  lead.getBoundingClientRect().bottom - 24) <= 1;
+                          }"""))
                 check('Shared reading-section rhythm ' + route + ' ' + scheme + ' ' + str(width),
-                      section.evaluate(spacing) == [feed_spacing[0], '0px']
+                      section.evaluate(spacing) == [expected_top, '0px']
                       and subsection.evaluate(spacing) == ['0px', '12px']
-                      and section.evaluate("""el => {
+                      and section.evaluate("""(el, expected) => {
                           const next = el.nextElementSibling;
-                          return next && Math.round(next.getBoundingClientRect().top -
-                              el.getBoundingClientRect().bottom) === parseInt(getComputedStyle(el).marginTop);
-                      }"""))
+                          return next && getComputedStyle(next).marginTop === expected &&
+                              Math.round(next.getBoundingClientRect().top -
+                                  el.getBoundingClientRect().bottom) === parseInt(expected);
+                      }""", feed_spacing[0]))
                 section.scroll_into_view_if_needed()
                 heading_page.screenshot(path=str(out / (
                     'shared-reading-rhythm-' + route.replace('/', '-') + '-' +
