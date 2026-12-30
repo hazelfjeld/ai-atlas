@@ -1860,5 +1860,33 @@
     "url": "https://franciscoliu.github.io/SAFI/",
     "kind": "First-party research project",
     "review_status": "Method, benchmark scope and author-reported comparisons reviewed 2026-12-30; no real-world safety guarantee established."
+  },
+  {
+    "id": "SCIPY-EIGSH-2026",
+    "title": "SciPy eigsh — symmetric eigenvalue solver",
+    "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.eigsh.html",
+    "kind": "Primary implementation documentation",
+    "review_status": "Implementation documentation reviewed 2026-12-30; no independent benchmark."
+  },
+  {
+    "id": "MEURANT-LANCZOS-2006",
+    "title": "Gérard Meurant: The Lanczos Algorithm in Exact Arithmetic",
+    "url": "https://epubs.siam.org/doi/abs/10.1137/1.9780898718140.ch1",
+    "kind": "Technical mathematical reference",
+    "review_status": "Publisher chapter abstract reviewed 2026-12-30; original 1950 full text unavailable."
+  },
+  {
+    "id": "TONER-MOHAMADI-2026",
+    "title": "Mohamadi et al.: Toner: Improving Muon and AdamW with Input Geometry",
+    "url": "https://arxiv.org/abs/2612.47176",
+    "kind": "Primary research preprint",
+    "review_status": "Primary abstract reviewed 2026-12-30; no independent replication."
+  },
+  {
+    "id": "TONER-PROJECT-2026",
+    "title": "Toner author project: input geometry, optimizer updates and experiments",
+    "url": "https://mohamad-amin.github.io/blog/toner/",
+    "kind": "First-party research project",
+    "review_status": "Method and reported comparisons reviewed 2026-12-30; no independent replication."
   }
 ]

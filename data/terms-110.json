@@ -1,0 +1,79 @@
+[
+  {
+    "id": "MLD-1445",
+    "term": "Lanczos algorithm",
+    "aliases": [
+      "Lanczos iteration",
+      "Lanczos method"
+    ],
+    "definition": "An iterative numerical method for approximating selected eigenvalues and eigenvectors of a large symmetric matrix using a much smaller tridiagonal matrix.",
+    "topic": "Numerical linear algebra",
+    "example": "Estimate the largest eigenvalues of a model loss Hessian with Hessian-vector products instead of explicitly storing the Hessian.",
+    "caveat": "Finite precision can destroy orthogonality; restarting and reorthogonalization may be necessary. Convergence depends on spectral separation and tolerance. This is not an estimator of all eigenvalues at fixed low cost.",
+    "tags": [
+      "ML",
+      "DL",
+      "Mathematics"
+    ],
+    "stages": [
+      "Research",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0236",
+      "MLD-1364"
+    ],
+    "reference_url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.eigsh.html",
+    "source_ids": [
+      "SCIPY-EIGSH-2026",
+      "MEURANT-LANCZOS-2006"
+    ],
+    "level": "Advanced",
+    "notes": "Established 1950 numerical method, not a 2026 invention. Real symmetric operators are the focus of this guide.",
+    "related": [
+      "Covariance",
+      "Hutchinson trace estimator"
+    ]
+  },
+  {
+    "id": "MLD-1446",
+    "term": "Toner preconditioning",
+    "aliases": [
+      "Toner",
+      "MuonT",
+      "AdamT"
+    ],
+    "definition": "A proposed optimizer modification that conditions parameter updates on the geometry of inputs to each layer.",
+    "topic": "Optimization",
+    "example": "When transformer activations are much larger in a few directions, use input statistics to change update direction and scale rather than treating all input axes equally.",
+    "caveat": "Evidence from a December 29 submission publicly listed December 30; savings are estimated in tested regimes and depend on batch size and architecture. Not a replacement for all optimizers.",
+    "tags": [
+      "ML",
+      "DL",
+      "SLM",
+      "LLM",
+      "Training"
+    ],
+    "stages": [
+      "Training",
+      "Research"
+    ],
+    "related_ids": [
+      "MLD-0026",
+      "MLD-0928",
+      "MLD-0849"
+    ],
+    "reference_url": "https://arxiv.org/abs/2612.47176",
+    "source_ids": [
+      "TONER-MOHAMADI-2026",
+      "TONER-PROJECT-2026"
+    ],
+    "level": "Advanced",
+    "notes": "Proposed in a December 29, 2026 submission publicly listed December 30. Savings are estimates in selected regimes, not independent replication.",
+    "related": [
+      "AdamW",
+      "Preconditioning",
+      "Optimizer"
+    ]
+  }
+]

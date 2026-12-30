@@ -7299,5 +7299,74 @@
         "https://franciscoliu.github.io/SAFI/"
       ]
     ]
+  },
+  "MLD-1445": {
+    "reviewed_on": "2026-12-30",
+    "prerequisites": [
+      "MLD-0236"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "For a symmetric operator A, normalize a starting vector q1. Repeatedly apply A to the current vector, remove components along the current and previous basis vectors, and normalize the residual. The resulting diagonal and off-diagonal coefficients define a small symmetric tridiagonal matrix T. Its eigenvalues approximate selected eigenvalues of A; lifting its eigenvectors through the Krylov basis gives approximate eigenvectors."
+      ],
+      [
+        "When and why to use it",
+        "Use this method when a few eigenpairs of a large symmetric operator matter and matrix-vector products are cheaper than constructing the matrix. For a neural-network Hessian, automatic differentiation can compute Hessian-vector products. Unlike a trace estimator, Lanczos approximates selected spectral directions."
+      ],
+      [
+        "Worked example",
+        "A million-parameter model has a Hessian with 10^12 entries, about 4 TB at float32. Twenty Lanczos steps require twenty Hessian-vector products plus basis storage and recurrence work; the 20 by 20 projection can be diagonalized cheaply. Retaining twenty float32 basis vectors costs about 80 MB, excluding the model, differentiation buffers and solver overhead. Check Ritz residuals and repeat with different initial vectors; these are illustrative sizes, not measured runtime."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Finite precision can destroy basis orthogonality and produce duplicate or inaccurate Ritz values. Restarting and reorthogonalization may be required. Convergence depends on spectral separation, the start vector and tolerance. The method does not recover all eigenpairs at fixed low cost. A nonsymmetric operator requires a different method such as Arnoldi; Hessian curvature alone is not a safety or generalization certificate."
+      ]
+    ],
+    "citations": [
+      [
+        "SciPy eigsh: symmetric eigenproblem and implicitly restarted Lanczos solver",
+        "https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.eigsh.html"
+      ],
+      [
+        "Meurant: The Lanczos and Conjugate Gradient Algorithms, chapter 1",
+        "https://epubs.siam.org/doi/abs/10.1137/1.9780898718140.ch1"
+      ]
+    ]
+  },
+  "MLD-1446": {
+    "reviewed_on": "2026-12-30",
+    "prerequisites": [
+      "MLD-0928",
+      "MLD-0849"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "Track a running second-moment statistic of the inputs to each layer. Use inverse powers of that statistic to transform the optimizer update into better-conditioned coordinates and map it back. For MuonT, the inner factor reorients the update before orthogonalization and the outer factor controls its scale along the input directions; the outer factor also shapes weight decay. AdamT applies the same conditioning idea to AdamW with matched exponents in the reported setup."
+      ],
+      [
+        "When and why to use it",
+        "Consider the method when activation directions have strongly unequal magnitudes and ordinary optimizer updates ignore that geometry. Compare against the unmodified optimizer at equal token budgets and equal validation loss, especially at large batches. This is not an adapter or gradient-compression scheme."
+      ],
+      [
+        "Worked example",
+        "Suppose two input directions have running second moments of 100 and 1. An illustrative inverse-square-root factor has entries 0.1 and 1, so the high-energy direction is scaled down before the next operation. Toner can use different exponents before and after Muon's orthogonalization. The real update also includes momentum and shaped decay; this simple diagonal example illustrates conditioning, not a complete implementation."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The authors estimate 13% token savings at a 4M-token batch for a 1.2B model with less than 2% additional training time, and 22.5% savings at an 8M-token batch. These are estimated equal-loss savings in the tested settings. The statistic, update factors and exponent choices add state and work; behavior depends on model shape, batch size, precision and activation drift. Run controlled loss and wall-clock comparisons before adoption. No independent reproduction or frontier-scale result is established."
+      ]
+    ],
+    "citations": [
+      [
+        "Mohamadi et al.: Toner primary preprint",
+        "https://arxiv.org/abs/2612.47176"
+      ],
+      [
+        "Author project: method derivation, ablations and comparisons",
+        "https://mohamad-amin.github.io/blog/toner/"
+      ]
+    ]
   }
 }
