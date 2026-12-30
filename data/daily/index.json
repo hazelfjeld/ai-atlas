@@ -1339,7 +1339,7 @@
       "published_at": "2026-12-30T00:26:21Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-29T23:02:57Z",
-  "status": "edition_revision_5_pending_production_verification",
-  "coverage_note": "2026-12-29 v5 candidate: Atlas-only DSparse; preserves revision 4 news, sources, coverage and prior catalog records. No new collector cutoff advanced. Verification pending."
+  "last_successful_publish_at": "2026-12-30T02:12:40Z",
+  "status": "edition_revision_5_production_verified",
+  "coverage_note": "2026-12-29 v5 production verified: one Atlas-only concept addition; retains v4 news, sources, coverage and prior catalog records. Production HTTP/browser and GitHack checks passed. No collector cutoff changed by certification."
 }
