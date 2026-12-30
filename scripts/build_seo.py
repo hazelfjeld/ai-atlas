@@ -290,7 +290,7 @@ def main():
     page, count = re.subn(r'<!-- calculator-chrome:start -->.*?<!-- calculator-chrome:end -->',
         lambda _: '<!-- calculator-chrome:start -->' + chrome + '<!-- calculator-chrome:end -->', page, flags=re.S)
     assert count == 1
-    calculator.write_bytes(page.encode())
+    calculator.write_bytes(ensure_footer_resources(page, "calculators.html").encode())
     # Normalize existing page headers from the shared site-chrome component.
     for route in STANDALONE_NAVS:
         page = ROOT / route
