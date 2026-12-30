@@ -1,0 +1,104 @@
+[
+  {
+    "id": "TECH-0313",
+    "name": "LexA",
+    "section": "06 · Fine-tuning and compression",
+    "kind": "Research implementation of CPU-backed lexical parameter-efficient adaptation",
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "SLM",
+      "LLM",
+      "Post-training"
+    ],
+    "stages": [
+      "Build",
+      "Training",
+      "Post-training"
+    ],
+    "what": "A parameter-efficient adaptation method and research implementation that keeps a trainable lexical embedding bank in host memory while a smaller adapter stays on the accelerator. Selected token unigrams, bigrams and trigrams identify rows before model execution; a context-sensitive gate and projection combine the retrieved vectors with frozen-model activations.",
+    "edge": "Token-addressed rows allow prefetching before layer execution, unlike hidden-state-routed CPU experts. The authors use sparse transfers and deferred AdamW updates to grow stored trainable capacity without proportionate GPU-resident adapter growth. On Bio32K with Qwen3-0.6B-Base, 4K to 128K bank entries increased normalized exact-match QA from 26.65% to 88.76% with 10.10M GPU adapter parameters fixed; total trainable parameters at 128K were 421.14M. These are author-reported benchmark results.",
+    "best_for": "Knowledge-focused fine-tuning on a machine with more host RAM than VRAM. For example, mine the patterns City, York City and New York City from a domain corpus; fetch the rows matching the input position, gate their contribution using the current hidden state, and train on text while freezing the backbone. Compare against a LoRA baseline at equal GPU memory and report total adapter size too.",
+    "watch_out": "The backbone, activations and temporary fetched rows still need memory. Host bandwidth, corpus coverage, lexical collisions or missing patterns, optimizer state and checkpoint size can limit gains. Synthetic biography recall does not establish general reasoning or deployment throughput. Public code is not proof of a redistribution license; no installation or performance was independently tested.",
+    "alternatives": [
+      "LoRA",
+      "BoRA",
+      "Engram Adapter",
+      "CPU offloading",
+      "MEFT"
+    ],
+    "source_url": "https://arxiv.org/abs/2612.45385",
+    "keywords": [
+      "lexical adapter",
+      "CPU-resident embedding bank",
+      "parameter-efficient fine-tuning",
+      "sparse lexical lookup",
+      "deferred AdamW",
+      "host memory"
+    ],
+    "aliases": [
+      "LexA lexical adapter"
+    ],
+    "access": "Public author research repository and project documentation. No explicit code redistribution license verified; confirm permissions before reuse or distribution. No hosted pricing verified.",
+    "runtime": "Author repository specifies Python 3.10+ and PyTorch 2.10+; CUDA example uses BF16 and Triton. A CPU-only tiny random-model quickstart is documented. Full training requires sufficient host RAM for bank and optimizer states, accelerator memory for backbone and activations, and CPU–GPU transfer bandwidth. No minimum hardware guarantee.",
+    "concept_ids": [
+      "MLD-0875",
+      "MLD-0688",
+      "MLD-0238",
+      "MLD-0357",
+      "MLD-0451",
+      "MLD-1230",
+      "MLD-0792",
+      "MLD-0026"
+    ],
+    "alternative_ids": [
+      "TECH-0111"
+    ],
+    "initial_release_date": "2026-12-28",
+    "source_revision": "Preprint v1 submitted December 28, 2026; December 29 public listing and project/repository reviewed December 29",
+    "notes": "Initial date is the preprint submission, not a verified first software release. The authors report a separate H100 experiment retaining 99.3% throughput and saving 8.2 GiB when moving a 256K bank from GPU to CPU; do not extrapolate that result to other GPUs. The project reports that deferred updates recover dense AdamW recurrence in exact arithmetic.",
+    "lifecycle": "Research preprint and public code; production readiness, license and installation not established.",
+    "comparison_basis": "Author-reported Bio32K, WikiDYK and downstream benchmarks plus project documentation; no independent replication. Distinguish GPU-resident adapter parameters from total trainable parameters and peak memory.",
+    "complexity": "Advanced",
+    "execution": "Token-pattern bank lookup and gated residual adaptation, with optional CPU-backed sparse training",
+    "test_before_choice": "Run the documented tiny CPU quickstart only after checking code and permissions. On a consented domain corpus, compare equal-backbone LoRA and LexA across held-out facts and paraphrases; record peak VRAM, host RAM, token throughput, checkpoint size and QA accuracy. Sweep bank capacity and separately test out-of-domain behavior.",
+    "primary_sources": [
+      {
+        "title": "Song et al. preprint v1",
+        "url": "https://arxiv.org/abs/2612.45385"
+      },
+      {
+        "title": "Author project and method/results",
+        "url": "https://woominsong.github.io/lexa/"
+      },
+      {
+        "title": "Official implementation and requirements",
+        "url": "https://github.com/woominsong/LexA"
+      }
+    ],
+    "evidence_status": "Primary preprint, project methods and official code documentation reviewed December 29; no independent execution or benchmark.",
+    "reviewed_on": "2026-12-29",
+    "catalog_added_on": "2026-12-29",
+    "concepts": [
+      "Parameter-efficient fine-tuning",
+      "Low-rank adaptation",
+      "CPU offloading",
+      "Embedding",
+      "Gating mechanism",
+      "TF-IDF",
+      "N-gram",
+      "AdamW"
+    ],
+    "linked_concepts": [
+      "Parameter-efficient fine-tuning",
+      "Low-rank adaptation",
+      "CPU offloading",
+      "Embedding",
+      "Gating mechanism",
+      "TF-IDF",
+      "N-gram",
+      "AdamW"
+    ]
+  }
+]

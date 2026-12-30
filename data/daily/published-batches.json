@@ -10304,6 +10304,53 @@
       "production_workflow_run_id": 52655405222,
       "githack_workflow_run_id": 52655405240,
       "verification_scope": "Exact main 4b298fb53903ebe01a6d788094affe5067174fb4 passed Cloudflare workflow 52655405222 (production job 162956903734), including actual production asset, navigation, cache and game verification and 9,699 PASS log entries. GitHack workflow 52655405240 (job 162950736923) verified revision 5 and MLD-1441 exact bytes. Source batch and revisions 4 and 5 SHA-256 independently recalculated; all 54 collector batches reconciled. Direct archive and term retrieval unavailable; certification relies on hosted exact-commit checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "380ef3710b973d942f7b6848bb03e73da2c45d9f",
+      "source_batch_path": "daily-queue/batches/2026-12-29-atlas-daily-20261229-144000z-source-review-a.json",
+      "source_batch_sha256": "e52111c3bed57db735df1a26857ab9734b0ae54433e6b941c5fdd8725691904b",
+      "source_batch_bytes": 40309,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261229-144000z-source-review-a",
+      "edition_date": "2026-12-29",
+      "batch_id": "catalog-publication-20261229-lexa",
+      "validation_result": "independent_sha256_canonical_alias_screen_primary_preprint_project_and_repository_review",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-29-v6",
+      "resolved_catalog_proposal_ids": [
+        "tech-proposal:lexa:2612.45385"
+      ],
+      "accepted_technology_ids": [
+        "TECH-0313"
+      ],
+      "accepted_term_ids": [],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 1,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Original December 29 collector SHA-256 and 40,309 UTF-8 bytes independently matched. All 312 technology names and aliases screened. Author preprint, project methods and official repository reviewed; license not verified, no independent installation or benchmark. Local candidate only; retains all revision 5 news, sources and coverage. No new collector cutoff.",
+      "publication_history": [
+        {
+          "edition": "2026-12-29-v6",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-30T02:28:00Z",
+          "note": "Candidate SHA-256 566bf4b48f897ec6a5170fa85c2570abcb2cfc2f1b30d2bc8d4ab65384afdc1f (44392 bytes). No new collector cutoff."
+        }
+      ]
     }
   ]
 }

@@ -2195,3 +2195,9 @@ test('December 29 revision 2 preserves certified v1 and records the new editoria
  assert.equal(ix.last_successful_publish_at,verifiedPublicationClock());
  assertNoScriptArchiveDiscovery(ix,after.path);
 });
+
+// Keep the script-free archive check pinned to the verified revision while LexA is staged.
+test('December 29 LexA candidate preserves no-script access to the certified edition',()=>{
+ const ix=D.validateIndex(JSON.parse(fs.readFileSync('data/daily/index.json','utf8')));
+ assertNoScriptArchiveDiscovery(ix,'data/daily/editions/2026-12-29-v6.json');
+});
