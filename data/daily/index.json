@@ -1371,7 +1371,7 @@
       "published_at": "2026-12-30T13:38:35Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-30T12:21:39Z",
-  "status": "edition_revision_2_pending_production_verification",
-  "coverage_note": "2026-12-30 v2 candidate: Atlas-only SAFI concept and preserved ActGRA addition; no news collection or collector cutoff advancement. Pending production verification."
+  "last_successful_publish_at": "2026-12-30T16:05:19Z",
+  "status": "edition_revision_2_production_verified",
+  "coverage_note": "2026-12-30 v2 production verified: Atlas-only SAFI concept and preserved ActGRA addition; no news collection or collector cutoff advancement. Production HTTP/browser and GitHack checks passed."
 }
