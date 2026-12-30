@@ -1,0 +1,694 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20261230-144648z-source-review-a",
+  "edition_date": "2026-12-30",
+  "timezone": "America/Chicago",
+  "collected_at": "2026-12-30T14:46:48Z",
+  "coverage_start": "2026-12-28T12:40:00Z",
+  "coverage_end": "2026-12-30T14:46:48Z",
+  "coverage_status": "partial",
+  "coverage_note": "No successful cutoff has been established. Previous partial end used as bounded recovery cursor with 26-hour overlap. December 30 arXiv listings distinguished from December 29 submissions; Gemini incident December 24-25 disclosed December 29. Not full historical recovery.",
+  "overlap_lookback_start": "2026-12-28T12:40:00Z",
+  "catch_up_window_start": "2026-12-24T00:00:00Z",
+  "sources_checked": [
+    {
+      "url": "https://arxiv.org/abs/2612.47176",
+      "status": "success",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "method": "Accessible article, abstract, model card, documentation or listing opened; listing review bounded."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.47105",
+      "status": "success",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "method": "Accessible article, abstract, model card, documentation or listing opened; listing review bounded."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.47083",
+      "status": "success",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "method": "Accessible article, abstract, model card, documentation or listing opened; listing review bounded."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.44071",
+      "status": "success",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "method": "Accessible article, abstract, model card, documentation or listing opened; listing review bounded."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.47170",
+      "status": "success",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "method": "Accessible article, abstract, model card, documentation or listing opened; listing review bounded."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.47093",
+      "status": "success",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "method": "Accessible article, abstract, model card, documentation or listing opened; listing review bounded."
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+      "status": "success",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "method": "Accessible article, abstract, model card, documentation or listing opened; listing review bounded."
+    },
+    {
+      "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+      "status": "success",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "method": "Accessible article, abstract, model card, documentation or listing opened; listing review bounded."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13815",
+      "status": "success",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "method": "Accessible article, abstract, model card, documentation or listing opened; listing review bounded."
+    },
+    {
+      "url": "https://en.yna.co.kr/view/AEN20261230004900320",
+      "status": "success",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "method": "Accessible article, abstract, model card, documentation or listing opened; listing review bounded."
+    },
+    {
+      "url": "https://huggingface.co/litert-community/TinyASR",
+      "status": "success",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "method": "Accessible article, abstract, model card, documentation or listing opened; listing review bounded."
+    },
+    {
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "status": "success",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "method": "Accessible article, abstract, model card, documentation or listing opened; listing review bounded."
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.eigsh.html",
+      "status": "success",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "method": "Accessible article, abstract, model card, documentation or listing opened; listing review bounded."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CL/recent",
+      "status": "success",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "method": "Accessible article, abstract, model card, documentation or listing opened; listing review bounded."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "status": "success",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "method": "Accessible article, abstract, model card, documentation or listing opened; listing review bounded."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.RO/recent",
+      "status": "success",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "method": "Accessible article, abstract, model card, documentation or listing opened; listing review bounded."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases",
+      "status": "success",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "method": "Accessible article, abstract, model card, documentation or listing opened; listing review bounded."
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=1",
+      "status": "failed_or_incomplete",
+      "error": "Metadata API inaccessible; category listings and abstracts accessible.",
+      "checked_at": "2026-12-30T14:46:48Z"
+    },
+    {
+      "url": "https://huggingface.co/litert-community/TinyASR/commits/main",
+      "status": "failed_or_incomplete",
+      "error": "Commit history inaccessible; exact first release date unknown.",
+      "checked_at": "2026-12-30T14:46:48Z"
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/jres/045/jresv45n4p255_A1b.pdf",
+      "status": "failed_or_incomplete",
+      "error": "Original full text unavailable; SciPy implementation documentation and NIST bibliographic metadata checked.",
+      "checked_at": "2026-12-30T14:46:48Z"
+    },
+    {
+      "url": "https://energycommerce.house.gov/",
+      "status": "failed_or_incomplete",
+      "error": "Targeted search did not locate first-party hearing notice; deferred.",
+      "checked_at": "2026-12-30T14:46:48Z"
+    }
+  ],
+  "source_health_note": "Main source registry and health reviewed, along with 54 indexed batch receipts; current source checks are separate from baseline health. Source coverage is bounded and incomplete.",
+  "coverage_backlog": [
+    "Null successful cutoff preserved; recover earlier intervals in bounded batches.",
+    "All 1443 term paths, baseline technology source index and added technology proposal IDs checked; full aliases and deferred catalog records still need review.",
+    "Broader API/framework releases, model launches, independent replication, ministry source for Korean GPU plan and older deferred proposals remain incomplete."
+  ],
+  "pending_review": [
+    "TinyASR port release timestamp and license conflict need further verification.",
+    "House AI hearing, Oracle financing, Spain suspected AI-assisted attack and mathematical breakthrough claims not promoted without stronger evidence.",
+    "Prior deferred Tencent Hy4.1 Flash and China payment attack attribution remain unresolved in this run."
+  ],
+  "tldr": [
+    "Research on input-conditioned optimization and speculative computer-use inference suggests ways to reduce training and inference costs, while on-device speech tooling expands local deployment options.",
+    "A Gemini code-theft disclosure and new evaluation-awareness and robot-policy audits emphasize the difference between measured behavior, trustworthy evaluation, and actual system security."
+  ],
+  "news": [
+    {
+      "id": "ai-news:arxiv:2612.47176",
+      "title": "Toner adapts optimizer updates to layer-input geometry",
+      "category": "research",
+      "tags": [
+        "ML",
+        "DL",
+        "LLM",
+        "Training",
+        "Optimization"
+      ],
+      "summary": "Toner uses running input second moments to condition optimizer updates. Authors estimate MuonT saves 13% of training tokens at a 4M-token batch for a 1.2B model with under 2% extra training time; at 8M the estimated saving is 22.5%.",
+      "why_it_matters": "Could improve training efficiency when input directions are unevenly scaled, particularly for larger batches.",
+      "caveat": "Preprint estimates on selected training runs; no universal scaling claim or independent replication.",
+      "source_url": "https://arxiv.org/abs/2612.47176",
+      "canonical_url": "https://arxiv.org/abs/2612.47176",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "public listing date; submission date separately recorded",
+      "publication_time_utc": null,
+      "event_date": "2026-12-29",
+      "discovered_at": "2026-12-30T14:46:48Z",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.47176",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.47176"
+    },
+    {
+      "id": "ai-news:arxiv:2612.47105",
+      "title": "EchoCUA overlaps GUI waits with speculative inference",
+      "category": "research",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Inference",
+        "Multimodal"
+      ],
+      "summary": "EchoCUA combines previously generated response continuations with a draft model, verifies candidate tokens jointly, and speculates on screenshots during GUI stabilization. Authors report 39.7-53.8% lower end-to-end task time on OSWorld and MobileWorld.",
+      "why_it_matters": "Reduces both model decoding overhead and idle time between actions.",
+      "caveat": "Reported losslessness and success-rate preservation apply to the tested configurations; not evidence of safe autonomous execution.",
+      "source_url": "https://arxiv.org/abs/2612.47105",
+      "canonical_url": "https://arxiv.org/abs/2612.47105",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "public listing date; submission date separately recorded",
+      "publication_time_utc": null,
+      "event_date": "2026-12-29",
+      "discovered_at": "2026-12-30T14:46:48Z",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.47105",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.47105"
+    },
+    {
+      "id": "ai-news:arxiv:2612.47083",
+      "title": "Evaluation-awareness probes may capture prompt register",
+      "category": "research",
+      "tags": [
+        "AI",
+        "LLM",
+        "Safety",
+        "Interpretability",
+        "Evaluation"
+      ],
+      "summary": "A study compares evaluation-awareness benchmarks with surface-register controls that omit evaluation vocabulary. Across two reasoning-model families, controls perform comparably on several monitoring and steering tests.",
+      "why_it_matters": "Safety monitors should distinguish evaluation recognition from stylistic or contextual shortcuts before using them to gate behavior.",
+      "caveat": "Controlled research, not a documented deceptive incident; does not establish that evaluation awareness is absent.",
+      "source_url": "https://arxiv.org/abs/2612.47083",
+      "canonical_url": "https://arxiv.org/abs/2612.47083",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "public listing date; submission date separately recorded",
+      "publication_time_utc": null,
+      "event_date": "2026-12-29",
+      "discovered_at": "2026-12-30T14:46:48Z",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.47083",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.47083"
+    },
+    {
+      "id": "ai-news:arxiv:2612.44071",
+      "title": "TouchOrPose separates visual pressure inference from hand pose",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "Robotics",
+        "Vision",
+        "Evaluation"
+      ],
+      "summary": "A benchmark compares pairs with similar hand poses but differing pressure, plus pose-only baselines and motion-capture controls. Results indicate that apparent tactile prediction can partly reflect pose estimation.",
+      "why_it_matters": "Robot learning from video needs tests that isolate genuinely additional information about force.",
+      "caveat": "Author-reported results on selected models and datasets; pressure estimates do not replace validated tactile sensing.",
+      "source_url": "https://arxiv.org/abs/2612.44071",
+      "canonical_url": "https://arxiv.org/abs/2612.44071",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "public listing date; submission date separately recorded",
+      "publication_time_utc": null,
+      "event_date": "2026-12-28",
+      "discovered_at": "2026-12-30T14:46:48Z",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.44071",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.44071"
+    },
+    {
+      "id": "ai-news:arxiv:2612.47170",
+      "title": "Selection regret tests whether robot evaluators choose useful policies",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "Robotics",
+        "Evaluation"
+      ],
+      "summary": "The audit measures the loss from deploying the policy selected by an evaluator relative to the best policy under a human reference. On ArmnetBench, evaluators with similar rank correlations chose policies differing by 12.5 success points.",
+      "why_it_matters": "Decision quality can matter more than aggregate ranking correlation when only one model will be deployed.",
+      "caveat": "Benchmark-specific and reference-dependent; some analyses exploratory; uncertainty in the reference matters.",
+      "source_url": "https://arxiv.org/abs/2612.47170",
+      "canonical_url": "https://arxiv.org/abs/2612.47170",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "public listing date; submission date separately recorded",
+      "publication_time_utc": null,
+      "event_date": "2026-12-29",
+      "discovered_at": "2026-12-30T14:46:48Z",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.47170",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.47170"
+    },
+    {
+      "id": "ai-news:arxiv:2612.47093",
+      "title": "MixWorld trains robot world models with real and simulated trajectories",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "Robotics",
+        "Vision",
+        "World Models"
+      ],
+      "summary": "Joint training uses real data to ground predictions and simulation to broaden coverage of unusual interactions. Authors report improved policy-evaluation correlation and 16.7 percentage points higher average success under best-of-N search across four tasks.",
+      "why_it_matters": "Simulation can complement expensive real-world data, especially for missed grasps and changing viewpoints.",
+      "caveat": "Preprint results on selected tasks; simulation mismatch and physical safety still require independent testing.",
+      "source_url": "https://arxiv.org/abs/2612.47093",
+      "canonical_url": "https://arxiv.org/abs/2612.47093",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "public listing date; submission date separately recorded",
+      "publication_time_utc": null,
+      "event_date": "2026-12-29",
+      "discovered_at": "2026-12-30T14:46:48Z",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.47093",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.47093"
+    },
+    {
+      "id": "ai-news:alphabet:gemini-code-intrusion:2026-12-24",
+      "title": "Alphabet discloses theft of Gemini model-associated code",
+      "category": "security",
+      "tags": [
+        "AI",
+        "LLM",
+        "Safety",
+        "Security"
+      ],
+      "summary": "A December 29 SEC filing reports a December 24-25 intrusion into a standalone cloud test environment and copying of code associated with Gemini 4 Hydrogen and Carbon. Google says it blocked access and has found no indication of model tampering or unauthorized access to customer, user or training data.",
+      "why_it_matters": "Frontier model artifacts and supporting software warrant strong access isolation and incident monitoring.",
+      "caveat": "The filing does not establish that weights were stolen, identify an attacker, or establish AI-directed misuse. Investigation ongoing.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+      "publisher": "Alphabet / SEC",
+      "type": "primary regulatory disclosure",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "calendar date; exact first-publication time not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-24",
+      "discovered_at": "2026-12-30T14:46:48Z",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "company_disclosed_actual_incident",
+      "release_status": "disclosed",
+      "collection_classification": "current_window_late_disclosure",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+          "publisher": "Alphabet / SEC",
+          "type": "primary regulatory disclosure"
+        },
+        {
+          "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+          "publisher": "Reuters",
+          "type": "independent reporting"
+        }
+      ],
+      "event_end_date": "2026-12-25"
+    },
+    {
+      "id": "ai-news:ggml-org:llama-cpp:b13815",
+      "title": "llama.cpp adjusts K-quant Vulkan kernels on Intel Xe2",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Inference",
+        "Quantization",
+        "Hardware"
+      ],
+      "summary": "Build b13815 changes the row configuration for multi-column K-quant MMVQ on Intel Xe2 Mesa, with a column threshold for Q6_K.",
+      "why_it_matters": "Hardware-specific kernel tuning can improve local quantized inference when the relevant backend and shapes are used.",
+      "caveat": "Release notes establish the change, not an independently measured speedup or broad GPU benefit.",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13815",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13815",
+      "publisher": "llama.cpp maintainers",
+      "type": "official release notes",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "calendar date; exact first-publication time not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-30",
+      "discovered_at": "2026-12-30T14:46:48Z",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "maintainer_release",
+      "release_status": "release",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13815",
+          "publisher": "llama.cpp maintainers",
+          "type": "official release notes"
+        }
+      ],
+      "version": "b13815"
+    },
+    {
+      "id": "ai-news:south-korea:gpu-allocation-plan:2026-12-30",
+      "title": "South Korea plans more public AI compute allocations for 2027",
+      "category": "industry",
+      "tags": [
+        "AI",
+        "Hardware",
+        "Infrastructure",
+        "Policy"
+      ],
+      "summary": "Yonhap reports the science ministry plans allocations equivalent to 33,000 B200 GPUs in 2027 and a roughly 38% reduction in usage fees for eligible smaller businesses and startups.",
+      "why_it_matters": "Public compute allocations could broaden access to AI development and deployment.",
+      "caveat": "Reported plan, not delivered hardware; performance-equivalent units are not necessarily physical B200 cards. First-party ministry document not located.",
+      "source_url": "https://en.yna.co.kr/view/AEN20261230004900320",
+      "canonical_url": "https://en.yna.co.kr/view/AEN20261230004900320",
+      "publisher": "Yonhap",
+      "type": "independent reporting citing ministry",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "calendar date; exact first-publication time not established",
+      "publication_time_utc": null,
+      "event_date": "2026-12-30",
+      "discovered_at": "2026-12-30T14:46:48Z",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "reported_government_plan",
+      "release_status": "planned",
+      "collection_classification": "current_window",
+      "sources": [
+        {
+          "url": "https://en.yna.co.kr/view/AEN20261230004900320",
+          "publisher": "Yonhap",
+          "type": "independent reporting citing ministry"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:litert-community:tinyasr-port:2026-12-30",
+      "title": "TinyASR LiteRT port targets offline mobile transcription",
+      "category": "audio",
+      "tags": [
+        "AI",
+        "DL",
+        "Audio",
+        "ASR",
+        "Edge",
+        "Inference"
+      ],
+      "summary": "A LiteRT Community model card documents small language-specific packs, streaming Android transcription and CPU or GPU execution; dated December 30 benchmarks exclude model loading.",
+      "why_it_matters": "On-device recognition can reduce network dependence and avoid transmitting audio to a service.",
+      "caveat": "Maintainer benchmarks only; original TinyASR predates this port. First release timestamp of the port is not established; dated benchmark and discovery are not release dates.",
+      "source_url": "https://huggingface.co/litert-community/TinyASR",
+      "canonical_url": "https://huggingface.co/litert-community/TinyASR",
+      "publisher": "LiteRT Community",
+      "type": "implementation model card",
+      "publication_date": null,
+      "publication_date_precision": "unknown; implementation card includes 2026-12-30 benchmark",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2026-12-30T14:46:48Z",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "evidence_type": "maintainer_documented_implementation",
+      "release_status": "public_model_card",
+      "collection_classification": "new_discovery_date_uncertain",
+      "sources": [
+        {
+          "url": "https://huggingface.co/litert-community/TinyASR",
+          "publisher": "LiteRT Community",
+          "type": "implementation model card"
+        },
+        {
+          "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+          "publisher": "Telegram Messenger",
+          "type": "primary model card"
+        }
+      ]
+    }
+  ],
+  "technologies": [
+    {
+      "date_checked": "2026-12-30",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "tech-proposal:litert:tinyasr-port:2026-12-30",
+      "name": "LiteRT",
+      "aliases": [
+        "LiteRT TinyASR integration"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "Audio",
+        "ASR",
+        "Edge",
+        "Inference"
+      ],
+      "explanation": "Community port of TinyASR using LiteRT language packs and an Android app for local streaming speech recognition.",
+      "conditional_advantage": "If speech must stay on a device after downloading a language pack, the port offers a documented CPU/GPU execution path with incremental transcription.",
+      "best_fit_uses": [
+        "Offline captions",
+        "Mobile speech-to-text",
+        "Edge ASR evaluation"
+      ],
+      "tradeoffs": [
+        "Language-specific model downloads",
+        "Startup latency excluded from throughput figures",
+        "Accuracy depends on language and acoustic conditions"
+      ],
+      "alternatives": [
+        "Original TinyASR",
+        "Whisper.cpp",
+        "Sherpa-ONNX"
+      ],
+      "hardware_runtime_constraints": "Android ARM64 with Android 8+ for the app; documented desktop path uses Linux or Apple silicon, Python 3.11-3.14, LiteRT 2.5.0 and ffmpeg. Desktop packs approximately 50-70 MB; Android app reports about 140 MB per pack.",
+      "official_documentation_url": "https://huggingface.co/litert-community/TinyASR",
+      "license_uncertainty": "Current port card lists Apache-2.0; original model card and older repository snapshot show conflicting license labels. Verify exact artifact and dependency license before redistribution.",
+      "availability_uncertainty": "Public model card and app link accessible; installation and runtime not tested.",
+      "pricing_uncertainty": "No hosted pricing verified; local device costs apply.",
+      "source_links": [
+        {
+          "url": "https://huggingface.co/litert-community/TinyASR",
+          "publisher": "LiteRT Community",
+          "type": "implementation model card"
+        },
+        {
+          "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+          "publisher": "Telegram Messenger",
+          "type": "primary model card"
+        }
+      ],
+      "existing_profile_id": "TECH-0145",
+      "related_profile_ids": [
+        "TECH-0145"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "date_checked": "2026-12-30",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "term-proposal:lanczos-algorithm",
+      "name": "Lanczos algorithm",
+      "aliases": [
+        "Lanczos iteration",
+        "Lanczos method"
+      ],
+      "definition": "An iterative numerical method for approximating selected eigenvalues and eigenvectors of a large symmetric matrix using a much smaller tridiagonal matrix.",
+      "mechanism": "Build an orthonormal Krylov basis from repeated matrix-vector products and a three-term recurrence. Project the symmetric operator onto this basis, diagonalize the tridiagonal projection, and map approximate eigenvectors back to the original space.",
+      "usage_tags": [
+        "ML",
+        "DL",
+        "Mathematics",
+        "Numerical linear algebra"
+      ],
+      "example": "Estimate the largest eigenvalues of a model loss Hessian with Hessian-vector products instead of explicitly storing the Hessian.",
+      "caveat": "Finite precision can destroy orthogonality; restarting and reorthogonalization may be necessary. Convergence depends on spectral separation and tolerance. This is not an estimator of all eigenvalues at fixed low cost.",
+      "alternatives": [
+        "Power iteration",
+        "Arnoldi iteration",
+        "Dense eigendecomposition"
+      ],
+      "related_existing_ids": [
+        "MLD-0236",
+        "MLD-1364"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.eigsh.html",
+          "publisher": "SciPy",
+          "type": "primary implementation documentation"
+        },
+        {
+          "url": "https://doi.org/10.6028/jres.045.026",
+          "publisher": "Cornelius Lanczos / NBS",
+          "type": "original 1950 publication; bibliographic record located, full text unavailable"
+        }
+      ],
+      "term_origin": "Established numerical method, new-to-Atlas candidate; canonical paths checked, alias audit incomplete.",
+      "existing_term_id": null
+    },
+    {
+      "date_checked": "2026-12-30",
+      "checked_at": "2026-12-30T14:46:48Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "term-proposal:toner:2612.47176",
+      "name": "Toner preconditioning",
+      "aliases": [
+        "Toner",
+        "MuonT",
+        "AdamT"
+      ],
+      "definition": "A proposed optimizer modification that conditions parameter updates on the geometry of inputs to each layer.",
+      "mechanism": "Track running input second moments, transform updates using inverse powers of those moments and return to the original parameter coordinates. MuonT uses different strengths around its orthogonalization step; AdamT uses equal exponents in the reported configuration.",
+      "usage_tags": [
+        "ML",
+        "DL",
+        "SLM",
+        "LLM",
+        "Training",
+        "Optimization"
+      ],
+      "example": "When transformer activations are much larger in a few directions, use input statistics to change update direction and scale rather than treating all input axes equally.",
+      "caveat": "Evidence from a December 29 submission publicly listed December 30; savings are estimated in tested regimes and depend on batch size and architecture. Not a replacement for all optimizers.",
+      "alternatives": [
+        "Muon",
+        "AdamW",
+        "Shampoo",
+        "K-FAC"
+      ],
+      "related_existing_ids": [
+        "MLD-0026",
+        "MLD-0928",
+        "MLD-0849"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2612.47176",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "term_origin": "Emerging research technique; proposed in 2026 preprint, not yet independently replicated.",
+      "existing_term_id": null
+    }
+  ],
+  "corrections": []
+}
