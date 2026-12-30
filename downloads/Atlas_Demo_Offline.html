@@ -1565,6 +1565,7 @@ body:has(.site-chrome) > a.skip:focus{
     .review-shell > header > p.lead,
     body:has(> .site-chrome.demo-site-chrome) > main > header > .lead,
     body:has(> .games-header):not(.is-playing) > main > .hero > div > .lead,
+    .calc-main > .calc-intro > .lead,
     .atlas-games > .hero > div > .lead){
   max-width:70ch;
   font-size:17px;
@@ -1583,6 +1584,7 @@ body:has(.site-chrome) > a.skip:focus{
     .review-shell > header > p.lead,
     body:has(> .site-chrome.demo-site-chrome) > main > header > .lead,
     body:has(> .games-header):not(.is-playing) > main > .hero > div > .lead,
+    .calc-main > .calc-intro > .lead,
     .atlas-games > .hero > div > .lead){font-size:16px}
 }
 /* Expanded records retain their stronger foreground contrast. */
@@ -2018,6 +2020,7 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
 @media (min-width:651px){
   :root{--atlas-workspace-intro-inset:37px}
   @media (max-width:1150px){:root{--atlas-workspace-intro-inset:30px}}
+  .calc-page > .calc-main,
   .app-shell .workspace > main{padding-top:var(--atlas-workspace-intro-inset)}
   body:has(> .games-header):not(.is-playing) > main{padding-top:var(--atlas-workspace-intro-inset)}
   body:has(> .games-header) > main > .hero{padding-top:0}
@@ -2329,6 +2332,7 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
       .playbook-shell:has(> .site-chrome.playbook-top),
       .tech-shell:has(> .site-chrome.tech-top),
       .term-shell,
+      .calc-main,
       .review-shell,
       .shell:has(> .site-chrome.nav),
       .shell:has(> .site-chrome:is(.top,.research-site-chrome))){
@@ -2492,6 +2496,7 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
 @media (max-width:650px){
   :root{--atlas-workspace-intro-inset:29px}
   .app-shell .workspace > main{padding-top:var(--atlas-workspace-intro-inset)}
+  .calc-page > .calc-main,
   .shell:has(> .site-chrome:is(.top,.nav,.research-site-chrome)) > main,
   body:has(> .site-chrome.demo-site-chrome) > main{padding-top:calc(var(--atlas-workspace-intro-inset) - 1px)}
   .shell:has(> .site-chrome:is(.top,.nav)) > main > header,
@@ -2512,7 +2517,7 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
 @media (min-width:651px){
   :root{--atlas-workspace-max:1500px}
   .app-shell .workspace > main{max-width:var(--atlas-workspace-max)}
-  :is(.term-shell,.tech-shell,.playbook-shell,.review-shell,
+  :is(.term-shell,.tech-shell,.playbook-shell,.review-shell,.calc-main,
       .shell:has(> .site-chrome:is(.top,.nav,.research-site-chrome)),
       body:has(> .site-chrome.demo-site-chrome) > main,
       body:has(> .games-header):not(.is-playing) > main){
