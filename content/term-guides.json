@@ -7229,5 +7229,40 @@
         "https://arxiv.org/abs/2611.25123"
       ]
     ]
+  },
+  "MLD-1443": {
+    "reviewed_on": "2026-12-30",
+    "prerequisites": [
+      "MLD-0474",
+      "MLD-0850"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "Sample input activations from the current batch, form random linear combinations, and use QR factorization to obtain orthonormal columns Q of shape k by r. A layer with weight shape d by k can compute the compressed gradient S = GQ directly by projecting its inputs during backpropagation. PocketRL maintains a compressed first moment and one second-moment scalar per output row, then maps the optimizer update back with the transpose of Q. Periodic refits re-express momentum in the new basis."
+      ],
+      [
+        "When and why to use it",
+        "Consider ActGRA for memory-constrained full-weight training when dense gradients and optimizer buffers are expensive. Unlike a fixed adapter, weight updates are applied to the original matrix. Fitting the basis to activations can retain useful directions more often than an unfitted random basis when activations concentrate in a small subspace."
+      ],
+      [
+        "Worked example",
+        "For d = k = 4096 and r = 128, the gradient buffer has 524,288 rather than 16,777,216 scalars (32 times smaller). The basis itself has 524,288 scalars; the optimizer first moment has 524,288 scalars and the per-row second moment has 4,096. This is illustrative tensor arithmetic, not total peak VRAM or a measured training result."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The basis is approximate, costs memory and computation to fit, and can miss important gradient directions. The authors report 22.5 GiB peak memory for ActGRA versus 31.3 GiB for LoGRA in their single-RTX-5090 7B comparison; the 84% persistent-memory reduction against standard dense training also uses a separate rounding-remainder method and shared training/inference weights. These author measurements do not establish equivalent convergence or savings on arbitrary models."
+      ]
+    ],
+    "citations": [
+      [
+        "Chung and Du: PocketRL, section 2.1 (ActGRA equations and basis refitting)",
+        "https://arxiv.org/html/2611.37942v1"
+      ],
+      [
+        "PocketRL project: author-reported comparison table",
+        "https://dualverse-ai.github.io/pocketrl/"
+      ]
+    ]
   }
 }
