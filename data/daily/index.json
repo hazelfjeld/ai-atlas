@@ -1363,7 +1363,7 @@
       "published_at": "2026-12-30T09:26:42Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-30T08:21:40Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "December 30 v1 candidate: Atlas-only ActGRA concept; no news collection or collector cutoff advancement. Pending production verification."
+  "last_successful_publish_at": "2026-12-30T12:21:39Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "December 30 v1 production verified: Atlas-only ActGRA concept; no news collection or collector cutoff advancement. Production HTTP/browser and GitHack checks passed."
 }
