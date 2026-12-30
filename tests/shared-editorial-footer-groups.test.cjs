@@ -6,6 +6,7 @@ const path = require('node:path');
 const {execFileSync} = require('node:child_process');
 const root = path.join(__dirname, '..');
 const expected = {
+  'calculators.html': ['about.html', 'index.html#/sources'],
   'games.html': ['index.html#/dictionary', 'about.html', 'index.html#/sources'],
   'demo.html': ['https://github.com/hazelfjeld/ai-atlas', 'about.html', 'index.html#/sources'],
   'research.html': ['about.html', 'index.html#/sources'],

@@ -853,7 +853,7 @@ def ensure_skip_destination_focusable(html, path=None):
 EDITORIAL_FOOTER_GROUP_PATHS = (
     "demo.html", "research.html", "catalog-review.html",
     "whats-new.html", "playbooks.html", "technologies.html",
-    "hardware-review.html", "games.html",
+    "hardware-review.html", "games.html", "calculators.html",
 )
 
 
@@ -932,7 +932,13 @@ def ensure_footer_resources(html, path):
     Rebuilding an already-normalized page must not duplicate either link.
     """
     import re
-    assert path in STANDALONE_NAVS
+    assert path in STANDALONE_NAVS or path == "calculators.html"
+    if path == "calculators.html":
+        # Migrate the original Calculator footer once, preserving its note
+        # and policy destination, then use the canonical global component.
+        legacy = re.compile(r'<footer class="main-footer"><span>([^<]+)</span>(<a href="about.html">[^<]+</a>)</footer></main>')
+        html, count = legacy.subn(r'</main><footer class="site-chrome__footer">\1 \2</footer>', html)
+        assert count <= 1 and re.search(r'</main><footer class="site-chrome__footer">', html), path
     # Games also uses the canonical footer resources. Its generated native
     # workspace deliberately omits the duplicate policy link supplied by the app shell.
     match = re.search(r"<footer\b[^>]*>[\s\S]*?</footer>", html)
