@@ -1355,7 +1355,7 @@
       "published_at": "2026-12-30T05:26:05Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-30T05:07:09Z",
-  "status": "edition_revision_7_pending_production_verification",
-  "coverage_note": "2026-12-29 v7 candidate: Atlas-only index-free log retrieval; preserves revision 6 news, sources, coverage and prior catalog records. No new collector cutoff advanced. Verification pending."
+  "last_successful_publish_at": "2026-12-30T08:21:40Z",
+  "status": "edition_revision_7_production_verified",
+  "coverage_note": "2026-12-29 v7 production verified: one Atlas-only concept addition; retains v6 news, sources, coverage and prior catalog records. Production HTTP/browser and GitHack checks passed. No collector cutoff changed by certification."
 }
