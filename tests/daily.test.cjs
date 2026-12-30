@@ -2221,3 +2221,15 @@ test('December 30 reviewed queue preserves both certified concepts and pins the 
  assert.ok(receipt.deferred_catalog_proposal_ids.includes('tech-proposal:litert:tinyasr-port:2026-12-30'));
  assert.equal(ix.last_successful_publish_at,verifiedPublicationClock());assertNoScriptArchiveDiscovery(ix,after.path);
 });
+
+// The reviewed edition must not re-consume a news ID from an earlier receipt.
+test('December 30 reviewed news IDs are new relative to previous receipts',()=>{
+ const receipts=JSON.parse(fs.readFileSync('data/daily/published-batches.json','utf8')).receipts;
+ const i=receipts.findIndex(r=>r.batch_id==='atlas-daily-20261230-144648z-source-review-a');
+ assert.ok(i>=0);const current=receipts[i], earlier=receipts.slice(0,i);
+ for(const field of ['accepted_news_ids','source_news_ids']){
+  const seen=new Set(earlier.flatMap(r=>r[field]||[]));
+  assert.equal(new Set(current[field]).size,current[field].length);
+  for(const id of current[field])assert.ok(!seen.has(id),field+': '+id);
+ }
+});

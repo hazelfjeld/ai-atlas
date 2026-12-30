@@ -126,7 +126,7 @@
   },
   "MLD-0026": {
     "path": "terms/MLD-0026-adamw.html",
-    "sha256": "455528fa5caab97a86d156a7c8b31aba3559066b7ecf29d24b258ced34f4a791",
+    "sha256": "a596582f2de505eba8f4568ffcc11201efbb4a013fccd67c882dc497af5cb6cc",
     "expanded": false
   },
   "MLD-0027": {
@@ -1176,7 +1176,7 @@
   },
   "MLD-0236": {
     "path": "terms/MLD-0236-covariance.html",
-    "sha256": "593cb55882f992584c684fa9fc829d237db8b2a045366a5c913cb835c5aadf77",
+    "sha256": "529e7d27ac6420592dc631c3817331a576d4a8f8b0f8d988c99a4f72807cdb90",
     "expanded": false
   },
   "MLD-0237": {
@@ -4241,7 +4241,7 @@
   },
   "MLD-0849": {
     "path": "terms/MLD-0849-optimizer.html",
-    "sha256": "703cc6ca06b17b4281c6a7fa2306f89318f53f7d9fbdc57bdc4036def0f31fe9",
+    "sha256": "3a3e94211a5e39f49846f4b3ad54b8eeaa87ee8f9d3a514350bd588be944c6fb",
     "expanded": false
   },
   "MLD-0850": {
@@ -4636,7 +4636,7 @@
   },
   "MLD-0928": {
     "path": "terms/MLD-0928-preconditioning.html",
-    "sha256": "0ec286a4778f647a29986f38e44caf49445a91e1470bc33c0532a568d77dc94e",
+    "sha256": "9ebbc96583b28988714981d0cdd8020505a931c7c15af6afb6854735cf11488e",
     "expanded": false
   },
   "MLD-0929": {
@@ -6816,7 +6816,7 @@
   },
   "MLD-1364": {
     "path": "terms/MLD-1364-hutchinson-trace-estimator.html",
-    "sha256": "be1d5ce3bab5b671999dc316558cd1d15efbe4a4d1003a8fcdcda5cad00001d7",
+    "sha256": "f8a6085e9e53e04d1e4b5f44b3672dad3ad1b4fb1d14965fa57224bedf631eff",
     "expanded": true
   },
   "MLD-1365": {
@@ -7217,16 +7217,6 @@
   "MLD-1444": {
     "path": "terms/MLD-1444-state-aware-fallback-imitation.html",
     "sha256": "912bff22dec01c182faa3ea6f91400e50dfbc0c03a598a726fa22718647ae5dc",
-    "expanded": true
-  },
-  "MLD-1445": {
-    "path": "terms/MLD-1445-lanczos-algorithm.html",
-    "sha256": "740dc90ca6e964781c6ee3a2549790a3258ba605ef5811c7af0a8a0ad4fd751d",
-    "expanded": true
-  },
-  "MLD-1446": {
-    "path": "terms/MLD-1446-toner-preconditioning.html",
-    "sha256": "e5e256692b9f92b936f3eb13b626d29a8401f04ac8575e1c4ed5d03d15169abb",
     "expanded": true
   }
 }

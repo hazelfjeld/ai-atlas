@@ -4878,6 +4878,30 @@ with sync_playwright() as p:
             expect(failure.locator('.discover-heading')).to_be_visible()
             failure.close()
 
+    # If both independent scripts fail, the same static browse destination
+    # remains visible and keyboard-operable. Do not claim the form can search.
+    for scheme in ('light', 'dark'):
+        for width in (320, 390, 768, 1280):
+            failure = browser.new_page(viewport={'width':width, 'height':844},
+                                       color_scheme=scheme, reduced_motion='reduce')
+            failure.route('**/site-theme.js', lambda route: route.abort())
+            failure.route('**/app.js', lambda route: route.abort())
+            failure.goto(base + 'index.html', wait_until='load')
+            browse = failure.locator('a.atlas-unstarted-search-link')
+            expect(browse).to_be_visible()
+            check(f'Dual script failure retains one browse action {scheme} {width}',
+                  failure.locator('#global-search').is_hidden()
+                  and browse.get_attribute('href') == 'terms/index.html'
+                  and failure.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
+            browse.focus()
+            failure.keyboard.press('Enter')
+            failure.wait_for_url('**/terms/index.html')
+            expect(failure.locator('a.site-mobile-chrome__search')).to_be_visible()
+            failure.go_back(wait_until='load')
+            expect(browse).to_be_visible()
+            failure.screenshot(path=str(out / f'dual-script-recovery-{scheme}-{width}.png'))
+            failure.close()
+
     # Unlike a JavaScript-disabled context, a dropped shared script leaves the
     # independent app/catalog scripts available. Follow real native navigation
     # into Discover and require its existing search form to remain functional.
