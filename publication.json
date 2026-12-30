@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 313,
-    "terms": 1444,
+    "terms": 1446,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -978,6 +978,13 @@
         "sha256": "d39bf521cfd297b1999d85d8ab48a8c2aacfe43a1a9a0c09b04e68caf18d49c3",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-110.json",
+        "bytes": 2669,
+        "sha256": "524e40fa43ef62a0a106cc55c10dbb19d0362a1188b37c9aebac910689d1aed6",
+        "kind": "terms",
+        "count": 2
       }
     ]
   },
@@ -989,8 +996,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 79486,
-      "sha256": "c9dfc084b7a8268d7de4d84a0c82c8a7a329f04e91abd885f0bdf2aa951ac067"
+      "bytes": 80819,
+      "sha256": "c15fc550d92d9070567453009b4632fa0dd721943115842978b9fe68d222f2da"
     },
     {
       "path": "data/technology-sources.json",
@@ -1045,10 +1052,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1444,
-    "linked_term_count": 1444,
-    "detailed_page_count": 157,
-    "editorially_reviewed_guide_count": 157,
+    "imported_term_count": 1446,
+    "linked_term_count": 1446,
+    "detailed_page_count": 159,
+    "editorially_reviewed_guide_count": 159,
     "reviewed_on": "2026-12-30",
     "page_manifest": "terms/manifest.json"
   },
@@ -1851,6 +1858,20 @@
         "date_added": "2026-12-30",
         "source_checked_on": "2026-12-30",
         "review_scope": "Original collector SHA-256 4cfd97f0d01165e5b291ed49b265d20e72fefe4652dee1f4024e6abb2b9cc5f5 and 54,922 UTF-8 bytes matched; 1,443 canonical names and aliases screened. Primary abstract and project walkthrough reviewed. Simulated author results not independently reproduced; local candidate, production verification pending."
+      },
+      {
+        "id": "MLD-1445",
+        "source_proposal_id": "term-proposal:lanczos-algorithm",
+        "date_added": "2026-12-30",
+        "source_checked_on": "2026-12-30",
+        "review_scope": "Exact December 30 collector SHA-256 and byte count independently matched. Primary sources reviewed; current canonical paths and prior full alias audit screened. No independent replication. Candidate pending generated and production validation."
+      },
+      {
+        "id": "MLD-1446",
+        "source_proposal_id": "term-proposal:toner:2612.47176",
+        "date_added": "2026-12-30",
+        "source_checked_on": "2026-12-30",
+        "review_scope": "Exact December 30 collector SHA-256 and byte count independently matched. Primary sources reviewed; current canonical paths and prior full alias audit screened. No independent replication. Candidate pending generated and production validation."
       }
     ]
   }

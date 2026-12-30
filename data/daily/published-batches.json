@@ -10548,6 +10548,74 @@
       "production_workflow_run_id": 52780088103,
       "githack_workflow_run_id": 52780087944,
       "verification_scope": "Exact main 9edb0582bbe8089ede613af5ea5e5e4a6c7afef0 passed Cloudflare workflow 52780088103 (production job 163378490931), including production HTTP, caching, navigation and games checks with 9,701 PASS log entries. GitHack workflow 52780087944 (job 163368754964) verified revision 2 and MLD-1444 exact bytes. Edition SHA-256 and UTF-8 length independently matched. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
+    },
+    {
+      "batch_id": "atlas-daily-20261230-144648z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "38fc8634792c5d306f62849d70629099ca0e97f0",
+      "source_batch_path": "daily-queue/batches/2026-12-30-atlas-daily-20261230-144648z-source-review-a.json",
+      "source_batch_sha256": "0edaed8a53db4cbde2173170fd9c31ae7afeea2c4caf3fdf5ab78c574f407fcc",
+      "source_batch_bytes": 32311,
+      "edition_date": "2026-12-30",
+      "validation_result": "independent_sha256_receipt_id_canonical_and_prior_alias_screen_primary_source_review",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-30-v3",
+      "accepted_news_ids": [
+        "ai-news-arxiv-2612-47176",
+        "ai-news-arxiv-2612-47105",
+        "ai-news-arxiv-2612-47083",
+        "ai-news-arxiv-2612-44071",
+        "ai-news-arxiv-2612-47170",
+        "ai-news-arxiv-2612-47093",
+        "ai-news-alphabet-gemini-code-intrusion-2026-12-24",
+        "ai-news-ggml-org-llama-cpp-b13815",
+        "ai-news-south-korea-gpu-allocation-plan-2026-12-30",
+        "ai-news-litert-community-tinyasr-port-2026-12-30"
+      ],
+      "source_news_ids": [
+        "ai-news:arxiv:2612.47176",
+        "ai-news:arxiv:2612.47105",
+        "ai-news:arxiv:2612.47083",
+        "ai-news:arxiv:2612.44071",
+        "ai-news:arxiv:2612.47170",
+        "ai-news:arxiv:2612.47093",
+        "ai-news:alphabet:gemini-code-intrusion:2026-12-24",
+        "ai-news:ggml-org:llama-cpp:b13815",
+        "ai-news:south-korea:gpu-allocation-plan:2026-12-30",
+        "ai-news:litert-community:tinyasr-port:2026-12-30"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:litert:tinyasr-port:2026-12-30"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1445",
+        "MLD-1446"
+      ],
+      "resolved_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 10,
+        "technology_added": 0,
+        "term_added": 2,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 1,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact source batch hash and bytes verified. Primary source review and prior full catalog/alias screening retained; canonical paths and receipt IDs checked on unchanged main. LiteRT profile update requires separately pinned release-evidence integration; no new profile. Existing immutable revision 2 retained. Candidate only.",
+      "publication_history": [
+        {
+          "edition": "2026-12-30-v3",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-30T18:22:16Z",
+          "note": "Candidate edition SHA-256 d77ae40d54d6af65d7006ca33da7a259951b2ae9964581e7b540dced9f468abd; retains revisions 1 and 2 and certified publication clock."
+        }
+      ]
     }
   ]
 }
