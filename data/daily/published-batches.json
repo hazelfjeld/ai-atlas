@@ -10558,8 +10558,8 @@
       "source_batch_bytes": 32311,
       "edition_date": "2026-12-30",
       "validation_result": "independent_sha256_receipt_id_canonical_and_prior_alias_screen_primary_source_review",
-      "status": "pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "cloudflare_http_browser_and_githack_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-30-v3",
       "accepted_news_ids": [
         "ai-news-arxiv-2612-47176",
@@ -10614,8 +10614,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-30T18:22:16Z",
           "note": "Candidate edition SHA-256 d77ae40d54d6af65d7006ca33da7a259951b2ae9964581e7b540dced9f468abd; retains revisions 1 and 2 and certified publication clock."
+        },
+        {
+          "edition": "2026-12-30-v3",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 09e352f7c6ffb41bddc9becf1c62d4d560147849 passed Cloudflare workflow 52843445848 (production job 163590357997), including HTTP, caching, navigation and games checks with 9,707 PASS log entries. GitHack workflow 52843445828 (job 163582945901) verified revision 3 and both concept pages. Edition and source batch SHA-256 and UTF-8 lengths independently matched. Direct public retrieval unavailable; certification relies on hosted exact-commit checks.",
+          "verified_at": "2026-12-30T22:07:16Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-30T22:07:16Z",
+      "production_verified_revision": 3,
+      "last_verified_at": "2026-12-30T22:07:16Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-30&revision=3",
+      "production_commit": "09e352f7c6ffb41bddc9becf1c62d4d560147849",
+      "production_workflow_run_id": 52843445848,
+      "githack_workflow_run_id": 52843445828,
+      "verification_scope": "Exact main 09e352f7c6ffb41bddc9becf1c62d4d560147849 passed Cloudflare workflow 52843445848 (production job 163590357997), including HTTP, caching, navigation and games checks with 9,707 PASS log entries. GitHack workflow 52843445828 (job 163582945901) verified revision 3 and both concept pages. Edition and source batch SHA-256 and UTF-8 lengths independently matched. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
     }
   ]
 }
