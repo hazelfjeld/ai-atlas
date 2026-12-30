@@ -1329,9 +1329,17 @@
       "bytes": 41798,
       "sha256": "0d89312001b1d6ca6e5bdc2ebabb5d81e4b739a78b60557681b4e8bb5f5736a9",
       "published_at": "2026-12-29T20:35:00Z"
+    },
+    {
+      "date": "2026-12-29",
+      "revision": 5,
+      "path": "data/daily/editions/2026-12-29-v5.json",
+      "bytes": 43062,
+      "sha256": "3c33cebe1c2e6ff5b037000c9e8654f26e3cb837998cafcf4532560eedaffe07",
+      "published_at": "2026-12-30T00:26:21Z"
     }
   ],
   "last_successful_publish_at": "2026-12-29T23:02:57Z",
-  "status": "edition_revision_4_production_verified",
-  "coverage_note": "2026-12-29 v4 production verified: one Atlas-only concept addition; retains v3 news, sources, coverage and prior catalog records. Production HTTP/browser and GitHack checks passed. No collector cutoff changed by certification."
+  "status": "edition_revision_5_pending_production_verification",
+  "coverage_note": "2026-12-29 v5 candidate: Atlas-only DSparse; preserves revision 4 news, sources, coverage and prior catalog records. No new collector cutoff advanced. Verification pending."
 }

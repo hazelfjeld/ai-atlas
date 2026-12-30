@@ -7167,5 +7167,36 @@
         "https://epubs.siam.org/doi/abs/10.1137/1023004"
       ]
     ]
+  },
+  "MLD-1441": {
+    "reviewed_on": "2026-12-29",
+    "prerequisites": [
+      "MLD-1155",
+      "MLD-1060"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "A parallel drafter uses target-model hidden states to propose several tokens at once. DSparse retains a local window and uses four target attention heads, selected offline, to locate older contiguous spans in the existing target KV cache. It aligns retrieved keys with upcoming draft positions using rotary position information. Each draft layer can then attend to the local context and at most 32 retrieved entries per round in the reported implementation. The target still verifies candidate tokens."
+      ],
+      [
+        "When and why to use it",
+        "Consider this method when an earlier passage or code fragment is likely to recur after it has left the local drafting window. Full-history drafting would retain more information but increases cache and attention costs; the sparse retrieval approach trades a small retrieval budget for access to relevant distant context."
+      ],
+      [
+        "Worked example",
+        "In a long code-generation session, a function signature used much earlier may recur. Retrieve relevant older KV spans to help the drafter propose a matching continuation, then let the target model verify the draft. If a four-token proposal agrees with the target for the first three tokens, those three can be accepted before the next drafting round; the exact acceptance behavior depends on the verification implementation. This example illustrates the mechanism, not a measured speedup."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Fan et al. report 14.9–21.2% higher greedy mean acceptance length and 11.5–19.2% better single-request decoding speedup relative to DFlash 2 across three target models, averaged over six long-context and agentic benchmarks. These are relative author-reported gains, not absolute tokens per second or universal throughput gains. Retrieval and positional alignment introduce work, and benefits depend on distant recurrence, model compatibility and cache access. The cited abstract does not establish batched serving performance."
+      ]
+    ],
+    "citations": [
+      [
+        "Fan et al. (2026): DSparse primary preprint abstract and reported evaluation",
+        "https://arxiv.org/abs/2612.45354"
+      ]
+    ]
   }
 }

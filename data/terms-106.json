@@ -1,0 +1,39 @@
+[
+  {
+    "id": "MLD-1441",
+    "term": "DSparse",
+    "aliases": [
+      "DSparse long-context KV retrieval"
+    ],
+    "definition": "A parallel speculative drafting method that supplements a bounded local window of target-model hidden states by retrieving a small number of earlier entries from the target key-value cache.",
+    "topic": "Decoding and inference behavior",
+    "example": "In a long code-generation session, a function signature used much earlier may recur. Retrieve relevant older KV spans to help the drafter propose a matching continuation, then let the target model verify the draft.",
+    "caveat": "The reported greedy single-request results depend on recurrence, compatible target and drafter architecture, cache access and retrieval overhead. Batched serving and other workloads are not established by these results.",
+    "tags": [
+      "AI",
+      "DL",
+      "LLM"
+    ],
+    "stages": [
+      "Inference"
+    ],
+    "related_ids": [
+      "MLD-1155",
+      "MLD-1060",
+      "MLD-1355",
+      "MLD-1393"
+    ],
+    "reference_url": "https://arxiv.org/abs/2612.45354",
+    "source_ids": [
+      "DSPARSE-FAN-2026"
+    ],
+    "level": "Advanced",
+    "notes": "Emerging preprint submitted December 28, 2026; author-reported measurements, not independently reproduced.",
+    "related": [
+      "Speculative decoding",
+      "Rotary position embedding",
+      "Single-forward self-speculative decoding",
+      "Agent-aware KV-cache retention"
+    ]
+  }
+]
