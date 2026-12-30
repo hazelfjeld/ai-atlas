@@ -206,7 +206,7 @@
   },
   "MLD-0042": {
     "path": "terms/MLD-0042-agent-memory.html",
-    "sha256": "4c2ddf4021599750ae761e799b7346db1823aa0ce7582046e864b3d8d556eb69",
+    "sha256": "31b22c5c41afa17f0519462c1b61291cc3de56d0278cdb938bbf7064cd582368",
     "expanded": false
   },
   "MLD-0043": {
@@ -1046,7 +1046,7 @@
   },
   "MLD-0210": {
     "path": "terms/MLD-0210-context-window.html",
-    "sha256": "3ae9e38b8057bf7464e47f4ec6d5eb73a8005e42232c1d4d98db8642757b1e59",
+    "sha256": "291290e3ab44c291e00ff3b5f935591286020ed9d918aa057e7c44cb66f93c20",
     "expanded": false
   },
   "MLD-0211": {
@@ -5516,7 +5516,7 @@
   },
   "MLD-1104": {
     "path": "terms/MLD-1104-semantic-search.html",
-    "sha256": "048e1ce9f7866d78dab951f3a89310b3cd3068b3cf6e80606f81d5befcb83800",
+    "sha256": "13a6d283313b810a101f03a51f954974a862ac77d1a28cc001b47f2bbd2b502b",
     "expanded": false
   },
   "MLD-1105": {
@@ -6521,7 +6521,7 @@
   },
   "MLD-1305": {
     "path": "terms/MLD-1305-vector-index.html",
-    "sha256": "d7dbe8dfeb5aa697012d0ab64860d63a7fb16f274a84f2627efcb3f6ab71cfcd",
+    "sha256": "a1406d5604200f19d3c5452d69d76f55f90984d3ff3d81c5b3f002a743214d58",
     "expanded": false
   },
   "MLD-1306": {
@@ -7202,6 +7202,11 @@
   "MLD-1441": {
     "path": "terms/MLD-1441-dsparse.html",
     "sha256": "ff5503ebaad5544b735a0005b1d1034551b1f889d3c8b193b21cb4bba2f316ab",
+    "expanded": true
+  },
+  "MLD-1442": {
+    "path": "terms/MLD-1442-index-free-log-retrieval.html",
+    "sha256": "de1459478e2228e4ca5c9f2fc0e737314b5da0978ee942fd69ea51817aa99781",
     "expanded": true
   }
 }

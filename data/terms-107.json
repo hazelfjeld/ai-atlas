@@ -1,0 +1,41 @@
+[
+  {
+    "id": "MLD-1442",
+    "term": "Index-free log retrieval",
+    "aliases": [
+      "Regex-based agent memory recall",
+      "Append-only transcript retrieval",
+      "GrepMem"
+    ],
+    "definition": "An agent memory strategy that saves the full chronological activity log and searches its text on demand, instead of requiring embeddings or a prebuilt semantic index.",
+    "topic": "Agents and tool use",
+    "example": "A coding agent searches earlier tool output for an exact compiler error and retrieves the surrounding lines before trying a fix.",
+    "caveat": "Lossless storage is not lossless recall: search can miss relevant paraphrases, long logs add scanning and context costs, and logs need access controls, redaction and retention limits.",
+    "tags": [
+      "AI",
+      "LLM",
+      "SLM"
+    ],
+    "stages": [
+      "Inference"
+    ],
+    "related_ids": [
+      "MLD-0042",
+      "MLD-0210",
+      "MLD-1104",
+      "MLD-1305"
+    ],
+    "reference_url": "https://arxiv.org/abs/2611.25123",
+    "source_ids": [
+      "GREPMEM-YANG-2026"
+    ],
+    "level": "Intermediate",
+    "notes": "GrepMem is a named research implementation of the broader technique. Primary preprint submitted November 18, 2026; evaluation not independently reproduced.",
+    "related": [
+      "Agent memory",
+      "Context window",
+      "Semantic search",
+      "Vector index"
+    ]
+  }
+]
