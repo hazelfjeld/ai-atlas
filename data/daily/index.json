@@ -1337,9 +1337,17 @@
       "bytes": 43062,
       "sha256": "3c33cebe1c2e6ff5b037000c9e8654f26e3cb837998cafcf4532560eedaffe07",
       "published_at": "2026-12-30T00:26:21Z"
+    },
+    {
+      "date": "2026-12-29",
+      "revision": 6,
+      "path": "data/daily/editions/2026-12-29-v6.json",
+      "bytes": 44392,
+      "sha256": "566bf4b48f897ec6a5170fa85c2570abcb2cfc2f1b30d2bc8d4ab65384afdc1f",
+      "published_at": "2026-12-30T02:28:00Z"
     }
   ],
   "last_successful_publish_at": "2026-12-30T02:12:40Z",
-  "status": "edition_revision_5_production_verified",
-  "coverage_note": "2026-12-29 v5 production verified: one Atlas-only concept addition; retains v4 news, sources, coverage and prior catalog records. Production HTTP/browser and GitHack checks passed. No collector cutoff changed by certification."
+  "status": "edition_revision_6_pending_production_verification",
+  "coverage_note": "2026-12-29 v6 candidate: Atlas-only LexA technology profile; retains v5 news, sources, coverage and prior catalog records. No new collector cutoff advanced. Verification pending."
 }

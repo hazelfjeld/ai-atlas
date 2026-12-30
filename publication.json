@@ -8,7 +8,7 @@
   "published_counts": {
     "papers": 30,
     "alerts": 10,
-    "technologies": 312,
+    "technologies": 313,
     "terms": 1441,
     "playbooks": 20
   },
@@ -206,6 +206,13 @@
         "count": 1,
         "bytes": 3855,
         "sha256": "0ced94e07b2ab31562df4256a0eea1588ae0283106650693e678a2a228673bb8"
+      },
+      {
+        "path": "data/technologies-15.json",
+        "kind": "technologies",
+        "count": 1,
+        "bytes": 5771,
+        "sha256": "a1210645a9e8cfd121ad336a3432f233057c720a6301dfd5a11cdbc7e600622e"
       }
     ],
     "terms": [
@@ -1121,6 +1128,13 @@
         "date_added": "2026-12-28",
         "source_checked_on": "2026-12-28",
         "review_scope": "Official documentation and December 25 changelog reviewed December 28; endpoint not independently tested."
+      },
+      {
+        "id": "TECH-0313",
+        "source_proposal_id": "tech-proposal:lexa:2612.45385",
+        "date_added": "2026-12-29",
+        "source_checked_on": "2026-12-29",
+        "review_scope": "Original December 29 collector SHA-256 and 40,309 UTF-8 bytes independently matched. All 312 technology names and aliases screened. Author preprint, project methods and official repository reviewed; license not verified, no independent installation or benchmark. Local candidate, production verification pending."
       }
     ],
     "terms": [
