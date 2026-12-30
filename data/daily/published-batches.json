@@ -10630,6 +10630,53 @@
       "production_workflow_run_id": 52843445848,
       "githack_workflow_run_id": 52843445828,
       "verification_scope": "Exact main 09e352f7c6ffb41bddc9becf1c62d4d560147849 passed Cloudflare workflow 52843445848 (production job 163590357997), including HTTP, caching, navigation and games checks with 9,707 PASS log entries. GitHack workflow 52843445828 (job 163582945901) verified revision 3 and both concept pages. Edition and source batch SHA-256 and UTF-8 lengths independently matched. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "38fc8634792c5d306f62849d70629099ca0e97f0",
+      "source_batch_path": "daily-queue/batches/2026-12-30-atlas-daily-20261230-144648z-source-review-a.json",
+      "source_batch_sha256": "0edaed8a53db4cbde2173170fd9c31ae7afeea2c4caf3fdf5ab78c574f407fcc",
+      "source_batch_bytes": 32311,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261230-144648z-source-review-a",
+      "edition_date": "2026-12-30",
+      "batch_id": "catalog-publication-20261230-litert-tinyasr",
+      "validation_result": "independent_sha256_existing_canonical_technology_primary_source_review",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-30-v4",
+      "resolved_catalog_proposal_ids": [
+        "tech-proposal:litert:tinyasr-port:2026-12-30"
+      ],
+      "accepted_technology_ids": [
+        "TECH-0145"
+      ],
+      "accepted_term_ids": [],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 1
+      },
+      "review_notes": "Original source SHA-256 and 32,311 UTF-8 bytes independently matched. Existing TECH-0145 receives additive community documentation; exact first release date unknown. No runtime or license audit. Preserves all prior editions and receipts; no collector cutoff advanced.",
+      "publication_history": [
+        {
+          "edition": "2026-12-30-v4",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-30T23:30:31Z",
+          "note": "Candidate SHA-256 e46e9e9b0065ff9c3cca7da8ab3388ac123567f37c2a9e5e8f91cb0bfb903881 (33434 UTF-8 bytes); ten reports, four concepts, source coverage and verified clock preserved."
+        }
+      ]
     }
   ]
 }

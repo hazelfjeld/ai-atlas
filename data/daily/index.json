@@ -1377,9 +1377,17 @@
       "bytes": 32049,
       "sha256": "d77ae40d54d6af65d7006ca33da7a259951b2ae9964581e7b540dced9f468abd",
       "published_at": "2026-12-30T18:22:16Z"
+    },
+    {
+      "date": "2026-12-30",
+      "revision": 4,
+      "path": "data/daily/editions/2026-12-30-v4.json",
+      "sha256": "e46e9e9b0065ff9c3cca7da8ab3388ac123567f37c2a9e5e8f91cb0bfb903881",
+      "bytes": 33434,
+      "published_at": "2026-12-30T23:30:31Z"
     }
   ],
   "last_successful_publish_at": "2026-12-30T22:07:16Z",
-  "status": "edition_revision_3_production_verified",
-  "coverage_note": "2026-12-30 v3 production verified: partial source-reviewed daily collection, ten news reports and two additional encyclopedia concepts; preserves ActGRA and SAFI. LiteRT profile update remains pending. Exact Cloudflare HTTP/browser and GitHack checks passed."
+  "status": "edition_revision_4_pending_production_verification",
+  "coverage_note": "2026-12-30 v4: cumulative catalog-only LiteRT profile update; all ten news reports and four concepts retained. Pending exact production verification; last successful publication remains revision 3."
 }
