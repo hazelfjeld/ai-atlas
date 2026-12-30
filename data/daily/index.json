@@ -1379,7 +1379,7 @@
       "published_at": "2026-12-30T18:22:16Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-30T16:05:19Z",
-  "status": "edition_revision_3_pending_production_verification",
-  "coverage_note": "2026-12-30 v3: partial source-reviewed daily collection, ten news reports and two additional encyclopedia concepts; preserves ActGRA and SAFI. LiteRT profile update remains pending. Pending exact Cloudflare/GitHack/browser checks; last successful publication remains revision 2."
+  "last_successful_publish_at": "2026-12-30T22:07:16Z",
+  "status": "edition_revision_3_production_verified",
+  "coverage_note": "2026-12-30 v3 production verified: partial source-reviewed daily collection, ten news reports and two additional encyclopedia concepts; preserves ActGRA and SAFI. LiteRT profile update remains pending. Exact Cloudflare HTTP/browser and GitHack checks passed."
 }
