@@ -10194,8 +10194,8 @@
       "edition_date": "2026-12-29",
       "batch_id": "catalog-publication-20261229-woodbury-matrix-identity",
       "validation_result": "independent_sha256_canonical_alias_screen_full_derivation_local_catalog_validation",
-      "status": "pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "cloudflare_http_browser_and_githack_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-29-v4",
       "resolved_catalog_proposal_ids": [
         "term-proposal:woodbury-matrix-identity"
@@ -10227,8 +10227,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-29T20:35:00Z",
           "note": "Candidate SHA-256 0d89312001b1d6ca6e5bdc2ebabb5d81e4b739a78b60557681b4e8bb5f5736a9 (41798 bytes). No new collector cutoff."
+        },
+        {
+          "edition": "2026-12-29-v4",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 362cc39e58205bfe8a0e627050c5d214a9a91d74 passed Cloudflare workflow 52627573033 (production job 162866150263), including actual production asset, navigation, cache and game verification and 9,635 PASS log entries. GitHack workflow 52627573116 (job 162857709921) verified revision 4 and MLD-1440 exact bytes. Source batch and revisions 3 and 4 SHA-256 independently recalculated; all 54 collector batches reconciled. Direct archive and term retrieval unavailable; certification relies on hosted exact-commit checks.",
+          "verified_at": "2026-12-29T23:02:57Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-29T23:02:57Z",
+      "production_verified_revision": 4,
+      "last_verified_at": "2026-12-29T23:02:57Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-29&revision=4",
+      "production_commit": "362cc39e58205bfe8a0e627050c5d214a9a91d74",
+      "production_workflow_run_id": 52627573033,
+      "githack_workflow_run_id": 52627573116,
+      "verification_scope": "Exact main 362cc39e58205bfe8a0e627050c5d214a9a91d74 passed Cloudflare workflow 52627573033 (production job 162866150263), including actual production asset, navigation, cache and game verification and 9,635 PASS log entries. GitHack workflow 52627573116 (job 162857709921) verified revision 4 and MLD-1440 exact bytes. Source batch and revisions 3 and 4 SHA-256 independently recalculated; all 54 collector batches reconciled. Direct archive and term retrieval unavailable; certification relies on hosted exact-commit checks."
     }
   ]
 }

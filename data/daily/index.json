@@ -1331,7 +1331,7 @@
       "published_at": "2026-12-29T20:35:00Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-29T20:02:08Z",
-  "status": "edition_revision_4_pending_production_verification",
-  "coverage_note": "2026-12-29 v4 candidate: Atlas-only Woodbury matrix identity; retains v3 news, coverage and prior catalog records. No new collector cutoff advanced. Verification pending."
+  "last_successful_publish_at": "2026-12-29T23:02:57Z",
+  "status": "edition_revision_4_production_verified",
+  "coverage_note": "2026-12-29 v4 production verified: one Atlas-only concept addition; retains v3 news, sources, coverage and prior catalog records. Production HTTP/browser and GitHack checks passed. No collector cutoff changed by certification."
 }
