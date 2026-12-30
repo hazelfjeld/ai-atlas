@@ -79,6 +79,12 @@ def open_current_revision(request, path, revision, attempts=12, interval=4, paus
                          + ' checks: ' + (path or '/') + ', observed ' + repr(observed))
 
 
+def verify_homepage_rewrite(request, directory, revision, **retry_options):
+    """The root alias must converge to the same revision and exact index bytes."""
+    with open_current_revision(request, '', revision, **retry_options) as response:
+        assert response.status == 200 and response.read() == (directory / 'index.html').read_bytes(), 'Homepage rewrite failed'
+
+
 def check_cache_policy(path, cache):
     if path == 'site-theme.js':
         directives = {part.strip().lower() for part in cache.split(',')}
@@ -128,8 +134,7 @@ def verify(base, directory, revision):
     paths += [list(pages.values())[0]['path'], list(pages.values())[-1]['path']]
     with ThreadPoolExecutor(max_workers=4) as pool:
         checked = list(pool.map(check, dict.fromkeys(paths)))
-    with request('') as response:
-        assert response.status == 200 and response.read() == (directory / 'index.html').read_bytes(), 'Homepage rewrite failed'
+    verify_homepage_rewrite(request, directory, revision)
     with request('publication.json') as response:
         etag = response.headers['ETag']
     try:
