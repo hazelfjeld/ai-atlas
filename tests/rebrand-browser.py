@@ -3,7 +3,7 @@ import argparse
 import json
 import os
 from pathlib import Path
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 
 p=argparse.ArgumentParser()
 p.add_argument('--base', required=True)
