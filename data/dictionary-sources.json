@@ -1825,5 +1825,12 @@
     "url": "https://arxiv.org/abs/2612.45354",
     "kind": "Primary research preprint",
     "review_status": "Abstract and submission metadata reviewed 2026-12-29; author measurements not independently reproduced."
+  },
+  {
+    "id": "GREPMEM-YANG-2026",
+    "title": "Yang, Shi and Zhao: Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents",
+    "url": "https://arxiv.org/abs/2611.25123",
+    "kind": "Primary research preprint",
+    "review_status": "Abstract and submission metadata reviewed 2026-12-29; author-reported experiments, not independently reproduced."
   }
 ]

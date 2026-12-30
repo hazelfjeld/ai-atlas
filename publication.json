@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 313,
-    "terms": 1441,
+    "terms": 1442,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -957,6 +957,13 @@
         "sha256": "6c2adff5de564b1bdee1dfbf82bc3143606f705d56c7d82bce036ae1037b100e",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-107.json",
+        "bytes": 1393,
+        "sha256": "f9d56eaa9069d4d82f4ff6e6dfe68f81339c0ce783cb50547f33b82b71d4e743",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -968,8 +975,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 77735,
-      "sha256": "e442a619f4d2903e73f2289bf8c0a843746495ba5e3b1562d2f97e962b12bce0"
+      "bytes": 78118,
+      "sha256": "9a99e1cd2cdc57bb520e39a3b67ab2814eee403dc1627966a1df699abc28d29a"
     },
     {
       "path": "data/technology-sources.json",
@@ -1024,10 +1031,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1441,
-    "linked_term_count": 1441,
-    "detailed_page_count": 154,
-    "editorially_reviewed_guide_count": 154,
+    "imported_term_count": 1442,
+    "linked_term_count": 1442,
+    "detailed_page_count": 155,
+    "editorially_reviewed_guide_count": 155,
     "reviewed_on": "2026-12-29",
     "page_manifest": "terms/manifest.json"
   },
@@ -1809,6 +1816,13 @@
         "date_added": "2026-12-29",
         "source_checked_on": "2026-12-29",
         "review_scope": "Original December 29 collector proposal and receipt reconciled; 1,440 canonical names and aliases screened; primary abstract reviewed. Candidate, production verification pending."
+      },
+      {
+        "id": "MLD-1442",
+        "source_proposal_id": "term-proposal:index-free-log-recall:2026-11-23",
+        "date_added": "2026-12-29",
+        "source_checked_on": "2026-12-29",
+        "review_scope": "Original November 23 collector SHA-256 and 49,126 UTF-8 bytes matched; all 1,441 canonical names and aliases screened. Primary abstract and submission metadata reviewed; author-reported results, not independently reproduced. Local candidate only."
       }
     ]
   }

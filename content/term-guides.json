@@ -7198,5 +7198,36 @@
         "https://arxiv.org/abs/2612.45354"
       ]
     ]
+  },
+  "MLD-1442": {
+    "reviewed_on": "2026-12-29",
+    "prerequisites": [
+      "MLD-0042",
+      "MLD-0210"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "Append observations and actions to a chronological text log. When the active context no longer contains an earlier detail, the agent supplies a regular expression to a search tool; matching spans and nearby lines can be inserted back into the active context. GrepMem uses this simple combination instead of a separately trained retrieval model, embedding index or preemptive memory extraction."
+      ],
+      [
+        "When and why to use it",
+        "Use it when exact identifiers, error strings, or earlier tool messages can be searched and when retaining a faithful record is valuable. It is a lightweight alternative to embedding-based retrieval and lossy summarization. If the query is mostly conceptual or paraphrased, semantic search or a hybrid design may be preferable."
+      ],
+      [
+        "Worked example",
+        "A coding agent encounters E0425 after 40 tool calls. It searches its prior log for the identifier, retrieves the line mentioning the missing import and checks the surrounding compiler output before editing. Keeping a full log does not mean placing all 40 calls into every model prompt. This is an illustrative workflow, not an experiment."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Yang, Shi and Zhao report 95–97% accuracy on their ContextBench evaluation versus at most 21% for their lossy baselines, and an 8.8 percentage-point advantage over SUPO summarization on BCP-Multi. These are author-reported results for their evaluated systems and tasks, not guarantees. Regex queries can miss synonyms, scanning cost can grow with log length, and recovered text remains untrusted input. Lossless storage does not establish complete retrieval. Scope logs to the correct agent and user, remove secrets, and set retention limits."
+      ]
+    ],
+    "citations": [
+      [
+        "Yang, Shi and Zhao (2026): GrepMem primary preprint abstract and reported evaluation",
+        "https://arxiv.org/abs/2611.25123"
+      ]
+    ]
   }
 }
