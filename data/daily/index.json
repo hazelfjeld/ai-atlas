@@ -1353,9 +1353,17 @@
       "bytes": 45701,
       "sha256": "c24559565c0bf7fd6732ddfb4c57ab6d7b3f85165df9f6596837f1c4624c62c1",
       "published_at": "2026-12-30T05:26:05Z"
+    },
+    {
+      "date": "2026-12-30",
+      "revision": 1,
+      "path": "data/daily/editions/2026-12-30-v1.json",
+      "bytes": 2132,
+      "sha256": "c186d131040dffc60d0d47b108f3e322143ac5bf5ffaa3e7c60954f52ca9195b",
+      "published_at": "2026-12-30T09:26:42Z"
     }
   ],
   "last_successful_publish_at": "2026-12-30T08:21:40Z",
-  "status": "edition_revision_7_production_verified",
-  "coverage_note": "2026-12-29 v7 production verified: one Atlas-only concept addition; retains v6 news, sources, coverage and prior catalog records. Production HTTP/browser and GitHack checks passed. No collector cutoff changed by certification."
+  "status": "edition_revision_1_pending_production_verification",
+  "coverage_note": "December 30 v1 candidate: Atlas-only ActGRA concept; no news collection or collector cutoff advancement. Pending production verification."
 }

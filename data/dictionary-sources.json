@@ -1832,5 +1832,19 @@
     "url": "https://arxiv.org/abs/2611.25123",
     "kind": "Primary research preprint",
     "review_status": "Abstract and submission metadata reviewed 2026-12-29; author-reported experiments, not independently reproduced."
+  },
+  {
+    "id": "POCKETRL-CHUNG-DU-2026",
+    "title": "Chung and Du: PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+    "url": "https://arxiv.org/abs/2611.37942",
+    "kind": "Primary research preprint",
+    "review_status": "Methods and author-reported evaluation reviewed 2026-12-30; not independently replicated."
+  },
+  {
+    "id": "POCKETRL-PROJECT-2026",
+    "title": "PocketRL: project documentation and comparison tables",
+    "url": "https://dualverse-ai.github.io/pocketrl/",
+    "kind": "First-party research project",
+    "review_status": "Project documentation reviewed 2026-12-30; hardware and cost claims not independently reproduced."
   }
 ]

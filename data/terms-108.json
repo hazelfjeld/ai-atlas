@@ -1,0 +1,40 @@
+[
+  {
+    "id": "MLD-1443",
+    "term": "ActGRA",
+    "aliases": [
+      "Activation-guided gradient projection"
+    ],
+    "definition": "A memory-efficient training method that projects weight gradients into a small basis fitted to layer input activations and maintains compressed optimizer state while updating the full weights.",
+    "topic": "Optimization and training dynamics",
+    "example": "For a 4096 by 4096 linear layer, rank 128 reduces the projected gradient buffer to 4096 by 128 entries; the update is lifted back into the full weight matrix.",
+    "caveat": "The projection discards gradient directions outside its fitted basis; rank, activation distribution and refitting matter. Reported PocketRL memory and cost gains also depend on other implementation choices, not ActGRA alone.",
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "LLM",
+      "SLM"
+    ],
+    "stages": [
+      "Training"
+    ],
+    "related_ids": [
+      "MLD-0474",
+      "MLD-0850",
+      "MLD-1012"
+    ],
+    "reference_url": "https://arxiv.org/abs/2611.37942",
+    "source_ids": [
+      "POCKETRL-CHUNG-DU-2026",
+      "POCKETRL-PROJECT-2026"
+    ],
+    "level": "Advanced",
+    "notes": "Named technique in the PocketRL preprint (November 27, 2026). The descriptive alias is not an asserted acronym expansion. Author results have not been independently replicated.",
+    "related": [
+      "Gradient",
+      "Optimizer state",
+      "Reinforcement learning"
+    ]
+  }
+]

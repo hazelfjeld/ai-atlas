@@ -10426,6 +10426,53 @@
       "production_workflow_run_id": 52703584548,
       "githack_workflow_run_id": 52703584570,
       "verification_scope": "Exact production commit 663787077d5afd836aaf466886ed4a932327f498 passed Cloudflare workflow 52703584548 (production job 163117653089), including production HTTP, caching, navigation and games checks with 9,699 PASS log entries. Catalog/GitHack workflow 52703584570 passed. Original source batch and v6/v7 SHA-256 and UTF-8 lengths independently matched; all 54 collector batches reconciled. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "aef95e880e0944d4ae75339ab70f48e74e7852a2",
+      "source_batch_path": "daily-queue/batches/2026-11-30-atlas-daily-20261130-141900z-source-review-a.json",
+      "source_batch_sha256": "35352cf142c75bdd6a5de88f6f055d2ab64ebbda4d5d315a85e4e512b9f6ebc1",
+      "source_batch_bytes": 39643,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261130-141900z-source-review-a",
+      "edition_date": "2026-12-30",
+      "batch_id": "catalog-publication-20261230-actgra",
+      "validation_result": "independent_sha256_canonical_alias_screen_primary_methods_review",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-30-v1",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:actgra:2026-11-30"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1443"
+      ],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact collector bytes independently verified; all 1,442 canonical names and aliases screened; primary methods and project comparison reviewed. New catalog-only date, no news collection or cutoff advancement. Candidate only.",
+      "publication_history": [
+        {
+          "edition": "2026-12-30-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-30T09:26:42Z",
+          "note": "Candidate SHA-256 c186d131040dffc60d0d47b108f3e322143ac5bf5ffaa3e7c60954f52ca9195b (2132 bytes). No new collector cutoff."
+        }
+      ]
     }
   ]
 }

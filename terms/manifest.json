@@ -2366,7 +2366,7 @@
   },
   "MLD-0474": {
     "path": "terms/MLD-0474-gradient.html",
-    "sha256": "b53c242cb8aba4d80019a2f55b6e033d029d9183f5832ff78ae73687b8dee743",
+    "sha256": "cba1b0e462202768db3a30f75135321e3d1c26ff1c55dac68524dbf2ec549e02",
     "expanded": false
   },
   "MLD-0475": {
@@ -4246,7 +4246,7 @@
   },
   "MLD-0850": {
     "path": "terms/MLD-0850-optimizer-state.html",
-    "sha256": "62bebddcfe212455ce83fa2c433baa1806b1ec16a5e59e2a1aa6220663836c09",
+    "sha256": "9661e9caf66e5aa98b010da7002fed62041f49bbf46c9156dd9735b09795b286",
     "expanded": false
   },
   "MLD-0851": {
@@ -5056,7 +5056,7 @@
   },
   "MLD-1012": {
     "path": "terms/MLD-1012-reinforcement-learning.html",
-    "sha256": "bc7cbb4dbdb41286fc2b009af626e4c5f6ff1d0e7c1f52e121972879a386f741",
+    "sha256": "42f6a79ed9b2cfda6065f30276eee3f79da8faf9702d7b5c0cbe96f76d2b4699",
     "expanded": false
   },
   "MLD-1013": {
@@ -7207,6 +7207,11 @@
   "MLD-1442": {
     "path": "terms/MLD-1442-index-free-log-retrieval.html",
     "sha256": "de1459478e2228e4ca5c9f2fc0e737314b5da0978ee942fd69ea51817aa99781",
+    "expanded": true
+  },
+  "MLD-1443": {
+    "path": "terms/MLD-1443-actgra.html",
+    "sha256": "c9c4319a48b1ac7ab67423900a5f15f91976b6c2e0e39222eb82954094ea6b53",
     "expanded": true
   }
 }
