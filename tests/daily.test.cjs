@@ -2201,3 +2201,23 @@ test('December 29 LexA candidate preserves no-script access to the certified edi
  const ix=D.validateIndex(JSON.parse(fs.readFileSync('data/daily/index.json','utf8')));
  assertNoScriptArchiveDiscovery(ix,'data/daily/editions/2026-12-29-v6.json');
 });
+
+test('December 30 reviewed queue preserves both certified concepts and pins the new edition and receipt',()=>{
+ const read=p=>JSON.parse(fs.readFileSync(p,'utf8')), crypto=require('node:crypto'), ix=read('data/daily/index.json'), ledger=read('data/daily/published-batches.json').receipts;
+ const before=ix.editions.find(e=>e.date==='2026-12-30'&&e.revision===2), after=ix.editions.find(e=>e.date==='2026-12-30'&&e.revision===3), receipt=ledger.find(r=>r.batch_id==='atlas-daily-20261230-144648z-source-review-a');
+ assert.ok(before&&after&&receipt);
+ const digest=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+ assert.equal(digest(before.path),'7607e524810b124158783a25a189022b38520f4c20846990e88af6f109e191ef');
+ assert.equal(digest(after.path),'d77ae40d54d6af65d7006ca33da7a259951b2ae9964581e7b540dced9f468abd');
+ assert.equal(digest(after.path),after.sha256);assert.equal(fs.statSync(after.path).size,after.bytes);
+ const a=read(before.path),b=D.validateEdition(read(after.path),after);
+ assert.deepEqual(b.terms.filter(t=>a.terms.some(u=>u.id===t.id)),a.terms);
+ assert.deepEqual(b.terms.filter(t=>!a.terms.some(u=>u.id===t.id)).map(t=>t.id),receipt.accepted_term_ids);
+ assert.deepEqual(receipt.accepted_term_ids,['MLD-1445','MLD-1446']);
+ assert.equal(b.coverage.status,'partial');assert.equal(b.news.length,10);assert.equal(b.technologies.length,0);
+ assert.deepEqual(b.news.map(n=>n.id),receipt.accepted_news_ids);assert.deepEqual(b.news.map(n=>n.source_record_id),receipt.source_news_ids);
+ assert.equal(receipt.source_batch_sha256,'0edaed8a53db4cbde2173170fd9c31ae7afeea2c4caf3fdf5ab78c574f407fcc');assert.equal(receipt.source_batch_bytes,32311);
+ assert.equal(ledger.filter(r=>r.batch_id===receipt.batch_id).length,1);
+ assert.ok(receipt.deferred_catalog_proposal_ids.includes('tech-proposal:litert:tinyasr-port:2026-12-30'));
+ assert.equal(ix.last_successful_publish_at,verifiedPublicationClock());assertNoScriptArchiveDiscovery(ix,after.path);
+});
