@@ -126,7 +126,7 @@
   },
   "MLD-0026": {
     "path": "terms/MLD-0026-adamw.html",
-    "sha256": "2b17a53a91ce8d9b5e84ef6b3c052306b14b5ed24ad0fa3c3cdc79b0fbb4d775",
+    "sha256": "a596582f2de505eba8f4568ffcc11201efbb4a013fccd67c882dc497af5cb6cc",
     "expanded": false
   },
   "MLD-0027": {
@@ -1186,7 +1186,7 @@
   },
   "MLD-0238": {
     "path": "terms/MLD-0238-cpu-offloading.html",
-    "sha256": "51244c394eab15e02de4c3cdc4fdcf62e0616a6d218c590b4e6edb149babe095",
+    "sha256": "93cd3e62f2f1a7b7dca0ffaeffe4496d3effe8aad5341d4786f677fb0719bb07",
     "expanded": false
   },
   "MLD-0239": {
@@ -1781,7 +1781,7 @@
   },
   "MLD-0357": {
     "path": "terms/MLD-0357-embedding.html",
-    "sha256": "14b39fa3b2ce89fafcbc6de98472be85b0d8e25594f83aa5de5726479d1278fb",
+    "sha256": "27ebec7c638272c7f751c34452139762b4b65dbbd0f0580a96c9a8f8aac31f8d",
     "expanded": true
   },
   "MLD-0358": {
@@ -2251,7 +2251,7 @@
   },
   "MLD-0451": {
     "path": "terms/MLD-0451-gating-mechanism.html",
-    "sha256": "da9e61ccb185dadaafc8f16f151f53a2bdc73cd5b4bc37f1841d7aa77ade9b30",
+    "sha256": "89a599292315020b9fc5f512a8f28e7ab30d231ca8b0cbb649bc56bb4fd1e526",
     "expanded": false
   },
   "MLD-0452": {
@@ -3436,7 +3436,7 @@
   },
   "MLD-0688": {
     "path": "terms/MLD-0688-low-rank-adaptation.html",
-    "sha256": "ca22aa1b4472bd1fdeb0a938c3d6c9cad28019a8277e5ac9327071a69a646416",
+    "sha256": "7d600e6f633a4230dc03cab8c30503796738dfa2224d853050c39a24f6435dbd",
     "expanded": false
   },
   "MLD-0689": {
@@ -3956,7 +3956,7 @@
   },
   "MLD-0792": {
     "path": "terms/MLD-0792-n-gram.html",
-    "sha256": "a6b31a9451b16937dcb73695cc21dc10dea1ae948cae01e330b3006b822ba677",
+    "sha256": "b0925d4477ad00dab8a7560746066584436e080f3849debd2f7a839644b03e0d",
     "expanded": false
   },
   "MLD-0793": {
@@ -4371,7 +4371,7 @@
   },
   "MLD-0875": {
     "path": "terms/MLD-0875-parameter-efficient-fine-tuning.html",
-    "sha256": "06c9ca8bf24c7b4b13aca272231d2ffae913a510fd09c60862d9a0a8abc6b6e7",
+    "sha256": "ff08597b8e4b6b3de7dbd59fa35f4f13f86a7e6e31afe98c32d85ec38e3eda8f",
     "expanded": false
   },
   "MLD-0876": {
@@ -6146,7 +6146,7 @@
   },
   "MLD-1230": {
     "path": "terms/MLD-1230-tf-idf.html",
-    "sha256": "f89d40e38dcbaa499f13f67fbfd7e873e3c781241f1d9b4b09079f11a6220e26",
+    "sha256": "484c6d832d7db8fa67eecb3bc796f6794f3754af986e99da192adb6c0d3a46a7",
     "expanded": false
   },
   "MLD-1231": {
