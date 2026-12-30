@@ -1846,5 +1846,19 @@
     "url": "https://dualverse-ai.github.io/pocketrl/",
     "kind": "First-party research project",
     "review_status": "Project documentation reviewed 2026-12-30; hardware and cost claims not independently reproduced."
+  },
+  {
+    "id": "SAFI-LIU-2026",
+    "title": "Liu et al.: Teaching Vision-Language-Action Models to Stop Safely",
+    "url": "https://arxiv.org/abs/2611.26239",
+    "kind": "Primary research preprint",
+    "review_status": "Abstract and submission metadata reviewed 2026-12-30; author results not independently reproduced."
+  },
+  {
+    "id": "SAFI-PROJECT-2026",
+    "title": "SAFI: first-party method and evaluation walkthrough",
+    "url": "https://franciscoliu.github.io/SAFI/",
+    "kind": "First-party research project",
+    "review_status": "Method, benchmark scope and author-reported comparisons reviewed 2026-12-30; no real-world safety guarantee established."
   }
 ]

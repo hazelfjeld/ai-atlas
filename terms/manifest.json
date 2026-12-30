@@ -46,7 +46,7 @@
   },
   "MLD-0010": {
     "path": "terms/MLD-0010-action-space.html",
-    "sha256": "c4dcf336991b06af6b29b07646d617e451af90e77a0f45edd7990cc471d0508a",
+    "sha256": "ab76a9c941abbccf0f076a4ced64e5415d315dfbd955e6cb62844cf36924fafb",
     "expanded": false
   },
   "MLD-0011": {
@@ -2636,7 +2636,7 @@
   },
   "MLD-0528": {
     "path": "terms/MLD-0528-human-in-the-loop.html",
-    "sha256": "68c141186d09dd01395222fd03a48efd31e8ec9379570ff0006f841ff307f6da",
+    "sha256": "1fe611d4cde19fa9a2eff4dce63161c8f75648fa2e0f0b9386fd626449fec73b",
     "expanded": false
   },
   "MLD-0529": {
@@ -2696,7 +2696,7 @@
   },
   "MLD-0540": {
     "path": "terms/MLD-0540-imitation-learning.html",
-    "sha256": "8165b26eaa8715300b6ad33989c5206a172cffba0ded35a6bc8531bb9c31815f",
+    "sha256": "18594d83bd7e5fff65cb981e73f13b2a0b99b065bf2310f92abc4234707fa399",
     "expanded": false
   },
   "MLD-0541": {
@@ -5321,7 +5321,7 @@
   },
   "MLD-1065": {
     "path": "terms/MLD-1065-safety-evaluation.html",
-    "sha256": "7dc1f571bee2e5ac64c8f290b6e6a5a30a0dba9959dd712ce47eb2f4798fa0a0",
+    "sha256": "f66387d428c1dd5a4d12df5e082002ba19df9595831123e3659439a88133fd06",
     "expanded": false
   },
   "MLD-1066": {
@@ -7212,6 +7212,11 @@
   "MLD-1443": {
     "path": "terms/MLD-1443-actgra.html",
     "sha256": "c9c4319a48b1ac7ab67423900a5f15f91976b6c2e0e39222eb82954094ea6b53",
+    "expanded": true
+  },
+  "MLD-1444": {
+    "path": "terms/MLD-1444-state-aware-fallback-imitation.html",
+    "sha256": "912bff22dec01c182faa3ea6f91400e50dfbc0c03a598a726fa22718647ae5dc",
     "expanded": true
   }
 }

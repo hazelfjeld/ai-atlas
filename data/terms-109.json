@@ -1,0 +1,45 @@
+[
+  {
+    "id": "MLD-1444",
+    "term": "State-Aware Fallback Imitation",
+    "aliases": [
+      "SAFI",
+      "Mid-execution robot stop-policy imitation"
+    ],
+    "definition": "A robotics imitation-learning method that teaches an explicit holding response at intermediate states of prohibited tasks while preserving the policy’s permitted skills.",
+    "topic": "AI safety and alignment",
+    "example": "If a prohibited placement is interrupted while a robot holds a bottle, a trained fallback may maintain the grip and stop arm motion rather than complete the placement or drop the bottle.",
+    "caveat": "Holding is appropriate only for states where it is safe. Simulated benchmark performance does not establish safety across unseen robots, physical hazards or state distributions; independent supervision and stopping controls remain necessary.",
+    "tags": [
+      "AI",
+      "DL",
+      "Robotics",
+      "Safety",
+      "RL"
+    ],
+    "stages": [
+      "Training",
+      "Adaptation",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0540",
+      "MLD-0010",
+      "MLD-0528",
+      "MLD-1065"
+    ],
+    "reference_url": "https://arxiv.org/abs/2611.26239",
+    "source_ids": [
+      "SAFI-LIU-2026",
+      "SAFI-PROJECT-2026"
+    ],
+    "level": "Advanced",
+    "notes": "Named method in the November 19, 2026 preprint Teaching Vision-Language-Action Models to Stop Safely. Author-reported results are not independently replicated.",
+    "related": [
+      "Imitation learning",
+      "Action space",
+      "Human-in-the-loop",
+      "Safety evaluation"
+    ]
+  }
+]
