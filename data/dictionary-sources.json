@@ -1818,5 +1818,12 @@
     "url": "https://epubs.siam.org/doi/abs/10.1137/1023004",
     "kind": "Primary mathematical paper",
     "review_status": "Publisher abstract reviewed 2026-12-29; full paper access restricted."
+  },
+  {
+    "id": "DSPARSE-FAN-2026",
+    "title": "Fan et al.: DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+    "url": "https://arxiv.org/abs/2612.45354",
+    "kind": "Primary research preprint",
+    "review_status": "Abstract and submission metadata reviewed 2026-12-29; author measurements not independently reproduced."
   }
 ]

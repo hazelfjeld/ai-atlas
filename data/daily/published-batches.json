@@ -10243,6 +10243,53 @@
       "production_workflow_run_id": 52627573033,
       "githack_workflow_run_id": 52627573116,
       "verification_scope": "Exact main 362cc39e58205bfe8a0e627050c5d214a9a91d74 passed Cloudflare workflow 52627573033 (production job 162866150263), including actual production asset, navigation, cache and game verification and 9,635 PASS log entries. GitHack workflow 52627573116 (job 162857709921) verified revision 4 and MLD-1440 exact bytes. Source batch and revisions 3 and 4 SHA-256 independently recalculated; all 54 collector batches reconciled. Direct archive and term retrieval unavailable; certification relies on hosted exact-commit checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "380ef3710b973d942f7b6848bb03e73da2c45d9f",
+      "source_batch_path": "daily-queue/batches/2026-12-29-atlas-daily-20261229-144000z-source-review-a.json",
+      "source_batch_sha256": "e52111c3bed57db735df1a26857ab9734b0ae54433e6b941c5fdd8725691904b",
+      "source_batch_bytes": 40309,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261229-144000z-source-review-a",
+      "edition_date": "2026-12-29",
+      "batch_id": "catalog-publication-20261229-dsparse",
+      "validation_result": "primary_abstract_canonical_alias_screen_local_candidate",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-29-v5",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:dsparse:2612.45354"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1441"
+      ],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Original collector receipt reconciled, canonical names and aliases screened, primary preprint abstract reviewed. Local candidate only; retains all revision 4 records and coverage. No new collector cutoff.",
+      "publication_history": [
+        {
+          "edition": "2026-12-29-v5",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-30T00:26:21Z",
+          "note": "Candidate SHA-256 3c33cebe1c2e6ff5b037000c9e8654f26e3cb837998cafcf4532560eedaffe07 (43062 bytes). No new collector cutoff."
+        }
+      ]
     }
   ]
 }
