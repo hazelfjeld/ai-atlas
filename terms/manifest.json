@@ -5296,7 +5296,7 @@
   },
   "MLD-1060": {
     "path": "terms/MLD-1060-rotary-position-embedding.html",
-    "sha256": "d72d26aa1773a594df934397c94761fe374e9a99e852931fedd5c775c6a090b1",
+    "sha256": "f4624d7d84cd8b65944ec472baff7142ad84350fd71d706b12e84ce953e94005",
     "expanded": false
   },
   "MLD-1061": {
@@ -5771,7 +5771,7 @@
   },
   "MLD-1155": {
     "path": "terms/MLD-1155-speculative-decoding.html",
-    "sha256": "5f5dfbc35925ec64973a6988f9e5e8bd0e1072d36aca58c0c5144f9755f57003",
+    "sha256": "3a8082c2490b1c22db0b7a71e4a2e79691c7f487cb72f2136fd2c858f8fdf601",
     "expanded": false
   },
   "MLD-1156": {
@@ -6771,7 +6771,7 @@
   },
   "MLD-1355": {
     "path": "terms/MLD-1355-single-forward-self-speculative-decoding.html",
-    "sha256": "20e63b2e0034275815ad0b4d3481f40acd8a4f985b4bedae2ea8927fdd8e2df0",
+    "sha256": "40baa516155625a3d3e4be50c663cc37dc2ce8ee07409ead347479861c35d576",
     "expanded": true
   },
   "MLD-1356": {
@@ -6961,7 +6961,7 @@
   },
   "MLD-1393": {
     "path": "terms/MLD-1393-agent-aware-kv-cache-retention.html",
-    "sha256": "69e98691ea3664e5e4dd2e3f24ed9cd03c1bcfcc07c21fb1414862e67f4bfc95",
+    "sha256": "0d346b2736f39178906673611060639bb0648ef39a6263ca5d65dc16ce5cd974",
     "expanded": true
   },
   "MLD-1394": {
@@ -7197,6 +7197,11 @@
   "MLD-1440": {
     "path": "terms/MLD-1440-woodbury-matrix-identity.html",
     "sha256": "ca84b2c9b8ebb4917aeab323d7e49fbc687bba677455bd89cd73ae85f275522f",
+    "expanded": true
+  },
+  "MLD-1441": {
+    "path": "terms/MLD-1441-dsparse.html",
+    "sha256": "ff5503ebaad5544b735a0005b1d1034551b1f889d3c8b193b21cb4bba2f316ab",
     "expanded": true
   }
 }
