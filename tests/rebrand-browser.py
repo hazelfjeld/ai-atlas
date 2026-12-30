@@ -3,7 +3,7 @@ import argparse
 import json
 import os
 from pathlib import Path
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 
 p=argparse.ArgumentParser()
 p.add_argument('--base', required=True)
@@ -2187,7 +2187,9 @@ with sync_playwright() as p:
             page.goto(base+'index.html#/overview')
             field=page.locator('#global-query')
             field.wait_for(state='visible')
-            live=page.locator('.topbar .global-search').evaluate("""el=>{
+            expect(page.locator('.topbar a.atlas-unstarted-search-link')).to_be_hidden()
+            expect(page.locator('.topbar .global-search:visible')).to_have_count(1)
+            live=page.locator('form#global-search').evaluate("""el=>{
                 const s=getComputedStyle(el),r=el.getBoundingClientRect();
                 const input=el.querySelector('input');
                 return {height:r.height,padding:s.paddingLeft,

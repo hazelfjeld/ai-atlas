@@ -2475,6 +2475,7 @@ html:not(.atlas-enhanced) :is(.sidebar-actions,.games-header__inner) > #theme-to
    Match Discover's existing readable, centered fallback. The icon remains
    in the source for the enhanced form, where it represents real search. */
 :is(.app-shell .topbar > a.atlas-script-recovery-link,
+    .app-shell .topbar > a.atlas-unstarted-search-link,
     .app-shell .topbar > noscript > a.nojs-catalog-link,
     a.site-mobile-chrome__search[data-search-route]){
   font-size:13px;font-weight:400;line-height:1.4;color:var(--ink);text-align:center;
@@ -2483,6 +2484,13 @@ html:not(.atlas-enhanced) :is(.sidebar-actions,.games-header__inner) > #theme-to
 a.site-mobile-chrome__search[data-search-route] > .site-mobile-chrome__search-icon{display:none}
 .app-shell .topbar > a.atlas-script-recovery-link{min-height:44px}
 .app-shell .topbar > a.atlas-script-recovery-link:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+/* If neither independent Discover script starts, expose a real link just as
+   native pages do. Once either existing search handler is ready, restore the
+   real form. The no-JS branch already has its own equivalent native link. */
+.app-shell .topbar > a.atlas-unstarted-search-link{display:none;min-height:44px}
+html:not(.atlas-enhanced) .app-shell .topbar > form.global-search:not(.atlas-search-recovery){display:none}
+html:not(.atlas-enhanced) .app-shell .topbar > form.global-search:not(.atlas-search-recovery) + a.atlas-unstarted-search-link{display:flex}
+.app-shell .topbar > a.atlas-unstarted-search-link:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 /* atlas-shared-scriptfree-browse:end */
 
 /* atlas-midwidth-discover-reading:begin */
