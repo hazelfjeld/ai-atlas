@@ -10316,8 +10316,8 @@
       "edition_date": "2026-12-29",
       "batch_id": "catalog-publication-20261229-lexa",
       "validation_result": "independent_sha256_canonical_alias_screen_primary_preprint_project_and_repository_review",
-      "status": "pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "cloudflare_http_browser_and_githack_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-29-v6",
       "resolved_catalog_proposal_ids": [
         "tech-proposal:lexa:2612.45385"
@@ -10349,8 +10349,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-30T02:28:00Z",
           "note": "Candidate SHA-256 566bf4b48f897ec6a5170fa85c2570abcb2cfc2f1b30d2bc8d4ab65384afdc1f (44392 bytes). No new collector cutoff."
+        },
+        {
+          "edition": "2026-12-29-v6",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 7eb8c0050de8fdc30b74de97227ce240043af31f passed Cloudflare workflow 52679850441 (production job 163037617167), including production HTTP, navigation, cache and game checks and 9,699 PASS log entries. GitHack workflow 52679850428 (job 163031216658) verified revision 6 bytes and catalog checks passed. Source batch and revisions 5 and 6 SHA-256 independently matched; all 54 collector batches reconciled. Direct archive and technology retrieval unavailable; certification relies on hosted exact-commit checks.",
+          "verified_at": "2026-12-30T05:07:09Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-30T05:07:09Z",
+      "production_verified_revision": 6,
+      "last_verified_at": "2026-12-30T05:07:09Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-29&revision=6",
+      "production_commit": "7eb8c0050de8fdc30b74de97227ce240043af31f",
+      "production_workflow_run_id": 52679850441,
+      "githack_workflow_run_id": 52679850428,
+      "verification_scope": "Exact main 7eb8c0050de8fdc30b74de97227ce240043af31f passed Cloudflare workflow 52679850441 (production job 163037617167), including production HTTP, navigation, cache and game checks and 9,699 PASS log entries. GitHack workflow 52679850428 (job 163031216658) verified revision 6 bytes and catalog checks passed. Source batch and revisions 5 and 6 SHA-256 independently matched; all 54 collector batches reconciled. Direct archive and technology retrieval unavailable; certification relies on hosted exact-commit checks."
     }
   ]
 }
