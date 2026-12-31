@@ -7368,5 +7368,39 @@
         "https://mohamad-amin.github.io/blog/toner/"
       ]
     ]
+  },
+  "MLD-1447": {
+    "reviewed_on": "2026-12-30",
+    "prerequisites": [
+      "MLD-1396"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "Count the written statement tokens S, the written proof tokens P including supporting declarations, and unfolded proof tokens U after recursively replacing calls with their content. Deductive compression is D = ln(P/S); technical compression is T = ln(U/P). Compression debt is D - T = ln(P²/(S × U)). A higher value means more reasoning is supplied directly rather than delegated to reusable library results. The paper also defines conceptual compression of the statement separately."
+      ],
+      [
+        "When and why to use it",
+        "Use this diagnostic alongside proof checking to evaluate whether an AI-generated proof is easy to reuse in a shared formal mathematics library. A valid proof can still duplicate arguments already in the library. Compare like statements and unfolded proof sizes; inspect whether supporting declarations are reusable. It is not neural-network compression."
+      ],
+      [
+        "Worked example",
+        "For an illustrative fixed statement of 20 tokens and an unfolded proof of 20,000 tokens, a proof written in 100 tokens has debt ln(100²/(20 × 20,000)) ≈ -3.69. If a second proof needs 400 written tokens at the same unfolded size, debt rises to ln(400²/(20 × 20,000)) ≈ -0.92. This 2.77 increase is an illustration of the metric, not a measured experiment. Count supporting declarations, not just the main proof."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The metric depends on the proof assistant, token accounting and dependency library. Low debt does not establish mathematical importance or soundness; formal checking remains necessary. The study reports higher debt in its sampled AI contributions and an association between debt and reduced later reuse, not a causal effect. A new result may legitimately require new lemmas. Avoid optimizing this metric alone, which may reward artificial brevity or inappropriate library dependencies."
+      ]
+    ],
+    "citations": [
+      [
+        "He et al.: primary preprint, v3",
+        "https://arxiv.org/abs/2612.04372v3"
+      ],
+      [
+        "Primary methods, token lengths and equations 1–3",
+        "https://arxiv.org/html/2612.04372v3"
+      ]
+    ]
   }
 }
