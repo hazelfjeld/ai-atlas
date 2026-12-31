@@ -1395,7 +1395,7 @@
       "published_at": "2026-12-31T01:38:42Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-31T01:04:55Z",
-  "status": "edition_revision_5_pending_production_verification",
-  "coverage_note": "2026-12-30 v5: cumulative catalog-only formal-proof compression debt guide. Ten news reports, prior four concepts and LiteRT update retained; revision 4 remains last verified."
+  "last_successful_publish_at": "2026-12-31T04:22:57Z",
+  "status": "edition_revision_5_production_verified",
+  "coverage_note": "2026-12-30 v5: production-verified cumulative catalog-only Compression debt concept addition; prior ten news reports, four concepts and LiteRT update retained. No new news collection or collector cutoff."
 }

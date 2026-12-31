@@ -10703,8 +10703,8 @@
       "edition_date": "2026-12-30",
       "batch_id": "catalog-publication-20261230-compression-debt",
       "validation_result": "independent_sha256_canonical_alias_screen_primary_methods_review",
-      "status": "pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "cloudflare_http_browser_and_githack_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-30-v5",
       "resolved_catalog_proposal_ids": [
         "term-proposal:compression-debt-formal-proofs:2026-12-04"
@@ -10736,8 +10736,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-31T01:38:42Z",
           "note": "Candidate SHA-256 784f2912ff15a6e1a798c3c14ea1d97f960305c6c3bf5ebe677712e95b895efc (34828 UTF-8 bytes); prior news, terms, technology, coverage and verified clock preserved."
+        },
+        {
+          "edition": "2026-12-30-v5",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 28454df37bb60bc05763e7a055170ab3512b8651 passed Cloudflare workflow 52893664707 (production job 163756693286), including production HTTP, caching, navigation and games checks with 9,707 PASS log entries. GitHack workflow 52893664548 (job 163751747215) confirmed exact edition and term page. Edition and original source SHA-256 and byte lengths independently matched. Direct public retrieval unavailable; certification relies on hosted exact-commit checks.",
+          "verified_at": "2026-12-31T04:22:57Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-31T04:22:57Z",
+      "production_verified_revision": 5,
+      "last_verified_at": "2026-12-31T04:22:57Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-30&revision=5",
+      "production_commit": "28454df37bb60bc05763e7a055170ab3512b8651",
+      "production_workflow_run_id": 52893664707,
+      "githack_workflow_run_id": 52893664548,
+      "verification_scope": "Exact main 28454df37bb60bc05763e7a055170ab3512b8651 passed Cloudflare workflow 52893664707 (production job 163756693286), including production HTTP, caching, navigation and games checks with 9,707 PASS log entries. GitHack workflow 52893664548 (job 163751747215) confirmed exact edition and term page. Edition and original source SHA-256 and byte lengths independently matched. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
     }
   ]
 }
