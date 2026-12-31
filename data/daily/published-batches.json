@@ -10827,8 +10827,8 @@
       "edition_date": "2026-12-31",
       "batch_id": "catalog-publication-20261231-frontiercs-capabilities-index",
       "validation_result": "independent_sha256_full_canonical_alias_screen_primary_review",
-      "status": "pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "cloudflare_http_browser_and_githack_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-31-v1",
       "resolved_catalog_proposal_ids": [
         "term-proposal:frontiercs-capabilities-index:2026-12-06"
@@ -10860,8 +10860,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-31T10:34:25Z",
           "note": "Candidate SHA-256 a4e763a2f96b54b7c218de8602ffbacd96f7587c1f92c71604a35913b1b957ef (3019 UTF-8 bytes); prior editions and verified publication clock retained."
+        },
+        {
+          "edition": "2026-12-31-v1",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main cd2e48ad27d9e6e5334d9969cc71330aa7beea59 passed Cloudflare workflow 52956907407 (production job 163966432071), including HTTP verification on three hostnames and 9,750 PASS log entries, including newest immutable archive permalink render. GitHack workflow 52956907349 (job 163960228862) confirmed edition and term page exact bytes. Independently matched edition SHA-256 and 3,019 bytes and original collector SHA-256 and 47,064 bytes. Direct public retrieval unavailable; certification relies on hosted exact-commit checks.",
+          "verified_at": "2026-12-31T12:06:19Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-31T12:06:19Z",
+      "production_verified_revision": 1,
+      "last_verified_at": "2026-12-31T12:06:19Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-31&revision=1",
+      "production_commit": "cd2e48ad27d9e6e5334d9969cc71330aa7beea59",
+      "production_workflow_run_id": 52956907407,
+      "githack_workflow_run_id": 52956907349,
+      "verification_scope": "Exact main cd2e48ad27d9e6e5334d9969cc71330aa7beea59 passed Cloudflare workflow 52956907407 (production job 163966432071), including HTTP verification on three hostnames and 9,750 PASS log entries, including newest immutable archive permalink render. GitHack workflow 52956907349 (job 163960228862) confirmed edition and term page exact bytes. Independently matched edition SHA-256 and 3,019 bytes and original collector SHA-256 and 47,064 bytes. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
     }
   ]
 }
