@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-31",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-31T10:34:25Z",
+  "coverage": {
+    "start": "2026-12-31T10:34:25Z",
+    "end": "2026-12-31T10:34:25Z",
+    "status": "partial",
+    "note": "Catalog-only editorial publication from the December 6 deferred queue. No December 31 news collection was performed; the separately scheduled collector remains responsible for news coverage. An empty news list is not evidence of no developments.",
+    "sources_checked": [
+      {
+        "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+        "publisher": "Berkeley AI Research: Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+        "type": "First-party research announcement",
+        "status": "success",
+        "checked_at": "2026-12-31T10:34:25Z",
+        "method": "Original scoring description and reported uncertainty reviewed 2026-12-31; no independent replication."
+      },
+      {
+        "url": "https://frontier-cs.org/?v=2",
+        "publisher": "FrontierCS 2: scoring methodology and leaderboard",
+        "type": "First-party benchmark documentation",
+        "status": "success",
+        "checked_at": "2026-12-31T10:34:25Z",
+        "method": "Scoring explanation reviewed 2026-12-31; benchmark-specific."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds an expanded guide to the FrontierCS Capabilities Index, a benchmark-specific measure of research-engineering agent capability.",
+    "This is an Atlas-only catalog update; the December 31 news collection is pending."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1450",
+      "title": "FrontierCS Capabilities Index (FCI)",
+      "summary": "A fitted, benchmark-specific capability scale for comparing research-engineering agents on FrontierCS 2 while accounting for the difficulty of evaluated tasks and their component metrics.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "LLM",
+        "Evaluation",
+        "Agents"
+      ],
+      "why_it_matters": "Compare agent capability using partial task evidence and difficulty rather than treating all passes equally.",
+      "caveat": "The index depends on the benchmark, agent harness, evaluation budget, fitted model and scale anchor. Small differences within bootstrap uncertainty are not evidence of superiority.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_research_specific_concept",
+      "source_url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "publication_date": "2026-12-02",
+      "event_date": null,
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-31T10:34:25Z",
+      "catalog_path": "terms/MLD-1450-frontiercs-capabilities-index-fci.html",
+      "source_record_id": "term-proposal:frontiercs-capabilities-index:2026-12-06"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

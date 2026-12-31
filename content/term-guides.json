@@ -7469,5 +7469,40 @@
         "https://openai.com/index/a-thousand-fewer-paths-to-root/"
       ]
     ]
+  },
+  "MLD-1450": {
+    "reviewed_on": "2026-12-31",
+    "prerequisites": [
+      "MLD-0110",
+      "MLD-0145"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "FrontierCS 2 fits an item-response model jointly to agent outcomes: whether each task metric beats the reference implementation and the final score margin relative to the reference. The joint fit places agents and tasks on a shared scale; the task difficulty index corresponds to the capability level at which a task is passed half the time under the fitted model. The published scale uses ten points per logit and an anchor agent. This is not a direct conversion from pass rate."
+      ],
+      [
+        "When and why to use it",
+        "Use the FCI alongside pass rate, task-level results and cost to compare agents evaluated on the same research-engineering benchmark. It gives partial evidence from runs that do not meet every pass condition and helps distinguish differences in task difficulty. Report the harness and resource budget because both affect the measured system."
+      ],
+      [
+        "Worked example",
+        "The original team reported capability estimates of 51.3, 51.0 and 50.7 for its three highest-scoring agents, with the small spread inside bootstrap intervals. On the published scale a difference of ten points is one logit, so a difference of 0.6 points is 0.06 logits. This conversion illustrates the scale, not a claim that every task has identical response behavior. Compare uncertainty and actual pass results before ranking agents."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The estimate depends on task selection, reference workloads, score margins, fit assumptions, the scale anchor and the agent harness. It is not a universal capability measure, an independent safety evaluation, or a reliable prediction of research productivity outside the benchmark. Changes in task mix, evaluation budget or harness require caution when comparing scores. The reported results are from the authors, not independently replicated here."
+      ]
+    ],
+    "citations": [
+      [
+        "Berkeley AI Research / FrontierCS team: original release and FCI explanation",
+        "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+      ],
+      [
+        "FrontierCS 2: first-party leaderboard and scoring description",
+        "https://frontier-cs.org/?v=2"
+      ]
+    ]
   }
 }

@@ -1916,5 +1916,19 @@
     "url": "https://attack.mitre.org/tactics/TA0004/",
     "kind": "Security reference",
     "review_status": "Primary reference reviewed 2026-12-30."
+  },
+  {
+    "id": "BAIR-FRONTIERCS2-2026",
+    "title": "Berkeley AI Research: Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+    "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+    "kind": "First-party research announcement",
+    "review_status": "Original scoring description and reported uncertainty reviewed 2026-12-31; no independent replication."
+  },
+  {
+    "id": "FRONTIERCS2-LEADERBOARD",
+    "title": "FrontierCS 2: scoring methodology and leaderboard",
+    "url": "https://frontier-cs.org/?v=2",
+    "kind": "First-party benchmark documentation",
+    "review_status": "Scoring explanation reviewed 2026-12-31; benchmark-specific."
   }
 ]

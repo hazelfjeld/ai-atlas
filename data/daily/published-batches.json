@@ -10815,6 +10815,53 @@
       "production_workflow_run_id": 52923915202,
       "githack_workflow_run_id": 52923915154,
       "verification_scope": "Exact main 74f49c756c4142d02f777a754c89124d071848cc passed Cloudflare workflow 52923915202 (production job 163856157079), including production HTTP, caching, navigation and games checks with 9,707 PASS log entries. GitHack workflow 52923915154 (job 163850556648) confirmed exact edition and both term pages. Edition and original source SHA-256 and byte lengths independently matched. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "5a0fde31bb643b2db7a747965e780ea35e1af8b7",
+      "source_batch_path": "daily-queue/batches/2026-12-06-atlas-daily-20261206-140934z-source-review-a.json",
+      "source_batch_sha256": "b61c7dd1361f44088923f82ab0585f025a949c34b6d0a79474929edc51d79b71",
+      "source_batch_bytes": 47064,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261206-140934z-source-review-a",
+      "edition_date": "2026-12-31",
+      "batch_id": "catalog-publication-20261231-frontiercs-capabilities-index",
+      "validation_result": "independent_sha256_full_canonical_alias_screen_primary_review",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-31-v1",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:frontiercs-capabilities-index:2026-12-06"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1450"
+      ],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Original December 6 collector SHA-256 and 47,064 UTF-8 bytes independently matched; all 1,449 canonical names and aliases screened. Berkeley AI Research release and FrontierCS scoring documentation reviewed. No independent replication or fresh news collection.",
+      "publication_history": [
+        {
+          "edition": "2026-12-31-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-31T10:34:25Z",
+          "note": "Candidate SHA-256 a4e763a2f96b54b7c218de8602ffbacd96f7587c1f92c71604a35913b1b957ef (3019 UTF-8 bytes); prior editions and verified publication clock retained."
+        }
+      ]
     }
   ]
 }

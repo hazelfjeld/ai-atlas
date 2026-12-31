@@ -1,0 +1,13 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto');
+const C=require('../core.js'),D=require('../daily-core.js');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+test('FrontierCS capability index is a searchable, linked catalog-only addition from its original deferred receipt',()=>{
+ const id='MLD-1450',proposal='term-proposal:frontiercs-capabilities-index:2026-12-06',p=read('publication.json'),rows=p.extensions.terms.flatMap(f=>read(f.path)),r=rows.find(r=>r.id===id),g=read('content/term-guides.json')[id],manifest=read('terms/manifest.json');
+ assert.ok(r);assert.equal(rows.length,p.published_counts.terms);assert.equal(manifest[id].expanded,true);assert.ok(r.related_ids.every(i=>rows.some(x=>x.id===i)));assert.ok(g.prerequisites.every(i=>rows.some(x=>x.id===i)));
+ for(const a of [r.term,...r.aliases]){assert.ok(C.matches(r,a));assert.equal(rows.filter(x=>[x.term,...x.aliases].some(s=>C.normalize(s)===C.normalize(a))).length,1);}
+ assert.match(g.sections[2][1],/0\.06 logits/);assert.match(g.sections[3][1],/not a universal capability measure/);
+ const path='data/daily/editions/2026-12-31-v1.json',ix=read('data/daily/index.json'),entry=ix.editions.find(x=>x.path===path),edition=D.validateEdition(read(path),entry);assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path)).digest('hex'),entry.sha256);assert.equal(fs.statSync(path).size,entry.bytes);assert.equal(edition.coverage.status,'partial');assert.match(edition.coverage.note,/No December 31 news collection/);for(const k of ['news','technologies','site_changes','corrections'])assert.deepEqual(edition[k],[]);assert.deepEqual(edition.terms.map(x=>x.id),[id]);assert.equal(edition.terms[0].catalog_path,manifest[id].path);
+ const ledger=read('data/daily/published-batches.json').receipts,receipt=ledger.find(x=>x.batch_id==='catalog-publication-20261231-frontiercs-capabilities-index'),source=ledger.find(x=>x.batch_id===receipt.source_batch_id);assert.equal(receipt.source_batch_sha256,source.source_batch_sha256);assert.equal(receipt.source_batch_sha256,'b61c7dd1361f44088923f82ab0585f025a949c34b6d0a79474929edc51d79b71');assert.ok(source.deferred_catalog_proposal_ids.includes(proposal));assert.equal(ledger.filter(x=>x.resolved_catalog_proposal_ids?.includes(proposal)).length,1);assert.deepEqual(receipt.accepted_news_ids,[]);assert.deepEqual(receipt.accepted_term_ids,[id]);
+ const prev=ix.editions.find(x=>x.path==='data/daily/editions/2026-12-30-v6.json');assert.equal(prev.sha256,crypto.createHash('sha256').update(fs.readFileSync(prev.path)).digest('hex'));
+});

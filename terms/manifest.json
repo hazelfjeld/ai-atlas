@@ -546,7 +546,7 @@
   },
   "MLD-0110": {
     "path": "terms/MLD-0110-benchmark.html",
-    "sha256": "379090e3787aa1985339248a23772037b3f9284b6d2c91196aa99b3d235d63bb",
+    "sha256": "1ce8e1a705f04a4e852ef8f76c1a154e0999d97a0d79be7d6edaea3a0adf528f",
     "expanded": true
   },
   "MLD-0111": {
@@ -721,7 +721,7 @@
   },
   "MLD-0145": {
     "path": "terms/MLD-0145-capability-evaluation.html",
-    "sha256": "a534db1cef136d22456ad27144007b7fcfbbea7af8c44928ba8ae7ade549f714",
+    "sha256": "a956ee1ef2a59e22c1faf36f702ee23843975cda5ee558ee7e149863ada31950",
     "expanded": false
   },
   "MLD-0146": {
@@ -976,7 +976,7 @@
   },
   "MLD-0196": {
     "path": "terms/MLD-0196-confidence-interval.html",
-    "sha256": "2f638f95732ed6eb537313f9e40eac10eb5ee7647ad75fa987cfa3a6e987e092",
+    "sha256": "ec1b1c25c9e21c88565098f0e6cc2fe02ce0b0b13e9066e458f739ec06d42fc1",
     "expanded": false
   },
   "MLD-0197": {
@@ -7236,12 +7236,17 @@
   },
   "MLD-1448": {
     "path": "terms/MLD-1448-ai-r-d-capability-acceleration-factor.html",
-    "sha256": "0f3788b89bb3dfb99e7a23015bbb6d46620c5d2fd9f7be958a59e54d21fae0a0",
+    "sha256": "32000db13bae6461f6f2aeb4bf1b4ad1bf54c76fac3966962ae718ae2641ff46",
     "expanded": true
   },
   "MLD-1449": {
     "path": "terms/MLD-1449-local-privilege-escalation-lpe.html",
     "sha256": "08d88f138868817237415dd1f9b9aeba7e0cd08443dc55708fab3531f9ffb44d",
+    "expanded": true
+  },
+  "MLD-1450": {
+    "path": "terms/MLD-1450-frontiercs-capabilities-index-fci.html",
+    "sha256": "a51f2f980951ec86c83494f5b02959786158fe35376a1ef4f9052f15b0bcd2b6",
     "expanded": true
   }
 }
