@@ -1,0 +1,42 @@
+[
+  {
+    "id": "MLD-1451",
+    "term": "Cross-format transfer",
+    "aliases": [],
+    "definition": "In the CoT-Proxy agent-distillation study, transfer of a learned action policy from a training format without teacher reasoning traces to an inference format in which the student produces its own reasoning.",
+    "topic": "Distillation and model compression",
+    "example": "A compact agent learns tool-call trajectories with empty reasoning blocks, then completes similar tasks at inference with its own reasoning enabled.",
+    "caveat": "A research-specific usage, not a general guarantee of transfer across formats, models, tasks or teacher policies. Author-reported benchmarks are not independently replicated here.",
+    "tags": [
+      "AI",
+      "DL",
+      "SLM",
+      "LLM",
+      "Agents"
+    ],
+    "stages": [
+      "Training",
+      "Adaptation",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0607",
+      "MLD-0540",
+      "MLD-0610",
+      "MLD-1262"
+    ],
+    "reference_url": "https://arxiv.org/abs/2611.33148",
+    "source_ids": [
+      "COT-PROXY-2026-ARXIV",
+      "COT-PROXY-2026-HF"
+    ],
+    "level": "Intermediate",
+    "notes": "New to Atlas; the original research distinguishes action-only cross-format transfer from CoT-proxy training with short teacher summaries.",
+    "related": [
+      "Knowledge distillation",
+      "Imitation learning",
+      "Kullback-Leibler divergence",
+      "Trajectory"
+    ]
+  }
+]

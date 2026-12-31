@@ -2696,7 +2696,7 @@
   },
   "MLD-0540": {
     "path": "terms/MLD-0540-imitation-learning.html",
-    "sha256": "18594d83bd7e5fff65cb981e73f13b2a0b99b065bf2310f92abc4234707fa399",
+    "sha256": "36aa6d5e9a7ac46ca58662d6f09795212a0ac781838d102c830e24f80583c316",
     "expanded": false
   },
   "MLD-0541": {
@@ -3031,7 +3031,7 @@
   },
   "MLD-0607": {
     "path": "terms/MLD-0607-knowledge-distillation.html",
-    "sha256": "6be7512ef92f8fca1b7efb8e5a9d86ae3afbcd6e17870cb0b299cbcbf2fd35bd",
+    "sha256": "811a7405eef0ae27cbf7d37916fa21f22ee12405c6c5065173b7b5327bad74de",
     "expanded": false
   },
   "MLD-0608": {
@@ -3046,7 +3046,7 @@
   },
   "MLD-0610": {
     "path": "terms/MLD-0610-kullback-leibler-divergence.html",
-    "sha256": "8111c15092843cdf4ebcd66e7aba523b98a3b1047b8cca4856b65448369588f6",
+    "sha256": "fe51ede6cb190afdc35f083c2460f46f6dc62e5a3689201f39e582343eb7e34b",
     "expanded": false
   },
   "MLD-0611": {
@@ -6306,7 +6306,7 @@
   },
   "MLD-1262": {
     "path": "terms/MLD-1262-trajectory.html",
-    "sha256": "fe384b045a2b33af3e9b3933f1fdfd9663cef498a460d50d8b2a2d48800e15a6",
+    "sha256": "8066c5ee1d948c6a3de37e89b6b434fe715ff629a8ffefa23833ef238b340e85",
     "expanded": false
   },
   "MLD-1263": {
@@ -7247,6 +7247,11 @@
   "MLD-1450": {
     "path": "terms/MLD-1450-frontiercs-capabilities-index-fci.html",
     "sha256": "a51f2f980951ec86c83494f5b02959786158fe35376a1ef4f9052f15b0bcd2b6",
+    "expanded": true
+  },
+  "MLD-1451": {
+    "path": "terms/MLD-1451-cross-format-transfer.html",
+    "sha256": "2513f98a7081adacdeff4c21b8d04d400d01412e603eae97c94312e78be6c74a",
     "expanded": true
   }
 }

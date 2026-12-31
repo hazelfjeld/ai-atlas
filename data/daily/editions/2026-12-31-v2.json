@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-31",
+  "timezone": "America/Chicago",
+  "published_at": "2026-12-31T12:32:19Z",
+  "coverage": {
+    "start": "2026-12-31T10:34:25Z",
+    "end": "2026-12-31T12:32:19Z",
+    "status": "partial",
+    "note": "Cumulative catalog-only editorial publication from December 6 and November 25 deferred queues. No December 31 news collection was performed; the separately scheduled collector remains responsible for news coverage. An empty news list is not evidence of no developments.",
+    "sources_checked": [
+      {
+        "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+        "publisher": "Berkeley AI Research: Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+        "type": "First-party research announcement",
+        "status": "success",
+        "checked_at": "2026-12-31T10:34:25Z",
+        "method": "Original scoring description and reported uncertainty reviewed 2026-12-31; no independent replication."
+      },
+      {
+        "url": "https://frontier-cs.org/?v=2",
+        "publisher": "FrontierCS 2: scoring methodology and leaderboard",
+        "type": "First-party benchmark documentation",
+        "status": "success",
+        "checked_at": "2026-12-31T10:34:25Z",
+        "method": "Scoring explanation reviewed 2026-12-31; benchmark-specific."
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.33148",
+        "publisher": "Kopiczko, Blankevoort and Asano: CoT-Proxy",
+        "type": "Primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-31T12:32:19Z",
+        "method": "Indexed original abstract reviewed; full paper not directly retrieved or independently replicated."
+      },
+      {
+        "url": "https://huggingface.co/papers/2611.33148",
+        "publisher": "CoT-Proxy authors / Hugging Face paper page",
+        "type": "Author-submitted abstract",
+        "status": "success",
+        "checked_at": "2026-12-31T12:32:19Z",
+        "method": "Original author-submitted abstract reviewed; not an independent validation."
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://arxiv.org/html/2611.33148v1",
+        "publisher": "arXiv",
+        "type": "Full preprint HTML",
+        "status": "failed",
+        "checked_at": "2026-12-31T12:32:19Z",
+        "reason": "Direct retrieval unavailable; indexed primary abstract and author-submitted abstract were available."
+      }
+    ]
+  },
+  "tldr": [
+    "Atlas retains the FrontierCS Capabilities Index guide and adds Cross-format transfer, a research-specific technique concept about learning agent policies from a different format than the format used during inference.",
+    "This is an Atlas-only cumulative catalog update; December 31 news collection remains pending."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1450",
+      "title": "FrontierCS Capabilities Index (FCI)",
+      "summary": "A fitted, benchmark-specific capability scale for comparing research-engineering agents on FrontierCS 2 while accounting for the difficulty of evaluated tasks and their component metrics.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "LLM",
+        "Evaluation",
+        "Agents"
+      ],
+      "why_it_matters": "Compare agent capability using partial task evidence and difficulty rather than treating all passes equally.",
+      "caveat": "The index depends on the benchmark, agent harness, evaluation budget, fitted model and scale anchor. Small differences within bootstrap uncertainty are not evidence of superiority.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_research_specific_concept",
+      "source_url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "publication_date": "2026-12-02",
+      "event_date": null,
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-31T10:34:25Z",
+      "catalog_path": "terms/MLD-1450-frontiercs-capabilities-index-fci.html",
+      "source_record_id": "term-proposal:frontiercs-capabilities-index:2026-12-06"
+    },
+    {
+      "id": "MLD-1451",
+      "title": "Cross-format transfer",
+      "summary": "In the CoT-Proxy agent-distillation study, transfer of a learned action policy from a training format without teacher reasoning traces to an inference format in which the student produces its own reasoning.",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Agents"
+      ],
+      "why_it_matters": "Train smaller agents on visible actions when the teacher’s full reasoning is unavailable, then evaluate transfer with the student’s own reasoning enabled.",
+      "caveat": "A research-specific usage, not a general guarantee of transfer across formats, models, tasks or teacher policies. Author-reported benchmarks are not independently replicated here.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_research_specific_concept",
+      "source_url": "https://arxiv.org/abs/2611.33148",
+      "publication_date": "2026-11-24",
+      "event_date": null,
+      "discovered_at": "2026-11-25T14:42:15.229Z",
+      "added_to_atlas_at": "2026-12-31T12:32:19Z",
+      "catalog_path": "terms/MLD-1451-cross-format-transfer.html",
+      "source_record_id": "term-proposal:cross-format-transfer:2026-11-25"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}
