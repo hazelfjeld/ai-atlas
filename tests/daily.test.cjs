@@ -2174,7 +2174,7 @@ test('December 22 revision 6 only integrates the deferred profile and retains ea
 }
 
 test('Reviewed vLLM release overlay retains pinned exact UTF-8 evidence bytes',()=>{
- const blob=fs.readFileSync('content/technology-release-updates.json');assert.equal(blob.length,11268);assert.equal(require('node:crypto').createHash('sha256').update(blob).digest('hex'),'e3dec6dd35467ae40c3426e2a9c5c54a68343a955a35786427ed365a3ce269e4');
+ const blob=fs.readFileSync('content/technology-release-updates.json');assert.equal(blob.length,13339);assert.equal(require('node:crypto').createHash('sha256').update(blob).digest('hex'),'891947f359d0d9100b06718cfeb77ea058efcaf9082090bc3ba7d20d653e71d1');
 });
 
 test('December 29 revision 2 preserves certified v1 and records the new editorial batch once',()=>{
@@ -2232,4 +2232,18 @@ test('December 30 reviewed news IDs are new relative to previous receipts',()=>{
   assert.equal(new Set(current[field]).size,current[field].length);
   for(const id of current[field])assert.ok(!seen.has(id),field+': '+id);
  }
+});
+
+// Deferred LiteRT implementation is an additive update, not a new canonical profile or new news.
+test('December 30 LiteRT integration preserves certified v3 and resolves exactly one proposal',()=>{
+ const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),crypto=require('node:crypto'),digest=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+ const idx=read('data/daily/index.json'),old=idx.editions.find(x=>x.path==='data/daily/editions/2026-12-30-v3.json'),next=idx.editions.find(x=>x.path==='data/daily/editions/2026-12-30-v4.json');
+ assert.equal(digest(old.path),'d77ae40d54d6af65d7006ca33da7a259951b2ae9964581e7b540dced9f468abd');assert.equal(digest(next.path),next.sha256);assert.equal(fs.statSync(next.path).size,next.bytes);
+ const a=read(old.path),b=D.validateEdition(read(next.path),next);for(const k of ['news','terms','site_changes','corrections'])assert.deepEqual(b[k],a[k]);for(const k of ['start','end','status','sources_checked','sources_failed'])assert.deepEqual(b.coverage[k],a.coverage[k]);
+ const ledger=read('data/daily/published-batches.json').receipts,r=ledger.find(x=>x.batch_id==='catalog-publication-20261230-litert-tinyasr'),s=ledger.find(x=>x.batch_id===r.source_batch_id),proposal='tech-proposal:litert:tinyasr-port:2026-12-30';
+ assert.equal(r.source_batch_sha256,s.source_batch_sha256);assert.equal(r.source_batch_bytes,32311);assert.deepEqual(r.accepted_news_ids,[]);assert.deepEqual(r.accepted_technology_ids,['TECH-0145']);assert.equal(r.counts.technology_added,0);assert.equal(r.counts.technology_updated,1);assert.ok(s.deferred_catalog_proposal_ids.includes(proposal));assert.deepEqual(r.resolved_catalog_proposal_ids,[proposal]);assert.equal(ledger.filter(x=>x.resolved_catalog_proposal_ids?.includes(proposal)).length,1);
+ assert.deepEqual(b.technologies.map(x=>x.id),['TECH-0145']);assert.equal(b.technologies[0].publication_date,null);assert.equal(b.technologies[0].event_date,null);
+ const p=read('publication.json'),rows=p.extensions.technologies.flatMap(f=>read(f.path)),profile=rows.find(x=>x.id==='TECH-0145'),overlay=read('content/technology-release-updates.json').updates,u=overlay[profile.id][0];assert.equal(rows.filter(x=>x.name==='LiteRT').length,1);assert.equal(rows.length,p.published_counts.technologies);
+ assert.match(u.published_at,/Unknown/);assert.match(u.status_note,/Apache-2.0/);assert.match(u.caveat,/exclude model loading/);assert.equal(u.publication_kind,'implementation_documentation');const html=fs.readFileSync(b.technologies[0].catalog_path,'utf8');assert.ok(html.includes(u.source_url)&&html.includes(u.upstream_source_url));assert.ok(html.includes('First-party implementation documentation'));
+ assert.equal(idx.last_successful_publish_at,verifiedPublicationClock());assertNoScriptArchiveDiscovery(idx,next.path);
 });

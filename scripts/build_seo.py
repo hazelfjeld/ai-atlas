@@ -221,7 +221,7 @@ def main():
     release_path = ROOT / 'content/technology-release-updates.json'
     release_bytes = release_path.read_bytes()
     from hashlib import sha256
-    assert len(release_bytes) == 11268 and sha256(release_bytes).hexdigest() == 'e3dec6dd35467ae40c3426e2a9c5c54a68343a955a35786427ed365a3ce269e4', 'Release evidence digest mismatch'
+    assert len(release_bytes) == 13339 and sha256(release_bytes).hexdigest() == '891947f359d0d9100b06718cfeb77ea058efcaf9082090bc3ba7d20d653e71d1', 'Release evidence digest mismatch'
     review_data = json.loads(release_bytes)
     assert review_data['schema'] == 1
     release_updates = review_data['updates']
@@ -239,7 +239,7 @@ def main():
             if r.get(key):
                 body += f'<section class="profile-section"><h2>{e(title)}</h2><p>{e(r[key])}</p></section>'
         for update in release_updates.get(r['id'], []):
-            body += '<section class="profile-section"><h2>Reviewed release update · ' + e(update['version']) + '</h2><p>' + e(update['summary']) + '</p><p><strong>Compatibility:</strong> ' + e(update['compatibility']) + '</p><p><strong>Publication status:</strong> ' + e(update['status_note']) + '</p><p><strong>Evidence limitation:</strong> ' + e(update['caveat']) + '</p><p><strong>Source published:</strong> ' + e(update['published_at']) + ' · <strong>Reviewed:</strong> ' + e(update['reviewed_on']) + '</p><p>' + external(update['source_url'], 'First-party release notes') + '</p></section>'
+            body += '<section class="profile-section"><h2>Reviewed release update · ' + e(update['version']) + '</h2><p>' + e(update['summary']) + '</p><p><strong>Compatibility:</strong> ' + e(update['compatibility']) + '</p><p><strong>Publication status:</strong> ' + e(update['status_note']) + '</p><p><strong>Evidence limitation:</strong> ' + e(update['caveat']) + '</p><p><strong>Source published:</strong> ' + e(update['published_at']) + ' · <strong>Reviewed:</strong> ' + e(update['reviewed_on']) + '</p><p>' + external(update['source_url'], 'First-party implementation documentation' if update.get('publication_kind') == 'implementation_documentation' else 'First-party release notes') + (' · ' + external(update['upstream_source_url'], 'Upstream model card') if update.get('upstream_source_url') else '') + '</p></section>'
         body += '<section class="profile-section"><h2>Connected concepts</h2><ul>' + ''.join(f'<li><a href="../{term_path(by_term[i])}">{e(by_term[i]["term"])}</a></li>' for i in r['concept_ids']) + '</ul></section>'
         body += '<section class="profile-section"><h2>Alternatives to investigate</h2><p>' + e(' · '.join(r['alternatives']) or 'None recorded') + '</p><ul>' + ''.join(f'<li><a href="{Path(technology_path(by_tech[i])).name}">{e(by_tech[i]["name"])}</a></li>' for i in r['alternative_ids']) + '</ul></section>'
         # Preserve the original reference and expose the other reviewed primary sources.
