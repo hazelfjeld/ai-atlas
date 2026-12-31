@@ -11023,6 +11023,55 @@
       "production_workflow_run_id": 52999213449,
       "githack_workflow_run_id": 52999213548,
       "verification_scope": "Exact main 1f580ad45c3826ef559ef98e288301cd222ca3f4 passed Cloudflare workflow 52999213449 (production job 164111091324): exact HTTP checks on three hostnames, 9,747 PASS log entries and newest immutable archive permalink render. GitHack workflow 52999213548 (job 164101082997) confirmed exact edition bytes. Edition SHA-256 and 35,461 bytes matched the commit-pinned source artifact. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "c90b7792a33d523522ebb017c2fcd7c8bd7099f6",
+      "source_batch_path": "daily-queue/batches/2026-12-31-atlas-daily-20261231-144816z-source-review-a.json",
+      "source_batch_sha256": "d5eb11601e06b5fb952ebe8cab9e1318276b332e805441d527ac109263e8831d",
+      "source_batch_bytes": 38662,
+      "edition_date": "2026-12-31",
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261231-144816z-source-review-a",
+      "batch_id": "catalog-publication-20261231-hutch-qdecay",
+      "validation_result": "independent_sha256_full_canonical_alias_screen_primary_abstract_review",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-31-v4",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:hutch-plus-plus",
+        "term-proposal:query-dependent-decay:2612.49109"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1452",
+        "MLD-1453"
+      ],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 2,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Original collector SHA-256 and 38,662 UTF-8 bytes independently matched at pinned staging commit. Hutch++ and QDecay primary arXiv abstracts independently retrieved on December 31. Canonical names and aliases checked; no independent replication or new collection. Revision 3 coverage and all news retained; two technology proposals remain pending.",
+      "publication_history": [
+        {
+          "edition": "2026-12-31-v4",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-31T16:28:49Z",
+          "note": "Candidate SHA-256 47beed9c7b760ffbf337aa7a5e97664d4383e94d5cb7701579c61dcb95dd73fe (37990 UTF-8 bytes); prior immutable editions and verified publication clock retained. Do not publish before revision 3 certification."
+        }
+      ]
     }
   ]
 }
