@@ -1944,5 +1944,12 @@
     "url": "https://huggingface.co/papers/2611.33148",
     "kind": "Author-submitted abstract",
     "review_status": "Original abstract corroborated 2026-12-31; not an independent benchmark."
+  },
+  {
+    "id": "QDECAY-2026-ARXIV",
+    "title": "QDecay — query-dependent attention decay",
+    "url": "https://arxiv.org/abs/2612.49109",
+    "kind": "Primary research preprint",
+    "review_status": "Primary abstract and paper HTML reviewed 2026-12-31; author results not independently replicated."
   }
 ]

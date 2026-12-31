@@ -1,0 +1,76 @@
+[
+  {
+    "id": "MLD-1452",
+    "term": "Hutch++ trace estimator",
+    "aliases": [
+      "Hutch++",
+      "Hutch plus plus"
+    ],
+    "definition": "A randomized trace estimator that combines an explicit low-rank subspace contribution with stochastic probing of the remaining matrix trace.",
+    "topic": "Numerical linear algebra",
+    "example": "For a positive semidefinite curvature matrix, estimate the trace using only matrix-vector products and a small orthonormal sketch, without storing the full matrix.",
+    "caveat": "The relative-error query guarantee assumes positive semidefiniteness and a specified success probability; near-zero traces of indefinite matrices and sketch overhead require separate consideration.",
+    "tags": [
+      "AI",
+      "ML",
+      "DL"
+    ],
+    "stages": [
+      "Training",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-1364",
+      "MLD-1445",
+      "MLD-1434"
+    ],
+    "reference_url": "https://arxiv.org/abs/2010.09649",
+    "source_ids": [
+      "HT-HUTCHPLUS-2020"
+    ],
+    "level": "Advanced",
+    "notes": "Established method introduced in a 2020 preprint and 2021 proceedings; new to Atlas, not newly invented in December 2026.",
+    "related": [
+      "Hutchinson trace estimator",
+      "Lanczos algorithm",
+      "Randomized singular value decomposition"
+    ]
+  },
+  {
+    "id": "MLD-1453",
+    "term": "Query-dependent decay",
+    "aliases": [
+      "QDecay"
+    ],
+    "definition": "A learned attention mechanism that adjusts distance-based positional attenuation for individual queries rather than imposing the same recency preference on every query.",
+    "topic": "Attention mechanisms",
+    "example": "A local grammar prediction can emphasize recent context while a question about a distant name can learn a smaller distance penalty.",
+    "caveat": "Does not itself evict or compress the KV cache. Reported long-context results depend on architecture, data and benchmarks; no independent replication.",
+    "tags": [
+      "AI",
+      "DL",
+      "LLM",
+      "SLM"
+    ],
+    "stages": [
+      "Training",
+      "Inference"
+    ],
+    "related_ids": [
+      "MLD-0049",
+      "MLD-0067",
+      "MLD-1060"
+    ],
+    "reference_url": "https://arxiv.org/abs/2612.49109",
+    "source_ids": [
+      "QDECAY-2026-ARXIV"
+    ],
+    "level": "Advanced",
+    "notes": "Research method described in the December 30, 2026 submission, publicly listed December 31; author-reported results.",
+    "related": [
+      "ALiBi",
+      "Attention",
+      "Rotary position embedding"
+    ]
+  }
+]

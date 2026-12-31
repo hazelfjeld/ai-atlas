@@ -7539,5 +7539,67 @@
         "https://huggingface.co/papers/2611.33148"
       ]
     ]
+  },
+  "MLD-1452": {
+    "reviewed_on": "2026-12-31",
+    "prerequisites": [
+      "MLD-1364",
+      "MLD-1434"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "Use random matrix-vector products to form an orthonormal basis Q for dominant matrix directions. With P = QQᵀ, split the trace into the exact small-subspace trace tr(QᵀAQ) and the residual trace tr((I−P)A(I−P)). Estimate the residual with independent random probes. The projection can reduce the variance of the stochastic part."
+      ],
+      [
+        "When and why to use it",
+        "Consider Hutch++ when a large symmetric positive semidefinite matrix is available through matrix-vector products, such as an implicit curvature approximation. The original paper proves an O(1/ε) matrix-vector query bound for relative error ε at fixed success probability, compared with O(1/ε²) for standard Hutchinson estimation. Compare exact diagonal summation if entries are cheap and Lanczos-based methods when a spectral approximation is also needed."
+      ],
+      [
+        "Worked example",
+        "For A = diag(9, 2, 1), suppose the sketch captures the first coordinate exactly. The small-subspace trace is 9 and the residual is diag(0, 2, 1). Every Rademacher probe with entries ±1 returns a residual quadratic form of 3 in this ideal diagonal example, so the total is 12. A real sketch need not capture that direction exactly."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The sketch costs matrix-vector products, memory and orthogonalization. Benefits depend on residual variance, spectral structure and the cost of applying A. The positive semidefinite relative-error guarantee cannot simply be transferred to arbitrary indefinite matrices with nearly cancelling trace. This is a trace estimator, not a full eigendecomposition."
+      ]
+    ],
+    "citations": [
+      [
+        "Meyer et al.: Hutch++: Optimal Stochastic Trace Estimation (2020 preprint; 2021 proceedings)",
+        "https://arxiv.org/abs/2010.09649"
+      ]
+    ]
+  },
+  "MLD-1453": {
+    "reviewed_on": "2026-12-31",
+    "prerequisites": [
+      "MLD-0067",
+      "MLD-0049"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "For distance-biased attention, add a positional bias bᵢⱼ to the content score. QDecay uses a learned query-dependent multiplier δᵢ to scale the positional term instead of using a fixed strength. A multiplier of zero removes that positional penalty, one retains the baseline, and larger values strengthen it. The learned controller operates on query representations and can distinguish local from long-distance information needs."
+      ],
+      [
+        "When and why to use it",
+        "Consider query-dependent decay when fixed positional attenuation seems to harm retrieval of distant information. Compare to the original positional scheme at matched model size, training length and evaluation budget. Measure local quality and long-context retrieval separately; a retrieval improvement is not proof of general context understanding."
+      ],
+      [
+        "Worked example",
+        "Suppose a far token has distance bias −4 and a near token −0.2, with equal content scores. At δ = 1 the far-to-near attention weight ratio is exp(−3.8), about 0.022. At δ = 0.25 it is exp(−0.95), about 0.387. This illustrates why weaker decay can help distant evidence compete; other content logits and tokens still affect the final distribution."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The authors report gains of at least 17 percentage points on selected 32K and 64K recall tasks with an ALiBi baseline and less than 0.1% additional parameters. These are conditional preprint results, not independent replication. Learned decay does not guarantee arbitrary context extrapolation, reduce KV-cache storage by itself, or eliminate attention cost. Compare fixed ALiBi, rotary embeddings and local attention depending on the intended architecture."
+      ]
+    ],
+    "citations": [
+      [
+        "QDecay primary research preprint",
+        "https://arxiv.org/abs/2612.49109"
+      ]
+    ]
   }
 }

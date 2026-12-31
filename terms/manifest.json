@@ -241,7 +241,7 @@
   },
   "MLD-0049": {
     "path": "terms/MLD-0049-alibi.html",
-    "sha256": "1c48fb05477d5cd09fd90f01d5073631feedd82b8bbe54aecf1fbabdcede16ff",
+    "sha256": "bea0cb20a06b6da8bd915dfda7d9f93b159ebf9a2e3d30f740ae123e9d6560b4",
     "expanded": false
   },
   "MLD-0050": {
@@ -331,7 +331,7 @@
   },
   "MLD-0067": {
     "path": "terms/MLD-0067-attention.html",
-    "sha256": "9657beafbb5fdce39c334b8c8d0f429898d5d607afc5235b9a92c8d189c65c91",
+    "sha256": "dd08a250c5c34d11f385c0616f2a56aecc752354e25d6212c13d67f0eb87aa32",
     "expanded": false
   },
   "MLD-0068": {
@@ -5296,7 +5296,7 @@
   },
   "MLD-1060": {
     "path": "terms/MLD-1060-rotary-position-embedding.html",
-    "sha256": "f4624d7d84cd8b65944ec472baff7142ad84350fd71d706b12e84ce953e94005",
+    "sha256": "afabbcebd7660199a595d9af710e20aa87e7ea4654a79926d67c75f150b2de26",
     "expanded": false
   },
   "MLD-1061": {
@@ -6816,7 +6816,7 @@
   },
   "MLD-1364": {
     "path": "terms/MLD-1364-hutchinson-trace-estimator.html",
-    "sha256": "be1d5ce3bab5b671999dc316558cd1d15efbe4a4d1003a8fcdcda5cad00001d7",
+    "sha256": "9faec28e2ea5c0239bb53a85259121e40bbf6035f1970dc659a398c5ee18238b",
     "expanded": true
   },
   "MLD-1365": {
@@ -7166,7 +7166,7 @@
   },
   "MLD-1434": {
     "path": "terms/MLD-1434-randomized-singular-value-decomposition.html",
-    "sha256": "52fee1be57a7b61b34a7153474ef55ee0e812fa6775ffd923e4e3ba1185f3975",
+    "sha256": "e13663506de12ef0b333c82abb929db4d19a6438ee5bbb9756b093b03be4bc46",
     "expanded": true
   },
   "MLD-1435": {
@@ -7221,7 +7221,7 @@
   },
   "MLD-1445": {
     "path": "terms/MLD-1445-lanczos-algorithm.html",
-    "sha256": "740dc90ca6e964781c6ee3a2549790a3258ba605ef5811c7af0a8a0ad4fd751d",
+    "sha256": "804463b13b212bb4aa4122418b79e143c36870719e6021973b64db10f01683c2",
     "expanded": true
   },
   "MLD-1446": {
@@ -7252,6 +7252,16 @@
   "MLD-1451": {
     "path": "terms/MLD-1451-cross-format-transfer.html",
     "sha256": "2513f98a7081adacdeff4c21b8d04d400d01412e603eae97c94312e78be6c74a",
+    "expanded": true
+  },
+  "MLD-1452": {
+    "path": "terms/MLD-1452-hutch-trace-estimator.html",
+    "sha256": "147edef7a31e8769fbffab9c87977456f32e2062dbc1eec172ea7d0caac55021",
+    "expanded": true
+  },
+  "MLD-1453": {
+    "path": "terms/MLD-1453-query-dependent-decay.html",
+    "sha256": "b86abbbd5f5be3b23fbcc6f49bce4dbe2af942b1561b0b73d09a1eaaabfdc546",
     "expanded": true
   }
 }
