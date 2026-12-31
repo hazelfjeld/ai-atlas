@@ -7504,5 +7504,40 @@
         "https://frontier-cs.org/?v=2"
       ]
     ]
+  },
+  "MLD-1451": {
+    "reviewed_on": "2026-12-31",
+    "prerequisites": [
+      "MLD-0607",
+      "MLD-1262"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "Instead of matching the teacher’s private scratchpad, supervise the student on visible teacher actions across a trajectory. The reported action-only method leaves the reasoning block empty and regularizes the student with a KL loss on replayed student generations. At evaluation the student generates its own reasoning before acting. Cross-format transfer names the observed carryover of the action policy despite this train–inference format mismatch. CoT-proxy training is a related variant using short teacher reasoning summaries outside the empty block, rather than pretending the summary is a full reasoning trace."
+      ],
+      [
+        "When and why to use it",
+        "Consider it when distilling an agent whose teacher exposes useful actions but not full reasoning traces, particularly for smaller student models. Evaluate the student with thinking enabled and compare action-only, summary-assisted and undistilled controls under the same tasks, harness and budget. The target is behavior transfer, not proof that internal reasoning matches the teacher."
+      ],
+      [
+        "Worked example",
+        "The authors report that action-only distillation from Qwen3.6-27B raises Qwen3-4B AppWorld task success from about 7% to 18%. The improvement is 11 percentage points; adding short teacher summaries raises the reported result to 35%. These are results for specific training and evaluation settings, not predicted gains for a new model."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The term is used in this specific research context. Action-only supervision may omit useful decision information; a student can imitate errors or fail outside the trajectory distribution. KL regularization constrains drift but does not guarantee preservation of reasoning, safety or task generalization. Additional teacher summaries and replay data add overhead. The authors’ abstract reports benchmark results; the full paper was not directly retrieved or independently replicated in this review."
+      ]
+    ],
+    "citations": [
+      [
+        "Kopiczko, Blankevoort and Asano: CoT-Proxy preprint abstract (24 Nov 2026)",
+        "https://arxiv.org/abs/2611.33148"
+      ],
+      [
+        "Author-submitted paper page and abstract",
+        "https://huggingface.co/papers/2611.33148"
+      ]
+    ]
   }
 }

@@ -1,0 +1,16 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto');
+const C=require('../core.js'),D=require('../daily-core.js');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),digest=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+test('Cross-format transfer resolves its original deferred proposal once with searchable concept, links and immutable catalog-only archive',()=>{
+ const id='MLD-1451',proposal='term-proposal:cross-format-transfer:2026-11-25',p=read('publication.json'),rows=p.extensions.terms.flatMap(f=>read(f.path)),r=rows.find(x=>x.id===id),g=read('content/term-guides.json')[id],manifest=read('terms/manifest.json');
+ assert.ok(r);assert.equal(rows.length,p.published_counts.terms);assert.ok(C.matches(r,'cross-format transfer'));assert.equal(rows.filter(x=>[x.term,...x.aliases].some(s=>C.normalize(s)===C.normalize(r.term))).length,1);
+ assert.equal(manifest[id].expanded,true);assert.equal(digest(manifest[id].path),manifest[id].sha256);
+ for(const related of r.related_ids){assert.ok(rows.some(x=>x.id===related));assert.ok(fs.readFileSync(manifest[related].path,'utf8').includes('MLD-1451-cross-format-transfer.html'));}
+ assert.ok(g.prerequisites.every(i=>rows.some(x=>x.id===i)));assert.match(g.sections[2][1],/11 percentage points/);assert.match(g.sections[3][1],/full paper was not directly retrieved/);
+ assert.ok(r.source_ids.every(i=>read('data/dictionary-sources.json').some(x=>x.id===i)));assert.ok(fs.readFileSync('downloads/Atlas_Demo_Offline.html','utf8').includes('"id":"MLD-1451","term":"Cross-format transfer"'));
+ const ix=read('data/daily/index.json'),prev=ix.editions.find(x=>x.path==='data/daily/editions/2026-12-31-v1.json'),entry=ix.editions.find(x=>x.path==='data/daily/editions/2026-12-31-v2.json');
+ assert.equal(digest(prev.path),'a4e763a2f96b54b7c218de8602ffbacd96f7587c1f92c71604a35913b1b957ef');assert.equal(digest(entry.path),entry.sha256);assert.equal(fs.statSync(entry.path).size,entry.bytes);
+ const e=D.validateEdition(read(entry.path),entry),a=read(prev.path);assert.deepEqual(e.terms.slice(0,-1),a.terms);assert.deepEqual(e.terms.map(x=>x.id),['MLD-1450',id]);for(const k of ['news','technologies','site_changes','corrections'])assert.deepEqual(e[k],a[k]);assert.equal(e.coverage.status,'partial');assert.match(e.coverage.note,/No December 31 news collection/);assert.equal(e.terms.at(-1).catalog_path,manifest[id].path);
+ const ledger=read('data/daily/published-batches.json').receipts,receipt=ledger.find(x=>x.batch_id==='catalog-publication-20261231-cross-format-transfer'),original=ledger.find(x=>x.batch_id===receipt.source_batch_id);assert.equal(receipt.source_batch_sha256,'d4b31f2817d4ade96c20a166e9f45f94a49c1643126cfd4baf2279c0fd7eb9e5');assert.equal(receipt.source_batch_bytes,41837);assert.equal(receipt.source_batch_sha256,original.source_batch_sha256);assert.ok(original.deferred_catalog_proposal_ids.includes(proposal));assert.equal(ledger.filter(x=>x.resolved_catalog_proposal_ids?.includes(proposal)).length,1);assert.deepEqual(receipt.accepted_news_ids,[]);assert.deepEqual(receipt.accepted_term_ids,[id]);assert.equal(ix.last_successful_publish_at,[...ledger].reverse().find(x=>x.production_verified_at).production_verified_at);
+});

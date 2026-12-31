@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 313,
-    "terms": 1450,
+    "terms": 1451,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -1006,6 +1006,13 @@
         "sha256": "eaff7a51423198bf09243933b2b901024a929f0370be6b42d799557dabef1727",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-114.json",
+        "bytes": 1460,
+        "sha256": "1c828e52df8db47d3cd8cfcd9f99a62e1e2b6f9ae59801c4ba8c1840ee15a7eb",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -1017,8 +1024,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 82777,
-      "sha256": "4d86a6726cbca01a234568c08256c81e8de4d9fb54969deb73edee13507dc158"
+      "bytes": 83425,
+      "sha256": "3b22523629610a01b7b683353bdd23d4ae21fd281ec3650a4664389385d708d7"
     },
     {
       "path": "data/technology-sources.json",
@@ -1073,10 +1080,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1450,
-    "linked_term_count": 1450,
-    "detailed_page_count": 163,
-    "editorially_reviewed_guide_count": 163,
+    "imported_term_count": 1451,
+    "linked_term_count": 1451,
+    "detailed_page_count": 164,
+    "editorially_reviewed_guide_count": 164,
     "reviewed_on": "2026-12-31",
     "page_manifest": "terms/manifest.json"
   },
@@ -1921,6 +1928,13 @@
         "date_added": "2026-12-31",
         "source_checked_on": "2026-12-31",
         "review_scope": "Original December 6 collector SHA-256 and 47,064 UTF-8 bytes independently matched; all 1,449 canonical names and aliases screened. Berkeley AI Research release and FrontierCS scoring documentation reviewed. No independent replication or fresh news collection."
+      },
+      {
+        "id": "MLD-1451",
+        "source_proposal_id": "term-proposal:cross-format-transfer:2026-11-25",
+        "date_added": "2026-12-31",
+        "source_checked_on": "2026-12-31",
+        "review_scope": "Original November 25 collector SHA-256 and 41,837 bytes matched; 1,450 canonical names and aliases screened. Author abstract indexed at arXiv and author-submitted Hugging Face paper page reviewed; direct arXiv document retrieval unavailable. No independent replication or fresh news collection."
       }
     ]
   }

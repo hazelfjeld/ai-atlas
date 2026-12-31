@@ -1409,9 +1409,17 @@
       "bytes": 3019,
       "sha256": "a4e763a2f96b54b7c218de8602ffbacd96f7587c1f92c71604a35913b1b957ef",
       "published_at": "2026-12-31T10:34:25Z"
+    },
+    {
+      "date": "2026-12-31",
+      "revision": 2,
+      "path": "data/daily/editions/2026-12-31-v2.json",
+      "bytes": 5528,
+      "sha256": "2301862bc87c15e871e4a60ac9374a656cf17643a4de89c2a503cd66b6a82dfa",
+      "published_at": "2026-12-31T12:32:19Z"
     }
   ],
   "last_successful_publish_at": "2026-12-31T12:06:19Z",
-  "status": "edition_revision_1_production_verified",
-  "coverage_note": "2026-12-31 v1: production-verified catalog-only FrontierCS Capabilities Index addition. No December 31 news collection or collector cutoff advance."
+  "status": "edition_revision_2_pending_production_verification",
+  "coverage_note": "2026-12-31 v2: cumulative catalog-only Cross-format transfer addition; FrontierCS guide retained. Pending production verification; no December 31 news collection or collector cutoff advance."
 }

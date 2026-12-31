@@ -1930,5 +1930,19 @@
     "url": "https://frontier-cs.org/?v=2",
     "kind": "First-party benchmark documentation",
     "review_status": "Scoring explanation reviewed 2026-12-31; benchmark-specific."
+  },
+  {
+    "id": "COT-PROXY-2026-ARXIV",
+    "title": "CoT-Proxy: Cross-Format Transfer for Distilling Long-Horizon Policies",
+    "url": "https://arxiv.org/abs/2611.33148",
+    "kind": "Primary research preprint",
+    "review_status": "Author abstract indexed at arXiv reviewed 2026-12-31; direct document retrieval unavailable; no independent replication."
+  },
+  {
+    "id": "COT-PROXY-2026-HF",
+    "title": "CoT-Proxy: author-submitted paper page",
+    "url": "https://huggingface.co/papers/2611.33148",
+    "kind": "Author-submitted abstract",
+    "review_status": "Original abstract corroborated 2026-12-31; not an independent benchmark."
   }
 ]
