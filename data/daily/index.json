@@ -1393,9 +1393,17 @@
       "bytes": 34828,
       "sha256": "784f2912ff15a6e1a798c3c14ea1d97f960305c6c3bf5ebe677712e95b895efc",
       "published_at": "2026-12-31T01:38:42Z"
+    },
+    {
+      "date": "2026-12-30",
+      "revision": 6,
+      "path": "data/daily/editions/2026-12-30-v6.json",
+      "bytes": 37331,
+      "sha256": "f4c0c3b9fd55e00944b35ee708f1fe0be28e6ac6278eac98eae264c8e2b7e279",
+      "published_at": "2026-12-31T05:30:43Z"
     }
   ],
   "last_successful_publish_at": "2026-12-31T04:22:57Z",
-  "status": "edition_revision_5_production_verified",
-  "coverage_note": "2026-12-30 v5: production-verified cumulative catalog-only Compression debt concept addition; prior ten news reports, four concepts and LiteRT update retained. No new news collection or collector cutoff."
+  "status": "edition_revision_6_pending_production_verification",
+  "coverage_note": "December 30 v6: cumulative catalog-only addition of two source-reviewed terms; prior news and coverage retained. Revision 5 remains certified."
 }

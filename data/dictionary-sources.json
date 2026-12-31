@@ -1895,5 +1895,26 @@
     "url": "https://arxiv.org/abs/2612.04372v3",
     "kind": "Primary research preprint",
     "review_status": "Primary methods and results reviewed 2026-12-30; observational results not independently replicated."
+  },
+  {
+    "id": "METR-RD-ACCEL-2026",
+    "title": "METR: Independent assessment of AI R&D acceleration at Anthropic in October 2026",
+    "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+    "kind": "Original research assessment",
+    "review_status": "Primary methodology reviewed 2026-12-30; substantial evidence redacted."
+  },
+  {
+    "id": "OPENAI-LPE-2026",
+    "title": "OpenAI: A thousand fewer paths to root",
+    "url": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
+    "kind": "Original controlled security research",
+    "review_status": "Primary report reviewed 2026-12-30; not independently replicated."
+  },
+  {
+    "id": "MITRE-PRIVESC",
+    "title": "MITRE ATT&CK: Privilege Escalation (TA0004)",
+    "url": "https://attack.mitre.org/tactics/TA0004/",
+    "kind": "Security reference",
+    "review_status": "Primary reference reviewed 2026-12-30."
   }
 ]

@@ -26,7 +26,7 @@
   },
   "MLD-0006": {
     "path": "terms/MLD-0006-access-control.html",
-    "sha256": "8fdd2fc7b76015aa296107f27fcdd4163588a93bfb45cb91f5478b38c8091840",
+    "sha256": "0a0f0c3595ab9651b49a2c13f4c55829dc3b027834e0fbd7e55638380d6d1a6d",
     "expanded": false
   },
   "MLD-0007": {
@@ -721,7 +721,7 @@
   },
   "MLD-0145": {
     "path": "terms/MLD-0145-capability-evaluation.html",
-    "sha256": "2c53c23a0be4f2fa62c65c7173d7f164b8d540bbb73f42654c7737fb278a7377",
+    "sha256": "a534db1cef136d22456ad27144007b7fcfbbea7af8c44928ba8ae7ade549f714",
     "expanded": false
   },
   "MLD-0146": {
@@ -976,7 +976,7 @@
   },
   "MLD-0196": {
     "path": "terms/MLD-0196-confidence-interval.html",
-    "sha256": "4b262ca23e5ee322e03c4a38f377d78fa915596133e6fd71d8a8546d5c7f08df",
+    "sha256": "2f638f95732ed6eb537313f9e40eac10eb5ee7647ad75fa987cfa3a6e987e092",
     "expanded": false
   },
   "MLD-0197": {
@@ -3201,7 +3201,7 @@
   },
   "MLD-0641": {
     "path": "terms/MLD-0641-least-privilege.html",
-    "sha256": "0a43a5b1bb97fbda2ae99f86cc599a33528de36748d1ca55e531c3c4a50e6b4c",
+    "sha256": "fb1714cad66cbdff83906a558fbc157c0c4a40a4cedb241fb52f48255a7619d7",
     "expanded": false
   },
   "MLD-0642": {
@@ -3266,7 +3266,7 @@
   },
   "MLD-0654": {
     "path": "terms/MLD-0654-linear-regression.html",
-    "sha256": "a9b90a5bfa5d9a0017881425330683e3c467e4af31f6fd4f666c78bcef129d29",
+    "sha256": "e7b0979bde6ca35f157ae20d43568811868e9e286689d0ffcc73992b4b37ebbb",
     "expanded": false
   },
   "MLD-0655": {
@@ -5376,7 +5376,7 @@
   },
   "MLD-1076": {
     "path": "terms/MLD-1076-sandbox.html",
-    "sha256": "63e54beebbaaefb5ae042007f27bf98fce38efcb57673dec81844d529d622f76",
+    "sha256": "b1258bbc4da657f5d54541d3d761c9183086ad92a19e66e065ccfd4123f1b6d6",
     "expanded": false
   },
   "MLD-1077": {
@@ -5446,7 +5446,7 @@
   },
   "MLD-1090": {
     "path": "terms/MLD-1090-security-evaluation.html",
-    "sha256": "dcc3d271f16c4cdcbe7791eace5068d8746d8d122cd3bf052ada49c0e086364a",
+    "sha256": "2a0791b8beac6bdbe39571802a1f10ccfed3b9210f8797f1cd44fb3a5a0aea98",
     "expanded": false
   },
   "MLD-1091": {
@@ -6151,7 +6151,7 @@
   },
   "MLD-1231": {
     "path": "terms/MLD-1231-threat-model.html",
-    "sha256": "3a1a746843f87e1fceaadeb485253a4899c7ad3a0adb3160653cdf9503c8debd",
+    "sha256": "ba5be11a8fe38d31c3b2c4a506f3b870e72e0bc89428f46c38a77b636178e3c9",
     "expanded": false
   },
   "MLD-1232": {
@@ -6346,7 +6346,7 @@
   },
   "MLD-1270": {
     "path": "terms/MLD-1270-trend.html",
-    "sha256": "80b029a3c30b92509559d8a4c5db1c1c884b7082a1661f5cbff2e76bee23358d",
+    "sha256": "194b1cc85d804afd0b7e8d094bea1d519738c21c1c10cfab32a1f61d599df1a7",
     "expanded": false
   },
   "MLD-1271": {
@@ -7232,6 +7232,16 @@
   "MLD-1447": {
     "path": "terms/MLD-1447-compression-debt-formal-proofs.html",
     "sha256": "61251286dce880097a384e37b400d18ecc3ba99d519c7809bc97ce492ccc7533",
+    "expanded": true
+  },
+  "MLD-1448": {
+    "path": "terms/MLD-1448-ai-r-d-capability-acceleration-factor.html",
+    "sha256": "0f3788b89bb3dfb99e7a23015bbb6d46620c5d2fd9f7be958a59e54d21fae0a0",
+    "expanded": true
+  },
+  "MLD-1449": {
+    "path": "terms/MLD-1449-local-privilege-escalation-lpe.html",
+    "sha256": "08d88f138868817237415dd1f9b9aeba7e0cd08443dc55708fab3531f9ffb44d",
     "expanded": true
   }
 }

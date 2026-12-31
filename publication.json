@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 313,
-    "terms": 1447,
+    "terms": 1449,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -992,6 +992,13 @@
         "sha256": "ce0bf53d0d42dc1ebfe7362fd7c77e657202a29f9f2338faf7ef6e4c07bc5928",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-112.json",
+        "bytes": 2652,
+        "sha256": "b9702b7ba393dd34c6c9475c6e5b90d4ca988257eb7161d5ee35f9ea69c159a0",
+        "kind": "terms",
+        "count": 2
       }
     ]
   },
@@ -1003,8 +1010,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 81189,
-      "sha256": "03c200b6fee0537d0cf91400d4a9aac663fe9392409c89962d401444c0ed30b4"
+      "bytes": 82107,
+      "sha256": "e475ac349c3fd4c12b5fba257287dd1ce03df2ceaf87bddf8c9a65154b464b14"
     },
     {
       "path": "data/technology-sources.json",
@@ -1059,10 +1066,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1447,
-    "linked_term_count": 1447,
-    "detailed_page_count": 160,
-    "editorially_reviewed_guide_count": 160,
+    "imported_term_count": 1449,
+    "linked_term_count": 1449,
+    "detailed_page_count": 162,
+    "editorially_reviewed_guide_count": 162,
     "reviewed_on": "2026-12-30",
     "page_manifest": "terms/manifest.json"
   },
@@ -1886,6 +1893,20 @@
         "date_added": "2026-12-30",
         "source_checked_on": "2026-12-30",
         "review_scope": "Original December 4 collector SHA-256 and 43,215 UTF-8 bytes independently matched. All 1,446 canonical names and aliases screened. December 19 v3 primary methods and results reviewed; association is observational and not independently replicated. Pending candidate."
+      },
+      {
+        "id": "MLD-1448",
+        "source_proposal_id": "term-proposal:ai-rd-capability-acceleration-factor:2026-11-08",
+        "date_added": "2026-12-30",
+        "source_checked_on": "2026-12-30",
+        "review_scope": "Original November 8 collector SHA-256 and 33,852 bytes independently matched; 1,447 canonical records and aliases screened; primary METR, OpenAI and MITRE sources reviewed. No new news or collector cutoff."
+      },
+      {
+        "id": "MLD-1449",
+        "source_proposal_id": "term-proposal:local-privilege-escalation:2026-11-08",
+        "date_added": "2026-12-30",
+        "source_checked_on": "2026-12-30",
+        "review_scope": "Original November 8 collector SHA-256 and 33,852 bytes independently matched; 1,447 canonical records and aliases screened; primary METR, OpenAI and MITRE sources reviewed. No new news or collector cutoff."
       }
     ]
   }

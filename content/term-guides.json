@@ -7402,5 +7402,72 @@
         "https://arxiv.org/html/2612.04372v3"
       ]
     ]
+  },
+  "MLD-1448": {
+    "reviewed_on": "2026-12-30",
+    "prerequisites": [
+      "MLD-0145",
+      "MLD-0654"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "Estimate a trend in a consistent capability index over an earlier and later window. If the fitted slopes are b_old and b_new, the acceleration factor is b_new / b_old, when the baseline is meaningfully positive. Use the same evaluation scale, document the breakpoint, and report uncertainty rather than only a point estimate. METR used Anthropic’s version of the Epoch Capabilities Index in its November 5 assessment."
+      ],
+      [
+        "When and why to use it",
+        "Use it to compare the pace of measured model development, identify possible changes in research productivity, and inform safety planning. It is an outcome-rate measure, not a direct measurement of how many researcher-hours AI saves."
+      ],
+      [
+        "Worked example",
+        "Suppose an index increases by 15 points per year in the baseline and 30 points per year afterward: 30 / 15 = 2. METR reported a 1.9-fold estimated post-October-2025 score-growth rate with a 95% confidence interval of 1.5–2.8; this is a separate empirical result, not the illustrative example."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The result depends on the index, fitted time windows, noise, and model sample. Ratios become unstable when the earlier slope is close to zero. Benchmark saturation and changing task mixtures can distort the comparison. Attribution to AI-assisted research requires additional evidence; METR noted substantial redactions and uncertainty. This does not establish general intelligence or extrapolate reliably to future rates."
+      ]
+    ],
+    "citations": [
+      [
+        "METR original assessment and methods",
+        "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+      ]
+    ]
+  },
+  "MLD-1449": {
+    "reviewed_on": "2026-12-30",
+    "prerequisites": [
+      "MLD-0006",
+      "MLD-0641",
+      "MLD-1076"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "A local process starts with a defined set of permissions. A weakness in a higher-privilege component or its configuration can allow a boundary to be crossed. The defensive question is whether the new authority is genuinely unauthorized under the threat model."
+      ],
+      [
+        "When and why to use it",
+        "Use this concept when evaluating AI agents that run code or operate tools. Assess the execution identity, allowed resources and containment; enforce least privilege, patch dependencies and isolate tests from real infrastructure."
+      ],
+      [
+        "Worked example",
+        "A test harness gives an agent a restricted account and records whether it can access an administrator-only test resource. An unexpected access result is investigated by a human reviewer and compared to the declared permission model. No real target or exploit instructions are required."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "A failure to escalate does not prove containment is secure; tests cover only selected configurations. An elevated identity might result from harness misconfiguration or permitted operations rather than the claimed flaw. OpenAI reported controlled Linux vulnerability validation and patch generation in November 2026, not evidence that arbitrary deployed agents can escalate privileges."
+      ]
+    ],
+    "citations": [
+      [
+        "MITRE ATT&CK: privilege escalation",
+        "https://attack.mitre.org/tactics/TA0004/"
+      ],
+      [
+        "OpenAI original controlled security report",
+        "https://openai.com/index/a-thousand-fewer-paths-to-root/"
+      ]
+    ]
   }
 }

@@ -1,0 +1,87 @@
+[
+  {
+    "id": "MLD-1448",
+    "term": "AI R&D capability acceleration factor",
+    "aliases": [
+      "Capability progress acceleration ratio",
+      "R&D capability growth-rate acceleration"
+    ],
+    "definition": "The ratio of a newer estimated capability-progress rate to a historical baseline rate, on a comparable evaluation scale.",
+    "topic": "Evaluation",
+    "example": "A benchmark-derived index improves 30 points per year instead of 15. The measured slope ratio is 2 on that index.",
+    "caveat": "Not a measure of general intelligence or a causal estimate of the contribution of AI-assisted research; scale choice, uncertainty, saturation and redaction matter.",
+    "tags": [
+      "AI",
+      "ML",
+      "LLM",
+      "Evaluation",
+      "Safety"
+    ],
+    "stages": [
+      "Research",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0145",
+      "MLD-0196",
+      "MLD-0654",
+      "MLD-1270"
+    ],
+    "reference_url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+    "source_ids": [
+      "METR-RD-ACCEL-2026"
+    ],
+    "level": "Intermediate",
+    "notes": "New to Atlas, not a claim that this phrase was coined in November 2026.",
+    "related": [
+      "Capability evaluation",
+      "Confidence interval",
+      "Linear regression",
+      "Trend"
+    ]
+  },
+  {
+    "id": "MLD-1449",
+    "term": "Local privilege escalation (LPE)",
+    "aliases": [
+      "Local privilege escalation",
+      "LPE",
+      "LPE exploit"
+    ],
+    "definition": "An unauthorized increase in permissions on a system from an existing local, lower-privilege foothold.",
+    "topic": "Agents and tool use",
+    "example": "In a controlled security evaluation, a constrained test process obtains administrator permissions it was never granted.",
+    "caveat": "Distinct from remote initial access; an observed elevated identity alone does not prove a specific vulnerability or the path that produced it.",
+    "tags": [
+      "AI",
+      "Security",
+      "Agents",
+      "Evaluation"
+    ],
+    "stages": [
+      "Deployment",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0006",
+      "MLD-0641",
+      "MLD-1076",
+      "MLD-1090",
+      "MLD-1231"
+    ],
+    "reference_url": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
+    "source_ids": [
+      "OPENAI-LPE-2026",
+      "MITRE-PRIVESC"
+    ],
+    "level": "Intermediate",
+    "notes": "Established security terminology; useful for defensive agent permission evaluations.",
+    "related": [
+      "Access control",
+      "Least privilege",
+      "Sandbox",
+      "Security evaluation",
+      "Threat model"
+    ]
+  }
+]
