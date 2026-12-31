@@ -1387,7 +1387,7 @@
       "published_at": "2026-12-30T23:30:31Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-30T22:07:16Z",
-  "status": "edition_revision_4_pending_production_verification",
-  "coverage_note": "2026-12-30 v4: cumulative catalog-only LiteRT profile update; all ten news reports and four concepts retained. Pending exact production verification; last successful publication remains revision 3."
+  "last_successful_publish_at": "2026-12-31T01:04:55Z",
+  "status": "edition_revision_4_production_verified",
+  "coverage_note": "2026-12-30 v4: production-verified cumulative catalog-only LiteRT profile update; all ten news reports and four concepts retained. No new news collection or collector cutoff."
 }
