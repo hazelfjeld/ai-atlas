@@ -1401,9 +1401,17 @@
       "bytes": 37331,
       "sha256": "f4c0c3b9fd55e00944b35ee708f1fe0be28e6ac6278eac98eae264c8e2b7e279",
       "published_at": "2026-12-31T05:30:43Z"
+    },
+    {
+      "date": "2026-12-31",
+      "revision": 1,
+      "path": "data/daily/editions/2026-12-31-v1.json",
+      "bytes": 3019,
+      "sha256": "a4e763a2f96b54b7c218de8602ffbacd96f7587c1f92c71604a35913b1b957ef",
+      "published_at": "2026-12-31T10:34:25Z"
     }
   ],
   "last_successful_publish_at": "2026-12-31T08:25:28Z",
-  "status": "edition_revision_6_production_verified",
-  "coverage_note": "2026-12-30 v6: production-verified cumulative catalog-only AI R&D capability acceleration factor and local privilege escalation additions; prior news and catalog records retained. No new news collection or collector cutoff."
+  "status": "edition_revision_1_pending_production_verification",
+  "coverage_note": "2026-12-31 v1: catalog-only FrontierCS Capabilities Index addition, pending production verification. No December 31 news collection or collector cutoff advance."
 }

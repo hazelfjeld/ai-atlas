@@ -1,0 +1,44 @@
+[
+  {
+    "id": "MLD-1450",
+    "term": "FrontierCS Capabilities Index (FCI)",
+    "aliases": [
+      "FrontierCS Capabilities Index",
+      "FCI (FrontierCS)"
+    ],
+    "definition": "A fitted, benchmark-specific capability scale for comparing research-engineering agents on FrontierCS 2 while accounting for the difficulty of evaluated tasks and their component metrics.",
+    "topic": "Evaluation",
+    "example": "Agents with different task pass counts may have overlapping fitted capability estimates because the tasks they solve and the extent of their partial successes differ.",
+    "caveat": "The index depends on the benchmark, agent harness, evaluation budget, fitted model and scale anchor. Small differences within bootstrap uncertainty are not evidence of superiority.",
+    "tags": [
+      "AI",
+      "ML",
+      "LLM",
+      "Evaluation",
+      "Agents"
+    ],
+    "stages": [
+      "Research",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0110",
+      "MLD-0145",
+      "MLD-0196",
+      "MLD-1448"
+    ],
+    "reference_url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+    "source_ids": [
+      "BAIR-FRONTIERCS2-2026",
+      "FRONTIERCS2-LEADERBOARD"
+    ],
+    "level": "Intermediate",
+    "notes": "New to Atlas; a research-specific measure, not a synonym for a general intelligence score.",
+    "related": [
+      "Benchmark",
+      "Capability evaluation",
+      "Confidence interval",
+      "AI R&D capability acceleration factor"
+    ]
+  }
+]

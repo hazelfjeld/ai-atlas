@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 313,
-    "terms": 1449,
+    "terms": 1450,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -999,6 +999,13 @@
         "sha256": "b9702b7ba393dd34c6c9475c6e5b90d4ca988257eb7161d5ee35f9ea69c159a0",
         "kind": "terms",
         "count": 2
+      },
+      {
+        "path": "data/terms-113.json",
+        "bytes": 1490,
+        "sha256": "eaff7a51423198bf09243933b2b901024a929f0370be6b42d799557dabef1727",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -1010,8 +1017,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 82107,
-      "sha256": "e475ac349c3fd4c12b5fba257287dd1ce03df2ceaf87bddf8c9a65154b464b14"
+      "bytes": 82777,
+      "sha256": "4d86a6726cbca01a234568c08256c81e8de4d9fb54969deb73edee13507dc158"
     },
     {
       "path": "data/technology-sources.json",
@@ -1066,11 +1073,11 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1449,
-    "linked_term_count": 1449,
-    "detailed_page_count": 162,
-    "editorially_reviewed_guide_count": 162,
-    "reviewed_on": "2026-12-30",
+    "imported_term_count": 1450,
+    "linked_term_count": 1450,
+    "detailed_page_count": 163,
+    "editorially_reviewed_guide_count": 163,
+    "reviewed_on": "2026-12-31",
     "page_manifest": "terms/manifest.json"
   },
   "legacy_imports": [
@@ -1907,6 +1914,13 @@
         "date_added": "2026-12-30",
         "source_checked_on": "2026-12-30",
         "review_scope": "Original November 8 collector SHA-256 and 33,852 bytes independently matched; 1,447 canonical records and aliases screened; primary METR, OpenAI and MITRE sources reviewed. No new news or collector cutoff."
+      },
+      {
+        "id": "MLD-1450",
+        "source_proposal_id": "term-proposal:frontiercs-capabilities-index:2026-12-06",
+        "date_added": "2026-12-31",
+        "source_checked_on": "2026-12-31",
+        "review_scope": "Original December 6 collector SHA-256 and 47,064 UTF-8 bytes independently matched; all 1,449 canonical names and aliases screened. Berkeley AI Research release and FrontierCS scoring documentation reviewed. No independent replication or fresh news collection."
       }
     ]
   }
