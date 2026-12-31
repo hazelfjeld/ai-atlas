@@ -1947,7 +1947,9 @@ main.term-shell > footer:not(.site-chrome__footer) a{color:var(--accent,#27664e)
 /* atlas-scriptless-current-visual:begin */
 /* When a native page reaches a Discover hash with JS off, the requested
    section—not the static Discover default—receives the shared rail treatment.
-   The focused notice heading remains the accessible location indication. */
+   The focused notice heading remains the accessible location indication.
+   Scope alias-sharing links to their canonical primary/secondary group:
+   the downloaded demo reuses dictionary and sources hashes for other entries. */
 @supports selector(html:has(.nojs-primary-routes > .notice:target)){
 html:is(:has(.nojs-primary-routes > .notice[id="/dictionary"]:target),:has(.nojs-primary-routes > .notice[id="/terms"]:target)) #navigation > .site-chrome__links > a.nav-link[data-view="overview"],
 html:has(.nojs-primary-routes > .notice[id="/dictionary?added=this-month"]:target) #navigation > .site-chrome__links > a.nav-link[data-view="overview"],
@@ -2011,15 +2013,15 @@ html:has(.nojs-primary-routes > .notice[id="/saved"]:target) #navigation a.nav-l
 html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-primary-routes > .notice[id="/coverage"]:target)) #navigation a.nav-link[data-view="sources"] svg{
   color:#efb77e;opacity:1;
 }
-html:is(:has(.nojs-primary-routes > .notice[id="/dictionary"]:target),:has(.nojs-primary-routes > .notice[id="/terms"]:target)) .discover-mobile-chrome .site-mobile-chrome__menu a[href="#/dictionary"],
-html:has(.nojs-primary-routes > .notice[id="/dictionary?added=this-month"]:target) .discover-mobile-chrome .site-mobile-chrome__menu a[href="#/dictionary"],
+html:is(:has(.nojs-primary-routes > .notice[id="/dictionary"]:target),:has(.nojs-primary-routes > .notice[id="/terms"]:target)) .discover-mobile-chrome .site-mobile-chrome__menu > a[href="#/dictionary"],
+html:has(.nojs-primary-routes > .notice[id="/dictionary?added=this-month"]:target) .discover-mobile-chrome .site-mobile-chrome__menu > a[href="#/dictionary"],
 html:has(.nojs-primary-routes > .notice[id="/technologies"]:target) .discover-mobile-chrome .site-mobile-chrome__menu a[href="#/technologies"],
 html:has(.nojs-primary-routes > .notice[id="/games"]:target) .discover-mobile-chrome .site-mobile-chrome__menu a[href="#/games"],
 html:is(:has(.nojs-primary-routes > .notice[id="/safety"]:target),:has(.nojs-primary-routes > .notice[id="/alerts"]:target)) .discover-mobile-chrome .site-mobile-chrome__menu a[href="#/safety"],
 html:has(.nojs-primary-routes > .notice[id="/papers"]:target) .discover-mobile-chrome .site-mobile-chrome__more-links > a:nth-of-type(2),
 html:has(.nojs-primary-routes > .notice[id="/compare"]:target) .discover-mobile-chrome .site-mobile-chrome__menu a[href="#/compare"],
 html:has(.nojs-primary-routes > .notice[id="/saved"]:target) .discover-mobile-chrome .site-mobile-chrome__menu a[href="#/saved"],
-html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-primary-routes > .notice[id="/coverage"]:target)) .discover-mobile-chrome .site-mobile-chrome__menu a[href="#/sources"]{
+html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-primary-routes > .notice[id="/coverage"]:target)) .discover-mobile-chrome .site-mobile-chrome__more-links > a[href="#/sources"]{
   color:var(--green,#28664f);background:var(--soft,#eaf1ea);
   --atlas-forced-current:underline;
 }

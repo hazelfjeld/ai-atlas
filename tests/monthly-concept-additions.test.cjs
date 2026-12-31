@@ -72,5 +72,5 @@ test('script-free monthly dictionary route preserves shared navigation and links
   assert.ok(fallback.includes('href="'+dest+'"'));assert.ok(fallback.includes('aria-current="location">Concept dictionary'));
   assert.ok(html.includes(active+' .atlas-hash-context > [data-atlas-hash-context~="dictionary"]{display:inline}'));
  }
- const css=read('site-chrome.css');assert.ok(css.includes(active+' #navigation a.nav-link[data-view="dictionary"]'));assert.ok(css.includes(active+' .discover-mobile-chrome .site-mobile-chrome__menu a[href="#/dictionary"]'));
+ const css=read('site-chrome.css');assert.ok(css.includes(active+' #navigation a.nav-link[data-view="dictionary"]'));assert.ok(css.includes(active+' .discover-mobile-chrome .site-mobile-chrome__menu > a[href="#/dictionary"]'));
 });

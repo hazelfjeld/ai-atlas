@@ -220,6 +220,38 @@ with sync_playwright() as p:
               offline_drawer.locator('.site-mobile-chrome__menu > a[href="#/overview"]:not(.site-mobile-chrome__brand)').evaluate(
                   'el => getComputedStyle(el).backgroundColor !== "rgba(0, 0, 0, 0)"'))
         offline_drawer.locator(':scope > summary').click()
+        # Bundled aliases share the same href; only the canonical workspace
+        # receives the visual current indication, even with JavaScript off.
+        for offline_width in (320, 390, 768, 1280):
+            scriptless_page.set_viewport_size({'width': offline_width, 'height': 844})
+            for hash_route, canonical, alias in (
+                    ('dictionary', '.site-mobile-chrome__menu > a[href="#/dictionary"]',
+                     '.site-mobile-chrome__more-links > a[href="#/dictionary"]'),
+                    ('terms', '.site-mobile-chrome__menu > a[href="#/dictionary"]',
+                     '.site-mobile-chrome__more-links > a[href="#/dictionary"]'),
+                    ('dictionary?added=this-month', '.site-mobile-chrome__menu > a[href="#/dictionary"]',
+                     '.site-mobile-chrome__more-links > a[href="#/dictionary"]'),
+                    ('sources', '.site-mobile-chrome__more-links > a[href="#/sources"]',
+                     '.site-mobile-chrome__menu > a[href="#/sources"]'),
+                    ('coverage', '.site-mobile-chrome__more-links > a[href="#/sources"]',
+                     '.site-mobile-chrome__menu > a[href="#/sources"]')):
+                scriptless_page.goto(base + 'downloads/Atlas_Demo_Offline.html#/' + hash_route, wait_until='load')
+                if offline_width <= 650:
+                    drawer = scriptless_page.locator('#discover-mobile-nav')
+                    if not drawer.evaluate('el => el.open'):
+                        drawer.locator(':scope > summary').click()
+                    more = drawer.locator('.site-mobile-chrome__more')
+                    if not more.evaluate('el => el.open'):
+                        more.locator(':scope > summary').click()
+                    scriptless_page.mouse.move(offline_width - 2, 2)
+                active = scriptless_page.locator('#discover-mobile-nav ' + canonical)
+                inactive = scriptless_page.locator('#discover-mobile-nav ' + alias)
+                check(f'Offline no-JS canonical alias selection {hash_route} {scriptless_scheme} {offline_width}',
+                      active.count() == 1 and inactive.count() == 1
+                      and active.evaluate('el => getComputedStyle(el).backgroundColor') != inactive.evaluate(
+                          'el => getComputedStyle(el).backgroundColor')
+                      and active.evaluate('el => getComputedStyle(el).getPropertyValue("--atlas-forced-current").trim()') == 'underline'
+                      and inactive.evaluate('el => getComputedStyle(el).getPropertyValue("--atlas-forced-current").trim()') != 'underline')
         # The existing Safety review-queue link has no primary navigation tab.
         # Without JavaScript its hash needs a truthful, focused fallback.
         for queue_width in (320, 1280):
