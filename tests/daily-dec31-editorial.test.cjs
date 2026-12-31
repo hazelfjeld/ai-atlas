@@ -1,0 +1,10 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto'),D=require('../daily-core.js');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),digest=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+test('December 31 collector edition retains both catalog concepts, records actual partial coverage, and certifies only the previous revision',()=>{
+ const ix=read('data/daily/index.json'),ledger=read('data/daily/published-batches.json').receipts,entry=ix.editions.find(x=>x.path==='data/daily/editions/2026-12-31-v3.json'),previous=ix.editions.find(x=>x.path==='data/daily/editions/2026-12-31-v2.json');
+ assert.equal(digest(previous.path),'2301862bc87c15e871e4a60ac9374a656cf17643a4de89c2a503cd66b6a82dfa');assert.equal(digest(entry.path),entry.sha256);assert.equal(entry.sha256,'14517fd578df5865c287850a03042a9351fd3b2bebec1e3b5eb6c742e4d03fce');assert.equal(fs.statSync(entry.path).size,entry.bytes);
+ const e=D.validateEdition(read(entry.path),entry),p=read(previous.path);assert.deepEqual(e.terms,p.terms);assert.equal(e.news.length,10);assert.equal(e.corrections.length,1);assert.deepEqual(e.technologies,p.technologies);assert.equal(e.coverage.status,'partial');
+ const r=ledger.find(x=>x.batch_id==='atlas-daily-20261231-144816z-source-review-a');assert.equal(r.source_batch_sha256,'d5eb11601e06b5fb952ebe8cab9e1318276b332e805441d527ac109263e8831d');assert.equal(r.source_batch_bytes,38662);assert.deepEqual(r.accepted_news_ids,e.news.map(x=>x.id));assert.deepEqual(r.accepted_correction_ids,e.corrections.map(x=>x.id));assert.equal(r.deferred_catalog_proposal_ids.length,4);assert.equal(ledger.filter(x=>x.batch_id===r.batch_id).length,1);assert.equal(e.corrections[0].target_id,'ai-news-nsa-pqc-transition-advisory-2026-12-02');
+ if(!r.production_verified_at&&ix.editions.at(-1).path===entry.path){assert.equal(ix.last_successful_publish_at,'2026-12-31T15:30:15Z');const html=fs.readFileSync('whats-new.html','utf8');assert.ok(html.includes('href="'+previous.path+'"'));assert.ok(!html.includes('href="'+entry.path+'"'));}
+});

@@ -1417,9 +1417,17 @@
       "bytes": 5528,
       "sha256": "2301862bc87c15e871e4a60ac9374a656cf17643a4de89c2a503cd66b6a82dfa",
       "published_at": "2026-12-31T12:32:19Z"
+    },
+    {
+      "date": "2026-12-31",
+      "revision": 3,
+      "path": "data/daily/editions/2026-12-31-v3.json",
+      "bytes": 35461,
+      "sha256": "14517fd578df5865c287850a03042a9351fd3b2bebec1e3b5eb6c742e4d03fce",
+      "published_at": "2026-12-31T15:30:15Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-31T12:06:19Z",
-  "status": "edition_revision_2_pending_production_verification",
-  "coverage_note": "2026-12-31 v2: cumulative catalog-only Cross-format transfer addition; FrontierCS guide retained. Pending production verification; no December 31 news collection or collector cutoff advance."
+  "last_successful_publish_at": "2026-12-31T15:30:15Z",
+  "status": "edition_revision_3_pending_production_verification",
+  "coverage_note": "2026-12-31 v3: source-reviewed partial collector edition with 10 news reports, one material update and two retained catalog concepts. Revision 2 certified; revision 3 pending production verification."
 }
