@@ -10947,8 +10947,8 @@
       "source_batch_bytes": 38662,
       "edition_date": "2026-12-31",
       "validation_result": "independent_sha256_receipt_id_archive_url_and_primary_source_review",
-      "status": "pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "cloudflare_http_browser_and_githack_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2026-12-31-v3",
       "accepted_news_ids": [
         "ai-news-arxiv-2612-49111",
@@ -11007,8 +11007,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2026-12-31T15:30:15Z",
           "note": "Candidate SHA-256 14517fd578df5865c287850a03042a9351fd3b2bebec1e3b5eb6c742e4d03fce (35461 UTF-8 bytes); retains both prior immutable editions and the verified clock for v2."
+        },
+        {
+          "edition": "2026-12-31-v3",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 1f580ad45c3826ef559ef98e288301cd222ca3f4 passed Cloudflare workflow 52999213449 (production job 164111091324): exact HTTP checks on three hostnames, 9,747 PASS log entries and newest immutable archive permalink render. GitHack workflow 52999213548 (job 164101082997) confirmed exact edition bytes. Edition SHA-256 and 35,461 bytes matched the commit-pinned source artifact. Direct public retrieval unavailable; certification relies on hosted exact-commit checks.",
+          "verified_at": "2026-12-31T17:28:23Z"
         }
-      ]
+      ],
+      "production_verified_at": "2026-12-31T17:28:23Z",
+      "production_verified_revision": 3,
+      "last_verified_at": "2026-12-31T17:28:23Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2026-12-31&revision=3",
+      "production_commit": "1f580ad45c3826ef559ef98e288301cd222ca3f4",
+      "production_workflow_run_id": 52999213449,
+      "githack_workflow_run_id": 52999213548,
+      "verification_scope": "Exact main 1f580ad45c3826ef559ef98e288301cd222ca3f4 passed Cloudflare workflow 52999213449 (production job 164111091324): exact HTTP checks on three hostnames, 9,747 PASS log entries and newest immutable archive permalink render. GitHack workflow 52999213548 (job 164101082997) confirmed exact edition bytes. Edition SHA-256 and 35,461 bytes matched the commit-pinned source artifact. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
     }
   ]
 }
