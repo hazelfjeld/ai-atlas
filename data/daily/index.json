@@ -1411,7 +1411,7 @@
       "published_at": "2026-12-31T10:34:25Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-31T08:25:28Z",
-  "status": "edition_revision_1_pending_production_verification",
-  "coverage_note": "2026-12-31 v1: catalog-only FrontierCS Capabilities Index addition, pending production verification. No December 31 news collection or collector cutoff advance."
+  "last_successful_publish_at": "2026-12-31T12:06:19Z",
+  "status": "edition_revision_1_production_verified",
+  "coverage_note": "2026-12-31 v1: production-verified catalog-only FrontierCS Capabilities Index addition. No December 31 news collection or collector cutoff advance."
 }
