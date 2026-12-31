@@ -13,6 +13,8 @@ test('shared nav follows script-free cross-page hash fallback on desktop and mob
     assert.ok(rules.includes('.notice[id="/'+key+'"]:target)'),'native hash selection '+key);
     assert.ok(rules.includes('a.nav-link[data-view="'+key+'"]'),'desktop selection '+key);
     const mobileLink=key==='papers'?'.site-mobile-chrome__more-links > a:nth-of-type(2)':
+      key==='dictionary'?'.site-mobile-chrome__menu > a[href="#/dictionary"]':
+      key==='sources'?'.site-mobile-chrome__more-links > a[href="#/sources"]':
       '.site-mobile-chrome__menu a[href="#/'+key+'"]';
     assert.ok(rules.includes(mobileLink),'same selected mobile link '+key);
   }
@@ -55,4 +57,26 @@ test('untabbed script-free Search and Review queue routes clear stale Discover s
   }
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css),
     'the download retains the exact shared reset rules');
+});
+
+// The single-file build aliases About and the encyclopedia to existing hash
+// workspaces. The actual mobile anchor group, not href alone, defines the
+// canonical selected item. Check the exact generated drawer on both builds.
+test('script-free hash selection cannot highlight two offline alias destinations',()=>{
+  const rules=read('site-chrome.css').split('/* atlas-scriptless-current-visual:begin */')[1].split('/* atlas-scriptless-current-visual:end */')[0];
+  for(const file of ['index.html','downloads/Atlas_Demo_Offline.html']){
+    const html=read(file);
+    const drawer=html.split('id="discover-mobile-nav"')[1].split('</nav></details>')[0];
+    const [primary,secondary]=drawer.split('<div class="site-mobile-chrome__more-links">');
+    const matching=(group,route)=>[...group.matchAll(new RegExp('<a href="#/'+route+'">([^<]+)</a>','g'))].map(m=>m[1].replaceAll('&amp;','&'));
+    assert.deepEqual(matching(primary,'dictionary'),['Concept dictionary']);
+    assert.deepEqual(matching(secondary,'sources'),['Sources & coverage']);
+    if(file.startsWith('downloads/')){
+      assert.deepEqual(matching(secondary,'dictionary'),['Concept encyclopedia']);
+      assert.deepEqual(matching(primary,'sources'),['About']);
+    }
+    assert.match(rules,/\.site-mobile-chrome__menu > a\[href="#\/dictionary"\]/);
+    assert.match(rules,/\.site-mobile-chrome__more-links > a\[href="#\/sources"\]/);
+    assert.doesNotMatch(rules,/\.site-mobile-chrome__menu a\[href="#\/(?:dictionary|sources)"\]/);
+  }
 });
