@@ -1427,7 +1427,7 @@
       "published_at": "2026-12-31T15:30:15Z"
     }
   ],
-  "last_successful_publish_at": "2026-12-31T15:30:15Z",
-  "status": "edition_revision_3_pending_production_verification",
-  "coverage_note": "2026-12-31 v3: source-reviewed partial collector edition with 10 news reports, one material update and two retained catalog concepts. Revision 2 certified; revision 3 pending production verification."
+  "last_successful_publish_at": "2026-12-31T17:28:23Z",
+  "status": "edition_revision_3_production_verified",
+  "coverage_note": "2026-12-31 v3: production-verified source-reviewed partial collector edition with 10 news reports, one material update and two retained catalog concepts. Four catalog proposals remain pending integration; no collector cutoff advance."
 }
