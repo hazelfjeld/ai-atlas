@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 313,
-    "terms": 1446,
+    "terms": 1447,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -985,6 +985,13 @@
         "sha256": "524e40fa43ef62a0a106cc55c10dbb19d0362a1188b37c9aebac910689d1aed6",
         "kind": "terms",
         "count": 2
+      },
+      {
+        "path": "data/terms-111.json",
+        "bytes": 1365,
+        "sha256": "ce0bf53d0d42dc1ebfe7362fd7c77e657202a29f9f2338faf7ef6e4c07bc5928",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -996,8 +1003,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 80819,
-      "sha256": "c15fc550d92d9070567453009b4632fa0dd721943115842978b9fe68d222f2da"
+      "bytes": 81189,
+      "sha256": "03c200b6fee0537d0cf91400d4a9aac663fe9392409c89962d401444c0ed30b4"
     },
     {
       "path": "data/technology-sources.json",
@@ -1052,10 +1059,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1446,
-    "linked_term_count": 1446,
-    "detailed_page_count": 159,
-    "editorially_reviewed_guide_count": 159,
+    "imported_term_count": 1447,
+    "linked_term_count": 1447,
+    "detailed_page_count": 160,
+    "editorially_reviewed_guide_count": 160,
     "reviewed_on": "2026-12-30",
     "page_manifest": "terms/manifest.json"
   },
@@ -1872,6 +1879,13 @@
         "date_added": "2026-12-30",
         "source_checked_on": "2026-12-30",
         "review_scope": "Exact December 30 collector SHA-256 and byte count independently matched. Primary sources reviewed; current canonical paths and prior full alias audit screened. No independent replication. Candidate pending generated and production validation."
+      },
+      {
+        "id": "MLD-1447",
+        "source_proposal_id": "term-proposal:compression-debt-formal-proofs:2026-12-04",
+        "date_added": "2026-12-30",
+        "source_checked_on": "2026-12-30",
+        "review_scope": "Original December 4 collector SHA-256 and 43,215 UTF-8 bytes independently matched. All 1,446 canonical names and aliases screened. December 19 v3 primary methods and results reviewed; association is observational and not independently replicated. Pending candidate."
       }
     ]
   }

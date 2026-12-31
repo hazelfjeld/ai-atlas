@@ -10691,6 +10691,53 @@
       "production_workflow_run_id": 52870379227,
       "githack_workflow_run_id": 52870379212,
       "verification_scope": "Exact main 30089cb53a1977d5b5d5087f5f0d988faf7761be passed Cloudflare workflow 52870379227 (production job 163683318091), including production HTTP on three hosts, caching, navigation and games checks with 9,707 PASS log entries. GitHack workflow 52870379212 (job 163674263600) passed. Edition and original source SHA-256 and byte lengths independently matched. Direct revision retrieval unavailable; certification relies on hosted exact-commit checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "25e7b867e9db88e2e95fb4bdb51c166ad5e4c766",
+      "source_batch_path": "daily-queue/batches/2026-12-04-atlas-daily-20261204-20261204t140924355z-source-review-a.json",
+      "source_batch_sha256": "015ec5bee0895c10fb833035cf8ebc775be0d2dd2a66ea6e959977e13dbed0a7",
+      "source_batch_bytes": 43215,
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261204-20261204t140924355z-source-review-a",
+      "edition_date": "2026-12-30",
+      "batch_id": "catalog-publication-20261230-compression-debt",
+      "validation_result": "independent_sha256_canonical_alias_screen_primary_methods_review",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-30-v5",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:compression-debt-formal-proofs:2026-12-04"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-1447"
+      ],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Original December 4 collector SHA-256 and 43,215 UTF-8 bytes independently matched. All 1,446 canonical names and aliases screened. December 19 v3 primary methods and results reviewed; association is observational and not independently replicated. Pending candidate.",
+      "publication_history": [
+        {
+          "edition": "2026-12-30-v5",
+          "status": "pending_production_verification",
+          "prepared_at": "2026-12-31T01:38:42Z",
+          "note": "Candidate SHA-256 784f2912ff15a6e1a798c3c14ea1d97f960305c6c3bf5ebe677712e95b895efc (34828 UTF-8 bytes); prior news, terms, technology, coverage and verified clock preserved."
+        }
+      ]
     }
   ]
 }

@@ -1888,5 +1888,12 @@
     "url": "https://mohamad-amin.github.io/blog/toner/",
     "kind": "First-party research project",
     "review_status": "Method and reported comparisons reviewed 2026-12-30; no independent replication."
+  },
+  {
+    "id": "HE-COMPRESSION-DEBT-2026",
+    "title": "He et al.: Knowledge compression and reuse in AI and human contributions to mathematics (v3)",
+    "url": "https://arxiv.org/abs/2612.04372v3",
+    "kind": "Primary research preprint",
+    "review_status": "Primary methods and results reviewed 2026-12-30; observational results not independently replicated."
   }
 ]

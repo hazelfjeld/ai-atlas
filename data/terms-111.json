@@ -1,0 +1,40 @@
+[
+  {
+    "id": "MLD-1447",
+    "term": "Compression debt (formal proofs)",
+    "aliases": [
+      "Compression debt",
+      "Formal proof compression debt"
+    ],
+    "definition": "A research-specific measure of how much formal proof reasoning is written out rather than reused through existing named lemmas.",
+    "topic": "Evaluation",
+    "example": "Compare two equivalent Lean proofs: one calls existing general lemmas and the other repeats their reasoning in a long proof. The second may have higher compression debt.",
+    "caveat": "A metric from one formal-math study, not model compression, mathematical novelty, correctness or a universal software-debt measure. Association with later reuse is not causal.",
+    "tags": [
+      "AI",
+      "ML",
+      "LLM",
+      "Evaluation"
+    ],
+    "stages": [
+      "Research",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-1396",
+      "MLD-1398",
+      "MLD-0754"
+    ],
+    "reference_url": "https://arxiv.org/abs/2612.04372v3",
+    "source_ids": [
+      "HE-COMPRESSION-DEBT-2026"
+    ],
+    "level": "Advanced",
+    "notes": "Defined in the He et al. formal-math study; version 3 revised December 19, 2026. No claim of independent replication.",
+    "related": [
+      "Machine-code-level formal verification",
+      "Programmatic benchmark verification",
+      "Model compression"
+    ]
+  }
+]

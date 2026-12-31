@@ -3766,7 +3766,7 @@
   },
   "MLD-0754": {
     "path": "terms/MLD-0754-model-compression.html",
-    "sha256": "47d82dd1446275cee03ef72215869748e11524bd39d341b14b5c42e959da3a0d",
+    "sha256": "2e11dfb13731d29374a0ed46728e2d6e7af063144d56236485951a1e979a3b5c",
     "expanded": false
   },
   "MLD-0755": {
@@ -6976,7 +6976,7 @@
   },
   "MLD-1396": {
     "path": "terms/MLD-1396-machine-code-level-formal-verification.html",
-    "sha256": "b0f921fda7612a641eff688a85e1cfb5b98b70cf716cfe1b72ece6de5af1399b",
+    "sha256": "eb7863d4c64265fdcb61da6f3eee019b01243c6193462785969a970d105e77f2",
     "expanded": true
   },
   "MLD-1397": {
@@ -6986,7 +6986,7 @@
   },
   "MLD-1398": {
     "path": "terms/MLD-1398-programmatic-benchmark-verification.html",
-    "sha256": "af07c9b715eecbca33fe88922e47d97d284d19a9edb000d15789e6579210ca84",
+    "sha256": "77e94d75b0d764f944d20c6b6094444b79ae53aaa90b8bba198caa85b1c87125",
     "expanded": true
   },
   "MLD-1399": {
@@ -7227,6 +7227,11 @@
   "MLD-1446": {
     "path": "terms/MLD-1446-toner-preconditioning.html",
     "sha256": "e5e256692b9f92b936f3eb13b626d29a8401f04ac8575e1c4ed5d03d15169abb",
+    "expanded": true
+  },
+  "MLD-1447": {
+    "path": "terms/MLD-1447-compression-debt-formal-proofs.html",
+    "sha256": "61251286dce880097a384e37b400d18ecc3ba99d519c7809bc97ce492ccc7533",
     "expanded": true
   }
 }
