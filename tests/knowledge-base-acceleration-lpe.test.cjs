@@ -1,0 +1,11 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+test('deferred acceleration and LPE concepts preserve cumulative publication and canonical relationships',()=>{
+ const ids=['MLD-1448','MLD-1449'],p=read('publication.json'),rows=p.extensions.terms.flatMap(f=>read(f.path)),guides=read('content/term-guides.json'),manifest=read('terms/manifest.json');
+ for(const id of ids){const r=rows.find(r=>r.id===id);assert.ok(r);assert.ok(r.related_ids.every(i=>rows.some(x=>x.id===i)));assert.ok(guides[id].prerequisites.every(i=>rows.some(x=>x.id===i)));assert.equal(manifest[id].expanded,true);for(const a of [r.term,...r.aliases])assert.equal(rows.filter(x=>[x.term,...x.aliases].some(s=>s.toLowerCase()===a.toLowerCase())).length,1);}
+ assert.match(guides[ids[0]].sections[3][1],/redactions and uncertainty/);assert.match(guides[ids[1]].sections[2][1],/declared permission model/);
+ const path='data/daily/editions/2026-12-30-v6.json',old=read('data/daily/editions/2026-12-30-v5.json'),cur=read(path),idx=read('data/daily/index.json'),entry=idx.editions.find(x=>x.path===path);assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path)).digest('hex'),entry.sha256);assert.equal(fs.statSync(path).size,entry.bytes);for(const k of ['news','technologies','site_changes','corrections','coverage'])assert.deepEqual(cur[k],old[k]);assert.deepEqual(cur.terms.slice(0,-2),old.terms);assert.deepEqual(cur.terms.slice(-2).map(x=>x.id),ids);
+ for(const item of cur.terms.slice(-2))assert.equal(item.catalog_path,manifest[item.id].path);
+ const ledger=read('data/daily/published-batches.json').receipts,receipt=ledger.find(x=>x.batch_id==='catalog-publication-20261230-acceleration-lpe'),source=ledger.find(x=>x.batch_id===receipt.source_batch_id);assert.equal(receipt.source_batch_sha256,source.source_batch_sha256);assert.deepEqual(receipt.accepted_news_ids,[]);for(const prop of receipt.resolved_catalog_proposal_ids){assert.ok(source.deferred_catalog_proposal_ids.includes(prop));assert.equal(ledger.filter(x=>x.resolved_catalog_proposal_ids?.includes(prop)).length,1);}
+});
