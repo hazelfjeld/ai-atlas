@@ -1,0 +1,187 @@
+[
+  {
+    "id": "TECH-0314",
+    "name": "MiniCPM-o 5.5",
+    "section": "10 · Local and edge AI",
+    "kind": "Full-duplex multimodal agent model",
+    "tags": [
+      "AI",
+      "DL",
+      "LLM",
+      "Speech",
+      "Vision",
+      "Agents",
+      "Edge",
+      "Multimodal"
+    ],
+    "stages": [
+      "Build",
+      "Inference",
+      "Deploy"
+    ],
+    "what": "A sparse multimodal agent model with 35 billion total parameters and 3 billion active parameters. The OmniAgent-Flow design interleaves live visual and acoustic inputs, generated speech, reasoning and tool calls on one timeline.",
+    "edge": "Can continue listening and responding while reasoning or using a tool, rather than requiring a strictly alternating ASR–LLM–TTS sequence. This is a documented architectural capability, not an independently measured latency advantage.",
+    "best_for": "Interactive voice and camera assistants that need interruption handling and tool execution. For example, let a local assistant continue accepting speech while a read-only tool retrieves the weather, then relay the result without losing the conversation state.",
+    "watch_out": "Active parameters do not determine full weight storage or peak memory. Quantization, backend compatibility, streaming throughput, tool authorization and audiovisual privacy require separate validation. Audit any required custom model code before executing it.",
+    "alternatives": [
+      "MiniCPM-o 4.5",
+      "Separate ASR, LLM and TTS pipeline",
+      "Hosted realtime multimodal model"
+    ],
+    "source_url": "https://openbmb.cn/docs/en/models/minicpm-o/minicpm-o-5.5",
+    "keywords": [
+      "full-duplex",
+      "omni-agent",
+      "time-division multiplexing",
+      "OmniAgent-Flow",
+      "multimodal tool calls",
+      "streaming audio"
+    ],
+    "aliases": [
+      "MiniCPM-o-5_5",
+      "MiniCPM-o 5.5 35B-A3B"
+    ],
+    "access": "OpenBMB documents BF16, GGUF, AWQ and GPTQ weights and Apache-2.0 code and weights; confirm individual artifact and dependency terms. No download or hosted pricing verified.",
+    "runtime": "Documented Transformers, vLLM-Omni, SGLang-Omni and llama.cpp-omni paths. The developer reports a specialized M4 iPad deployment; this is not a general minimum-memory specification. Account for all stored experts, caches and audiovisual processing.",
+    "concept_ids": [
+      "MLD-1351",
+      "MLD-0742",
+      "MLD-0785",
+      "MLD-1246",
+      "MLD-0078",
+      "MLD-0973",
+      "MLD-0628",
+      "MLD-0945"
+    ],
+    "alternative_ids": [],
+    "notes": "Developer documentation and model card reviewed December 31. No inference, benchmark replication or download performed.",
+    "lifecycle": "Documented released model and weight formats; deployment availability depends on the selected backend.",
+    "comparison_basis": "Developer architecture, supported runtimes and model card; no head-to-head timing measurement.",
+    "complexity": "Advanced",
+    "execution": "Interleaved multimodal perception, speech generation, reasoning and tool calling",
+    "test_before_choice": "Compare an interruption and a slow mock tool call against a sequential ASR–LLM–TTS baseline. Measure time to first audio, interruption latency, tool-result integrity and peak host/device memory with equal hardware and consented inputs.",
+    "primary_sources": [
+      {
+        "title": "OpenBMB model documentation",
+        "url": "https://openbmb.cn/docs/en/models/minicpm-o/minicpm-o-5.5"
+      },
+      {
+        "title": "Official model card",
+        "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+      }
+    ],
+    "evidence_status": "Primary developer documentation and model card reviewed; claims not independently reproduced.",
+    "reviewed_on": "2026-12-31",
+    "concepts": [
+      "Full-duplex voice interaction",
+      "Mixture of experts",
+      "Multimodal model",
+      "Tool use",
+      "Automatic speech recognition",
+      "Quantization",
+      "Latency",
+      "Privacy leakage"
+    ],
+    "linked_concepts": [
+      "Full-duplex voice interaction",
+      "Mixture of experts",
+      "Multimodal model",
+      "Tool use",
+      "Automatic speech recognition",
+      "Quantization",
+      "Latency",
+      "Privacy leakage"
+    ],
+    "catalog_added_on": "2026-12-31",
+    "initial_release_date": "2026-12-30",
+    "source_revision": "December 30 release documentation; primary sources reviewed December 31, 2026"
+  },
+  {
+    "id": "TECH-0315",
+    "name": "Qwen-Image-3.5",
+    "section": "11 · Model APIs and gateways",
+    "kind": "Hosted image generation and editing model",
+    "tags": [
+      "AI",
+      "DL",
+      "Vision",
+      "Multimodal"
+    ],
+    "stages": [
+      "Build",
+      "Generate",
+      "Inference"
+    ],
+    "what": "A hosted image model that generates images from text or edits supplied images using a shared API. Its documented options include multiple reference images, consistency-oriented editing and native RGBA output.",
+    "edge": "Reference-conditioned editing and an optional alpha channel can reduce the number of separate editing or background-removal steps. Alibaba documents up to ten reference images; quality and preservation are not independently verified.",
+    "best_for": "Iterative asset revisions, product-image variations and transparent graphics. For example, request a product icon with an alpha channel, then test the edges against light and dark backgrounds rather than assuming transparency quality.",
+    "watch_out": "Consistency mode and forced RGBA are mutually exclusive. The OpenAI-compatible route does not support all DashScope features such as masks. Input and output images are charged separately; use authorized assets and account for cloud processing and privacy.",
+    "alternatives": [
+      "Earlier Qwen-Image models",
+      "Local diffusion inpainting",
+      "Conventional image editing"
+    ],
+    "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+    "keywords": [
+      "reference images",
+      "image-to-image",
+      "iterative editing",
+      "RGBA",
+      "alpha channel",
+      "DashScope",
+      "Model Studio"
+    ],
+    "aliases": [
+      "qwen-image-3.5"
+    ],
+    "access": "Hosted Alibaba Cloud Model Studio. Workspace credentials and a supported regional endpoint are required. Pricing depends on region and output resolution; downloadable weights and model redistribution license not verified.",
+    "runtime": "Client makes a hosted HTTP request through DashScope or the documented OpenAI-compatible interface. Server model hardware is undisclosed; client does not run the model locally. OpenAI-compatible mode is synchronous and does not support masks or multipart image edits; use the appropriate DashScope endpoint for supported features.",
+    "concept_ids": [
+      "MLD-0539",
+      "MLD-0561",
+      "MLD-0311",
+      "MLD-0785",
+      "MLD-0945"
+    ],
+    "alternative_ids": [],
+    "notes": "Official model and API pages dated December 30, reviewed December 31. No paid requests made. Diffusion models are linked as an alternative background concept, not a claim about the undisclosed architecture.",
+    "lifecycle": "Documented hosted service; regional access not tested.",
+    "comparison_basis": "Official feature and endpoint documentation, not independent image-quality or latency benchmarks.",
+    "complexity": "Intermediate",
+    "execution": "Hosted reference-conditioned image generation and editing API",
+    "test_before_choice": "With licensed images, compare a fixed series of edits against a local inpainting workflow; inspect unchanged areas, alpha-channel edge quality, latency and total per-image cost. Test consistency mode and transparency separately.",
+    "primary_sources": [
+      {
+        "title": "Alibaba Cloud model documentation",
+        "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5"
+      },
+      {
+        "title": "Official image generation and editing API reference",
+        "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference"
+      },
+      {
+        "title": "Qwen team release announcement",
+        "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+      }
+    ],
+    "evidence_status": "Primary official model and API documentation reviewed; no independent execution.",
+    "reviewed_on": "2026-12-31",
+    "concepts": [
+      "Image-to-image generation",
+      "Inpainting",
+      "Diffusion model",
+      "Multimodal model",
+      "Privacy leakage"
+    ],
+    "linked_concepts": [
+      "Image-to-image generation",
+      "Inpainting",
+      "Diffusion model",
+      "Multimodal model",
+      "Privacy leakage"
+    ],
+    "catalog_added_on": "2026-12-31",
+    "initial_release_date": "2026-12-30",
+    "source_revision": "December 30 release documentation; primary sources reviewed December 31, 2026"
+  }
+]

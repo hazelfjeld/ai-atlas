@@ -1,0 +1,820 @@
+{
+  "schema": 1,
+  "edition_date": "2026-12-31",
+  "timezone": "America/Chicago",
+  "published_at": "2027-01-01T02:31:00Z",
+  "coverage": {
+    "start": "2026-12-29T12:46:48Z",
+    "end": "2026-12-31T14:48:16Z",
+    "status": "partial",
+    "note": "No successful cutoff established; bounded recovery from previous partial end with 26-hour overlap. December 31 arXiv listing distinguished from December 30 submissions. Historical recovery remains incomplete. No claim of exhaustive coverage. Publisher independently reviewed six primary abstracts, model documentation, maintainer release, Reuters syndicated reporting and the joint government statement. Four catalog proposals remain pending integration; prior catalog-only additions retained.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/2612.49111",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.49109",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.49105",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.49083",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.48839",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.48879",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://openbmb.cn/docs/en/models/minicpm-o/minicpm-o-5.5",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://openbmb.cn/en/model/minicpm-o-5-5",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13852",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://arxiv.org/abs/2010.09649",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+        "status": "success",
+        "checked_at": "2026-12-31T14:48:16Z",
+        "method": "Opened accessible source text or release/category listing; review bounded to relevant evidence."
+      },
+      {
+        "url": "https://ca.marketscreener.com/news/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-person-says-ce7959d8d08df221",
+        "publisher": "Reuters via MarketScreener",
+        "type": "independent reporting",
+        "status": "success",
+        "checked_at": "2026-12-31T15:30:15Z",
+        "method": "Syndicated report and direct CEO quotation reviewed."
+      },
+      {
+        "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+        "publisher": "Berkeley AI Research: Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+        "type": "First-party research announcement",
+        "status": "success",
+        "checked_at": "2026-12-31T10:34:25Z",
+        "method": "Original scoring description and reported uncertainty reviewed 2026-12-31; no independent replication."
+      },
+      {
+        "url": "https://frontier-cs.org/?v=2",
+        "publisher": "FrontierCS 2: scoring methodology and leaderboard",
+        "type": "First-party benchmark documentation",
+        "status": "success",
+        "checked_at": "2026-12-31T10:34:25Z",
+        "method": "Scoring explanation reviewed 2026-12-31; benchmark-specific."
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.33148",
+        "publisher": "Kopiczko, Blankevoort and Asano: CoT-Proxy",
+        "type": "Primary research preprint",
+        "status": "success",
+        "checked_at": "2026-12-31T12:32:19Z",
+        "method": "Indexed original abstract reviewed; full paper not directly retrieved or independently replicated."
+      },
+      {
+        "url": "https://huggingface.co/papers/2611.33148",
+        "publisher": "CoT-Proxy authors / Hugging Face paper page",
+        "type": "Author-submitted abstract",
+        "status": "success",
+        "checked_at": "2026-12-31T12:32:19Z",
+        "method": "Original author-submitted abstract reviewed; not an independent validation."
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=5",
+        "error": "Metadata API inaccessible; category listing and individual abstracts accessible.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-31T14:48:16Z"
+      },
+      {
+        "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+        "error": "Launch blog open returned no readable lines; official Alibaba Cloud model and API docs reviewed instead.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-31T14:48:16Z"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=7kE-64gBz9A",
+        "error": "Official launch video inaccessible; not used as evidence.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2026-12-31T14:48:16Z"
+      },
+      {
+        "url": "https://arxiv.org/html/2611.33148v1",
+        "publisher": "arXiv",
+        "type": "Full preprint HTML",
+        "status": "failed",
+        "checked_at": "2026-12-31T12:32:19Z",
+        "reason": "Direct retrieval unavailable; indexed primary abstract and author-submitted abstract were available."
+      },
+      {
+        "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+        "publisher": "Reuters",
+        "status": "failed",
+        "checked_at": "2026-12-31T15:30:15Z",
+        "reason": "Direct article retrieval failed; syndicated Reuters text independently accessible."
+      }
+    ]
+  },
+  "tldr": [
+    "Research reports examine uneven forgetting in looped models, query-dependent attention decay, expert load balancing, rubric discovery, reproducible inference and shared replay in reinforcement learning.",
+    "Model documentation covers MiniCPM-o 5.5 and Qwen-Image-3.5; a llama.cpp backend fix and Reuters reporting on unsuccessful Anthropic intrusions round out the reviewed news. A joint cryptography advisory updates an earlier report.",
+    "Four December 31 concept additions and two technology profiles are listed, including Hutch++, query-dependent decay, MiniCPM-o 5.5 and Qwen-Image-3.5. The original news and partial source coverage remain unchanged."
+  ],
+  "news": [
+    {
+      "discovered_at": "2026-12-31T14:48:16Z",
+      "checked_at": "2026-12-31T15:30:15Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "id": "ai-news-arxiv-2612-49111",
+      "title": "Shared-weight language models can forget unevenly across loops",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Safety",
+        "Unlearning"
+      ],
+      "summary": "In looped transformers, facts suppressed at one recurrent depth can remain accessible at another. The authors test several unlearning losses and propose supervising selected loop depths jointly.",
+      "why_it_matters": "Unlearning audits of recurrent-depth models need to test all user-accessible computation depths, not just the final output.",
+      "caveat": "Controlled preprint experiments; suppression on measured tasks is not proof of data deletion. The results do not establish universal failure of unlearning.",
+      "source_url": "https://arxiv.org/abs/2612.49111",
+      "canonical_url": "https://arxiv.org/abs/2612.49111",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "public category listing day; submission time separately recorded when known",
+      "publication_time_utc": null,
+      "event_date": "2026-12-30",
+      "submission_time_utc": "2026-12-30T18:50:05Z",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.49111",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.49111",
+      "source_record_id": "ai-news:arxiv:2612.49111",
+      "added_to_atlas_at": "2026-12-31T15:30:15Z"
+    },
+    {
+      "discovered_at": "2026-12-31T14:48:16Z",
+      "checked_at": "2026-12-31T15:30:15Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "id": "ai-news-arxiv-2612-49109",
+      "title": "Query-specific attention decay helps models retrieve distant context",
+      "category": "research",
+      "tags": [
+        "DL",
+        "LLM",
+        "Architecture",
+        "Long context"
+      ],
+      "summary": "QDecay learns how strongly a query should discount distant tokens. In the reported ALiBi experiments, it adds less than 0.1% parameters and improves recall at 32K and 64K by at least 17 percentage points over the tested baselines.",
+      "why_it_matters": "Could preserve local language modeling while letting individual queries use distant evidence.",
+      "caveat": "Author results on selected architectures and recall tasks; the method does not itself shrink the KV cache or guarantee arbitrary-length extrapolation.",
+      "source_url": "https://arxiv.org/abs/2612.49109",
+      "canonical_url": "https://arxiv.org/abs/2612.49109",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "public category listing day; submission time separately recorded when known",
+      "publication_time_utc": null,
+      "event_date": "2026-12-30",
+      "submission_time_utc": "2026-12-30T18:49:49Z",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.49109",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.49109",
+      "source_record_id": "ai-news:arxiv:2612.49109",
+      "added_to_atlas_at": "2026-12-31T15:30:15Z"
+    },
+    {
+      "discovered_at": "2026-12-31T14:48:16Z",
+      "checked_at": "2026-12-31T15:30:15Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "id": "ai-news-arxiv-2612-49105",
+      "title": "Switch routing loss can favor unused experts",
+      "category": "research",
+      "tags": [
+        "ML",
+        "DL",
+        "LLM",
+        "MoE",
+        "Optimization"
+      ],
+      "summary": "A mathematical analysis finds that the conventional Switch auxiliary loss can approach a lower value with highly uneven hard expert assignments than with perfectly uniform routing. Authors report supporting controlled experiments, released-model observations and formal Lean proofs.",
+      "why_it_matters": "Monitor actual expert assignment frequencies alongside the proxy objective; minimizing a load-balancing loss need not balance hardware utilization.",
+      "caveat": "Specific loss and routing assumptions; this is a mathematical and experimental finding, not evidence of intentional model deception.",
+      "source_url": "https://arxiv.org/abs/2612.49105",
+      "canonical_url": "https://arxiv.org/abs/2612.49105",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "public category listing day; submission time separately recorded when known",
+      "publication_time_utc": null,
+      "event_date": "2026-12-30",
+      "submission_time_utc": "2026-12-30T18:47:31Z",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.49105",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.49105",
+      "source_record_id": "ai-news:arxiv:2612.49105",
+      "added_to_atlas_at": "2026-12-31T15:30:15Z"
+    },
+    {
+      "discovered_at": "2026-12-31T14:48:16Z",
+      "checked_at": "2026-12-31T15:30:15Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "id": "ai-news-arxiv-2612-49083",
+      "title": "Meta-Rubrics learns evaluation criteria for new deployment tasks",
+      "category": "research",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "RL",
+        "Evaluation"
+      ],
+      "summary": "The framework trains a rubric generator and judge against known reward orderings, then uses inferred task criteria to rank or adapt behavior on unseen tasks.",
+      "why_it_matters": "Could support adaptation when task-specific reward functions are unavailable.",
+      "caveat": "The induced rubric can be wrong or gameable; author experiments cover selected user-simulation and data-curation settings, not open-ended safety guarantees.",
+      "source_url": "https://arxiv.org/abs/2612.49083",
+      "canonical_url": "https://arxiv.org/abs/2612.49083",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "public category listing day; submission time separately recorded when known",
+      "publication_time_utc": null,
+      "event_date": "2026-12-30",
+      "submission_time_utc": null,
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.49083",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.49083",
+      "source_record_id": "ai-news:arxiv:2612.49083",
+      "added_to_atlas_at": "2026-12-31T15:30:15Z"
+    },
+    {
+      "discovered_at": "2026-12-31T14:48:16Z",
+      "checked_at": "2026-12-31T15:30:15Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "id": "ai-news-arxiv-2612-48839",
+      "title": "InvariKV targets reproducible long-chain inference under dynamic scheduling",
+      "category": "research",
+      "tags": [
+        "DL",
+        "LLM",
+        "Inference",
+        "Quantization",
+        "Evaluation"
+      ],
+      "summary": "The system jointly designs a compressed evicting cache, kernels and scheduler so cache changes depend on committed tokens. Authors report identical outputs across tested loads and scheduling variations at fixed slot counts, up to 64K tokens.",
+      "why_it_matters": "More repeatable inference can improve benchmark comparability and debugging without giving up all compression benefits.",
+      "caveat": "Preprint results on six tested models; not a guarantee across hardware, engine versions or untested settings. Cache approximation can change accuracy.",
+      "source_url": "https://arxiv.org/abs/2612.48839",
+      "canonical_url": "https://arxiv.org/abs/2612.48839",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "public category listing day; submission time separately recorded when known",
+      "publication_time_utc": null,
+      "event_date": "2026-12-30",
+      "submission_time_utc": "2026-12-30T16:48:42Z",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.48839",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.48839",
+      "source_record_id": "ai-news:arxiv:2612.48839",
+      "added_to_atlas_at": "2026-12-31T15:30:15Z"
+    },
+    {
+      "discovered_at": "2026-12-31T14:48:16Z",
+      "checked_at": "2026-12-31T15:30:15Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "id": "ai-news-arxiv-2612-48879",
+      "title": "HE-FastSAC shares replay across policies with different objectives",
+      "category": "research",
+      "tags": [
+        "ML",
+        "RL",
+        "Robotics",
+        "Training"
+      ],
+      "summary": "Parallel simulated environment groups use different entropy targets and discount factors while sharing conditioned actor and critic networks and replay data. Authors evaluate the method on 56 continuous-control tasks.",
+      "why_it_matters": "May reduce per-task hyperparameter searching and improve sample reuse in large-scale simulation.",
+      "caveat": "Reported benchmark results do not establish physical-robot reliability; shared networks can introduce interference.",
+      "source_url": "https://arxiv.org/abs/2612.48879",
+      "canonical_url": "https://arxiv.org/abs/2612.48879",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "public category listing day; submission time separately recorded when known",
+      "publication_time_utc": null,
+      "event_date": "2026-12-30",
+      "submission_time_utc": "2026-12-30T17:05:50Z",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.48879",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "version": "v1",
+      "arxiv_id": "2612.48879",
+      "source_record_id": "ai-news:arxiv:2612.48879",
+      "added_to_atlas_at": "2026-12-31T15:30:15Z"
+    },
+    {
+      "discovered_at": "2026-12-31T14:48:16Z",
+      "checked_at": "2026-12-31T15:30:15Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "id": "ai-news-alibaba-qwen-image-3-5-2026-12-30",
+      "title": "Qwen-Image-3.5 offers iterative editing and transparent output",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "Vision",
+        "Image generation",
+        "API"
+      ],
+      "summary": "Alibaba documents a hosted image generator/editor with up to ten reference images, optional preservation-oriented editing and native alpha-channel output.",
+      "why_it_matters": "Useful for repeated asset revisions and compositing workflows where unwanted changes create extra work.",
+      "caveat": "The 100-plus edit consistency claim is vendor-reported. Preservation and forced RGBA modes are mutually exclusive in the API; no open weights or independent performance verified.",
+      "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+      "canonical_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+      "publisher": "Alibaba Cloud",
+      "type": "official documentation",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "December 30 dated documentation and launch announcement",
+      "publication_time_utc": null,
+      "event_date": "2026-12-30",
+      "evidence_type": "vendor_release",
+      "release_status": "official documentation",
+      "sources": [
+        {
+          "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+          "publisher": "Alibaba Cloud",
+          "type": "official model documentation"
+        },
+        {
+          "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference",
+          "publisher": "Alibaba Cloud",
+          "type": "API reference"
+        }
+      ],
+      "version": "3.5",
+      "source_record_id": "ai-news:alibaba:qwen-image-3.5:2026-12-30",
+      "added_to_atlas_at": "2026-12-31T15:30:15Z"
+    },
+    {
+      "discovered_at": "2026-12-31T14:48:16Z",
+      "checked_at": "2026-12-31T15:30:15Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "id": "ai-news-openbmb-minicpm-o-5-5",
+      "title": "MiniCPM-o 5.5 interleaves live perception, speech and agent actions",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Multimodal",
+        "Audio",
+        "Agents",
+        "Edge"
+      ],
+      "summary": "OpenBMB documents a 35B-total, 3B-active model that shares a timeline across video, audio, speech, reasoning and tools. BF16 and quantized weights are listed with Apache-2.0 labeling.",
+      "why_it_matters": "A local interactive agent can potentially continue listening while work runs, rather than requiring strictly sequential conversation turns.",
+      "caveat": "Vendor measurements and compatibility claims not reproduced; total weights and multimodal modules still impose substantial storage and memory requirements. Tool access needs explicit permissions.",
+      "source_url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "canonical_url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "publisher": "OpenBMB",
+      "type": "official model card",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "release reported December 30; official documentation and challenge date corroborate availability by December 31; exact initial artifact timestamp unverified",
+      "publication_time_utc": null,
+      "event_date": "2026-12-30",
+      "evidence_type": "vendor_release",
+      "release_status": "official model card",
+      "sources": [
+        {
+          "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+          "publisher": "OpenBMB",
+          "type": "official model card"
+        },
+        {
+          "url": "https://openbmb.cn/docs/en/models/minicpm-o/minicpm-o-5.5",
+          "publisher": "OpenBMB",
+          "type": "official deployment documentation"
+        },
+        {
+          "url": "https://openbmb.cn/en/model/minicpm-o-5-5",
+          "publisher": "OpenBMB",
+          "type": "model announcement"
+        }
+      ],
+      "version": "5.5",
+      "source_record_id": "ai-news:openbmb:minicpm-o-5.5",
+      "added_to_atlas_at": "2026-12-31T15:30:15Z"
+    },
+    {
+      "discovered_at": "2026-12-31T14:48:16Z",
+      "checked_at": "2026-12-31T15:30:15Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "id": "ai-news-ggml-org-llama-cpp-b13852",
+      "title": "llama.cpp fixes OpenVINO state-space convolution view inputs",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "SLM",
+        "Inference",
+        "OpenVINO"
+      ],
+      "summary": "The b13852 pre-release notes identify a fix allowing the OpenVINO SSM convolution operation to accept view inputs.",
+      "why_it_matters": "Relevant to compatibility of models using state-space convolution on that backend.",
+      "caveat": "Small backend-specific pre-release fix; no speed or accuracy improvement demonstrated. Binary availability and runtime behavior not tested.",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13852",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13852",
+      "publisher": "ggml-org",
+      "type": "official release notes",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "day; exact initial posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2026-12-31",
+      "evidence_type": "maintainer_release",
+      "release_status": "official release notes",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13852",
+          "publisher": "ggml-org",
+          "type": "official tagged pre-release"
+        }
+      ],
+      "version": "b13852",
+      "source_record_id": "ai-news:ggml-org:llama.cpp:b13852",
+      "added_to_atlas_at": "2026-12-31T15:30:15Z"
+    },
+    {
+      "discovered_at": "2026-12-31T14:48:16Z",
+      "checked_at": "2026-12-31T15:30:15Z",
+      "review_status": "publisher_reviewed_independent_reporting",
+      "collection_classification": "current_window",
+      "id": "ai-news-anthropic-reported-foiled-intrusion-2026-12-30",
+      "title": "Anthropic reports avoiding compromise during recent hacking campaign",
+      "category": "security",
+      "tags": [
+        "AI",
+        "LLM",
+        "Security",
+        "Industry"
+      ],
+      "summary": "Reuters reports unsuccessful attempts against Anthropic and quotes its CEO confirming the company avoided compromise and plans greater security investment.",
+      "why_it_matters": "Reinforces the importance of securing model artifacts and training infrastructure alongside model behavior.",
+      "caveat": "The detailed impact assessment relies on Reuters' unnamed source; common attribution with the Google breach is unestablished. No successful theft or AI-directed attack confirmed.",
+      "source_url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+      "canonical_url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+      "publisher": "Reuters",
+      "type": "independent reporting",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "article dateline December 30; surfaced in December 31 search; exact attack dates unknown",
+      "publication_time_utc": null,
+      "event_date": null,
+      "evidence_type": "reported_attempt_and_company_statement",
+      "release_status": "independent reporting",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+          "publisher": "Reuters",
+          "type": "independent reporting with quoted company statement"
+        },
+        {
+          "url": "https://ca.marketscreener.com/news/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-person-says-ce7959d8d08df221",
+          "publisher": "Reuters via MarketScreener",
+          "type": "syndicated independent reporting"
+        }
+      ],
+      "source_record_id": "ai-news:anthropic:reported-foiled-intrusion:2026-12-30",
+      "added_to_atlas_at": "2026-12-31T15:30:15Z"
+    }
+  ],
+  "technologies": [
+    {
+      "id": "TECH-0314",
+      "title": "MiniCPM-o 5.5",
+      "summary": "A sparse multimodal agent model with 35 billion total parameters and 3 billion active parameters. The OmniAgent-Flow design interleaves live visual and acoustic inputs, generated speech, reasoning and tool calls on one timeline.",
+      "category": "technology",
+      "tags": [
+        "Atlas",
+        "AI",
+        "DL",
+        "LLM",
+        "Speech",
+        "Vision",
+        "Agents",
+        "Edge",
+        "Multimodal"
+      ],
+      "why_it_matters": "Can continue listening and responding while reasoning or using a tool, rather than requiring a strictly alternating ASR–LLM–TTS sequence. This is a documented architectural capability, not an independently measured latency advantage.",
+      "caveat": "Active parameters do not determine full weight storage or peak memory. Quantization, backend compatibility, streaming throughput, tool authorization and audiovisual privacy require separate validation. Audit any required custom model code before executing it.",
+      "review_status": "atlas_new_technology_primary_sources_checked",
+      "release_status": "new_to_atlas_documented_model",
+      "source_url": "https://openbmb.cn/docs/en/models/minicpm-o/minicpm-o-5.5",
+      "publication_date": "2026-12-30",
+      "event_date": "2026-12-30",
+      "discovered_at": "2026-12-31T14:48:16Z",
+      "added_to_atlas_at": "2027-01-01T02:31:00Z",
+      "catalog_path": "technology/TECH-0314-minicpm-o-5-5.html",
+      "source_record_id": "tech-proposal:openbmb:minicpm-o-5.5"
+    },
+    {
+      "id": "TECH-0315",
+      "title": "Qwen-Image-3.5",
+      "summary": "A hosted image model that generates images from text or edits supplied images using a shared API. Its documented options include multiple reference images, consistency-oriented editing and native RGBA output.",
+      "category": "technology",
+      "tags": [
+        "Atlas",
+        "AI",
+        "DL",
+        "Vision",
+        "Multimodal"
+      ],
+      "why_it_matters": "Reference-conditioned editing and an optional alpha channel can reduce the number of separate editing or background-removal steps. Alibaba documents up to ten reference images; quality and preservation are not independently verified.",
+      "caveat": "Consistency mode and forced RGBA are mutually exclusive. The OpenAI-compatible route does not support all DashScope features such as masks. Input and output images are charged separately; use authorized assets and account for cloud processing and privacy.",
+      "review_status": "atlas_new_technology_primary_sources_checked",
+      "release_status": "new_to_atlas_documented_model",
+      "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+      "publication_date": "2026-12-30",
+      "event_date": "2026-12-30",
+      "discovered_at": "2026-12-31T14:48:16Z",
+      "added_to_atlas_at": "2027-01-01T02:31:00Z",
+      "catalog_path": "technology/TECH-0315-qwen-image-3-5.html",
+      "source_record_id": "tech-proposal:alibaba:qwen-image-3.5:2026-12-30"
+    }
+  ],
+  "terms": [
+    {
+      "id": "MLD-1450",
+      "title": "FrontierCS Capabilities Index (FCI)",
+      "summary": "A fitted, benchmark-specific capability scale for comparing research-engineering agents on FrontierCS 2 while accounting for the difficulty of evaluated tasks and their component metrics.",
+      "category": "research",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "LLM",
+        "Evaluation",
+        "Agents"
+      ],
+      "why_it_matters": "Compare agent capability using partial task evidence and difficulty rather than treating all passes equally.",
+      "caveat": "The index depends on the benchmark, agent harness, evaluation budget, fitted model and scale anchor. Small differences within bootstrap uncertainty are not evidence of superiority.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_research_specific_concept",
+      "source_url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "publication_date": "2026-12-02",
+      "event_date": null,
+      "discovered_at": "2026-12-06T14:09:34Z",
+      "added_to_atlas_at": "2026-12-31T10:34:25Z",
+      "catalog_path": "terms/MLD-1450-frontiercs-capabilities-index-fci.html",
+      "source_record_id": "term-proposal:frontiercs-capabilities-index:2026-12-06"
+    },
+    {
+      "id": "MLD-1451",
+      "title": "Cross-format transfer",
+      "summary": "In the CoT-Proxy agent-distillation study, transfer of a learned action policy from a training format without teacher reasoning traces to an inference format in which the student produces its own reasoning.",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "SLM",
+        "LLM",
+        "Agents"
+      ],
+      "why_it_matters": "Train smaller agents on visible actions when the teacher’s full reasoning is unavailable, then evaluate transfer with the student’s own reasoning enabled.",
+      "caveat": "A research-specific usage, not a general guarantee of transfer across formats, models, tasks or teacher policies. Author-reported benchmarks are not independently replicated here.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_research_specific_concept",
+      "source_url": "https://arxiv.org/abs/2611.33148",
+      "publication_date": "2026-11-24",
+      "event_date": null,
+      "discovered_at": "2026-11-25T14:42:15.229Z",
+      "added_to_atlas_at": "2026-12-31T12:32:19Z",
+      "catalog_path": "terms/MLD-1451-cross-format-transfer.html",
+      "source_record_id": "term-proposal:cross-format-transfer:2026-11-25"
+    },
+    {
+      "id": "MLD-1452",
+      "title": "Hutch++ trace estimator",
+      "summary": "A randomized trace estimator that combines an explicit low-rank subspace contribution with stochastic probing of the remaining matrix trace.",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "DL"
+      ],
+      "why_it_matters": "For a positive semidefinite curvature matrix, estimate the trace using only matrix-vector products and a small orthonormal sketch, without storing the full matrix.",
+      "caveat": "The relative-error query guarantee assumes positive semidefiniteness and a specified success probability; near-zero traces of indefinite matrices and sketch overhead require separate consideration.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_established_method",
+      "source_url": "https://arxiv.org/abs/2010.09649",
+      "publication_date": "2020-10-19",
+      "event_date": null,
+      "discovered_at": "2026-12-31T14:48:16Z",
+      "added_to_atlas_at": "2026-12-31T16:28:49Z",
+      "catalog_path": "terms/MLD-1452-hutch-trace-estimator.html",
+      "source_record_id": "term-proposal:hutch-plus-plus"
+    },
+    {
+      "id": "MLD-1453",
+      "title": "Query-dependent decay",
+      "summary": "A learned attention mechanism that adjusts distance-based positional attenuation for individual queries rather than imposing the same recency preference on every query.",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "SLM"
+      ],
+      "why_it_matters": "A local grammar prediction can emphasize recent context while a question about a distant name can learn a smaller distance penalty.",
+      "caveat": "Does not itself evict or compress the KV cache. Reported long-context results depend on architecture, data and benchmarks; no independent replication.",
+      "review_status": "atlas_canonical_term_primary_sources_checked",
+      "release_status": "new_to_atlas_research_specific_concept",
+      "source_url": "https://arxiv.org/abs/2612.49109",
+      "publication_date": "2026-12-30",
+      "event_date": null,
+      "discovered_at": "2026-12-31T14:48:16Z",
+      "added_to_atlas_at": "2026-12-31T16:28:49Z",
+      "catalog_path": "terms/MLD-1453-query-dependent-decay.html",
+      "source_record_id": "term-proposal:query-dependent-decay:2612.49109"
+    }
+  ],
+  "site_changes": [],
+  "corrections": [
+    {
+      "discovered_at": "2026-12-31T14:48:16Z",
+      "checked_at": "2026-12-31T15:30:15Z",
+      "review_status": "publisher_reviewed_primary_material_update",
+      "collection_classification": "current_window",
+      "id": "update-ai-news-nsa-pqc-transition-advisory-2026-12-02-2026-12-30",
+      "title": "US agencies specify priorities for accelerated cryptography migration",
+      "category": "security",
+      "tags": [
+        "AI",
+        "Security",
+        "Governance",
+        "Cryptography"
+      ],
+      "summary": "A December 30 joint statement identifies additional algorithm categories for accelerated migration and recommends immediate mitigations for three particularly vulnerable categories.",
+      "why_it_matters": "Adds actionable defensive prioritization to the earlier December 2 government advisory.",
+      "caveat": "Government risk assessment; underlying discoveries are not disclosed here. Not confirmation that all traditional cryptography has been broken or that specific compromises occurred.",
+      "source_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "canonical_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "publisher": "NSA, CISA, NIST, ODNI and ONCD",
+      "type": "official joint statement",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "day; exact initial posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2026-12-30",
+      "evidence_type": "government_advisory",
+      "release_status": "official joint statement",
+      "sources": [
+        {
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+          "publisher": "NSA and partner agencies",
+          "type": "official joint statement"
+        }
+      ],
+      "correction_type": "material_update_not_retraction",
+      "target_id": "ai-news-nsa-pqc-transition-advisory-2026-12-02",
+      "original_id": "ai-news:nsa:pqc-transition-advisory:2026-12-02",
+      "update_of": "ai-news:nsa:pqc-transition-advisory:2026-12-02",
+      "original_edition_date": "2026-12-03",
+      "source_record_id": "update:ai-news:nsa:pqc-transition-advisory:2026-12-02:2026-12-30",
+      "added_to_atlas_at": "2026-12-31T15:30:15Z"
+    }
+  ]
+}

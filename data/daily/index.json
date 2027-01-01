@@ -1433,9 +1433,17 @@
       "bytes": 37990,
       "sha256": "47beed9c7b760ffbf337aa7a5e97664d4383e94d5cb7701579c61dcb95dd73fe",
       "published_at": "2026-12-31T16:28:49Z"
+    },
+    {
+      "date": "2026-12-31",
+      "revision": 5,
+      "path": "data/daily/editions/2026-12-31-v5.json",
+      "bytes": 41038,
+      "sha256": "646500706fff6f9c45b3114477e87a3d117ab7edb6a074c93e062e4611fac412",
+      "published_at": "2027-01-01T02:31:00Z"
     }
   ],
   "last_successful_publish_at": "2026-12-31T22:01:01Z",
-  "status": "edition_revision_4_production_verified",
-  "coverage_note": "2026-12-31 v4: production-verified cumulative edition; original 10 reviewed news reports, one material update and partial source coverage retained. Hutch++ and Query-dependent decay added; two technology proposals remain pending; no collector cutoff advance."
+  "status": "edition_revision_5_pending_production_verification",
+  "coverage_note": "2026-12-31 v5 candidate: cumulative catalog-only integration of two previously deferred technology profiles. Original 10 news reports, one material update, four concept additions and partial collection coverage retained; no collector cutoff advance. Last verified clock remains v4."
 }
