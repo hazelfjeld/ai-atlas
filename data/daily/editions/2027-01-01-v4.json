@@ -1,0 +1,781 @@
+{
+  "schema": 1,
+  "edition_date": "2027-01-01",
+  "timezone": "America/Chicago",
+  "published_at": "2027-01-01T17:30:14Z",
+  "coverage": {
+    "start": "2026-12-30T12:48:16Z",
+    "end": "2027-01-01T14:23:32Z",
+    "status": "partial",
+    "note": "January 1 bounded editorial review retained from revision 3, with two additional source-reviewed encyclopedia entries. No fresh news collection or successful cutoff advance. One telemetry report and two technology proposals from this batch remain pending; prior catalog additions remain intact.",
+    "sources_checked": [
+      {
+        "url": "https://river.ai/river-1-base",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://huggingface.co/riverai-org/River-1-Base",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://docs.grok.com/developers/grok-5-beta",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://spacexsi.com/news/grok-5",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.51103",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.50992",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.51073",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.50938",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://github.com/openai/codex/issues/71902",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://thedefiant.io/frontier/ai/openai-says-codex-sent-local-code-with-analytics-off",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://github.com/invoke-ai/InvokeAI/",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://github.com/invoke-ai/InvokeAI/releases?trk=public_post_comment-text",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://github.com/invoke-ai/InvokeAI/blob/main/docs/src/content/docs/start-here/system-requirements.mdx",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://nhigham.com/2022/11/22/what-is-gershgorins-theorem/",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://faculty.washington.edu/trogdon/105A/html/Lecture18.html",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/recent",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+        "status": "success",
+        "checked_at": "2027-01-01T14:23:32Z",
+        "method": "Opened accessible source or category/release listing; relevant text reviewed."
+      },
+      {
+        "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+        "publisher": "Muse Glimmer 1.5",
+        "status": "success",
+        "checked_at": "2027-01-01T08:30:43Z",
+        "method": "First-party release or model card reviewed for the catalog proposal; not a fresh news collection."
+      },
+      {
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        "publisher": "Muse Glimmer 1.5",
+        "status": "success",
+        "checked_at": "2027-01-01T08:30:43Z",
+        "method": "First-party release or model card reviewed for the catalog proposal; not a fresh news collection."
+      },
+      {
+        "url": "https://www.primeintellect.ai/blog/intellect-4",
+        "publisher": "INTELLECT-4",
+        "status": "success",
+        "checked_at": "2027-01-01T08:30:43Z",
+        "method": "First-party release or model card reviewed for the catalog proposal; not a fresh news collection."
+      },
+      {
+        "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+        "publisher": "INTELLECT-4",
+        "status": "success",
+        "checked_at": "2027-01-01T08:30:43Z",
+        "method": "First-party release or model card reviewed for the catalog proposal; not a fresh news collection."
+      },
+      {
+        "url": "https://openai.com/index/perplexity-and-intelligence/",
+        "publisher": "OpenAI",
+        "status": "success",
+        "checked_at": "2027-01-01T12:29:23Z",
+        "method": "Primary commentary or author abstract reviewed for deferred catalog proposal; not a fresh news collection."
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.27116",
+        "publisher": "CoEvoBench research authors",
+        "status": "success",
+        "checked_at": "2027-01-01T12:29:23Z",
+        "method": "Primary commentary or author abstract reviewed for deferred catalog proposal; not a fresh news collection."
+      },
+      {
+        "url": "https://river.ai/river-1-base",
+        "status": "success",
+        "checked_at": "2027-01-01T16:33:00Z",
+        "method": "Publisher independently reviewed relevant source text, abstract, model card, release or category listing; no execution or replication."
+      },
+      {
+        "url": "https://huggingface.co/riverai-org/River-1-Base",
+        "status": "success",
+        "checked_at": "2027-01-01T16:33:00Z",
+        "method": "Publisher independently reviewed relevant source text, abstract, model card, release or category listing; no execution or replication."
+      },
+      {
+        "url": "https://docs.grok.com/developers/grok-5-beta",
+        "status": "success",
+        "checked_at": "2027-01-01T16:33:00Z",
+        "method": "Publisher independently reviewed relevant source text, abstract, model card, release or category listing; no execution or replication."
+      },
+      {
+        "url": "https://spacexsi.com/news/grok-5",
+        "status": "success",
+        "checked_at": "2027-01-01T16:33:00Z",
+        "method": "Publisher independently reviewed relevant source text, abstract, model card, release or category listing; no execution or replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.51103",
+        "status": "success",
+        "checked_at": "2027-01-01T16:33:00Z",
+        "method": "Publisher independently reviewed relevant source text, abstract, model card, release or category listing; no execution or replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.50992",
+        "status": "success",
+        "checked_at": "2027-01-01T16:33:00Z",
+        "method": "Publisher independently reviewed relevant source text, abstract, model card, release or category listing; no execution or replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.51073",
+        "status": "success",
+        "checked_at": "2027-01-01T16:33:00Z",
+        "method": "Publisher independently reviewed relevant source text, abstract, model card, release or category listing; no execution or replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.50938",
+        "status": "success",
+        "checked_at": "2027-01-01T16:33:00Z",
+        "method": "Publisher independently reviewed relevant source text, abstract, model card, release or category listing; no execution or replication."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880",
+        "status": "success",
+        "checked_at": "2027-01-01T16:33:00Z",
+        "method": "Publisher independently reviewed relevant source text, abstract, model card, release or category listing; no execution or replication."
+      },
+      {
+        "url": "https://www.investing.com/news/stock-market-news/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-5109675",
+        "status": "success",
+        "checked_at": "2027-01-01T16:33:00Z",
+        "method": "Publisher independently reviewed relevant source text, abstract, model card, release or category listing; no execution or replication."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "status": "success",
+        "checked_at": "2027-01-01T16:33:00Z",
+        "method": "Publisher independently reviewed relevant source text, abstract, model card, release or category listing; no execution or replication."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/recent",
+        "status": "success",
+        "checked_at": "2027-01-01T16:33:00Z",
+        "method": "Publisher independently reviewed relevant source text, abstract, model card, release or category listing; no execution or replication."
+      },
+      {
+        "url": "https://nhigham.com/2022/11/22/what-is-gershgorins-theorem/",
+        "status": "success",
+        "checked_at": "2027-01-01T16:33:00Z",
+        "method": "Publisher independently reviewed relevant source text, abstract, model card, release or category listing; no execution or replication."
+      },
+      {
+        "url": "https://github.com/invoke-ai/InvokeAI/",
+        "status": "success",
+        "checked_at": "2027-01-01T16:33:00Z",
+        "method": "Publisher independently reviewed relevant source text, abstract, model card, release or category listing; no execution or replication."
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=5",
+        "error": "No usable result returned; individual abstracts accessible.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2027-01-01T14:23:32Z"
+      },
+      {
+        "url": "https://www.congress.gov/",
+        "error": "Robots restriction; enactment status of chip legislation not independently confirmed.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2027-01-01T14:23:32Z"
+      },
+      {
+        "url": "https://www.governor.ny.gov/",
+        "error": "Targeted search did not locate current primary RAISE Act effective-date announcement.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2027-01-01T14:23:32Z"
+      },
+      {
+        "url": "https://help.openai.com/",
+        "error": "Targeted search did not locate first-party Codex incident advisory.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2027-01-01T14:23:32Z"
+      },
+      {
+        "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+        "status": "failed",
+        "checked_at": "2027-01-01T16:33:00Z",
+        "error": "Direct Reuters article retrieval unavailable; syndicated Reuters report reviewed instead."
+      }
+    ]
+  },
+  "tldr": [
+    "River released a highly sparse base checkpoint and Grok 5 entered a restricted beta; vendor performance claims are not independently reproduced.",
+    "Four research reports address continual learning, multimodal context compaction, persistent-agent evaluation and training-free context extension. A llama.cpp backend fix and Reuters reporting on New York safety duties round out the edition.",
+    "The earlier catalog additions are retained, with two additional concept guides on eigenvalue bounds and training-free context extension. Two technology proposals remain pending."
+  ],
+  "news": [
+    {
+      "id": "ai-news-river-ai-river-1-base-2026-12-31",
+      "title": "River releases a highly sparse 2.66T base model",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "MoE",
+        "Infrastructure"
+      ],
+      "summary": "River reports a 2.66 trillion parameter base model using 52.8 billion active parameters per token and a native million-token context. The checkpoint is offered on Hugging Face under a custom model license.",
+      "why_it_matters": "A downloadable large sparse base checkpoint gives organizations another candidate for self-directed post-training.",
+      "caveat": "Base model, not an instruction-tuned assistant. Efficiency and benchmark claims are vendor-reported; enormous total weight storage and networking requirements remain. License terms and downloads not audited.",
+      "source_url": "https://river.ai/river-1-base",
+      "canonical_url": "https://river.ai/river-1-base",
+      "publisher": "River AI",
+      "type": "official release",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "day; exact initial posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2026-12-31",
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "checked_at": "2027-01-01T16:33:00Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "evidence_type": "vendor_release",
+      "release_status": "open weights",
+      "sources": [
+        {
+          "url": "https://river.ai/river-1-base",
+          "publisher": "River AI",
+          "type": "official release"
+        },
+        {
+          "url": "https://huggingface.co/riverai-org/River-1-Base",
+          "publisher": "River AI",
+          "type": "official model card"
+        }
+      ],
+      "version": "River-1-Base",
+      "source_record_id": "ai-news:river-ai:river-1-base:2026-12-31",
+      "added_to_atlas_at": "2027-01-01T16:33:00Z"
+    },
+    {
+      "id": "ai-news-spacex-grok-5-beta-2026-12-31",
+      "title": "Grok 5 begins restricted beta",
+      "category": "models",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "API"
+      ],
+      "summary": "The launch describes an engineering-focused model; API docs specify a 576K total context, text/image inputs and configurable reasoning effort. API access is initially restricted to selected enterprise teams.",
+      "why_it_matters": "Developers can evaluate a new option for tool-assisted engineering workflows where access is granted.",
+      "caveat": "Vendor comparisons are not independent replication. Promotional pricing and availability can change; no downloadable checkpoint verified.",
+      "source_url": "https://docs.grok.com/developers/grok-5-beta",
+      "canonical_url": "https://docs.grok.com/developers/grok-5-beta",
+      "publisher": "SpaceX Super Intelligence",
+      "type": "official documentation",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "day; exact initial posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2026-12-31",
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "checked_at": "2027-01-01T16:33:00Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "evidence_type": "vendor_release",
+      "release_status": "restricted beta",
+      "sources": [
+        {
+          "url": "https://docs.grok.com/developers/grok-5-beta",
+          "publisher": "SpaceX Super Intelligence",
+          "type": "official documentation"
+        },
+        {
+          "url": "https://spacexsi.com/news/grok-5",
+          "publisher": "SpaceX Super Intelligence",
+          "type": "official launch"
+        }
+      ],
+      "version": "grok-5-beta",
+      "source_record_id": "ai-news:spacex:grok-5-beta:2026-12-31",
+      "added_to_atlas_at": "2027-01-01T16:33:00Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-51103",
+      "title": "Continual learning needs explicit corrections, not just replay",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Training",
+        "RAG"
+      ],
+      "summary": "Experiments on versioned facts find replay limits forgetting, while changed API names require explicit correction examples and successful code synthesis remains difficult. Retrieval from a current fact store is competitive on some tests.",
+      "why_it_matters": "Separates retention, supersession and practical application, helping design tests for continuously updated small models.",
+      "caveat": "Author-reported preprint. Synthetic and selected factual/code tasks; no guarantee of general lifelong learning.",
+      "source_url": "https://arxiv.org/abs/2612.51103",
+      "canonical_url": "https://arxiv.org/abs/2612.51103",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "public category listing day; submission date recorded separately",
+      "publication_time_utc": null,
+      "event_date": "2026-12-31",
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "checked_at": "2027-01-01T16:33:00Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.51103",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.51103",
+      "version": "v1",
+      "source_record_id": "ai-news:arxiv:2612.51103",
+      "added_to_atlas_at": "2027-01-01T16:33:00Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-50992",
+      "title": "Omni-modal RL agent compacts context while retaining access to original media",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "RL",
+        "Audio",
+        "Vision",
+        "Agents"
+      ],
+      "summary": "OmniPlex-RL segments long rollouts, retains references for reopening observations and trains segments with modality-specific moving baselines. Authors report a 4.5-point mean F1 improvement over their strongest baseline across twelve benchmarks.",
+      "why_it_matters": "May allow long multimodal investigations under a fixed context budget without permanently discarding source media.",
+      "caveat": "Author-reported aggregate; additional storage and retrieval costs, and no independent replication. Conference acceptance is reported by the authors.",
+      "source_url": "https://arxiv.org/abs/2612.50992",
+      "canonical_url": "https://arxiv.org/abs/2612.50992",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "public category listing day; submission date recorded separately",
+      "publication_time_utc": null,
+      "event_date": "2026-12-31",
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "checked_at": "2027-01-01T16:33:00Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.50992",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.50992",
+      "version": "v1",
+      "source_record_id": "ai-news:arxiv:2612.50992",
+      "added_to_atlas_at": "2027-01-01T16:33:00Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-51073",
+      "title": "PersonalOSWorld tests persistent agents across real applications",
+      "category": "research",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Evaluation",
+        "Safety"
+      ],
+      "summary": "The benchmark uses 102 tasks across 46 persistent simulated personal environments. It evaluates completion alongside authorization and safety constraints, with the highest reported strict completion rate of 24.5%.",
+      "why_it_matters": "Highlights the gap between executing GUI operations and reliably respecting standing user rules over multiple sessions.",
+      "caveat": "Controlled benchmark with simulated users and histories, not observed incidents or a universal capability estimate.",
+      "source_url": "https://arxiv.org/abs/2612.51073",
+      "canonical_url": "https://arxiv.org/abs/2612.51073",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "public category listing day; submission date recorded separately",
+      "publication_time_utc": null,
+      "event_date": "2026-12-31",
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "checked_at": "2027-01-01T16:33:00Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.51073",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.51073",
+      "version": "v1",
+      "source_record_id": "ai-news:arxiv:2612.51073",
+      "added_to_atlas_at": "2027-01-01T16:33:00Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-50938",
+      "title": "LoFaR extends rotary-position models without retraining",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Inference",
+        "Attention"
+      ],
+      "summary": "The method removes selected higher-frequency rotary components for distant tokens and calibrates distant attention. Authors report successful four-million-token passkey retrieval on Llama-3-8B.",
+      "why_it_matters": "Offers a research route for extending position encodings without training a new checkpoint.",
+      "caveat": "Passkey retrieval is not equivalent to general reasoning at that length. Runtime compatibility, quality on other tasks and memory requirements remain model dependent.",
+      "source_url": "https://arxiv.org/abs/2612.50938",
+      "canonical_url": "https://arxiv.org/abs/2612.50938",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "public category listing day; submission date recorded separately",
+      "publication_time_utc": null,
+      "event_date": "2026-12-31",
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "checked_at": "2027-01-01T16:33:00Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.50938",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.50938",
+      "version": "v1",
+      "source_record_id": "ai-news:arxiv:2612.50938",
+      "added_to_atlas_at": "2027-01-01T16:33:00Z"
+    },
+    {
+      "id": "ai-news-ggml-org-llama-cpp-b13880",
+      "title": "llama.cpp fixes a quantized Adreno OpenCL operation",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Quantization",
+        "Hardware"
+      ],
+      "summary": "The b13880 pre-release corrects an output-buffer handling issue in the Q4_0 matrix multiplication path for Adreno A6x.",
+      "why_it_matters": "Relevant to reliability of local low-bit inference on supported mobile graphics hardware.",
+      "caveat": "Narrow bug fix, not a measured general performance gain; no installation or hardware testing performed.",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880",
+      "publisher": "llama.cpp maintainers",
+      "type": "official release",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "day; exact initial posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2027-01-01",
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "checked_at": "2027-01-01T16:33:00Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "evidence_type": "maintainer_release",
+      "release_status": "pre-release",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880",
+          "publisher": "llama.cpp maintainers",
+          "type": "official release"
+        }
+      ],
+      "version": "b13880",
+      "source_record_id": "ai-news:llama.cpp:b13880",
+      "added_to_atlas_at": "2027-01-01T16:33:00Z"
+    },
+    {
+      "id": "ai-news-new-york-raise-act-effective-2027-01-01",
+      "title": "New York frontier-model reporting duties take effect",
+      "category": "governance",
+      "tags": [
+        "AI",
+        "Safety",
+        "Governance"
+      ],
+      "summary": "Reuters reports that covered frontier developers face new serious-incident notification and model transparency duties as the RAISE Act takes effect January 1.",
+      "why_it_matters": "Creates enforceable reporting expectations for qualifying developers rather than voluntary disclosure alone.",
+      "caveat": "Reuters syndicated report reviewed; the primary current amended statute was not independently retrieved. Scope and exceptions require legal review. Effective date is not signing date.",
+      "source_url": "https://www.investing.com/news/stock-market-news/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-5109675",
+      "canonical_url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+      "publisher": "Reuters",
+      "type": "independent reporting",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "day; exact initial posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2027-01-01",
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "checked_at": "2027-01-01T16:33:00Z",
+      "review_status": "independent_reporting_checked",
+      "collection_classification": "current_window",
+      "evidence_type": "reported_legal_effective_date",
+      "release_status": "effective as reported",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+          "publisher": "Reuters",
+          "type": "independent reporting"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-5109675",
+          "publisher": "Reuters via Investing.com",
+          "type": "syndicated independent reporting"
+        }
+      ],
+      "source_record_id": "ai-news:new-york:raise-act-effective:2027-01-01",
+      "added_to_atlas_at": "2027-01-01T16:33:00Z"
+    }
+  ],
+  "technologies": [
+    {
+      "id": "TECH-0316",
+      "title": "Muse Glimmer 1.5",
+      "summary": "A 30-billion-parameter dense model that accepts image and video inputs alongside text, with selectable reasoning effort and optional DFlash-2 drafting models.",
+      "category": "technology",
+      "tags": [
+        "Atlas",
+        "AI",
+        "DL",
+        "LLM",
+        "Vision",
+        "Inference",
+        "Agents",
+        "Multimodal"
+      ],
+      "why_it_matters": "Local weight formats and supported inference engines can enable private or disconnected workflows when model files and supporting tools are available on-device. This is not a guarantee of faster or better results than competing models.",
+      "caveat": "All dense weights must be stored, and long contexts and visual inputs add memory overhead. Quantization can change accuracy; agent commands still need explicit authorization and sandboxing.",
+      "review_status": "atlas_new_technology_primary_sources_checked",
+      "release_status": "new_to_atlas_documented_model",
+      "source_url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "publication_date": "2026-12-18",
+      "event_date": "2026-12-18",
+      "discovered_at": "2026-12-20T14:36:41Z",
+      "added_to_atlas_at": "2027-01-01T08:30:43Z",
+      "catalog_path": "technology/TECH-0316-muse-glimmer-1-5.html",
+      "source_record_id": "tech-proposal:meta-muse-glimmer-1.5:2026-12-18"
+    },
+    {
+      "id": "TECH-0317",
+      "title": "INTELLECT-4",
+      "summary": "A text-only 284-billion-total, 13-billion-active mixture-of-experts model post-trained from DeepSeek-V4-Flash for recursive language model workflows. It uses persistent Python execution, tool calls, context compaction and subagent delegation with its intended harness.",
+      "category": "technology",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Agents",
+        "RL"
+      ],
+      "why_it_matters": "Training and harness are co-designed so the model can use code and external state to handle extended tasks beyond a single prompt. Benefits depend on the harness and the task; reported comparisons are not independently replicated.",
+      "caveat": "All experts still require storage or memory tiers. Recursive calls can multiply inference cost and latency. Generated code and tool access require sandboxing, permission limits and independent result checks.",
+      "review_status": "atlas_new_technology_primary_sources_checked",
+      "release_status": "new_to_atlas_documented_model",
+      "source_url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+      "publication_date": "2026-12-18",
+      "event_date": "2026-12-18",
+      "discovered_at": "2026-12-20T14:36:41Z",
+      "added_to_atlas_at": "2027-01-01T08:30:43Z",
+      "catalog_path": "technology/TECH-0317-intellect-4.html",
+      "source_record_id": "tech-proposal:intellect-4:2026-12-18"
+    }
+  ],
+  "terms": [
+    {
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "LLM",
+        "Evaluation"
+      ],
+      "discovered_at": "2026-11-23T14:45:37.778Z",
+      "added_to_atlas_at": "2027-01-01T12:29:23Z",
+      "id": "MLD-1454",
+      "title": "Model–harness co-evolution",
+      "summary": "Joint, iterative improvement of an agent’s learned model and the execution harness that supplies context, tools and control flow, using evaluation of the paired system to decide further changes.",
+      "why_it_matters": "Separates changes to an agent’s weights from changes to its execution environment and measures their interaction.",
+      "caveat": "An improvement with one harness can disappear with another. Repeated tuning on evaluation feedback can overfit; a successful initial update does not establish sustained recursive improvement.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas_research_concept",
+      "source_url": "https://arxiv.org/abs/2611.27116",
+      "publication_date": "2026-11-20",
+      "catalog_path": "terms/MLD-1454-modelharness-co-evolution.html",
+      "source_record_id": "term-proposal:model-harness-coevolution:2026-11-23"
+    },
+    {
+      "id": "MLD-1455",
+      "title": "Gershgorin circle theorem",
+      "summary": "A theorem enclosing every eigenvalue of a square matrix in the union of disks centered at its diagonal entries, with radii given by off-diagonal absolute row sums.",
+      "why_it_matters": "Provides a sufficient test for asymptotic stability of a fixed linear transition without an eigendecomposition.",
+      "caveat": "The bound can be loose. Spectral radius below one proves asymptotic linear stability but does not rule out transient growth or prove global nonlinear stability.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "ML",
+        "DL",
+        "Mathematics"
+      ],
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "added_to_atlas_at": "2027-01-01T17:30:14Z",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas_established_concept",
+      "source_url": "https://nhigham.com/2022/11/22/what-is-gershgorins-theorem/",
+      "catalog_path": "terms/MLD-1455-gershgorin-circle-theorem.html",
+      "source_record_id": "term-proposal:gershgorin-circle-theorem",
+      "source_date_note": "Established 1931 theorem; precise publication day not asserted."
+    },
+    {
+      "id": "MLD-1456",
+      "title": "Low-Frequency Far-field RoPE (LoFaR)",
+      "summary": "A training-free modification of rotary position embeddings that retains selected low-frequency query and key components for distant-token attention while treating nearby token pairs differently.",
+      "why_it_matters": "Offers a training-free approach to context extension; reported retrieval performance does not establish general long-context reasoning.",
+      "caveat": "Passkey retrieval does not establish general long-context reasoning. Results depend on model architecture, frequency selection, attention calibration and implementation.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "DL",
+        "LLM",
+        "SLM"
+      ],
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "added_to_atlas_at": "2027-01-01T17:30:14Z",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas_research_concept",
+      "source_url": "https://arxiv.org/abs/2612.50938",
+      "catalog_path": "terms/MLD-1456-low-frequency-far-field-rope-lofar.html",
+      "source_record_id": "term-proposal:lofar:2612.50938",
+      "publication_date": "2026-12-31"
+    }
+  ],
+  "site_changes": [
+    {
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "LLM",
+        "Evaluation"
+      ],
+      "discovered_at": "2026-11-23T14:45:37.778Z",
+      "added_to_atlas_at": "2027-01-01T12:29:23Z",
+      "id": "guide-update-MLD-0890",
+      "title": "Perplexity — capability monitoring and safety pacing",
+      "summary": "Expanded the existing concept with loss-to-perplexity arithmetic, matched evaluation protocols and the limitations of the proposed safety-pacing application. No duplicate canonical concept.",
+      "review_status": "atlas_existing_guide_primary_source_checked",
+      "release_status": "updated_existing_guide",
+      "source_url": "https://openai.com/index/perplexity-and-intelligence/",
+      "publication_date": "2026-11-22",
+      "catalog_path": "terms/MLD-0890-perplexity.html",
+      "source_record_id": "term-proposal:perplexity-capability-pacing:2026-11-23"
+    }
+  ],
+  "corrections": []
+}

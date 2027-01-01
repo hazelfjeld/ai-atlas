@@ -7673,5 +7673,76 @@
         "https://arxiv.org/abs/2611.27116"
       ]
     ]
+  },
+  "MLD-1455": {
+    "reviewed_on": "2027-01-01",
+    "prerequisites": [
+      "MLD-0703",
+      "MLD-0352"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "For each row i, calculate rᵢ = Σⱼ≠ᵢ |aᵢⱼ|. The disk contains complex numbers z with |z − aᵢᵢ| ≤ rᵢ. In Ax = λx, choose a coordinate k with maximum |xₖ|; the kth row gives |λ − aₖₖ| ≤ Σⱼ≠ₖ |aₖⱼ| because |xⱼ|/|xₖ| ≤ 1. Hence each eigenvalue lies in at least one disk."
+      ],
+      [
+        "When and why to use it",
+        "Use this inexpensive bound when matrix entries are available and the goal is a sufficient stability or nonsingularity check, rather than exact eigenvalues. For xₜ₊₁ = Axₜ, if every |aᵢᵢ| + rᵢ is strictly below one, then the spectral radius is below one and Aᵗ tends to zero. Computing all row radii costs O(n²) for dense A or O(nnz) for a sparse matrix."
+      ],
+      [
+        "Worked example",
+        "For A with rows (0.4, 0.1) and (0.2, 0.5), the radii are 0.1 and 0.2. The maximum bound is max(0.5, 0.7) = 0.7. The actual eigenvalues are 0.3 and 0.6; the theorem certifies asymptotic decay without finding them. This synthetic example concerns a fixed linear transition."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Overlapping disks need not contain one eigenvalue each. A disk crossing the unit circle is inconclusive, not proof of instability. Nonnormal matrices can exhibit transient amplification even with stable eigenvalues. For nonlinear recurrent systems, a local Jacobian check is not a global guarantee. Compare exact eigendecomposition, power iteration, or Lanczos for symmetric matrices."
+      ]
+    ],
+    "citations": [
+      [
+        "Higham: mathematical proof and examples (2022)",
+        "https://nhigham.com/2022/11/22/what-is-gershgorins-theorem/"
+      ],
+      [
+        "University of Washington: proof and convergence of linear iterations",
+        "https://faculty.washington.edu/trogdon/105A/html/Lecture18.html"
+      ]
+    ]
+  },
+  "MLD-1456": {
+    "reviewed_on": "2027-01-01",
+    "prerequisites": [
+      "MLD-1060",
+      "MLD-0908",
+      "MLD-0678"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "RoPE rotates pairs of query and key coordinates at different frequencies so their dot product depends on relative position. LoFaR distinguishes nearby and distant token pairs. For distant pairs it omits high- and mid-frequency components judged unnecessary, uses attention sink tokens as calibration references, and approximates distant positions with a fixed distance. It modifies inference rather than training model weights."
+      ],
+      [
+        "When and why to use it",
+        "Consider LoFaR for a compatible RoPE model when extrapolating beyond its trained context window without fine-tuning. Compare standard RoPE, scaling or interpolation at matched token lengths, model weights and compute budgets. Use retrieval and multi-document reasoning tasks, not only passkey accuracy; report latency and memory alongside quality."
+      ],
+      [
+        "Worked example",
+        "Take a model with an 8K training window and evaluate it on a 64K sequence. Place a unique passkey early, in the middle and late, vary the number of distractors, and score exact retrieval with and without LoFaR. Then test questions combining multiple distant passages. The lengths are illustrative; success on one retrieval task is not evidence of unrestricted reasoning."
+      ],
+      [
+        "Research evidence",
+        "Tai et al. report comparisons across six models and seven training-free context-extension baselines. Their abstract reports Llama-3-8B passkey retrieval at four million tokens, 512 times its training window, and the best average benchmark rank for five of six models. These are author-reported preprint findings, not independent replication."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Removing positional components may affect ordering-sensitive tasks. The benefits depend on architecture, retained frequency bands and kernel support. The paper reports reduced memory and compute, but practical gains need measurement on the chosen implementation; context extension does not imply elimination of all attention or KV-cache costs. Compare long-context fine-tuning, positional scaling and retrieval when suitable."
+      ]
+    ],
+    "citations": [
+      [
+        "Tai et al.: primary LoFaR preprint abstract (submitted December 31, 2026)",
+        "https://arxiv.org/abs/2612.50938"
+      ]
+    ]
   }
 }

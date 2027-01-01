@@ -1756,7 +1756,7 @@
   },
   "MLD-0352": {
     "path": "terms/MLD-0352-eigenvalue.html",
-    "sha256": "7df7cf3d6e3a3edc73c3013b5ad131a59bd5bd4a23909e2acb9b60b98a9aac35",
+    "sha256": "d04532eb5bf541424f3ff1fe9fdfffdd2ce400077ee735da09903537ba57e4ab",
     "expanded": false
   },
   "MLD-0353": {
@@ -3386,7 +3386,7 @@
   },
   "MLD-0678": {
     "path": "terms/MLD-0678-long-context-evaluation.html",
-    "sha256": "8d3b09450fc090a5d66479e42d7d62cbfebe39d83f009f316bcfad1e3f631ead",
+    "sha256": "0bb3de985f92fd53f0414c48bacd20c7b17a44730b7f8c2a07788b9c8a8bd2fa",
     "expanded": false
   },
   "MLD-0679": {
@@ -3511,7 +3511,7 @@
   },
   "MLD-0703": {
     "path": "terms/MLD-0703-matrix.html",
-    "sha256": "606ef69e40109e8b2adebc844d6a41da68c68edb544dce3472c10424ab9de37e",
+    "sha256": "0f458dcd8f47a989ee8d12214c9c6633a8f505b7db81ed0caadf087068eae51a",
     "expanded": false
   },
   "MLD-0704": {
@@ -4536,7 +4536,7 @@
   },
   "MLD-0908": {
     "path": "terms/MLD-0908-position-embedding.html",
-    "sha256": "a630d6f2e17f34245ec213da24de532d39d7fb779b6a3d9be0bafa5f58ed8d3e",
+    "sha256": "0fbfb9aa7c4fe7f8eec77f4b22ca4ecb36538211d91137fad0614c31f685699b",
     "expanded": false
   },
   "MLD-0909": {
@@ -5296,7 +5296,7 @@
   },
   "MLD-1060": {
     "path": "terms/MLD-1060-rotary-position-embedding.html",
-    "sha256": "afabbcebd7660199a595d9af710e20aa87e7ea4654a79926d67c75f150b2de26",
+    "sha256": "017f2b3ccb6b84db1d5c713e8dab463a757e884403defba7724edcd68d4a303d",
     "expanded": false
   },
   "MLD-1061": {
@@ -7221,7 +7221,7 @@
   },
   "MLD-1445": {
     "path": "terms/MLD-1445-lanczos-algorithm.html",
-    "sha256": "804463b13b212bb4aa4122418b79e143c36870719e6021973b64db10f01683c2",
+    "sha256": "9528c457bc1b7c7f89e206b62e74cba76abdf70a301ff04bf79873c9c965264d",
     "expanded": true
   },
   "MLD-1446": {
@@ -7261,12 +7261,22 @@
   },
   "MLD-1453": {
     "path": "terms/MLD-1453-query-dependent-decay.html",
-    "sha256": "b86abbbd5f5be3b23fbcc6f49bce4dbe2af942b1561b0b73d09a1eaaabfdc546",
+    "sha256": "94188d74910f8ae7ce2271f45a248ddb48bdbabaf3a2667dee8eed914ef4bd75",
     "expanded": true
   },
   "MLD-1454": {
     "path": "terms/MLD-1454-modelharness-co-evolution.html",
     "sha256": "997c853dac321c3ffbba9575c2498a958afd86c1078bf41aa7a486082cfc8311",
+    "expanded": true
+  },
+  "MLD-1455": {
+    "path": "terms/MLD-1455-gershgorin-circle-theorem.html",
+    "sha256": "2bf32d15cbd065dc544a60081c4f5aeb8e7e103eb62c72d7bec4d3ec1b380a98",
+    "expanded": true
+  },
+  "MLD-1456": {
+    "path": "terms/MLD-1456-low-frequency-far-field-rope-lofar.html",
+    "sha256": "bb2b9f83e805fdbc9f24ca2155380e419e596805cd8b1a552a24231bdaa0bc80",
     "expanded": true
   }
 }
