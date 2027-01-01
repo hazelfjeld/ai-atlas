@@ -11086,6 +11086,55 @@
       "production_workflow_run_id": 53040931057,
       "githack_workflow_run_id": 53040931018,
       "verification_scope": "Exact main 91534b233cb4d890b0903c626bf9f7f1e54b1a2e passed Cloudflare workflow 53040931057 (production job 164246922368): 9,747 PASS log entries including newest immutable archive permalink render, responsive navigation and Games. GitHack workflow 53040931018 (job 164240107820) confirmed exact edition and both concept page bytes. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "c90b7792a33d523522ebb017c2fcd7c8bd7099f6",
+      "source_batch_path": "daily-queue/batches/2026-12-31-atlas-daily-20261231-144816z-source-review-a.json",
+      "source_batch_sha256": "d5eb11601e06b5fb952ebe8cab9e1318276b332e805441d527ac109263e8831d",
+      "source_batch_bytes": 38662,
+      "edition_date": "2026-12-31",
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261231-144816z-source-review-a",
+      "batch_id": "catalog-publication-20261231-minicpm-qwen-image",
+      "validation_result": "independent_sha256_full_canonical_alias_screen_primary_documentation_review",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2026-12-31-v5",
+      "resolved_catalog_proposal_ids": [
+        "tech-proposal:openbmb:minicpm-o-5.5",
+        "tech-proposal:alibaba:qwen-image-3.5:2026-12-30"
+      ],
+      "accepted_technology_ids": [
+        "TECH-0314",
+        "TECH-0315"
+      ],
+      "accepted_term_ids": [],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 2,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Original collector SHA-256 and 38,662 UTF-8 bytes independently matched at pinned staging commit. OpenBMB documentation and model card; Qwen release announcement, model and API documentation reviewed December 31. Canonical names and aliases screened; no inference or benchmark replication. Revision 4 coverage and records retained; no cutoff advance. Candidate only.",
+      "publication_history": [
+        {
+          "edition": "2026-12-31-v5",
+          "status": "pending_production_verification",
+          "prepared_at": "2027-01-01T02:31:00Z",
+          "note": "Candidate SHA-256 646500706fff6f9c45b3114477e87a3d117ab7edb6a074c93e062e4611fac412 (41,038 UTF-8 bytes); retains prior immutable editions and verified clock for v4."
+        }
+      ]
     }
   ]
 }

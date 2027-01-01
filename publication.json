@@ -8,7 +8,7 @@
   "published_counts": {
     "papers": 30,
     "alerts": 10,
-    "technologies": 313,
+    "technologies": 315,
     "terms": 1453,
     "playbooks": 20
   },
@@ -213,6 +213,13 @@
         "count": 1,
         "bytes": 5771,
         "sha256": "a1210645a9e8cfd121ad336a3432f233057c720a6301dfd5a11cdbc7e600622e"
+      },
+      {
+        "path": "data/technologies-16.json",
+        "kind": "technologies",
+        "count": 2,
+        "bytes": 8893,
+        "sha256": "71f14bc7f68fb79db583aebd8d91fc7444e9f0712612aa7bb2fb1fe43b466d41"
       }
     ],
     "terms": [
@@ -1198,6 +1205,20 @@
         "date_added": "2026-12-29",
         "source_checked_on": "2026-12-29",
         "review_scope": "Original December 29 collector SHA-256 and 40,309 UTF-8 bytes independently matched. All 312 technology names and aliases screened. Author preprint, project methods and official repository reviewed; license not verified, no independent installation or benchmark. Local candidate, production verification pending."
+      },
+      {
+        "id": "TECH-0314",
+        "source_proposal_id": "tech-proposal:openbmb:minicpm-o-5.5",
+        "date_added": "2026-12-31",
+        "source_checked_on": "2026-12-31",
+        "review_scope": "December 31 collector exact SHA-256 and 38,662 UTF-8 bytes independently matched; canonical names and aliases screened against all 313 existing profiles. First-party documentation and model card or API reference reviewed; no execution, pricing verification or benchmark replication."
+      },
+      {
+        "id": "TECH-0315",
+        "source_proposal_id": "tech-proposal:alibaba:qwen-image-3.5:2026-12-30",
+        "date_added": "2026-12-31",
+        "source_checked_on": "2026-12-31",
+        "review_scope": "December 31 collector exact SHA-256 and 38,662 UTF-8 bytes independently matched; canonical names and aliases screened against all 313 existing profiles. First-party documentation and model card or API reference reviewed; no execution, pricing verification or benchmark replication."
       }
     ],
     "terms": [
