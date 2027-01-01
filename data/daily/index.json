@@ -1467,7 +1467,7 @@
       "published_at": "2027-01-01T16:33:00Z"
     }
   ],
-  "last_successful_publish_at": "2027-01-01T15:06:29Z",
-  "status": "edition_revision_3_pending_production_verification",
-  "coverage_note": "2027-01-01 v3: eight source-reviewed news reports with partial coverage, retaining verified catalog-only additions; pending exact production verification. No successful collector cutoff advance."
+  "last_successful_publish_at": "2027-01-01T18:26:00Z",
+  "status": "edition_revision_3_production_verified",
+  "coverage_note": "2027-01-01 v3: eight source-reviewed news reports with partial coverage, retaining verified catalog-only additions; production-verified by exact hosted HTTP/browser and GitHack checks. No successful collector cutoff advance."
 }

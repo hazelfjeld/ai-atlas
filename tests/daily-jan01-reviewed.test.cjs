@@ -11,3 +11,13 @@ test('January 1 source-reviewed edition preserves certified catalog additions an
  for(const q of ix.editions.slice(0,ix.editions.indexOf(e))){const earlier=read(q.path);for(const n of v.news)assert.ok(!earlier.news.some(x=>x.source_record_id===n.source_record_id||x.canonical_url===n.canonical_url||x.source_url===n.source_url),'Duplicate prior archive story: '+n.id);}
  if(!r.production_verified_at&&ix.editions.at(-1).path===e.path)assert.equal(ix.last_successful_publish_at,prior.findLast(x=>x.production_verified_at).production_verified_at);
 });
+
+test('January 1 revision 3 certification keeps native news aligned with the verified archive',()=>{
+ const ix=read('data/daily/index.json'),r=read('data/daily/published-batches.json').receipts.find(x=>x.batch_id==='atlas-daily-20270101-142332z-source-review-a');
+ assert.equal(r.production_commit,'e16fefdc717311c6437f9058fe88d7363227ddbd');assert.equal(r.production_workflow_run_id,53172866699);assert.equal(r.githack_workflow_run_id,53172866706);assert.equal(r.production_verified_revision,3);assert.equal(r.last_verified_public_url,'https://aiupdates.app/whats-new.html?date=2027-01-01&revision=3');
+ if(ix.editions.at(-1).revision===3&&ix.editions.at(-1).date==='2027-01-01'){
+  assert.equal(ix.last_successful_publish_at,r.production_verified_at);assert.equal(ix.status,'edition_revision_3_production_verified');
+  const html=fs.readFileSync('whats-new.html','utf8'),block=html.slice(html.indexOf('id="scriptfree-daily-archive"'),html.indexOf('</section>',html.indexOf('id="scriptfree-daily-archive"')));
+  assert.ok(block.includes('data-edition-date="2027-01-01"'));assert.ok(block.includes('data/daily/editions/2027-01-01-v3.json'));assert.ok(block.includes('data/daily/editions/2026-12-31-v5.json'));assert.ok(!block.includes('data-edition-date="2026-12-31"'));
+ }
+});
