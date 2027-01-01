@@ -44,7 +44,11 @@
     const formatter = new Intl.DateTimeFormat('en-US', {timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'});
     const parts = Object.fromEntries(formatter.formatToParts(now).map(p => [p.type,p.value]));
     const today = `${parts.year}-${parts.month}-${parts.day}`;
-    const month = today.slice(0,7);
+    // Date-only catalog entries use Chicago calendar days, inclusive of today.
+    // UTC arithmetic here avoids DST-dependent lengths of local days.
+    const startDate = new Date(today + 'T00:00:00Z');
+    startDate.setUTCDate(startDate.getUTCDate() - 29);
+    const start = startDate.toISOString().slice(0,10);
     const known = new Set(terms.map(term => term.id));
     const earliest = new Map();
     for (const entry of publication?.catalog_additions?.terms || []) {
@@ -54,7 +58,7 @@
       if (!Number.isFinite(+parsed) || parsed.toISOString().slice(0,10) !== d || d > today) continue;
       if (!earliest.has(entry.id) || d < earliest.get(entry.id)) earliest.set(entry.id,d);
     }
-    return {month,label:new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',month:'long',year:'numeric'}).format(now),dates:new Map([...earliest].filter(([,d]) => d.startsWith(month+'-')))};
+    return {start,today,label:`${formatDate(start)} – ${formatDate(today)}`,dates:new Map([...earliest].filter(([,d]) => d >= start))};
   }
   return {monthlyConceptAdditions,restoreNativeCollectionFilters,writeNativeCollectionFilters,technologyPath,termPath,escapeHTML,safeURL,normalize,searchable,matches,relevance,csv,bibtex,formatDate,isStale,validateNotebook};
 });
