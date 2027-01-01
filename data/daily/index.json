@@ -1457,9 +1457,17 @@
       "bytes": 7806,
       "sha256": "d41cc6cc0586ef813f1602f840e7907591a9401d913a737ff2a2e94855d5a424",
       "published_at": "2027-01-01T12:29:23Z"
+    },
+    {
+      "date": "2027-01-01",
+      "revision": 3,
+      "path": "data/daily/editions/2027-01-01-v3.json",
+      "bytes": 35063,
+      "sha256": "3f70266563b08f444fbf548166668ae165e57aad329f7d76deb2069f84afff50",
+      "published_at": "2027-01-01T16:33:00Z"
     }
   ],
   "last_successful_publish_at": "2027-01-01T15:06:29Z",
-  "status": "edition_revision_2_production_verified",
-  "coverage_note": "2027-01-01 v2: production-verified catalog-only additions of one concept and one expanded guide, retaining two technology profiles; no fresh news collection and no collector cutoff advance. December 31 remains the most recent verified news-bearing edition."
+  "status": "edition_revision_3_pending_production_verification",
+  "coverage_note": "2027-01-01 v3: eight source-reviewed news reports with partial coverage, retaining verified catalog-only additions; pending exact production verification. No successful collector cutoff advance."
 }
