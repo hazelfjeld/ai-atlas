@@ -1958,5 +1958,26 @@
     "url": "https://arxiv.org/abs/2611.27116",
     "kind": "Primary research preprint",
     "review_status": "Primary author abstract reviewed 2027-01-01; results not independently replicated."
+  },
+  {
+    "id": "HIGHAM-GERSHGORIN",
+    "title": "Nick Higham: What Is Gershgorin’s Theorem?",
+    "url": "https://nhigham.com/2022/11/22/what-is-gershgorins-theorem/",
+    "kind": "Mathematical exposition with proof",
+    "review_status": "Proof reviewed 2027-01-01."
+  },
+  {
+    "id": "UW-GERSHGORIN",
+    "title": "University of Washington: Lecture 18, Gershgorin Circle Theorem",
+    "url": "https://faculty.washington.edu/trogdon/105A/html/Lecture18.html",
+    "kind": "Mathematical lecture with proof",
+    "review_status": "Proof and linear stability criterion reviewed 2027-01-01."
+  },
+  {
+    "id": "LOFAR-2026-ARXIV",
+    "title": "Tai et al.: LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently",
+    "url": "https://arxiv.org/abs/2612.50938",
+    "kind": "Primary research preprint",
+    "review_status": "Author abstract reviewed 2027-01-01; results not independently replicated."
   }
 ]

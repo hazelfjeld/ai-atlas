@@ -11356,6 +11356,55 @@
       "production_workflow_run_id": 53172866699,
       "githack_workflow_run_id": 53172866706,
       "verification_scope": "Exact main e16fefdc717311c6437f9058fe88d7363227ddbd passed Cloudflare workflow 53172866699 (production job 164664256157): actual production HTTP on three hostnames and browser verification, 9,827 PASS log entries. GitHack workflow 53172866706 (job 164659039920) passed exact file verification. Independently matched original collector SHA-256 and 34,744 bytes, and January 1 revision 3 SHA-256 and 35,063 bytes. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "5e62b276e4b015c7195c5bbbca581da057dbc0ba",
+      "source_batch_path": "daily-queue/batches/2027-01-01-atlas-daily-20270101-142332z-source-review-a.json",
+      "source_batch_sha256": "a30d88e31e407ed73f11e12d5a8ed5c6d90184eeeb930c2b09ffbb4fd641e62a",
+      "source_batch_bytes": 34744,
+      "edition_date": "2027-01-01",
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20270101-142332z-source-review-a",
+      "batch_id": "catalog-publication-20270101-gershgorin-lofar",
+      "validation_result": "independent_sha256_canonical_alias_screen_primary_source_review",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2027-01-01-v4",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:gershgorin-circle-theorem",
+        "term-proposal:lofar:2612.50938"
+      ],
+      "accepted_term_ids": [
+        "MLD-1455",
+        "MLD-1456"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 2,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Pinned January 1 collector SHA-256 and 34,744 UTF-8 bytes independently matched. All 1,454 canonical names and aliases screened; Higham and University of Washington theorem proofs and original LoFaR preprint abstract reviewed. No independent model replication or fresh news collection. Reconcile revision 3 certification before transfer.",
+      "publication_history": [
+        {
+          "edition": "2027-01-01-v4",
+          "status": "pending_production_verification",
+          "prepared_at": "2027-01-01T17:30:14Z",
+          "note": "Candidate SHA-256 525f44b96622a8afdeaeb4b82050e57b2fc8fe3e9204ac5aca3a88195e7ad6eb (37535 UTF-8 bytes); previous immutable editions and verified clock retained."
+        }
+      ]
     }
   ]
 }

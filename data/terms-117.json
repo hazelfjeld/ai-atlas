@@ -1,0 +1,81 @@
+[
+  {
+    "id": "MLD-1455",
+    "term": "Gershgorin circle theorem",
+    "aliases": [
+      "Gershgorin disk theorem",
+      "Gershgorin’s theorem",
+      "Gerschgorin theorem"
+    ],
+    "definition": "A theorem enclosing every eigenvalue of a square matrix in the union of disks centered at its diagonal entries, with radii given by off-diagonal absolute row sums.",
+    "topic": "Numerical linear algebra",
+    "example": "For a matrix with rows (0.4, 0.1) and (0.2, 0.5), disks centered at 0.4 and 0.5 have radii 0.1 and 0.2, bounding every eigenvalue magnitude by 0.7.",
+    "caveat": "The bound can be loose. Spectral radius below one proves asymptotic linear stability but does not rule out transient growth or prove global nonlinear stability.",
+    "tags": [
+      "ML",
+      "DL",
+      "Mathematics"
+    ],
+    "stages": [
+      "Theory",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0352",
+      "MLD-0703",
+      "MLD-1445"
+    ],
+    "reference_url": "https://nhigham.com/2022/11/22/what-is-gershgorins-theorem/",
+    "source_ids": [
+      "HIGHAM-GERSHGORIN",
+      "UW-GERSHGORIN"
+    ],
+    "level": "Advanced",
+    "notes": "Established theorem from 1931, new to Atlas, not a recent invention.",
+    "related": [
+      "Eigenvalue",
+      "Matrix",
+      "Lanczos algorithm"
+    ]
+  },
+  {
+    "id": "MLD-1456",
+    "term": "Low-Frequency Far-field RoPE (LoFaR)",
+    "aliases": [
+      "LoFaR",
+      "Low-Frequency Far-field RoPE"
+    ],
+    "definition": "A training-free modification of rotary position embeddings that retains selected low-frequency query and key components for distant-token attention while treating nearby token pairs differently.",
+    "topic": "Sequence architectures and attention",
+    "example": "Evaluate a short-context RoPE model on long documents with a distant passkey and compare the original positional encoding to LoFaR without updating model weights.",
+    "caveat": "Passkey retrieval does not establish general long-context reasoning. Results depend on model architecture, frequency selection, attention calibration and implementation.",
+    "tags": [
+      "AI",
+      "DL",
+      "LLM",
+      "SLM"
+    ],
+    "stages": [
+      "Inference",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-1060",
+      "MLD-0908",
+      "MLD-0678",
+      "MLD-1453"
+    ],
+    "reference_url": "https://arxiv.org/abs/2612.50938",
+    "source_ids": [
+      "LOFAR-2026-ARXIV"
+    ],
+    "level": "Advanced",
+    "notes": "Preprint submitted December 31, 2026; results are author-reported, not independently replicated.",
+    "related": [
+      "Rotary position embedding",
+      "Position embedding",
+      "Long-context evaluation",
+      "Query-dependent decay"
+    ]
+  }
+]

@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 317,
-    "terms": 1454,
+    "terms": 1456,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -1041,6 +1041,13 @@
         "sha256": "456be928db9a69ecd24c466b2f4b517302001830c97e4818d60a8e6f58a8327e",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-117.json",
+        "bytes": 2743,
+        "sha256": "f1101bde85210a58c335611d6edf72c1cbe4fbb979fdcf40f61acdff902a48fc",
+        "kind": "terms",
+        "count": 2
       }
     ]
   },
@@ -1052,8 +1059,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 84051,
-      "sha256": "2f3efe8f635f727b28f042b7cbfa825d762525797546cc5bff11a9d1a3498883"
+      "bytes": 84993,
+      "sha256": "e738e84f64e0089a383eb5f6e46b615fef0e4765a7f18b7ddc5735fa481d50ea"
     },
     {
       "path": "data/technology-sources.json",
@@ -1108,10 +1115,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1454,
-    "linked_term_count": 1454,
-    "detailed_page_count": 168,
-    "editorially_reviewed_guide_count": 168,
+    "imported_term_count": 1456,
+    "linked_term_count": 1456,
+    "detailed_page_count": 170,
+    "editorially_reviewed_guide_count": 170,
     "reviewed_on": "2027-01-01",
     "page_manifest": "terms/manifest.json"
   },
@@ -2012,6 +2019,20 @@
         "date_added": "2027-01-01",
         "source_checked_on": "2027-01-01",
         "review_scope": "November 23 pinned collector hash and 49,126 UTF-8 bytes matched; existing canonical names and aliases screened; primary CoEvoBench abstract reviewed. Candidate pending exact production verification."
+      },
+      {
+        "id": "MLD-1455",
+        "source_proposal_id": "term-proposal:gershgorin-circle-theorem",
+        "date_added": "2027-01-01",
+        "source_checked_on": "2027-01-01",
+        "review_scope": "January 1 pinned collector SHA-256 and 34,744 UTF-8 bytes independently matched; all 1,454 canonical names and aliases screened; cited theorem proofs or primary research abstract reviewed. Candidate pending production verification."
+      },
+      {
+        "id": "MLD-1456",
+        "source_proposal_id": "term-proposal:lofar:2612.50938",
+        "date_added": "2027-01-01",
+        "source_checked_on": "2027-01-01",
+        "review_scope": "January 1 pinned collector SHA-256 and 34,744 UTF-8 bytes independently matched; all 1,454 canonical names and aliases screened; cited theorem proofs or primary research abstract reviewed. Candidate pending production verification."
       }
     ]
   }
