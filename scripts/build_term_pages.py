@@ -9,7 +9,7 @@ import re
 import unicodedata
 from urllib.parse import quote, urlsplit
 from site_seo import metadata, breadcrumbs, absolute, technology_path
-from site_chrome import render_directory_nav, render_directory_hero, DIRECTORY_MOBILE_CSS, native_directory_article_skip, REFERENCE_LANDING_PATHS, REFERENCE_LANDING_HERO_CSS, wrap_reference_shell, render_reference_breadcrumb, render_shared_theme_bootstrap
+from site_chrome import render_directory_nav, render_directory_hero, DIRECTORY_MOBILE_CSS, native_directory_article_skip, REFERENCE_LANDING_PATHS, REFERENCE_LANDING_HERO_CSS, wrap_reference_shell, render_reference_breadcrumb, render_shared_theme_bootstrap, render_reference_grid
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -154,8 +154,10 @@ def main():
     else:
         title, recent = 'Recent concept additions', '<p>No dated catalog additions have been recorded yet.</p>'
     intro += section(title, recent).replace('<section class="detail-block ">', '<section class="detail-block " id="recent-concepts">', 1)
-    intro += section('Start with an expanded guide', links(list(guides)))
-    intro += section('All concepts, A–Z', links([t['id'] for t in sorted(terms, key=lambda r: r['term'].casefold())]))
+    def directory_links(ids, label):
+        return render_reference_grid(((Path(term_path(by_id[i])).name, by_id[i]['term']) for i in ids), label)
+    intro += section('Start with an expanded guide', directory_links(guides, 'Expanded guides'), 'reference-directory-section')
+    intro += section('All concepts, A–Z', directory_links((t['id'] for t in sorted(terms, key=lambda r: r['term'].casefold())), 'All concepts, A–Z'), 'reference-directory-section')
     term_count = f'{len(terms):,}'
     (out / 'index.html').write_bytes(shell(f'AI Concept Dictionary: {term_count} Terms', intro, 'terms/index.html', f'Explore {term_count} AI, machine learning and language-model concepts with definitions, examples, caveats, sources and connected technology profiles.', {'@context':'https://schema.org','@type':'DefinedTermSet','name':'AI Updates Concept Dictionary','url':absolute('terms/index.html'),'description':f'{len(terms):,} preserved concept references and {len(guides)} expanded educational guides.'}).encode())
     p = ROOT / 'publication.json'
