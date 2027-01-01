@@ -1477,5 +1477,5 @@
   ],
   "last_successful_publish_at": "2027-01-01T21:30:01Z",
   "status": "edition_revision_4_production_verified",
-  "coverage_note": "2027-01-01 v4: two catalog concepts added, eight reviewed reports retained; exact production HTTP, browser and GitHack verification passed. No successful collector cutoff advance."
+  "coverage_note": "2027-01-01 v4: two catalog concepts added, eight reviewed reports retained; production-verified through exact HTTP, browser and GitHack checks. No successful collector cutoff advance."
 }
