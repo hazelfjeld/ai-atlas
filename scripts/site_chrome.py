@@ -454,7 +454,7 @@ STANDALONE_NAVS = {
     "games.html": ("", "", "games-mobile-nav", "", "", "", "", "", "games-site-chrome", "Games", "page", True),
     "technologies.html": ("tech-mobile-topbar", "tech-mobile-nav", "tech-mobile-nav", "tech-menu-toggle",
                           "tech-menu-panel", "tech-search-link", "tech-search-icon", "tech-search-placeholder",
-                          "tech-top", "Technology profiles", "page", True),
+                          "tech-top", "Technology profiles", "location", True),
     "playbooks.html": ("playbook-mobile-topbar", "playbook-mobile-nav", "playbook-mobile-nav", "playbook-menu-toggle",
                        "playbook-menu-panel", "playbook-search-link", "playbook-search-icon",
                        "playbook-search-placeholder", "playbook-top", "Playbooks", "page", True),
