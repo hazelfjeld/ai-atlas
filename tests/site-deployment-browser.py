@@ -2999,8 +2999,12 @@ with sync_playwright() as p:
             menu_links = shared_mobile.locator('.site-mobile-chrome__menu > a:not(.site-mobile-chrome__brand)')
             check(f'{route} follows shared seven-link order at {width}px ({theme})',
                   menu_links.all_inner_texts() == canonical_mobile
-                  and sum(x == 'page' for x in
-                          menu_links.evaluate_all("(nodes) => nodes.map(n => n.getAttribute('aria-current'))")) == 1
+                  and menu_links.evaluate_all(
+                      "(nodes) => nodes.map(n => n.getAttribute('aria-current'))") ==
+                      [({'about.html': 'page', 'technologies.html': 'location', 'playbooks.html': 'page'}[route]
+                        if label == {'about.html': 'About', 'technologies.html': 'Technology profiles',
+                                     'playbooks.html': 'Playbooks'}[route] else None)
+                       for label in canonical_mobile]
                   and menu_links.evaluate_all('(nodes) => nodes.every(n => n.getBoundingClientRect().height >= 44)'))
             toggle.click()
         shared_mobile.close()
