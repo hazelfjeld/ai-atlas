@@ -18,3 +18,14 @@ test('January 1 catalog-only revision preserves prior archive and resolves defer
  const e=D.validateEdition(read(b.path),b);assert.deepEqual(e.technologies.map(x=>x.id),ids);assert.deepEqual(e.news,[]);assert.deepEqual(e.terms,[]);assert.deepEqual(e.corrections,[]);assert.equal(e.coverage.status,'partial');assert.match(e.coverage.note,/No fresh news collection/);assert.ok(e.technologies.every(x=>x.publication_date==='2026-12-18'&&fs.existsSync(x.catalog_path)));
  const ledger=read('data/daily/published-batches.json').receipts,r=ledger.find(x=>x.batch_id==='catalog-publication-20270101-muse-intellect'),s=ledger.find(x=>x.batch_id===r.source_batch_id);assert.equal(r.source_batch_sha256,s.source_batch_sha256);assert.equal(r.source_batch_bytes,41402);assert.deepEqual(r.resolved_catalog_proposal_ids,proposals);assert.deepEqual(r.accepted_news_ids,[]);for(const id of proposals){assert.ok(s.deferred_catalog_proposal_ids.includes(id));assert.equal(ledger.filter(x=>x.resolved_catalog_proposal_ids?.includes(id)).length,1);}if(!r.production_verified_at&&ix.editions.at(-1).path===b.path)assert.equal(ix.last_successful_publish_at,ledger.find(x=>x.batch_id==='catalog-publication-20261231-minicpm-qwen-image').production_verified_at);
 });
+
+test('catalog-only certification exposes exact archive without relabeling the previous reviewed news',()=>{
+ const ix=read('data/daily/index.json'),l=read('data/daily/published-batches.json').receipts,r=l.find(x=>x.batch_id==='catalog-publication-20270101-muse-intellect');
+ assert.equal(r.production_commit,'a2a514cfb8b0d29933e9c0c4dcdd82f0773086db');assert.equal(r.production_workflow_run_id,53125743727);assert.equal(r.githack_workflow_run_id,53125743663);assert.equal(r.production_verified_at,'2027-01-01T11:00:34Z');
+ assert.equal(r.last_verified_public_url,'https://aiupdates.app/whats-new.html?date=2027-01-01&revision=1');
+ if(ix.editions.at(-1).path==='data/daily/editions/2027-01-01-v1.json'){
+  assert.equal(ix.last_successful_publish_at,r.production_verified_at);assert.equal(ix.status,'edition_revision_1_production_verified');
+  const html=fs.readFileSync('whats-new.html','utf8'),block=html.slice(html.indexOf('id="scriptfree-daily-archive"'),html.indexOf('</section>',html.indexOf('id="scriptfree-daily-archive"')));
+  assert.ok(block.includes('data/daily/editions/2027-01-01-v1.json'));assert.ok(block.includes('data-edition-date="2026-12-31"'));assert.ok(block.includes('data/daily/editions/2026-12-31-v5.json'));assert.ok(!block.includes('data-edition-date="2027-01-01"'));
+ }
+});
