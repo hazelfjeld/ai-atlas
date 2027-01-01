@@ -11276,6 +11276,72 @@
       "production_workflow_run_id": 53151591122,
       "githack_workflow_run_id": 53151591043,
       "verification_scope": "Exact main f5e726ed08fcd8896f250bd2bd2fd3205ca86ee7 passed Cloudflare workflow 53151591122 (production job 164597736139): actual production HTTP and browser verification, 9,829 PASS log entries including newest immutable edition accessible link names and cross-page mobile navigation. GitHack workflow 53151591043 (job 164591920153) passed exact file verification. Independently matched pinned original collector SHA-256 and 49,126 bytes, and January 1 revision 2 SHA-256 and 7,806 bytes. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
+    },
+    {
+      "batch_id": "atlas-daily-20270101-142332z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "5e62b276e4b015c7195c5bbbca581da057dbc0ba",
+      "source_batch_path": "daily-queue/batches/2027-01-01-atlas-daily-20270101-142332z-source-review-a.json",
+      "source_batch_sha256": "a30d88e31e407ed73f11e12d5a8ed5c6d90184eeeb930c2b09ffbb4fd641e62a",
+      "source_batch_bytes": 34744,
+      "edition_date": "2027-01-01",
+      "validation_result": "independent_sha256_receipt_id_archive_url_and_primary_source_review",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2027-01-01-v3",
+      "accepted_news_ids": [
+        "ai-news-river-ai-river-1-base-2026-12-31",
+        "ai-news-spacex-grok-5-beta-2026-12-31",
+        "ai-news-arxiv-2612-51103",
+        "ai-news-arxiv-2612-50992",
+        "ai-news-arxiv-2612-51073",
+        "ai-news-arxiv-2612-50938",
+        "ai-news-ggml-org-llama-cpp-b13880",
+        "ai-news-new-york-raise-act-effective-2027-01-01"
+      ],
+      "source_news_ids": [
+        "ai-news:river-ai:river-1-base:2026-12-31",
+        "ai-news:spacex:grok-5-beta:2026-12-31",
+        "ai-news:arxiv:2612.51103",
+        "ai-news:arxiv:2612.50992",
+        "ai-news:arxiv:2612.51073",
+        "ai-news:arxiv:2612.50938",
+        "ai-news:llama.cpp:b13880",
+        "ai-news:new-york:raise-act-effective:2027-01-01"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [
+        "ai-news:openai:codex-desktop-analytics:2026-12-31"
+      ],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:river-ai:river-1-base",
+        "tech-proposal:invokeai:2026-11-02",
+        "term-proposal:gershgorin-circle-theorem",
+        "term-proposal:lofar:2612.50938"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [],
+      "resolved_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 8,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 1,
+        "catalog_deferred": 4,
+        "technology_updated": 0
+      },
+      "review_notes": "Exact staging SHA-256 and bytes matched. Screened source IDs and canonical URLs across all 182 prior editions from the verified main source artifact. Eight reviewed news items: two launch documents, four primary abstracts, tagged maintainer release and syndicated Reuters. Held Codex telemetry allegation for primary vendor confirmation. Gershgorin and LoFaR canonical names and aliases screened; require generated guides, reciprocal links, manifest and offline rebuild. River requires differentiated profile with storage and custom license caveats; InvokeAI requires prior proposal reconciliation and runtime/licensing review. No new catalog IDs assigned and no successful cutoff advance.",
+      "publication_history": [
+        {
+          "edition": "2027-01-01-v3",
+          "status": "pending_production_verification",
+          "prepared_at": "2027-01-01T16:33:00Z",
+          "note": "Candidate SHA-256 3f70266563b08f444fbf548166668ae165e57aad329f7d76deb2069f84afff50 (35063 UTF-8 bytes); previously verified clock and immutable editions retained."
+        }
+      ]
     }
   ]
 }
