@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 317,
-    "terms": 1453,
+    "terms": 1454,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -1034,6 +1034,13 @@
         "sha256": "d59a51a67b1a5e069959efe7e65af70d4f8e5240831215c0dbde4a6db77f81ea",
         "kind": "terms",
         "count": 2
+      },
+      {
+        "path": "data/terms-116.json",
+        "bytes": 1543,
+        "sha256": "456be928db9a69ecd24c466b2f4b517302001830c97e4818d60a8e6f58a8327e",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -1045,8 +1052,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 83733,
-      "sha256": "c076fd1ff0a0d80c4bd4647a61a37d9af850cf751cb4ce17b2158102211eb076"
+      "bytes": 84051,
+      "sha256": "2f3efe8f635f727b28f042b7cbfa825d762525797546cc5bff11a9d1a3498883"
     },
     {
       "path": "data/technology-sources.json",
@@ -1101,11 +1108,11 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1453,
-    "linked_term_count": 1453,
-    "detailed_page_count": 166,
-    "editorially_reviewed_guide_count": 166,
-    "reviewed_on": "2026-12-31",
+    "imported_term_count": 1454,
+    "linked_term_count": 1454,
+    "detailed_page_count": 168,
+    "editorially_reviewed_guide_count": 168,
+    "reviewed_on": "2027-01-01",
     "page_manifest": "terms/manifest.json"
   },
   "legacy_imports": [
@@ -1998,6 +2005,13 @@
         "date_added": "2026-12-31",
         "source_checked_on": "2026-12-31",
         "review_scope": "December 31 collector SHA-256 d5eb11601e06b5fb952ebe8cab9e1318276b332e805441d527ac109263e8831d and 38,662 bytes matched; all 1,451 existing canonical names and aliases screened; original research reviewed. Local draft only, requires receipt reconciliation and production verification."
+      },
+      {
+        "id": "MLD-1454",
+        "source_proposal_id": "term-proposal:model-harness-coevolution:2026-11-23",
+        "date_added": "2027-01-01",
+        "source_checked_on": "2027-01-01",
+        "review_scope": "November 23 pinned collector hash and 49,126 UTF-8 bytes matched; existing canonical names and aliases screened; primary CoEvoBench abstract reviewed. Candidate pending exact production verification."
       }
     ]
   }

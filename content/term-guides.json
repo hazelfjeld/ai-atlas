@@ -7601,5 +7601,77 @@
         "https://arxiv.org/abs/2612.49109"
       ]
     ]
+  },
+  "MLD-0890": {
+    "reviewed_on": "2027-01-01",
+    "prerequisites": [
+      "MLD-0244",
+      "MLD-1243",
+      "MLD-1293"
+    ],
+    "sections": [
+      [
+        "Mechanism",
+        "For N scored tokens, calculate L = −(1/N) Σ log p(xᵢ | x₍<ᵢ₎). With natural logarithms, perplexity is exp(L). Lower values mean the model assigns more probability to the observed tokens on average. Exclude padding and other unscored positions consistently; a different log base needs the corresponding exponential."
+      ],
+      [
+        "Worked example",
+        "If two models have mean held-out loss of 1.0 and 0.8 nats per token, their perplexities are approximately 2.72 and 2.23. The second predicts that corpus better; it does not follow that it is 18% more intelligent or safer. These numbers are illustrative, not a benchmark result."
+      ],
+      [
+        "Capability monitoring",
+        "In a November 22, 2026 research commentary, OpenAI chief scientist Jakub Pachocki proposed tracking pretraining cross-entropy as one input to shared safety standards and development pacing. The disclosed examples use a fixed internal codebase snapshot. This is a proposed monitoring framework, not an adopted universal threshold or a validated causal relationship."
+      ],
+      [
+        "When to use it",
+        "Monitor base-model pretraining on a stable held-out distribution with a documented tokenizer, context and scoring protocol. Track multiple data domains and uncertainty across evaluation subsets; keep the evaluation set separate from training and selection. Use loss trends to trigger closer capability evaluation, not to replace it."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Different tokenizers or corpus mixtures make per-token losses non-comparable; even a matched dataset may miss relevant abilities. Post-training, tool use and inference-time reasoning can alter downstream performance without reducing base-model perplexity. Pair loss with independent capability and safety evaluations and do not treat any particular value as a safety certificate."
+      ]
+    ],
+    "citations": [
+      [
+        "Jakub Pachocki, Perplexity and Intelligence (OpenAI, November 22, 2026)",
+        "https://openai.com/index/perplexity-and-intelligence/"
+      ]
+    ]
+  },
+  "MLD-1454": {
+    "reviewed_on": "2027-01-01",
+    "prerequisites": [
+      "MLD-1379",
+      "MLD-0913",
+      "MLD-0041"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "Keep a versioned model checkpoint and harness configuration together. Evaluate candidate changes to prompts, tools, state handling or model training against the same selection tasks; decide which paired configuration to retain. A training improvement can depend on the interface through which its trajectories were collected."
+      ],
+      [
+        "Worked example",
+        "In a synthetic four-way ablation, old weights with the old harness solve 40 of 100 tasks, new weights with the old harness solve 48, old weights with the new harness solve 55, and both updates solve 52. Training adds 8 successes in the old harness but loses 3 in the new one. The interaction suggests testing the pair rather than assuming additive gains."
+      ],
+      [
+        "When and why to use it",
+        "Consider joint evaluation when a model is specialized to a tool-rich environment and its scaffolding is changing. Compare model-only, harness-only and paired updates against a frozen baseline with equal inference budgets, permissions and held-out tasks. Version both components and report cost, latency and failures separately."
+      ],
+      [
+        "Research evidence",
+        "CoEvoBench evaluates language models acting as researchers across five agentic domains, starting from a shared model and harness with a 24-hour research budget. The authors report useful first-round improvements but difficulty sustaining recursive gains, particularly on long-horizon coding tasks. These are author-reported benchmark findings, not independent replication."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Feedback-driven tuning can overfit task selection, create regressions and obscure attribution. Reserve final test tasks, record intermediate checkpoints and preserve external authorization and rollback boundaries. Joint optimization does not guarantee safety or indefinite improvement; a fixed model or fixed harness may be cheaper and easier to audit."
+      ]
+    ],
+    "citations": [
+      [
+        "CoEvoBench primary research abstract (November 20, 2026)",
+        "https://arxiv.org/abs/2611.27116"
+      ]
+    ]
   }
 }

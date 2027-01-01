@@ -1,0 +1,43 @@
+[
+  {
+    "id": "MLD-1454",
+    "term": "Model–harness co-evolution",
+    "aliases": [
+      "Agentic system co-evolution",
+      "Joint model and harness optimization"
+    ],
+    "definition": "Joint, iterative improvement of an agent’s learned model and the execution harness that supplies context, tools and control flow, using evaluation of the paired system to decide further changes.",
+    "topic": "Agents and tool use",
+    "example": "A coding agent is fine-tuned on successful tool interactions while its harness gains a test runner. Evaluate the old and new models with both harness versions on separate tasks.",
+    "caveat": "An improvement with one harness can disappear with another. Repeated tuning on evaluation feedback can overfit; a successful initial update does not establish sustained recursive improvement.",
+    "tags": [
+      "AI",
+      "ML",
+      "LLM",
+      "Agents"
+    ],
+    "stages": [
+      "Training",
+      "Evaluation",
+      "Deployment"
+    ],
+    "related_ids": [
+      "MLD-1379",
+      "MLD-0913",
+      "MLD-0041",
+      "MLD-0002"
+    ],
+    "reference_url": "https://arxiv.org/abs/2611.27116",
+    "source_ids": [
+      "COEVOBENCH-2026"
+    ],
+    "level": "Advanced",
+    "notes": "Research concept new to Atlas. CoEvoBench was submitted November 20, 2026; the author-reported benchmark evaluates joint research decisions, not a guarantee of autonomous progress.",
+    "related": [
+      "Agent harness",
+      "Post-training",
+      "Agent evaluation",
+      "Ablation study"
+    ]
+  }
+]

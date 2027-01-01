@@ -11212,6 +11212,56 @@
       "production_workflow_run_id": 53125743727,
       "githack_workflow_run_id": 53125743663,
       "verification_scope": "Exact main a2a514cfb8b0d29933e9c0c4dcdd82f0773086db passed Cloudflare workflow 53125743727 (production job 164515603255): actual production HTTP and browser verification, 9,828 PASS log entries including newest immutable archive permalink render and cross-page navigation. GitHack workflow 53125743663 (job 164511001821) verified the exact January 1 edition. Independently matched original collector SHA-256 and 41,402 bytes, and January 1 revision 1 SHA-256 and 5,001 bytes. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "dfb0e137e5fd0caddf6a296289ee25d75b9a386a",
+      "source_batch_path": "daily-queue/batches/2026-11-23-atlas-daily-20261123-20261123t20261123t144537778z-source-review-a.json",
+      "source_batch_sha256": "8350a6df242e04b443e2f964442a72b49fe5e0968b53e550643bb81bca767c6d",
+      "source_batch_bytes": 49126,
+      "edition_date": "2027-01-01",
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261123-20261123t20261123t144537778z-source-review-a",
+      "batch_id": "catalog-publication-20270101-perplexity-coevolution",
+      "validation_result": "independent_sha256_canonical_alias_screen_primary_source_review",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2027-01-01-v2",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:perplexity-capability-pacing:2026-11-23",
+        "term-proposal:model-harness-coevolution:2026-11-23"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [
+        "MLD-0890",
+        "MLD-1454"
+      ],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "existing_guides_updated": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Pinned and current collector contents independently matched 49,126 UTF-8 bytes and SHA-256. Primary OpenAI commentary and author arXiv abstract reviewed; examples are synthetic. Existing canonical Perplexity guide expanded. No fresh collection or independent replication.",
+      "publication_history": [
+        {
+          "edition": "2027-01-01-v2",
+          "status": "pending_production_verification",
+          "prepared_at": "2027-01-01T12:29:23Z",
+          "note": "Candidate SHA-256 d41cc6cc0586ef813f1602f840e7907591a9401d913a737ff2a2e94855d5a424 (7806 UTF-8 bytes); previous immutable editions and verified clock retained."
+        }
+      ]
     }
   ]
 }

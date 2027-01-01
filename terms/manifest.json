@@ -6,7 +6,7 @@
   },
   "MLD-0002": {
     "path": "terms/MLD-0002-ablation-study.html",
-    "sha256": "8cd77d2b3d800ee11c474a87c4db088c659fe2b7c4f2033517be4cf3d9a39841",
+    "sha256": "80310e94dd56435715b1dc9b66f810776c41b3f8be9e22dd457d2b413c784cca",
     "expanded": true
   },
   "MLD-0003": {
@@ -201,7 +201,7 @@
   },
   "MLD-0041": {
     "path": "terms/MLD-0041-agent-evaluation.html",
-    "sha256": "41792a8fd5687c1b03e51ec87bd6e286202cd52a1c32ca71c3aaf37a6279e5be",
+    "sha256": "de18de8c3ac3ebfaa1f6052611116bb20302527377a46ba63918cfdf90758a10",
     "expanded": true
   },
   "MLD-0042": {
@@ -4446,8 +4446,8 @@
   },
   "MLD-0890": {
     "path": "terms/MLD-0890-perplexity.html",
-    "sha256": "47f1a0b03c7b544b6f5c5227f8e47802972df4bcf52c95986a082f7ddc4d76d9",
-    "expanded": false
+    "sha256": "73b29d8aae62c2045166b81fec7c56d7ae6154f5e9cdf3c1538dc2984d64536f",
+    "expanded": true
   },
   "MLD-0891": {
     "path": "terms/MLD-0891-pinball-loss.html",
@@ -4561,7 +4561,7 @@
   },
   "MLD-0913": {
     "path": "terms/MLD-0913-post-training.html",
-    "sha256": "de2df710dbbf429d78e218d073bca31d9950858a32bba955cc1877c73270c196",
+    "sha256": "a0e3af4066400d4a2ff3dd9fa809a1d55c4351659407d0b68fa8a2c2018c7858",
     "expanded": false
   },
   "MLD-0914": {
@@ -6891,7 +6891,7 @@
   },
   "MLD-1379": {
     "path": "terms/MLD-1379-agent-harness.html",
-    "sha256": "ec7bef95bae09b3fc2b972216585c7011cf8b184ea1a2315ca91c668789e9a12",
+    "sha256": "ca9b269187fca50402f477d179f0d32c8d993997e2713a717bec6e16d7b36a19",
     "expanded": true
   },
   "MLD-1380": {
@@ -7262,6 +7262,11 @@
   "MLD-1453": {
     "path": "terms/MLD-1453-query-dependent-decay.html",
     "sha256": "b86abbbd5f5be3b23fbcc6f49bce4dbe2af942b1561b0b73d09a1eaaabfdc546",
+    "expanded": true
+  },
+  "MLD-1454": {
+    "path": "terms/MLD-1454-modelharness-co-evolution.html",
+    "sha256": "997c853dac321c3ffbba9575c2498a958afd86c1078bf41aa7a486082cfc8311",
     "expanded": true
   }
 }
