@@ -8,7 +8,7 @@
   "published_counts": {
     "papers": 30,
     "alerts": 10,
-    "technologies": 315,
+    "technologies": 317,
     "terms": 1453,
     "playbooks": 20
   },
@@ -220,6 +220,13 @@
         "count": 2,
         "bytes": 8893,
         "sha256": "71f14bc7f68fb79db583aebd8d91fc7444e9f0712612aa7bb2fb1fe43b466d41"
+      },
+      {
+        "path": "data/technologies-17.json",
+        "kind": "technologies",
+        "count": 2,
+        "bytes": 8022,
+        "sha256": "83580998fb46484c8fa596687cb377a42f94aba9eb3c45e4255d43aab1f48c40"
       }
     ],
     "terms": [
@@ -1219,6 +1226,20 @@
         "date_added": "2026-12-31",
         "source_checked_on": "2026-12-31",
         "review_scope": "December 31 collector exact SHA-256 and 38,662 UTF-8 bytes independently matched; canonical names and aliases screened against all 313 existing profiles. First-party documentation and model card or API reference reviewed; no execution, pricing verification or benchmark replication."
+      },
+      {
+        "id": "TECH-0316",
+        "source_proposal_id": "tech-proposal:meta-muse-glimmer-1.5:2026-12-18",
+        "date_added": "2027-01-01",
+        "source_checked_on": "2027-01-01",
+        "review_scope": "Pinned collector batch SHA-256 and 41,402 UTF-8 bytes independently matched; all 315 existing canonical names and aliases screened; original release and model card independently reviewed. No model execution or benchmark replication."
+      },
+      {
+        "id": "TECH-0317",
+        "source_proposal_id": "tech-proposal:intellect-4:2026-12-18",
+        "date_added": "2027-01-01",
+        "source_checked_on": "2027-01-01",
+        "review_scope": "Pinned collector batch SHA-256 and 41,402 UTF-8 bytes independently matched; all 315 existing canonical names and aliases screened; original release and model card independently reviewed. No model execution or benchmark replication."
       }
     ],
     "terms": [
