@@ -118,6 +118,18 @@ class SecondaryNavigationTests(unittest.TestCase):
             self.assertEqual(html.count('href="../index.html#/dictionary" aria-current="location"'), 2)
             self.assertNotIn('href="../terms/index.html" aria-current=', html)
 
+    def test_technology_collections_select_parent_workspace_not_current_page(self):
+        from site_chrome import render_standalone_nav
+        for route, prefix in (("technologies.html", ""), ("technology/index.html", "../"),
+                              ("technology/TECH-0216-pytorch.html", "../")):
+            with self.subTest(route=route):
+                html = (ROOT / route).read_text(encoding="utf-8")
+                href = 'href="' + prefix + 'index.html#/technologies"'
+                self.assertEqual(html.count(href + ' aria-current="location"'), 2)
+                self.assertNotIn(href + ' aria-current="page"', html)
+                if route == "technologies.html":
+                    self.assertIn(render_standalone_nav(route), html)
+
     def test_native_disclosure_surfaces_share_routes_and_current_state(self):
         """Responsive surfaces must differ only in their existing CSS namespace."""
         from html.parser import HTMLParser

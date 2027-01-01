@@ -2255,7 +2255,7 @@ with sync_playwright() as p:
     # Shared desktop chrome: these pages previously used four different mastheads.
     # Confirm the same visible order, focus and active link without replacing mobile navigation.
     unified = [('whats-new.html', 'What’s New Today', 'page'), ('about.html', 'About', 'page'),
-               ('technologies.html', 'Technology profiles', 'page'), ('playbooks.html', 'Playbooks', 'page'),
+               ('technologies.html', 'Technology profiles', 'location'), ('playbooks.html', 'Playbooks', 'page'),
                ('games.html', 'Games', 'page'),
                ('catalog-review.html', 'What’s New Today', 'location'),
                ('hardware-review.html', 'What’s New Today', 'location')]
@@ -2870,6 +2870,29 @@ with sync_playwright() as p:
     check('about mobile search entry opens the real collection search',
           mobile_about.locator('#global-query').is_visible())
     mobile_about.close()
+    # Native technology collections link to the parent hash workspace, not
+    # their own URL. Verify static and hydrated chrome across both layouts.
+    for width in (320, 390, 768, 1280):
+        for scheme in ('light', 'dark'):
+            for scripts in (False, True):
+                context = browser.new_context(viewport={'width': width, 'height': 844},
+                                              color_scheme=scheme, java_script_enabled=scripts,
+                                              reduced_motion='reduce')
+                probe = context.new_page()
+                try:
+                    for route, href in (('technologies.html', 'index.html#/technologies'),
+                                        ('technology/index.html', '../index.html#/technologies')):
+                        probe.goto(base + route)
+                        for nav_label in ('AI Updates primary navigation', 'AI Updates sections'):
+                            nav = probe.get_by_role('navigation', name=nav_label, include_hidden=True)
+                            current = nav.locator('a[aria-current]')
+                            check('technology parent location ' + route + ' ' + nav_label + ' ' +
+                                  str(width) + ' ' + scheme + ' scripts=' + str(scripts),
+                                  current.count() == 1
+                                  and current.get_attribute('href') == href
+                                  and current.get_attribute('aria-current') == 'location')
+                finally:
+                    context.close()
     # The standalone technology directory previously used its own multirow
     # desktop text links on a phone rather than the shared compact header.
     mobile_tech = browser.new_page(viewport={'width':320, 'height':720}, reduced_motion='reduce')
@@ -2882,10 +2905,10 @@ with sync_playwright() as p:
           mobile_tech.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
     mobile_tech.locator('.tech-menu-toggle').focus()
     mobile_tech.keyboard.press('Enter')
-    check('technology directory menu opens from the keyboard and marks current page',
+    check('technology directory menu opens from the keyboard and marks parent workspace',
           mobile_tech.locator('#tech-mobile-nav').evaluate('(el) => el.open')
           and mobile_tech.get_by_role('navigation', name='AI Updates sections')
-              .get_by_role('link', name='Technology profiles').get_attribute('aria-current') == 'page')
+              .get_by_role('link', name='Technology profiles').get_attribute('aria-current') == 'location')
     check('technology directory menu links offer 44px touch targets',
           mobile_tech.evaluate("""() => [...document.querySelectorAll('.tech-menu-panel > a')]
               .every(a => a.getBoundingClientRect().height >= 44)"""))
@@ -2976,8 +2999,12 @@ with sync_playwright() as p:
             menu_links = shared_mobile.locator('.site-mobile-chrome__menu > a:not(.site-mobile-chrome__brand)')
             check(f'{route} follows shared seven-link order at {width}px ({theme})',
                   menu_links.all_inner_texts() == canonical_mobile
-                  and sum(x == 'page' for x in
-                          menu_links.evaluate_all("(nodes) => nodes.map(n => n.getAttribute('aria-current'))")) == 1
+                  and menu_links.evaluate_all(
+                      "(nodes) => nodes.map(n => n.getAttribute('aria-current'))") ==
+                      [({'about.html': 'page', 'technologies.html': 'location', 'playbooks.html': 'page'}[route]
+                        if label == {'about.html': 'About', 'technologies.html': 'Technology profiles',
+                                     'playbooks.html': 'Playbooks'}[route] else None)
+                       for label in canonical_mobile]
                   and menu_links.evaluate_all('(nodes) => nodes.every(n => n.getBoundingClientRect().height >= 44)'))
             toggle.click()
         shared_mobile.close()

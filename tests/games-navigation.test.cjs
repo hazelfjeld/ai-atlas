@@ -482,16 +482,16 @@ test('About, technologies and playbooks reuse the Games and archive mobile chrom
   const navLinks = (html,path) => {
     const menu = html.match(/<nav class="[^"]*site-mobile-chrome__menu" aria-label="AI Updates sections">([\s\S]*?)<\/nav>/)?.[1];
     assert.ok(menu, 'Missing actual shared mobile navigation in '+path);
-    const links = [...primaryMobile(menu).matchAll(/<a href="([^"]+)"(?: aria-current="page")?>([^<]+)<\/a>/g)];
+    const links = [...primaryMobile(menu).matchAll(/<a href="([^"]+)"(?: aria-current="(?:page|location)")?>([^<]+)<\/a>/g)];
     assert.equal(links.length, 7, path);
     assert.deepEqual(links.map(m => [m[1],m[2]]), expected, path);
     return menu;
   };
   // Games and the daily archive already use these exact destinations.
   for (const path of ['games.html','whats-new.html']) navLinks(read(path),path);
-  for (const [path,prefix,active] of [
-    ['technologies.html','tech','Technology profiles'],
-    ['playbooks.html','playbook','Playbooks']]) {
+  for (const [path,prefix,active,kind] of [
+    ['technologies.html','tech','Technology profiles','location'],
+    ['playbooks.html','playbook','Playbooks','page']]) {
     const html=read(path);
     assert.match(html, new RegExp('class="'+prefix+'-mobile-topbar site-mobile-chrome"'), path);
     assert.match(html, new RegExp('class="'+prefix+'-mobile-nav site-mobile-chrome__nav"'), path);
@@ -499,8 +499,8 @@ test('About, technologies and playbooks reuse the Games and archive mobile chrom
     assert.match(html, new RegExp('class="'+prefix+'-search-link site-mobile-chrome__search" href="terms/index.html" data-search-route="index.html#/search"'), path);
     assert.match(html, /<link rel="stylesheet" href="site-chrome.css">/, path);
     const menu=navLinks(html,path);
-    assert.equal((menu.match(/aria-current="page"/g)||[]).length,1,path);
-    assert.ok(menu.includes('aria-current="page">'+active+'</a>'),path);
+    assert.equal((menu.match(/aria-current=/g)||[]).length,1,path);
+    assert.ok(menu.includes('aria-current="'+kind+'">'+active+'</a>'),path);
     // Obsolete per-page copies of the menu styles must not override the shared implementation.
     assert.ok(!new RegExp('\\.'+prefix+'-menu-panel a\\{').test(html),path);
     assert.ok(html.includes('@media print'),path);
@@ -657,7 +657,8 @@ test('all generated technology profiles use shared directory chrome with native 
   const labels = ['Discover','What’s New Today','Concept dictionary','Technology profiles','Games','Playbooks','About'];
   const links = directory.match(/<div class="site-chrome__links">([\s\S]*?)<\/div>/)[1];
   assert.deepEqual([...links.matchAll(/<a [^>]+>([^<]+)<\/a>/g)].map(x => x[1]), labels);
-  assert.equal((links.match(/aria-current="page"/g) || []).length, 1);
+  assert.equal((links.match(/aria-current=/g) || []).length, 1);
+  assert.ok(links.includes('href="../index.html#/technologies" aria-current="location">Technology profiles</a>'));
   const profiles = fs.readdirSync(path.join(__dirname, '..', 'technology')).filter(name => /^TECH-\d{4}-.*\.html$/.test(name));
   assert.equal(profiles.length, JSON.parse(read('publication.json')).published_counts.technologies);
   for (const file of profiles) {
@@ -671,8 +672,7 @@ test('all generated technology profiles use shared directory chrome with native 
       .replace(' data-page-label="Technology profiles"', ' data-page-label="' + heading + '"')
       .replace('<span class="site-mobile-chrome__title">Technology profiles</span>',
         '<span class="site-mobile-chrome__title">' + heading + '</span>')
-      .replace('aria-label="Toggle navigation · Technology profiles"', 'aria-label="Toggle navigation · ' + heading + '"')
-      .replaceAll('aria-current="page">Technology profiles', 'aria-current="location">Technology profiles');
+      .replace('aria-label="Toggle navigation · Technology profiles"', 'aria-label="Toggle navigation · ' + heading + '"');
     assert.equal(landingNav(html), detailFrame, file);
     assert.equal((html.match(/class="sidebar-bottom site-chrome__bottom"/g)||[]).length, 1,
       file + ' renders the same script-free lower rail as the directory');
@@ -685,7 +685,7 @@ test('all generated technology profiles use shared directory chrome with native 
     assert.equal((html.match(/class="site-chrome__more"/g) || []).length, 1, file);
   }
   const generator = read('scripts/build_seo.py');
-  assert.ok(generator.includes("render_directory_nav(prefix, 'Technology profiles', canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, page_label=('Technology profiles' if path == 'technology/index.html' else article_title), topbar_title=('Technology profiles' if path == 'technology/index.html' else article_title), rail_bottom=True, first_paint_context=True, current_kind=('page' if path == 'technology/index.html' else 'location'), native_collection=True) if path.startswith('technology/')"));
+  assert.ok(generator.includes("render_directory_nav(prefix, 'Technology profiles', canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, page_label=('Technology profiles' if path == 'technology/index.html' else article_title), topbar_title=('Technology profiles' if path == 'technology/index.html' else article_title), rail_bottom=True, first_paint_context=True, current_kind='location', native_collection=True) if path.startswith('technology/')"));
   assert.ok(generator.includes("DIRECTORY_MOBILE_CSS if path.startswith('technology/')"));
   assert.ok(read('downloads/Atlas_Demo_Offline.html').includes('/* Native, script-free reference pages: readable two-column touch navigation on phones.'));
 });
@@ -775,10 +775,10 @@ test('script-free reference pages honor dark OS preference with readable cards a
 test('editorial directories share one responsive primary navigation component', () => {
   const names = ['Discover','What’s New Today','Concept dictionary','Technology profiles','Games','Playbooks','About'];
   const pages = [
-    ['whats-new.html','What’s New Today'], ['about.html','About'],
-    ['technologies.html','Technology profiles'], ['playbooks.html','Playbooks']
+    ['whats-new.html','What’s New Today','page'], ['about.html','About','page'],
+    ['technologies.html','Technology profiles','location'], ['playbooks.html','Playbooks','page']
   ];
-  for (const [path, active] of pages) {
+  for (const [path, active, kind] of pages) {
     const html = read(path);
     assert.match(html, /<link rel="stylesheet" href="site-chrome.css">/);
     const nav = html.match(/<nav class="site-chrome [^"]+" aria-label="AI Updates primary navigation">([\s\S]*?)<\/nav>/);
@@ -786,11 +786,10 @@ test('editorial directories share one responsive primary navigation component', 
     assert.match(nav[1], /class="site-chrome__brand" href="index.html#\/overview"/);
     const primary = nav[1].match(/<div class="site-chrome__links">([\s\S]*?)<\/div>/)?.[1];
     assert.ok(primary, path + ' must retain the seven canonical primary links');
-    const links = [...primary.matchAll(/<a href="[^"]+"(?: aria-current="page")?>([^<]+)<\/a>/g)];
+    const links = [...primary.matchAll(/<a href="[^"]+"(?: aria-current="(?:page|location)")?>([^<]+)<\/a>/g)];
     assert.deepEqual(links.map(link => link[1]), names, path);
-    const selected = nav[1].match(/<a href="[^"]+" aria-current="page">([^<]+)<\/a>/g) || [];
-    assert.equal(selected.length, 1, path);
-    assert.ok(selected[0].includes('>' + active + '</a>'), path);
+    const selected = [...nav[1].matchAll(/<a href="[^"]+" aria-current="(page|location)">([^<]+)<\/a>/g)];
+    assert.deepEqual(selected.map(m => [m[1],m[2]]), [[kind,active]], path);
   }
   const css = read('site-chrome.css');
   assert.match(css, /\.site-chrome__links a\[aria-current=page\]/);
@@ -913,14 +912,16 @@ test('both generated catalog directories share Discover navigation and the nativ
         assert.ok(markup.includes('href="../index.html#/dictionary" aria-current="location">Concept dictionary</a>'),
           'The canonical dictionary parent link stays navigable and current');
       } else {
-        assert.ok(selected[0].endsWith('>' + active + '</a>'), route);
+        assert.ok(markup.includes('href="../index.html#/technologies" aria-current="location">' + active + '</a>'), route);
+        const fullNav = markup === desktopPrimary ? desktop : menus[0][1];
+        assert.equal((fullNav.match(/aria-current=/g) || []).length, 1, route);
       }
     }
     assert.ok(html.includes('THE FRONTIER, IN CONTEXT'), route);
   }
   const termGenerator=read('scripts/build_term_pages.py'), techGenerator=read('scripts/build_seo.py');
   assert.ok(termGenerator.includes("render_directory_nav('../', 'Concept dictionary', canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, page_label=('Concept encyclopedia' if path == 'terms/index.html' else title), topbar_title=('Concept encyclopedia' if path == 'terms/index.html' else title), rail_bottom=(path == 'terms/index.html' or expanded_concept or first_paint_reference), first_paint_context=True, current_kind=\"location\", native_collection=True)"));
-  assert.ok(techGenerator.includes("render_directory_nav(prefix, 'Technology profiles', canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, page_label=('Technology profiles' if path == 'technology/index.html' else article_title), topbar_title=('Technology profiles' if path == 'technology/index.html' else article_title), rail_bottom=True, first_paint_context=True, current_kind=('page' if path == 'technology/index.html' else 'location'), native_collection=True)"));
+  assert.ok(techGenerator.includes("render_directory_nav(prefix, 'Technology profiles', canonical_research=True, mobile_brand=True, native_secondary=True, mobile_secondary=True, page_label=('Technology profiles' if path == 'technology/index.html' else article_title), topbar_title=('Technology profiles' if path == 'technology/index.html' else article_title), rail_bottom=True, first_paint_context=True, current_kind='location', native_collection=True)"));
   assert.ok(read('scripts/site_chrome.py').includes('DIRECTORY_MOBILE_CSS'));
   assert.match(read('site-chrome.css'), /\.site-mobile-chrome__menu a\{[^}]*min-height:44px/);
 });
@@ -948,7 +949,7 @@ test('standalone page families share a build-time navigation source, including c
       'catalog-review.html': ['location', 'What’s New Today'],
       'hardware-review.html': ['location', 'What’s New Today'],
       'games.html': ['page', 'Games'],
-      'technologies.html': ['page', 'Technology profiles'],
+      'technologies.html': ['location', 'Technology profiles'],
       'playbooks.html': ['page', 'Playbooks'],
       'whats-new.html': ['page', 'What’s New Today'],
     }[path];
@@ -1356,8 +1357,9 @@ test('generated reference workspace labels use the selected canonical rail on fi
           'Both native navigation landmarks must identify the dictionary parent only');
         assert.doesNotMatch(html,/href="\.\.\/terms\/index\.html" aria-current=/);
       } else {
-        const current = route.endsWith('/index.html') ? 'page' : 'location';
-        assert.ok(html.includes('href="../index.html#/' + view + '" aria-current="' + current + '">' + label + '</a>'), route);
+        const current = 'href="../index.html#/' + view + '" aria-current="location">' + label + '</a>';
+        assert.equal(html.split(current).length - 1, 2, route + ' identifies the same parent in both navigation landmarks');
+        assert.ok(!html.includes('href="../index.html#/' + view + '" aria-current="page"'), route);
       }
       assert.equal((html.match(/class="site-chrome__links"/g) || []).length, 1, route);
     }

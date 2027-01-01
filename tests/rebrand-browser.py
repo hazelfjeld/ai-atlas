@@ -485,10 +485,17 @@ with sync_playwright() as p:
                 # share the same script-free sibling navigation landmarks.
                 header = page.locator('body > .site-mobile-chrome')
                 is_detail = not route.endswith('/index.html')
-                if route == 'terms/index.html' or is_detail:
-                    active = page.locator('body > .site-chrome .site-chrome__links a[aria-current="location"]')
-                else:
-                    active = page.locator('body > .site-chrome .site-chrome__links a[aria-current="page"]')
+                # Both native directories and detail pages select their parent
+                # hash workspace, never the native article/directory itself.
+                active = page.locator('body > .site-chrome .site-chrome__links a[aria-current="location"]')
+                parent_href = '../index.html#/' + ('dictionary' if route.startswith('terms/') else 'technologies')
+                mobile_active = header.locator('.site-mobile-chrome__menu a[aria-current="location"]')
+                check(f'{route} {width}px {theme} identifies exactly one canonical parent in both rails',
+                      page.locator('body > .site-chrome a[aria-current]').count() == 1
+                      and header.locator('.site-mobile-chrome__menu a[aria-current]').count() == 1
+                      and active.count() == 1 and active.get_attribute('href') == parent_href
+                      and mobile_active.count() == 1 and mobile_active.get_attribute('href') == parent_href
+                      and mobile_active.text_content() == active_label)
                 if route == 'terms/index.html':
                     mobile_active = header.locator('.site-mobile-chrome__menu a[aria-current="location"]')
                     desktop_more = page.locator('body > .site-chrome .site-chrome__more')
