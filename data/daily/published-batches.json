@@ -11286,8 +11286,8 @@
       "source_batch_bytes": 34744,
       "edition_date": "2027-01-01",
       "validation_result": "independent_sha256_receipt_id_archive_url_and_primary_source_review",
-      "status": "pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "cloudflare_http_browser_and_githack_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2027-01-01-v3",
       "accepted_news_ids": [
         "ai-news-river-ai-river-1-base-2026-12-31",
@@ -11340,8 +11340,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2027-01-01T16:33:00Z",
           "note": "Candidate SHA-256 3f70266563b08f444fbf548166668ae165e57aad329f7d76deb2069f84afff50 (35063 UTF-8 bytes); previously verified clock and immutable editions retained."
+        },
+        {
+          "edition": "2027-01-01-v3",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main e16fefdc717311c6437f9058fe88d7363227ddbd passed Cloudflare workflow 53172866699 (production job 164664256157): actual production HTTP on three hostnames and browser verification, 9,827 PASS log entries. GitHack workflow 53172866706 (job 164659039920) passed exact file verification. Independently matched original collector SHA-256 and 34,744 bytes, and January 1 revision 3 SHA-256 and 35,063 bytes. Direct public retrieval unavailable; certification relies on hosted exact-commit checks.",
+          "verified_at": "2027-01-01T18:26:00Z"
         }
-      ]
+      ],
+      "production_verified_at": "2027-01-01T18:26:00Z",
+      "production_verified_revision": 3,
+      "last_verified_at": "2027-01-01T18:26:00Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2027-01-01&revision=3",
+      "production_commit": "e16fefdc717311c6437f9058fe88d7363227ddbd",
+      "production_workflow_run_id": 53172866699,
+      "githack_workflow_run_id": 53172866706,
+      "verification_scope": "Exact main e16fefdc717311c6437f9058fe88d7363227ddbd passed Cloudflare workflow 53172866699 (production job 164664256157): actual production HTTP on three hostnames and browser verification, 9,827 PASS log entries. GitHack workflow 53172866706 (job 164659039920) passed exact file verification. Independently matched original collector SHA-256 and 34,744 bytes, and January 1 revision 3 SHA-256 and 35,063 bytes. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
     }
   ]
 }
