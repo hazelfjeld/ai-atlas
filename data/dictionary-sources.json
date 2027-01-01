@@ -1951,5 +1951,12 @@
     "url": "https://arxiv.org/abs/2612.49109",
     "kind": "Primary research preprint",
     "review_status": "Primary abstract and paper HTML reviewed 2026-12-31; author results not independently replicated."
+  },
+  {
+    "id": "COEVOBENCH-2026",
+    "title": "CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?",
+    "url": "https://arxiv.org/abs/2611.27116",
+    "kind": "Primary research preprint",
+    "review_status": "Primary author abstract reviewed 2027-01-01; results not independently replicated."
   }
 ]

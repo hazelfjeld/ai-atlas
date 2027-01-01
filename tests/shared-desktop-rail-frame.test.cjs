@@ -190,7 +190,9 @@ test('all authored concept guides share first-paint navigation with technology a
       entry.path + ' matches its original stable ID in the integrity manifest');
   }
   const references = Object.entries(manifest).filter(([, entry]) => !entry.expanded);
-  assert.equal(references.length, 1287, 'all original unexpanded concept references remain indexed');
+  const publication = JSON.parse(read('publication.json')), authored = JSON.parse(read('content/term-guides.json'));
+  assert.equal(references.length, publication.published_counts.terms - Object.keys(authored).length, 'all unexpanded concept references remain indexed');
+  for (const [id, entry] of Object.entries(manifest)) assert.equal(entry.expanded, Object.hasOwn(authored, id), id);
   for (const [id, entry] of references) {
     const html = read(entry.path);
     assert.equal((html.match(/class="sidebar-bottom site-chrome__bottom"/g) || []).length, 1,

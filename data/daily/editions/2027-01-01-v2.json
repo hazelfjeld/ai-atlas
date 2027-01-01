@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "edition_date": "2027-01-01",
+  "timezone": "America/Chicago",
+  "published_at": "2027-01-01T12:29:23Z",
+  "coverage": {
+    "start": "2027-01-01T08:30:43Z",
+    "end": "2027-01-01T08:30:43Z",
+    "status": "partial",
+    "sources_checked": [
+      {
+        "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+        "publisher": "Muse Glimmer 1.5",
+        "status": "success",
+        "checked_at": "2027-01-01T08:30:43Z",
+        "method": "First-party release or model card reviewed for the catalog proposal; not a fresh news collection."
+      },
+      {
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        "publisher": "Muse Glimmer 1.5",
+        "status": "success",
+        "checked_at": "2027-01-01T08:30:43Z",
+        "method": "First-party release or model card reviewed for the catalog proposal; not a fresh news collection."
+      },
+      {
+        "url": "https://www.primeintellect.ai/blog/intellect-4",
+        "publisher": "INTELLECT-4",
+        "status": "success",
+        "checked_at": "2027-01-01T08:30:43Z",
+        "method": "First-party release or model card reviewed for the catalog proposal; not a fresh news collection."
+      },
+      {
+        "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+        "publisher": "INTELLECT-4",
+        "status": "success",
+        "checked_at": "2027-01-01T08:30:43Z",
+        "method": "First-party release or model card reviewed for the catalog proposal; not a fresh news collection."
+      },
+      {
+        "url": "https://openai.com/index/perplexity-and-intelligence/",
+        "publisher": "OpenAI",
+        "status": "success",
+        "checked_at": "2027-01-01T12:29:23Z",
+        "method": "Primary commentary or author abstract reviewed for deferred catalog proposal; not a fresh news collection."
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.27116",
+        "publisher": "CoEvoBench research authors",
+        "status": "success",
+        "checked_at": "2027-01-01T12:29:23Z",
+        "method": "Primary commentary or author abstract reviewed for deferred catalog proposal; not a fresh news collection."
+      }
+    ],
+    "sources_failed": [],
+    "note": "Catalog-only publication of deferred proposals. No fresh news collection was performed; the collector cutoff is unchanged."
+  },
+  "tldr": [
+    "Two technology profiles from revision 1 are retained; one new concept and one expanded existing guide are added.",
+    "This catalog-only revision is not a fresh news collection; the collector cutoff is unchanged."
+  ],
+  "news": [],
+  "technologies": [
+    {
+      "id": "TECH-0316",
+      "title": "Muse Glimmer 1.5",
+      "summary": "A 30-billion-parameter dense model that accepts image and video inputs alongside text, with selectable reasoning effort and optional DFlash-2 drafting models.",
+      "category": "technology",
+      "tags": [
+        "Atlas",
+        "AI",
+        "DL",
+        "LLM",
+        "Vision",
+        "Inference",
+        "Agents",
+        "Multimodal"
+      ],
+      "why_it_matters": "Local weight formats and supported inference engines can enable private or disconnected workflows when model files and supporting tools are available on-device. This is not a guarantee of faster or better results than competing models.",
+      "caveat": "All dense weights must be stored, and long contexts and visual inputs add memory overhead. Quantization can change accuracy; agent commands still need explicit authorization and sandboxing.",
+      "review_status": "atlas_new_technology_primary_sources_checked",
+      "release_status": "new_to_atlas_documented_model",
+      "source_url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "publication_date": "2026-12-18",
+      "event_date": "2026-12-18",
+      "discovered_at": "2026-12-20T14:36:41Z",
+      "added_to_atlas_at": "2027-01-01T08:30:43Z",
+      "catalog_path": "technology/TECH-0316-muse-glimmer-1-5.html",
+      "source_record_id": "tech-proposal:meta-muse-glimmer-1.5:2026-12-18"
+    },
+    {
+      "id": "TECH-0317",
+      "title": "INTELLECT-4",
+      "summary": "A text-only 284-billion-total, 13-billion-active mixture-of-experts model post-trained from DeepSeek-V4-Flash for recursive language model workflows. It uses persistent Python execution, tool calls, context compaction and subagent delegation with its intended harness.",
+      "category": "technology",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "DL",
+        "LLM",
+        "Agents",
+        "RL"
+      ],
+      "why_it_matters": "Training and harness are co-designed so the model can use code and external state to handle extended tasks beyond a single prompt. Benefits depend on the harness and the task; reported comparisons are not independently replicated.",
+      "caveat": "All experts still require storage or memory tiers. Recursive calls can multiply inference cost and latency. Generated code and tool access require sandboxing, permission limits and independent result checks.",
+      "review_status": "atlas_new_technology_primary_sources_checked",
+      "release_status": "new_to_atlas_documented_model",
+      "source_url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+      "publication_date": "2026-12-18",
+      "event_date": "2026-12-18",
+      "discovered_at": "2026-12-20T14:36:41Z",
+      "added_to_atlas_at": "2027-01-01T08:30:43Z",
+      "catalog_path": "technology/TECH-0317-intellect-4.html",
+      "source_record_id": "tech-proposal:intellect-4:2026-12-18"
+    }
+  ],
+  "terms": [
+    {
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "LLM",
+        "Evaluation"
+      ],
+      "discovered_at": "2026-11-23T14:45:37.778Z",
+      "added_to_atlas_at": "2027-01-01T12:29:23Z",
+      "id": "MLD-1454",
+      "title": "Model–harness co-evolution",
+      "summary": "Joint, iterative improvement of an agent’s learned model and the execution harness that supplies context, tools and control flow, using evaluation of the paired system to decide further changes.",
+      "why_it_matters": "Separates changes to an agent’s weights from changes to its execution environment and measures their interaction.",
+      "caveat": "An improvement with one harness can disappear with another. Repeated tuning on evaluation feedback can overfit; a successful initial update does not establish sustained recursive improvement.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas_research_concept",
+      "source_url": "https://arxiv.org/abs/2611.27116",
+      "publication_date": "2026-11-20",
+      "catalog_path": "terms/MLD-1454-modelharness-co-evolution.html",
+      "source_record_id": "term-proposal:model-harness-coevolution:2026-11-23"
+    }
+  ],
+  "site_changes": [
+    {
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "LLM",
+        "Evaluation"
+      ],
+      "discovered_at": "2026-11-23T14:45:37.778Z",
+      "added_to_atlas_at": "2027-01-01T12:29:23Z",
+      "id": "guide-update-MLD-0890",
+      "title": "Perplexity — capability monitoring and safety pacing",
+      "summary": "Expanded the existing concept with loss-to-perplexity arithmetic, matched evaluation protocols and the limitations of the proposed safety-pacing application. No duplicate canonical concept.",
+      "review_status": "atlas_existing_guide_primary_source_checked",
+      "release_status": "updated_existing_guide",
+      "source_url": "https://openai.com/index/perplexity-and-intelligence/",
+      "publication_date": "2026-11-22",
+      "catalog_path": "terms/MLD-0890-perplexity.html",
+      "source_record_id": "term-proposal:perplexity-capability-pacing:2026-11-23"
+    }
+  ],
+  "corrections": []
+}
