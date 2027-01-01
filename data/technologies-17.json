@@ -1,0 +1,186 @@
+[
+  {
+    "stages": [
+      "Build",
+      "Inference",
+      "Deploy"
+    ],
+    "alternative_ids": [],
+    "complexity": "Advanced",
+    "initial_release_date": "2026-12-18",
+    "reviewed_on": "2027-01-01",
+    "catalog_added_on": "2027-01-01",
+    "source_revision": "December 18 release and model card; primary sources reviewed 2027-01-01",
+    "evidence_status": "First-party announcement and model card reviewed; reported capabilities not independently reproduced.",
+    "lifecycle": "Released downloadable weights; local runtime availability not tested.",
+    "comparison_basis": "Developer documentation and model card; no independent comparison or benchmark replication.",
+    "id": "TECH-0316",
+    "name": "Muse Glimmer 1.5",
+    "section": "10 · Local and edge AI",
+    "kind": "Dense multimodal language model",
+    "tags": [
+      "AI",
+      "DL",
+      "LLM",
+      "Vision",
+      "Inference",
+      "Agents",
+      "Multimodal"
+    ],
+    "what": "A 30-billion-parameter dense model that accepts image and video inputs alongside text, with selectable reasoning effort and optional DFlash-2 drafting models.",
+    "edge": "Local weight formats and supported inference engines can enable private or disconnected workflows when model files and supporting tools are available on-device. This is not a guarantee of faster or better results than competing models.",
+    "best_for": "Local coding or image-assisted agents. For example, use a local model to explain a screenshot of a failing test and propose a patch in a disposable repository.",
+    "watch_out": "All dense weights must be stored, and long contexts and visual inputs add memory overhead. Quantization can change accuracy; agent commands still need explicit authorization and sandboxing.",
+    "alternatives": [
+      "Muse Glimmer 1.0",
+      "Qwen4-35B-A3B",
+      "Hosted multimodal model"
+    ],
+    "source_url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "keywords": [
+      "dense model",
+      "local agent",
+      "DFlash-2",
+      "INT4",
+      "NVFP4",
+      "reasoning effort",
+      "image video inputs"
+    ],
+    "aliases": [
+      "Muse Glimmer 1.5 30B",
+      "Muse-Glimmer-1.5-30B"
+    ],
+    "access": "Model card lists Apache-2.0; check individual variants and runtime dependencies. No download, hosted price or energy cost verified.",
+    "runtime": "Full precision, INT4 and NVFP4 variants and separate drafters are documented. The publisher estimates 22.1 GiB for INT4 weights plus a 1M-token cache, excluding 2.5–3.5 GiB runtime buffers; actual fit depends on context, vision offload and runtime. NVFP4 is intended for supported newer accelerators.",
+    "concept_ids": [
+      "MLD-0785",
+      "MLD-0973",
+      "MLD-1155",
+      "MLD-1379",
+      "MLD-0210",
+      "MLD-1246"
+    ],
+    "notes": "Meta announcement dated December 18; local execution and benchmark results not reproduced.",
+    "execution": "Dense multimodal autoregressive inference with adjustable reasoning effort and optional speculative drafting.",
+    "test_before_choice": "Use the same local coding and image tasks, context lengths and hardware across precision variants. Track peak device and host memory, time to first token, end-to-end success, and unsafe tool requests.",
+    "primary_sources": [
+      {
+        "title": "Meta release announcement",
+        "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+      },
+      {
+        "title": "Official model card",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+      }
+    ],
+    "concepts": [
+      "Multimodal model",
+      "Quantization",
+      "Speculative decoding",
+      "Agent harness",
+      "Context window",
+      "Tool use"
+    ],
+    "linked_concepts": [
+      "Multimodal model",
+      "Quantization",
+      "Speculative decoding",
+      "Agent harness",
+      "Context window",
+      "Tool use"
+    ]
+  },
+  {
+    "stages": [
+      "Build",
+      "Inference",
+      "Deploy"
+    ],
+    "alternative_ids": [],
+    "complexity": "Advanced",
+    "initial_release_date": "2026-12-18",
+    "reviewed_on": "2027-01-01",
+    "catalog_added_on": "2027-01-01",
+    "source_revision": "December 18 release and model card; primary sources reviewed 2027-01-01",
+    "evidence_status": "First-party announcement and model card reviewed; reported capabilities not independently reproduced.",
+    "lifecycle": "Released downloadable weights; local runtime availability not tested.",
+    "comparison_basis": "Developer documentation and model card; no independent comparison or benchmark replication.",
+    "id": "TECH-0317",
+    "name": "INTELLECT-4",
+    "section": "14 · RAG and agent orchestration",
+    "kind": "Recursive language model for agents",
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "LLM",
+      "Agents",
+      "RL"
+    ],
+    "what": "A text-only 284-billion-total, 13-billion-active mixture-of-experts model post-trained from DeepSeek-V4-Flash for recursive language model workflows. It uses persistent Python execution, tool calls, context compaction and subagent delegation with its intended harness.",
+    "edge": "Training and harness are co-designed so the model can use code and external state to handle extended tasks beyond a single prompt. Benefits depend on the harness and the task; reported comparisons are not independently replicated.",
+    "best_for": "Long-running research and software engineering experiments. For example, use a sandboxed parent agent to partition a large repository audit into independent read-only subtasks and verify their outputs with tests.",
+    "watch_out": "All experts still require storage or memory tiers. Recursive calls can multiply inference cost and latency. Generated code and tool access require sandboxing, permission limits and independent result checks.",
+    "alternatives": [
+      "DeepSeek-V4-Flash",
+      "Conventional tool-call agent",
+      "RLM scaffold on another base model"
+    ],
+    "source_url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+    "keywords": [
+      "RLM",
+      "recursive language model",
+      "Prime Agent",
+      "persistent Python kernel",
+      "subagents",
+      "context compaction",
+      "MXFP8"
+    ],
+    "aliases": [
+      "Prime Intellect INTELLECT-4",
+      "INTELLECT 4"
+    ],
+    "access": "Model card lists MIT; verify base model and harness dependency terms separately. Download and serving not tested.",
+    "runtime": "BF16 and MXFP8 variants are documented. At one byte per parameter, raw 284B weights alone would occupy roughly 284 GB before overhead or cache; multi-device or memory-tier serving is likely. A custom prompt renderer is documented rather than a Jinja template.",
+    "concept_ids": [
+      "MLD-0742",
+      "MLD-1384",
+      "MLD-1379",
+      "MLD-1076",
+      "MLD-0913",
+      "MLD-0210",
+      "MLD-1246"
+    ],
+    "notes": "Prime Intellect release dated December 18; no model execution, price verification or benchmark replication.",
+    "execution": "Sparse autoregressive inference with a recursive code-execution and subagent harness.",
+    "test_before_choice": "Compare the same base and post-trained model on bounded repository tasks with a consistent compute budget. Measure success, number of subcalls, total tokens, elapsed time, memory and sandbox violations.",
+    "primary_sources": [
+      {
+        "title": "Prime Intellect technical announcement",
+        "url": "https://www.primeintellect.ai/blog/intellect-4"
+      },
+      {
+        "title": "Official model card",
+        "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+      }
+    ],
+    "concepts": [
+      "Mixture of experts",
+      "Recursive language model",
+      "Agent harness",
+      "Sandbox",
+      "Post-training",
+      "Context window",
+      "Tool use"
+    ],
+    "linked_concepts": [
+      "Mixture of experts",
+      "Recursive language model",
+      "Agent harness",
+      "Sandbox",
+      "Post-training",
+      "Context window",
+      "Tool use"
+    ]
+  }
+]

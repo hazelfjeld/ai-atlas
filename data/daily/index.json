@@ -1441,9 +1441,17 @@
       "bytes": 41038,
       "sha256": "646500706fff6f9c45b3114477e87a3d117ab7edb6a074c93e062e4611fac412",
       "published_at": "2027-01-01T02:31:00Z"
+    },
+    {
+      "date": "2027-01-01",
+      "revision": 1,
+      "path": "data/daily/editions/2027-01-01-v1.json",
+      "bytes": 5001,
+      "sha256": "c9fd5905682faf8239c91bc8e4f3d0c35c4d28b8d9c06a7ab5bb65f2d4934d30",
+      "published_at": "2027-01-01T08:30:43Z"
     }
   ],
   "last_successful_publish_at": "2027-01-01T05:56:18Z",
-  "status": "edition_revision_5_production_verified",
-  "coverage_note": "2026-12-31 v5: production-verified cumulative edition; two technology profiles added. Original 10 news reports, one material update, prior concept additions and partial collection coverage retained; no collector cutoff advance."
+  "status": "edition_revision_1_pending_production_verification",
+  "coverage_note": "2027-01-01 revision 1 candidate: Catalog-only additions; no new news collection. The previous verified publication clock is preserved until production certification."
 }
