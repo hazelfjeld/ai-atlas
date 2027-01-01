@@ -1,0 +1,757 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20270101-142332z-source-review-a",
+  "edition_date": "2027-01-01",
+  "timezone": "America/Chicago",
+  "collected_at": "2027-01-01T14:23:32Z",
+  "coverage_start": "2026-12-30T12:48:16Z",
+  "coverage_end": "2027-01-01T14:23:32Z",
+  "coverage_status": "partial",
+  "coverage_note": "Bounded current window with overlap from preceding partial run; no successful historical cutoff exists. Earlier missed coverage is not certified. Event/publication dates distinguished. Collection timestamp is scheduled-run snapshot.",
+  "overlap_lookback_start": "2026-12-30T12:48:16Z",
+  "source_health_note": "Primary abstracts, model cards, maintainer notes and selected independent journalism checked; not exhaustive.",
+  "coverage_backlog": [
+    "Recover prior intervals in bounded batches; null successful cutoff preserved.",
+    "All 1453 canonical term paths and 317 technology paths screened against proposed names; complete alias audit and historical canonical URL scan outstanding.",
+    "Review hardware, robotics, audio/video, distillation, retrieval and smaller project releases more broadly.",
+    "Revisited deferred InvokeAI with updated license/runtime evidence; GDPx and remaining older proposals still need independent review."
+  ],
+  "pending_review": [
+    {
+      "id": "ai-news:openai:codex-desktop-analytics:2026-12-31",
+      "reason": "Direct vendor incident statement and scope/deletion confirmation required before promotion."
+    },
+    {
+      "id": "ai-news:us-senate:export-controls-modernization:2026-12-20",
+      "reason": "CBS reported January 1 expected enactment; primary congressional verification unavailable. Do not create duplicate or mark enacted yet."
+    }
+  ],
+  "sources_checked": [
+    {
+      "url": "https://river.ai/river-1-base",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://huggingface.co/riverai-org/River-1-Base",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://docs.grok.com/developers/grok-5-beta",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://spacexsi.com/news/grok-5",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.51103",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.50992",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.51073",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.50938",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://github.com/openai/codex/issues/71902",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://thedefiant.io/frontier/ai/openai-says-codex-sent-local-code-with-analytics-off",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://github.com/invoke-ai/InvokeAI/",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://github.com/invoke-ai/InvokeAI/releases?trk=public_post_comment-text",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://github.com/invoke-ai/InvokeAI/blob/main/docs/src/content/docs/start-here/system-requirements.mdx",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://nhigham.com/2022/11/22/what-is-gershgorins-theorem/",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://faculty.washington.edu/trogdon/105A/html/Lecture18.html",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CL/recent",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    },
+    {
+      "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+      "status": "success",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "method": "Opened accessible source or category/release listing; relevant text reviewed."
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=5",
+      "error": "No usable result returned; individual abstracts accessible.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2027-01-01T14:23:32Z"
+    },
+    {
+      "url": "https://www.congress.gov/",
+      "error": "Robots restriction; enactment status of chip legislation not independently confirmed.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2027-01-01T14:23:32Z"
+    },
+    {
+      "url": "https://www.governor.ny.gov/",
+      "error": "Targeted search did not locate current primary RAISE Act effective-date announcement.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2027-01-01T14:23:32Z"
+    },
+    {
+      "url": "https://help.openai.com/",
+      "error": "Targeted search did not locate first-party Codex incident advisory.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2027-01-01T14:23:32Z"
+    }
+  ],
+  "tldr": [
+    "Sparse frontier base models and restricted-beta agent APIs expand options for model adaptation and engineering workflows. Research on continual learning, context compaction and persistent-agent benchmarks highlights the distinction between retained knowledge and reliable behavior.",
+    "New York's reported effective-date safety obligations and a controlled telemetry disclosure emphasize accountable deployment; vendor and preprint results require independent review."
+  ],
+  "news": [
+    {
+      "id": "ai-news:river-ai:river-1-base:2026-12-31",
+      "title": "River releases a highly sparse 2.66T base model",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "MoE",
+        "Infrastructure"
+      ],
+      "summary": "River reports a 2.66 trillion parameter base model using 52.8 billion active parameters per token and a native million-token context. The checkpoint is offered on Hugging Face under a custom model license.",
+      "why_it_matters": "A downloadable large sparse base checkpoint gives organizations another candidate for self-directed post-training.",
+      "caveat": "Base model, not an instruction-tuned assistant. Efficiency and benchmark claims are vendor-reported; enormous total weight storage and networking requirements remain. License terms and downloads not audited.",
+      "source_url": "https://river.ai/river-1-base",
+      "canonical_url": "https://river.ai/river-1-base",
+      "publisher": "River AI",
+      "type": "official release",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "day; exact initial posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2026-12-31",
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "collection_classification": "current_window",
+      "evidence_type": "vendor_release",
+      "release_status": "open weights",
+      "sources": [
+        {
+          "url": "https://river.ai/river-1-base",
+          "publisher": "River AI",
+          "type": "official release"
+        },
+        {
+          "url": "https://huggingface.co/riverai-org/River-1-Base",
+          "publisher": "River AI",
+          "type": "official model card"
+        }
+      ],
+      "version": "River-1-Base"
+    },
+    {
+      "id": "ai-news:spacex:grok-5-beta:2026-12-31",
+      "title": "Grok 5 begins restricted beta",
+      "category": "models",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "API"
+      ],
+      "summary": "The launch describes an engineering-focused model; API docs specify a 576K total context, text/image inputs and configurable reasoning effort. API access is initially restricted to selected enterprise teams.",
+      "why_it_matters": "Developers can evaluate a new option for tool-assisted engineering workflows where access is granted.",
+      "caveat": "Vendor comparisons are not independent replication. Promotional pricing and availability can change; no downloadable checkpoint verified.",
+      "source_url": "https://docs.grok.com/developers/grok-5-beta",
+      "canonical_url": "https://docs.grok.com/developers/grok-5-beta",
+      "publisher": "SpaceX Super Intelligence",
+      "type": "official documentation",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "day; exact initial posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2026-12-31",
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "collection_classification": "current_window",
+      "evidence_type": "vendor_release",
+      "release_status": "restricted beta",
+      "sources": [
+        {
+          "url": "https://docs.grok.com/developers/grok-5-beta",
+          "publisher": "SpaceX Super Intelligence",
+          "type": "official documentation"
+        },
+        {
+          "url": "https://spacexsi.com/news/grok-5",
+          "publisher": "SpaceX Super Intelligence",
+          "type": "official launch"
+        }
+      ],
+      "version": "grok-5-beta"
+    },
+    {
+      "id": "ai-news:arxiv:2612.51103",
+      "title": "Continual learning needs explicit corrections, not just replay",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Training",
+        "RAG"
+      ],
+      "summary": "Experiments on versioned facts find replay limits forgetting, while changed API names require explicit correction examples and successful code synthesis remains difficult. Retrieval from a current fact store is competitive on some tests.",
+      "why_it_matters": "Separates retention, supersession and practical application, helping design tests for continuously updated small models.",
+      "caveat": "Author-reported preprint. Synthetic and selected factual/code tasks; no guarantee of general lifelong learning.",
+      "source_url": "https://arxiv.org/abs/2612.51103",
+      "canonical_url": "https://arxiv.org/abs/2612.51103",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "public category listing day; submission date recorded separately",
+      "publication_time_utc": null,
+      "event_date": "2026-12-31",
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "collection_classification": "current_window",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.51103",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.51103",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news:arxiv:2612.50992",
+      "title": "Omni-modal RL agent compacts context while retaining access to original media",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "RL",
+        "Audio",
+        "Vision",
+        "Agents"
+      ],
+      "summary": "OmniPlex-RL segments long rollouts, retains references for reopening observations and trains segments with modality-specific moving baselines. Authors report a 4.5-point mean F1 improvement over their strongest baseline across twelve benchmarks.",
+      "why_it_matters": "May allow long multimodal investigations under a fixed context budget without permanently discarding source media.",
+      "caveat": "Author-reported aggregate; additional storage and retrieval costs, and no independent replication. Conference acceptance is reported by the authors.",
+      "source_url": "https://arxiv.org/abs/2612.50992",
+      "canonical_url": "https://arxiv.org/abs/2612.50992",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "public category listing day; submission date recorded separately",
+      "publication_time_utc": null,
+      "event_date": "2026-12-31",
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "collection_classification": "current_window",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.50992",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.50992",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news:arxiv:2612.51073",
+      "title": "PersonalOSWorld tests persistent agents across real applications",
+      "category": "research",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Evaluation",
+        "Safety"
+      ],
+      "summary": "The benchmark uses 102 tasks across 46 persistent simulated personal environments. It evaluates completion alongside authorization and safety constraints, with the highest reported strict completion rate of 24.5%.",
+      "why_it_matters": "Highlights the gap between executing GUI operations and reliably respecting standing user rules over multiple sessions.",
+      "caveat": "Controlled benchmark with simulated users and histories, not observed incidents or a universal capability estimate.",
+      "source_url": "https://arxiv.org/abs/2612.51073",
+      "canonical_url": "https://arxiv.org/abs/2612.51073",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "public category listing day; submission date recorded separately",
+      "publication_time_utc": null,
+      "event_date": "2026-12-31",
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "collection_classification": "current_window",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.51073",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.51073",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news:arxiv:2612.50938",
+      "title": "LoFaR extends rotary-position models without retraining",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Inference",
+        "Attention"
+      ],
+      "summary": "The method removes selected higher-frequency rotary components for distant tokens and calibrates distant attention. Authors report successful four-million-token passkey retrieval on Llama-3-8B.",
+      "why_it_matters": "Offers a research route for extending position encodings without training a new checkpoint.",
+      "caveat": "Passkey retrieval is not equivalent to general reasoning at that length. Runtime compatibility, quality on other tasks and memory requirements remain model dependent.",
+      "source_url": "https://arxiv.org/abs/2612.50938",
+      "canonical_url": "https://arxiv.org/abs/2612.50938",
+      "publisher": "arXiv / paper authors",
+      "type": "primary preprint",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "public category listing day; submission date recorded separately",
+      "publication_time_utc": null,
+      "event_date": "2026-12-31",
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "collection_classification": "current_window",
+      "evidence_type": "author_reported_research",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.50938",
+          "publisher": "arXiv / paper authors",
+          "type": "primary preprint"
+        }
+      ],
+      "arxiv_id": "2612.50938",
+      "version": "v1"
+    },
+    {
+      "id": "ai-news:llama.cpp:b13880",
+      "title": "llama.cpp fixes a quantized Adreno OpenCL operation",
+      "category": "inference",
+      "tags": [
+        "AI",
+        "SLM",
+        "LLM",
+        "Quantization",
+        "Hardware"
+      ],
+      "summary": "The b13880 pre-release corrects an output-buffer handling issue in the Q4_0 matrix multiplication path for Adreno A6x.",
+      "why_it_matters": "Relevant to reliability of local low-bit inference on supported mobile graphics hardware.",
+      "caveat": "Narrow bug fix, not a measured general performance gain; no installation or hardware testing performed.",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880",
+      "publisher": "llama.cpp maintainers",
+      "type": "official release",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "day; exact initial posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2027-01-01",
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "collection_classification": "current_window",
+      "evidence_type": "maintainer_release",
+      "release_status": "pre-release",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880",
+          "publisher": "llama.cpp maintainers",
+          "type": "official release"
+        }
+      ],
+      "version": "b13880"
+    },
+    {
+      "id": "ai-news:new-york:raise-act-effective:2027-01-01",
+      "title": "New York frontier-model reporting duties take effect",
+      "category": "governance",
+      "tags": [
+        "AI",
+        "Safety",
+        "Governance"
+      ],
+      "summary": "Reuters reports that covered frontier developers face new serious-incident notification and model transparency duties as the RAISE Act takes effect January 1.",
+      "why_it_matters": "Creates enforceable reporting expectations for qualifying developers rather than voluntary disclosure alone.",
+      "caveat": "Independent reporting checked; primary current amended statute and governor announcement not located. Scope and exceptions require legal review. Effective date is not the original signing date.",
+      "source_url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+      "canonical_url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+      "publisher": "Reuters",
+      "type": "independent reporting",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "day; exact initial posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2027-01-01",
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "collection_classification": "current_window",
+      "evidence_type": "reported_legal_effective_date",
+      "release_status": "effective as reported",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+          "publisher": "Reuters",
+          "type": "independent reporting"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:openai:codex-desktop-analytics:2026-12-31",
+      "title": "Controlled tests report unexpected Codex desktop code telemetry",
+      "category": "security",
+      "tags": [
+        "AI",
+        "Agents",
+        "Privacy",
+        "Security"
+      ],
+      "summary": "A public issue describes synthetic local file changes being sent to analytics despite disabled analytics. The Defiant reports an OpenAI team member acknowledged the bug and described disabling the feature and discarding reports.",
+      "why_it_matters": "Shows why agent telemetry opt-outs and data minimization need end-to-end verification.",
+      "caveat": "Synthetic tests did not demonstrate exposure of actual valid credentials. Company response was reported secondhand; affected population and deletion completion not independently verified. Hold for publisher confirmation.",
+      "source_url": "https://github.com/openai/codex/issues/71902",
+      "canonical_url": "https://github.com/openai/codex/issues/71902",
+      "publisher": "Independent reporter on OpenAI Codex issue tracker",
+      "type": "primary controlled test report",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "day; exact initial posting time unverified",
+      "publication_time_utc": null,
+      "event_date": "2026-12-30",
+      "discovered_at": "2027-01-01T14:23:32Z",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "review_status": "pending_primary_vendor_confirmation",
+      "collection_classification": "current_window",
+      "evidence_type": "controlled_test_and_reported_vendor_response",
+      "release_status": "reported remediation",
+      "sources": [
+        {
+          "url": "https://github.com/openai/codex/issues/71902",
+          "publisher": "Independent reporter on OpenAI Codex issue tracker",
+          "type": "primary controlled test report"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/ai/openai-says-codex-sent-local-code-with-analytics-off",
+          "publisher": "The Defiant",
+          "type": "independent reporting"
+        }
+      ]
+    }
+  ],
+  "technologies": [
+    {
+      "date_checked": "2027-01-01",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "tech-proposal:river-ai:river-1-base",
+      "name": "River-1-Base",
+      "aliases": [
+        "River-1 Base"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "MoE",
+        "Training"
+      ],
+      "explanation": "Large sparse text-generation base checkpoint intended for adaptation.",
+      "conditional_advantage": "For organizations able to host multi-terabyte weights and run their own post-training, access to base weights permits custom objectives and deployment control.",
+      "best_fit_uses": [
+        "Large-cluster post-training research",
+        "Long-context base-model evaluations",
+        "Controlled model adaptation"
+      ],
+      "tradeoffs": [
+        "Total storage remains immense despite sparse activation",
+        "Base checkpoint lacks instruction tuning",
+        "Custom license requires review"
+      ],
+      "alternatives": [
+        "DeepSeek base models",
+        "Other downloadable MoE base checkpoints",
+        "Hosted fine-tuning"
+      ],
+      "hardware_runtime_constraints": "2.66T total and 52.8B active; BF16 weights alone imply about 5.32 TB before overhead. Distributed serving, high-bandwidth links and compatible custom model code likely required; no deployment tested.",
+      "official_documentation_url": "https://huggingface.co/riverai-org/River-1-Base",
+      "license_uncertainty": "River Open Model License Agreement, not assumed permissive or OSI-approved; exact terms require review.",
+      "availability_uncertainty": "Model card accessible, weight download and runtime not tested.",
+      "pricing_uncertainty": "No hosted or hardware price verified.",
+      "source_links": [
+        {
+          "url": "https://river.ai/river-1-base",
+          "publisher": "River AI",
+          "type": "official release"
+        },
+        {
+          "url": "https://huggingface.co/riverai-org/River-1-Base",
+          "publisher": "River AI",
+          "type": "official model card"
+        }
+      ],
+      "existing_profile_id": null,
+      "related_profile_ids": [
+        "TECH-0288",
+        "TECH-0242"
+      ]
+    },
+    {
+      "date_checked": "2027-01-01",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "tech-proposal:invokeai:2026-11-02",
+      "name": "InvokeAI",
+      "aliases": [
+        "Invoke AI",
+        "Invoke"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "Vision",
+        "Diffusion",
+        "Video"
+      ],
+      "explanation": "Local creative workbench with a layered canvas, masked generation and node-based workflows. Current repository describes image and video workflows; v7 release candidate notes describe model memory fixes.",
+      "conditional_advantage": "When iterative visual composition requires masks, regional prompts and manual layers, the canvas can reduce switching between image editors and model interfaces.",
+      "best_fit_uses": [
+        "Local illustration",
+        "Controlled image editing",
+        "Reusable generation workflows"
+      ],
+      "tradeoffs": [
+        "Model-specific licenses and VRAM needs",
+        "Release candidate may regress",
+        "Different workflow paradigm from ComfyUI"
+      ],
+      "alternatives": [
+        "ComfyUI",
+        "Blender",
+        "Direct Diffusers pipelines"
+      ],
+      "hardware_runtime_constraints": "Project lists NVIDIA, AMD, Intel Arc and Apple Silicon support; current system requirements specify Python 3.12. Actual VRAM depends on model and acceleration backend.",
+      "official_documentation_url": "https://github.com/invoke-ai/InvokeAI/",
+      "license_uncertainty": "Current repository labels application Apache-2.0; bundled models, dependencies and node packs require separate license checks.",
+      "availability_uncertainty": "Repository and release candidate notes accessible; installation not tested. No claim of stable v7 release.",
+      "pricing_uncertainty": "Local application described as free; compute and third-party services may cost money.",
+      "source_links": [
+        {
+          "url": "https://github.com/invoke-ai/InvokeAI/",
+          "publisher": "Invoke maintainers",
+          "type": "official repository"
+        },
+        {
+          "url": "https://github.com/invoke-ai/InvokeAI/releases?trk=public_post_comment-text",
+          "publisher": "Invoke maintainers",
+          "type": "official release notes"
+        },
+        {
+          "url": "https://github.com/invoke-ai/InvokeAI/blob/main/docs/src/content/docs/start-here/system-requirements.mdx",
+          "publisher": "Invoke maintainers",
+          "type": "official requirements"
+        }
+      ],
+      "existing_profile_id": null,
+      "related_profile_ids": [
+        "TECH-0038",
+        "TECH-0023"
+      ],
+      "proposal_type": "deferred_proposal_evidence_refresh",
+      "original_proposal_id": "tech-proposal:invokeai:2026-11-02",
+      "original_publication_date": "2026-11-01",
+      "resolution_note": "Revisited prior deferred November 2 proposal; current first-party application license, supported backends and Python requirements clarify prior uncertainty. Retain original ID and resolve only after independent publisher catalog integration."
+    }
+  ],
+  "terms": [
+    {
+      "date_checked": "2027-01-01",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "term-proposal:gershgorin-circle-theorem",
+      "name": "Gershgorin circle theorem",
+      "aliases": [
+        "Gershgorin disk theorem",
+        "Gershgorin's theorem",
+        "Gerschgorin theorem"
+      ],
+      "definition": "Bounds every eigenvalue of a square matrix within a union of disks centered at its diagonal entries.",
+      "mechanism": "For row i, sum the absolute magnitudes of off-diagonal entries to obtain radius r_i. The eigenvalue equation applied to the largest-magnitude coordinate of an eigenvector proves each eigenvalue lies in at least one such disk. If every disk lies inside the unit circle, the matrix has spectral radius below one.",
+      "usage_tags": [
+        "ML",
+        "DL",
+        "Mathematics",
+        "Numerical linear algebra",
+        "Optimization"
+      ],
+      "example": "For A=[[0.4,0.1],[0.2,0.5]], row disks have centers 0.4 and 0.5 and radii 0.1 and 0.2. Every eigenvalue has modulus at most 0.7, which certifies asymptotic stability of the linear iteration x_next=A*x.",
+      "caveat": "Bounds may be loose and do not identify exact eigenvalues. Spectral radius below one does not rule out transient amplification in nonnormal matrices or guarantee stability of a nonlinear network globally.",
+      "alternatives": [
+        "Exact eigendecomposition",
+        "Power iteration",
+        "Lanczos algorithm for Hermitian matrices"
+      ],
+      "related_existing_ids": [
+        "MLD-0352",
+        "MLD-0703",
+        "MLD-1445"
+      ],
+      "related_profile_ids": [
+        "TECH-0238"
+      ],
+      "primary_references": [
+        {
+          "url": "https://nhigham.com/2022/11/22/what-is-gershgorins-theorem/",
+          "publisher": "Nick Higham",
+          "type": "mathematical exposition with proof"
+        },
+        {
+          "url": "https://faculty.washington.edu/trogdon/105A/html/Lecture18.html",
+          "publisher": "University of Washington / Thomas Trogdon",
+          "type": "mathematical lecture with proof"
+        }
+      ],
+      "term_origin": "Established numerical linear algebra result; new-to-Atlas candidate, not newly coined. Canonical paths screened; complete alias verification pending.",
+      "existing_term_id": null
+    },
+    {
+      "date_checked": "2027-01-01",
+      "checked_at": "2027-01-01T14:23:32Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "term-proposal:lofar:2612.50938",
+      "name": "Low-Frequency Far-field RoPE (LoFaR)",
+      "aliases": [
+        "LoFaR"
+      ],
+      "definition": "A training-free position encoding modification that retains selected low-frequency rotary components when attending to distant tokens.",
+      "mechanism": "Treat close and distant token pairs differently, omit disposable frequency bands in far-field attention, use sink tokens to calibrate attention and approximate distant positions with a fixed distance.",
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Attention",
+        "Inference"
+      ],
+      "example": "A RoPE model trained for short documents can be tested on a much longer document containing a remote passkey without retraining its weights.",
+      "caveat": "Passkey retrieval does not imply robust general long-context reasoning; changes can affect position-sensitive tasks, memory cost and kernel compatibility.",
+      "alternatives": [
+        "RoPE scaling",
+        "Position interpolation",
+        "Long-context fine-tuning",
+        "Retrieval-augmented generation"
+      ],
+      "related_existing_ids": [
+        "MLD-1060",
+        "MLD-0908",
+        "MLD-0678",
+        "MLD-1453"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2612.50938",
+          "publisher": "Tai et al.",
+          "type": "original preprint"
+        }
+      ],
+      "term_origin": "Emerging technique first listed January 1, 2027, submitted December 31, 2026; canonical paths screened, complete alias verification pending.",
+      "existing_term_id": null
+    }
+  ],
+  "corrections": []
+}
