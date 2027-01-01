@@ -439,7 +439,7 @@ body > .site-mobile-chrome:not([data-page-label]):has(+ .site-chrome .site-chrom
  :root:not([data-theme="light"]){--atlas-card-surface:#222D27;--atlas-card-line:#3B4A40}
 }
 :is(.term-shell > .profile-section,
-    .term-shell > .detail-block:not(.caveat),
+    .term-shell > .detail-block:not(.caveat):not(.reference-directory-section),
     .playbook-shell .playbook,
     .tech-shell .tech-card,
     .shell:has(> .site-chrome.nav) article.card,
@@ -2997,3 +2997,23 @@ form.atlas-shared-search-form > .site-mobile-chrome__search-icon{
   form.atlas-shared-search-form > .site-mobile-chrome__search-icon{font-size:20px}
 }
 /* atlas-shared-live-search-chrome:end */
+
+/* atlas-shared-reference-directory-links:begin */
+/* Both title-only indexes use the same native list of full-width links.
+   Preserve alphabetical DOM order, compact reading density and direct routes. */
+.term-shell > section.detail-block.reference-directory-section:has(> ul.reference-grid){
+  padding:0;border:0;background:transparent;
+}
+.term-shell .reference-grid{
+  list-style:none;margin:0;padding:0;gap:8px;
+}
+.term-shell .reference-grid > li{
+  margin:0;min-width:0;display:flex;
+}
+.term-shell .reference-grid > li > a{
+  box-sizing:border-box;display:flex;align-items:center;width:100%;min-height:44px;
+  padding:9px 12px;overflow-wrap:anywhere;font-size:14px;line-height:1.4;
+  background:var(--atlas-card-surface);border-color:var(--atlas-card-line);
+}
+.term-shell .reference-grid > li > a:is(:hover,:focus-visible){border-color:var(--atlas-card-interactive-line)}
+/* atlas-shared-reference-directory-links:end */

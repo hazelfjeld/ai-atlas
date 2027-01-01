@@ -314,6 +314,17 @@ def native_directory_article_skip(body, path, *, native_concept_article=False):
         assert body.startswith(heading), 'Directory must start with the article heading: ' + path
     return body.replace(heading, '<header class="hero" id="main" tabindex="-1">', 1), ''
 
+def render_reference_grid(items, label):
+    """Render title-only catalog links as the same native list/grid on both indexes.
+
+    Keep list semantics, DOM order and real detail URLs without requiring scripts.
+    Dated news and related-concept prose lists deliberately use their own layout.
+    """
+    return ('<ul class="reference-grid" role="list" aria-label="' + escape(label) + '">'
+            + ''.join('<li><a href="' + escape(href) + '">' + escape(title) + '</a></li>'
+                      for href, title in items) + '</ul>')
+
+
 def render_directory_hero(eyebrow, title, summary, *, lead=False):
     """One Discover-style heading component for both A-Z reference directories.
 
