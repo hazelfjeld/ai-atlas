@@ -11368,8 +11368,8 @@
       "source_batch_id": "atlas-daily-20270101-142332z-source-review-a",
       "batch_id": "catalog-publication-20270101-gershgorin-lofar",
       "validation_result": "independent_sha256_canonical_alias_screen_primary_source_review",
-      "status": "pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "cloudflare_http_browser_and_githack_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2027-01-01-v4",
       "resolved_catalog_proposal_ids": [
         "term-proposal:gershgorin-circle-theorem",
@@ -11403,8 +11403,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2027-01-01T17:30:14Z",
           "note": "Candidate SHA-256 525f44b96622a8afdeaeb4b82050e57b2fc8fe3e9204ac5aca3a88195e7ad6eb (37535 UTF-8 bytes); previous immutable editions and verified clock retained."
+        },
+        {
+          "edition": "2027-01-01-v4",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 50abc3d2729562108ba6daaea97b4b9a3cdf72c3 passed Cloudflare workflow 53195582747 (production job 164738461053): actual production HTTP on three hostnames and browser verification, 9,827 PASS log entries, including newest immutable archive permalink render and accessible link names. GitHack workflow 53195582639 (job 164730834553) verified the exact revision 4 edition and both new term pages. Independently matched pinned and current collector SHA-256 and 34,744 UTF-8 bytes, and January 1 revision 4 SHA-256 and 37,535 bytes. Direct public retrieval unavailable or stale; certification relies on hosted exact-commit checks.",
+          "verified_at": "2027-01-01T21:30:01Z"
         }
-      ]
+      ],
+      "production_verified_at": "2027-01-01T21:30:01Z",
+      "production_verified_revision": 4,
+      "last_verified_at": "2027-01-01T21:30:01Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2027-01-01&revision=4",
+      "production_commit": "50abc3d2729562108ba6daaea97b4b9a3cdf72c3",
+      "production_workflow_run_id": 53195582747,
+      "githack_workflow_run_id": 53195582639,
+      "verification_scope": "Exact main 50abc3d2729562108ba6daaea97b4b9a3cdf72c3 passed Cloudflare workflow 53195582747 (production job 164738461053): actual production HTTP on three hostnames and browser verification, 9,827 PASS log entries, including newest immutable archive permalink render and accessible link names. GitHack workflow 53195582639 (job 164730834553) verified the exact revision 4 edition and both new term pages. Independently matched pinned and current collector SHA-256 and 34,744 UTF-8 bytes, and January 1 revision 4 SHA-256 and 37,535 bytes. Direct public retrieval unavailable or stale; certification relies on hosted exact-commit checks."
     }
   ]
 }
