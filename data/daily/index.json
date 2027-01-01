@@ -1459,7 +1459,7 @@
       "published_at": "2027-01-01T12:29:23Z"
     }
   ],
-  "last_successful_publish_at": "2027-01-01T11:00:34Z",
-  "status": "edition_revision_2_pending_production_verification",
-  "coverage_note": "2027-01-01 v2: catalog-only candidate; no fresh news collection; previous verified publication clock retained."
+  "last_successful_publish_at": "2027-01-01T15:06:29Z",
+  "status": "edition_revision_2_production_verified",
+  "coverage_note": "2027-01-01 v2: production-verified catalog-only additions of one concept and one expanded guide, retaining two technology profiles; no fresh news collection and no collector cutoff advance. December 31 remains the most recent verified news-bearing edition."
 }

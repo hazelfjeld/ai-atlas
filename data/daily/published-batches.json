@@ -11224,8 +11224,8 @@
       "source_batch_id": "atlas-daily-20261123-20261123t20261123t144537778z-source-review-a",
       "batch_id": "catalog-publication-20270101-perplexity-coevolution",
       "validation_result": "independent_sha256_canonical_alias_screen_primary_source_review",
-      "status": "pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "cloudflare_http_browser_and_githack_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2027-01-01-v2",
       "resolved_catalog_proposal_ids": [
         "term-proposal:perplexity-capability-pacing:2026-11-23",
@@ -11260,8 +11260,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2027-01-01T12:29:23Z",
           "note": "Candidate SHA-256 d41cc6cc0586ef813f1602f840e7907591a9401d913a737ff2a2e94855d5a424 (7806 UTF-8 bytes); previous immutable editions and verified clock retained."
+        },
+        {
+          "edition": "2027-01-01-v2",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main f5e726ed08fcd8896f250bd2bd2fd3205ca86ee7 passed Cloudflare workflow 53151591122 (production job 164597736139): actual production HTTP and browser verification, 9,829 PASS log entries including newest immutable edition accessible link names and cross-page mobile navigation. GitHack workflow 53151591043 (job 164591920153) passed exact file verification. Independently matched pinned original collector SHA-256 and 49,126 bytes, and January 1 revision 2 SHA-256 and 7,806 bytes. Direct public retrieval unavailable; certification relies on hosted exact-commit checks.",
+          "verified_at": "2027-01-01T15:06:29Z"
         }
-      ]
+      ],
+      "production_verified_at": "2027-01-01T15:06:29Z",
+      "production_verified_revision": 2,
+      "last_verified_at": "2027-01-01T15:06:29Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2027-01-01&revision=2",
+      "production_commit": "f5e726ed08fcd8896f250bd2bd2fd3205ca86ee7",
+      "production_workflow_run_id": 53151591122,
+      "githack_workflow_run_id": 53151591043,
+      "verification_scope": "Exact main f5e726ed08fcd8896f250bd2bd2fd3205ca86ee7 passed Cloudflare workflow 53151591122 (production job 164597736139): actual production HTTP and browser verification, 9,829 PASS log entries including newest immutable edition accessible link names and cross-page mobile navigation. GitHack workflow 53151591043 (job 164591920153) passed exact file verification. Independently matched pinned original collector SHA-256 and 49,126 bytes, and January 1 revision 2 SHA-256 and 7,806 bytes. Direct public retrieval unavailable; certification relies on hosted exact-commit checks."
     }
   ]
 }
