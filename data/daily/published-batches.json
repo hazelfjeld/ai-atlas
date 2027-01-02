@@ -11618,8 +11618,8 @@
       "source_batch_id": "atlas-daily-20261110-20261110141757944-a",
       "batch_id": "catalog-publication-20270102-shibboleth-trap",
       "validation_result": "independent_sha256_canonical_alias_screen_primary_source_review",
-      "status": "pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "cloudflare_http_browser_and_githack_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2027-01-02-v2",
       "resolved_catalog_proposal_ids": [
         "term-proposal:shibboleth-trap:2026-11-10"
@@ -11651,8 +11651,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2027-01-02T10:29:38Z",
           "note": "Candidate 2270010ff21be51dcc8201e75ac457bf46ea57b88c9677b1528d08141763cf71; prior immutable editions and verified clock retained."
+        },
+        {
+          "edition": "2027-01-02-v2",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main fccfbcf0acf06af9bcbf221a5c47b3348dcab236 passed Cloudflare workflow 53291019802 (production job 165040191640, actual production assets, caching, navigation, Quiz and Match) and GitHack workflow 53291019727 (job 165035402349). Independently matched pinned and current November 10 collector SHA-256 and 32,020 UTF-8 bytes, and January 2 revision 2 SHA-256 and 5,422 bytes. Public encyclopedia listed 1,460 terms and the Shibboleth trap detail page was retrieved; exact dated archive direct retrieval unavailable, verified via hosted checks.",
+          "verified_at": "2027-01-02T12:04:20Z"
         }
-      ]
+      ],
+      "production_verified_at": "2027-01-02T12:04:20Z",
+      "production_verified_revision": 2,
+      "last_verified_at": "2027-01-02T12:04:20Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2027-01-02&revision=2",
+      "production_commit": "fccfbcf0acf06af9bcbf221a5c47b3348dcab236",
+      "production_workflow_run_id": 53291019802,
+      "githack_workflow_run_id": 53291019727,
+      "verification_scope": "Exact main fccfbcf0acf06af9bcbf221a5c47b3348dcab236 passed Cloudflare workflow 53291019802 (production job 165040191640, actual production assets, caching, navigation, Quiz and Match) and GitHack workflow 53291019727 (job 165035402349). Independently matched pinned and current November 10 collector SHA-256 and 32,020 UTF-8 bytes, and January 2 revision 2 SHA-256 and 5,422 bytes. Public encyclopedia listed 1,460 terms and the Shibboleth trap detail page was retrieved; exact dated archive direct retrieval unavailable, verified via hosted checks."
     }
   ]
 }
