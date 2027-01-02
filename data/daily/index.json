@@ -1517,5 +1517,5 @@
   ],
   "last_successful_publish_at": "2027-01-02T16:29:38Z",
   "status": "edition_revision_3_production_verified",
-  "coverage_note": "2027-01-02 v3: nine source-reviewed reports with partial coverage, retaining two verified catalog-only additions. Exact hosted production HTTP/browser and GitHack verification passed; no successful collector cutoff advance."
+  "coverage_note": "2027-01-02 v3: nine source-reviewed reports with partial coverage, retaining two verified catalog-only additions. Production-verified by exact hosted HTTP/browser and GitHack checks; no successful collector cutoff advance."
 }
