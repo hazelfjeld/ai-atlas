@@ -7909,5 +7909,41 @@
         "https://arxiv.org/abs/2611.12386"
       ]
     ]
+  },
+  "MLD-1461": {
+    "reviewed_on": "2027-01-02",
+    "prerequisites": [
+      "MLD-0195",
+      "MLD-0357",
+      "MLD-1023"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "An encoder maps an observed cellular context, such as an RNA-expression profile, to a state representation z. A conditional predictor estimates a molecular readout from the sequence x and z together, rather than from x alone. The same sequence can thus yield different predictions under different cellular conditions. AlphaGenome 2 is an example of conditioning throughout the prediction architecture."
+      ],
+      [
+        "When and why to use it",
+        "Use it when biological context materially affects the target: cell-type-specific regulatory activity, expression effects of genetic variants, or prioritization of context-sensitive follow-up experiments. A fixed average across tissues can conceal changes restricted to one cell state."
+      ],
+      [
+        "Worked example",
+        "Consider the same variant in resting and activated T cells. Encode each state and compare the predicted readout for reference and alternate DNA separately within each state. The resulting two predicted variant effects can help prioritize experiments. This is an illustrative workflow, not a clinical or experimental result."
+      ],
+      [
+        "Relationship to other methods",
+        "Conditioning is the general mechanism of supplying contextual information; representation learning supplies the state vector. Cross-modality imputation predicts unmeasured readouts and can use cell-state conditioning, but the two concepts are not synonyms."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Cell measurements can be noisy and state labels may confound treatment, donor or batch effects. Evaluate both sequence and cell-state generalization, include relevant baselines, and use independent biological validation. Predictions do not establish causal or clinical effects."
+      ]
+    ],
+    "citations": [
+      [
+        "Google DeepMind: AlphaGenome 2 (November 11, 2026)",
+        "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
+      ]
+    ]
   }
 }

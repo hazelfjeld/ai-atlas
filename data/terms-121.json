@@ -1,0 +1,48 @@
+[
+  {
+    "id": "MLD-1461",
+    "term": "Cell-state conditioning",
+    "aliases": [
+      "Cell-type-conditioned prediction",
+      "Biological-state-conditioned prediction"
+    ],
+    "definition": "Providing a representation of a cell type or biological state alongside molecular inputs so a machine-learning model predicts molecular activity for that specific cellular context.",
+    "topic": "Scientific machine learning",
+    "example": "Compare predicted gene-expression effects of the same DNA variant using embeddings of resting and activated immune T cells.",
+    "caveat": "Conditioning changes a prediction, not necessarily the actual biological effect. New cell states can be poorly represented; assess held-out states and validate with experiments.",
+    "tags": [
+      "AI",
+      "ML",
+      "DL",
+      "Genomics",
+      "Conditioning"
+    ],
+    "stages": [
+      "Training",
+      "Inference",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0195",
+      "MLD-0357",
+      "MLD-1023",
+      "MLD-1387",
+      "MLD-0326",
+      "MLD-0153"
+    ],
+    "reference_url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+    "source_ids": [
+      "ALPHAGENOME2-2026-IMPUTATION"
+    ],
+    "level": "Intermediate",
+    "notes": "The November 11, 2026 AlphaGenome 2 first-party research announcement describes conditioning on a target tissue, cell type or state. This is an existing modeling pattern applied to molecular predictions, not a newly coined universal algorithm. No independent experimental replication by Atlas.",
+    "related": [
+      "Conditioning",
+      "Embedding",
+      "Representation learning",
+      "Cross-modality imputation",
+      "Distribution shift",
+      "Causal inference"
+    ]
+  }
+]

@@ -1513,9 +1513,17 @@
       "bytes": 33220,
       "sha256": "1b0b648edb6a6e38675fe211920fa9cffe40cff1d95273e7a04311da664f8636",
       "published_at": "2027-01-02T14:26:44Z"
+    },
+    {
+      "date": "2027-01-02",
+      "revision": 4,
+      "published_at": "2027-01-02T16:35:00Z",
+      "path": "data/daily/editions/2027-01-02-v4.json",
+      "bytes": 34715,
+      "sha256": "fe3491ce0ae4b5c7b41c8a4973b500ae9907008561cea9f66167dc06eb0c3f77"
     }
   ],
   "last_successful_publish_at": "2027-01-02T16:29:38Z",
-  "status": "edition_revision_3_production_verified",
-  "coverage_note": "2027-01-02 v3: nine source-reviewed reports with partial coverage, retaining two verified catalog-only additions. Production-verified by exact hosted HTTP/browser and GitHack checks; no successful collector cutoff advance."
+  "status": "edition_revision_4_pending_production_verification",
+  "coverage_note": "2027-01-02 v4: cumulative catalog-only addition of cell-state conditioning; nine reviewed reports, earlier catalog entries and original coverage window retained. Pending exact production verification; no collector cutoff advance."
 }
