@@ -150,10 +150,10 @@ def main():
                          key=lambda i: (dates[i], i), reverse=True)
         title = f'New concepts in the last month ({len(monthly)})'
         recent = f'<p>30 days ending on the latest cataloged addition in this build: {start.isoformat()} – {latest.isoformat()}, newest first. These are additions to AI Updates, not necessarily newly invented concepts.</p>'
-        recent += '<ul>' + ''.join(f'<li><a href="{e(Path(term_path(by_id[i])).name)}">{e(by_id[i]["term"])}</a> · <time datetime="{dates[i].isoformat()}">{dates[i].isoformat()}</time></li>' for i in monthly) + '</ul>'
+        recent += render_reference_grid(((Path(term_path(by_id[i])).name, by_id[i]['term'], dates[i].isoformat()) for i in monthly), 'Recent concept additions', dated=True)
     else:
         title, recent = 'Recent concept additions', '<p>No dated catalog additions have been recorded yet.</p>'
-    intro += section(title, recent).replace('<section class="detail-block ">', '<section class="detail-block " id="recent-concepts">', 1)
+    intro += section(title, recent, 'reference-directory-section').replace('<section class="detail-block reference-directory-section">', '<section class="detail-block reference-directory-section" id="recent-concepts">', 1)
     def directory_links(ids, label):
         return render_reference_grid(((Path(term_path(by_id[i])).name, by_id[i]['term']) for i in ids), label)
     intro += section('Start with an expanded guide', directory_links(guides, 'Expanded guides'), 'reference-directory-section')

@@ -25,7 +25,16 @@ test('native A–Z directories share semantic full-width links without changing 
  const byId=new Map(terms.map(r=>[r.id,r]));
  assert.deepEqual(links(read('terms/index.html'),'Expanded guides'),Object.keys(JSON.parse(read('content/term-guides.json'))).map(id=>path.basename(C.termPath(byId.get(id)))));
  const recent=read('terms/index.html').split('id="recent-concepts">')[1].split('</section>')[0];
- assert.ok(recent.includes('<time datetime='));assert.ok(!recent.includes('reference-grid'));
+ assert.ok(recent.includes('class="reference-grid" role="list" aria-label="Recent concept additions"'));
+ const recentList=recent.split('<ul class="reference-grid" role="list" aria-label="Recent concept additions">')[1].split('</ul>')[0];
+ const dated=[...recentList.matchAll(/<li><a href="([^"]+)"><span>[^<]* · <time datetime="(\d{4}-\d{2}-\d{2})">\2<\/time><\/span><\/a><\/li>/g)];
+ assert.equal(dated.map(m=>m[0]).join(''),recentList);
+ const dates=new Map();
+ for(const a of pub.catalog_additions.terms){if(byId.has(a.id)&&(!dates.has(a.id)||a.date_added<dates.get(a.id)))dates.set(a.id,a.date_added);}
+ const latest=[...dates.values()].sort().at(-1),start=new Date(Date.parse(latest)-29*86400000).toISOString().slice(0,10);
+ const expected=[...dates].filter(([,d])=>d>=start&&d<=latest).sort((a,b)=>b[1].localeCompare(a[1])||b[0].localeCompare(a[0])).map(([id,d])=>[path.basename(C.termPath(byId.get(id))),d]);
+ assert.deepEqual(dated.map(m=>[m[1],m[2]]),expected);
+ assert.ok(recent.includes('New concepts in the last month ('+expected.length+')'));
  for(const file of ['scripts/build_term_pages.py','scripts/build_seo.py'])assert.ok(read(file).includes('render_reference_grid('));
  const css=read('site-chrome.css');assert.ok(css.includes('.term-shell .reference-grid > li > a{'));assert.ok(css.includes('min-height:44px'));assert.ok(read('downloads/Atlas_Demo_Offline.html').includes(css));
 });
