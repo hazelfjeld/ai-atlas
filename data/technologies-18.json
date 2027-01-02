@@ -1,0 +1,179 @@
+[
+  {
+    "id": "TECH-0318",
+    "name": "River-1-Base",
+    "aliases": [
+      "River-1 Base"
+    ],
+    "section": "09 \u00b7 Inference and model serving",
+    "kind": "Sparse pretrained foundation model",
+    "tags": [
+      "AI",
+      "DL",
+      "LLM",
+      "Training",
+      "Inference"
+    ],
+    "stages": [
+      "Train",
+      "Fine-tune",
+      "Evaluate"
+    ],
+    "what": "A pretrained text completion mixture-of-experts checkpoint with 2.66 trillion total parameters and 52.8 billion active non-embedding matrix-multiplication parameters per token. The developer documents a 1,048,576-token context, alternating local and global attention and conditional memory.",
+    "edge": "For a team with sufficient storage and distributed compute, base weights permit independent post-training and controlled comparisons of objectives. Sparse expert routing reduces active matrix multiplication relative to the total capacity, but does not make the full checkpoint small.",
+    "best_for": "Research into sparse foundation-model adaptation, raw code or document completion and long-context evaluation. For example, compare held-out continuation loss and retrieval at several context lengths before training an instruction adapter.",
+    "watch_out": "This is not an instruction-tuned chat model. All expert weights need storage or memory tiers; routing, cache, interconnect and numerical precision affect throughput. Audit custom remote model code and license before executing. Vendor context and performance claims are not independently reproduced.",
+    "alternatives": [
+      "INTELLECT-4 (post-trained, not a direct base-model match)",
+      "Other downloadable MoE base checkpoints",
+      "Hosted fine-tuning"
+    ],
+    "source_url": "https://huggingface.co/riverai-org/River-1-Base",
+    "keywords": [
+      "sparse MoE",
+      "base checkpoint",
+      "expert routing",
+      "long context",
+      "post-training"
+    ],
+    "access": "River Open Model License Agreement; not assumed to be OSI-approved or unrestricted. Review the exact license and applicable use restrictions before downloading or deploying. No prices verified.",
+    "runtime": "The model card reports 254 BF16/FP32 safetensors shards, 5.32 TB on disk. Distributed storage, accelerator memory and communication are major constraints; runtime overhead and context cache add to weight requirements. No deployment tested.",
+    "concept_ids": [
+      "MLD-0742",
+      "MLD-0019",
+      "MLD-0210",
+      "MLD-1130",
+      "MLD-0093"
+    ],
+    "alternative_ids": [
+      "TECH-0317"
+    ],
+    "initial_release_date": "2026-12-31",
+    "notes": "Developer release and model card reviewed January 1, 2027. Active parameters exclude embeddings and do not directly measure device-memory footprint.",
+    "lifecycle": "Released downloadable base checkpoint; download, license compliance and execution not independently tested.",
+    "comparison_basis": "First-party release and model card; no independent benchmark or matched compute comparison.",
+    "complexity": "Advanced",
+    "execution": "Distributed model inference or post-training with compatible custom model code",
+    "test_before_choice": "First verify available storage, exact weight hashes, license and pinned model code in an isolated environment. Compare completion loss, retrieval success, peak memory, interconnect traffic and tokens per second under a fixed numerical contract and context length.",
+    "primary_sources": [
+      {
+        "title": "River developer release",
+        "url": "https://river.ai/river-1-base"
+      },
+      {
+        "title": "River-1-Base model card",
+        "url": "https://huggingface.co/riverai-org/River-1-Base"
+      }
+    ],
+    "reviewed_on": "2027-01-01",
+    "catalog_added_on": "2027-01-01",
+    "source_revision": "Primary sources reviewed January 1, 2027",
+    "evidence_status": "First-party sources reviewed; no independent execution or benchmark replication.",
+    "concepts": [
+      "Mixture of experts",
+      "Active parameters",
+      "Context window",
+      "Sliding-window attention",
+      "Base model"
+    ],
+    "linked_concepts": [
+      "Mixture of experts",
+      "Active parameters",
+      "Context window",
+      "Sliding-window attention",
+      "Base model"
+    ]
+  },
+  {
+    "id": "TECH-0319",
+    "name": "InvokeAI",
+    "aliases": [
+      "Invoke AI",
+      "Invoke"
+    ],
+    "section": "25 \u00b7 Computer vision and graphics",
+    "kind": "Local image and video generation workbench",
+    "tags": [
+      "AI",
+      "DL",
+      "Vision",
+      "Multimodal",
+      "Workflow"
+    ],
+    "stages": [
+      "Prepare",
+      "Generate",
+      "Evaluate"
+    ],
+    "what": "A locally runnable creative application that combines masked image generation, layered composition and reusable node graphs for compatible image and video models. A user can edit a selected region rather than regenerate the entire image.",
+    "edge": "When an illustration needs repeated localized edits and layer-based composition, one workbench may reduce transfers between a generation pipeline and image editor. Node workflows also make repeatable processing possible. The advantage depends on the artist\u2019s workflow, not a benchmark ranking.",
+    "best_for": "Iterative illustration, inpainting, outpainting and reusable generation workflows. For example, keep a character composition on layers and regenerate only a masked background while preserving the foreground.",
+    "watch_out": "Model and add-on licenses differ from the application license. Custom nodes are executable code. Model-specific GPU memory and drivers constrain local use. The v7 database upgrade is not readable by v6; back up before upgrading. Maintainers report security fixes in 7.0.2, not independently audited.",
+    "alternatives": [
+      "ComfyUI",
+      "Hugging Face Diffusers",
+      "Blender"
+    ],
+    "source_url": "https://github.com/invoke-ai/InvokeAI",
+    "keywords": [
+      "layered canvas",
+      "inpainting",
+      "outpainting",
+      "node workflows",
+      "local diffusion"
+    ],
+    "access": "Application repository identifies Apache 2.0; models, third-party nodes and hosted services have separate terms and possible costs. No paid services used.",
+    "runtime": "Documentation lists Windows, macOS and Linux; compatible NVIDIA, AMD, Intel Arc and Apple Silicon hardware; Python 3.12. VRAM and host RAM depend heavily on model and resolution. Check the version-specific driver and model requirements before installation.",
+    "concept_ids": [
+      "MLD-0311",
+      "MLD-0561",
+      "MLD-0539",
+      "MLD-0629",
+      "MLD-0190"
+    ],
+    "alternative_ids": [
+      "TECH-0038",
+      "TECH-0107",
+      "TECH-0023"
+    ],
+    "initial_release_date": null,
+    "notes": "Existing project, newly cataloged. The release registry now lists stable 7.0.2, released December 30; this updates the queued release-candidate evidence without treating the project as a new launch.",
+    "lifecycle": "Existing open-source application; maintainer-tagged 7.0.2 available. No installation or execution independently tested.",
+    "comparison_basis": "First-party repository, tagged release notes and system requirements; no independent usability or performance benchmark.",
+    "complexity": "Intermediate",
+    "execution": "Local / self-hosted graphical workbench and node workflows",
+    "test_before_choice": "Pin a supported model and software version. Compare a masked edit and repeatable workflow with the same seed, resolution and hardware across candidate tools. Check edit locality, output quality, time, peak memory, export compatibility and recovery from a saved project.",
+    "primary_sources": [
+      {
+        "title": "InvokeAI repository and application license",
+        "url": "https://github.com/invoke-ai/InvokeAI"
+      },
+      {
+        "title": "Maintainer release registry",
+        "url": "https://github.com/invoke-ai/InvokeAI/releases"
+      },
+      {
+        "title": "Official hardware and runtime requirements",
+        "url": "https://github.com/invoke-ai/InvokeAI/blob/main/docs/src/content/docs/start-here/system-requirements.mdx"
+      }
+    ],
+    "reviewed_on": "2027-01-01",
+    "catalog_added_on": "2027-01-01",
+    "source_revision": "Primary sources reviewed January 1, 2027",
+    "evidence_status": "First-party sources reviewed; no independent execution or benchmark replication.",
+    "concepts": [
+      "Diffusion model",
+      "Inpainting",
+      "Image-to-image generation",
+      "Latent diffusion model",
+      "Computer vision"
+    ],
+    "linked_concepts": [
+      "Diffusion model",
+      "Inpainting",
+      "Image-to-image generation",
+      "Latent diffusion model",
+      "Computer vision"
+    ]
+  }
+]

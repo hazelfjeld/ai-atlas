@@ -8,7 +8,7 @@
   "published_counts": {
     "papers": 30,
     "alerts": 10,
-    "technologies": 317,
+    "technologies": 319,
     "terms": 1456,
     "playbooks": 20
   },
@@ -227,6 +227,13 @@
         "count": 2,
         "bytes": 8022,
         "sha256": "83580998fb46484c8fa596687cb377a42f94aba9eb3c45e4255d43aab1f48c40"
+      },
+      {
+        "kind": "technologies",
+        "count": 2,
+        "path": "data/technologies-18.json",
+        "bytes": 8765,
+        "sha256": "d98ff0f5801d399cf3dd3d1b14b162c3bf402bf28cf25a6ae26a4eb71a7c8051"
       }
     ],
     "terms": [
@@ -1254,6 +1261,20 @@
         "date_added": "2027-01-01",
         "source_checked_on": "2027-01-01",
         "review_scope": "Pinned collector batch SHA-256 and 41,402 UTF-8 bytes independently matched; all 315 existing canonical names and aliases screened; original release and model card independently reviewed. No model execution or benchmark replication."
+      },
+      {
+        "id": "TECH-0318",
+        "source_proposal_id": "tech-proposal:river-ai:river-1-base",
+        "date_added": "2027-01-01",
+        "source_checked_on": "2027-01-01",
+        "review_scope": "Pinned and current January 1 collector SHA-256 and 34,744 UTF-8 bytes matched. Canonical names and aliases screened against 317 profiles; first-party release, model card or repository and runtime requirements reviewed. No execution or benchmark replication. Pending production verification."
+      },
+      {
+        "id": "TECH-0319",
+        "source_proposal_id": "tech-proposal:invokeai:2026-11-02",
+        "date_added": "2027-01-01",
+        "source_checked_on": "2027-01-01",
+        "review_scope": "Pinned and current January 1 collector SHA-256 and 34,744 UTF-8 bytes matched. Canonical names and aliases screened against 317 profiles; first-party release, model card or repository and runtime requirements reviewed. No execution or benchmark replication. Pending production verification."
       }
     ],
     "terms": [
