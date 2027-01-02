@@ -7873,5 +7873,41 @@
         "https://github.com/Sandflow-ai/sand3d"
       ]
     ]
+  },
+  "MLD-1460": {
+    "reviewed_on": "2027-01-02",
+    "prerequisites": [
+      "MLD-0040",
+      "MLD-0041",
+      "MLD-1379"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "A controlled defensive environment collects observations from an agent’s interactions. A fingerprinting system compares those observations with a reference set of known configurations and estimates which model or harness is consistent with the evidence. The underlying model and its surrounding execution software are distinct attribution targets. The paper combines self-reported information with observed behavior rather than treating an agent’s claimed identity as conclusive."
+      ],
+      [
+        "When and why to use it",
+        "Use this approach for authorized security research, incident triage and comparison of automated-agent behavior. An attribution hypothesis may guide a human investigation, but it should not replace incident evidence, access controls or containment."
+      ],
+      [
+        "Worked example",
+        "Suppose a security team has an isolated lab with several known agent configurations and one unknown test agent. A held-out evaluation measures how often the system identifies the correct candidate and how often it incorrectly assigns an identity. If the unknown agent does not resemble the validated reference cases, the team records the result as uncertain instead of forcing an attribution. This is illustrative, not a reported benchmark."
+      ],
+      [
+        "Relationship to other methods",
+        "A honeypot provides a controlled defensive observation environment; fingerprinting attempts to characterize the observed system. Agent evaluation measures behavior or outcomes, whereas attribution tries to infer the configuration behind the behavior. These tasks are complementary but not interchangeable."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "The paper reports average 90% top-1 model identification across 15 candidates and 92% identification across four tested harnesses in a separate experiment. These are author-reported results, not a guarantee for unseen models or deployments. Reference-set coverage, changing versions, task dependence, selection bias and privacy constraints matter. Use uncertainty reporting, held-out validation and human corroboration. A fingerprint is not proof of identity."
+      ]
+    ],
+    "citations": [
+      [
+        "Pasquini et al.: Say Shibboleth: Fingerprinting the LLMs and Harnesses Behind Agentic Attacks (v2)",
+        "https://arxiv.org/abs/2611.12386"
+      ]
+    ]
   }
 }
