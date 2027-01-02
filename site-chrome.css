@@ -2283,8 +2283,15 @@ html:is(:has(.nojs-primary-routes > .notice[id="/sources"]:target),:has(.nojs-pr
   html:not(.atlas-enhanced) .site-mobile-chrome__nav > .site-mobile-chrome__menu{
     left:0;top:calc(100% + 12px);
   }
+  /* The native disclosure has a light surface in the light theme. Keep the
+     real desktop wordmark on its original dark rail surface, so its gold mark
+     and muted tagline remain legible before enhancement as well as after it. */
   html:not(.atlas-enhanced) .site-mobile-chrome__menu > .site-mobile-chrome__brand{
     justify-content:flex-start;gap:8px;
+    background:var(--sidebar,#18211e);color:#f4f5ed;
+  }
+  html:not(.atlas-enhanced) .site-mobile-chrome__menu > .site-mobile-chrome__brand:focus-visible{
+    outline-color:var(--accent,#27664e);
   }
 }
 /* atlas-scriptfree-mobile-menu-anchor:end */

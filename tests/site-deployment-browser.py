@@ -145,7 +145,34 @@ with sync_playwright() as p:
                 check('Discover no-JS default active mobile workspace ' + scriptless_scheme + ' ' + str(scriptless_width),
                       home.count() == 1 and home.is_visible()
                       and discover_active_fill != 'rgba(0, 0, 0, 0)'
-                      and brand.evaluate('el => getComputedStyle(el).backgroundColor') == 'rgba(0, 0, 0, 0)')
+                      and brand.count() == 1 and brand.is_visible()
+                      and brand.get_attribute('aria-current') is None
+                      and brand.evaluate('el => getComputedStyle(el).backgroundColor') != discover_active_fill)
+                # The brand now intentionally uses the original dark rail surface.
+                # Verify the surface and contrast independently of active-link styling.
+                check('Discover no-JS mobile wordmark rail and contrast ' + scriptless_scheme + ' ' + str(scriptless_width),
+                      brand.evaluate("""el => {
+                        const probe = document.createElement('span');
+                        probe.style.backgroundColor = 'var(--sidebar,#18211e)';
+                        el.append(probe);
+                        const expected = getComputedStyle(probe).backgroundColor;
+                        probe.remove();
+                        const bg = getComputedStyle(el).backgroundColor;
+                        function luminance(rgb) {
+                          const c = rgb.match(/[\\d.]+/g).slice(0,3).map(v => {
+                            const n = Number(v) / 255;
+                            return n <= 0.04045 ? n / 12.92 : ((n + 0.055) / 1.055) ** 2.4;
+                          });
+                          return c[0]*0.2126 + c[1]*0.7152 + c[2]*0.0722;
+                        }
+                        const base = luminance(bg);
+                        return bg === expected && bg !== 'rgba(0, 0, 0, 0)' &&
+                          [...el.querySelectorAll('.site-chrome__name, .site-chrome__name small, svg')].length === 3 &&
+                          [...el.querySelectorAll('.site-chrome__name, .site-chrome__name small, svg')].every(part => {
+                            const fg = luminance(getComputedStyle(part).color);
+                            return (Math.max(base, fg)+0.05)/(Math.min(base, fg)+0.05) >= 4.5;
+                          });
+                      }"""))
                 drawer.locator(':scope > summary').click()
             discover_search_frame = fallback.bounding_box()
             discover_browse_weight = fallback.evaluate('el => getComputedStyle(el).fontWeight')
