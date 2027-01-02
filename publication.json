@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 319,
-    "terms": 1460,
+    "terms": 1461,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -1076,6 +1076,13 @@
         "sha256": "2505b9a43b86eed565977f40c0508977c23ce792194e542241cb92f767d60a38",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-121.json",
+        "bytes": 1796,
+        "sha256": "045137b3748e30026f53583990d59697ce01e4ecb8b13d59244bd40124de28d5",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -1143,10 +1150,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1460,
-    "linked_term_count": 1460,
-    "detailed_page_count": 174,
-    "editorially_reviewed_guide_count": 174,
+    "imported_term_count": 1461,
+    "linked_term_count": 1461,
+    "detailed_page_count": 175,
+    "editorially_reviewed_guide_count": 175,
     "reviewed_on": "2027-01-02",
     "page_manifest": "terms/manifest.json"
   },
@@ -2103,6 +2110,13 @@
         "date_added": "2027-01-02",
         "source_checked_on": "2027-01-02",
         "review_scope": "Pinned and current November 10 collector SHA-256 and 32,020 UTF-8 bytes independently matched; 1,459 canonical names and aliases screened. Primary paper abstract (v2, November 18) reviewed. Reported results are limited to the evaluated candidate models and harnesses; no independent execution or replication. No January 2 news collection."
+      },
+      {
+        "id": "MLD-1461",
+        "source_proposal_id": "term-proposal:cell-state-conditioning-genomics:2026-11-12",
+        "date_added": "2027-01-02",
+        "source_checked_on": "2027-01-02",
+        "review_scope": "Original November 12 collector proposal and primary Google DeepMind research announcement reviewed; 1,460 existing canonical names and aliases screened with no exact collision; no independent biological validation. Local candidate pending publication."
       }
     ]
   }

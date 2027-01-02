@@ -11747,6 +11747,53 @@
       "production_workflow_run_id": 53317321974,
       "githack_workflow_run_id": 53317321972,
       "verification_scope": "Exact main a2e7556bcca58a74b2c9510069ad4078bdc6ada1 passed Cloudflare production workflow 53317321974 (job 165124015249, deployed exact artifact, actual production assets, caching, navigation, Quiz and Match; 9,827 PASS tokens) and catalog/GitHack workflow 53317321972 (job 165118000966, explicit revision 3 asset). Independently matched pinned and current January 2 collector SHA-256 and 33,220 UTF-8 bytes, and edition revision 3 SHA-256 and 33,220 bytes. Direct revision-specific public retrieval unavailable; certification relies on exact hosted checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "287c853e8f08fe776c3170374fbeb94a07f4af87",
+      "source_batch_path": "daily-queue/batches/2026-11-12-atlas-daily-20261112-20261112T141239072z-bounded-a.json",
+      "source_batch_sha256": "bac863d4b2f8f667cbe56fd382345b9af2b19cdca99a2a870bb4894ce18c9a6b",
+      "source_batch_bytes": 31204,
+      "edition_date": "2027-01-02",
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261112-20261112T141239072z-bounded-a",
+      "batch_id": "catalog-publication-20270102-cell-state-conditioning",
+      "validation_result": "canonical_alias_screen_primary_source_review_pinned_collector_blob_match",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2027-01-02-v4",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:cell-state-conditioning-genomics:2026-11-12"
+      ],
+      "accepted_term_ids": [
+        "MLD-1461"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Pinned and current November 12 collector blobs matched; original source receipt identifies 31,204 UTF-8 bytes and SHA-256 bac863d4b2f8f667cbe56fd382345b9af2b19cdca99a2a870bb4894ce18c9a6b. All 1,460 existing canonical names and aliases screened; November 11 Google DeepMind primary announcement reviewed. Established conditional modeling pattern; no independent biological validation or new news collection.",
+      "publication_history": [
+        {
+          "edition": "2027-01-02-v4",
+          "status": "pending_production_verification",
+          "prepared_at": "2027-01-02T16:35:00Z",
+          "note": "Candidate SHA-256 fe3491ce0ae4b5c7b41c8a4973b500ae9907008561cea9f66167dc06eb0c3f77 (34715 UTF-8 bytes); prior immutable editions and verified clock retained."
+        }
+      ]
     }
   ]
 }
