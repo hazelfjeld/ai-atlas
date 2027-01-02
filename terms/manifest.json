@@ -201,7 +201,7 @@
   },
   "MLD-0041": {
     "path": "terms/MLD-0041-agent-evaluation.html",
-    "sha256": "de18de8c3ac3ebfaa1f6052611116bb20302527377a46ba63918cfdf90758a10",
+    "sha256": "5aaab2d8aae25186c5f39c62725301babbd1190d69c1075d6a802ad74467ba13",
     "expanded": true
   },
   "MLD-0042": {
@@ -546,7 +546,7 @@
   },
   "MLD-0110": {
     "path": "terms/MLD-0110-benchmark.html",
-    "sha256": "1ce8e1a705f04a4e852ef8f76c1a154e0999d97a0d79be7d6edaea3a0adf528f",
+    "sha256": "fc749e4a557534a6279662661a11149b7b51cdad1414de4afa857430f03e5731",
     "expanded": true
   },
   "MLD-0111": {
@@ -1316,7 +1316,7 @@
   },
   "MLD-0264": {
     "path": "terms/MLD-0264-data-lineage.html",
-    "sha256": "50cc0bf421cd6f946b40acef76b8ec00c43deab78bee51fa6acd273f5b06b767",
+    "sha256": "92e55e6cb48d05f9177f6179499e3b2c73e3088430da32e7b611ab05267092c5",
     "expanded": false
   },
   "MLD-0265": {
@@ -1851,7 +1851,7 @@
   },
   "MLD-0371": {
     "path": "terms/MLD-0371-environment.html",
-    "sha256": "8430f1fa6896e2787539b882af98ad7004f33e8f0e848a8e40741a902cc3ee67",
+    "sha256": "207552f86c17005a4a743a57da7557473cf4f7935b8e7241b8e2ffb95d298bef",
     "expanded": true
   },
   "MLD-0372": {
@@ -2466,7 +2466,7 @@
   },
   "MLD-0494": {
     "path": "terms/MLD-0494-grounding.html",
-    "sha256": "7ce9535bed941a11a7ca96cb2083e777137ce2726d29227dd56b18ac81c02b3b",
+    "sha256": "2a9118ad1443cf2be2ec334f0a42be4af0d6372c8b45d54c402d96312a6cf732",
     "expanded": false
   },
   "MLD-0495": {
@@ -3036,7 +3036,7 @@
   },
   "MLD-0608": {
     "path": "terms/MLD-0608-knowledge-graph.html",
-    "sha256": "dedc622c81057e7b905d5bf05d1ca648da31211297549b838e6370c773deb1b5",
+    "sha256": "605186fb5a4e0cc6c22e680e2f7ebe12c1dbd51288bc948f64bbc73b0698fa31",
     "expanded": true
   },
   "MLD-0609": {
@@ -5161,7 +5161,7 @@
   },
   "MLD-1033": {
     "path": "terms/MLD-1033-retrieval-augmented-generation.html",
-    "sha256": "b88095d117ee9f189655ede386397d5d06625136c21d166b4964004a713a6d07",
+    "sha256": "298e5c6b3f40d89bf8523bf299c55cf339da36de1ef77e79ea4e3bacc8115393",
     "expanded": true
   },
   "MLD-1034": {
@@ -6266,7 +6266,7 @@
   },
   "MLD-1254": {
     "path": "terms/MLD-1254-train-test-contamination.html",
-    "sha256": "c840a451c82e89c5f67cfa9a2d6b9d0cb94596f8c2597db32a965c01ac98264f",
+    "sha256": "83100355e3c0a61be623ec7621c8398c419086624eb2855d2fa272627b1375da",
     "expanded": true
   },
   "MLD-1255": {
@@ -6891,7 +6891,7 @@
   },
   "MLD-1379": {
     "path": "terms/MLD-1379-agent-harness.html",
-    "sha256": "ca9b269187fca50402f477d179f0d32c8d993997e2713a717bec6e16d7b36a19",
+    "sha256": "3350088eb7157a276ddf5bdafd5e0125f3d76bfc1c839c2fc2e6ed5cdcdcff9c",
     "expanded": true
   },
   "MLD-1380": {
@@ -6986,7 +6986,7 @@
   },
   "MLD-1398": {
     "path": "terms/MLD-1398-programmatic-benchmark-verification.html",
-    "sha256": "77e94d75b0d764f944d20c6b6094444b79ae53aaa90b8bba198caa85b1c87125",
+    "sha256": "43915238c02d2bd66a2f3031bb6a90d0ac1910c1ba51ea9efeeae08d53ab6ff3",
     "expanded": true
   },
   "MLD-1399": {
@@ -7277,6 +7277,16 @@
   "MLD-1456": {
     "path": "terms/MLD-1456-low-frequency-far-field-rope-lofar.html",
     "sha256": "bb2b9f83e805fdbc9f24ca2155380e419e596805cd8b1a552a24231bdaa0bc80",
+    "expanded": true
+  },
+  "MLD-1457": {
+    "path": "terms/MLD-1457-semantic-ontology-layer.html",
+    "sha256": "0cc707432cd01729baebb23c13d5b907ea932fee9062910fb5a905aac79a3b88",
+    "expanded": true
+  },
+  "MLD-1458": {
+    "path": "terms/MLD-1458-environment-grounded-agent-benchmark.html",
+    "sha256": "0def54baa7d256edae6b3a9b827823678e2a3d7a598cdbf79fe3c192a579adf2",
     "expanded": true
   }
 }
