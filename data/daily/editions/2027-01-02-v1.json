@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "edition_date": "2027-01-02",
+  "timezone": "America/Chicago",
+  "published_at": "2027-01-02T06:27:54Z",
+  "coverage": {
+    "start": "2027-01-02T06:27:54Z",
+    "end": "2027-01-02T06:27:54Z",
+    "status": "partial",
+    "note": "Catalog-only editorial publication from the November 9 deferred queue. No January 2 news collection was performed; the separately scheduled collector remains responsible for news coverage. An empty news list is not evidence of no developments.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/2009.08026",
+        "publisher": "Jones et al.: ShapeAssembly: Learning to Generate Programs for 3D Shape Structure Synthesis",
+        "type": "Primary paper abstract",
+        "status": "success",
+        "checked_at": "2027-01-02T06:27:54Z",
+        "method": "Primary text reviewed for the deferred term; no independent execution or replication."
+      },
+      {
+        "url": "https://github.com/rkjones4/ShapeAssembly",
+        "publisher": "ShapeAssembly: author code release",
+        "type": "First-party code repository",
+        "status": "success",
+        "checked_at": "2027-01-02T06:27:54Z",
+        "method": "Primary text reviewed for the deferred term; no independent execution or replication."
+      },
+      {
+        "url": "https://huggingface.co/blog/Sandflow/sand3d-106094-3d-objects-in-one-code-substrate-for",
+        "publisher": "Sandflow: Sand3D dataset and representation",
+        "type": "First-party dataset description",
+        "status": "success",
+        "checked_at": "2027-01-02T06:27:54Z",
+        "method": "Primary text reviewed for the deferred term; no independent execution or replication."
+      },
+      {
+        "url": "https://github.com/Sandflow-ai/sand3d",
+        "publisher": "Sandflow: Sand3D Python library",
+        "type": "First-party code repository",
+        "status": "success",
+        "checked_at": "2027-01-02T06:27:54Z",
+        "method": "Primary text reviewed for the deferred term; no independent execution or replication."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds an expanded guide to procedural 3D representation, explaining how editable construction programs can describe shapes for generative models.",
+    "This is an Atlas-only catalog update; the January 2 news collection remains pending."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1459",
+      "title": "Procedural 3D representation",
+      "summary": "A representation of a three-dimensional object or shape as executable construction operations with named parts and editable parameters, rather than only its final sampled or tessellated geometry.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "LLM",
+        "3D",
+        "Generative models",
+        "Program synthesis"
+      ],
+      "why_it_matters": "Separates editable object structure from final geometry, enabling program synthesis and controlled variations.",
+      "caveat": "The program may execute successfully while producing intersections, invalid topology, unrealistic joints or a physically unstable object. Expressiveness and portability depend on the available operations and geometry engine.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas_established_concept",
+      "source_url": "https://arxiv.org/abs/2009.08026",
+      "publication_date": null,
+      "event_date": null,
+      "discovered_at": "2026-11-09T14:46:52Z",
+      "added_to_atlas_at": "2027-01-02T06:27:54Z",
+      "catalog_path": "terms/MLD-1459-procedural-3d-representation.html",
+      "source_record_id": "term-proposal:procedural-3d-representation:2026-11-09"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

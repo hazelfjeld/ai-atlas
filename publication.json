@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 319,
-    "terms": 1458,
+    "terms": 1459,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -1062,6 +1062,13 @@
         "sha256": "1b8f4d1e0b86645f98cfd226eafe3801acfe80e13159abea14db3dad30155079",
         "kind": "terms",
         "count": 2
+      },
+      {
+        "path": "data/terms-119.json",
+        "bytes": 1980,
+        "sha256": "0690742e097476c6c9c3ade564847f7f9ccd9e5287c6e5893e9f7b6c7bf8dd1c",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -1073,8 +1080,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 86278,
-      "sha256": "37681b8134a1c3894cdc0abca63f5e7e4c476bfc2bd3a03914887182467024f4"
+      "bytes": 87514,
+      "sha256": "67ed7e6abb3bab92f6c9ce5f42b1b036d6dd650531ee85fb30bcfb64cab95674"
     },
     {
       "path": "data/technology-sources.json",
@@ -1129,11 +1136,11 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1458,
-    "linked_term_count": 1458,
-    "detailed_page_count": 172,
-    "editorially_reviewed_guide_count": 172,
-    "reviewed_on": "2027-01-01",
+    "imported_term_count": 1459,
+    "linked_term_count": 1459,
+    "detailed_page_count": 173,
+    "editorially_reviewed_guide_count": 173,
+    "reviewed_on": "2027-01-02",
     "page_manifest": "terms/manifest.json"
   },
   "legacy_imports": [
@@ -2075,6 +2082,13 @@
         "date_added": "2027-01-01",
         "source_checked_on": "2027-01-01",
         "review_scope": "Pinned November 2 collector SHA-256 and 38,557 UTF-8 bytes independently matched; all 1,456 canonical names and aliases screened; NVIDIA and W3C primary documentation or WebArena primary abstract and audited evaluator repository reviewed. Original queued arXiv link unavailable; alternate primary benchmark evidence supports the general approach. No independent execution or news collection. Candidate pending production verification."
+      },
+      {
+        "id": "MLD-1459",
+        "source_proposal_id": "term-proposal:procedural-3d-representation:2026-11-09",
+        "date_added": "2027-01-02",
+        "source_checked_on": "2027-01-02",
+        "review_scope": "Pinned and current November 9 collector SHA-256 and 36,392 UTF-8 bytes independently matched; all 1,458 existing canonical names and aliases screened. ShapeAssembly author abstract and code repository, and Sand3D first-party dataset description and library reviewed. Established representation pattern, not a newly coined technique; no independent execution or news collection."
       }
     ]
   }

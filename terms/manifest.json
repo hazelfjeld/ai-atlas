@@ -2311,7 +2311,7 @@
   },
   "MLD-0463": {
     "path": "terms/MLD-0463-generative-model.html",
-    "sha256": "68ae9615e185ea6d2900c0521242c1234a852dceea58b4d8ad2018412445457e",
+    "sha256": "364d5ddaf84379083e0186988fa90e6ae38e44299328c41193236c8a8a44fa05",
     "expanded": false
   },
   "MLD-0464": {
@@ -3151,7 +3151,7 @@
   },
   "MLD-0631": {
     "path": "terms/MLD-0631-latent-space.html",
-    "sha256": "bdaa9decd20e880845399f00e442fdbb2e2968850b21b197e8a74e20b531e20a",
+    "sha256": "c0d80d6cba8122f5fa2cbb23601cc5c052f4c6faa7a46c68b1cc9a9349ee811c",
     "expanded": false
   },
   "MLD-0632": {
@@ -5111,7 +5111,7 @@
   },
   "MLD-1023": {
     "path": "terms/MLD-1023-representation-learning.html",
-    "sha256": "f517aeaebc3b794dd88800bddd636df6b6c9a20ee92f76d96d994b031c0e6b19",
+    "sha256": "cd00d668073645258924755db504f66dde86b3a0408ff80438a1f38315948771",
     "expanded": false
   },
   "MLD-1024": {
@@ -5891,7 +5891,7 @@
   },
   "MLD-1179": {
     "path": "terms/MLD-1179-structured-output.html",
-    "sha256": "700e51559be6cd97402129fc54e636af92a0a4c8bd23700f28c359668c4e10ae",
+    "sha256": "40b93960dc12e38d09b19ba1cb9b575953bd015c41bb0f70ec776ffa26a629ed",
     "expanded": true
   },
   "MLD-1180": {
@@ -6491,7 +6491,7 @@
   },
   "MLD-1299": {
     "path": "terms/MLD-1299-variational-autoencoder.html",
-    "sha256": "65c9c81fdf60431aca1ea699874b7e5bbabd07505cdd01a483bfd5ad8a0b69d7",
+    "sha256": "b80701a8a194f0d5d8fe40b4921442c46a091d0467833639a9bc2dc280f7171e",
     "expanded": false
   },
   "MLD-1300": {
@@ -6986,7 +6986,7 @@
   },
   "MLD-1398": {
     "path": "terms/MLD-1398-programmatic-benchmark-verification.html",
-    "sha256": "43915238c02d2bd66a2f3031bb6a90d0ac1910c1ba51ea9efeeae08d53ab6ff3",
+    "sha256": "264533b6326e6f886b0f83f742902767c8a243d66199c49c5c186b8cf98a4d3b",
     "expanded": true
   },
   "MLD-1399": {
@@ -7287,6 +7287,11 @@
   "MLD-1458": {
     "path": "terms/MLD-1458-environment-grounded-agent-benchmark.html",
     "sha256": "0def54baa7d256edae6b3a9b827823678e2a3d7a598cdbf79fe3c192a579adf2",
+    "expanded": true
+  },
+  "MLD-1459": {
+    "path": "terms/MLD-1459-procedural-3d-representation.html",
+    "sha256": "c63892a9e163179952a88ef16732d1f0fdeea365767441ee6b6f50d2afc816c2",
     "expanded": true
   }
 }
