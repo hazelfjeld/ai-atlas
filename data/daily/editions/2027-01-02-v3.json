@@ -1,0 +1,697 @@
+{
+  "schema": 1,
+  "edition_date": "2027-01-02",
+  "timezone": "America/Chicago",
+  "published_at": "2027-01-02T14:26:44Z",
+  "coverage": {
+    "start": "2026-12-31T12:23:32Z",
+    "end": "2027-01-02T14:16:54Z",
+    "status": "partial",
+    "note": "Bounded January 2 collection with overlap; earlier periods remain uncertified. December 23 MetaEnv is catch-up and GR00T checkpoint first posting date is unresolved. Two verified Atlas-only encyclopedia entries from revisions 1–2 are retained. Four catalog proposals require integration; no successful collection cutoff advance. Source claims and experimental results are not independently reproduced.",
+    "sources_checked": [
+      {
+        "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+        "status": "success",
+        "checked_at": "2027-01-02T14:16:54Z",
+        "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+      },
+      {
+        "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+        "status": "success",
+        "checked_at": "2027-01-02T14:16:54Z",
+        "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+      },
+      {
+        "url": "https://huggingface.co/blog/abacusai/introducing-dial",
+        "status": "success",
+        "checked_at": "2027-01-02T14:16:54Z",
+        "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+      },
+      {
+        "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+        "status": "success",
+        "checked_at": "2027-01-02T14:16:54Z",
+        "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.39189",
+        "status": "success",
+        "checked_at": "2027-01-02T14:16:54Z",
+        "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+      },
+      {
+        "url": "https://github.com/Violet24K/MetaEnv",
+        "status": "success",
+        "checked_at": "2027-01-02T14:16:54Z",
+        "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+        "status": "success",
+        "checked_at": "2027-01-02T14:16:54Z",
+        "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.50961",
+        "status": "success",
+        "checked_at": "2027-01-02T14:16:54Z",
+        "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.51114",
+        "status": "success",
+        "checked_at": "2027-01-02T14:16:54Z",
+        "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.50850",
+        "status": "success",
+        "checked_at": "2027-01-02T14:16:54Z",
+        "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.50972",
+        "status": "success",
+        "checked_at": "2027-01-02T14:16:54Z",
+        "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+      },
+      {
+        "url": "https://nhigham.com/2023/06/01/what-is-the-schur-complement-of-a-matrix/",
+        "status": "success",
+        "checked_at": "2027-01-02T14:16:54Z",
+        "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent",
+        "status": "success",
+        "checked_at": "2027-01-02T14:16:54Z",
+        "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases",
+        "status": "success",
+        "checked_at": "2027-01-02T14:16:54Z",
+        "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+      },
+      {
+        "url": "https://github.com/openai/codex/issues/71902",
+        "status": "success",
+        "checked_at": "2027-01-02T14:16:54Z",
+        "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+      },
+      {
+        "url": "https://arxiv.org/abs/2009.08026",
+        "publisher": "Jones et al.: ShapeAssembly: Learning to Generate Programs for 3D Shape Structure Synthesis",
+        "type": "Primary paper abstract",
+        "status": "success",
+        "checked_at": "2027-01-02T06:27:54Z",
+        "method": "Primary text reviewed for the deferred term; no independent execution or replication."
+      },
+      {
+        "url": "https://github.com/rkjones4/ShapeAssembly",
+        "publisher": "ShapeAssembly: author code release",
+        "type": "First-party code repository",
+        "status": "success",
+        "checked_at": "2027-01-02T06:27:54Z",
+        "method": "Primary text reviewed for the deferred term; no independent execution or replication."
+      },
+      {
+        "url": "https://huggingface.co/blog/Sandflow/sand3d-106094-3d-objects-in-one-code-substrate-for",
+        "publisher": "Sandflow: Sand3D dataset and representation",
+        "type": "First-party dataset description",
+        "status": "success",
+        "checked_at": "2027-01-02T06:27:54Z",
+        "method": "Primary text reviewed for the deferred term; no independent execution or replication."
+      },
+      {
+        "url": "https://github.com/Sandflow-ai/sand3d",
+        "publisher": "Sandflow: Sand3D Python library",
+        "type": "First-party code repository",
+        "status": "success",
+        "checked_at": "2027-01-02T06:27:54Z",
+        "method": "Primary text reviewed for the deferred term; no independent execution or replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.12386",
+        "publisher": "Pasquini et al.",
+        "type": "Primary research paper abstract",
+        "status": "success",
+        "checked_at": "2027-01-02T10:29:38Z",
+        "method": "Primary abstract v2 reviewed; no independent execution or replication."
+      },
+      {
+        "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+        "publisher": "Arcee AI",
+        "type": "official model card",
+        "status": "success",
+        "checked_at": "2027-01-02T14:26:44Z",
+        "method": "Publisher independently reviewed primary source text or maintainer release metadata; no execution or replication."
+      },
+      {
+        "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+        "publisher": "Arcee AI",
+        "type": "official model card",
+        "status": "success",
+        "checked_at": "2027-01-02T14:26:44Z",
+        "method": "Publisher independently reviewed primary source text or maintainer release metadata; no execution or replication."
+      },
+      {
+        "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+        "publisher": "Arcee AI",
+        "type": "dated first-party release",
+        "status": "success",
+        "checked_at": "2027-01-02T14:26:44Z",
+        "method": "Publisher independently reviewed primary source text or maintainer release metadata; no execution or replication."
+      },
+      {
+        "url": "https://huggingface.co/blog/abacusai/introducing-dial",
+        "publisher": "Abacus AI",
+        "type": "developer release article",
+        "status": "success",
+        "checked_at": "2027-01-02T14:26:44Z",
+        "method": "Publisher independently reviewed primary source text or maintainer release metadata; no execution or replication."
+      },
+      {
+        "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+        "publisher": "NVIDIA",
+        "type": "official model card",
+        "status": "success",
+        "checked_at": "2027-01-02T14:26:44Z",
+        "method": "Publisher independently reviewed primary source text or maintainer release metadata; no execution or replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.39189",
+        "publisher": "Li et al.",
+        "type": "author preprint",
+        "status": "success",
+        "checked_at": "2027-01-02T14:26:44Z",
+        "method": "Publisher independently reviewed primary source text or maintainer release metadata; no execution or replication."
+      },
+      {
+        "url": "https://github.com/Violet24K/MetaEnv",
+        "publisher": "MetaEnv authors",
+        "type": "research code",
+        "status": "success",
+        "checked_at": "2027-01-02T14:26:44Z",
+        "method": "Publisher independently reviewed primary source text or maintainer release metadata; no execution or replication."
+      },
+      {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+        "publisher": "llama.cpp maintainers",
+        "type": "release notes",
+        "status": "success",
+        "checked_at": "2027-01-02T14:26:44Z",
+        "method": "Publisher independently reviewed primary source text or maintainer release metadata; no execution or replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.50961",
+        "publisher": "Stanley Nwakamma",
+        "type": "author preprint",
+        "status": "success",
+        "checked_at": "2027-01-02T14:26:44Z",
+        "method": "Publisher independently reviewed primary source text or maintainer release metadata; no execution or replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.51114",
+        "publisher": "Wan et al.",
+        "type": "author preprint",
+        "status": "success",
+        "checked_at": "2027-01-02T14:26:44Z",
+        "method": "Publisher independently reviewed primary source text or maintainer release metadata; no execution or replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.50850",
+        "publisher": "Xie et al.",
+        "type": "author preprint",
+        "status": "success",
+        "checked_at": "2027-01-02T14:26:44Z",
+        "method": "Publisher independently reviewed primary source text or maintainer release metadata; no execution or replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.50972",
+        "publisher": "Zhong and Xu",
+        "type": "author preprint",
+        "status": "success",
+        "checked_at": "2027-01-02T14:26:44Z",
+        "method": "Publisher independently reviewed primary source text or maintainer release metadata; no execution or replication."
+      },
+      {
+        "url": "https://nhigham.com/2023/06/01/what-is-the-schur-complement-of-a-matrix/",
+        "status": "success",
+        "checked_at": "2027-01-02T14:26:44Z",
+        "method": "Mathematical definition and derivation independently reviewed; integration pending."
+      }
+    ],
+    "sources_failed": [
+      {
+        "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=5",
+        "error": "Metadata endpoint inaccessible; recent listing and individual abstracts opened instead.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2027-01-02T14:16:54Z"
+      },
+      {
+        "url": "https://x.com/thsottiaux/status/2138705110570336332",
+        "error": "Original Codex response inaccessible; issue author quotes response but independent direct confirmation not obtained.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2027-01-02T14:16:54Z"
+      },
+      {
+        "url": "https://www.publicnow.com/view/3AB64E99BEC959FE1BE182B824A408B8330A9958",
+        "error": "FCC press-release mirror inaccessible on open.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2027-01-02T14:16:54Z"
+      },
+      {
+        "url": "https://tech.yahoo.com/science/articles/fcc-approves-startups-request-88-183433872.html",
+        "error": "Independent report inaccessible on open. Official FCC order not retrieved.",
+        "status": "failed_or_incomplete",
+        "checked_at": "2027-01-02T14:16:54Z"
+      }
+    ]
+  },
+  "tldr": [
+    "Arcee released two sparse Neo base models; Abacus AI reports targeted activation-rescaling variants, and NVIDIA documents a RoboDojo robot checkpoint. Research covers local-context safety, longitudinal clinical representation, low-precision matrix multiplication and verifier calibration.",
+    "The archive retains two already verified encyclopedia additions, and includes a December 23 agent-interface research catch-up. Collection is partial; one checkpoint is undated and two technology and two term proposals await catalog integration."
+  ],
+  "news": [
+    {
+      "id": "ai-news-arcee-neo-base-family-2027-01-01",
+      "title": "Arcee releases two sparse Neo base checkpoints",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "MoE",
+        "Training"
+      ],
+      "summary": "Neo-Flash-Base has 426B parameters and was trained on 18T tokens; its repeated middle layers yield 96 effective layers from 48. Neo-Lite-Base has 206B total and 4.07B active parameters with 512K context. Both are downloadable base checkpoints.",
+      "why_it_matters": "These weights enable independent post-training and comparative experiments on sparse and looped architectures.",
+      "caveat": "Not instruction-tuned. Flash weights require about 852 GB in BF16 or 340 GB in the prepacked format; low active count does not remove total weight memory. Training and evaluations are developer-reported; technical report forthcoming.",
+      "source_url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "canonical_url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "publisher": "Arcee AI",
+      "type": "official model card",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "day; exact first public time not verified",
+      "publication_time_utc": null,
+      "event_date": "2027-01-01",
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:26:44Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "evidence_type": "vendor_release",
+      "release_status": "developer-reported release",
+      "sources": [
+        {
+          "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+          "publisher": "Arcee AI",
+          "type": "official model card"
+        },
+        {
+          "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+          "publisher": "Arcee AI",
+          "type": "official model card"
+        },
+        {
+          "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+          "publisher": "Arcee AI",
+          "type": "dated first-party release"
+        }
+      ],
+      "version": "Neo-Flash-Base / Neo-Lite-Base",
+      "source_record_id": "ai-news:arcee:neo-base-family:2027-01-01",
+      "added_to_atlas_at": "2027-01-02T14:26:44Z"
+    },
+    {
+      "id": "ai-news-abacus-ai-dial-2027-01-01",
+      "title": "Abacus AI releases activation-rescaling model variants",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Interpretability",
+        "Inference",
+        "Evaluation"
+      ],
+      "summary": "DIAL supplies model-specific activation scaling coefficients that can be incorporated into existing weights. The developer reports Llama 3.3 70B summarization hallucination rate declining from 4.1% to 1.7% on the cited Vectara evaluation; a separate calibration variant abstains more often.",
+      "why_it_matters": "A compact behavior-specific modification may offer an alternative to full fine-tuning for narrow objectives.",
+      "caveat": "Metrics are task-specific and most runs are developer-reported. Faithful variants may omit detail and calibrated models may over-abstain. No universal reliability, safety or performance guarantee; base-model licenses apply.",
+      "source_url": "https://huggingface.co/blog/abacusai/introducing-dial",
+      "canonical_url": "https://huggingface.co/blog/abacusai/introducing-dial",
+      "publisher": "Abacus AI",
+      "type": "developer release article",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "day; exact first public time not verified",
+      "publication_time_utc": null,
+      "event_date": "2027-01-01",
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:26:44Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "evidence_type": "vendor_release",
+      "release_status": "developer-reported release",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/abacusai/introducing-dial",
+          "publisher": "Abacus AI",
+          "type": "developer release article"
+        }
+      ],
+      "version": "DIAL initial family",
+      "source_record_id": "ai-news:abacus-ai:dial:2027-01-01",
+      "added_to_atlas_at": "2027-01-02T14:26:44Z"
+    },
+    {
+      "id": "ai-news-nvidia-gr00t2-robodojo",
+      "title": "NVIDIA shares a RoboDojo-specific GR00T 2 checkpoint",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "DL",
+        "Robotics",
+        "Multimodal",
+        "Evaluation"
+      ],
+      "summary": "The model card documents a checkpoint adapted to the ARX X5 two-arm robot and three cameras. NVIDIA reports 2,457 successful episodes out of 6,299 across 54 task configurations (39.0%).",
+      "why_it_matters": "A benchmark-specific downloadable checkpoint supplies a comparison point for reproducible robot-policy research.",
+      "caveat": "Exact initial posting date unverified; weights occupy 22.4 GB in BF16. Results are specific to the evaluated embodiment and configuration, not evidence of general robot competence or safety.",
+      "source_url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+      "canonical_url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+      "publisher": "NVIDIA",
+      "type": "official model card",
+      "publication_date": null,
+      "publication_date_precision": "unknown; card observed on collection date",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:26:44Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "date_unresolved",
+      "evidence_type": "vendor_release",
+      "release_status": "developer-reported release",
+      "sources": [
+        {
+          "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+          "publisher": "NVIDIA",
+          "type": "official model card"
+        }
+      ],
+      "source_record_id": "ai-news:nvidia:gr00t2-robodojo",
+      "added_to_atlas_at": "2027-01-02T14:26:44Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-39189",
+      "title": "MetaEnv adapts interfaces rather than model weights",
+      "category": "agents",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Transfer learning",
+        "Tools"
+      ],
+      "summary": "The authors propose adapting human-oriented environments for agents through reusable general principles, retrieval of similar past adaptations and local exploration. The resulting environment-specific adapters modify the agent-facing interface.",
+      "why_it_matters": "Improving observations and action abstractions can complement model fine-tuning, especially when existing software was designed for humans.",
+      "caveat": "December 23 preprint discovered during this run, not a January 2 paper. Reported benchmark improvements are not independently replicated; wrappers must preserve authorization and action constraints.",
+      "source_url": "https://arxiv.org/abs/2612.39189",
+      "canonical_url": "https://arxiv.org/abs/2612.39189",
+      "publisher": "Li et al.",
+      "type": "author preprint",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day; exact first public time not verified",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:26:44Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "catch_up",
+      "evidence_type": "research_preprint",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.39189",
+          "publisher": "Li et al.",
+          "type": "author preprint"
+        },
+        {
+          "url": "https://github.com/Violet24K/MetaEnv",
+          "publisher": "MetaEnv authors",
+          "type": "research code"
+        }
+      ],
+      "version": "arXiv:2612.39189",
+      "source_record_id": "ai-news:arxiv:2612.39189",
+      "added_to_atlas_at": "2027-01-02T14:26:44Z"
+    },
+    {
+      "id": "ai-news-llama-cpp-b13895",
+      "title": "llama.cpp adjusts Jinja generation-prompt handling",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "LLM",
+        "SLM",
+        "Inference",
+        "Tooling"
+      ],
+      "summary": "The b13895 pre-release changes chat-template handling to pass the generation-prompt flag to Jinja when the flag is false.",
+      "why_it_matters": "Correct template semantics matter for local inference parity and model evaluation reproducibility.",
+      "caveat": "A narrow compatibility change, not a throughput improvement. Pre-release; behavior and regressions not independently tested.",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+      "publisher": "llama.cpp maintainers",
+      "type": "release notes",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "exact tagged release timestamp",
+      "publication_time_utc": "2027-01-01T21:49:14Z",
+      "event_date": "2027-01-01",
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:26:44Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "evidence_type": "software_release",
+      "release_status": "pre-release",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+          "publisher": "llama.cpp maintainers",
+          "type": "release notes"
+        }
+      ],
+      "version": "b13895",
+      "source_record_id": "ai-news:llama.cpp:b13895",
+      "added_to_atlas_at": "2027-01-02T14:26:44Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-50961",
+      "title": "Study finds silent truncation can remove local-model safety instructions",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "SLM",
+        "Safety",
+        "Inference"
+      ],
+      "summary": "In a controlled study of six local runtimes, the author reports that specific default Ollama and KoboldCpp versions silently remove initial instructions on oversized inputs. Across eight tested models, the observed rate of broken rules rose from 45% to 93% after truncation.",
+      "why_it_matters": "Context overflow handling is a system-level safety issue; explicit rejection or preservation of trusted policy needs independent tests.",
+      "caveat": "Version- and configuration-specific preprint; not an actual attack incident or proof that all installations are affected. Preserve policy and enforce sensitive permissions outside the model.",
+      "source_url": "https://arxiv.org/abs/2612.50961",
+      "canonical_url": "https://arxiv.org/abs/2612.50961",
+      "publisher": "Stanley Nwakamma",
+      "type": "author preprint",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "day; exact first public time not verified",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:26:44Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "evidence_type": "research_preprint",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.50961",
+          "publisher": "Stanley Nwakamma",
+          "type": "author preprint"
+        }
+      ],
+      "source_record_id": "ai-news:arxiv:2612.50961",
+      "added_to_atlas_at": "2027-01-02T14:26:44Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-51114",
+      "title": "EHR-State learns longitudinal clinical representations",
+      "category": "applications",
+      "tags": [
+        "AI",
+        "DL",
+        "Healthcare",
+        "World models",
+        "Evaluation"
+      ],
+      "summary": "A causal transformer with a clinical event tokenizer models irregular longitudinal electronic records. Authors describe self-supervised trajectory training followed by multitask predictive learning and evaluation across 150 tasks and five sources.",
+      "why_it_matters": "Longitudinal representation learning may help transfer clinical prediction models across tasks with limited labels.",
+      "caveat": "Retrospective author-reported research; no clinical deployment, prospective patient benefit or suitability for individual medical decisions established.",
+      "source_url": "https://arxiv.org/abs/2612.51114",
+      "canonical_url": "https://arxiv.org/abs/2612.51114",
+      "publisher": "Wan et al.",
+      "type": "author preprint",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "day; exact first public time not verified",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:26:44Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "evidence_type": "research_preprint",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.51114",
+          "publisher": "Wan et al.",
+          "type": "author preprint"
+        }
+      ],
+      "source_record_id": "ai-news:arxiv:2612.51114",
+      "added_to_atlas_at": "2027-01-02T14:26:44Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-50850",
+      "title": "Row scaling reduces error in low-precision fast matrix multiplication",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Quantization",
+        "Inference",
+        "Numerics"
+      ],
+      "summary": "The authors normalize rows before block mixing and calibrate equivalent mixing formulas offline to reduce rounding error. Across eight 6B-14B models they report about 35% lower aggregate FP8 KL divergence against BF16 than baseline fast FP8, with about 5% prefill latency reduction versus fused standard FP8 on H20 GPUs.",
+      "why_it_matters": "Numerically aware fast matrix multiplication can reduce prefill work while limiting errors from mixing tokens with unequal activation magnitude.",
+      "caveat": "Preprint results depend on hardware, model, context and baselines; no general speedup or end-to-end quality guarantee.",
+      "source_url": "https://arxiv.org/abs/2612.50850",
+      "canonical_url": "https://arxiv.org/abs/2612.50850",
+      "publisher": "Xie et al.",
+      "type": "author preprint",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "day; exact first public time not verified",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:26:44Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "evidence_type": "research_preprint",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.50850",
+          "publisher": "Xie et al.",
+          "type": "author preprint"
+        }
+      ],
+      "source_record_id": "ai-news:arxiv:2612.50850",
+      "added_to_atlas_at": "2027-01-02T14:26:44Z"
+    },
+    {
+      "id": "ai-news-arxiv-2612-50972",
+      "title": "Reasoning-verifier calibration study separates ranking from decision errors",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Evaluation",
+        "Calibration"
+      ],
+      "summary": "The authors examine threshold-based verdict deferral and show how threshold placement changes selective risk even when ranking is strong. Their experiments compare outcome and process verifiers across two model families.",
+      "why_it_matters": "A verifier with good ranking can still make poor binary decisions; risk-coverage analysis can expose this problem.",
+      "caveat": "Theoretical conclusions require stated regularity assumptions and empirical gains depend on the tested models and task distributions. No broad claim that either verifier class wins.",
+      "source_url": "https://arxiv.org/abs/2612.50972",
+      "canonical_url": "https://arxiv.org/abs/2612.50972",
+      "publisher": "Zhong and Xu",
+      "type": "author preprint",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "day; exact first public time not verified",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:26:44Z",
+      "review_status": "primary_source_checked",
+      "collection_classification": "current_window",
+      "evidence_type": "research_preprint",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.50972",
+          "publisher": "Zhong and Xu",
+          "type": "author preprint"
+        }
+      ],
+      "source_record_id": "ai-news:arxiv:2612.50972",
+      "added_to_atlas_at": "2027-01-02T14:26:44Z"
+    }
+  ],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1459",
+      "title": "Procedural 3D representation",
+      "summary": "A representation of a three-dimensional object or shape as executable construction operations with named parts and editable parameters, rather than only its final sampled or tessellated geometry.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "LLM",
+        "3D",
+        "Generative models",
+        "Program synthesis"
+      ],
+      "why_it_matters": "Separates editable object structure from final geometry, enabling program synthesis and controlled variations.",
+      "caveat": "The program may execute successfully while producing intersections, invalid topology, unrealistic joints or a physically unstable object. Expressiveness and portability depend on the available operations and geometry engine.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas_established_concept",
+      "source_url": "https://arxiv.org/abs/2009.08026",
+      "publication_date": null,
+      "event_date": null,
+      "discovered_at": "2026-11-09T14:46:52Z",
+      "added_to_atlas_at": "2027-01-02T06:27:54Z",
+      "catalog_path": "terms/MLD-1459-procedural-3d-representation.html",
+      "source_record_id": "term-proposal:procedural-3d-representation:2026-11-09"
+    },
+    {
+      "id": "MLD-1460",
+      "title": "Shibboleth trap",
+      "summary": "A defensive honeypot designed to elicit observable behavior that can help distinguish an AI agent’s underlying model or execution harness from other candidates.",
+      "category": "safety",
+      "tags": [
+        "Atlas",
+        "AI",
+        "LLM",
+        "Agents",
+        "Security",
+        "Evaluation"
+      ],
+      "why_it_matters": "Separates model and harness attribution from an agent’s self-reported identity, while retaining uncertainty.",
+      "caveat": "A behavioral fingerprint is not proof of identity. Accuracy depends on the candidate set, tasks and configuration changes; real deployments require privacy-aware telemetry, calibrated uncertainty and independent validation.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas_research_technique",
+      "source_url": "https://arxiv.org/abs/2611.12386",
+      "publication_date": "2026-11-09",
+      "event_date": null,
+      "discovered_at": "2026-11-10T14:17:57.944Z",
+      "added_to_atlas_at": "2027-01-02T10:29:38Z",
+      "catalog_path": "terms/MLD-1460-shibboleth-trap.html",
+      "source_record_id": "term-proposal:shibboleth-trap:2026-11-10"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

@@ -1505,9 +1505,17 @@
       "path": "data/daily/editions/2027-01-02-v2.json",
       "bytes": 5422,
       "sha256": "2270010ff21be51dcc8201e75ac457bf46ea57b88c9677b1528d08141763cf71"
+    },
+    {
+      "date": "2027-01-02",
+      "revision": 3,
+      "path": "data/daily/editions/2027-01-02-v3.json",
+      "bytes": 33220,
+      "sha256": "1b0b648edb6a6e38675fe211920fa9cffe40cff1d95273e7a04311da664f8636",
+      "published_at": "2027-01-02T14:26:44Z"
     }
   ],
   "last_successful_publish_at": "2027-01-02T12:04:20Z",
-  "status": "edition_revision_2_production_verified",
-  "coverage_note": "2027-01-02 v2: one additional deferred catalog concept added. No January 2 news collection; production-verified through exact hosted HTTP, browser and GitHack checks. No collector cutoff advance."
+  "status": "edition_revision_3_pending_production_verification",
+  "coverage_note": "January 2 reviewed partial collection candidate; production verification pending. Prior verified publication clock retained."
 }
