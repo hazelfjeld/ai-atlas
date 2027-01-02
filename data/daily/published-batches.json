@@ -11494,8 +11494,8 @@
       "source_batch_id": "atlas-daily-20261102-first-0850ct-a",
       "batch_id": "catalog-publication-20270101-ontology-environment-benchmark",
       "validation_result": "independent_sha256_canonical_alias_screen_primary_source_review",
-      "status": "pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "cloudflare_http_browser_and_githack_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2027-01-01-v6",
       "resolved_catalog_proposal_ids": [
         "term-proposal:semantic-ontology-layer",
@@ -11529,8 +11529,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2027-01-02T02:35:00Z",
           "note": "Candidate 822fd19f3ffe38af728fed275ea0dbddf38f7ba9cbd574197f790dd81f31fcf0; prior editions and verified clock retained."
+        },
+        {
+          "edition": "2027-01-01-v6",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 7d65ed77bf3ee864cac62a01a30e3266dd5229bc passed Cloudflare workflow 53248337263 (production job 164904922577, including actual production assets, caching, navigation, Quiz and Match; newest immutable archive permalink renders exact selected edition; 9,827 PASS log entries) and GitHack workflow 53248337309 (job 164899714451, both new term pages and revision 6 edition). Independently matched pinned and current November 2 collector SHA-256 and 38,557 UTF-8 bytes, and January 1 revision 6 SHA-256 and 43,274 bytes. Direct public retrieval unavailable; certification relies on completed hosted exact-commit checks.",
+          "verified_at": "2027-01-02T05:26:11Z"
         }
-      ]
+      ],
+      "production_verified_at": "2027-01-02T05:26:11Z",
+      "production_verified_revision": 6,
+      "last_verified_at": "2027-01-02T05:26:11Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2027-01-01&revision=6",
+      "production_commit": "7d65ed77bf3ee864cac62a01a30e3266dd5229bc",
+      "production_workflow_run_id": 53248337263,
+      "githack_workflow_run_id": 53248337309,
+      "verification_scope": "Exact main 7d65ed77bf3ee864cac62a01a30e3266dd5229bc passed Cloudflare workflow 53248337263 (production job 164904922577, including actual production assets, caching, navigation, Quiz and Match; newest immutable archive permalink renders exact selected edition; 9,827 PASS log entries) and GitHack workflow 53248337309 (job 164899714451, both new term pages and revision 6 edition). Independently matched pinned and current November 2 collector SHA-256 and 38,557 UTF-8 bytes, and January 1 revision 6 SHA-256 and 43,274 bytes. Direct public retrieval unavailable; certification relies on completed hosted exact-commit checks."
     }
   ]
 }

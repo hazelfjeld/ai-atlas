@@ -1491,7 +1491,7 @@
       "sha256": "822fd19f3ffe38af728fed275ea0dbddf38f7ba9cbd574197f790dd81f31fcf0"
     }
   ],
-  "last_successful_publish_at": "2027-01-02T02:28:48Z",
-  "status": "edition_revision_6_pending_production_verification",
-  "coverage_note": "2027-01-01 v6: two established catalog concepts added, eight reviewed reports and all previous catalog entries retained. Pending exact production verification; no collector cutoff advance."
+  "last_successful_publish_at": "2027-01-02T05:26:11Z",
+  "status": "edition_revision_6_production_verified",
+  "coverage_note": "2027-01-01 v6: two established catalog concepts added; eight reviewed reports and all previous catalog entries retained. Production-verified through exact hosted HTTP, browser and GitHack checks; no collector cutoff advance."
 }
