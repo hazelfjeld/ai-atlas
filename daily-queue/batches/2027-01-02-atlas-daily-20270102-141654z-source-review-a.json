@@ -1,0 +1,701 @@
+{
+  "schema": 1,
+  "batch_id": "atlas-daily-20270102-141654z-source-review-a",
+  "edition_date": "2027-01-02",
+  "timezone": "America/Chicago",
+  "collected_at": "2027-01-02T14:16:54Z",
+  "coverage_start": "2026-12-31T12:23:32Z",
+  "coverage_end": "2027-01-02T14:16:54Z",
+  "coverage_status": "partial",
+  "coverage_note": "Bounded current window overlaps the preceding partial collection by 26 hours. No successful historical cutoff exists; earlier intervals remain uncertified. December 23 MetaEnv is explicit catch-up; GR00T initial release date unresolved. Snapshot timestamp from scheduled run.",
+  "overlap_lookback_start": "2026-12-31T12:23:32Z",
+  "source_health_note": "Primary model cards, abstracts, repository release notes, mathematical reference and issue thread reviewed; search-only leads not promoted. Catalog manifest and source indexes checked; 57 prior batch hashes matched receipt ledger. Full alias and historical recovery remain incomplete.",
+  "coverage_backlog": [
+    "Recover older uncertified intervals in bounded source-diverse batches without changing successful cutoff.",
+    "Broaden hardware, audio/video, APIs, framework releases, data/RAG and independent journalism coverage; arXiv metadata API remains inaccessible.",
+    "Review pending Codex original vendor statement and Starcloud official order; no duplicate Codex news ID.",
+    "Complete canonical alias and prior deferred-proposal review."
+  ],
+  "pending_review": [
+    {
+      "id": "ai-news:openai:codex-desktop-analytics:2026-12-31",
+      "status": "deferred_original_id_preserved",
+      "source_url": "https://github.com/openai/codex/issues/71902",
+      "note": "January 1 issue update attributes a mitigation and acknowledgment to a December 31 vendor representative post. Original post inaccessible; no confirmed correction or duplicate item. Verify official statement, scope, retention and mitigation."
+    },
+    {
+      "id": "ai-news:fcc:starcloud-orbital-data-centers:2026-12-31",
+      "status": "deferred_primary_source_unavailable",
+      "source_url": "https://www.publicnow.com/view/3AB64E99BEC959FE1BE182B824A408B8330A9958",
+      "note": "Search surfaced FCC DA-26-1400; primary order not retrieved and two secondary pages failed on open. No operating capacity claim."
+    },
+    {
+      "id": "review:openai-math-manuscripts:2027-01-01",
+      "status": "deferred_unverified_claim",
+      "note": "Discovery sources report mathematical manuscripts; no primary proof/specification review conducted. Do not present conjectures as solved."
+    }
+  ],
+  "sources_checked": [
+    {
+      "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "status": "success",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+    },
+    {
+      "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+      "status": "success",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+    },
+    {
+      "url": "https://huggingface.co/blog/abacusai/introducing-dial",
+      "status": "success",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+    },
+    {
+      "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+      "status": "success",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.39189",
+      "status": "success",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+    },
+    {
+      "url": "https://github.com/Violet24K/MetaEnv",
+      "status": "success",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+      "status": "success",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.50961",
+      "status": "success",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.51114",
+      "status": "success",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.50850",
+      "status": "success",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.50972",
+      "status": "success",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+    },
+    {
+      "url": "https://nhigham.com/2023/06/01/what-is-the-schur-complement-of-a-matrix/",
+      "status": "success",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "status": "success",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases",
+      "status": "success",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+    },
+    {
+      "url": "https://github.com/openai/codex/issues/71902",
+      "status": "success",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "method": "Opened accessible primary source, research reference, category listing, or issue thread; relevant text reviewed."
+    }
+  ],
+  "sources_failed": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&max_results=5",
+      "error": "Metadata endpoint inaccessible; recent listing and individual abstracts opened instead.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2027-01-02T14:16:54Z"
+    },
+    {
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "error": "Original Codex response inaccessible; issue author quotes response but independent direct confirmation not obtained.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2027-01-02T14:16:54Z"
+    },
+    {
+      "url": "https://www.publicnow.com/view/3AB64E99BEC959FE1BE182B824A408B8330A9958",
+      "error": "FCC press-release mirror inaccessible on open.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2027-01-02T14:16:54Z"
+    },
+    {
+      "url": "https://tech.yahoo.com/science/articles/fcc-approves-startups-request-88-183433872.html",
+      "error": "Independent report inaccessible on open. Official FCC order not retrieved.",
+      "status": "failed_or_incomplete",
+      "checked_at": "2027-01-02T14:16:54Z"
+    }
+  ],
+  "tldr": [
+    "Arcee's sparse base checkpoints, activation-scaling variants and a robot-specific checkpoint expand options for research and adaptation; published benchmark gains remain conditional.",
+    "Studies of low-precision arithmetic, verifier calibration and silent context truncation emphasize that system-level reliability requires more than model capability."
+  ],
+  "news": [
+    {
+      "id": "ai-news:arcee:neo-base-family:2027-01-01",
+      "title": "Arcee releases two sparse Neo base checkpoints",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "MoE",
+        "Training"
+      ],
+      "summary": "Neo-Flash-Base has 426B parameters and was trained on 18T tokens; its repeated middle layers yield 96 effective layers from 48. Neo-Lite-Base has 206B total and 4.07B active parameters with 512K context. Both are downloadable base checkpoints.",
+      "why_it_matters": "These weights enable independent post-training and comparative experiments on sparse and looped architectures.",
+      "caveat": "Not instruction-tuned. Flash weights require about 852 GB in BF16 or 340 GB in the prepacked format; low active count does not remove total weight memory. Training and evaluations are developer-reported; technical report forthcoming.",
+      "source_url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "canonical_url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "publisher": "Arcee AI",
+      "type": "official model card",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "day; exact first public time not verified",
+      "publication_time_utc": null,
+      "event_date": "2027-01-01",
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "collection_classification": "current_window",
+      "evidence_type": "vendor_release",
+      "release_status": "developer-reported release",
+      "sources": [
+        {
+          "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+          "publisher": "Arcee AI",
+          "type": "official model card"
+        },
+        {
+          "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+          "publisher": "Arcee AI",
+          "type": "official model card"
+        }
+      ],
+      "version": "Neo-Flash-Base / Neo-Lite-Base"
+    },
+    {
+      "id": "ai-news:abacus-ai:dial:2027-01-01",
+      "title": "Abacus AI releases activation-rescaling model variants",
+      "category": "models",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Interpretability",
+        "Inference",
+        "Evaluation"
+      ],
+      "summary": "DIAL supplies model-specific activation scaling coefficients that can be incorporated into existing weights. The developer reports Llama 3.3 70B summarization hallucination rate declining from 4.1% to 1.7% on the cited Vectara evaluation; a separate calibration variant abstains more often.",
+      "why_it_matters": "A compact behavior-specific modification may offer an alternative to full fine-tuning for narrow objectives.",
+      "caveat": "Metrics are task-specific and most runs are developer-reported. Faithful variants may omit detail and calibrated models may over-abstain. No universal reliability, safety or performance guarantee; base-model licenses apply.",
+      "source_url": "https://huggingface.co/blog/abacusai/introducing-dial",
+      "canonical_url": "https://huggingface.co/blog/abacusai/introducing-dial",
+      "publisher": "Abacus AI",
+      "type": "developer release article",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "day; exact first public time not verified",
+      "publication_time_utc": null,
+      "event_date": "2027-01-01",
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "collection_classification": "current_window",
+      "evidence_type": "vendor_release",
+      "release_status": "developer-reported release",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/abacusai/introducing-dial",
+          "publisher": "Abacus AI",
+          "type": "developer release article"
+        }
+      ],
+      "version": "DIAL initial family"
+    },
+    {
+      "id": "ai-news:nvidia:gr00t2-robodojo",
+      "title": "NVIDIA shares a RoboDojo-specific GR00T 2 checkpoint",
+      "category": "robotics",
+      "tags": [
+        "AI",
+        "DL",
+        "Robotics",
+        "Multimodal",
+        "Evaluation"
+      ],
+      "summary": "The model card documents a checkpoint adapted to the ARX X5 two-arm robot and three cameras. NVIDIA reports 2,457 successful episodes out of 6,299 across 54 task configurations (39.0%).",
+      "why_it_matters": "A benchmark-specific downloadable checkpoint supplies a comparison point for reproducible robot-policy research.",
+      "caveat": "Exact initial posting date unverified; weights occupy 22.4 GB in BF16. Results are specific to the evaluated embodiment and configuration, not evidence of general robot competence or safety.",
+      "source_url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+      "canonical_url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+      "publisher": "NVIDIA",
+      "type": "official model card",
+      "publication_date": null,
+      "publication_date_precision": "unknown; card observed on collection date",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "collection_classification": "date_unresolved",
+      "evidence_type": "vendor_release",
+      "release_status": "developer-reported release",
+      "sources": [
+        {
+          "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+          "publisher": "NVIDIA",
+          "type": "official model card"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:arxiv:2612.39189",
+      "title": "MetaEnv adapts interfaces rather than model weights",
+      "category": "agents",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Transfer learning",
+        "Tools"
+      ],
+      "summary": "The authors propose adapting human-oriented environments for agents through reusable general principles, retrieval of similar past adaptations and local exploration. The resulting environment-specific adapters modify the agent-facing interface.",
+      "why_it_matters": "Improving observations and action abstractions can complement model fine-tuning, especially when existing software was designed for humans.",
+      "caveat": "December 23 preprint discovered during this run, not a January 2 paper. Reported benchmark improvements are not independently replicated; wrappers must preserve authorization and action constraints.",
+      "source_url": "https://arxiv.org/abs/2612.39189",
+      "canonical_url": "https://arxiv.org/abs/2612.39189",
+      "publisher": "Li et al.",
+      "type": "author preprint",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day; exact first public time not verified",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "collection_classification": "catch_up",
+      "evidence_type": "research_preprint",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.39189",
+          "publisher": "Li et al.",
+          "type": "author preprint"
+        },
+        {
+          "url": "https://github.com/Violet24K/MetaEnv",
+          "publisher": "MetaEnv authors",
+          "type": "research code"
+        }
+      ],
+      "version": "arXiv:2612.39189"
+    },
+    {
+      "id": "ai-news:llama.cpp:b13895",
+      "title": "llama.cpp adjusts Jinja generation-prompt handling",
+      "category": "tools",
+      "tags": [
+        "AI",
+        "LLM",
+        "SLM",
+        "Inference",
+        "Tooling"
+      ],
+      "summary": "The b13895 pre-release changes chat-template handling to pass the generation-prompt flag to Jinja when the flag is false.",
+      "why_it_matters": "Correct template semantics matter for local inference parity and model evaluation reproducibility.",
+      "caveat": "A narrow compatibility change, not a throughput improvement. Pre-release; behavior and regressions not independently tested.",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+      "publisher": "llama.cpp maintainers",
+      "type": "release notes",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "day; exact first public time not verified",
+      "publication_time_utc": null,
+      "event_date": "2027-01-01",
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "collection_classification": "current_window",
+      "evidence_type": "software_release",
+      "release_status": "pre-release",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+          "publisher": "llama.cpp maintainers",
+          "type": "release notes"
+        }
+      ],
+      "version": "b13895"
+    },
+    {
+      "id": "ai-news:arxiv:2612.50961",
+      "title": "Study finds silent truncation can remove local-model safety instructions",
+      "category": "safety",
+      "tags": [
+        "AI",
+        "LLM",
+        "SLM",
+        "Safety",
+        "Inference"
+      ],
+      "summary": "In a controlled study of six local runtimes, the author reports that specific default Ollama and KoboldCpp versions silently remove initial instructions on oversized inputs. Across eight tested models, the observed rate of broken rules rose from 45% to 93% after truncation.",
+      "why_it_matters": "Context overflow handling is a system-level safety issue; explicit rejection or preservation of trusted policy needs independent tests.",
+      "caveat": "Version- and configuration-specific preprint; not an actual attack incident or proof that all installations are affected. Preserve policy and enforce sensitive permissions outside the model.",
+      "source_url": "https://arxiv.org/abs/2612.50961",
+      "canonical_url": "https://arxiv.org/abs/2612.50961",
+      "publisher": "Stanley Nwakamma",
+      "type": "author preprint",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "day; exact first public time not verified",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "collection_classification": "current_window",
+      "evidence_type": "research_preprint",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.50961",
+          "publisher": "Stanley Nwakamma",
+          "type": "author preprint"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:arxiv:2612.51114",
+      "title": "EHR-State learns longitudinal clinical representations",
+      "category": "applications",
+      "tags": [
+        "AI",
+        "DL",
+        "Healthcare",
+        "World models",
+        "Evaluation"
+      ],
+      "summary": "A causal transformer with a clinical event tokenizer models irregular longitudinal electronic records. Authors describe self-supervised trajectory training followed by multitask predictive learning and evaluation across 150 tasks and five sources.",
+      "why_it_matters": "Longitudinal representation learning may help transfer clinical prediction models across tasks with limited labels.",
+      "caveat": "Retrospective author-reported research; no clinical deployment, prospective patient benefit or suitability for individual medical decisions established.",
+      "source_url": "https://arxiv.org/abs/2612.51114",
+      "canonical_url": "https://arxiv.org/abs/2612.51114",
+      "publisher": "Wan et al.",
+      "type": "author preprint",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "day; exact first public time not verified",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "collection_classification": "current_window",
+      "evidence_type": "research_preprint",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.51114",
+          "publisher": "Wan et al.",
+          "type": "author preprint"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:arxiv:2612.50850",
+      "title": "Row scaling reduces error in low-precision fast matrix multiplication",
+      "category": "research",
+      "tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Quantization",
+        "Inference",
+        "Numerics"
+      ],
+      "summary": "The authors normalize rows before block mixing and calibrate equivalent mixing formulas offline to reduce rounding error. Across eight 6B-14B models they report about 35% lower aggregate FP8 KL divergence against BF16 than baseline fast FP8, with about 5% prefill latency reduction versus fused standard FP8 on H20 GPUs.",
+      "why_it_matters": "Numerically aware fast matrix multiplication can reduce prefill work while limiting errors from mixing tokens with unequal activation magnitude.",
+      "caveat": "Preprint results depend on hardware, model, context and baselines; no general speedup or end-to-end quality guarantee.",
+      "source_url": "https://arxiv.org/abs/2612.50850",
+      "canonical_url": "https://arxiv.org/abs/2612.50850",
+      "publisher": "Xie et al.",
+      "type": "author preprint",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "day; exact first public time not verified",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "collection_classification": "current_window",
+      "evidence_type": "research_preprint",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.50850",
+          "publisher": "Xie et al.",
+          "type": "author preprint"
+        }
+      ]
+    },
+    {
+      "id": "ai-news:arxiv:2612.50972",
+      "title": "Reasoning-verifier calibration study separates ranking from decision errors",
+      "category": "research",
+      "tags": [
+        "AI",
+        "ML",
+        "LLM",
+        "Evaluation",
+        "Calibration"
+      ],
+      "summary": "The authors examine threshold-based verdict deferral and show how threshold placement changes selective risk even when ranking is strong. Their experiments compare outcome and process verifiers across two model families.",
+      "why_it_matters": "A verifier with good ranking can still make poor binary decisions; risk-coverage analysis can expose this problem.",
+      "caveat": "Theoretical conclusions require stated regularity assumptions and empirical gains depend on the tested models and task distributions. No broad claim that either verifier class wins.",
+      "source_url": "https://arxiv.org/abs/2612.50972",
+      "canonical_url": "https://arxiv.org/abs/2612.50972",
+      "publisher": "Zhong and Xu",
+      "type": "author preprint",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "day; exact first public time not verified",
+      "publication_time_utc": null,
+      "event_date": null,
+      "discovered_at": "2027-01-02T14:16:54Z",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "review_status": "source_checked_pending_publisher_review",
+      "collection_classification": "current_window",
+      "evidence_type": "research_preprint",
+      "release_status": "preprint",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.50972",
+          "publisher": "Zhong and Xu",
+          "type": "author preprint"
+        }
+      ]
+    }
+  ],
+  "technologies": [
+    {
+      "date_checked": "2027-01-02",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "tech-proposal:arcee:neo-flash-base",
+      "name": "Neo-Flash-Base",
+      "aliases": [
+        "Arcee Neo Flash Base"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "MoE",
+        "Training"
+      ],
+      "explanation": "A 426B sparse text base model whose shared middle layers are executed repeatedly.",
+      "conditional_advantage": "For teams with a large cluster, a downloadable base checkpoint enables experiments with recurrent depth and custom post-training without training the backbone from scratch.",
+      "best_fit_uses": [
+        "Distributed post-training",
+        "Looped-transformer research",
+        "Base-model completion experiments"
+      ],
+      "tradeoffs": [
+        "Repeated computation increases effective depth",
+        "Very large total weight footprint",
+        "No instruction tuning"
+      ],
+      "alternatives": [
+        "Neo-Lite-Base",
+        "River-1-Base",
+        "Other sparse base checkpoints"
+      ],
+      "hardware_runtime_constraints": "Developer lists 852 GB BF16 and 340 GB prepacked expert-parallel weights; BF16 tested on four GB300 GPUs with CUDA 13.0 and Python 3.12. Actual memory including KV cache and overhead varies.",
+      "official_documentation_url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "license_uncertainty": "Model card declares OpenMDW 1.1; terms and downstream obligations not audited.",
+      "availability_uncertainty": "Model card and download options accessible; no download or execution verified; post-trained variants planned.",
+      "pricing_uncertainty": "No hosted inference or cluster cost verified.",
+      "source_links": [
+        {
+          "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+          "publisher": "Arcee AI",
+          "type": "official model card"
+        },
+        {
+          "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+          "publisher": "Arcee AI",
+          "type": "official model card"
+        }
+      ],
+      "existing_profile_id": null,
+      "related_profile_ids": [
+        "TECH-0288"
+      ]
+    },
+    {
+      "date_checked": "2027-01-02",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "tech-proposal:abacus-ai:dial",
+      "name": "Abacus AI DIAL",
+      "aliases": [
+        "Dynamic Inference-Time Activation Levels",
+        "DIAL by Abacus AI"
+      ],
+      "usage_tags": [
+        "AI",
+        "DL",
+        "LLM",
+        "Inference",
+        "Interpretability"
+      ],
+      "explanation": "Behavior-targeted activation scaling supplied as compact model-specific coefficients or already merged weights.",
+      "conditional_advantage": "When a supported base model has a narrow behavior problem and the desired modification passes independent tests, applying coefficients may avoid full-model fine-tuning and additional runtime modules.",
+      "best_fit_uses": [
+        "Source-faithful summarization experiments",
+        "Calibration and abstention studies",
+        "Controlled activation intervention evaluation"
+      ],
+      "tradeoffs": [
+        "May omit useful detail or increase abstention",
+        "Effects can differ on unseen tasks",
+        "Model-specific coefficients and behavior interactions"
+      ],
+      "alternatives": [
+        "Supervised fine-tuning",
+        "LoRA",
+        "Prompt-based grounding",
+        "Activation steering"
+      ],
+      "hardware_runtime_constraints": "Merged variants retain original model size and require compatible base-model inference hardware; GGUF options exist. Runtime and merge cost not independently tested.",
+      "official_documentation_url": "https://huggingface.co/blog/abacusai/introducing-dial",
+      "license_uncertainty": "Developer says each variant inherits its base license; verify each individual artifact.",
+      "availability_uncertainty": "Release article and model cards accessible; no files downloaded or evaluated.",
+      "pricing_uncertainty": "No hosted pricing verified.",
+      "source_links": [
+        {
+          "url": "https://huggingface.co/blog/abacusai/introducing-dial",
+          "publisher": "Abacus AI",
+          "type": "developer release article"
+        }
+      ],
+      "existing_profile_id": null,
+      "related_profile_ids": [
+        "TECH-0288"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "date_checked": "2027-01-02",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "term-proposal:schur-complement",
+      "name": "Schur complement",
+      "aliases": [
+        "Schur complement of a matrix",
+        "Block Schur complement"
+      ],
+      "definition": "The matrix left for the remaining variables after eliminating one invertible block of a block linear system.",
+      "mechanism": "For blocks A,B,C,D with invertible A, eliminate x from Ax+By=u and Cx+Dy=v to obtain (D-C A^{-1} B)y=v-C A^{-1}u. The remaining coefficient matrix is the Schur complement. For Gaussian covariance blocks it also describes conditional covariance.",
+      "usage_tags": [
+        "ML",
+        "DL",
+        "Mathematics",
+        "Linear algebra",
+        "Probabilistic modeling"
+      ],
+      "example": "If A=4, B=C=2 and D=3, the Schur complement is 3-2*(1/4)*2=2. In a two-variable Gaussian this is the conditional variance of the second variable given the first.",
+      "caveat": "Requires an invertible eliminated block for the ordinary formula; avoid explicitly forming the inverse in numerical implementations. Ill-conditioned blocks can amplify errors. Generalized variants require extra conditions.",
+      "alternatives": [
+        "Block Gaussian elimination",
+        "Cholesky factorization",
+        "Direct linear solve"
+      ],
+      "related_existing_ids": [
+        "MLD-0454",
+        "MLD-0455"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://nhigham.com/2023/06/01/what-is-the-schur-complement-of-a-matrix/",
+          "publisher": "Nick Higham",
+          "type": "mathematical exposition with derivation"
+        }
+      ],
+      "term_origin": "Established numerical linear algebra; new-to-Atlas candidate, not a new discovery. Canonical manifest screened; full alias verification pending.",
+      "existing_term_id": null
+    },
+    {
+      "date_checked": "2027-01-02",
+      "checked_at": "2027-01-02T14:16:54Z",
+      "review_status": "source_checked_pending_publisher_catalog_dedup",
+      "id": "term-proposal:agentic-world-optimization",
+      "name": "Agentic world optimization",
+      "aliases": [
+        "Agentic World Optimization (MetaEnv)"
+      ],
+      "definition": "An approach that improves the environment-facing interface for an AI agent rather than relying only on changes to the agent itself.",
+      "mechanism": "MetaEnv transfers general adaptation principles and retrieves examples from similar environments, then uses local exploration to construct adapters that simplify observations or available actions.",
+      "usage_tags": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Transfer learning",
+        "Tool use"
+      ],
+      "example": "An authorized office workflow adapter exposes stable structured fields in place of visually ambiguous buttons so a fixed agent can identify the appropriate action while still requiring confirmation for consequential operations.",
+      "caveat": "A research paradigm proposed in a December 23 preprint, not a universal standard. Benefits depend on interface similarity and adapter quality; permissions, confirmation and auditability must not be weakened.",
+      "alternatives": [
+        "Agent fine-tuning",
+        "Explicit structured tool APIs",
+        "Prompt engineering",
+        "Computer-use policies"
+      ],
+      "related_existing_ids": [
+        "MLD-1246",
+        "MLD-1379"
+      ],
+      "related_profile_ids": [],
+      "primary_references": [
+        {
+          "url": "https://arxiv.org/abs/2612.39189",
+          "publisher": "Li et al.",
+          "type": "author preprint"
+        },
+        {
+          "url": "https://github.com/Violet24K/MetaEnv",
+          "publisher": "MetaEnv authors",
+          "type": "research code"
+        }
+      ],
+      "term_origin": "Emerging author terminology, first paper dated 2026-12-23; discovered this run. Canonical manifest screened; full alias verification pending.",
+      "existing_term_id": null
+    }
+  ],
+  "corrections": []
+}
