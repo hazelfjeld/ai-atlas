@@ -1,0 +1,90 @@
+[
+  {
+    "id": "MLD-1457",
+    "term": "Semantic ontology layer",
+    "aliases": [
+      "Ontology grounding layer",
+      "Ontology-based semantic layer"
+    ],
+    "definition": "A governed representation of domain concepts, relationships, metrics and mappings to data sources that supplies consistent meanings to query systems and AI agents.",
+    "topic": "Retrieval and search",
+    "example": "An analytics agent resolves active customer to an approved definition using CRM and billing tables, reuses the certified metric, and returns its query and data lineage.",
+    "caveat": "A semantic layer is only as reliable as its mappings, definitions and source data. It does not replace access controls, query validation or expert review.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Agents",
+      "Retrieval",
+      "Data"
+    ],
+    "stages": [
+      "Data",
+      "Inference",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0608",
+      "MLD-0264",
+      "MLD-0494",
+      "MLD-1033"
+    ],
+    "reference_url": "https://github.com/NVIDIA/auto-ontology",
+    "source_ids": [
+      "NVIDIA-ONTOLOGY-2027",
+      "W3C-OWL-ONTOLOGY"
+    ],
+    "level": "Intermediate",
+    "notes": "Established data modeling approach, new to Atlas; not all semantic layers use a formal ontology. The broader enterprise semantic layer is not treated as an exact alias.",
+    "related": [
+      "Knowledge graph",
+      "Data lineage",
+      "Grounding",
+      "Retrieval-augmented generation"
+    ]
+  },
+  {
+    "id": "MLD-1458",
+    "term": "Environment-grounded agent benchmark",
+    "aliases": [
+      "Task-environment benchmark",
+      "Interactive agent task benchmark"
+    ],
+    "definition": "An evaluation in which an agent acts in a tool-enabled environment and task success is checked against resulting state, artifacts or execution evidence rather than only a reference answer.",
+    "topic": "Evaluation design and benchmarks",
+    "example": "Give a web agent a test storefront and ask it to update an order; check the resulting record and any relevant unauthorized changes against a predefined success condition.",
+    "caveat": "Environment fidelity, initial state, verifier coverage, contamination and harness choices can affect scores. Passing tasks does not establish general autonomy or safety.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Agents",
+      "Evaluation",
+      "AI safety"
+    ],
+    "stages": [
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0041",
+      "MLD-0110",
+      "MLD-0371",
+      "MLD-1379",
+      "MLD-1398",
+      "MLD-1254"
+    ],
+    "reference_url": "https://arxiv.org/abs/2307.13854",
+    "source_ids": [
+      "WEBARENA-2023",
+      "WEBARENA-VERIFIED"
+    ],
+    "level": "Intermediate",
+    "notes": "An evaluation design subtype of agent evaluation; distinct from programmatic benchmark verification, which can also grade noninteractive artifacts. The November 2 queued arXiv reference was unavailable; WebArena and WebArena-Verified support the established approach.",
+    "related": [
+      "Agent evaluation",
+      "Benchmark",
+      "Environment",
+      "Agent harness",
+      "Programmatic benchmark verification",
+      "Train-test contamination"
+    ]
+  }
+]

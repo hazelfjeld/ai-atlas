@@ -1979,5 +1979,33 @@
     "url": "https://arxiv.org/abs/2612.50938",
     "kind": "Primary research preprint",
     "review_status": "Author abstract reviewed 2027-01-01; results not independently replicated."
+  },
+  {
+    "id": "NVIDIA-ONTOLOGY-2027",
+    "title": "NVIDIA Auto Ontology: repository and architecture documentation",
+    "url": "https://github.com/NVIDIA/auto-ontology",
+    "kind": "First-party implementation documentation",
+    "review_status": "Repository mechanism and expert certification reviewed 2027-01-01; no independent execution."
+  },
+  {
+    "id": "W3C-OWL-ONTOLOGY",
+    "title": "W3C: OWL Web Ontology Language Overview",
+    "url": "https://www.w3.org/TR/owl-features/",
+    "kind": "Primary W3C recommendation",
+    "review_status": "Ontology classes, properties and relations reviewed 2027-01-01."
+  },
+  {
+    "id": "WEBARENA-2023",
+    "title": "Zhou et al.: WebArena: A Realistic Web Environment for Building Autonomous Agents",
+    "url": "https://arxiv.org/abs/2307.13854",
+    "kind": "Primary research preprint",
+    "review_status": "Author abstract and functional correctness task design reviewed 2027-01-01; no independent replication."
+  },
+  {
+    "id": "WEBARENA-VERIFIED",
+    "title": "ServiceNow: WebArena-Verified",
+    "url": "https://github.com/ServiceNow/webarena-verified",
+    "kind": "First-party benchmark repository",
+    "review_status": "Deterministic evaluators and audit methodology reviewed 2027-01-01; no independent execution."
   }
 ]

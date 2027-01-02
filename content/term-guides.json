@@ -7744,5 +7744,86 @@
         "https://arxiv.org/abs/2612.50938"
       ]
     ]
+  },
+  "MLD-1457": {
+    "reviewed_on": "2027-01-01",
+    "prerequisites": [
+      "MLD-0608",
+      "MLD-0264",
+      "MLD-0494"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "An ontology defines domain concepts and relations. A semantic layer maps these concepts to actual data fields, joins, metric calculations and lineage. When an agent receives a question, it retrieves the relevant definitions and mappings before constructing a query. In NVIDIA Auto Ontology, schemas and query history help draft the model, while people review and certify its definitions. A knowledge graph can store relations, but the semantic layer also supplies a consistent interface for interpreting source data."
+      ],
+      [
+        "When and why to use it",
+        "Use it when several datasets or teams use overlapping names with different meanings, or when a model cannot reliably infer metric grain and join paths from schema names alone. Compare the same agent with and without the layer on held-out domain questions and approved queries."
+      ],
+      [
+        "Worked example",
+        "Suppose CRM lists customers, billing lists subscriptions, and finance defines active customer as a customer with a paid subscription at month end. Encode the customer identity mapping, approved join and metric definition. The agent retrieves that definition and produces a query using the stated cutoff. Test duplicates, canceled subscriptions and missing billing records. Return the query and its source lineage for review."
+      ],
+      [
+        "Relationship to related methods",
+        "A vector database can retrieve descriptions by similarity, but does not itself specify canonical meanings or join constraints. A formal ontology can express relationships and logical axioms; a semantic layer may instead use a simpler governed model. RAG can retrieve the relevant portion of either representation."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "Domain experts must maintain definitions when business rules or schemas change. Conflicting metrics require explicit policy, and poorly specified relationships may cause incorrect answers. Restrict source access separately and validate generated queries. Vendor benchmark claims are not independently replicated here."
+      ]
+    ],
+    "citations": [
+      [
+        "NVIDIA Auto Ontology: repository and architecture documentation",
+        "https://github.com/NVIDIA/auto-ontology"
+      ],
+      [
+        "W3C: OWL Web Ontology Language Overview",
+        "https://www.w3.org/TR/owl-features/"
+      ]
+    ]
+  },
+  "MLD-1458": {
+    "reviewed_on": "2027-01-01",
+    "prerequisites": [
+      "MLD-0041",
+      "MLD-0110",
+      "MLD-0371",
+      "MLD-1398"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "A benchmark defines an initial state, a goal, permitted actions and observations, and a way to check the outcome. The agent interacts through a harness. A verifier inspects the final state or execution evidence and can allow multiple valid action sequences. WebArena provides functional web environments and evaluates task completion; WebArena-Verified audits evaluators and supports deterministic scoring from captured traces."
+      ],
+      [
+        "When and why to use it",
+        "Use this design when a task requires tool execution, changes to state or navigation through a system. It measures whether actions produced the required outcome, rather than whether a response sounds plausible. Freeze the environment, reset state between runs, use comparable tool and time budgets, and report failures by task type."
+      ],
+      [
+        "Worked example",
+        "Create a sandbox issue tracker with an open test issue. Ask an agent to apply an approved label and assign it to a test user. A verifier checks the issue identifier, label and assignee in the resulting state; it also checks that unrelated issues were not modified. A success message without the actual state change earns no success credit."
+      ],
+      [
+        "Relationship to related methods",
+        "Agent evaluation is the broader study of agent behavior. Programmatic benchmark verification describes executable checks, which can also grade a one-shot artifact without a live environment. Environment-grounded benchmarks are specifically designed around interaction and outcome evidence."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "A verifier can miss unintended side effects or reject a valid solution. Data leakage, reset bugs, permission differences and harness changes can confound comparisons. Audit grader false positives and false negatives, retain traces and evaluate safety separately. WebArena results are author-reported; no independent reproduction is claimed."
+      ]
+    ],
+    "citations": [
+      [
+        "Zhou et al.: WebArena: A Realistic Web Environment for Building Autonomous Agents",
+        "https://arxiv.org/abs/2307.13854"
+      ],
+      [
+        "ServiceNow: WebArena-Verified",
+        "https://github.com/ServiceNow/webarena-verified"
+      ]
+    ]
   }
 }
