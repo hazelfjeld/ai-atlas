@@ -2035,5 +2035,12 @@
     "url": "https://github.com/Sandflow-ai/sand3d",
     "kind": "First-party code repository",
     "review_status": "Source text reviewed 2027-01-02; no independent execution or replication."
+  },
+  {
+    "id": "SHIBBOLETH-2026",
+    "title": "Pasquini et al.: Say Shibboleth: Fingerprinting the LLMs and Harnesses Behind Agentic Attacks",
+    "url": "https://arxiv.org/abs/2611.12386",
+    "kind": "Primary research paper abstract",
+    "review_status": "Source text reviewed 2027-01-02; author-reported experiments, not independently replicated."
   }
 ]

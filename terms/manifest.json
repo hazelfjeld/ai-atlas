@@ -196,12 +196,12 @@
   },
   "MLD-0040": {
     "path": "terms/MLD-0040-agent-containment.html",
-    "sha256": "b578b142ab0e6b577d2d3d56c52e7f5749c6951b0db6277edf6305d47b3509d8",
+    "sha256": "11819c18a81afd909967ba110c35faa34ffa2fcf909c9f2bc57c03a64ed104e1",
     "expanded": false
   },
   "MLD-0041": {
     "path": "terms/MLD-0041-agent-evaluation.html",
-    "sha256": "5aaab2d8aae25186c5f39c62725301babbd1190d69c1075d6a802ad74467ba13",
+    "sha256": "73e9fe8b85a170471450a5f380aee04abaae60e6c41f6eb4829872079b0407ba",
     "expanded": true
   },
   "MLD-0042": {
@@ -4781,7 +4781,7 @@
   },
   "MLD-0957": {
     "path": "terms/MLD-0957-prompt-injection.html",
-    "sha256": "6ad0275981499cf5d13265a205b45f5cb3de38fb5b0c2fa38503a3a9a89134b8",
+    "sha256": "0a4ca98789a8c77ade0625197602eb884f4cc229984e4c09b3f602d6e633e232",
     "expanded": true
   },
   "MLD-0958": {
@@ -5006,7 +5006,7 @@
   },
   "MLD-1002": {
     "path": "terms/MLD-1002-red-teaming.html",
-    "sha256": "8c44e0d2edcf1cb7bc5bc35ac4d3ba492d0f827d7ef01d96d85069d0354d9444",
+    "sha256": "c2c80bb05a71f3690d1a14dc34e899ca61d4444f0083594d1d543cf8c5d631da",
     "expanded": true
   },
   "MLD-1003": {
@@ -6891,7 +6891,7 @@
   },
   "MLD-1379": {
     "path": "terms/MLD-1379-agent-harness.html",
-    "sha256": "3350088eb7157a276ddf5bdafd5e0125f3d76bfc1c839c2fc2e6ed5cdcdcff9c",
+    "sha256": "b2924f4fb0617a8af67aec26b65f027896846a84b80ecf85c45b3b1f9222c9d3",
     "expanded": true
   },
   "MLD-1380": {
@@ -7292,6 +7292,11 @@
   "MLD-1459": {
     "path": "terms/MLD-1459-procedural-3d-representation.html",
     "sha256": "c63892a9e163179952a88ef16732d1f0fdeea365767441ee6b6f50d2afc816c2",
+    "expanded": true
+  },
+  "MLD-1460": {
+    "path": "terms/MLD-1460-shibboleth-trap.html",
+    "sha256": "b3b27766f5fce609ed4a7594d0e0b3d1c5eb6dd8ce34c90b763b2b5377f545f9",
     "expanded": true
   }
 }

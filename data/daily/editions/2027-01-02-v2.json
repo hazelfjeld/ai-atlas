@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "edition_date": "2027-01-02",
+  "timezone": "America/Chicago",
+  "published_at": "2027-01-02T10:29:38Z",
+  "coverage": {
+    "start": "2027-01-02T06:27:54Z",
+    "end": "2027-01-02T10:29:38Z",
+    "status": "partial",
+    "note": "Catalog-only editorial publication from the November 9 and November 10 deferred queues. No January 2 news collection was performed; the separately scheduled collector remains responsible for news coverage. An empty news list is not evidence of no developments.",
+    "sources_checked": [
+      {
+        "url": "https://arxiv.org/abs/2009.08026",
+        "publisher": "Jones et al.: ShapeAssembly: Learning to Generate Programs for 3D Shape Structure Synthesis",
+        "type": "Primary paper abstract",
+        "status": "success",
+        "checked_at": "2027-01-02T06:27:54Z",
+        "method": "Primary text reviewed for the deferred term; no independent execution or replication."
+      },
+      {
+        "url": "https://github.com/rkjones4/ShapeAssembly",
+        "publisher": "ShapeAssembly: author code release",
+        "type": "First-party code repository",
+        "status": "success",
+        "checked_at": "2027-01-02T06:27:54Z",
+        "method": "Primary text reviewed for the deferred term; no independent execution or replication."
+      },
+      {
+        "url": "https://huggingface.co/blog/Sandflow/sand3d-106094-3d-objects-in-one-code-substrate-for",
+        "publisher": "Sandflow: Sand3D dataset and representation",
+        "type": "First-party dataset description",
+        "status": "success",
+        "checked_at": "2027-01-02T06:27:54Z",
+        "method": "Primary text reviewed for the deferred term; no independent execution or replication."
+      },
+      {
+        "url": "https://github.com/Sandflow-ai/sand3d",
+        "publisher": "Sandflow: Sand3D Python library",
+        "type": "First-party code repository",
+        "status": "success",
+        "checked_at": "2027-01-02T06:27:54Z",
+        "method": "Primary text reviewed for the deferred term; no independent execution or replication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.12386",
+        "publisher": "Pasquini et al.",
+        "type": "Primary research paper abstract",
+        "status": "success",
+        "checked_at": "2027-01-02T10:29:38Z",
+        "method": "Primary abstract v2 reviewed; no independent execution or replication."
+      }
+    ],
+    "sources_failed": []
+  },
+  "tldr": [
+    "Atlas adds expanded guides to procedural 3D representation and Shibboleth traps, a defensive agent-attribution research technique.",
+    "This is an Atlas-only catalog update; the January 2 news collection remains pending."
+  ],
+  "news": [],
+  "technologies": [],
+  "terms": [
+    {
+      "id": "MLD-1459",
+      "title": "Procedural 3D representation",
+      "summary": "A representation of a three-dimensional object or shape as executable construction operations with named parts and editable parameters, rather than only its final sampled or tessellated geometry.",
+      "category": "methods",
+      "tags": [
+        "Atlas",
+        "AI",
+        "ML",
+        "LLM",
+        "3D",
+        "Generative models",
+        "Program synthesis"
+      ],
+      "why_it_matters": "Separates editable object structure from final geometry, enabling program synthesis and controlled variations.",
+      "caveat": "The program may execute successfully while producing intersections, invalid topology, unrealistic joints or a physically unstable object. Expressiveness and portability depend on the available operations and geometry engine.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas_established_concept",
+      "source_url": "https://arxiv.org/abs/2009.08026",
+      "publication_date": null,
+      "event_date": null,
+      "discovered_at": "2026-11-09T14:46:52Z",
+      "added_to_atlas_at": "2027-01-02T06:27:54Z",
+      "catalog_path": "terms/MLD-1459-procedural-3d-representation.html",
+      "source_record_id": "term-proposal:procedural-3d-representation:2026-11-09"
+    },
+    {
+      "id": "MLD-1460",
+      "title": "Shibboleth trap",
+      "summary": "A defensive honeypot designed to elicit observable behavior that can help distinguish an AI agent’s underlying model or execution harness from other candidates.",
+      "category": "safety",
+      "tags": [
+        "Atlas",
+        "AI",
+        "LLM",
+        "Agents",
+        "Security",
+        "Evaluation"
+      ],
+      "why_it_matters": "Separates model and harness attribution from an agent’s self-reported identity, while retaining uncertainty.",
+      "caveat": "A behavioral fingerprint is not proof of identity. Accuracy depends on the candidate set, tasks and configuration changes; real deployments require privacy-aware telemetry, calibrated uncertainty and independent validation.",
+      "review_status": "atlas_new_term_primary_source_checked",
+      "release_status": "new_to_atlas_research_technique",
+      "source_url": "https://arxiv.org/abs/2611.12386",
+      "publication_date": "2026-11-09",
+      "event_date": null,
+      "discovered_at": "2026-11-10T14:17:57.944Z",
+      "added_to_atlas_at": "2027-01-02T10:29:38Z",
+      "catalog_path": "terms/MLD-1460-shibboleth-trap.html",
+      "source_record_id": "term-proposal:shibboleth-trap:2026-11-10"
+    }
+  ],
+  "site_changes": [],
+  "corrections": []
+}

@@ -9,7 +9,7 @@
     "papers": 30,
     "alerts": 10,
     "technologies": 319,
-    "terms": 1459,
+    "terms": 1460,
     "playbooks": 20
   },
   "prepared_counts": {
@@ -1069,6 +1069,13 @@
         "sha256": "0690742e097476c6c9c3ade564847f7f9ccd9e5287c6e5893e9f7b6c7bf8dd1c",
         "kind": "terms",
         "count": 1
+      },
+      {
+        "path": "data/terms-120.json",
+        "bytes": 1620,
+        "sha256": "2505b9a43b86eed565977f40c0508977c23ce792194e542241cb92f767d60a38",
+        "kind": "terms",
+        "count": 1
       }
     ]
   },
@@ -1080,8 +1087,8 @@
     },
     {
       "path": "data/dictionary-sources.json",
-      "bytes": 87514,
-      "sha256": "67ed7e6abb3bab92f6c9ce5f42b1b036d6dd650531ee85fb30bcfb64cab95674"
+      "bytes": 87871,
+      "sha256": "691765135d9a2c16b66986436e49592660f930ec0a26e43fe9f3d9790d75f222"
     },
     {
       "path": "data/technology-sources.json",
@@ -1136,10 +1143,10 @@
   ],
   "archive_sha256": "1f1b648e113cec13583217e9ae363def0028506706eed28a7f1f6b9cd4793125",
   "encyclopedia": {
-    "imported_term_count": 1459,
-    "linked_term_count": 1459,
-    "detailed_page_count": 173,
-    "editorially_reviewed_guide_count": 173,
+    "imported_term_count": 1460,
+    "linked_term_count": 1460,
+    "detailed_page_count": 174,
+    "editorially_reviewed_guide_count": 174,
     "reviewed_on": "2027-01-02",
     "page_manifest": "terms/manifest.json"
   },
@@ -2089,6 +2096,13 @@
         "date_added": "2027-01-02",
         "source_checked_on": "2027-01-02",
         "review_scope": "Pinned and current November 9 collector SHA-256 and 36,392 UTF-8 bytes independently matched; all 1,458 existing canonical names and aliases screened. ShapeAssembly author abstract and code repository, and Sand3D first-party dataset description and library reviewed. Established representation pattern, not a newly coined technique; no independent execution or news collection."
+      },
+      {
+        "id": "MLD-1460",
+        "source_proposal_id": "term-proposal:shibboleth-trap:2026-11-10",
+        "date_added": "2027-01-02",
+        "source_checked_on": "2027-01-02",
+        "review_scope": "Pinned and current November 10 collector SHA-256 and 32,020 UTF-8 bytes independently matched; 1,459 canonical names and aliases screened. Primary paper abstract (v2, November 18) reviewed. Reported results are limited to the evaluated candidate models and harnesses; no independent execution or replication. No January 2 news collection."
       }
     ]
   }

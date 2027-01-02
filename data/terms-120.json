@@ -1,0 +1,45 @@
+[
+  {
+    "id": "MLD-1460",
+    "term": "Shibboleth trap",
+    "aliases": [
+      "Agent fingerprinting trap",
+      "Shibboleth traps"
+    ],
+    "definition": "A defensive honeypot designed to elicit observable behavior that can help distinguish an AI agent’s underlying model or execution harness from other candidates.",
+    "topic": "Security, privacy, and fairness",
+    "example": "In an authorized test environment, a defender compares interaction telemetry from known agent configurations and uses it as probabilistic evidence when examining an unfamiliar agent.",
+    "caveat": "A behavioral fingerprint is not proof of identity. Accuracy depends on the candidate set, tasks and configuration changes; real deployments require privacy-aware telemetry, calibrated uncertainty and independent validation.",
+    "tags": [
+      "AI",
+      "LLM",
+      "Agents",
+      "Security",
+      "Evaluation"
+    ],
+    "stages": [
+      "Evaluation",
+      "Deployment"
+    ],
+    "related_ids": [
+      "MLD-0040",
+      "MLD-0041",
+      "MLD-1379",
+      "MLD-0957",
+      "MLD-1002"
+    ],
+    "reference_url": "https://arxiv.org/abs/2611.12386",
+    "source_ids": [
+      "SHIBBOLETH-2026"
+    ],
+    "level": "Intermediate",
+    "notes": "Named in the November 9, 2026 paper Say Shibboleth, revised November 18. The paper describes model and harness fingerprinting as a defensive attribution method. Research results are not independently replicated by Atlas.",
+    "related": [
+      "Agent containment",
+      "Agent evaluation",
+      "Agent harness",
+      "Prompt injection",
+      "Red teaming"
+    ]
+  }
+]
