@@ -314,15 +314,22 @@ def native_directory_article_skip(body, path, *, native_concept_article=False):
         assert body.startswith(heading), 'Directory must start with the article heading: ' + path
     return body.replace(heading, '<header class="hero" id="main" tabindex="-1">', 1), ''
 
-def render_reference_grid(items, label):
-    """Render title-only catalog links as the same native list/grid on both indexes.
+def render_reference_grid(items, label, *, dated=False):
+    """Render catalog links using the shared native grid, optionally with dates.
 
-    Keep list semantics, DOM order and real detail URLs without requiring scripts.
-    Dated news and related-concept prose lists deliberately use their own layout.
+    Keep list semantics, DOM order and direct URLs without requiring scripts.
+    Dated entries include their semantic time inside the full-width link.
+    Related-concept prose lists deliberately retain their own layout.
     """
+    if dated:
+        links = (('<li><a href="' + escape(href) + '"><span>' + escape(title)
+                  + ' · <time datetime="' + escape(added) + '">' + escape(added)
+                  + '</time></span></a></li>') for href, title, added in items)
+    else:
+        links = ('<li><a href="' + escape(href) + '">' + escape(title) + '</a></li>'
+                 for href, title in items)
     return ('<ul class="reference-grid" role="list" aria-label="' + escape(label) + '">'
-            + ''.join('<li><a href="' + escape(href) + '">' + escape(title) + '</a></li>'
-                      for href, title in items) + '</ul>')
+            + ''.join(links) + '</ul>')
 
 
 def render_directory_hero(eyebrow, title, summary, *, lead=False):
