@@ -1523,7 +1523,7 @@
       "sha256": "fe3491ce0ae4b5c7b41c8a4973b500ae9907008561cea9f66167dc06eb0c3f77"
     }
   ],
-  "last_successful_publish_at": "2027-01-02T16:29:38Z",
-  "status": "edition_revision_4_pending_production_verification",
-  "coverage_note": "2027-01-02 v4: cumulative catalog-only addition of cell-state conditioning; nine reviewed reports, earlier catalog entries and original coverage window retained. Pending exact production verification; no collector cutoff advance."
+  "last_successful_publish_at": "2027-01-02T19:27:29Z",
+  "status": "edition_revision_4_production_verified",
+  "coverage_note": "2027-01-02 v4: production-verified by exact hosted HTTP/browser and GitHack checks; retains nine source-reviewed reports and adds Cell-state conditioning. No new collection or successful collector cutoff advance."
 }
