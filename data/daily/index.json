@@ -1483,7 +1483,7 @@
       "sha256": "de58bb80693b5c4fe3fddfd151889fb4e7566fb4bb9d9fd15f71d6d06c2d4535"
     }
   ],
-  "last_successful_publish_at": "2027-01-01T21:30:01Z",
-  "status": "edition_revision_5_pending_production_verification",
-  "coverage_note": "2027-01-01 v5: two catalog technology profiles added; eight reviewed news items retained. Pending exact production verification; no collector cutoff advance."
+  "last_successful_publish_at": "2027-01-02T02:28:48Z",
+  "status": "edition_revision_5_production_verified",
+  "coverage_note": "2027-01-01 v5: two catalog technology profiles added; eight reviewed news items retained. Production-verified through exact hosted HTTP, browser and GitHack checks; no collector cutoff advance."
 }

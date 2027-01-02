@@ -11431,8 +11431,8 @@
       "source_batch_id": "atlas-daily-20270101-142332z-source-review-a",
       "batch_id": "catalog-publication-20270101-river-invoke",
       "validation_result": "independent_sha256_canonical_alias_screen_primary_source_review",
-      "status": "pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "cloudflare_http_browser_and_githack_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2027-01-01-v5",
       "resolved_catalog_proposal_ids": [
         "tech-proposal:river-ai:river-1-base",
@@ -11466,8 +11466,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2027-01-01T22:24:00Z",
           "note": "Candidate de58bb80693b5c4fe3fddfd151889fb4e7566fb4bb9d9fd15f71d6d06c2d4535; previous immutable editions and verified clock retained."
+        },
+        {
+          "edition": "2027-01-01-v5",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main e0fb5b713f6037399d8b421d63b08edbb8a5821f passed Cloudflare workflow 53229916799 (production job 164846833128, including Verify actual production assets, caching, navigation, Quiz and Match) and GitHack workflow 53229916848 (job 164840490242). Independently matched pinned and current collector SHA-256 and 34,744 UTF-8 bytes, and January 1 revision 5 SHA-256 and 40,804 bytes. Direct public retrieval unavailable or stale; certification relies on completed hosted exact-commit checks.",
+          "verified_at": "2027-01-02T02:28:48Z"
         }
-      ]
+      ],
+      "production_verified_at": "2027-01-02T02:28:48Z",
+      "production_verified_revision": 5,
+      "last_verified_at": "2027-01-02T02:28:48Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2027-01-01&revision=5",
+      "production_commit": "e0fb5b713f6037399d8b421d63b08edbb8a5821f",
+      "production_workflow_run_id": 53229916799,
+      "githack_workflow_run_id": 53229916848,
+      "verification_scope": "Exact main e0fb5b713f6037399d8b421d63b08edbb8a5821f passed Cloudflare workflow 53229916799 (production job 164846833128, including Verify actual production assets, caching, navigation, Quiz and Match) and GitHack workflow 53229916848 (job 164840490242). Independently matched pinned and current collector SHA-256 and 34,744 UTF-8 bytes, and January 1 revision 5 SHA-256 and 40,804 bytes. Direct public retrieval unavailable or stale; certification relies on completed hosted exact-commit checks."
     }
   ]
 }
