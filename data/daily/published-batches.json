@@ -11545,6 +11545,53 @@
       "production_workflow_run_id": 53248337263,
       "githack_workflow_run_id": 53248337309,
       "verification_scope": "Exact main 7d65ed77bf3ee864cac62a01a30e3266dd5229bc passed Cloudflare workflow 53248337263 (production job 164904922577, including actual production assets, caching, navigation, Quiz and Match; newest immutable archive permalink renders exact selected edition; 9,827 PASS log entries) and GitHack workflow 53248337309 (job 164899714451, both new term pages and revision 6 edition). Independently matched pinned and current November 2 collector SHA-256 and 38,557 UTF-8 bytes, and January 1 revision 6 SHA-256 and 43,274 bytes. Direct public retrieval unavailable; certification relies on completed hosted exact-commit checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "edaedf47d7de865f30206c541a364fae9aeaaff5",
+      "source_batch_path": "daily-queue/batches/2026-11-09-atlas-daily-20261109-0846ct-source-checked-a.json",
+      "source_batch_sha256": "0bd4d50eb8a3d9aafbedaaf81227ef87594f96651cafcc4470818f5b8b273f29",
+      "source_batch_bytes": 36392,
+      "edition_date": "2027-01-02",
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20261109-0846ct-source-checked-a",
+      "batch_id": "catalog-publication-20270102-procedural-3d",
+      "validation_result": "independent_sha256_canonical_alias_screen_primary_source_review",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2027-01-02-v1",
+      "resolved_catalog_proposal_ids": [
+        "term-proposal:procedural-3d-representation:2026-11-09"
+      ],
+      "accepted_term_ids": [
+        "MLD-1459"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 0,
+        "term_added": 1,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Pinned and current November 9 collector SHA-256 and 36,392 UTF-8 bytes independently matched; all 1,458 existing canonical names and aliases screened. ShapeAssembly author abstract and code repository, and Sand3D first-party dataset description and library reviewed. Established representation pattern, not a newly coined technique; no independent execution or news collection.",
+      "publication_history": [
+        {
+          "edition": "2027-01-02-v1",
+          "status": "pending_production_verification",
+          "prepared_at": "2027-01-02T06:27:54Z",
+          "note": "Candidate a1274a3ea9cbf5ac26fa1289f467adc67439bcab2f103247a777a47d8735b451; prior immutable editions and verified clock retained."
+        }
+      ]
     }
   ]
 }

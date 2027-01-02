@@ -2007,5 +2007,33 @@
     "url": "https://github.com/ServiceNow/webarena-verified",
     "kind": "First-party benchmark repository",
     "review_status": "Deterministic evaluators and audit methodology reviewed 2027-01-01; no independent execution."
+  },
+  {
+    "id": "SHAPEASSEMBLY-2020",
+    "title": "Jones et al.: ShapeAssembly: Learning to Generate Programs for 3D Shape Structure Synthesis",
+    "url": "https://arxiv.org/abs/2009.08026",
+    "kind": "Primary paper abstract",
+    "review_status": "Source text reviewed 2027-01-02; no independent execution or replication."
+  },
+  {
+    "id": "SHAPEASSEMBLY-CODE",
+    "title": "ShapeAssembly: author code release",
+    "url": "https://github.com/rkjones4/ShapeAssembly",
+    "kind": "First-party code repository",
+    "review_status": "Source text reviewed 2027-01-02; no independent execution or replication."
+  },
+  {
+    "id": "SAND3D-2026",
+    "title": "Sandflow: Sand3D dataset and representation",
+    "url": "https://huggingface.co/blog/Sandflow/sand3d-106094-3d-objects-in-one-code-substrate-for",
+    "kind": "First-party dataset description",
+    "review_status": "Source text reviewed 2027-01-02; no independent execution or replication."
+  },
+  {
+    "id": "SAND3D-LIBRARY",
+    "title": "Sandflow: Sand3D Python library",
+    "url": "https://github.com/Sandflow-ai/sand3d",
+    "kind": "First-party code repository",
+    "review_status": "Source text reviewed 2027-01-02; no independent execution or replication."
   }
 ]

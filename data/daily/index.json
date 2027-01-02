@@ -1489,9 +1489,17 @@
       "path": "data/daily/editions/2027-01-01-v6.json",
       "bytes": 43274,
       "sha256": "822fd19f3ffe38af728fed275ea0dbddf38f7ba9cbd574197f790dd81f31fcf0"
+    },
+    {
+      "date": "2027-01-02",
+      "revision": 1,
+      "published_at": "2027-01-02T06:27:54Z",
+      "path": "data/daily/editions/2027-01-02-v1.json",
+      "bytes": 3830,
+      "sha256": "a1274a3ea9cbf5ac26fa1289f467adc67439bcab2f103247a777a47d8735b451"
     }
   ],
   "last_successful_publish_at": "2027-01-02T05:26:11Z",
-  "status": "edition_revision_6_production_verified",
-  "coverage_note": "2027-01-01 v6: two established catalog concepts added; eight reviewed reports and all previous catalog entries retained. Production-verified through exact hosted HTTP, browser and GitHack checks; no collector cutoff advance."
+  "status": "edition_revision_1_pending_production_verification",
+  "coverage_note": "2027-01-02 v1: one established catalog concept added. No January 2 news collection; pending exact production verification. No collector cutoff advance."
 }

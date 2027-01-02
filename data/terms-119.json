@@ -1,0 +1,53 @@
+[
+  {
+    "id": "MLD-1459",
+    "term": "Procedural 3D representation",
+    "aliases": [
+      "Programmatic 3D object representation",
+      "Procedural 3D object representation"
+    ],
+    "definition": "A representation of a three-dimensional object or shape as executable construction operations with named parts and editable parameters, rather than only its final sampled or tessellated geometry.",
+    "topic": "Generative models",
+    "example": "A table is represented by a top and four legs, with parameters for the width, height, and placement of the parts; modifying the height parameter regenerates the geometry.",
+    "caveat": "The program may execute successfully while producing intersections, invalid topology, unrealistic joints or a physically unstable object. Expressiveness and portability depend on the available operations and geometry engine.",
+    "tags": [
+      "AI",
+      "ML",
+      "LLM",
+      "3D",
+      "Generative models",
+      "Program synthesis"
+    ],
+    "stages": [
+      "Data",
+      "Training",
+      "Inference",
+      "Evaluation"
+    ],
+    "related_ids": [
+      "MLD-0463",
+      "MLD-1023",
+      "MLD-1179",
+      "MLD-1299",
+      "MLD-1398",
+      "MLD-0631"
+    ],
+    "reference_url": "https://arxiv.org/abs/2009.08026",
+    "source_ids": [
+      "SHAPEASSEMBLY-2020",
+      "SHAPEASSEMBLY-CODE",
+      "SAND3D-2026",
+      "SAND3D-LIBRARY"
+    ],
+    "level": "Intermediate",
+    "notes": "Established procedural modeling approach, new to Atlas. ShapeAssembly learns to generate programs over part proxies; Sand3D describes a library and dataset of programmatic objects for language models. This is a representation choice, not a particular generator or a claim that code is universally superior to meshes.",
+    "related": [
+      "Generative model",
+      "Representation learning",
+      "Structured output",
+      "Variational autoencoder",
+      "Programmatic benchmark verification",
+      "Latent space"
+    ]
+  }
+]

@@ -7825,5 +7825,53 @@
         "https://github.com/ServiceNow/webarena-verified"
       ]
     ]
+  },
+  "MLD-1459": {
+    "reviewed_on": "2027-01-02",
+    "prerequisites": [
+      "MLD-0463",
+      "MLD-1023",
+      "MLD-1179"
+    ],
+    "sections": [
+      [
+        "How it works",
+        "A program declares construction primitives, parameters and transformations, then combines them according to a grammar or API. An interpreter produces geometry; a renderer or exporter provides a view or a conventional asset. ShapeAssembly demonstrates a domain-specific program over attached cuboid part proxies, with a hierarchical sequence VAE learning to generate programs. Sand3D describes named parts, local coordinate frames, dimensions and joint declarations in Python for language-model training."
+      ],
+      [
+        "When and why to use it",
+        "Choose a procedural representation when editable structure, controllable variations, reproducible generation or interpretable part relationships matter. A language model can generate or revise a constrained program rather than predicting every mesh vertex. The representation can also serve as supervision for a model that infers a construction recipe from images or geometry."
+      ],
+      [
+        "Worked example",
+        "Represent a table by tabletop width W, depth D, thickness T, leg height H and leg cross section S. Place four legs near the corners and attach their upper faces to the tabletop. Changing H from 0.65 m to 0.75 m raises the tabletop while preserving the part layout. Execute the edited program and inspect dimensions, intersections and stability before accepting the output. This example is illustrative, not a benchmark result."
+      ],
+      [
+        "Relationship to other methods",
+        "A mesh stores explicit vertices and faces; a point cloud samples positions; an implicit field represents a function over space. Procedural programs encode construction decisions and may export any of these forms. A generative model or program synthesizer predicts the operations; the representation itself does not prescribe a learning architecture."
+      ],
+      [
+        "Tradeoffs and limitations",
+        "A restricted grammar limits the shape families and surface detail it can express. Several valid programs may describe the same geometry, complicating supervision. Syntax validity does not establish geometric, physical or semantic correctness: check dimensional constraints, topology, joint limits and render or simulation results where appropriate. Execute untrusted generated code in a restricted environment. Dataset composition and geometry-engine differences affect generalization."
+      ]
+    ],
+    "citations": [
+      [
+        "Jones et al.: ShapeAssembly: Learning to Generate Programs for 3D Shape Structure Synthesis",
+        "https://arxiv.org/abs/2009.08026"
+      ],
+      [
+        "ShapeAssembly: author code release",
+        "https://github.com/rkjones4/ShapeAssembly"
+      ],
+      [
+        "Sandflow: Sand3D dataset and representation",
+        "https://huggingface.co/blog/Sandflow/sand3d-106094-3d-objects-in-one-code-substrate-for"
+      ],
+      [
+        "Sandflow: Sand3D Python library",
+        "https://github.com/Sandflow-ai/sand3d"
+      ]
+    ]
   }
 }
