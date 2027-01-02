@@ -11759,8 +11759,8 @@
       "source_batch_id": "atlas-daily-20261112-20261112T141239072z-bounded-a",
       "batch_id": "catalog-publication-20270102-cell-state-conditioning",
       "validation_result": "canonical_alias_screen_primary_source_review_pinned_collector_blob_match",
-      "status": "pending_production_verification",
-      "publication_outcome": "pending_production_verification",
+      "status": "cloudflare_http_browser_and_githack_verified",
+      "publication_outcome": "cloudflare_http_browser_and_githack_verified",
       "publication_edition": "2027-01-02-v4",
       "resolved_catalog_proposal_ids": [
         "term-proposal:cell-state-conditioning-genomics:2026-11-12"
@@ -11792,8 +11792,22 @@
           "status": "pending_production_verification",
           "prepared_at": "2027-01-02T16:35:00Z",
           "note": "Candidate SHA-256 fe3491ce0ae4b5c7b41c8a4973b500ae9907008561cea9f66167dc06eb0c3f77 (34715 UTF-8 bytes); prior immutable editions and verified clock retained."
+        },
+        {
+          "edition": "2027-01-02-v4",
+          "status": "cloudflare_http_browser_and_githack_verified",
+          "note": "Exact main 9c76226424b933a7c3d4e08cd8dc2f997227e28f passed Cloudflare production workflow 53338743152 (job 165193499207, exact tested deployment, production assets, caching, navigation, Quiz and Match) and catalog/GitHack workflow 53338743153 (job 165186199305, explicit revision 4 and MLD-1461 assets). Independently matched pinned and current November 12 collector SHA-256 and 31,204 UTF-8 bytes, and revision 4 SHA-256 and 34,715 bytes. Public encyclopedia lists 1,461 terms and 175 guides with Cell-state conditioning; direct revision-specific archive and detail retrieval unavailable.",
+          "verified_at": "2027-01-02T19:27:29Z"
         }
-      ]
+      ],
+      "production_verified_at": "2027-01-02T19:27:29Z",
+      "production_verified_revision": 4,
+      "last_verified_at": "2027-01-02T19:27:29Z",
+      "last_verified_public_url": "https://aiupdates.app/whats-new.html?date=2027-01-02&revision=4",
+      "production_commit": "9c76226424b933a7c3d4e08cd8dc2f997227e28f",
+      "production_workflow_run_id": 53338743152,
+      "githack_workflow_run_id": 53338743153,
+      "verification_scope": "Exact main 9c76226424b933a7c3d4e08cd8dc2f997227e28f passed Cloudflare production workflow 53338743152 (job 165193499207, exact tested deployment, production assets, caching, navigation, Quiz and Match) and catalog/GitHack workflow 53338743153 (job 165186199305, explicit revision 4 and MLD-1461 assets). Independently matched pinned and current November 12 collector SHA-256 and 31,204 UTF-8 bytes, and revision 4 SHA-256 and 34,715 bytes. Public encyclopedia lists 1,461 terms and 175 guides with Cell-state conditioning; direct revision-specific archive and detail retrieval unavailable."
     }
   ]
 }
