@@ -761,7 +761,7 @@
   },
   "MLD-0153": {
     "path": "terms/MLD-0153-causal-inference.html",
-    "sha256": "bfb9295ad5951db4ef6d49db3bcf36984873bdfc0f1825229581d33e499bcc5c",
+    "sha256": "f659117de964946483e29100d3e16efdae85e7935ac129948c1fa05400d376e3",
     "expanded": false
   },
   "MLD-0154": {
@@ -971,7 +971,7 @@
   },
   "MLD-0195": {
     "path": "terms/MLD-0195-conditioning.html",
-    "sha256": "76891d3e86f67ed4efe0bf012c981b9364bd85e9c34eb7d071f4b5c454fad8c1",
+    "sha256": "7af597245bd966f29ca3fcfb827d894cc53ebf9cd1ede617314362bb633ec7cd",
     "expanded": false
   },
   "MLD-0196": {
@@ -1626,7 +1626,7 @@
   },
   "MLD-0326": {
     "path": "terms/MLD-0326-distribution-shift.html",
-    "sha256": "c6fee4ba8ea3d8fec7ac547963e93272b89670500305c92b35ea14e2d0c926cf",
+    "sha256": "5f888f2c4d15a01925e48b1bbb20e7327ea98aca26cfbbed2597430bd2803c86",
     "expanded": true
   },
   "MLD-0327": {
@@ -1781,7 +1781,7 @@
   },
   "MLD-0357": {
     "path": "terms/MLD-0357-embedding.html",
-    "sha256": "27ebec7c638272c7f751c34452139762b4b65dbbd0f0580a96c9a8f8aac31f8d",
+    "sha256": "ab1aa117ef3ea9bf02fccb3d7c6505be216079ea535d3a234cb4113da7d46856",
     "expanded": true
   },
   "MLD-0358": {
@@ -5111,7 +5111,7 @@
   },
   "MLD-1023": {
     "path": "terms/MLD-1023-representation-learning.html",
-    "sha256": "cd00d668073645258924755db504f66dde86b3a0408ff80438a1f38315948771",
+    "sha256": "65ab585100c861cef5965c9f924be9ac6c09747bf7f5b5b523256a3ee711a560",
     "expanded": false
   },
   "MLD-1024": {
@@ -6931,7 +6931,7 @@
   },
   "MLD-1387": {
     "path": "terms/MLD-1387-cross-modality-imputation.html",
-    "sha256": "914d8c9c33836951169bef3ee559b782e34ded92cd43d247c807994bcb50a971",
+    "sha256": "ccf79199e78d7e0d13721b8b71481020858abb84b8980585dec74ab562f199f6",
     "expanded": true
   },
   "MLD-1388": {
@@ -7297,6 +7297,11 @@
   "MLD-1460": {
     "path": "terms/MLD-1460-shibboleth-trap.html",
     "sha256": "b3b27766f5fce609ed4a7594d0e0b3d1c5eb6dd8ce34c90b763b2b5377f545f9",
+    "expanded": true
+  },
+  "MLD-1461": {
+    "path": "terms/MLD-1461-cell-state-conditioning.html",
+    "sha256": "73f4f14329763e5584ae2ed7cc0008c51f3f95c784818a18e6d982b255e698be",
     "expanded": true
   }
 }
