@@ -11667,6 +11667,72 @@
       "production_workflow_run_id": 53291019802,
       "githack_workflow_run_id": 53291019727,
       "verification_scope": "Exact main fccfbcf0acf06af9bcbf221a5c47b3348dcab236 passed Cloudflare workflow 53291019802 (production job 165040191640, actual production assets, caching, navigation, Quiz and Match) and GitHack workflow 53291019727 (job 165035402349). Independently matched pinned and current November 10 collector SHA-256 and 32,020 UTF-8 bytes, and January 2 revision 2 SHA-256 and 5,422 bytes. Public encyclopedia listed 1,460 terms and the Shibboleth trap detail page was retrieved; exact dated archive direct retrieval unavailable, verified via hosted checks."
+    },
+    {
+      "batch_id": "atlas-daily-20270102-141654z-source-review-a",
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "ff33f0bdfe726a5b6e3696d1994c2ebf15ac265a",
+      "source_batch_path": "daily-queue/batches/2027-01-02-atlas-daily-20270102-141654z-source-review-a.json",
+      "source_batch_sha256": "4b38cb63102cfbe13777fd1eb9779df0ff039804ceb864a665a2a1c9dbc8ddcf",
+      "source_batch_bytes": 33220,
+      "edition_date": "2027-01-02",
+      "validation_result": "independent_sha256_receipt_id_recent_archive_url_primary_source_review_full_archive_ci_pending",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2027-01-02-v3",
+      "accepted_news_ids": [
+        "ai-news-arcee-neo-base-family-2027-01-01",
+        "ai-news-abacus-ai-dial-2027-01-01",
+        "ai-news-nvidia-gr00t2-robodojo",
+        "ai-news-arxiv-2612-39189",
+        "ai-news-llama-cpp-b13895",
+        "ai-news-arxiv-2612-50961",
+        "ai-news-arxiv-2612-51114",
+        "ai-news-arxiv-2612-50850",
+        "ai-news-arxiv-2612-50972"
+      ],
+      "source_news_ids": [
+        "ai-news:arcee:neo-base-family:2027-01-01",
+        "ai-news:abacus-ai:dial:2027-01-01",
+        "ai-news:nvidia:gr00t2-robodojo",
+        "ai-news:arxiv:2612.39189",
+        "ai-news:llama.cpp:b13895",
+        "ai-news:arxiv:2612.50961",
+        "ai-news:arxiv:2612.51114",
+        "ai-news:arxiv:2612.50850",
+        "ai-news:arxiv:2612.50972"
+      ],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [
+        "tech-proposal:arcee:neo-flash-base",
+        "tech-proposal:abacus-ai:dial",
+        "term-proposal:schur-complement",
+        "term-proposal:agentic-world-optimization"
+      ],
+      "accepted_technology_ids": [],
+      "accepted_term_ids": [],
+      "resolved_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 9,
+        "technology_added": 0,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 4,
+        "technology_updated": 0
+      },
+      "review_notes": "Pinned collector SHA-256 and 33,220 bytes matched; screened canonical/source IDs against all receipts and URLs across latest editions December 22–January 2. Full immutable archive duplicate regression required before merge. Primary model cards, dated Arcee announcement, Abacus release, NVIDIA indexed primary model card, paper abstracts and tagged llama.cpp release reviewed. GR00T date unresolved; MetaEnv is catch-up. Neo-Flash and DIAL profiles require differentiation and integration; Schur complement and agentic world optimization require canonical alias and related-ID checks plus generation. Original Codex and Starcloud unresolved allegations remain pending in their existing receipts. No new catalog IDs or successful cutoff advance.",
+      "publication_history": [
+        {
+          "edition": "2027-01-02-v3",
+          "status": "pending_production_verification",
+          "prepared_at": "2027-01-02T14:26:44Z",
+          "note": "Candidate SHA-256 1b0b648edb6a6e38675fe211920fa9cffe40cff1d95273e7a04311da664f8636 (33220 UTF-8 bytes); prior editions and last verified clock retained."
+        }
+      ]
     }
   ]
 }
