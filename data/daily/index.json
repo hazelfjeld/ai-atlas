@@ -1473,9 +1473,17 @@
       "bytes": 37535,
       "sha256": "525f44b96622a8afdeaeb4b82050e57b2fc8fe3e9204ac5aca3a88195e7ad6eb",
       "published_at": "2027-01-01T17:30:14Z"
+    },
+    {
+      "date": "2027-01-01",
+      "revision": 5,
+      "published_at": "2027-01-01T22:24:00Z",
+      "path": "data/daily/editions/2027-01-01-v5.json",
+      "bytes": 40804,
+      "sha256": "de58bb80693b5c4fe3fddfd151889fb4e7566fb4bb9d9fd15f71d6d06c2d4535"
     }
   ],
   "last_successful_publish_at": "2027-01-01T21:30:01Z",
-  "status": "edition_revision_4_production_verified",
-  "coverage_note": "2027-01-01 v4: two catalog concepts added, eight reviewed reports retained; production-verified through exact HTTP, browser and GitHack checks. No successful collector cutoff advance."
+  "status": "edition_revision_5_pending_production_verification",
+  "coverage_note": "2027-01-01 v5: two catalog technology profiles added; eight reviewed news items retained. Pending exact production verification; no collector cutoff advance."
 }

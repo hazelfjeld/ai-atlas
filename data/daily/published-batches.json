@@ -11419,6 +11419,55 @@
       "production_workflow_run_id": 53195582747,
       "githack_workflow_run_id": 53195582639,
       "verification_scope": "Exact main 50abc3d2729562108ba6daaea97b4b9a3cdf72c3 passed Cloudflare workflow 53195582747 (production job 164738461053): actual production HTTP on three hostnames and browser verification, 9,827 PASS log entries, including newest immutable archive permalink render and accessible link names. GitHack workflow 53195582639 (job 164730834553) verified the exact revision 4 edition and both new term pages. Independently matched pinned and current collector SHA-256 and 34,744 UTF-8 bytes, and January 1 revision 4 SHA-256 and 37,535 bytes. Direct public retrieval unavailable or stale; certification relies on hosted exact-commit checks."
+    },
+    {
+      "source_branch": "atlas-daily-staging",
+      "source_commit": "5e62b276e4b015c7195c5bbbca581da057dbc0ba",
+      "source_batch_path": "daily-queue/batches/2027-01-01-atlas-daily-20270101-142332z-source-review-a.json",
+      "source_batch_sha256": "a30d88e31e407ed73f11e12d5a8ed5c6d90184eeeb930c2b09ffbb4fd641e62a",
+      "source_batch_bytes": 34744,
+      "edition_date": "2027-01-01",
+      "receipt_type": "catalog_publication",
+      "source_batch_id": "atlas-daily-20270101-142332z-source-review-a",
+      "batch_id": "catalog-publication-20270101-river-invoke",
+      "validation_result": "independent_sha256_canonical_alias_screen_primary_source_review",
+      "status": "pending_production_verification",
+      "publication_outcome": "pending_production_verification",
+      "publication_edition": "2027-01-01-v5",
+      "resolved_catalog_proposal_ids": [
+        "tech-proposal:river-ai:river-1-base",
+        "tech-proposal:invokeai:2026-11-02"
+      ],
+      "accepted_technology_ids": [
+        "TECH-0318",
+        "TECH-0319"
+      ],
+      "accepted_term_ids": [],
+      "accepted_news_ids": [],
+      "source_news_ids": [],
+      "accepted_correction_ids": [],
+      "source_correction_ids": [],
+      "deferred_news_ids": [],
+      "deferred_catalog_proposal_ids": [],
+      "rejected_ids": [],
+      "counts": {
+        "news_published": 0,
+        "technology_added": 2,
+        "term_added": 0,
+        "corrections": 0,
+        "news_deferred": 0,
+        "catalog_deferred": 0,
+        "technology_updated": 0
+      },
+      "review_notes": "Pinned and current January 1 collector exact SHA-256 and 34,744 UTF-8 bytes independently matched. All 317 technology names and aliases screened. River first-party release and card; InvokeAI repository, system requirements and release registry checked. InvokeAI is the same deferred November 2 proposal, not a new launch; stable v7.0.2 supersedes queued RC evidence. No fresh collection or execution.",
+      "publication_history": [
+        {
+          "edition": "2027-01-01-v5",
+          "status": "pending_production_verification",
+          "prepared_at": "2027-01-01T22:24:00Z",
+          "note": "Candidate de58bb80693b5c4fe3fddfd151889fb4e7566fb4bb9d9fd15f71d6d06c2d4535; previous immutable editions and verified clock retained."
+        }
+      ]
     }
   ]
 }
